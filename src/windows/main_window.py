@@ -3358,10 +3358,13 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         return self.findChildren(QDockWidget)
 
     def removeDocks(self):
-        """ Remove all dockable widgets on main screen """
+        """Hide docks for a view change without orphaning optional panels.
+
+        Keeping their dock area lets Qt's own toggle action reopen any panel,
+        including docks added after a built-in view was defined.
+        """
         for dock in self.getDocks():
-            if self.dockWidgetArea(dock) != Qt.NoDockWidgetArea:
-                self.removeDockWidget(dock)
+            dock.hide()
 
     def addDocks(self, docks, area):
         """ Add all dockable widgets to the same dock area on the main screen """
@@ -3372,7 +3375,10 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         """ Float or Un-Float all dockable widgets above main screen """
         for dock in self.getDocks():
             if self.dockWidgetArea(dock) != Qt.NoDockWidgetArea:
+                hidden = dock.isHidden()
                 dock.setFloating(is_floating)
+                if hidden:
+                    dock.hide()
 
     def showDocks(self, docks):
         """ Show all dockable widgets on the main screen """
@@ -3569,14 +3575,16 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         return menu
 
     def _restore_hidden_docks(self, hidden_names):
-        """Remove docks hidden by a saved layout."""
+        """Honor older layouts which saved removed docks separately."""
         if not hidden_names:
             return
         name_to_dock = {d.objectName(): d for d in self.getDocks()}
         for name in hidden_names:
             dock = name_to_dock.get(name)
             if dock:
-                self.removeDockWidget(dock)
+                if self.dockWidgetArea(dock) == Qt.NoDockWidgetArea:
+                    self.addDockWidget(Qt.RightDockWidgetArea, dock)
+                dock.hide()
 
     def _prepare_docks_for_state_restore(self):
         """Attach removed docks so restoreState can place them."""
@@ -3709,7 +3717,6 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
             "AAAA/wAAAAD9AAAAAwAAAAAAAAEnAAAC3/wCAAAAA/wAAAJeAAAApwAAAAAA////+gAAAAACAAAAAfsAAAAYAGQAbwBjAGsASwBlAHkAZgByAGEAbQBlAAAAAAD/////AAAAAAAAAAD7AAAAHABkAG8AYwBrAFAAcgBvAHAAZQByAHQAaQBlAHMAAAAAJwAAAt8AAAChAP////sAAAAYAGQAbwBjAGsAVAB1AHQAbwByAGkAYQBsAgAABUQAAAF6AAABYAAAANwAAAABAAABHAAAAUD8AgAAAAH7AAAAGABkAG8AYwBrAEsAZQB5AGYAcgBhAG0AZQEAAAFYAAAAFQAAAAAAAAAAAAAAAgAABEYAAALC/AEAAAAC/AAAAAAAAARGAAAA+gD////8AgAAAAL8AAAAPQAAAa4AAACvAP////wBAAAAAvwAAAAAAAABwQAAAJcA////+gAAAAACAAAABPsAAAASAGQAbwBjAGsARgBpAGwAZQBzAQAAAAD/////AAAAkgD////7AAAAHgBkAG8AYwBrAFQAcgBhAG4AcwBpAHQAaQBvAG4AcwEAAAAA/////wAAAJIA////+wAAABYAZABvAGMAawBFAGYAZgBlAGMAdABzAQAAAAD/////AAAAkgD////7AAAAFABkAG8AYwBrAEUAbQBvAGoAaQBzAQAAAAD/////AAAAkgD////7AAAAEgBkAG8AYwBrAFYAaQBkAGUAbwEAAAHHAAACfwAAAEcA////+wAAABgAZABvAGMAawBUAGkAbQBlAGwAaQBuAGUBAAAB8QAAAQ4AAACWAP////sAAAAiAGQAbwBjAGsAQwBhAHAAdABpAG8AbgBFAGQAaQB0AG8AcgAAAANtAAAA2QAAAFgA////AAAERgAAAAEAAAABAAAAAgAAAAEAAAAC/AAAAAEAAAACAAAAAQAAAA4AdABvAG8AbABCAGEAcgEAAAAA/////wAAAAAAAAAA"
         ])
         self.restoreState(qt_types.str_to_bytes(simple_state))
-        QCoreApplication.processEvents()
 
     def actionColor_Grade_View_trigger(self):
         """Switch to a color grading focused view."""
@@ -3749,7 +3756,6 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
             docks_to_show.append(color_grade_dock)
 
         self.showDocks(docks_to_show)
-        QCoreApplication.processEvents()
         if color_grade_dock:
             color_grade_dock.raise_()
         self.dockLumaWaveform.raise_()

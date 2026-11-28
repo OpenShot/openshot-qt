@@ -630,6 +630,13 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         """ Custom paint event """
         if event is not None:
             event.accept()
+        # A collapsed/redocking preview can receive queued paints before Qt has
+        # a drawable framebuffer again. The max-size guard on the timeline only
+        # protects frame generation, not this presentation path.
+        if self.width() <= 0 or self.height() <= 0:
+            return
+        if _GPU_PREVIEW and (not self.isValid() or not self.defaultFramebufferObject()):
+            return
         self.mutex.lock()
 
         # Ensure screen-space handle attribute exists and reset each paint
