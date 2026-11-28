@@ -694,6 +694,14 @@
     "restart": true
   },
   {
+    "title": "Show GPU Indicator",
+    "category": "Performance",
+    "setting": "show-gpu-indicator",
+    "type": "bool",
+    "value": true,
+    "restart": false
+  },
+  {
     "title": "Preferred GPU",
     "category": "Performance",
     "setting": "gpu-device",

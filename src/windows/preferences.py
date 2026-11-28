@@ -764,6 +764,13 @@ class Preferences(QDialog):
                 self.s.get("debug-mode"), ui_debug=self.s.get("debug-ui"))
             widget.setToolTip(self.logging_tooltip(param["setting"]))
 
+        elif param["setting"] == "show-gpu-indicator":
+            toolbar = getattr(get_app().window, 'videoToolbar', None)
+            if toolbar:
+                for action in toolbar.actions():
+                    if action.objectName() == 'gpuPreviewIndicatorAction':
+                        action.setVisible(state == Qt.Checked)
+
         elif param["setting"] == "enable-auto-save":
             # Toggle autosave
             if (state == Qt.Checked):

@@ -3629,7 +3629,7 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         self.regionBottomRightHandle = None
         self.curr_frame_size = None # Frame size
         self.preview_pan_enabled = False
-        self.setToolTip(get_app()._tr("Scroll to zoom. Drag with the middle mouse button to pan."))
+        self.setToolTip('\n'.join((_("Scroll to zoom."), _("Middle-drag to pan."))))
         self.zoom = 1.0  # Zoom of widget (does not affect video, only workspace)
         self.pan_x = 0.0
         self.pan_y = 0.0

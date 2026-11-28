@@ -5784,6 +5784,13 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         self.dockAudioRecording.hide()
         self.addDockWidget(Qt.RightDockWidgetArea, self.dockAudioRecording)
 
+        # Register before restoring layouts and building menus. The inspector
+        # must also be accessible when its preview indicator is turned off.
+        from windows.views.gpu_metrics import GpuMetricsDock
+        self.gpuMetricsDock = GpuMetricsDock(app.gpu_measurements, _, self)
+        self.addDockWidget(Qt.RightDockWidgetArea, self.gpuMetricsDock)
+        self.gpuMetricsDock.hide()
+
         # Add Docks submenu to View menu
         self.addViewDocksMenu()
 

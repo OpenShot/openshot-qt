@@ -1833,6 +1833,10 @@ class MainWindowTests(unittest.TestCase):
             badge.mouseReleaseEvent(event)
             dock = window.gpuMetricsDock
             window.style_dock_widgets.assert_called()
+            badge.mouseReleaseEvent(event)
+            self.assertTrue(dock.isHidden())
+            badge.mouseReleaseEvent(event)
+            self.assertFalse(dock.isHidden())
             for layout in (self.main_window_module.MainWindow._apply_simple_view_layout,
                            self.main_window_module.MainWindow.actionColor_Grade_View_trigger,
                            self.main_window_module.MainWindow.actionAudio_Recording_View_trigger):
