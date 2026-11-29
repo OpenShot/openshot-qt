@@ -150,6 +150,52 @@ class ExportProfileTests(unittest.TestCase):
             self.assertEqual(unnamed.text(), 'popup search')
         dialog.deleteLater()
 
+    def test_transparent_background_presets_preserve_timeline_alpha_without_checkboxes(self):
+        from types import MethodType
+        from qt_api import QApplication, QDialog
+        self.__class__.app = QApplication.instance() or QApplication([])
+        dialog = QDialog()
+        root = Path(__file__).resolve().parents[1]
+        self.export.ui_util.load_ui(dialog, str(root / 'windows/ui/export.ui'))
+        for name in ('checkSimpleIncludeBackground', 'checkIncludeBackground', 'checkPreserveTransparency'):
+            self.assertFalse(hasattr(dialog, name))
+        dialog.profile_names = []
+        dialog.selected_profile = ""
+        dialog.update_all_formats_bitrates = Mock()
+        dialog.channel_layout_choices = [self.export.openshot.LAYOUT_STEREO]
+        dialog.getVideoProfileIndex = Mock(return_value=-1)
+        dialog.cboSimpleTarget_index_changed = MethodType(self.export.Export.cboSimpleTarget_index_changed, dialog)
+        dialog.convert_to_bytes = MethodType(self.export.Export.convert_to_bytes, dialog)
+        dialog.cboSimpleTarget.currentIndexChanged.connect(
+            lambda index: dialog.cboSimpleTarget_index_changed(dialog.cboSimpleTarget, index))
+        app = SimpleNamespace(_tr=lambda text: text, gpu_diagnostics=None)
+        with tempfile.TemporaryDirectory() as user, \
+                patch.object(self.export, 'get_app', return_value=app), \
+                patch.object(self.export.info, 'EXPORT_PRESETS_PATH', str(root / 'presets')), \
+                patch.object(self.export.info, 'USER_PRESETS_PATH', user):
+            dialog.cboSimpleProjectType.clear()
+            for group in ('Transparency',):
+                dialog.cboSimpleProjectType.addItem(group, group)
+                dialog.cboSimpleProjectType.setCurrentIndex(dialog.cboSimpleProjectType.count() - 1)
+                self.export.Export.cboSimpleProjectType_index_changed(
+                    dialog, dialog.cboSimpleProjectType, dialog.cboSimpleProjectType.currentIndex())
+                self.assertEqual(dialog.cboSimpleTarget.count(), 10)
+                self.assertEqual(dialog.cboSimpleTarget.currentData(), 'WebM (VP9)')
+                dialog.txtVideoBitRate.setText('20 Mb/s')
+                video, _, _, _ = self.export.Export.writer_settings(dialog)
+                self.assertTrue(video['preserve_alpha'])
+                self.assertFalse(video['exclude_background'])
+                self.assertEqual(video['codec_options'], {'auto-alt-ref': '0'})
+                self.assertEqual(video['vcodec'], 'libvpx-vp9')
+                dialog.cboSimpleTarget.setCurrentIndex(dialog.cboSimpleTarget.findData('MOV (ProRes 4444 XQ)'))
+                video, _, _, _ = self.export.Export.writer_settings(dialog)
+                self.assertEqual(video['codec_options']['profile'], '5')
+                self.assertFalse(video['exclude_background'])
+                dialog.txtVideoCodec.setText('png')
+                video, _, _, _ = self.export.Export.writer_settings(dialog)
+                self.assertNotIn('codec_options', video)
+        dialog.deleteLater()
+
     def test_missing_user_directory_still_loads_installed_profiles(self):
         with tempfile.TemporaryDirectory() as directory:
             installed = Path(directory) / "installed"

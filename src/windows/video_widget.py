@@ -355,6 +355,9 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
 
     # This method is invoked by the UpdateManager each time a change happens (i.e UpdateInterface)
     def changed(self, action):
+        if action and (action.type == "load" or
+                       (action.key and action.key[0] in ("clips", "effects", "layers"))):
+            self._checker_effects_dirty = True
         # Handle change
         if action and (len(action.key) >= 1 and action.key[0] in [
                 "display_ratio", "pixel_ratio"
@@ -626,6 +629,47 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         pix_size.scale(widget_size, Qt.KeepAspectRatio)
         return pix_size
 
+    def _show_transparency_grid(self):
+        """Use canvas metadata, never scan pixels or read back a GPU frame."""
+        try:
+            app = get_app()
+            if getattr(self, "_checker_effects_dirty", True):
+                # Effects may remove alpha after the canvas is composed. Be
+                # conservative; this scan runs on edits, not on every paint.
+                project = app.project
+                self._checker_effects = bool(project.get("effects") or
+                    any(clip.get("effects") for clip in (project.get("clips") or [])) or
+                    any(track.get("effects") for track in (project.get("layers") or [])))
+                self._checker_effects_dirty = False
+            if self._checker_effects:
+                return True
+            timeline = app.window.timeline_sync.timeline
+            alpha = timeline.color.alpha
+            if not alpha.GetCount():
+                return False  # Legacy timelines have an opaque canvas.
+            frame = app.window.preview_thread.current_frame
+            presenter = getattr(self, "gpu_presenter", None)
+            if presenter and presenter.Width() > 0:
+                frame = getattr(self, "source_frame_number", frame)
+            return alpha.GetValue(max(1, int(frame))) < 255.0
+        except (AttributeError, TypeError, ValueError):
+            return False
+
+    def _paint_transparency_grid(self, painter, viewport):
+        # A 32x32 logical-pixel tile is cached for the lifetime of the widget.
+        if not hasattr(self, "_checker_brush"):
+            tile = QImage(32, 32, QImage.Format_RGB32)
+            tile.fill(QColor(160, 160, 160))
+            tile_painter = QPainter(tile)
+            tile_painter.fillRect(16, 0, 16, 16, QColor(208, 208, 208))
+            tile_painter.fillRect(0, 16, 16, 16, QColor(208, 208, 208))
+            tile_painter.end()
+            self._checker_brush = QBrush(tile)
+        painter.save()
+        painter.setBrushOrigin(viewport.topLeft())
+        painter.fillRect(viewport, self._checker_brush)
+        painter.restore()
+
     def paintEvent(self, event, *args):
         if _GPU_PREVIEW:
             return super().paintEvent(event)
@@ -672,6 +716,7 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
             # Viewport and frame
             viewport = self.centeredViewport(self.width(), self.height())
             gpu_drawn = False
+            show_grid = self._show_transparency_grid()
             if self.gpu_presenter and self.gpu_presenter.Width() > 0:
                 self.curr_frame_size = self._scaled_frame_size(
                     QSize(self.gpu_presenter.Width(), self.gpu_presenter.Height()), self.size())
@@ -680,6 +725,9 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
                 # collected by Python mid-paint) leaves no context current.
                 if QtGui.QOpenGLContext.currentContext() is not self.context():
                     self.makeCurrent()
+                configure_checker = getattr(self.gpu_presenter, "SetCheckerboard", None)
+                if configure_checker:
+                    configure_checker(show_grid, 16.0 * scale)
                 painter.beginNativePainting()
                 try:
                     gpu_drawn = self.gpu_presenter.Draw(
@@ -712,6 +760,8 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
                     Qt.KeepAspectRatio,
                     Qt.SmoothTransformation
                 )
+                if show_grid:
+                    self._paint_transparency_grid(painter, viewport)
                 painter.drawImage(viewport, scaled_img)
 
             if getattr(self, "source_frame_number_overlay", False):

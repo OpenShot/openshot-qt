@@ -52,7 +52,7 @@ from qt_api import QColor, QIcon, QPalette
 from functools import partial
 from classes import info, tabstops
 from classes import ui_util
-from classes.export_settings import encoder_support, preferred_export_codec, cached_encoder_capabilities
+from classes.export_settings import encoder_support, preferred_export_codec, cached_encoder_capabilities, configure_export_background
 from classes import hardware_rc, openshot_rc  # pylint: disable=unused-import  # Registers Qt resources.
 from classes.logger import log
 from classes.app import get_app
@@ -545,9 +545,12 @@ class Export(QDialog):
                     self.video_targets.get(item) == ('mp4', default_codec)):
                 selected_preset = preset_index
 
+            if (selected_project == _("Transparency") and
+                    self.video_targets.get(item) == ('webm', 'libvpx-vp9')):
+                selected_preset = preset_index
             preset_index += 1
 
-        # Select the preferred available MP4/H.264 target
+        # Select the preferred available target for this category
         self.cboSimpleTarget.setCurrentIndex(selected_preset)
         blocker.unblock()
         if not was_blocked:
@@ -647,6 +650,7 @@ class Export(QDialog):
 
     def cboSimpleTarget_index_changed(self, widget, index):
         selected_target = widget.itemData(index)
+        self._transparency_settings = {}
         log.info(selected_target)
 
         # get translations
@@ -676,7 +680,19 @@ class Export(QDialog):
                     try:
                         xmldoc = xml.parse(preset_path)
                         title = xmldoc.getElementsByTagName("title")
-                        if _(title[0].childNodes[0].data) == selected_target:
+                        if (_(title[0].childNodes[0].data) == selected_target and
+                                _(xmldoc.getElementsByTagName("type")[0].firstChild.data) ==
+                                self.cboSimpleProjectType.currentData()):
+                            transparency = xmldoc.getElementsByTagName("transparency")
+                            if transparency:
+                                self._transparency_settings = {
+                                    "preserve_alpha": True,
+                                    "codec": xmldoc.getElementsByTagName("videocodec")[0].firstChild.data,
+                                    "exclude_background": False,
+                                    "codec_options": {option.getAttribute("name"): option.firstChild.data
+                                                      for option in xmldoc.getElementsByTagName("video-option")}}
+                                if self.txtImageFormat.text().strip() != "*.png":
+                                    self.txtImageFormat.setText("*.png")
                             profiles = xmldoc.getElementsByTagName("projectprofile")
 
                             # get the basic profile
@@ -1230,6 +1246,9 @@ class Export(QDialog):
             # Update the timeline with rescaled keyframes and adjusted profile's FPS precision
             self.timeline.SetJson(json.dumps(self.project._data))
 
+        # Change only the private export timeline, after any FPS rescaling reload.
+        configure_export_background(self.timeline, video_settings)
+
         # Re-update the timeline FPS again (since the timeline just got clobbered)
         self.updateFrameRate(set_limits=False)
 
@@ -1480,12 +1499,6 @@ class Export(QDialog):
                             "spherical": sphericalIndex == 1
                           }
 
-        background = get_app().project.get("color") or {}
-        if isinstance(background, dict):
-            video_settings["preserve_alpha"] = any(
-                point.get("co", {}).get("Y", 255) < 255
-                for point in background.get("alpha", {}).get("Points", []))
-
         audio_settings = {"acodec": self.txtAudioCodec.text(),
                           "sample_rate": self.txtSampleRate.value(),
                           "channels": self.txtChannels.value(),
@@ -1501,6 +1514,12 @@ class Export(QDialog):
                 video_settings["vcodec"] = "mjpeg"
             else:
                 video_settings["vcodec"] = image_ext
+        # Codec-specific preset options apply only while that codec remains selected.
+        transparency = getattr(self, "_transparency_settings", {})
+        if video_settings["vcodec"] == transparency.get("codec"):
+            video_settings["codec_options"] = transparency.get("codec_options", {})
+        video_settings["preserve_alpha"] = bool(transparency.get("preserve_alpha"))
+        video_settings["exclude_background"] = False
         return video_settings, audio_settings, mode, quality_mode
 
     def claim_export_resources(self):

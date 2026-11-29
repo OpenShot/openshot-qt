@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export-option>
+ <type translatable="True">Transparency</type>
+ <title translatable="True">WebM (VP8)</title>
+ <export-to>Video &amp; Audio</export-to>
+ <videoformat>webm</videoformat><videocodec>libvpx</videocodec>
+ <audiocodec>libvorbis</audiocodec><audiochannels>2</audiochannels><audiochannellayout>3</audiochannellayout>
+ <samplerate>48000</samplerate>
+ <videobitrate low="10 Mb/s" med="20 Mb/s" high="40 Mb/s"/>
+ <audiobitrate low="128 kb/s" med="192 kb/s" high="256 kb/s"/>
+ <transparency background="include"/>
+ <video-option name="auto-alt-ref">0</video-option>
+</export-option>

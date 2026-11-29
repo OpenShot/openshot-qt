@@ -107,6 +107,13 @@ def cached_encoder_capabilities(app):
     return diagnostics.encoder_capabilities()
 
 
+def configure_export_background(timeline, video):
+    """Apply background exclusion to an export's private timeline only."""
+    if video.get('exclude_background'):
+        timeline.color = openshot.Color(0, 0, 0, 0)
+        timeline.ClearAllCache()
+
+
 def configure_writer(writer, video, audio, mode='video_audio', quality_mode=None,
                      video_options=None, audio_options=None):
     if mode in ('video_audio', 'video', 'image_sequence'):
@@ -121,6 +128,9 @@ def configure_writer(writer, video, audio, mode='video_audio', quality_mode=None
     writer.PrepareStreams()
     if mode != 'audio' and video.get('preserve_alpha'):
         writer.SetOption(openshot.VIDEO_STREAM, 'preserve_alpha', '1')
+    if mode != 'audio':
+        for name, value in video.get('codec_options', {}).items():
+            writer.SetOption(openshot.VIDEO_STREAM, name, str(value))
     if video.get('spherical'):
         writer.AddSphericalMetadata('equirectangular', 0.0, 0.0, 0.0)
     stream = openshot.AUDIO_STREAM if mode == 'audio' else openshot.VIDEO_STREAM
@@ -139,6 +149,7 @@ def configure_writer(writer, video, audio, mode='video_audio', quality_mode=None
 # Setup errors (raised before Test() runs) and the stream they belong to
 SETUP_ERRORS = [
     ("valid video codec", "video"),
+    ("cannot preserve transparency", "video"),
     ("valid audio codec", "audio"),
     ("sample rate", "audio"),
     ("channel layout", "audio"),
