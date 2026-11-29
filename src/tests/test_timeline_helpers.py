@@ -4132,6 +4132,21 @@ class TimelineHelperTests(unittest.TestCase):
         helper._updateCursor = lambda pos: self.qwidget_base_module.TimelineWidgetBase._updateCursor(helper, pos)
         return helper
 
+    def test_visible_clip_and_transition_edges_still_trim_at_header_boundary(self):
+        for kind in ("clip", "transition"):
+            helper = self.make_hover_helper()
+            item = object()
+            rect = QRectF(100, 30, 80, 60)
+            helper.resize_handle_rect = QRectF(97, 20, 6, 220)
+            helper.geometry.items = [(rect, item, False, kind)]
+            helper._resize_targets_for_item = lambda *args: [item]
+            for x in (98, 100, 102):
+                with self.subTest(kind=kind, x=x):
+                    result = self.qwidget_base_module._resize_hit_at(helper, QPointF(x, 50))
+                    self.assertIsNotNone(result)
+                    self.assertIs(result[1], item)
+                    self.assertEqual(result[2], "left")
+
     def test_scrolled_items_cannot_claim_fixed_track_header_cursor(self):
         for kind in ("clip", "transition"):
             helper = self.make_hover_helper()

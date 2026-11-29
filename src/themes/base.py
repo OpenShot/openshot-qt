@@ -372,7 +372,18 @@ QMessageBox QDialogButtonBox#qt_msgbox_buttonbox QPushButton[dialogRole="cancel"
             measurements = getattr(self.app, 'gpu_measurements', None)
             if measurements:
                 from windows.views.gpu_metrics import GpuPreviewSegments
-                toolbar.addWidget(GpuPreviewSegments(measurements, self.app._tr, self.app.window, toolbar))
+                indicator = GpuPreviewSegments(measurements, self.app._tr, self.app.window, toolbar)
+                # Reserve equal space on the left so the playback buttons stay
+                # centered in the preview, rather than in the remaining space.
+                balance = QWidget(toolbar)
+                balance.setFixedSize(indicator.size())
+                balance.setFocusPolicy(Qt.NoFocus)
+                balance_action = toolbar.insertWidget(toolbar.actions()[0], balance)
+                action = toolbar.addWidget(indicator)
+                action.setObjectName('gpuPreviewIndicatorAction')
+                action.changed.connect(lambda: balance_action.setVisible(action.isVisible()))
+                action.setVisible(self.app.get_settings().get('show-gpu-indicator') is not False)
+                balance_action.setVisible(action.isVisible())
 
     def apply_theme(self):
         # Apply the stylesheet to the entire application

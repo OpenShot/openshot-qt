@@ -3133,7 +3133,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             if entry["rect"].contains(pos):
                 return self._track_display_label(entry["track"])
 
-        if pos.x() < self.track_name_width:
+        if pos.x() < getattr(self, "track_name_width", 0):
             return ""
 
         icon_entry = self._effect_icon_at(pos)
