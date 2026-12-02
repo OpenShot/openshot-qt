@@ -33,6 +33,7 @@ import sys
 import tempfile
 import types
 import unittest
+import zipfile
 from contextlib import ExitStack
 from unittest.mock import Mock, patch
 
@@ -42,7 +43,7 @@ PATH = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 if PATH not in sys.path:
     sys.path.append(PATH)
 
-from qt_api import QApplication
+from qt_api import QApplication, QPointF, Qt
 
 from classes.project_data import ProjectDataStore
 from classes.json_data import JsonDataStore
@@ -133,6 +134,224 @@ class ProjectDataTests(unittest.TestCase):
     def tearDown(self):
         ensure_app_state(self.app)
 
+    @unittest.skipUnless(hasattr(openshot, "Distort"), "Requires libopenshot Distort")
+    def test_live_distort_patches_record_native_frames_and_undo_as_one_drag(self):
+        from windows.video_widget import VideoWidget
+        from classes.query import Effect
+        manager = UpdateManager()
+        self.app.updates = manager
+        store = make_store()
+        self.app.project = store
+        reader = openshot.DummyReader(openshot.Fraction(30, 1), 64, 64, 48000, 2, 60.0)
+        clip = openshot.Clip(reader)
+        clip.Id("C1")
+        effect = openshot.Distort()
+        effect.Id("D1")
+        clip.AddEffect(effect)
+        original = json.loads(effect.Json())
+        store._data = {"clips": [json.loads(clip.Json())]}
+        native = openshot.Timeline(64, 64, openshot.Fraction(30, 1), 48000, 2, openshot.LAYOUT_STEREO)
+        native.AddClip(clip)
+        native.Open()
+        manager.add_listener(types.SimpleNamespace(changed=lambda action: native.ApplyJsonDiff(action.json(is_array=True))))
+        manager.add_listener(store)
+        selected = Effect.get(id="D1")
+        widget = types.SimpleNamespace(mouse_pressed=True, mouse_dragging=True, transaction_id="distort-drag",
+            transforming_effect=selected, transforming_effect_object=native.GetClipEffect("D1"),
+            original_effect_data=original, original_clip_data_map={}, transforming_clips=[],
+            region_enabled=False, _restore_transform_playback_cache=Mock(), setCursor=Mock())
+        manager.ignore_history = True
+        manager.transaction_id = widget.transaction_id
+        try:
+            for frame in range(11, 131):
+                VideoWidget.updateEffectProperties(widget, "D1", frame, None,
+                    {"point_5_x": frame/1000.0, "point_5_y": -frame/1000.0}, refresh=False)
+                self.assertLess(len(manager.last_action.json()), 400)
+            self.assertFalse(manager.actionHistory)
+            props = json.loads(native.GetClipEffect("D1").PropertiesJSON(80))
+            self.assertEqual(props["point_5_x"]["points"], 121)
+            self.assertAlmostEqual(props["point_5_x"]["value"], 0.08)
+            final = json.loads(json.dumps(store._data["clips"][0]["effects"][0]))
+            self.assertNotIn('"Point":', json.dumps(final))
+            VideoWidget.mouseReleaseEvent(widget, types.SimpleNamespace(accept=lambda: None))
+            self.assertEqual(len(manager.actionHistory), 1)
+            self.assertFalse(widget._live_transform_effects)
+            manager.undo()
+            self.assertEqual(store._data["clips"][0]["effects"][0], original)
+            props = json.loads(native.GetClipEffect("D1").PropertiesJSON(80))
+            self.assertEqual(props["point_5_x"]["points"], 1)
+            self.assertEqual(props["point_5_x"]["value"], 0)
+            manager.redo()
+            self.assertEqual(store._data["clips"][0]["effects"][0], final)
+            props = json.loads(native.GetClipEffect("D1").PropertiesJSON(80))
+            self.assertEqual(props["point_5_x"]["points"], 121)
+            self.assertAlmostEqual(props["point_5_y"]["value"], -0.08)
+
+            # A new drag must capture the current effect, even if the preview's
+            # selection object has not been rebound since the previous gesture.
+            widget._is_playing = lambda: False
+            widget._distort_hover = Mock()
+            widget._begin_distort_drag = Mock()
+            widget.hover_transform_mode = "distort_6"
+            widget.hover_cursor = Qt.OpenHandCursor
+            event = types.SimpleNamespace(accept=Mock(), button=lambda: Qt.LeftButton,
+                                          pos=lambda: QPointF(20, 20),
+                                          modifiers=lambda: Qt.NoModifier)
+            VideoWidget.mousePressEvent(widget, event)
+            VideoWidget.updateEffectProperties(widget, "D1", 80, None,
+                                               {"point_6_x": 0.25}, refresh=False)
+            VideoWidget.mouseReleaseEvent(widget, event)
+            self.assertEqual(len(manager.actionHistory), 2)
+            self.assertNotEqual(manager.actionHistory[0].transaction,
+                                manager.actionHistory[1].transaction)
+            second_final = copy.deepcopy(store._data["clips"][0]["effects"][0])
+            manager.undo()
+            self.assertEqual(store._data["clips"][0]["effects"][0], final)
+            manager.undo()
+            self.assertEqual(store._data["clips"][0]["effects"][0], original)
+            manager.redo()
+            self.assertEqual(store._data["clips"][0]["effects"][0], final)
+            manager.redo()
+            self.assertEqual(store._data["clips"][0]["effects"][0], second_final)
+        finally:
+            native.Close()
+
+    def test_mutable_assets_update_checkpoint_and_manual_save(self):
+        store = make_store()
+        with tempfile.TemporaryDirectory() as directory:
+            source = os.path.join(directory, "runtime")
+            target = os.path.join(directory, "checkpoint")
+            os.mkdir(source)
+            title = os.path.join(source, "title.svg")
+            checkpoint = os.path.join(target, "title.svg")
+            for content, move in (("first title", False), ("edited title", False), ("final title", True)):
+                with open(title, "w", encoding="utf-8") as stream:
+                    stream.write(content)
+                store._sync_asset_root(source, target, move=move, overwrite_files=True)
+                with open(checkpoint, encoding="utf-8") as stream:
+                    self.assertEqual(stream.read(), content)
+            self.assertFalse(os.path.exists(title))
+
+    def test_mutable_asset_copy_failure_preserves_checkpoint_and_source(self):
+        store = make_store()
+        with tempfile.TemporaryDirectory() as directory:
+            source = os.path.join(directory, "runtime")
+            target = os.path.join(directory, "checkpoint")
+            os.mkdir(source)
+            os.mkdir(target)
+            for folder, text in ((source, "new title"), (target, "last title")):
+                with open(os.path.join(folder, "title.svg"), "w", encoding="utf-8") as stream:
+                    stream.write(text)
+            with patch("classes.project_data.shutil.copy2", side_effect=OSError("disk full")):
+                with self.assertRaisesRegex(OSError, "disk full"):
+                    store._sync_asset_root(source, target, move=True, overwrite_files=True)
+            with open(os.path.join(source, "title.svg"), encoding="utf-8") as stream:
+                self.assertEqual(stream.read(), "new title")
+            with open(os.path.join(target, "title.svg"), encoding="utf-8") as stream:
+                self.assertEqual(stream.read(), "last title")
+            self.assertEqual(os.listdir(target), ["title.svg"])
+
+    def test_invalid_candidate_preserves_active_data_and_never_resets(self):
+        store = make_store()
+        active = store._data
+        with patch.object(store, "read_from_file", return_value={"clips": [{"id": "bad"}], "files": [], "layers": []}), \
+                patch.object(store, "new") as reset:
+            with self.assertRaisesRegex(ValueError, "bad"):
+                store.load("broken.osp")
+            reset.assert_not_called()
+            self.assertIs(store._data, active)
+
+    def test_save_rejects_incomplete_clip_before_moving_assets_or_writing(self):
+        store = make_store()
+        store._data = {"clips": [{"id": "bad"}], "files": [], "layers": []}
+        with patch.object(store, "move_temp_paths_to_project_folder") as move, \
+                patch.object(store, "write_to_file") as write:
+            with self.assertRaisesRegex(ValueError, "bad"):
+                store.save("existing.osp")
+            move.assert_not_called()
+            write.assert_not_called()
+
+    def test_snapshot_copies_assets_and_keeps_live_project_and_runtime_roots(self):
+        from classes import info
+        from classes.assets import get_assets_path
+        with tempfile.TemporaryDirectory() as directory:
+            runtime = os.path.join(directory, "runtime")
+            roots = {name: os.path.join(runtime, folder) for name, folder in (
+                ("THUMBNAIL_PATH", "thumbnail"), ("TITLE_PATH", "title"),
+                ("BLENDER_PATH", "blender"), ("PROTOBUF_DATA_PATH", "protobuf_data"),
+                ("CLIPBOARD_PATH", "clipboard"), ("COMFYUI_OUTPUT_PATH", "comfyui-output"),
+                ("PROXY_PATH", "optimized"))}
+            roots.update(USER_PATH=runtime, ASSETS_PATH=runtime)
+            for path in roots.values():
+                os.makedirs(path, exist_ok=True)
+            title = os.path.join(roots["TITLE_PATH"], "title.svg")
+            proxy = os.path.join(roots["PROXY_PATH"], "proxy.mp4")
+            recording = os.path.join(runtime, "recordings", "audio.flac")
+            protobuf = os.path.join(roots["PROTOBUF_DATA_PATH"], "effect.proto")
+            for path in (title, proxy, recording, protobuf):
+                os.makedirs(os.path.dirname(path), exist_ok=True)
+                with open(path, "w") as stream:
+                    stream.write("fixture " + os.path.basename(path))
+            store = make_store()
+            store.current_filepath = os.path.join(directory, "project.osp")
+            store.has_unsaved_changes = True
+            store._data = {
+                "files": [{"id": "F1", "path": title, "proxy_reader": {"path": proxy}},
+                          {"id": "F2", "path": recording}],
+                "layers": [],
+                "clips": [{"id": "C1", "file_id": "F1", "position": 0, "start": 0, "end": 5,
+                           "layer": 1000000, "reader": {"id": "F1", "type": "QtImageReader", "path": title},
+                           "effects": [{"protobuf_data_path": protobuf}]}],
+                "unknown": {"keep": [1, "日本語"]}}
+            original = copy.deepcopy(store._data)
+            history = {"undo": [{"key": ["clips"], "value": copy.deepcopy(store._data["clips"])}], "redo": []}
+            with patch.multiple(info, **roots):
+                paths = store.capture_asset_paths()
+                contents = store.capture_save_snapshot(history)
+                ProjectDataStore.write_save_snapshot(store.current_filepath, contents, paths)
+                with open(store.current_filepath, encoding="utf-8") as stream:
+                    self.assertNotIn("\n", stream.read())
+                self.assertEqual({key: getattr(info, key) for key in roots}, roots)
+                saved = JsonDataStore().read_from_file(store.current_filepath, path_mode="absolute")
+            assets = get_assets_path(store.current_filepath, create_paths=False)
+            for source, folder in ((title, "title"), (proxy, "optimized"),
+                                   (recording, "recordings"), (protobuf, "protobuf_data")):
+                self.assertTrue(os.path.exists(source))
+                self.assertTrue(os.path.exists(os.path.join(assets, folder, os.path.basename(source))))
+            self.assertEqual(saved["files"][0]["path"], os.path.join(assets, "title", "title.svg"))
+            self.assertEqual(saved["clips"][0]["reader"]["path"], saved["files"][0]["path"])
+            self.assertEqual(saved["unknown"], original["unknown"])
+            self.assertEqual(store._data, original)
+            self.assertTrue(store.has_unsaved_changes)
+
+    def test_snapshot_asset_copy_failure_preserves_existing_project(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = os.path.join(directory, "project.osp")
+            with open(path, "w") as stream:
+                stream.write('{"last_good": true}')
+            runtime = os.path.join(directory, "runtime")
+            os.mkdir(runtime)
+            store = make_store()
+            store._data = {"files": [], "clips": [], "layers": []}
+            paths = store.capture_asset_paths()
+            for name in vars(paths):
+                setattr(paths, name, runtime)
+            with patch.object(ProjectDataStore, "_sync_asset_root", side_effect=OSError("disk full")):
+                with self.assertRaises(OSError):
+                    ProjectDataStore.write_save_snapshot(path, store.capture_save_snapshot({}), paths)
+            with open(path) as stream:
+                self.assertEqual(json.load(stream), {"last_good": True})
+
+    def test_export_history_is_detached_and_does_not_increment_revision(self):
+        from classes.updates import UpdateAction
+        manager = UpdateManager()
+        manager.data_version = 42
+        manager.actionHistory = [UpdateAction("update", ["clips"], {"nested": [1, 2]})]
+        exported = manager.export_history(20)
+        exported["undo"][0]["value"]["nested"].append(3)
+        self.assertEqual(manager.actionHistory[0].values, {"nested": [1, 2]})
+        self.assertEqual(manager.data_version, 42)
+
     def test_point_patches_commit_full_history_and_round_trip_undo(self):
         from classes.keyframe_editing import is_keyframe_patch
         manager = UpdateManager()
@@ -188,6 +407,278 @@ class ProjectDataTests(unittest.TestCase):
             store.load('')
         measurements.reset.assert_called_once_with()
 
+    def test_invalid_projects_preserve_active_project_without_unrestricted_unpickling(self):
+        fixtures = [b'{"clips": [', b'', b'  [1,', b'\xff',
+                    b'[]', b'null', b'42', b'"text"']
+        fixtures += [pickle.dumps({"legacy": True}, protocol=protocol)
+                     for protocol in range(pickle.HIGHEST_PROTOCOL + 1)]
+        for interactive in (True, False):
+            for contents in fixtures:
+                with self.subTest(interactive=interactive, contents=contents), \
+                        tempfile.TemporaryDirectory() as directory:
+                    path = os.path.join(directory, "invalid.osp")
+                    with open(path, "wb") as stream:
+                        stream.write(contents)
+                    store = make_store()
+                    JsonDataStore.__init__(store)
+                    active = {"clips": [{"id": "unsaved"}]}
+                    store._data = active
+                    store.current_filepath = "current.osp"
+                    store.has_unsaved_changes = True
+                    with patch.object(store, "new") as new, \
+                            patch("pickle.load") as load, patch("pickle.loads") as loads:
+                        with self.assertRaises(Exception):
+                            store.load(path, interactive=interactive)
+                        new.assert_not_called()
+                        load.assert_not_called()
+                        loads.assert_not_called()
+                    self.assertIs(store._data, active)
+                    self.assertEqual(store.current_filepath, "current.osp")
+                    self.assertTrue(store.has_unsaved_changes)
+                    with open(path, "rb") as stream:
+                        self.assertEqual(stream.read(), contents)
+
+    def test_legacy_fixtures_convert_and_save_as_modern_json(self):
+        fixtures = source_path("src/tests/fixtures/legacy")
+        previous_cwd = os.getcwd()
+        try:
+            for fixture in sorted(fixtures.glob("project-v1-*.osp")):
+                for interactive in (True, False):
+                    with self.subTest(fixture=fixture.name, interactive=interactive), \
+                            tempfile.TemporaryDirectory() as folder:
+                        import shutil
+                        shutil.copy(fixtures / "legacy.ppm", folder)
+                        project_path = os.path.join(folder, fixture.name)
+                        shutil.copy(fixture, project_path)
+                        original_bytes = fixture.read_bytes()
+                        # Open from an unrelated CWD, as the desktop file dialog does.
+                        os.chdir(previous_cwd)
+                        store = ProjectDataStore()
+                        self.app.project = store
+                        self.app.updates = UpdateManager()
+                        self.app.updates.add_listener(store)
+                        with patch.object(store, "add_to_recent_files"), \
+                                patch("pickle.load") as unrestricted_load, \
+                                patch("pickle.loads") as unrestricted_loads:
+                            store.load(project_path, clear_thumbnails=False, interactive=interactive)
+                            unrestricted_load.assert_not_called()
+                            unrestricted_loads.assert_not_called()
+                            self.assertEqual(len(store.get("files")), 1)
+                            self.assertEqual(len(store.get("clips")), 1)
+                            self.assertEqual(len(store.get("effects")), 1)
+                            self.assertEqual(store.get("layers")[0]["label"], "Track 1")
+                            self.assertEqual(store.get("layers")[0]["number"], 1000000)
+                            self.assertEqual(store.get("clips")[0]["layer"], 1000000)
+                            self.assertEqual(store.get("effects")[0]["layer"], 1000000)
+                            clip = store.get("clips")[0]
+                            self.assertEqual((clip["start"], clip["end"], clip["position"]), (1.0, 4.0, 2.0))
+                            self.assertEqual(len(clip["alpha"]["Points"]),
+                                             1 if "audio-only" in fixture.name else 4)
+                            self.assertEqual(len(clip["volume"]["Points"]), 4)
+                            shared_audio = fixture.name in ("project-v1-obj.osp", "project-v1-audio-only.osp")
+                            self.assertEqual(clip["volume"]["Points"][1]["co"]["X"], 39 if shared_audio else 46)
+                            self.assertEqual(clip["volume"]["Points"][2]["co"]["X"], 113 if shared_audio else 106)
+                            self.assertEqual(clip["volume"]["Points"][1]["co"]["Y"], 0.75)
+                            self.assertEqual(store.get("effects")[0]["end"], 1.0)
+                            saved = os.path.join(folder, "converted.osp")
+                            store.save(saved)
+                            with open(saved, encoding="utf-8") as stream:
+                                modern = json.load(stream)
+                            self.assertEqual(modern["clips"][0]["position"], 2.0)
+                            store.load(saved, clear_thumbnails=False, interactive=interactive)
+                            self.assertEqual(store.get("clips")[0]["file_id"], store.get("files")[0]["id"])
+                            with open(project_path, "rb") as stream:
+                                self.assertEqual(stream.read(), original_bytes)
+                        os.chdir(previous_cwd)
+        finally:
+            os.chdir(previous_cwd)
+
+    def test_manual_legacy_pack_loads_with_window_and_reopens(self):
+        fixture = source_path("src/tests/fixtures/legacy/manual/Legacy Pickle Test Pack.zip")
+        with tempfile.TemporaryDirectory() as folder:
+            with zipfile.ZipFile(fixture) as archive:
+                archive.extractall(folder)
+            project_path = os.path.join(folder, "Legacy Pickle Test Pack", "Legacy PNG Test.osp")
+            with open(project_path, "rb") as stream:
+                original_bytes = stream.read()
+            store = ProjectDataStore()
+            self.app.project = store
+            self.app.updates = UpdateManager()
+            self.app.updates.add_listener(store)
+            action = DummyAction()
+            self.app.window = types.SimpleNamespace(actionClearWaveformData=action)
+            try:
+                with patch.object(store, "add_to_recent_files"):
+                    store.load(project_path, clear_thumbnails=False)
+                    self.assertFalse(action.enabled)
+                    self.assertEqual(len(store.get("files")), 3)
+                    clips = sorted(store.get("clips"), key=lambda clip: clip["position"])
+                    self.assertEqual([clip["position"] for clip in clips], [0.0, 2.0, 4.0])
+                    self.assertEqual([clip["end"] - clip["start"] for clip in clips], [2.0] * 3)
+                    expected_paths = [file["path"] for file in store.get("files")]
+                    self.assertEqual([os.path.basename(path) for path in expected_paths],
+                                     ["01-red.png", "02-green.png", "03-blue.png"])
+                    self.assertTrue(all(os.path.isfile(path) for path in expected_paths))
+                    saved = os.path.join(folder, "converted.osp")
+                    store.save(saved)
+                    store.load(saved, clear_thumbnails=False)
+                    self.assertEqual(len(store.get("clips")), 3)
+                    self.assertEqual([file["path"] for file in store.get("files")], expected_paths)
+                    self.assertEqual({clip["file_id"] for clip in store.get("clips")},
+                                     {file["id"] for file in store.get("files")})
+                with open(project_path, "rb") as stream:
+                    self.assertEqual(stream.read(), original_bytes)
+            finally:
+                self.app.window = None
+
+    def test_native_143_import_preserves_track_order_and_clip_assignments(self):
+        from classes.legacy_project import read_legacy_project
+
+        fixture = source_path('src/tests/fixtures/legacy/native-1-4-3.osp')
+        original = fixture.read_bytes()
+        legacy = read_legacy_project(fixture)
+        tracks = list(reversed(legacy.sequences[0].tracks))
+        self.assertEqual(len(tracks), 5)
+        self.assertEqual([len(track.clips) for track in tracks], [1, 1, 4, 1, 1])
+        # This test checks track mapping only; use the existing tiny image in
+        # place of the historical absolute media paths, without editing the pickle.
+        for item in legacy.project_folder.items:
+            item.name = str(source_path('src/tests/fixtures/legacy/legacy.ppm'))
+        store = ProjectDataStore()
+        self.app.project = store
+        self.app.updates = UpdateManager()
+        self.app.updates.add_listener(store)
+        with tempfile.TemporaryDirectory() as folder, \
+                patch('classes.legacy_project.read_legacy_project', return_value=legacy), \
+                patch.object(store, 'add_to_recent_files'):
+            store.load(str(fixture), clear_thumbnails=False, interactive=False)
+            file_ids = {old.unique_id: new['id'] for old, new in
+                        zip(legacy.project_folder.items, store.get('files'))}
+            expected_layers = [(track.name, (index + 1) * 1000000) for index, track in enumerate(tracks)]
+            for path in (None, os.path.join(folder, 'converted.osp')):
+                if path:
+                    store.save(path)
+                    store.load(path, clear_thumbnails=False, interactive=False)
+                self.assertEqual([(layer['label'], layer['number']) for layer in store.get('layers')], expected_layers)
+                self.assertEqual(len(store.get('clips')), 8)
+                for track, (_name, number) in zip(tracks, expected_layers):
+                    self.assertEqual(sorted((clip['position'], clip['start'], clip['end'], clip['file_id'])
+                                            for clip in store.get('clips') if clip['layer'] == number),
+                                     sorted((clip.position_on_track, clip.start_time, clip.end_time,
+                                             file_ids[clip.file_object.unique_id]) for clip in track.clips))
+                    self.assertEqual(sorted((effect['position'], effect['end']) for effect in store.get('effects')
+                                            if effect['layer'] == number),
+                                     sorted((transition.position_on_track, transition.length)
+                                            for transition in track.transitions))
+        self.assertEqual(fixture.read_bytes(), original)
+
+    def test_prevalidated_legacy_and_json_candidates_are_not_reread(self):
+        import shutil
+        fixture = source_path('src/tests/fixtures/legacy/project-v1-protocol2.osp')
+        with tempfile.TemporaryDirectory() as folder:
+            shutil.copy(fixture, folder)
+            shutil.copy(fixture.parent / 'legacy.ppm', folder)
+            store = ProjectDataStore()
+            self.app.project = store
+            self.app.updates = UpdateManager()
+            self.app.updates.add_listener(store)
+            path = os.path.join(folder, fixture.name)
+            saved = os.path.join(folder, 'converted.osp')
+            with patch.object(store, 'add_to_recent_files'):
+                for current in (path, saved):
+                    candidate = store.read_project_candidate(current)
+                    with patch.object(store, 'read_project_candidate') as reread, \
+                            patch.object(store, 'read_from_file', wraps=store.read_from_file) as read_json, \
+                            patch('classes.legacy_project.read_legacy_project') as read_legacy:
+                        store.load(current, clear_thumbnails=False, interactive=False, candidate=candidate)
+                        reread.assert_not_called()
+                        self.assertTrue(all(call.args[0] != current for call in read_json.call_args_list))
+                        read_legacy.assert_not_called()
+                    self.assertEqual(len(store.get('clips')), 1)
+                    self.assertEqual(store.get('clips')[0]['layer'], store.get('layers')[0]['number'])
+                    if current == path:
+                        store.save(saved)
+
+    def test_legacy_callable_rejected_before_conversion_or_project_reset(self):
+        class Payload:
+            def __reduce__(self):
+                return (print, ("benign regression fixture",))
+        for protocol in (0, 2):
+            contents = pickle.dumps(Payload(), protocol=protocol)
+            for interactive in (True, False):
+                with self.subTest(protocol=protocol, interactive=interactive), \
+                        tempfile.TemporaryDirectory() as folder:
+                    path = os.path.join(folder, "untrusted.osp")
+                    with open(path, "wb") as stream:
+                        stream.write(contents)
+                    store = ProjectDataStore()
+                    active = store._data
+                    with patch("builtins.print") as called, patch.object(store, "new") as new, \
+                            patch("classes.json_data.log.error"), \
+                            patch.object(store, "read_legacy_project_file") as convert:
+                        with self.assertRaises(pickle.UnpicklingError):
+                            store.load(path, interactive=interactive)
+                        called.assert_not_called()
+                        new.assert_not_called()
+                        convert.assert_not_called()
+                        self.assertIs(store._data, active)
+
+    def test_noninteractive_legacy_missing_media_preserves_project(self):
+        fixture = source_path("src/tests/fixtures/legacy/project-v1-protocol2.osp")
+        previous_cwd = os.getcwd()
+        try:
+            with tempfile.TemporaryDirectory() as folder:
+                os.chdir(folder)
+                store = ProjectDataStore()
+                active = store._data
+                missing_media_project = os.path.join(folder, "missing-media.osp")
+                with open(missing_media_project, "wb") as stream:
+                    stream.write(fixture.read_bytes())
+                with patch.object(store, "new") as new:
+                    with self.assertRaises(FileNotFoundError):
+                        store.load(missing_media_project, interactive=False)
+                    new.assert_not_called()
+                    self.assertIs(store._data, active)
+        finally:
+            os.chdir(previous_cwd)
+
+    def test_modern_json_loads_in_both_modes(self):
+        for interactive in (True, False):
+            with self.subTest(interactive=interactive), tempfile.TemporaryDirectory() as directory:
+                store = ProjectDataStore()
+                self.app.updates = types.SimpleNamespace(load=Mock())
+                path = os.path.join(directory, "modern.osp")
+                project = copy.deepcopy(store._data)
+                project["clips"] = []
+                project["files"] = []
+                project["history"] = {"undo": [], "redo": []}
+                project["profile"] = "HD 720p 25 fps"
+                with open(path, "w", encoding="utf-8") as stream:
+                    json.dump(project, stream)
+                with patch.object(store, "check_if_paths_are_valid") as validate, \
+                        patch.object(store, "add_to_recent_files"), \
+                        patch("pickle.load") as load, patch("pickle.loads") as loads:
+                    store.load(path, clear_thumbnails=False, interactive=interactive)
+                    self.assertEqual(validate.call_count, int(interactive))
+                    load.assert_not_called()
+                    loads.assert_not_called()
+                self.assertEqual(store.current_filepath, path)
+                self.assertEqual(store.get("profile"), "HD 720p 25 fps")
+                self.assertFalse(store.has_unsaved_changes)
+                self.app.updates.load.assert_called_once_with(store._data)
+
+    def test_post_decode_failure_retains_its_cause(self):
+        store = make_store()
+        sentinel = RuntimeError("waveform import failed")
+        for interactive in (True, False):
+            with self.subTest(interactive=interactive), \
+                    patch.object(store, "new") as new, \
+                    patch.object(store, "read_from_file", side_effect=sentinel):
+                with self.assertRaises(RuntimeError) as caught:
+                    store.load("modern.osp", interactive=interactive)
+                self.assertIs(caught.exception, sentinel)
+                new.assert_not_called()
+
     def test_broken_json_and_empty_projects_do_not_fall_back_to_pickle(self):
         for contents in ('{"clips": [', '', '  [1,'):
             with self.subTest(contents=contents), tempfile.TemporaryDirectory() as directory:
@@ -205,7 +696,7 @@ class ProjectDataTests(unittest.TestCase):
                 else:
                     self.assertIn("no data", str(caught.exception))
 
-    def test_binary_and_text_pickles_still_reach_legacy_loader(self):
+    def test_binary_and_text_pickles_are_rejected_before_reset(self):
         for protocol in (0, 2):
             with self.subTest(protocol=protocol), tempfile.TemporaryDirectory() as directory:
                 path = os.path.join(directory, "legacy.osp")
@@ -213,20 +704,19 @@ class ProjectDataTests(unittest.TestCase):
                     pickle.dump({"legacy": True}, stream, protocol=protocol)
                 store = make_store()
                 JsonDataStore.__init__(store)
-                sentinel = RuntimeError("legacy loader reached")
-                with patch.object(store, "new"), \
-                        patch.object(store, "read_legacy_project_file", side_effect=sentinel) as legacy:
-                    with self.assertRaises(RuntimeError) as caught:
+                with patch.object(store, "new") as reset, \
+                        patch.object(store, "read_legacy_project_file") as legacy:
+                    with self.assertRaises(Exception):
                         store.load(path)
-                    self.assertIs(caught.exception, sentinel)
-                    legacy.assert_called_once_with(path)
+                    reset.assert_not_called()
+                    legacy.assert_not_called()
 
     def test_post_decode_failure_is_not_misreported_as_legacy_project(self):
         store = make_store()
         with patch.object(store, "new"), \
                 patch.object(store, "read_from_file", return_value=[]), \
                 patch.object(store, "read_legacy_project_file") as legacy:
-            with self.assertRaises(AttributeError):
+            with self.assertRaises(ValueError):
                 store.load("modern.osp")
             legacy.assert_not_called()
 
@@ -670,9 +1160,9 @@ class ProjectDataTests(unittest.TestCase):
                         "files": [], "clips": [clip],
                     }
                     store.upgrade_project_data_structures()
-                    self.assertEqual(clip, dict(original, location_coordinate_system=expected))
+                    self.assertEqual(clip, dict(original, location_coordinate_system=expected, scale_none_legacy=True))
                     store.upgrade_project_data_structures()
-                    self.assertEqual(clip, dict(original, location_coordinate_system=expected))
+                    self.assertEqual(clip, dict(original, location_coordinate_system=expected, scale_none_legacy=True))
                     # Simulate save/reload with the current version stamp.
                     store._data["version"]["openshot-qt"] = "4.0.1"
                     saved = json.dumps(store._data)
@@ -704,7 +1194,7 @@ class ProjectDataTests(unittest.TestCase):
                     "id": "P1", "clips": [], "history": history,
                 }
                 store.upgrade_project_data_structures()
-                migrated = dict(clip, location_coordinate_system=expected)
+                migrated = dict(clip, location_coordinate_system=expected, scale_none_legacy=True)
                 self.assertEqual(history["undo"][0]["old_values"], migrated)
                 self.assertEqual(history["redo"][0]["value"], migrated)
                 self.assertEqual(history["undo"][0]["value"], {})
@@ -722,8 +1212,38 @@ class ProjectDataTests(unittest.TestCase):
                         "id": "P1", "clips": [{"location_coordinate_system": coordinates}],
                     }
                     original = copy.deepcopy(store._data)
+                    original["clips"][0]["scale_none_legacy"] = True
                     store.upgrade_project_data_structures()
                     self.assertEqual(store._data, original)
+
+    def test_scale_none_migration_is_independent_and_preserves_explicit_flags(self):
+        legacy = {"id": "old", "location_coordinate_system": "canvas",
+                  "scale": openshot.SCALE_NONE}
+        opted_in = dict(legacy, id="corrected", scale_none_legacy=False)
+        new = {"id": "new", "location_coordinate_system": "auto"}
+        store = make_store()
+        store._data = {
+            "id": "P1", "version": {"openshot-qt": "4.1.0", "libopenshot": "1.0.1"},
+            "clips": [copy.deepcopy(legacy), opted_in, new],
+            "history": {
+                "undo": [{"type": "delete", "key": ["clips", {"id": "old"}],
+                          "old_values": copy.deepcopy(legacy)}],
+                "redo": [{"type": "insert", "key": ["clips"],
+                          "value": [copy.deepcopy(legacy), copy.deepcopy(opted_in)]}],
+            },
+        }
+        store.upgrade_project_data_structures()
+        self.assertTrue(store._data["clips"][0]["scale_none_legacy"])
+        self.assertFalse(opted_in["scale_none_legacy"])
+        self.assertNotIn("scale_none_legacy", new)
+        self.assertTrue(store._data["history"]["undo"][0]["old_values"]["scale_none_legacy"])
+        restored = store._data["history"]["redo"][0]["value"]
+        self.assertTrue(restored[0]["scale_none_legacy"])
+        self.assertFalse(restored[1]["scale_none_legacy"])
+        saved = json.dumps(store._data)
+        store._data = json.loads(saved)
+        store.upgrade_project_data_structures()
+        self.assertEqual(store._data, json.loads(saved))
 
     def test_current_and_development_projects_keep_default_location_behavior(self):
         for version in ("4.0.1", "4.0.2", "4.1.0", "4.0.0-dev", "3.5.1-dev", "3.5.2-dev"):
@@ -755,6 +1275,7 @@ class ProjectDataTests(unittest.TestCase):
                 clip["id"] = "%s-%s" % (version, scale)
                 if version != "4.0.1":
                     del clip["location_coordinate_system"]
+                    clip.pop("scale_none_legacy", None)
                 store = make_store()
                 store._data = {
                     "id": "P1", "clips": [clip],
@@ -773,7 +1294,7 @@ class ProjectDataTests(unittest.TestCase):
                     native = openshot.Clip()
                     native.SetJson(json.dumps(clip))
                     restored = json.loads(native.Json())
-                    for field in ("location_coordinate_system", "location_x", "location_y",
+                    for field in ("location_coordinate_system", "scale_none_legacy", "location_x", "location_y",
                                   "scale", "scale_x", "scale_y"):
                         self.assertEqual(restored[field], clip[field])
                     round_tripped.append(restored)
@@ -1150,7 +1671,7 @@ class ProjectDataTests(unittest.TestCase):
                 handle.write("thumb")
 
             store = make_store()
-            store._data = {"files": [], "clips": []}
+            store._data = {"files": [], "clips": [], "layers": []}
 
             target_assets = os.path.join(tmpdir, "project_assets")
             project_file = os.path.join(tmpdir, "project.osp")
@@ -1583,7 +2104,7 @@ class ProjectDataTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmpdir:
             project_path = os.path.join(tmpdir, "example.osp")
             asset_path = os.path.join(tmpdir, "example_assets")
-            store._data = {"files": [], "effects": [], "clips": []}
+            store._data = {"files": [], "effects": [], "clips": [], "layers": []}
 
             with ExitStack() as stack:
                 stack.enter_context(patch("classes.project_data.get_assets_path", lambda path, create_paths=True: asset_path))

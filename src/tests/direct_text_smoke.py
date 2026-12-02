@@ -12,6 +12,7 @@ import unittest
 root = tempfile.mkdtemp(prefix="openshot-easy-text-")
 original_expanduser = os.path.expanduser
 os.path.expanduser = lambda path: root if path == "~" else original_expanduser(path)
+from unittest.mock import patch
 from classes.app import OpenShotApp
 from classes import info, version
 version.get_current_Version = lambda: None
@@ -474,7 +475,6 @@ def verify():
         app.quit()
 
 
-checks.assertTrue(app.gui())
-QTimer.singleShot(2500, verify)
-app.exec_()
+from tests.gui_test_helpers import run_gui_workflow
+run_gui_workflow(app, verify)
 sys.exit(0 if passed else 1)
