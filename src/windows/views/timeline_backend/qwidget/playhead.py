@@ -172,25 +172,19 @@ class PlayheadMixin:
         )
         if timeline_width <= 0.0:
             return QRectF()
-        max_handle_height = min(float(self.ruler_height), icon_rect.height())
-        if max_handle_height <= 0.0:
+        ruler_height = float(self.ruler_height)
+        if ruler_height <= 0.0:
             return QRectF()
-        handle_height = icon_rect.height() * 0.12
-        handle_height = max(12.0, handle_height)
-        handle_height = min(handle_height, max_handle_height)
-        handle_area = QRectF(
-            icon_rect.x(),
-            icon_rect.y(),
-            icon_rect.width(),
-            handle_height,
-        )
+        # The handle is the part of the icon inside the ruler. Themes draw the
+        # icon below the top of the ruler, so clip against the whole ruler band
+        # rather than a band as tall as the icon.
         visible_band = QRectF(
             self.track_name_width,
             0.0,
             timeline_width,
-            max_handle_height,
+            ruler_height,
         )
-        handle_area = handle_area.intersected(visible_band)
+        handle_area = icon_rect.intersected(visible_band)
         return handle_area if not handle_area.isNull() else QRectF()
 
     def _playhead_hit(self, pos):
