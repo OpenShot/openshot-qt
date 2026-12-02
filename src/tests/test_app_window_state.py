@@ -1,11 +1,12 @@
 """Tests for main-window startup state handling."""
 
 import unittest
+from types import SimpleNamespace
 from unittest.mock import patch
 
-from qt_api import Qt
+from qt_api import QObject, Qt, isdeleted
 
-from classes.app import OpenShotApp
+from classes.app import OpenShotApp, destroy_main_window
 
 
 class FakeWindow:
@@ -66,6 +67,31 @@ class AppWindowStateTests(unittest.TestCase):
             OpenShotApp._show_main_window(window)
 
         self.assertEqual(window.calls, ["show", "restoreState"])
+
+
+class AppExitTests(unittest.TestCase):
+    def run_exit_handler(self, binding, app):
+        with patch("classes.app.QT_API", binding), patch("classes.app.get_app", return_value=app):
+            destroy_main_window()
+
+    def test_pyqt5_exit_destroys_the_main_window_once(self):
+        window = QObject()
+        app = SimpleNamespace(window=window)
+
+        self.run_exit_handler("pyqt5", app)
+        self.assertTrue(isdeleted(window))
+        # A second exit handler run, or a window Qt already destroyed, is harmless.
+        self.run_exit_handler("pyqt5", app)
+
+    def test_exit_without_a_window_is_harmless(self):
+        self.run_exit_handler("pyqt5", SimpleNamespace())
+        self.run_exit_handler("pyqt5", None)
+
+    def test_other_bindings_keep_their_own_exit_order(self):
+        window = QObject()
+
+        self.run_exit_handler("pyqt6", SimpleNamespace(window=window))
+        self.assertFalse(isdeleted(window))
 
 
 if __name__ == "__main__":

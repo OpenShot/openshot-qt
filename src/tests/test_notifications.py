@@ -175,6 +175,18 @@ class NotificationTests(unittest.TestCase):
         self.assertTrue(area.toolbar.isHidden())
         window.close()
 
+    def test_banner_kinds_share_theme_surfaces(self):
+        window = self.make_window()
+        for name in ("Cosmic Dusk", "Humanity: Dark", "Retro"):
+            theme = SimpleNamespace(name=name)
+            standard = banner_colors(window, theme, "update")
+            for kind in ("feedback", "rating", "tool-optimize-preview"):
+                colors = banner_colors(window, theme, kind)
+                for role in ("surface", "border", "text", "close"):
+                    self.assertEqual(colors[role], standard[role], (name, kind, role))
+            self.assertEqual(banner_colors(window, theme, "feedback")["action"],
+                             banner_colors(window, theme, "rating")["action"])
+
     def test_theme_text_contrast(self):
         def luminance(color):
             c = QColor(color)
@@ -182,10 +194,13 @@ class NotificationTests(unittest.TestCase):
                         for x in (c.redF(), c.greenF(), c.blueF())]
             return sum(a * b for a, b in zip(channels, (0.2126, 0.7152, 0.0722)))
         for name in ("Cosmic Dusk", "Humanity: Dark", "Retro"):
-            for kind in ("update", "feedback"):
+            for kind in ("update", "feedback", "rating", "tool-optimize-preview"):
                 colors = banner_colors(self.make_window(), SimpleNamespace(name=name), kind)
+                pressed = sorted([luminance(colors["action_pressed"]),
+                                  luminance(colors["pressed_text"])])
+                self.assertGreaterEqual((pressed[1] + 0.05) / (pressed[0] + 0.05), 4.5)
                 for role in ("text", "action", "close"):
-                    for surface in ("surface", "middle", "end", "hover"):
+                    for surface in ("surface", "action_hover"):
                         if surface in colors:
                             values = sorted([luminance(colors[surface]), luminance(colors[role])])
                             self.assertGreaterEqual((values[1] + 0.05) / (values[0] + 0.05), 4.5)

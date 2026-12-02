@@ -4,7 +4,7 @@ import os
 
 from qt_api import (
     QObject, Qt, QEvent, QFrame, QHBoxLayout, QLabel, QPushButton, QToolBar,
-    QVBoxLayout, QWidget, QSizePolicy, QPalette, QTimer, QIcon, QMessageBox, QPainter, QColor,
+    QVBoxLayout, QWidget, QSize, QSizePolicy, QPalette, QTimer, QIcon, QMessageBox, QPainter, QColor,
 )
 
 from classes.notifications import release_version, should_notify_update
@@ -29,26 +29,37 @@ def notification_icon(window, name, theme=None):
 
 
 def banner_colors(window, theme=None, kind="update"):
-    """Theme colors with a distinct, welcoming treatment for feedback."""
+    """Shared theme surfaces with accents reserved for icons and actions."""
     name = getattr(theme, "name", "")
     background = window.palette().color(QPalette.Window)
-    if name == "Retro" or (not name and background.lightness() >= 128):
-        if kind in ("feedback", "rating"):
-            return dict(backdrop="#ededed", surface="#edf3ff", middle="#f1edfb", end="#f9edf5", border="#c5b9df",
-                        text="#403568", action="#4540a0", close="#625773", hover="#e7dff5")
-        return dict(backdrop="#ededed", surface="#eef5fc", border="#b2c9e0", text="#155da6",
-                    action="#155da6", close="#536579", hover="#dcebf9")
-    if name == "Cosmic Dusk" or (not name and background.blue() > background.red() + 10):
-        if kind in ("feedback", "rating"):
-            return dict(backdrop="#192332", surface="#1c2c46", middle="#2a2444", end="#38243c", border="#61517c",
-                        text="#e0dcf7", icon="#91c3ff", action="#b9d7ff", close="#c1b6ce", hover="#3a3153")
-        return dict(backdrop="#192332", surface="#17283a", border="#365574", text="#a7d0ff",
-                    action="#a7d0ff", close="#aebdcc", hover="#223d58")
-    if kind in ("feedback", "rating"):
-        return dict(backdrop="#303030", surface="#293347", middle="#342c46", end="#412d40", border="#776384",
-                    text="#e9dff6", icon="#a9d2ff", action="#bfd9ff", close="#d1bfd5", hover="#493b56")
-    return dict(backdrop="#303030", surface="#26323f", border="#48637e", text="#acd3ff",
-                action="#acd3ff", close="#bdc9d5", hover="#34475c")
+    light = name == "Retro" or (not name and background.lightness() >= 128)
+    cosmic = name == "Cosmic Dusk" or (not name and background.blue() > background.red() + 10)
+    backdrop = "#ededed" if light else ("#192332" if cosmic else "#303030")
+    invitation = kind in ("feedback", "rating")
+    accent = ("#604593" if invitation else "#20578f") if light else (
+        "#c4b5ef" if invitation else "#91c3ff")
+    if light:
+        surface, border = "#ffffff", "#b8b8b8"
+    elif cosmic:
+        surface, border = "#283241", "#3c495c"
+    else:
+        surface, border = "#404040", "#656565"
+
+    def accent_tint(color, amount):
+        base, tint = QColor(color), QColor(accent)
+        return QColor(*(round(a * (1 - amount) + b * amount) for a, b in zip(
+            (base.red(), base.green(), base.blue()),
+            (tint.red(), tint.green(), tint.blue())))).name()
+
+    return dict(backdrop=backdrop, surface=surface, border=border,
+                text="#30343b" if light else "#e5e9f0", icon=accent, action=accent,
+                close="#555b65" if light else "#bdc5d1",
+                action_hover=accent_tint(surface, 0.10),
+                action_pressed="#dedede" if light else ("#414f63" if cosmic else "#505050"),
+                pressed_text=accent if light else "#f0f3fa",
+                focus=accent, radius=6 if cosmic else (3 if light else 4),
+                vertical_padding=6 if cosmic else 3,
+                action_padding=5 if cosmic else 3, close_size=30 if cosmic else 26)
 
 
 class NotificationBanner(QFrame):
@@ -65,8 +76,8 @@ class NotificationBanner(QFrame):
         self._dismiss = on_dismiss
         self.icon_name = icon_name
         layout = QHBoxLayout(self)
-        layout.setContentsMargins(12, 4, 8, 4)
-        layout.setSpacing(10)
+        layout.setContentsMargins(12, 6, 8, 6)
+        layout.setSpacing(12)
         self.symbol = QLabel(self)
         self.symbol.setObjectName("notificationSymbol")
         self.symbol.setAlignment(Qt.AlignCenter)
@@ -83,12 +94,13 @@ class NotificationBanner(QFrame):
         self.primary.setCursor(Qt.PointingHandCursor)
         self.primary.clicked.connect(on_action)
         layout.addWidget(self.primary)
-        self.close_button = QPushButton("×", self)
+        self.close_button = QPushButton(self)
+        self.close_button.setIconSize(QSize(14, 14))
         self.close_button.setObjectName("notificationClose")
         self.close_button.setCursor(Qt.PointingHandCursor)
         self.close_button.setAccessibleName(_("Dismiss notification"))
         self.close_button.setToolTip(_("Dismiss notification"))
-        self.close_button.setFixedWidth(28)
+        self.close_button.setFixedSize(30, 30)
         self.close_button.clicked.connect(on_dismiss)
         layout.addWidget(self.close_button)
 
@@ -101,28 +113,46 @@ class NotificationBanner(QFrame):
         painter.fillRect(pixmap.rect(), QColor(colors.get("icon", colors["text"])))
         painter.end()
         self.symbol.setPixmap(pixmap)
+        close_icon = QIcon(os.path.join(info.PATH, "images", "notification-close.svg"))
+        close_pixmap = close_icon.pixmap(self.close_button.iconSize())
+        painter = QPainter(close_pixmap)
+        painter.setCompositionMode(QPainter.CompositionMode_SourceIn)
+        painter.fillRect(close_pixmap.rect(), QColor(colors["close"]))
+        painter.end()
+        self.close_button.setIcon(QIcon(close_pixmap))
+        self.layout().setContentsMargins(
+            12, colors["vertical_padding"], 8, colors["vertical_padding"])
+        self.close_button.setFixedSize(colors["close_size"], colors["close_size"])
         colors = dict(colors)
         colors["background"] = colors["surface"]
-        if self.icon_name in ("feedback", "rating"):
-            # A restrained echo of About's blue, violet, and pink lighting.
-            colors["background"] = (
-                "qlineargradient(x1:0, y1:0, x2:1, y2:0, "
-                "stop:0 %(surface)s, stop:0.55 %(middle)s, stop:1 %(end)s)" % colors)
         self.setStyleSheet("""
             QFrame#notificationBanner {
-                background: %(background)s; border: 1px solid %(border)s; border-radius: 6px;
+                background: %(background)s; border: 1px solid %(border)s; border-radius: %(radius)spx;
             }
-            QFrame#notificationBanner:hover { background: %(hover)s; }
+            QFrame#notificationBanner:hover { border-color: %(border)s; }
             QFrame#notificationBanner QLabel {
-                background: transparent; color: %(text)s; border: none; font-weight: 600;
+                background: transparent; color: %(text)s; border: none; font-weight: 400;
             }
             QFrame#notificationBanner QPushButton {
-                background: transparent; color: %(action)s; border: none;
-                border-radius: 4px; padding: 4px 8px; font-weight: 600;
+                background: transparent; color: %(action)s; border: 1px solid transparent;
+                border-radius: 5px; padding: %(action_padding)spx 10px; font-weight: 600;
             }
-            QFrame#notificationBanner QPushButton#notificationClose { color: %(close)s; padding: 4px; }
+            QFrame#notificationBanner QPushButton#notificationClose {
+                background: transparent; color: %(close)s;
+                border: 1px solid transparent; padding: 0;
+            }
             QFrame#notificationBanner QPushButton:hover,
-            QFrame#notificationBanner QPushButton:focus { background: %(hover)s; text-decoration: underline; }
+            QFrame#notificationBanner QPushButton#notificationClose:hover {
+                background: %(action_hover)s;
+            }
+            QFrame#notificationBanner QPushButton:pressed,
+            QFrame#notificationBanner QPushButton#notificationClose:pressed {
+                background: %(action_pressed)s; color: %(pressed_text)s; border-color: %(focus)s;
+            }
+            QFrame#notificationBanner QPushButton:focus,
+            QFrame#notificationBanner QPushButton#notificationClose:focus {
+                border: 1px solid %(focus)s;
+            }
         """ % colors)
 
     def show_error(self, message):
@@ -178,8 +208,8 @@ class NotificationArea(QObject):
         self.container.setSizePolicy(QSizePolicy.Expanding, QSizePolicy.Preferred)
         self.container.setObjectName("notificationContainer")
         self.layout = QVBoxLayout(self.container)
-        self.layout.setContentsMargins(12, 8, 12, 6)
-        self.layout.setSpacing(6)
+        self.layout.setContentsMargins(6, 6, 6, 6)
+        self.layout.setSpacing(4)
         self.toolbar.addWidget(self.container)
         self.window.addToolBarBreak(Qt.TopToolBarArea)
         self.window.addToolBar(Qt.TopToolBarArea, self.toolbar)

@@ -1759,7 +1759,7 @@ class ClipInteractionMixin:
             self._panel_box_track = None
             self._panel_box_bounds = QRectF()
             # Keep selected owners visible while choosing their keyframes.
-            # Clip selection is cleared only if this box hits no keyframes.
+            # Decide between owners and keyframes once the box has a shape.
             self._box_keyframe_candidates = self._complete_keyframe_markers()
             if not ctrl_down:
                 self._selected_keyframe_keys = set()
@@ -1767,6 +1767,22 @@ class ClipInteractionMixin:
                 self._press_keyframe = None
                 self._clear_panel_selection(None)
         self.selection_rect = QRectF()
+
+    def _box_selects_multiple_bodies(self):
+        """Broad owner selections take priority over incidental edge icons."""
+        if self._panel_box_track is not None:
+            return False
+        self.geometry.ensure()
+        count = 0
+        for rect, _item, _selected, _type in self.geometry.iter_items():
+            body = QRectF(rect)
+            # Match the top of the icons straddling the item's bottom edge.
+            body.setBottom(rect.bottom() - 0.5 - max(2, self.keyframe_painter.size) / 2)
+            if body.height() > 0 and body.intersects(self.selection_rect):
+                count += 1
+                if count >= 2:
+                    return True
+        return False
 
     def _boxMove(self):
         if getattr(self, "_box_select_blocked", False):
@@ -1789,6 +1805,8 @@ class ClipInteractionMixin:
         self.selection_rect = rect
         hits = {marker["key"] for marker in getattr(self, "_box_keyframe_candidates", [])
                 if marker.get("key") and marker.get("rect", QRectF()).intersects(rect)}
+        if hits and self._box_selects_multiple_bodies():
+            hits = set()
         self._selected_keyframe_keys = set(getattr(self, "_box_existing_keyframes", set())) | hits
         self.update()
 
@@ -1865,6 +1883,8 @@ class ClipInteractionMixin:
 
         hits = {marker["key"] for marker in getattr(self, "_box_keyframe_candidates", [])
                 if marker.get("key") and marker.get("rect", QRectF()).intersects(self.selection_rect)}
+        if hits and self._box_selects_multiple_bodies():
+            hits = set()
         existing = set(getattr(self, "_box_existing_keyframes", set()))
         self._selected_keyframe_keys = existing | hits
         self._box_keyframe_candidates = []

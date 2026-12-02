@@ -151,6 +151,52 @@ class TimelineHelperTests(unittest.TestCase):
                         else:
                             timeline.ShowTransitionMenu.assert_called_once_with("transition")
 
+    def test_playhead_head_opens_playhead_menu_for_shipped_icons(self):
+        import re
+        base = self.qwidget_base_module.TimelineWidgetBase
+        playhead_mixin = importlib.import_module(
+            "windows.views.timeline_backend.qwidget.playhead").PlayheadMixin
+        for theme in ("cosmic", "humanity"):
+            with self.subTest(theme=theme):
+                svg_path = os.path.join(info.PATH, "themes", theme, "images", "playhead.svg")
+                with open(svg_path, encoding="utf-8") as stream:
+                    svg = stream.read()
+                icon_w = float(re.search(r'\swidth="([\d.]+)"', svg).group(1))
+                icon_h = float(re.search(r'\sheight="([\d.]+)"', svg).group(1))
+                timeline = types.SimpleNamespace(ShowPlayheadMenu=MagicMock())
+                helper = types.SimpleNamespace(
+                    # Shipped theme layout: icon drawn 20px below the ruler top.
+                    playhead_painter=types.SimpleNamespace(
+                        icon_pix=object(), icon_offset_x=-6, icon_offset_y=20,
+                        logical_size=lambda pix: (icon_w, icon_h)),
+                    h_scroll_offset=0.0, fps_float=30.0, current_frame=151,
+                    track_name_width=140, pixels_per_second=20.0,
+                    scroll_bar_thickness=10, ruler_height=39, width=lambda: 1000,
+                    geometry=types.SimpleNamespace(ensure=lambda: None),
+                    win=types.SimpleNamespace(timeline=timeline),
+                )
+                for name in ("_playhead_icon_rect", "_playhead_handle_rect", "_playhead_hit"):
+                    setattr(helper, name, types.MethodType(getattr(playhead_mixin, name), helper))
+
+                icon_rect = helper._playhead_icon_rect()
+                handle_rect = helper._playhead_handle_rect()
+                self.assertFalse(handle_rect.isNull())
+                self.assertEqual(handle_rect.left(), icon_rect.left())
+                self.assertEqual(handle_rect.top(), icon_rect.top())
+                self.assertLessEqual(handle_rect.bottom(), helper.ruler_height)
+                self.assertTrue(base._showContextMenu(helper, handle_rect.center()))
+                timeline.ShowPlayheadMenu.assert_called_once_with(5.0)
+
+                # At the timeline start, the half hidden by track headers is not a target.
+                helper.current_frame = 1
+                self.assertEqual(helper._playhead_handle_rect().left(), helper.track_name_width)
+                # No handle without a ruler or an icon.
+                helper.ruler_height = 0
+                self.assertTrue(helper._playhead_handle_rect().isNull())
+                helper.ruler_height = 39
+                helper.playhead_painter.icon_pix = None
+                self.assertTrue(helper._playhead_handle_rect().isNull())
+
     def test_project_resize_uses_pointer_delta_despite_scroll_changes(self):
         mixin = self.qwidget_clip_module.ClipInteractionMixin
         helper = types.SimpleNamespace(

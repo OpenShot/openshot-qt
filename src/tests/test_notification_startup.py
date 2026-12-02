@@ -26,6 +26,14 @@ for kind in ('feedback', 'rating', 'update'):
         theme = SimpleNamespace(name=name)
         colors = banner_colors(banner, theme, kind)
         banner.apply_colors(colors, theme)
+        assert banner.close_button.text() == ""
+        close = banner.close_button.icon().pixmap(banner.close_button.iconSize())
+        assert not close.isNull(), (kind, name)
+        assert close.width() / close.devicePixelRatioF() == 14
+        assert close.height() / close.devicePixelRatioF() == 14
+        close_image = close.toImage()
+        assert any(close_image.pixelColor(x, y).alpha() > 128
+                   for y in range(close_image.height()) for x in range(close_image.width()))
         pixmap = banner.symbol.pixmap()
         assert not pixmap.isNull(), (kind, name)
         ratio = pixmap.devicePixelRatioF()
