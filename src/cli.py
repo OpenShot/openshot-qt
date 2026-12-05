@@ -26,6 +26,7 @@
  """
 import argparse
 import json
+import locale
 import math
 import os
 from pathlib import Path
@@ -667,29 +668,66 @@ def read_json(value):
     if value == '-':
         return parse_json(sys.stdin.read())
     if value.startswith('@'):
-        return parse_json(Path(value[1:]).read_text())
+        data = Path(value[1:]).read_bytes()
+        try:
+            text = data.decode('utf-8-sig')
+        except UnicodeDecodeError:
+            # Preserve compatibility with files saved in the original default encoding.
+            text = data.decode(locale.getpreferredencoding(False))
+        return parse_json(text)
     return parse_json(value)
 
 
-def normalize_help(argv):
-    """Support trailing help uniformly, plus effect-specific native help."""
+def _option_takes_value(parser, option):
+    action = parser._option_string_actions.get(option)
+    if action is not None:
+        return action.nargs != 0
+    if not parser.allow_abbrev or not option.startswith('--'):
+        return False
+    matches = [action for name, action in parser._option_string_actions.items() if name.startswith(option)]
+    return len(matches) == 1 and matches[0].nargs != 0
+
+
+def _command_parser(parser, command_path):
+    index = 0
+    while index < len(command_path):
+        choices = next((action.choices for action in parser._actions
+                        if isinstance(action, argparse._SubParsersAction)), {})
+        # A separator before a subcommand belongs to its parent parser.
+        command_index = index + (command_path[index] == '--')
+        if command_index == len(command_path) or command_path[command_index] not in choices:
+            break
+        parser = choices[command_path[command_index]]
+        index = command_index + 1
+    return parser, index
+
+
+def normalize_help(argv, parser=None):
+    """Normalize help shortcuts while preserving option values and literal arguments."""
     argv = list(argv)
     if argv and argv[0] == 'help':
-        argv = argv[1:] + ['help']
+        argv = argv[1:] + ['--help']
+    parser = parser or build_parser()
     index = 0
     while index < len(argv) and argv[index].startswith('--'):
-        if argv[index] in ('--session', '--timeout'):
+        if _option_takes_value(parser, argv[index]):
             index += 2
         elif '=' in argv[index]:
             index += 1
         else:
             break
     if index < len(argv) and argv[index] == 'effects':
-        commands = {'list', 'instances', 'get', 'remove', 'set', 'properties', 'keyframe', 'add', 'help', '--help', '-h'}
+        commands = {'list', 'instances', 'get', 'remove', 'set', 'properties', 'keyframe', 'add', 'help', '--help', '-h', '--'}
         if len(argv) > index+2 and argv[index+1] not in commands and argv[index+2] in ('help', '--help', '-h'):
             return argv[:index] + ['effects', 'help', argv[index+1]] + argv[index+3:]
     if argv and argv[-1] == 'help':
-        argv[-1] = '--help'
+        remaining = argv[index:-1]
+        target_parser, arguments_start = _command_parser(parser, remaining)
+        if '--' in remaining[arguments_start:]:
+            return argv
+        preceding = argv[-2] if len(argv) > 1 else ''
+        if not preceding.startswith('-') or not _option_takes_value(target_parser, preceding):
+            argv[-1] = '--help'
     return argv
 
 
@@ -713,7 +751,7 @@ def main(argv=None):
         if argv[index+1:index+2] == ['profile'] and any(flag in argv[index+2:] for flag in ('--width', '--height')) and argv[index+2:index+3] != ['set']:
             argv.insert(index+2, 'set')
     parser = build_parser()
-    args = parser.parse_args(normalize_help(argv))
+    args = parser.parse_args(normalize_help(argv, parser))
     if not args.group or (not getattr(args, 'method', None) and not getattr(args, 'local', None)):
         getattr(args, 'help_parser', parser).print_help()
         return 0
@@ -761,6 +799,13 @@ def main(argv=None):
                 for key in ('path', 'mask', 'output'):
                     if key in params:
                         params[key] = str(Path(params[key]).expanduser().resolve())
+                for key in ('directory', 'save'):
+                    # Leave empty paths for the session's argument validation.
+                    if params.get(key):
+                        try:
+                            params[key] = str(Path(params[key]).expanduser().resolve())
+                        except RuntimeError as exc:
+                            raise CommandError('client_error', str(exc)) from exc
                 wait = params.pop('wait', False)
                 wait_timeout = params.pop('wait_timeout', 600)
                 record = select(args.session)

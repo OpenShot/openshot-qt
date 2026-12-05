@@ -2871,6 +2871,9 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                              'location_y': clip.data['location_y'],
                              'time': clip.data['time'],
                              'volume': clip.data['volume'],
+                             **{key: clip.data[key]
+                                for key in ('origin_x', 'origin_y', 'has_audio', 'has_video')
+                                if key in clip.data},
                              **copied_text_keyframes(clip.data)}
             elif action == MenuCopy.KEYFRAMES_ALPHA:
                 clip.data = {'alpha': clip.data['alpha']}

@@ -103,8 +103,9 @@ command directly. When running from source, use ``python3 src/launch.py --cli``
 in OpenShot's Python environment.
 
 Examples with inline JSON and ``\`` line continuations use Bash syntax. In PowerShell, use the Windows
-executable shown above; for longer JSON values, save them in a file and pass ``--json "@edits.json"``
-to avoid shell quoting differences. Replace example paths, object IDs, and layer numbers with your own.
+executable shown above; for longer JSON values, save them in a UTF-8 file and pass ``--json "@edits.json"``
+to avoid shell quoting differences. A UTF-8 byte order mark (BOM) is optional. Replace example paths,
+object IDs, and layer numbers with your own.
 
 Bare ``--cli``, ``--cli help``, and ``--cli --help`` show the same overview.
 Help becomes more specific as you navigate commands::
@@ -119,7 +120,9 @@ Help becomes more specific as you navigate commands::
    openshot-cli effects audiovisualization help --property background
 
 Group help explains workflows with examples; operation help describes arguments
-and behavior. ``--help`` is equivalent to trailing ``help``. All help commands
+and behavior. A standalone trailing ``help`` is equivalent to ``--help``.
+An option that takes a value, such as ``--text help``, keeps the literal word.
+Use ``--`` before a positional argument whose value is ``help``. All help commands
 work without an editing session.
 
 ``effects list`` shows the available effects with short descriptions.
@@ -346,6 +349,9 @@ Save to a new file, or create a separate version before making more changes::
 To update an existing file, explicitly allow replacement::
 
    openshot-cli project save "/home/me/Videos/My Project v2.osp" --overwrite
+
+Relative destinations for ``project save``, ``session close --save``, and
+``project collect`` are resolved from the CLI caller's working directory.
 
 Always supply the destination path. Saving an ``.osp`` does not package all your
 source footage into that file; keep the referenced media available when moving
