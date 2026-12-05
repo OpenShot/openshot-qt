@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:23
+#: ../preferences.rst:23
 msgid "Preferences"
 msgstr "Innstillinger"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:25
+#: ../preferences.rst:25
 msgid ""
 "The Preferences window contains many important settings and configuration "
 "options for OpenShot. They can be found in the top menu under "
@@ -38,7 +38,7 @@ msgstr ""
 "startes på nytt etter at endringene er brukt."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:29
+#: ../preferences.rst:29
 msgid ""
 "NOTE: Some features such as `Animated Titles` and `external SVG editing` "
 "require setting the paths for **Blender** and **Inkscape** under the General"
@@ -51,12 +51,12 @@ msgstr ""
 "kan det hende du må justere lydinnstillingene under fanen Forhåndsvisning."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:36
+#: ../preferences.rst:36
 msgid "General"
 msgstr "Generelt"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:40
+#: ../preferences.rst:40
 msgid ""
 "The General tab of the Preferences window allows you to modify the settings "
 "that apply to OpenShot as a whole."
@@ -65,70 +65,63 @@ msgstr ""
 " for hele OpenShot."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:46 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:191
-#: ../doc/preferences.rst:248 ../doc/preferences.rst:295
-#: ../doc/preferences.rst:325 ../doc/preferences.rst:381
-#: ../doc/preferences.rst:420
+#: ../preferences.rst:46 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:195 ../preferences.rst:252 ../preferences.rst:335
+#: ../preferences.rst:370 ../preferences.rst:464 ../preferences.rst:503
 msgid "Setting"
 msgstr "Innstilling"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:47 ../doc/preferences.rst:50
-#: ../doc/preferences.rst:109 ../doc/preferences.rst:111
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:172
-#: ../doc/preferences.rst:192 ../doc/preferences.rst:248
-#: ../doc/preferences.rst:421
+#: ../preferences.rst:47 ../preferences.rst:50 ../preferences.rst:109
+#: ../preferences.rst:112 ../preferences.rst:171 ../preferences.rst:173
+#: ../preferences.rst:196 ../preferences.rst:252 ../preferences.rst:504
 msgid "Default"
 msgstr "Standard"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:48 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:193
-#: ../doc/preferences.rst:295 ../doc/preferences.rst:326
-#: ../doc/preferences.rst:381 ../doc/preferences.rst:401
-#: ../doc/preferences.rst:422
+#: ../preferences.rst:48 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:197 ../preferences.rst:335 ../preferences.rst:371
+#: ../preferences.rst:464 ../preferences.rst:484 ../preferences.rst:505
 msgid "Description"
 msgstr "Beskrivelse"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:49
+#: ../preferences.rst:49
 msgid "Language"
 msgstr "Språk"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:51
+#: ../preferences.rst:51
 msgid "Choose your preferred language for OpenShot menus and windows"
 msgstr "Velg ønsket språk for OpenShot-menyene og -vinduene"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:52
+#: ../preferences.rst:52
 msgid "Default Theme"
 msgstr "Standardtema"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:53
+#: ../preferences.rst:53
 msgid "Cosmic Dusk"
 msgstr "Kosmisk Skumring"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:54
-#, fuzzy
+#: ../preferences.rst:54
 msgid "Choose your theme for OpenShot"
-msgstr "Velg tema for OpenShot, enten Lys, Mørk eller Ingen"
+msgstr "Velg tema for OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:55
+#: ../preferences.rst:55
 msgid "User Interface Scale"
 msgstr "Brukergrensesnittskala"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:56
+#: ../preferences.rst:56
 msgid "100%"
 msgstr "100%"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:57
+#: ../preferences.rst:57
 msgid ""
 "Choose a preset UI scaling factor for larger or smaller interface elements"
 msgstr ""
@@ -136,60 +129,57 @@ msgstr ""
 " eller mindre elementer"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:58
-#, fuzzy
+#: ../preferences.rst:58
 msgid "Default Profile"
-msgstr "Standard videoprofil"
+msgstr "Standardprofil"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:59
-#, fuzzy
+#: ../preferences.rst:59
 msgid "HD 720p 30 fps"
-msgstr "HD 720P 30 fps"
+msgstr "HD 720p 30 fps"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:60
-#, fuzzy
+#: ../preferences.rst:60
 msgid "Select the default profile for new projects and exports"
-msgstr "Velg profil for standarder for forhåndsvisning og eksport"
+msgstr "Velg standardprofil for nye prosjekter og eksport"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:61
+#: ../preferences.rst:61
 msgid "Blender Command (path)"
 msgstr "Blender-kommando (sti)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:62
+#: ../preferences.rst:62
 msgid "blender"
 msgstr "blender"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:63
+#: ../preferences.rst:63
 msgid "The path to the binary for Blender (version 5.0+)"
 msgstr "Stien til binærfilen for Blender (versjon 5.0+)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:64
+#: ../preferences.rst:64
 msgid "Advanced Title Editor (path)"
 msgstr "Avansert tittelredigerer (sti)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:65
+#: ../preferences.rst:65
 msgid "inkscape"
 msgstr "inkscape"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:66
+#: ../preferences.rst:66
 msgid "The path to the binary for Inkscape"
 msgstr "Stien til binærfilen for Inkscape"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:69
+#: ../preferences.rst:69
 msgid "Themes"
 msgstr "Temaer"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:70
+#: ../preferences.rst:70
 msgid ""
 "OpenShot comes with 3 standard themes, which change the look and feel of the"
 " program."
@@ -198,8 +188,7 @@ msgstr ""
 "følelse."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:72
-#, fuzzy
+#: ../preferences.rst:72
 msgid ""
 "**Cosmic Dusk:** [Default Theme] A bluish theme with a more modern UI "
 "design, enhancing the visual aesthetics of the editor. This theme features "
@@ -207,14 +196,14 @@ msgid ""
 "feel. It combines modern aesthetics with functionality, offering a fresh and"
 " visually appealing workspace for video editing."
 msgstr ""
-"**Cosmic Dusk:** Et blålig tema med et mer moderne brukergrensesnittdesign "
-"som forbedrer den visuelle estetikken i redigeringsprogrammet. Dette temaet "
-"har nyanser av blått og lilla, noe som gir grensesnittet en samtids- og "
-"dynamisk følelse. Det kombinerer moderne estetikk med funksjonalitet, og "
-"tilbyr et friskt og visuelt tiltalende arbeidsområde for videoredigering."
+"**Cosmic Dusk:** [Standardtema] Et blålig tema med et mer moderne "
+"brukergrensesnitt, som forbedrer den visuelle estetikken i editoren. Dette "
+"temaet har nyanser av blått og lilla, og gir grensesnittet et moderne og "
+"dynamisk preg. Det kombinerer moderne estetikk med funksjonalitet, og tilbyr"
+" et friskt og visuelt tiltalende arbeidsområde for videoredigering."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:73
+#: ../preferences.rst:73
 msgid ""
 "**Humanity Dark:** A dark theme with dark gray tones, providing a modern and"
 " sleek look. This theme is designed for users who prefer working in low-"
@@ -229,7 +218,7 @@ msgstr ""
 "det egnet for lange redigeringsøkter."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:74
+#: ../preferences.rst:74
 msgid ""
 "**Retro:** A light theme that offers a classic and clean appearance. This "
 "theme uses light gray and white tones, making it ideal for users who prefer "
@@ -242,12 +231,12 @@ msgstr ""
 "utseende som er behagelig for øynene, spesielt i godt opplyste omgivelser."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:79
+#: ../preferences.rst:79
 msgid "Restoring Defaults"
 msgstr "Gjenopprette standardinnstillinger"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:80
+#: ../preferences.rst:80
 msgid ""
 "In OpenShot, each preferences category (or tab) in the Preferences window "
 "has a **Restore Defaults** button that allows you to easily reset the values"
@@ -262,7 +251,7 @@ msgstr ""
 " uten å påvirke resten av dine tilpassede innstillinger."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:84
+#: ../preferences.rst:84
 msgid ""
 "**Where to Find the Restore Defaults Button:** Each category or tab in the "
 "Preferences window has a **Restore Defaults** button located in the bottom "
@@ -277,7 +266,7 @@ msgstr ""
 "**Gjenopprett standard: Tastatur**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:89
+#: ../preferences.rst:89
 msgid ""
 "**How It Works:** Only the settings in the currently selected category will "
 "be restored to their default values. This selective restoration makes it "
@@ -288,7 +277,7 @@ msgstr ""
 "gjør det enkelt å tilbakestille visse innstillinger uten å påvirke andre."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:93
+#: ../preferences.rst:93
 msgid ""
 "**Tip for Beginners:** - If you're not sure about a change you've made in a "
 "particular category, don’t hesitate to use the **Restore Defaults** button. "
@@ -302,11 +291,11 @@ msgstr ""
 "oppsettet ditt."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:99
+#: ../preferences.rst:99
 msgid "Timeline"
 msgstr "Tidslinje"
 
-#: ../doc/preferences.rst:103
+#: ../preferences.rst:103
 msgid ""
 "The Timeline tab controls default timeline behavior and clip/transition "
 "insertion defaults."
@@ -314,93 +303,103 @@ msgstr ""
 "Tidslinje-fanen styrer standard oppførsel for tidslinjen og "
 "standardinnstillinger for innsetting av klipp/overganger."
 
-#: ../doc/preferences.rst:111 ../doc/preferences.rst:128
+#: ../preferences.rst:111
+msgid "Default Number of Tracks"
+msgstr "Standard antall spor"
+
+#: ../preferences.rst:111
+msgid "5"
+msgstr "5"
+
+#: ../preferences.rst:111
+msgid "Number of tracks in a new project"
+msgstr "Antall spor i et nytt prosjekt"
+
+#: ../preferences.rst:112 ../preferences.rst:129
 msgid "Track Size"
 msgstr "Sporstørrelse"
 
-#: ../doc/preferences.rst:111
+#: ../preferences.rst:112
 msgid "Theme-specific track sizing: Minimal, Compact, Default, or Relaxed"
 msgstr ""
 "Temaspesifikk sporstørrelse: Minimal, Kompakt, Standard eller Avslappet"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail Style"
 msgstr "Miniatyrstil"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Entire Clip"
 msgstr "Hele klippet"
 
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail density for the timeline"
 msgstr "Miniatyrtetthet for tidslinjen"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Image Length (seconds)"
 msgstr "Bildevarighet (sekunder)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113 ../doc/preferences.rst:114
+#: ../preferences.rst:114 ../preferences.rst:115
 msgid "10.00"
 msgstr "10,00"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Default duration for still images added to the timeline"
 msgstr "Standard varighet for stillbilder lagt til tidslinjen"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
-#, fuzzy
+#: ../preferences.rst:115
 msgid "Transition Length (seconds)"
-msgstr "Bildevarighet (sekunder)"
+msgstr "Overgangslengde (sekunder)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
+#: ../preferences.rst:115
 msgid "Default duration for newly added transitions"
 msgstr "Standard varighet for nylig lagt til overganger"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Waveform Samples (per second)"
 msgstr "Lydformprøver (per sekund)"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "200"
 msgstr "200"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Detail stored for new peak/RMS timeline waveforms (20–400)"
 msgstr "Detaljnivå lagret for nye topp-/RMS-tidslinje-lydformer (20–400)"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Auto Keyframes on Startup"
 msgstr "Automatiske nøkkelbilder ved oppstart"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:116 ../doc/preferences.rst:117
-#: ../doc/preferences.rst:250 ../doc/preferences.rst:433
-#: ../doc/preferences.rst:439
+#: ../preferences.rst:117 ../preferences.rst:118 ../preferences.rst:254
+#: ../preferences.rst:516 ../preferences.rst:522
 msgid "Enabled"
 msgstr "Aktivert"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Start OpenShot with automatic keyframing enabled"
 msgstr "Start OpenShot med automatisk nøkkelbildefunksjon aktivert"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Auto-Transition (overlap clips)"
 msgstr "Auto-overgang (overlappende klipp)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Automatically create transitions when clips overlap"
 msgstr "Opprett automatisk overganger når klipp overlapper"
 
-#: ../doc/preferences.rst:120
+#: ../preferences.rst:121
 msgid ""
 "**Auto Keyframes on Startup** chooses whether your edits automatically "
 "create keyframes when OpenShot opens. Turn it off if you prefer to place "
@@ -415,7 +414,7 @@ msgstr ""
 "nøkkelbilder for å bytte modus under redigering uten å endre "
 "oppstartsinnstillingen."
 
-#: ../doc/preferences.rst:130
+#: ../preferences.rst:131
 msgid ""
 "Choose **Preferences → Timeline → Track Size** to control how many tracks "
 "fit vertically in the timeline:"
@@ -423,7 +422,7 @@ msgstr ""
 "Velg **Innstillinger → Tidslinje → Sporstørrelse** for å kontrollere hvor "
 "mange spor som får plass vertikalt i tidslinjen:"
 
-#: ../doc/preferences.rst:133
+#: ../preferences.rst:134
 msgid ""
 "**Minimal:** Fit the most tracks on screen, useful for large projects with "
 "many video, audio, and overlay layers."
@@ -431,7 +430,7 @@ msgstr ""
 "**Minimal:** Få plass til flest spor på skjermen, nyttig for store "
 "prosjekter med mange video-, lyd- og overleggslag."
 
-#: ../doc/preferences.rst:135
+#: ../preferences.rst:136
 msgid ""
 "**Compact:** Show more tracks while leaving a little more room for clip "
 "content and track controls than Minimal."
@@ -439,7 +438,7 @@ msgstr ""
 "**Kompakt:** Vis flere spor samtidig som det er litt mer plass til "
 "klippinnhold og sporkontroller enn Minimal."
 
-#: ../doc/preferences.rst:137
+#: ../preferences.rst:138
 msgid ""
 "**Default:** Use the theme's original track height, matching the layout "
 "before changing this preference."
@@ -447,7 +446,7 @@ msgstr ""
 "**Standard:** Bruk temaets opprinnelige sporshøyde, som samsvarer med "
 "oppsettet før denne innstillingen ble endret."
 
-#: ../doc/preferences.rst:139
+#: ../preferences.rst:140
 msgid ""
 "**Relaxed:** Give clips, thumbnails, and controls more vertical room when "
 "working with fewer tracks."
@@ -455,7 +454,7 @@ msgstr ""
 "**Avslappet:** Gi klipp, miniatyrbilder og kontroller mer vertikal plass når"
 " du arbeider med færre spor."
 
-#: ../doc/preferences.rst:142
+#: ../preferences.rst:143
 msgid ""
 "Sizes are theme-specific; Cosmic Dusk offers the shortest Minimal tracks. "
 "Track gaps, clip and transition heights, and keyframe panel rows adapt with "
@@ -467,7 +466,7 @@ msgstr ""
 "nøkkelbildepanelet tilpasses den valgte størrelsen. Minimal og Kompakt "
 "plasserer sporkontroller ved siden av spornavnet."
 
-#: ../doc/preferences.rst:146
+#: ../preferences.rst:147
 msgid ""
 "Changes take effect immediately without restarting OpenShot. This is an "
 "application preference: it changes the timeline display, not your project's "
@@ -479,7 +478,7 @@ msgstr ""
 " klipp eller eksportert video. Velg **Standard** når som helst for å "
 "gjenopprette temaets opprinnelige størrelse."
 
-#: ../doc/preferences.rst:151
+#: ../preferences.rst:152
 msgid ""
 "Try Minimal or Compact to compare layers with less vertical scrolling. Use "
 "Relaxed when you want larger thumbnails. Track Size changes vertical space; "
@@ -493,11 +492,11 @@ msgstr ""
 " langs hvert klipp."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:159
+#: ../preferences.rst:160
 msgid "Preview"
 msgstr "Forhåndsvisning"
 
-#: ../doc/preferences.rst:163
+#: ../preferences.rst:164
 msgid ""
 "The Preview tab of the Preferences window controls real-time preview audio "
 "behavior, including device selection, sample rate, channels, buffering, and "
@@ -508,82 +507,84 @@ msgstr ""
 "kanaler, buffering og avspillingsvolum."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Playback Audio Device"
 msgstr "Lydavspillingsenhet"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Audio output device used during preview playback"
 msgstr "Lydutgangsenhet brukt under forhåndsvisningsavspilling"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
+#: ../preferences.rst:174
 msgid "Default Audio Sample Rate"
 msgstr "Standard lydsamplingsfrekvens"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "48000"
-msgstr "44100"
+msgstr "48000"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "Default preview sample rate"
-msgstr "Standard lydsamplingsfrekvens"
+msgstr "Standard forhåndsvisningsprøvefrekvens"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default Audio Channels"
 msgstr "Standard lydkanaler"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Stereo (2 Channel)"
 msgstr "Stereo (2 kanaler)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default preview channel layout"
 msgstr "Standard kanaloppsett for forhåndsvisning"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Playback Audio Buffer Size"
 msgstr "Størrelse på lydbuffer for avspilling"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "512"
 msgstr "512"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Audio samples buffered before playback begins (128 to 4096)"
 msgstr "Lydprøver bufret før avspilling starter (128 til 4096)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Volume"
 msgstr "Volum"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "75"
 msgstr "75"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Preview playback volume percentage"
 msgstr "Volumprosent for forhåndsvisningsavspilling"
 
-#: ../doc/preferences.rst:182
+#: ../preferences.rst:183
 msgid "Optimize"
 msgstr "Optimaliser"
 
-#: ../doc/preferences.rst:184
+#: ../preferences.rst:-1
+msgid "Optimize preferences for creating smaller preview copies"
+msgstr "Optimaliser innstillinger for å lage mindre forhåndsvisningskopier"
+
+#: ../preferences.rst:188
 msgid ""
 "The Optimize tab controls automatic suggestions and the smaller preview "
 "copies used for smoother editing. Original files and export quality stay "
@@ -593,15 +594,15 @@ msgstr ""
 "forhåndsvisningskopiene som brukes for jevnere redigering. Originalfiler og "
 "eksportkvalitet forblir uendret."
 
-#: ../doc/preferences.rst:194
+#: ../preferences.rst:198
 msgid "Auto-Optimize"
 msgstr "Auto-optimalisering"
 
-#: ../doc/preferences.rst:195
+#: ../preferences.rst:199
 msgid "Ask"
 msgstr "Spør"
 
-#: ../doc/preferences.rst:196
+#: ../preferences.rst:200
 msgid ""
 "Choose Ask, Always, or Never as the default for projects without a saved "
 "Auto-Optimize choice."
@@ -609,15 +610,15 @@ msgstr ""
 "Velg Spør, Alltid eller Aldri som standard for prosjekter uten lagret valg "
 "for auto-optimalisering."
 
-#: ../doc/preferences.rst:197
+#: ../preferences.rst:201
 msgid "Auto-Optimize Threshold"
 msgstr "Grense for auto-optimalisering"
 
-#: ../doc/preferences.rst:198
+#: ../preferences.rst:202
 msgid "200 ms"
 msgstr "200 ms"
 
-#: ../doc/preferences.rst:199
+#: ../preferences.rst:203
 msgid ""
 "Videos qualify when their first thumbnail frame takes longer than this to "
 "generate. Lower values include more videos; higher values include fewer."
@@ -627,44 +628,44 @@ msgstr ""
 "inkluderer færre."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:200
+#: ../preferences.rst:204
 msgid "Concurrent Optimize Jobs"
 msgstr "Samtidige optimaliseringsjobber"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:201
+#: ../preferences.rst:205
 msgid "2"
 msgstr "2"
 
-#: ../doc/preferences.rst:202
+#: ../preferences.rst:206
 msgid "Number of videos OpenShot can optimize at the same time."
 msgstr "Antall videoer OpenShot kan optimalisere samtidig."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:203
+#: ../preferences.rst:207
 msgid "Optimized Preview Resolution"
 msgstr "Optimalisert forhåndsvisningsoppløsning"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:204
+#: ../preferences.rst:208
 msgid "1280x720"
 msgstr "1280x720"
 
-#: ../doc/preferences.rst:205
+#: ../preferences.rst:209
 msgid "Maximum resolution used for optimized preview copies."
 msgstr "Maksimal oppløsning brukt for optimaliserte forhåndsvisningskopier."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:206
+#: ../preferences.rst:210
 msgid "Thumbnail Preload Rate / second"
 msgstr "Forhåndslastingshastighet for miniatyrbilder / sekund"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:207
+#: ../preferences.rst:211
 msgid "4"
 msgstr "4"
 
-#: ../doc/preferences.rst:208
+#: ../preferences.rst:212
 msgid ""
 "Number of thumbnail preview frames per second pre-generated while optimizing"
 " a video."
@@ -672,11 +673,11 @@ msgstr ""
 "Antall forhåndsgenererte miniatyrforhåndsvisningsbilder per sekund under "
 "optimalisering av en video."
 
-#: ../doc/preferences.rst:210
+#: ../preferences.rst:214
 msgid "The :guilabel:`Auto-Optimize` choices work as follows:"
 msgstr "Valgene for :guilabel:`Auto-optimalisering` fungerer som følger:"
 
-#: ../doc/preferences.rst:212
+#: ../preferences.rst:216
 msgid ""
 ":guilabel:`Ask`: show a banner when qualifying videos are found. Accepting "
 "enables automatic optimization for that project; dismissing remembers your "
@@ -686,7 +687,7 @@ msgstr ""
 "aktiverer automatisk optimalisering for det prosjektet; å avvise husker "
 "valget ditt."
 
-#: ../doc/preferences.rst:214
+#: ../preferences.rst:218
 msgid ""
 ":guilabel:`Always`: automatically optimize qualifying videos without a "
 "banner."
@@ -694,13 +695,13 @@ msgstr ""
 ":guilabel:`Alltid`: optimaliser kvalifiserende videoer automatisk uten "
 "banner."
 
-#: ../doc/preferences.rst:215
+#: ../preferences.rst:219
 msgid ""
 ":guilabel:`Never`: do not show the banner or start automatic optimization."
 msgstr ""
 ":guilabel:`Aldri`: vis ikke banneret eller start automatisk optimalisering."
 
-#: ../doc/preferences.rst:217
+#: ../preferences.rst:221
 msgid ""
 "These are defaults, not overrides of saved project choices. For example, "
 "selecting :guilabel:`Never` here does not turn off a project where you "
@@ -714,7 +715,7 @@ msgstr ""
 "den menyvalget for å endre gjeldende prosjekts innstilling. Manuell "
 "optimalisering er fortsatt tilgjengelig med alle innstillinger."
 
-#: ../doc/preferences.rst:222
+#: ../preferences.rst:226
 msgid ""
 "The threshold is measured in milliseconds (**ms**). With the default **200 "
 "ms**, a video with a recorded time of 350 ms qualifies, while one with a "
@@ -728,7 +729,7 @@ msgstr ""
 "dekode videoene igjen; det avbryter ikke jobber som allerede er i kø eller "
 "kjører."
 
-#: ../doc/preferences.rst:227
+#: ../preferences.rst:231
 msgid ""
 "The timing comes from normal thumbnail generation. Older projects without "
 "saved timings are checked in the background, one small thumbnail at a time, "
@@ -748,12 +749,12 @@ msgstr ""
 "optimaliseringsvalg."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:236
+#: ../preferences.rst:240
 msgid "Autosave"
 msgstr "Autosave"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:240
+#: ../preferences.rst:244
 msgid ""
 "Autosave is a feature in OpenShot which automatically saves the current "
 "changes to your project after a specific number of minutes, helping to "
@@ -765,47 +766,47 @@ msgstr ""
 " eller konsekvensene av datatap ved krasj, frysing eller brukerfeil."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:250
+#: ../preferences.rst:254
 msgid "Enable Autosave"
 msgstr "Aktiver autosave"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "Autosave Interval (minutes)"
 msgstr "Autosave-intervall (minutter)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "History Limit (# of undo/redo)"
 msgstr "Historikkgrense (antall angre/gjenta)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "15"
 msgstr "15"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "Recovery Limit (# of project copies)"
 msgstr "Gjenopprettingsgrense (antall prosjektkopier)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "30"
 msgstr "30"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:257
+#: ../preferences.rst:261
 msgid "Recovery"
 msgstr "Gjenoppretting"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:259
+#: ../preferences.rst:263
 msgid ""
 "**Before each save**, a compressed ``*.zip`` copy of the current project is "
 "saved in the recovery folder, to further reduce the risk of data loss. The "
@@ -817,33 +818,117 @@ msgstr ""
 "datatap. Gjenopprettingsmappen ligger i ``~/.openshot_qt/recovery/`` eller "
 "``C:\\Users\\USERNAME\\.openshot_qt\\recovery``."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:263
+#: ../preferences.rst:267
 msgid ""
-"To recover a corrupt or broken ``*.osp`` project file, use the "
-":guilabel:`File->Recovery` menu on the main window after opening your "
-"project. If available, a list of matching project versions from the recovery"
-" folder are listed in chronological order (most recent one at the top). This"
-" will automatically rename your current project file to ``{project-"
-"name}-{time}-backup.osp``, and replace it with the recovery project file. "
-"You can repeat this process until you find the correct recovery project. "
-"NOTE: If for some unexpected reason the recovery process fails, you can "
-"always rename the \"-backup.osp\" file to the original project file name to "
-"restore it."
+"When a project cannot open, choose :guilabel:`Repair Project` or select a "
+"dated backup and choose :guilabel:`Restore Backup`. Both actions operate "
+"from the same dialog. If there are no matching backups, the list says "
+":guilabel:`No backups available` and Restore Backup is disabled."
 msgstr ""
-"For å gjenopprette en korrupt eller ødelagt ``*.osp`` prosjektfil, bruk "
-":guilabel:`Fil->Gjenoppretting`-menyen i hovedvinduet etter at du har åpnet "
-"prosjektet ditt. Hvis tilgjengelig, listes en liste over matchende "
-"prosjektversjoner fra gjenopprettingsmappen i kronologisk rekkefølge (den "
-"nyeste øverst). Dette vil automatisk gi nytt navn til din nåværende "
-"prosjektfil til ``{project-name}-{time}-backup.osp``, og erstatte den med "
-"gjenopprettingsprosjektfilen. Du kan gjenta denne prosessen til du finner "
-"riktig gjenopprettingsprosjekt. MERK: Hvis gjenopprettingsprosessen av en "
-"eller annen uventet grunn mislykkes, kan du alltid gi filen \"-backup.osp\" "
-"nytt navn til det opprinnelige prosjektfilnavnet for å gjenopprette den."
+"Når et prosjekt ikke kan åpnes, velg :guilabel:`Reparer prosjekt` eller velg"
+" en datert sikkerhetskopi og velg :guilabel:`Gjenopprett sikkerhetskopi`. "
+"Begge handlingene utføres fra samme dialog. Hvis det ikke finnes matchende "
+"sikkerhetskopier, står det :guilabel:`Ingen sikkerhetskopier tilgjengelig` i"
+" listen, og Gjenopprett sikkerhetskopi er deaktivert."
+
+#: ../preferences.rst:272
+msgid ""
+"A failed attempt displays its error in this dialog. Repair is disabled after"
+" a failed repair; a failed backup is disabled while other backups remain "
+"selectable. Write failures keep the options available for retry. Cancel "
+"closes the dialog."
+msgstr ""
+"Et mislykket forsøk viser feilen i denne dialogen. Reparasjon er deaktivert "
+"etter en mislykket reparasjon; en mislykket sikkerhetskopi er deaktivert "
+"mens andre sikkerhetskopier fortsatt kan velges. Skrivefeil holder "
+"alternativene tilgjengelige for nytt forsøk. Avbryt lukker dialogen."
+
+#: ../preferences.rst:276
+msgid ""
+"A successful attempt creates a **separate project** with an automatically "
+"chosen, unused filename beside the original and attempts to open it. There "
+"is no filename picker or success confirmation. Repairs show a modeless "
+"report of their changes, including omitted incomplete clips, while the user "
+"can continue editing. The report is resizable and scrolls vertically through"
+" long lists; Close stays outside the scrolling area."
+msgstr ""
+"Et vellykket forsøk oppretter et **separat prosjekt** med et automatisk "
+"valgt, ubrukt filnavn ved siden av originalen og forsøker å åpne det. Det "
+"finnes ingen filnavnvelger eller bekreftelse på suksess. Reparasjoner viser "
+"en modelløs rapport over endringene, inkludert utelatte ufullstendige klipp,"
+" mens brukeren kan fortsette å redigere. Rapporten kan endres i størrelse og"
+" rulles vertikalt gjennom lange lister; Lukk-knappen forblir utenfor "
+"rulleområdet."
+
+#: ../preferences.rst:283
+msgid ""
+"Repairs can remove a UTF-8 byte-order mark, trailing commas outside strings,"
+" or incomplete clip records, and quote damaged keys in OpenShot 2.6.0 "
+"projects. They can also discard invalid waveform caches, which can be "
+"regenerated, and repair filename quote escaping when exactly one corrected "
+"path identifies an existing file. Missing or ambiguous files prevent "
+"filename repair."
+msgstr ""
+"Reparasjoner kan fjerne en UTF-8 byte-order mark, avsluttende komma utenfor "
+"strenger, eller ufullstendige klippoppføringer, og sitere skadede nøkler i "
+"OpenShot 2.6.0-prosjekter. De kan også forkaste ugyldige bølgeform-cacher, "
+"som kan regenereres, og reparere filnavn-sitat-escaping når nøyaktig én "
+"korrigert sti identifiserer en eksisterende fil. Manglende eller tvetydige "
+"filer hindrer filnavnreparasjon."
+
+#: ../preferences.rst:289
+msgid ""
+"For damaged undo/redo entries, repair retains the reachable recent actions "
+"in each stack, truncating at the damaged transaction without splitting "
+"transactions. If the history JSON is unreadable but the preceding current "
+"project fields are complete, repair discards history and the unreadable "
+"remainder of the file. The report explains this loss; current clips are not "
+"reconstructed from history."
+msgstr ""
+"For skadede angre/gjenta-poster beholder reparasjonen de tilgjengelige "
+"nylige handlingene i hver stabel, og avkorter ved den skadede transaksjonen "
+"uten å dele transaksjoner. Hvis historikk-JSON er uleselig, men de "
+"foregående nåværende prosjektfeltene er komplette, forkaster reparasjonen "
+"historikken og den uleselige resten av filen. Rapporten forklarer dette "
+"tapet; nåværende klipp rekonstrueres ikke fra historikken."
+
+#: ../preferences.rst:295
+msgid ""
+"This does not establish that omitted clips are unrecoverable by other means,"
+" or that all remaining edits and media will work. Check the timeline, relink"
+" missing media, and test playback and export. A project backup cannot "
+"restore deleted media. Recovery copies may also be incomplete, damaged, or "
+"missing recent changes."
+msgstr ""
+"Dette betyr ikke at utelatte klipp er uopprettelige på andre måter, eller at"
+" alle gjenværende redigeringer og medier vil fungere. Sjekk tidslinjen, "
+"koble til manglende medier på nytt, og test avspilling og eksport. En "
+"prosjektbackup kan ikke gjenopprette slettede medier. Gjenopprettingskopier "
+"kan også være ufullstendige, skadede eller mangle nylige endringer."
+
+#: ../preferences.rst:300
+msgid ""
+"The :guilabel:`File->Recovery` menu uses the same backup matching and dates,"
+" and also chooses a separate filename automatically. Older archives identify"
+" projects by filename rather than their original folder; check the contents "
+"if different projects shared the same filename."
+msgstr ""
+"Menyen :guilabel:`Fil->Gjenoppretting` bruker samme "
+"sikkerhetskopieringstilpasning og datoer, og velger også automatisk et eget "
+"filnavn. Eldre arkiver identifiserer prosjekter etter filnavn i stedet for "
+"deres opprinnelige mappe; sjekk innholdet hvis forskjellige prosjekter delte"
+" samme filnavn."
+
+#: ../preferences.rst:305
+msgid ""
+"OpenShot 1.x pickle projects are no longer opened because that format can "
+"execute code. Modern JSON ``*.osp`` projects remain supported."
+msgstr ""
+"OpenShot 1.x pickle-prosjekter åpnes ikke lenger fordi det formatet kan "
+"kjøre kode. Moderne JSON ``*.osp``-prosjekter støttes fortsatt."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:271
+#: ../preferences.rst:308
 msgid ""
 "To **manually** recover a corrupt or broken ``*.osp`` project file, please "
 "find the most recent copy in the recovery folder, and copy/paste the file "
@@ -863,78 +948,89 @@ msgstr ""
 "**Endret dato** på filen for å velge versjonen du ønsker å gjenopprette."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:281
+#: ../preferences.rst:318
 msgid "Cache"
 msgstr "Cache"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:285
+#: ../preferences.rst:322
 msgid ""
-"Cache settings can be adjusted to make real-time playback faster or less CPU"
-" intensive. The cache is used to store image and audio data for each frame "
-"of video requested. The more frames that are cached, the smoother the real-"
-"time playback will be. However, the more that needs to be cached requires "
-"more CPU to generate the cache. There is a balance, and the default settings"
-" provide a generally sane set of cache values, which should allow most "
-"computers to playback video and audio smoothly. See :ref:`playback_ref`."
+"The playback cache stores prepared video frames and audio so they can be "
+"reused. A larger cache can help absorb short slowdowns, but cannot make a "
+"demanding effect render faster. Start with the defaults and reduce the "
+"preview size or use optimized videos if playback cannot keep up. See "
+":ref:`playback_ref`."
 msgstr ""
-"Cache-innstillinger kan justeres for å gjøre sanntidsavspilling raskere "
-"eller mindre CPU-krevende. Cache brukes til å lagre bilde- og lyddata for "
-"hver videoramme som etterspørres. Jo flere rammer som caches, desto jevnere "
-"blir sanntidsavspillingen. Men jo mer som må caches, krever mer CPU for å "
-"generere cachen. Det er en balanse, og standardinnstillingene gir et "
-"generelt fornuftig sett med cache-verdier, som bør tillate de fleste "
-"datamaskiner å spille av video og lyd jevnt. Se :ref:`playback_ref`."
+"Avspillingsbufferen lagrer forberedte videorammer og lyd slik at de kan "
+"gjenbrukes. En større buffer kan hjelpe med å absorbere korte forsinkelser, "
+"men kan ikke gjøre krevende effekter raskere å gjengi. Start med "
+"standardinnstillingene og reduser forhåndsvisningsstørrelsen eller bruk "
+"optimaliserte videoer hvis avspillingen ikke henger med. Se "
+":ref:`playback_ref`."
+
+#: ../preferences.rst:326
+msgid ""
+"With Vulkan processing, cached video frames can stay in graphics memory "
+"(**VRAM**). CPU-rendered frames and audio use system **RAM**; integrated "
+"GPUs usually share system memory. :guilabel:`Cache Limit (MB)` is a budget "
+"for the playback cache, not a limit on OpenShot's total RAM or VRAM use. "
+"Decoding and effects also need working memory. Leave room for those "
+"operations and other applications, especially with 4K video or several "
+"layers."
+msgstr ""
+"Med Vulkan-behandling kan bufrede videorammer bli værende i grafikkminnet "
+"(**VRAM**). CPU-renderte rammer og lyd bruker systemets **RAM**; integrerte "
+"GPUer deler vanligvis systemminnet. :guilabel:`Buffergrense (MB)` er et "
+"budsjett for avspillingsbufferen, ikke en grense for OpenShots totale RAM- "
+"eller VRAM-bruk. Dekoding og effekter trenger også arbeidsminne. La det være"
+" plass til disse operasjonene og andre programmer, spesielt med 4K-video "
+"eller flere lag."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid "Cache Mode"
 msgstr "Cache-modus"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid ""
-"Choose between Memory or Disk caching (memory caching is preferred). Disk "
-"caching writes image data to the hard disk for later retrieving, and works "
-"best with an SSD."
+"Memory keeps frames in RAM or GPU memory and is recommended for Vulkan. Disk"
+" saves frames to storage, requiring extra image transfers when using Vulkan;"
+" an SSD is preferable."
 msgstr ""
-"Velg mellom minne- eller diskcache (minnecache foretrekkes). Diskcache "
-"skriver billeddata til harddisken for senere henting, og fungerer best med "
-"SSD."
+"Minne holder rammer i RAM eller GPU-minne og anbefales for Vulkan. Disk "
+"lagrer rammer til lagring, noe som krever ekstra bildeoverføringer ved bruk "
+"av Vulkan; en SSD er å foretrekke."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid "Cache Limit (MB)"
 msgstr "Cache-grense (MB)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid ""
-"How many MB are set aside for cache related data. Larger numbers are not "
-"always better, since it takes more CPU to generate more frames to fill the "
-"cache."
+"Memory or disk-space budget for cached playback frames. This is not memory "
+"reserved in advance. Higher values do not always improve playback."
 msgstr ""
-"Hvor mange MB som settes av til cache-relaterte data. Større tall er ikke "
-"alltid bedre, siden det krever mer CPU å generere flere rammer for å fylle "
-"cachen."
+"Minne- eller diskplassbudsjett for bufrede avspillingsrammer. Dette er ikke "
+"minne reservert på forhånd. Høyere verdier forbedrer ikke alltid "
+"avspillingen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image Format (Disk Only)"
 msgstr "Bildeformat (kun disk)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image format to store disk cache image data"
 msgstr "Bildeformat for lagring av diskcache-billeddata"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid "Scale Factor (Disk Only)"
 msgstr "Skalafaktor (kun disk)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid ""
 "Percentage (0.1 to 1.0) to reduce the size of disk based image files stored "
 "in the disk cache. Smaller numbers make writing and reading cached image "
@@ -945,12 +1041,12 @@ msgstr ""
 "cachede bildefiler raskere."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid "Image Quality (Disk Only)"
 msgstr "Bildekvalitet (kun disk)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid ""
 "Quality of the image files used in disk cache. The higher compression can "
 "cause more slowness, but results in smaller file sizes."
@@ -959,216 +1055,275 @@ msgstr ""
 "føre til mer treghet, men gir mindre filstørrelser."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid "Cache Pre-roll: Min Frames:"
 msgstr "Cache Forhåndsrulling: Minste antall rammer:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid ""
-"Minimum # of frames that must be cached before playback begins. The larger "
-"the #, the larger the wait before playback begins."
+"Starting buffer target before playback. OpenShot adjusts buffering to "
+"playback conditions and available cache space."
 msgstr ""
-"Minimum antall rammer som må caches før avspilling starter. Jo større "
-"antall, desto lengre ventetid før avspilling starter."
+"Startbuffermål før avspilling. OpenShot justerer buffringen etter "
+"avspillingsforhold og tilgjengelig bufferplass."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid "Cache Pre-roll: Max Frames:"
 msgstr "Cache Forhåndsrulling: Maksimalt antall rammer:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid ""
-"Maximum # of frames that can be cached during playback (in front of the "
-"playhead). The larger the #, the more CPU is required to cache ahead - vs "
-"display the already cached frames."
+"Upper limit for the pre-roll target, not the total number of frames cached "
+"ahead. Larger buffers can mean a longer wait before playback."
 msgstr ""
-"Maksimalt antall bilder som kan bufres under avspilling (foran "
-"avspillingshodet). Jo større antall, desto mer CPU kreves for å bufre "
-"fremover i stedet for å vise allerede bufrede bilder."
+"Øvre grense for forhåndsbuffermålet, ikke totalt antall rammer bufret foran."
+" Større buffere kan bety lengre ventetid før avspilling."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid "Cache Ahead (Percent):"
 msgstr "Bufre fremover (prosent):"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid ""
-"Between 0.0 and 1.0. This represents how much % we cache ahead of the "
-"playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
-"playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+"Fraction of cache capacity used to prepare frames in the playback direction."
+" For example, 0.7 requests up to 70% ahead; it does not guarantee that the "
+"remaining 30% stays cached behind."
 msgstr ""
-"Mellom 0,0 og 1,0. Dette representerer hvor mye % vi bufrer foran "
-"avspillingshodet. For eksempel vil 0,5 bufre 50 % bak og 50 % foran "
-"avspillingshodet. 0,8 vil bufre 20 % bak og 80 % foran avspillingshodet."
+"Fraksjon av bufferkapasiteten som brukes til å forberede rammer i "
+"avspillingsretningen. For eksempel ber 0,7 om opptil 70 % foran; det "
+"garanterer ikke at de resterende 30 % forblir bufret bak."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
+#: ../preferences.rst:345
 msgid "Cache Max Frames:"
 msgstr "Maksimalt antall bilder som kan bufres:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
-#, fuzzy
+#: ../preferences.rst:345
 msgid ""
-"This is an override on the total allowed frames that can be cached by our "
-"caching thread. It defaults to 900 frames, but even if you give a huge "
-"amount of RAM to OpenShot's cache size, this will override the max # of "
-"frames cached. The reason is... sometimes when the preview window is very "
-"small, and the cache size is set very high, OpenShot might calculate that we"
-" can cache 30,000 frames, or something silly which will take a huge amount "
-"of CPU, lagging the system. This setting is designed to clamp the upper "
-"limit of the cache to something reasonable... even on systems that give "
-"OpenShot huge amounts of RAM to work with."
+"Maximum number of frames the playback caching thread prepares, even when the"
+" memory budget could hold more."
 msgstr ""
-"Dette er en overstyring av det totale antallet bilder som kan bufres av vår "
-"buffertråd. Standardverdien er 600 bilder, men selv om du gir OpenShot en "
-"stor mengde RAM til bufferstørrelsen, vil dette overstyre maks antall "
-"bufrede bilder. Grunnen er at når forhåndsvisningsvinduet er veldig lite og "
-"bufferstørrelsen er satt veldig høyt, kan OpenShot beregne at vi kan bufre "
-"30 000 bilder eller noe lignende, noe som vil bruke mye CPU og føre til "
-"treghet i systemet. Denne innstillingen er laget for å begrense den øvre "
-"grensen for bufferen til noe rimelig, selv på systemer som gir OpenShot "
-"store mengder RAM."
+"Maksimalt antall rammer som avspillingsbuffertråden forbereder, selv når "
+"minnebudsjettet kunne romme flere."
+
+#: ../preferences.rst:348
+msgid ""
+"The default memory budget is **768 MB**, with **900** max frames. The memory"
+" budget, frame-count limit, preview size, and remaining video all affect how"
+" far ahead OpenShot can cache. Increasing only the memory budget may not "
+"lengthen the cached region. Larger previews need more memory per frame in "
+"both CPU and Vulkan modes."
+msgstr ""
+"Standard minnebudsjett er **768 MB**, med maks **900** rammer. "
+"Minnebudsjettet, grensen for antall rammer, forhåndsvisningsstørrelsen og "
+"gjenværende video påvirker hvor langt fremover OpenShot kan bufre. Å øke "
+"bare minnebudsjettet forlenger ikke nødvendigvis det bufrede området. Større"
+" forhåndsvisninger krever mer minne per ramme i både CPU- og Vulkan-modus."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:308
-msgid ""
-"OpenShot's default cache settings now target a balanced preview experience: "
-"roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
-" and **900** max frames. In practice, this improves scrubbing and seek "
-"behavior while reducing stale preview frames on slower systems."
-msgstr ""
-"OpenShots standardinnstillinger for cache sikter nå mot en balansert "
-"forhåndsvisningsopplevelse: omtrent **50 % bak / 50 % foran** "
-"avspillingshodet, **768 MB** cache-minne og **900** maks bilder. I praksis "
-"forbedrer dette skrubbing og søk, samtidig som utdaterte "
-"forhåndsvisningsbilder reduseres på tregere systemer."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:314
+#: ../preferences.rst:355
 msgid "Performance"
 msgstr "Ytelse"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:317
+#: ../preferences.rst:358
 msgid ""
-"Please keep in mind that GPU hardware acceleration is experimental at the "
-"moment. OpenShot supports both decoding and encoding acceleration. For more "
-"information take a look at our `Github HW-ACCEL Doc "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"NOTE: On systems with older graphics cards, hardware acceleration may not "
-"always be faster than CPU encoding."
+"Use :guilabel:`Automatic (Vulkan)` for supported GPU video processing, or "
+"choose :guilabel:`CPU compatibility mode` for CPU video processing. "
+"Availability depends on your graphics hardware, driver, and OpenShot build. "
+"Restart OpenShot after changing either :guilabel:`GPU processing` or "
+":guilabel:`Preferred GPU`."
 msgstr ""
-"Vennligst husk at GPU-maskinvareakselerasjon for øyeblikket er "
-"eksperimentell. OpenShot støtter både dekoding og koding med akselerasjon. "
-"For mer informasjon, se vår `Github HW-ACCEL Doc "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"MERK: På systemer med eldre grafikkort kan maskinvareakselerasjon ikke "
-"alltid være raskere enn CPU-koding."
+"Bruk :guilabel:`Automatisk (Vulkan)` for støttet GPU-videobehandling, eller "
+"velg :guilabel:`CPU-kompatibilitetsmodus` for CPU-videobehandling. "
+"Tilgjengelighet avhenger av grafikkmaskinvaren, driveren og OpenShot-"
+"versjonen din. Start OpenShot på nytt etter å ha endret enten "
+":guilabel:`GPU-behandling` eller :guilabel:`Foretrukket GPU`."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:327
-msgid "Hardware Decoder Mode"
-msgstr "Maskinvaredekoder-modus"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:328
+#: ../preferences.rst:363
 msgid ""
-"Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
-"the selected decoder mode."
+"Reading video, applying effects, and encoding an export are separate steps. "
+"Accelerating one does not guarantee that the others use the GPU. Export "
+"encoding is selected separately; see :ref:`export_hardware_accel_ref`."
 msgstr ""
-"Velg maskinvaredekoder-bakenden som skal brukes. Bruk :guilabel:`Test` for å"
-" verifisere valgt dekodermodus."
+"Lesing av video, bruk av effekter og koding av eksport er separate trinn. Å "
+"akselerere ett trinn garanterer ikke at de andre bruker GPU. Eksportkoding "
+"velges separat; se :ref:`export_hardware_accel_ref`."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:329
-msgid "Hardware Decoder Graphics Card"
-msgstr "Maskinvaredekoder grafikkort"
+#: ../preferences.rst:372
+msgid "GPU processing"
+msgstr "GPU-behandling"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:330
-msgid "Choose which GPU device is used for hardware decoding."
-msgstr "Velg hvilken GPU-enhet som brukes til maskinvaredekoding."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:331
-msgid "Hardware Encoder Graphics Card"
-msgstr "Maskinvarekoder grafikkort"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:332
-msgid "Choose which GPU device is used for hardware encoding."
-msgstr "Velg hvilken GPU-enhet som brukes til maskinvarekoding."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:333
-msgid "OMP Threads"
-msgstr "OMP-tråder"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:334
+#: ../preferences.rst:373
 msgid ""
-"Number of OpenMP worker threads used by performance-sensitive processing."
-msgstr "Antall OpenMP-arbeidertråder brukt for ytelsesfølsom behandling."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:335
-msgid "FFmpeg Threads"
-msgstr "FFmpeg-tråder"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:336
-msgid "Number of FFmpeg threads used for decoding/encoding."
-msgstr "Antall FFmpeg-tråder brukt til dekoding/koding."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:337
-msgid "Hardware Decoder Max Width (0 = Default)"
-msgstr "Maks bredde for maskinvaredekoder (0 = standard)"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:338
-msgid ""
-"Optional maximum width for hardware decoding. Use ``0`` for no explicit "
-"limit."
+"Automatic (Vulkan) enables supported GPU video processing. CPU compatibility"
+" mode uses CPU video processing. Restart after changing this setting."
 msgstr ""
-"Valgfri maksimal bredde for maskinvaredekoding. Bruk ``0`` for ingen "
-"eksplisitt grense."
+"Automatisk (Vulkan) aktiverer støttet GPU-videobehandling. CPU-"
+"kompatibilitetsmodus bruker CPU-videobehandling. Start på nytt etter å ha "
+"endret denne innstillingen."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:339
-msgid "Hardware Decoder Max Height (0 = Default)"
-msgstr "Maks høyde for maskinvaredekoder (0 = standard)"
+#: ../preferences.rst:374
+msgid "Preferred GPU"
+msgstr "Foretrukket GPU"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:340
+#: ../preferences.rst:375
 msgid ""
-"Optional maximum height for hardware decoding. Use ``0`` for no explicit "
-"limit."
+"Leave Automatic (recommended) selected to try available GPUs, or select a "
+"specific GPU for Vulkan video processing. Restart after changing this "
+"setting."
 msgstr ""
-"Valgfri maksimal høyde for maskinvaredekoding. Bruk ``0`` for ingen "
-"eksplisitt grense."
+"La Automatisk (anbefalt) være valgt for å prøve tilgjengelige GPUer, eller "
+"velg en spesifikk GPU for Vulkan-videobehandling. Start på nytt etter å ha "
+"endret denne innstillingen."
+
+#: ../preferences.rst:376
+msgid "CPU Processing Threads"
+msgstr "CPU-behandlingstråder"
+
+#: ../preferences.rst:377
+msgid ""
+"Number of CPU workers used for effects and other processing. More threads "
+"are not always faster."
+msgstr ""
+"Antall CPU-arbeidere som brukes til effekter og annen behandling. Flere "
+"tråder er ikke alltid raskere."
+
+#: ../preferences.rst:378
+msgid "CPU Video Codec Threads"
+msgstr "CPU-videokodekstråder"
+
+#: ../preferences.rst:379
+msgid "Number of CPU workers used by video codecs for decoding and encoding."
+msgstr ""
+"Antall CPU-arbeidere som brukes av videokodeker for dekoding og koding."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:341
+#: ../preferences.rst:380
 msgid "Use Blender GPU rendering for Animated Titles"
 msgstr "Bruk Blender GPU-rendering for animerte titler"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:342
+#: ../preferences.rst:381
 msgid "Enable GPU rendering for Blender-based animated titles."
 msgstr "Aktiver GPU-rendering for Blender-baserte animerte titler."
 
+#: ../preferences.rst:386
+msgid "Choosing a GPU"
+msgstr "Valg av GPU"
+
+#: ../preferences.rst:388
+msgid ""
+"**Recommended:** leave :guilabel:`GPU processing` on :guilabel:`Automatic "
+"(Vulkan)` and :guilabel:`Preferred GPU` on :guilabel:`Automatic "
+"(recommended)`."
+msgstr ""
+"**Anbefalt:** la :guilabel:`GPU-behandling` stå på :guilabel:`Automatisk "
+"(Vulkan)` og :guilabel:`Foretrukket GPU` på :guilabel:`Automatisk "
+"(anbefalt)`."
+
+#: ../preferences.rst:391
+msgid ""
+"OpenShot tries discrete GPUs before integrated GPUs and uses the first one "
+"that works."
+msgstr ""
+"OpenShot prøver diskrete GPUer før integrerte GPUer og bruker den første som"
+" fungerer."
+
+#: ../preferences.rst:392
+msgid "If no compatible GPU is available, OpenShot uses the CPU."
+msgstr "Hvis ingen kompatibel GPU er tilgjengelig, bruker OpenShot CPU."
+
+#: ../preferences.rst:393
+msgid ""
+"To use a particular GPU, select its name under :guilabel:`Preferred GPU`. If"
+" it cannot be used, OpenShot uses the CPU instead."
+msgstr ""
+"For å bruke en bestemt GPU, velg navnet under :guilabel:`Foretrukket GPU`. "
+"Hvis den ikke kan brukes, bruker OpenShot CPU i stedet."
+
+#: ../preferences.rst:395
+msgid "**Restart OpenShot after changing either setting.**"
+msgstr "**Start OpenShot på nytt etter å ha endret en av innstillingene.**"
+
+#: ../preferences.rst:397
+msgid ""
+"Open :ref:`gpu_inspector_ref` to see the selected GPU and its activity. "
+"OpenShot uses one GPU for video processing; it does not combine GPUs. For "
+"laptops with more than one GPU, see :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"Åpne :ref:`gpu_inspector_ref` for å se valgt GPU og dens aktivitet. OpenShot"
+" bruker én GPU til videobehandling; den kombinerer ikke GPUer. For bærbare "
+"med mer enn én GPU, se :ref:`gpu_hybrid_graphics_ref`."
+
+#: ../preferences.rst:403
+msgid "When the CPU Is Used"
+msgstr "Når CPU brukes"
+
+#: ../preferences.rst:405
+msgid ""
+"OpenShot can use the GPU for some tasks and the CPU for others. For example,"
+" a video may need CPU decoding while its effects still run on the GPU. **An "
+"amber indicator does not mean GPU acceleration is off.**"
+msgstr ""
+"OpenShot kan bruke GPU for noen oppgaver og CPU for andre. For eksempel kan "
+"en video trenge CPU-dekoding mens effektene fortsatt kjører på GPU. **En "
+"oransje indikator betyr ikke at GPU-akselerasjon er av.**"
+
+#: ../preferences.rst:408
+msgid ""
+"OpenShot falls back to CPU processing when a format or driver needs it. If "
+"playback becomes unstable, try :guilabel:`CPU compatibility mode` and "
+"restart. After a graphics-driver reset, restart OpenShot before trying GPU "
+"processing again. See :ref:`gpu_playback_problems_ref`."
+msgstr ""
+"OpenShot går tilbake til CPU-behandling når et format eller en driver krever"
+" det. Hvis avspillingen blir ustabil, prøv :guilabel:`CPU-"
+"kompatibilitetsmodus` og start på nytt. Etter en grafikkdriver-"
+"tilbakestilling, start OpenShot på nytt før du prøver GPU-behandling igjen. "
+"Se :ref:`gpu_playback_problems_ref`."
+
+#: ../preferences.rst:415
+msgid "Intel GPUs"
+msgstr "Intel GPUer"
+
+#: ../preferences.rst:417
+msgid ""
+"Intel graphics can still accelerate supported effects, preview, and exports."
+" To avoid known decoding problems, OpenShot reads these videos using the "
+"CPU:"
+msgstr ""
+"Intel-grafikk kan fortsatt akselerere støttede effekter, forhåndsvisning og "
+"eksport. For å unngå kjente dekodingsproblemer leser OpenShot disse videoene"
+" med CPU:"
+
+#: ../preferences.rst:420
+msgid "**AV1 videos** on Intel GPUs."
+msgstr "**AV1-videoer** på Intel GPUer."
+
+#: ../preferences.rst:421
+msgid "**Certain H.264 videos**, including some GoPro recordings."
+msgstr "**Visse H.264-videoer**, inkludert noen GoPro-opptak."
+
+#: ../preferences.rst:423
+msgid ""
+"These safeguards are enabled by default on Windows and Linux. Leave them "
+"enabled for normal editing; updating your driver does not turn them off. If "
+"you see green or corrupted video, follow :ref:`gpu_intel_windows_ref`."
+msgstr ""
+"Disse sikkerhetsmekanismene er aktivert som standard på Windows og Linux. La"
+" dem være aktivert for normal redigering; oppdatering av driveren slår dem "
+"ikke av. Hvis du ser grønn eller ødelagt video, følg "
+":ref:`gpu_intel_windows_ref`."
+
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:347
+#: ../preferences.rst:430
 msgid "Keyboard"
 msgstr "Tastatur"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:350
+#: ../preferences.rst:433
 msgid ""
 "This section allows you to view and customize hotkeys for various actions in"
 " the application. Here, you can assign and manage multiple shortcuts for the"
@@ -1179,7 +1334,7 @@ msgstr ""
 "handling og gjenopprette standard snarveier om nødvendig."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:353
+#: ../preferences.rst:436
 msgid ""
 "**Assign Multiple Shortcuts**: You can assign multiple keyboard shortcuts to"
 " the same action by separating them with a pipe (``|``) delimiter. This "
@@ -1191,7 +1346,7 @@ msgstr ""
 " konfigurere så mange snarveier du trenger for hver handling."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:356
+#: ../preferences.rst:439
 msgid ""
 "**Immediate Application**: No restart is required after adjusting keyboard "
 "shortcuts. Changes are applied immediately, so you can start using your "
@@ -1202,7 +1357,7 @@ msgstr ""
 " de oppdaterte snarveiene med en gang."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:359
+#: ../preferences.rst:442
 msgid ""
 "**Restore Default Shortcuts**: If needed, you can reset all keyboard "
 "shortcuts to their default settings by clicking on the :guilabel:`Restore "
@@ -1215,7 +1370,7 @@ msgstr ""
 "Innstillinger-skjermen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:362
+#: ../preferences.rst:445
 msgid ""
 "**Unique Shortcuts**: Each keyboard shortcut must be unique. If there are "
 "any duplicate shortcuts, they will be highlighted in **red** and will not "
@@ -1226,7 +1381,7 @@ msgstr ""
 "konflikten er løst."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:366
+#: ../preferences.rst:449
 msgid ""
 "For more detailed information on how to use and customize keyboard "
 "shortcuts, see :ref:`keyboard_shortcut_ref`."
@@ -1235,12 +1390,12 @@ msgstr ""
 "hurtigtaster, se :ref:`keyboard_shortcut_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:369
+#: ../preferences.rst:452
 msgid "Location"
 msgstr "Plassering"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:373
+#: ../preferences.rst:456
 msgid ""
 "Default file path locations for saving/opening projects, importing files, "
 "and exporting videos can be configured here. This can save you time by "
@@ -1253,44 +1408,44 @@ msgstr ""
 "(alternativer beskrevet nedenfor)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "File Import"
 msgstr "Filimport"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "Default folder to choose when importing a file"
 msgstr "Standardmappe som velges ved import av fil"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Save or Open Project"
 msgstr "Lagre eller åpne prosjekt"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Default folder to choose when saving or opening a project file"
 msgstr "Standardmappe som velges ved lagring eller åpning av prosjektfil"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Video Export"
 msgstr "Videoeksport"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Default folder to choose when exporting a video"
 msgstr "Standardmappe som velges ved eksport av video"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Unsaved Project Assets Folder"
 msgstr "Mappe for usparede prosjektressurser"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Folder for assets created before a project is saved (restart required)"
 msgstr "Mappe for ressurser opprettet før et prosjekt lagres (krever omstart)"
 
-#: ../doc/preferences.rst:389
+#: ../preferences.rst:472
 msgid ""
 "On Linux, the unsaved assets folder defaults to ``~/Videos/.openshot-tmp`` "
 "when ``~/Videos`` exists and the hidden child folder is writable. Otherwise,"
@@ -1311,17 +1466,17 @@ msgstr ""
 "gjenoppretting, så ikke slett mappen som vanlig midlertidig cache-data."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:401
+#: ../preferences.rst:484
 msgid "Values"
 msgstr "Verdier"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid "**Recent Folder**"
 msgstr "**Siste mappe**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid ""
 "The last folder used for this same operation. Project folders, Import "
 "folders, and Export folders are tracked separately."
@@ -1330,12 +1485,12 @@ msgstr ""
 "importmapper og eksportmapper spores separat."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid "**Project Folder**"
 msgstr "**Prosjektmappe**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid ""
 "The current project folder (or the user's home folder, if the project is not"
 " yet saved)"
@@ -1344,43 +1499,41 @@ msgstr ""
 "ikke er lagret ennå)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:410
+#: ../preferences.rst:493
 msgid "Advanced"
 msgstr "Avansert"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:414
+#: ../preferences.rst:497
 msgid "The Advanced tab includes ComfyUI integration and debugging options."
 msgstr ""
 "Avansert-fanen inkluderer ComfyUI-integrasjon og feilsøkingsalternativer."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:423
+#: ../preferences.rst:506
 msgid "Comfy UI URL"
 msgstr "Comfy UI URL"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:424
+#: ../preferences.rst:507
 msgid "``http://127.0.0.1:8188``"
 msgstr "``http://127.0.0.1:8188``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:425
+#: ../preferences.rst:508
 msgid "URL of your local or remote ComfyUI server"
 msgstr "URL til din lokale eller eksterne ComfyUI-server"
 
-#: ../doc/preferences.rst:426
+#: ../preferences.rst:509
 msgid "User Interface Debug Logging"
 msgstr "Feilsøkingslogg for brukergrensesnitt"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:427 ../doc/preferences.rst:430
-#: ../doc/preferences.rst:436
-#, fuzzy
+#: ../preferences.rst:510 ../preferences.rst:513 ../preferences.rst:519
 msgid "Disabled"
-msgstr "Aktivert"
+msgstr "Deaktivert"
 
-#: ../doc/preferences.rst:428
+#: ../preferences.rst:511
 msgid ""
 "Record interface and project details in ``openshot-qt.log``. The matching "
 "``--debug-ui`` (or ``--debug``) argument enables these details for one "
@@ -1390,11 +1543,11 @@ msgstr ""
 "tilsvarende ``--debug-ui`` (eller ``--debug``) argumentet aktiverer disse "
 "detaljene for én oppstart, inkludert terminalutdata. Se :ref:`logging_ref`."
 
-#: ../doc/preferences.rst:429
+#: ../preferences.rst:512
 msgid "Video & Audio Engine Debug Logging"
 msgstr "Feilsøkingslogg for video- og lydmotor"
 
-#: ../doc/preferences.rst:431
+#: ../preferences.rst:514
 msgid ""
 "Record video and audio processing details in ``libopenshot.log``. The "
 "matching ``--debug-engine`` argument enables these details for one launch, "
@@ -1407,31 +1560,31 @@ msgstr ""
 "er ferdig. Se :ref:`logging_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:432
+#: ../preferences.rst:515
 msgid "Send Anonymous Metrics and Errors"
 msgstr "Send anonyme målinger og feil"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:434
+#: ../preferences.rst:517
 msgid "Send anonymous telemetry and error reports"
 msgstr "Send anonyme telemetri- og feilrapporter"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:435
+#: ../preferences.rst:518
 msgid "Show Playback Performance (FPS)"
 msgstr "Vis avspillingsytelse (FPS)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:437
+#: ../preferences.rst:520
 msgid "Display live FPS in preview playback"
 msgstr "Vis live FPS under forhåndsvisningsavspilling"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:438
+#: ../preferences.rst:521
 msgid "Show Export Dialog when Finished"
 msgstr "Vis eksportdialog når ferdig"
 
-#: ../doc/preferences.rst:440
+#: ../preferences.rst:523
 msgid ""
 "Display the Export Video window when export completes, with a summary of the"
 " result. See :ref:`export_complete_ref`."
@@ -1439,15 +1592,15 @@ msgstr ""
 "Vis vinduet Eksporter video når eksporten er fullført, med en oppsummering "
 "av resultatet. Se :ref:`export_complete_ref`."
 
-#: ../doc/preferences.rst:441
+#: ../preferences.rst:524
 msgid "Celebrate Exports"
 msgstr "Feire eksporteringer"
 
-#: ../doc/preferences.rst:442
+#: ../preferences.rst:525
 msgid "First Export"
 msgstr "Første eksport"
 
-#: ../doc/preferences.rst:443
+#: ../preferences.rst:526
 msgid ""
 "Show a burst of confetti when an export succeeds: on the ``First Export`` "
 "only, on ``Every Export``, or ``Never``"
@@ -1456,7 +1609,7 @@ msgstr ""
 "``Hver eksport``, eller ``Aldri``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:445
+#: ../preferences.rst:528
 msgid ""
 "The ComfyUI **Check** button updates an inline status icon: green checkmark "
 "for success, red icon for failure. If OpenShot cannot reach this server, AI "
@@ -1469,12 +1622,12 @@ msgstr ""
 "krav og arbeidsflytvalg."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:452
+#: ../preferences.rst:535
 msgid "Reset (Default Values)"
 msgstr "Tilbakestill (standardverdier)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:454
+#: ../preferences.rst:537
 msgid ""
 "To reset **all** preferences to their default values, please delete the "
 "``openshot.settings`` file and re-launch OpenShot. The settings file can be "
@@ -1492,7 +1645,7 @@ msgstr ""
 "med standardverdier."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:459
+#: ../preferences.rst:542
 msgid ""
 "Optionally, you can delete the entire ``.openshot_qt/`` folder and re-launch"
 " OpenShot. However, please make a **backup** of any customized folders: "
@@ -1507,7 +1660,7 @@ msgstr ""
 "dine eksisterende prosjekter (``*.osp`` filer)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:464
+#: ../preferences.rst:547
 msgid ""
 "Deleting the ``.openshot_qt/`` folder is the quickest method to restore "
 "OpenShot preferences and settings to their Default values (i.e. also called "
@@ -1523,6 +1676,217 @@ msgstr ""
 " Se vår `trinnvise veiledning <https://github.com/OpenShot/openshot-"
 "qt/wiki/Clean-Installation-of-OpenShot>`_ for mer informasjon om **rene "
 "installasjoner** av OpenShot."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "To recover a corrupt or broken ``*.osp`` project file, use the "
+#~ ":guilabel:`File->Recovery` menu on the main window after opening your "
+#~ "project. If available, a list of matching project versions from the recovery"
+#~ " folder are listed in chronological order (most recent one at the top). This"
+#~ " will automatically rename your current project file to ``{project-"
+#~ "name}-{time}-backup.osp``, and replace it with the recovery project file. "
+#~ "You can repeat this process until you find the correct recovery project. "
+#~ "NOTE: If for some unexpected reason the recovery process fails, you can "
+#~ "always rename the \"-backup.osp\" file to the original project file name to "
+#~ "restore it."
+#~ msgstr ""
+#~ "For å gjenopprette en korrupt eller ødelagt ``*.osp`` prosjektfil, bruk "
+#~ ":guilabel:`Fil->Gjenoppretting`-menyen i hovedvinduet etter at du har åpnet "
+#~ "prosjektet ditt. Hvis tilgjengelig, listes en liste over matchende "
+#~ "prosjektversjoner fra gjenopprettingsmappen i kronologisk rekkefølge (den "
+#~ "nyeste øverst). Dette vil automatisk gi nytt navn til din nåværende "
+#~ "prosjektfil til ``{project-name}-{time}-backup.osp``, og erstatte den med "
+#~ "gjenopprettingsprosjektfilen. Du kan gjenta denne prosessen til du finner "
+#~ "riktig gjenopprettingsprosjekt. MERK: Hvis gjenopprettingsprosessen av en "
+#~ "eller annen uventet grunn mislykkes, kan du alltid gi filen \"-backup.osp\" "
+#~ "nytt navn til det opprinnelige prosjektfilnavnet for å gjenopprette den."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Cache settings can be adjusted to make real-time playback faster or less CPU"
+#~ " intensive. The cache is used to store image and audio data for each frame "
+#~ "of video requested. The more frames that are cached, the smoother the real-"
+#~ "time playback will be. However, the more that needs to be cached requires "
+#~ "more CPU to generate the cache. There is a balance, and the default settings"
+#~ " provide a generally sane set of cache values, which should allow most "
+#~ "computers to playback video and audio smoothly. See :ref:`playback_ref`."
+#~ msgstr ""
+#~ "Cache-innstillinger kan justeres for å gjøre sanntidsavspilling raskere "
+#~ "eller mindre CPU-krevende. Cache brukes til å lagre bilde- og lyddata for "
+#~ "hver videoramme som etterspørres. Jo flere rammer som caches, desto jevnere "
+#~ "blir sanntidsavspillingen. Men jo mer som må caches, krever mer CPU for å "
+#~ "generere cachen. Det er en balanse, og standardinnstillingene gir et "
+#~ "generelt fornuftig sett med cache-verdier, som bør tillate de fleste "
+#~ "datamaskiner å spille av video og lyd jevnt. Se :ref:`playback_ref`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Choose between Memory or Disk caching (memory caching is preferred). Disk "
+#~ "caching writes image data to the hard disk for later retrieving, and works "
+#~ "best with an SSD."
+#~ msgstr ""
+#~ "Velg mellom minne- eller diskcache (minnecache foretrekkes). Diskcache "
+#~ "skriver billeddata til harddisken for senere henting, og fungerer best med "
+#~ "SSD."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "How many MB are set aside for cache related data. Larger numbers are not "
+#~ "always better, since it takes more CPU to generate more frames to fill the "
+#~ "cache."
+#~ msgstr ""
+#~ "Hvor mange MB som settes av til cache-relaterte data. Større tall er ikke "
+#~ "alltid bedre, siden det krever mer CPU å generere flere rammer for å fylle "
+#~ "cachen."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Minimum # of frames that must be cached before playback begins. The larger "
+#~ "the #, the larger the wait before playback begins."
+#~ msgstr ""
+#~ "Minimum antall rammer som må caches før avspilling starter. Jo større "
+#~ "antall, desto lengre ventetid før avspilling starter."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Maximum # of frames that can be cached during playback (in front of the "
+#~ "playhead). The larger the #, the more CPU is required to cache ahead - vs "
+#~ "display the already cached frames."
+#~ msgstr ""
+#~ "Maksimalt antall bilder som kan bufres under avspilling (foran "
+#~ "avspillingshodet). Jo større antall, desto mer CPU kreves for å bufre "
+#~ "fremover i stedet for å vise allerede bufrede bilder."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Between 0.0 and 1.0. This represents how much % we cache ahead of the "
+#~ "playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
+#~ "playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+#~ msgstr ""
+#~ "Mellom 0,0 og 1,0. Dette representerer hvor mye % vi bufrer foran "
+#~ "avspillingshodet. For eksempel vil 0,5 bufre 50 % bak og 50 % foran "
+#~ "avspillingshodet. 0,8 vil bufre 20 % bak og 80 % foran avspillingshodet."
+
+# Translated with gpt-4.1-mini
+#, fuzzy
+#~ msgid ""
+#~ "This is an override on the total allowed frames that can be cached by our "
+#~ "caching thread. It defaults to 900 frames, but even if you give a huge "
+#~ "amount of RAM to OpenShot's cache size, this will override the max # of "
+#~ "frames cached. The reason is... sometimes when the preview window is very "
+#~ "small, and the cache size is set very high, OpenShot might calculate that we"
+#~ " can cache 30,000 frames, or something silly which will take a huge amount "
+#~ "of CPU, lagging the system. This setting is designed to clamp the upper "
+#~ "limit of the cache to something reasonable... even on systems that give "
+#~ "OpenShot huge amounts of RAM to work with."
+#~ msgstr ""
+#~ "Dette er en overstyring av det totale antallet bilder som kan bufres av vår "
+#~ "buffertråd. Standardverdien er 600 bilder, men selv om du gir OpenShot en "
+#~ "stor mengde RAM til bufferstørrelsen, vil dette overstyre maks antall "
+#~ "bufrede bilder. Grunnen er at når forhåndsvisningsvinduet er veldig lite og "
+#~ "bufferstørrelsen er satt veldig høyt, kan OpenShot beregne at vi kan bufre "
+#~ "30 000 bilder eller noe lignende, noe som vil bruke mye CPU og føre til "
+#~ "treghet i systemet. Denne innstillingen er laget for å begrense den øvre "
+#~ "grensen for bufferen til noe rimelig, selv på systemer som gir OpenShot "
+#~ "store mengder RAM."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot's default cache settings now target a balanced preview experience: "
+#~ "roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
+#~ " and **900** max frames. In practice, this improves scrubbing and seek "
+#~ "behavior while reducing stale preview frames on slower systems."
+#~ msgstr ""
+#~ "OpenShots standardinnstillinger for cache sikter nå mot en balansert "
+#~ "forhåndsvisningsopplevelse: omtrent **50 % bak / 50 % foran** "
+#~ "avspillingshodet, **768 MB** cache-minne og **900** maks bilder. I praksis "
+#~ "forbedrer dette skrubbing og søk, samtidig som utdaterte "
+#~ "forhåndsvisningsbilder reduseres på tregere systemer."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please keep in mind that GPU hardware acceleration is experimental at the "
+#~ "moment. OpenShot supports both decoding and encoding acceleration. For more "
+#~ "information take a look at our `Github HW-ACCEL Doc "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "NOTE: On systems with older graphics cards, hardware acceleration may not "
+#~ "always be faster than CPU encoding."
+#~ msgstr ""
+#~ "Vennligst husk at GPU-maskinvareakselerasjon for øyeblikket er "
+#~ "eksperimentell. OpenShot støtter både dekoding og koding med akselerasjon. "
+#~ "For mer informasjon, se vår `Github HW-ACCEL Doc "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "MERK: På systemer med eldre grafikkort kan maskinvareakselerasjon ikke "
+#~ "alltid være raskere enn CPU-koding."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Mode"
+#~ msgstr "Maskinvaredekoder-modus"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
+#~ "the selected decoder mode."
+#~ msgstr ""
+#~ "Velg maskinvaredekoder-bakenden som skal brukes. Bruk :guilabel:`Test` for å"
+#~ " verifisere valgt dekodermodus."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Graphics Card"
+#~ msgstr "Maskinvaredekoder grafikkort"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware decoding."
+#~ msgstr "Velg hvilken GPU-enhet som brukes til maskinvaredekoding."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Encoder Graphics Card"
+#~ msgstr "Maskinvarekoder grafikkort"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware encoding."
+#~ msgstr "Velg hvilken GPU-enhet som brukes til maskinvarekoding."
+
+# Translated with gpt-4.1-mini
+#~ msgid "OMP Threads"
+#~ msgstr "OMP-tråder"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Number of OpenMP worker threads used by performance-sensitive processing."
+#~ msgstr "Antall OpenMP-arbeidertråder brukt for ytelsesfølsom behandling."
+
+# Translated with gpt-4.1-mini
+#~ msgid "FFmpeg Threads"
+#~ msgstr "FFmpeg-tråder"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Number of FFmpeg threads used for decoding/encoding."
+#~ msgstr "Antall FFmpeg-tråder brukt til dekoding/koding."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Width (0 = Default)"
+#~ msgstr "Maks bredde for maskinvaredekoder (0 = standard)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum width for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr ""
+#~ "Valgfri maksimal bredde for maskinvaredekoding. Bruk ``0`` for ingen "
+#~ "eksplisitt grense."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Height (0 = Default)"
+#~ msgstr "Maks høyde for maskinvaredekoder (0 = standard)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum height for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr ""
+#~ "Valgfri maksimal høyde for maskinvaredekoding. Bruk ``0`` for ingen "
+#~ "eksplisitt grense."
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

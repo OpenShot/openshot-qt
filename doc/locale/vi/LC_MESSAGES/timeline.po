@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:23
+#: ../timeline.rst:23
 msgid "Timeline"
 msgstr "Dòng thời gian"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:25
+#: ../timeline.rst:25
 msgid ""
 "The timeline is where your video comes together. You arrange clips, trim "
 "them, layer visuals, and make timing decisions here. If you are new to "
@@ -38,7 +38,7 @@ msgstr ""
 "từ trái sang phải: những khoảnh khắc trước ở bên trái, những khoảnh khắc sau"
 " ở bên phải."
 
-#: ../doc/timeline.rst:32
+#: ../timeline.rst:32
 msgid ""
 "If you are just getting started, read :ref:`quick_tutorial_ref` first, then "
 "come back here for more detail. For a labeled breakdown of toolbar controls,"
@@ -56,42 +56,42 @@ msgstr ""
 "tiêu."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:40
+#: ../timeline.rst:40
 msgid "Timeline Basics"
 msgstr "Những điều cơ bản về dòng thời gian"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:42
+#: ../timeline.rst:42
 msgid "These terms are used often in this guide:"
 msgstr "Những thuật ngữ này thường được sử dụng trong hướng dẫn này:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:48
+#: ../timeline.rst:48
 msgid "Term"
 msgstr "Thuật ngữ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:48
+#: ../timeline.rst:48
 msgid "Meaning"
 msgstr "Ý nghĩa"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:50
+#: ../timeline.rst:50
 msgid "Playhead"
 msgstr "Đầu phát"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:50
+#: ../timeline.rst:50
 msgid "The red line that shows your current time position."
 msgstr "Đường màu đỏ hiển thị vị trí thời gian hiện tại của bạn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:51
+#: ../timeline.rst:51
 msgid "Track"
 msgstr "Dòng"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:51
+#: ../timeline.rst:51
 msgid ""
 "A horizontal layer that holds clips (top tracks appear above lower tracks)."
 msgstr ""
@@ -99,55 +99,55 @@ msgstr ""
 " dưới)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:52
+#: ../timeline.rst:52
 msgid "Clip"
 msgstr "Đoạn clip"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:52
+#: ../timeline.rst:52
 msgid "A video, audio, or image item placed on a track."
 msgstr "Một mục video, âm thanh hoặc hình ảnh được đặt trên dòng."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:53
+#: ../timeline.rst:53
 msgid "Transition"
 msgstr "Chuyển cảnh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:53
+#: ../timeline.rst:53
 msgid "A blend between two overlapping clips."
 msgstr "Sự pha trộn giữa hai đoạn clip chồng lên nhau."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:54
+#: ../timeline.rst:54
 msgid "Marker"
 msgstr "Đánh dấu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:54
+#: ../timeline.rst:54
 msgid "A saved point in time you can jump back to quickly."
 msgstr "Một điểm thời gian đã lưu mà bạn có thể nhanh chóng quay lại."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:55
+#: ../timeline.rst:55
 msgid "Keyframe"
 msgstr "Khung khóa"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:55
+#: ../timeline.rst:55
 msgid "A saved value at a point in time (used for animation)."
 msgstr "Một giá trị đã lưu tại một thời điểm (dùng cho hoạt hình)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:58
+#: ../timeline.rst:58
 msgid "For a full glossary, see :ref:`glossary_ref`."
 msgstr "Để xem toàn bộ bảng thuật ngữ, xem :ref:`glossary_ref`."
 
-#: ../doc/timeline.rst:61
+#: ../timeline.rst:61
 msgid "Current Timecode"
 msgstr "Mã thời gian hiện tại"
 
-#: ../doc/timeline.rst:63
+#: ../timeline.rst:63
 msgid ""
 "The current timecode appears at the left side of the timeline ruler and "
 "shows the playhead's exact position. Click the timecode, enter a new value, "
@@ -157,7 +157,7 @@ msgstr ""
 "trí chính xác của đầu phát. Nhấp vào mã thời gian, nhập giá trị mới, và nhấn"
 " :kbd:`Enter` để di chuyển đầu phát đến khung hình đó."
 
-#: ../doc/timeline.rst:67
+#: ../timeline.rst:67
 msgid ""
 "Clear the field or enter ``0`` to jump to the start of the timeline. Press "
 ":kbd:`Up` or :kbd:`Down` to step the selected timecode segment; hold "
@@ -170,39 +170,39 @@ msgstr ""
 ":kbd:`Ctrl` để bước một giây. Nhấn :kbd:`Esc` để hủy."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:73
+#: ../timeline.rst:73
 msgid "Common Timeline Tasks"
 msgstr "Các tác vụ thường gặp trên dòng thời gian"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:75
+#: ../timeline.rst:75
 msgid "Most editing sessions follow a similar flow:"
 msgstr "Hầu hết các phiên chỉnh sửa đều theo một quy trình tương tự:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:77
+#: ../timeline.rst:77
 msgid "Add media to the project using :ref:`import_files_ref`."
 msgstr "Thêm phương tiện vào dự án bằng cách sử dụng :ref:`import_files_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:78
+#: ../timeline.rst:78
 msgid "Drag files from the project panel onto timeline tracks."
 msgstr "Kéo các tệp từ bảng dự án lên các dòng thời gian."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:79
+#: ../timeline.rst:79
 msgid "Trim clip edges to remove extra content."
 msgstr "Cắt bớt mép đoạn clip để loại bỏ nội dung thừa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:80
+#: ../timeline.rst:80
 msgid "Move clips into order and stack tracks to build your scene."
 msgstr ""
 "Di chuyển các đoạn clip theo thứ tự và xếp chồng các dòng để xây dựng cảnh "
 "của bạn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:81
+#: ../timeline.rst:81
 msgid ""
 "Add transitions and effects where needed (:ref:`transitions_ref`, "
 ":ref:`effects_ref`)."
@@ -211,12 +211,12 @@ msgstr ""
 ":ref:`effects_ref`)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:82
+#: ../timeline.rst:82
 msgid "Preview and adjust timing (:ref:`playback_ref`)."
 msgstr "Xem trước và điều chỉnh thời gian (:ref:`playback_ref`)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:84
+#: ../timeline.rst:84
 msgid ""
 "Clip trimming, slicing, and clip context menu actions are covered in detail "
 "in :ref:`clips_ref`."
@@ -225,28 +225,28 @@ msgstr ""
 "trình bày chi tiết trong :ref:`clips_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:87
+#: ../timeline.rst:87
 msgid "Selecting Clips and Transitions"
 msgstr "Chọn đoạn clip và chuyển cảnh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:89
+#: ../timeline.rst:89
 msgid "Selection is one of the most important timeline skills:"
 msgstr ""
 "Việc chọn là một trong những kỹ năng quan trọng nhất trên dòng thời gian:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:91
+#: ../timeline.rst:91
 msgid "Click an item to select it."
 msgstr "Nhấp vào một mục để chọn nó."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:92
+#: ../timeline.rst:92
 msgid ":kbd:`Ctrl+Click` adds or removes items from selection."
 msgstr ":kbd:`Ctrl+Click` thêm hoặc loại bỏ mục khỏi lựa chọn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:93
+#: ../timeline.rst:93
 msgid ""
 ":kbd:`Shift+Click` selects a range between your anchor item and the clicked "
 "item."
@@ -254,34 +254,34 @@ msgstr ""
 ":kbd:`Shift+Click` chọn một phạm vi giữa mục neo của bạn và mục được nhấp."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:94
+#: ../timeline.rst:94
 msgid ":kbd:`Ctrl+Shift+Click` adds that range to your current selection."
 msgstr ""
 ":kbd:`Ctrl+Shift+Click` thêm phạm vi đó vào lựa chọn hiện tại của bạn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:95
+#: ../timeline.rst:95
 msgid ""
 ":kbd:`Alt+Click` ripple-selects from the clicked item to the end of the "
 "track."
 msgstr ":kbd:`Alt+Click` chọn liên tục từ mục được nhấp đến cuối dòng."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:96
+#: ../timeline.rst:96
 msgid "Drag an empty-area selection box to select multiple items."
 msgstr "Kéo một hộp chọn vùng trống để chọn nhiều mục."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:98
+#: ../timeline.rst:98
 msgid "See :ref:`clips_ref` for the full list and examples."
 msgstr "Xem :ref:`clips_ref` để biết danh sách đầy đủ và ví dụ."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:101
+#: ../timeline.rst:101
 msgid "Timeline Toolbar and Zoom"
 msgstr "Thanh công cụ dòng thời gian và Thu phóng"
 
-#: ../doc/timeline.rst:103
+#: ../timeline.rst:103
 msgid ""
 "The timeline toolbar helps with common navigation and editing actions "
 "(snapping, auto keyframes, retime, razor, markers, centering, and zoom)."
@@ -290,7 +290,7 @@ msgstr ""
 "phổ biến (bắt điểm, khung hình chính tự động, thay đổi thời gian, dao cạo, "
 "đánh dấu, căn giữa và phóng to)."
 
-#: ../doc/timeline.rst:106
+#: ../timeline.rst:106
 msgid ""
 "Use the diamond button to turn :ref:`auto_keyframes_ref` on or off. Leave it"
 " on to build animations as you edit, or turn it off to adjust existing "
@@ -300,7 +300,7 @@ msgstr ""
 " bật để tạo hoạt ảnh khi bạn chỉnh sửa, hoặc tắt để điều chỉnh các giá trị "
 "hiện có mà không thêm khung hình chính."
 
-#: ../doc/timeline.rst:109
+#: ../timeline.rst:109
 msgid ""
 "The :ref:`razor_tool_ref` shows a cut guide and timecode over the target "
 "clip. While paused, hovering also previews the cut frame without moving the "
@@ -315,7 +315,7 @@ msgstr ""
 "mục tiêu và độ dung sai snap như các chỉnh sửa timeline khác."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:115
+#: ../timeline.rst:115
 msgid ""
 "Tip: If timeline editing feels crowded, zoom in with the timeline slider to "
 "make small clip adjustments easier."
@@ -325,7 +325,7 @@ msgstr ""
 "hơn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:118
+#: ../timeline.rst:118
 msgid ""
 "You can also zoom the timeline with :kbd:`Ctrl+Scroll Wheel`. On the QWidget"
 " timeline, hold :kbd:`Ctrl` and drag with the middle mouse button for smooth"
@@ -336,33 +336,33 @@ msgstr ""
 "to mượt mà."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:123
+#: ../timeline.rst:123
 msgid "Tracks, Locking, and Inserting"
 msgstr "Các dòng, Khóa và Chèn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:125
+#: ../timeline.rst:125
 msgid "Tracks help organize your edit. A common setup is:"
 msgstr ""
 "Các dòng giúp tổ chức bản chỉnh sửa của bạn. Một thiết lập phổ biến là:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:127
+#: ../timeline.rst:127
 msgid "Top tracks: titles, overlays, logos, picture-in-picture"
 msgstr "Các dòng trên cùng: tiêu đề, lớp phủ, logo, hình ảnh trong hình"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:128
+#: ../timeline.rst:128
 msgid "Middle tracks: main video content"
 msgstr "Các dòng giữa: nội dung video chính"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:129
+#: ../timeline.rst:129
 msgid "Lower tracks: music and sound effects"
 msgstr "Các dòng dưới: nhạc và hiệu ứng âm thanh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:131
+#: ../timeline.rst:131
 msgid ""
 "You can lock tracks to protect them from accidental edits and use "
 "insert/ripple editing when you need later clips to move automatically."
@@ -371,7 +371,7 @@ msgstr ""
 "chỉnh sửa chèn/liên tục khi bạn cần các đoạn clip sau di chuyển tự động."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:134
+#: ../timeline.rst:134
 msgid ""
 "For track layout basics, see :ref:`tracks_ref`. For detailed clip editing "
 "behavior, see :ref:`clips_cutting_slicing_ref`."
@@ -379,7 +379,7 @@ msgstr ""
 "Để biết những điều cơ bản về bố cục dòng, xem :ref:`tracks_ref`. Để biết "
 "hành vi chỉnh sửa đoạn clip chi tiết, xem :ref:`clips_cutting_slicing_ref`."
 
-#: ../doc/timeline.rst:138
+#: ../timeline.rst:138
 msgid ""
 "For projects with many layers, choose **Minimal** or **Compact** under "
 "**Preferences → Timeline → Track Size** to see more tracks with less "
@@ -394,12 +394,12 @@ msgstr ""
 "được điều chỉnh. Xem :ref:`preferences_track_size_ref` để biết chi tiết."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:145
+#: ../timeline.rst:145
 msgid "Keyframes in the Timeline"
 msgstr "Khung khóa trong dòng thời gian"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:147
+#: ../timeline.rst:147
 msgid ""
 "Keyframes let you change values over time, such as position, scale, "
 "rotation, opacity, and effect settings."
@@ -408,7 +408,7 @@ msgstr ""
 "lệ, xoay, độ mờ và cài đặt hiệu ứng."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:150
+#: ../timeline.rst:150
 msgid ""
 "In the timeline keyframe panel, each row represents one animated property. "
 "You can:"
@@ -417,26 +417,26 @@ msgstr ""
 "được hoạt hình hóa. Bạn có thể:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:152
+#: ../timeline.rst:152
 msgid "Add a keyframe row for a property"
 msgstr "Thêm một hàng khung khóa cho một thuộc tính"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:153
+#: ../timeline.rst:153
 msgid "Insert new keyframes along the row"
 msgstr "Chèn các khung khóa mới dọc theo hàng"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:154
+#: ../timeline.rst:154
 msgid "Move keyframes to change timing"
 msgstr "Di chuyển các khung khóa để thay đổi thời gian"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:155
+#: ../timeline.rst:155
 msgid "Change interpolation to control motion style"
 msgstr "Thay đổi nội suy để điều khiển kiểu chuyển động"
 
-#: ../doc/timeline.rst:157
+#: ../timeline.rst:157
 msgid ""
 "Single-click a keyframe on a clip or in the keyframe panel to select it and "
 "move the playhead to its frame. This leaves the Properties dock open or "
@@ -448,8 +448,36 @@ msgstr ""
 "Thuộc tính mở hoặc đóng theo cách bạn đã sắp xếp. Nhấp đúp vào khung hình "
 "chính, hoặc nhấp chuột phải và chọn :guilabel:`Properties` để mở dock."
 
+#: ../timeline.rst:162
+msgid ""
+"To select several keyframes on selected clips, drag a rectangle from empty "
+"space across the keyframe icons along the clip bottoms. Selected icons have "
+"an outline. Hold :kbd:`Ctrl` to add to the selection. Press :kbd:`Delete` to"
+" remove the selected keyframes while keeping the clips. Selection includes "
+"keys whose icons are hidden at the current zoom level. With a keyframe panel"
+" open, you can drag its selection rectangle upward through the clip-edge "
+"icons to select both levels together. Selecting an icon on the clip also "
+"selects the keyframes at that moment across all rows in the panel. The "
+"highlighted icons show which keyframes will be affected. Drag a selected "
+"clip-edge icon to move the selection together, or press :kbd:`Delete` to "
+"remove it. If your rectangle contains no keyframes, it selects clips and "
+"transitions instead."
+msgstr ""
+"Để chọn nhiều khung hình chính trên các clip đã chọn, kéo một hình chữ nhật "
+"từ khoảng trống qua các biểu tượng khung hình chính dọc theo đáy clip. Các "
+"biểu tượng được chọn sẽ có viền. Giữ :kbd:`Ctrl` để thêm vào lựa chọn. Nhấn "
+":kbd:`Delete` để xóa các khung hình chính đã chọn mà vẫn giữ clip. Lựa chọn "
+"bao gồm các khung có biểu tượng bị ẩn ở mức thu phóng hiện tại. Khi bảng "
+"khung hình chính mở, bạn có thể kéo hình chữ nhật lựa chọn lên trên qua các "
+"biểu tượng mép clip để chọn cả hai cấp cùng lúc. Chọn một biểu tượng trên "
+"clip cũng chọn các khung hình chính tại thời điểm đó trên tất cả các hàng "
+"trong bảng. Các biểu tượng được tô sáng cho biết khung hình chính nào sẽ bị "
+"ảnh hưởng. Kéo một biểu tượng mép clip đã chọn để di chuyển lựa chọn cùng "
+"nhau, hoặc nhấn :kbd:`Delete` để xóa nó. Nếu hình chữ nhật của bạn không "
+"chứa khung hình chính nào, nó sẽ chọn clip và chuyển tiếp thay thế."
+
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:162
+#: ../timeline.rst:174
 msgid ""
 "For keyframe concepts and animation examples, see :ref:`animation_ref`."
 msgstr ""
@@ -457,12 +485,12 @@ msgstr ""
 ":ref:`animation_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:165
+#: ../timeline.rst:177
 msgid "Next Steps"
 msgstr "Bước tiếp theo"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:167
+#: ../timeline.rst:179
 msgid ""
 "After you are comfortable with timeline basics, these sections are the best "
 "next reads:"
@@ -471,22 +499,22 @@ msgstr ""
 "đây là những phần đọc tiếp tốt nhất:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:169
+#: ../timeline.rst:181
 msgid ":ref:`clips_ref` for trimming, slicing, and clip properties"
 msgstr ":ref:`clips_ref` cho việc cắt, chia và thuộc tính đoạn clip"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:170
+#: ../timeline.rst:182
 msgid ":ref:`effects_ref` for video/audio effects"
 msgstr ":ref:`effects_ref` cho hiệu ứng video/âm thanh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:171
+#: ../timeline.rst:183
 msgid ":ref:`animation_ref` for keyframe animation workflows"
 msgstr ":ref:`animation_ref` cho quy trình làm việc hoạt hình khung khóa"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:172
+#: ../timeline.rst:184
 msgid ":doc:`export` for creating your final video file"
 msgstr ":doc:`export` để tạo tệp video cuối cùng của bạn"
 

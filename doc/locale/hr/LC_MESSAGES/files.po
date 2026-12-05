@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:23
+#: ../files.rst:23
 msgid "Files"
 msgstr "Datoteke"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:25
+#: ../files.rst:25
 msgid ""
 "To create a video, we need to make media files available to our project by "
 "importing files into OpenShot. Most media file types are recognized, such as"
@@ -38,7 +38,7 @@ msgstr ""
 "pregledavati i upravljati u panelu **Datoteke projekta**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:29
+#: ../files.rst:29
 msgid ""
 "Note that imported files are not copied anywhere, they remain in the "
 "physical location they were before and are simply being made available to "
@@ -57,12 +57,12 @@ msgstr ""
 " :guilabel:`sličica` vaših datoteka."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:39
+#: ../files.rst:39
 msgid "Import Files"
 msgstr "Uvezi datoteke"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:40
+#: ../files.rst:40
 msgid ""
 "There are many different ways to import media files into an OpenShot "
 "project. When a file is imported successfully, it will be automatically "
@@ -77,23 +77,23 @@ msgstr ""
 "prikazati."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:48
+#: ../files.rst:48
 msgid "Import File Method"
 msgstr "Metoda uvoza datoteke"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:48 ../doc/files.rst:85 ../doc/files.rst:288
-#: ../doc/files.rst:362 ../doc/files.rst:386
+#: ../files.rst:48 ../files.rst:95 ../files.rst:298 ../files.rst:372
+#: ../files.rst:396
 msgid "Description"
 msgstr "Opis"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:50
+#: ../files.rst:50
 msgid "Drag and Drop"
 msgstr "Povuci i ispusti"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:50
+#: ../files.rst:50
 msgid ""
 "Drag and drop the files from your file manager (file explorer, finder, "
 "etc...)."
@@ -102,12 +102,12 @@ msgstr ""
 "finder, itd...)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:51
+#: ../files.rst:51
 msgid "Context menu (`File Menu`_)"
 msgstr "Kontekstni izbornik (`Izbornik datoteka`_)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:51
+#: ../files.rst:51
 msgid ""
 "Right click anywhere in the **Project Files** panel and choose "
 ":guilabel:`Import Files`."
@@ -116,42 +116,42 @@ msgstr ""
 ":guilabel:`Uvezi datoteke`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:52
+#: ../files.rst:52
 msgid "Main Menu"
 msgstr "Glavni izbornik"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:52
+#: ../files.rst:52
 msgid "In the main menu choose: :guilabel:`File\\→Import Files`."
 msgstr "U glavnom izborniku odaberite: :guilabel:`Datoteka\\→Uvezi datoteke`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:53
+#: ../files.rst:53
 msgid "Toolbar button"
 msgstr "Gumb na alatnoj traci"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:53
+#: ../files.rst:53
 msgid "Click the :guilabel:`+` toolbar button in the main toolbar."
 msgstr "Kliknite gumb :guilabel:`+` na glavnoj alatnoj traci."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:54
+#: ../files.rst:54
 msgid "Keyboard shortcut"
 msgstr "Tipkovni prečac"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:54
+#: ../files.rst:54
 msgid "Press :kbd:`Ctrl-F` (:kbd:`Cmd-F` on Mac)."
 msgstr "Pritisnite :kbd:`Ctrl-F` (:kbd:`Cmd-F` na Macu)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:55 ../doc/files.rst:63
+#: ../files.rst:55 ../files.rst:73
 msgid "Paste from Clipboard"
 msgstr "Zalijepi iz međuspremnika"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:55
+#: ../files.rst:55
 msgid ""
 "Press :kbd:`Ctrl-V` (:kbd:`Cmd-V` on Mac) to paste copied files from your "
 "clipboard. See :ref:`paste_from_clipboard_ref`."
@@ -159,8 +159,32 @@ msgstr ""
 "Pritisnite :kbd:`Ctrl-V` (:kbd:`Cmd-V` na Macu) za lijepljenje kopiranih "
 "datoteka iz međuspremnika. Pogledajte :ref:`paste_from_clipboard_ref`."
 
+#: ../files.rst:61
+msgid "Common Media Formats"
+msgstr "Uobičajeni medijski formati"
+
+#: ../files.rst:63
+msgid ""
+"Common inputs include **MP4, MOV, MKV, AVI, and WebM** video; **WAV, MP3, "
+"AAC, FLAC, and Ogg** audio; and **PNG, JPEG, and SVG** images. Available "
+"support depends on the OpenShot build and the codec inside the file, not "
+"just its extension. Renaming a file does not convert its format."
+msgstr ""
+"Uobičajeni ulazi uključuju videozapise **MP4, MOV, MKV, AVI i WebM**; "
+"audiozapise **WAV, MP3, AAC, FLAC i Ogg**; te slike **PNG, JPEG i SVG**. "
+"Dostupna podrška ovisi o verziji OpenShota i kodeku unutar datoteke, a ne "
+"samo o njenoj ekstenziji. Preimenovanje datoteke ne mijenja njezin format."
+
+#: ../files.rst:67
+msgid ""
+"For numbered images, see :ref:`animation_image_seq_ref`. For SRT or VTT "
+"subtitles, use the :ref:`Caption effect <caption_effect_ref>`."
+msgstr ""
+"Za numerirane slike pogledajte :ref:`animation_image_seq_ref`. Za SRT ili "
+"VTT titlove koristite :ref:`Caption effect <caption_effect_ref>`."
+
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:64
+#: ../files.rst:74
 msgid ""
 "You can paste files and clipboard media straight into OpenShot. If you "
 "copied one or more files in your file manager, switch to OpenShot and press "
@@ -173,7 +197,7 @@ msgstr ""
 "dodate, kao kod uvoza."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:67
+#: ../files.rst:77
 msgid ""
 "If you copied media **data** (for example, **Copy Image** in a web browser, "
 "a pasted frame from another app, or other image/audio/video clipboard data),"
@@ -190,12 +214,12 @@ msgstr ""
 "se zatim dodaje u vaš projekt i pojavljuje se u **Datoteke projekta**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:74
+#: ../files.rst:84
 msgid "File Menu"
 msgstr "Izbornik datoteke"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:75
+#: ../files.rst:85
 msgid ""
 "To view the file menu, right click on a file (in the **Project Files** "
 "panel). Here are the actions you can use from the file menu."
@@ -205,27 +229,27 @@ msgstr ""
 " datoteke."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:84
+#: ../files.rst:94
 msgid "File Context Option"
 msgstr "Opcija kontekstnog izbornika datoteke"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:86
+#: ../files.rst:96
 msgid "Import Files..."
 msgstr "Uvezi datoteke..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:87
+#: ../files.rst:97
 msgid "Import files into your project"
 msgstr "Uvezi datoteke u svoj projekt"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:88
+#: ../files.rst:98
 msgid "Create with AI / Enhance with AI (Optional)"
 msgstr "Stvori s AI / Poboljšaj s AI (Opcionalno)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:89
+#: ../files.rst:99
 msgid ""
 "AI menu actions for generating or enhancing media files. These options are "
 "shown only when AI is enabled and the selected file type supports the "
@@ -236,32 +260,32 @@ msgstr ""
 "rada. Pogledajte :ref:`ai_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:90
+#: ../files.rst:100
 msgid "Details View"
 msgstr "Prikaz detalja"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:91
+#: ../files.rst:101
 msgid "Switch the Project Files panel to details view"
 msgstr "Prebaci ploču Projektnih datoteka na prikaz detalja"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:92 ../doc/files.rst:116
+#: ../files.rst:102 ../files.rst:126
 msgid "Preview File"
 msgstr "Pregledaj datoteku"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:93
+#: ../files.rst:103
 msgid "Preview a media file"
 msgstr "Pregledaj medijsku datoteku"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:94 ../doc/files.rst:316
+#: ../files.rst:104 ../files.rst:326
 msgid "Split File"
 msgstr "Podijeli datoteku"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:95
+#: ../files.rst:105
 msgid ""
 "Split a file into many smaller files. The new trimmed files appear in the "
 "Project Files list."
@@ -270,22 +294,22 @@ msgstr ""
 " se na popisu Datoteka projekta."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:96 ../doc/files.rst:339
+#: ../files.rst:106 ../files.rst:349
 msgid "Export Files"
 msgstr "Izvezi datoteke"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:97
+#: ../files.rst:107
 msgid "Export selected files (and split segments) to a destination folder"
 msgstr "Izvezi odabrane datoteke (i podijeljene segmente) u odredišnu mapu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:98 ../doc/files.rst:351
+#: ../files.rst:108 ../files.rst:361
 msgid "Add to Timeline"
 msgstr "Dodaj na vremensku crtu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:99
+#: ../files.rst:109
 msgid ""
 "Add many files to the timeline in one step, including transitions or "
 "alternating tracks."
@@ -294,12 +318,12 @@ msgstr ""
 "prijelaze ili izmjenjujuće staze."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:100
+#: ../files.rst:110
 msgid "Choose Profile"
 msgstr "Odaberi profil"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:101
+#: ../files.rst:111
 msgid ""
 "Change the current project profile to match the selected file. If the file's"
 " profile does not match a known profile, it will give you the option to "
@@ -310,22 +334,22 @@ msgstr ""
 " prilagođenog profila."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:102 ../doc/files.rst:388
+#: ../files.rst:112 ../files.rst:398
 msgid "File Properties"
 msgstr "Svojstva datoteke"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:103
+#: ../files.rst:113
 msgid "View the properties of a file, such as frame rate, size, etc..."
 msgstr "Pogledajte svojstva datoteke, poput brzine kadrova, veličine itd..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:104 ../doc/files.rst:184
+#: ../files.rst:114 ../files.rst:194
 msgid "Optimize"
 msgstr "Optimiziraj"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:105
+#: ../files.rst:115
 msgid ""
 "Create, link, unlink, or delete optimized preview files for the selected "
 "video files."
@@ -334,41 +358,42 @@ msgstr ""
 "odabrane video datoteke."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:106 ../doc/files.rst:396
+#: ../files.rst:116 ../files.rst:406
 msgid "Remove from Project"
 msgstr "Ukloni iz projekta"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:107
+#: ../files.rst:117
 msgid "Remove a file from the project"
 msgstr "Ukloni datoteku iz projekta"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:108
+#: ../files.rst:118
 msgid "Edit Title"
 msgstr "Uredi naslov"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:109
+#: ../files.rst:119
 msgid "Edit an existing title SVG file (shown when an SVG title is selected)"
 msgstr ""
 "Uredi postojeću SVG datoteku naslova (prikazuje se kada je odabran SVG "
 "naslov)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:110
+#: ../files.rst:120
 msgid "Duplicate Title"
 msgstr "Dupliciraj naslov"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:111
-#, fuzzy
+#: ../files.rst:121
 msgid ""
 "Make a copy, and then edit the copied title SVG file (shown when an SVG "
 "title is selected)"
-msgstr "Napravite kopiju, a zatim uredite kopiranu SVG datoteku naslova"
+msgstr ""
+"Napravite kopiju, a zatim uredite kopiranu SVG datoteku naslova (prikazuje "
+"se kada je odabran SVG naslov)"
 
-#: ../doc/files.rst:117
+#: ../files.rst:127
 msgid ""
 "The :guilabel:`Preview File` action opens the Preview dialog for the "
 "selected file from :guilabel:`Project Files`. Double-click a file, or press "
@@ -387,25 +412,25 @@ msgstr ""
 "Dvaput klikom na spremljeni podijeljeni isječak ponovno se otvara njegov "
 "uređivač raspona umjesto samo za pregled."
 
-#: ../doc/files.rst:124
+#: ../files.rst:134
 msgid "Playback starts automatically when you open a preview or Split File."
 msgstr ""
 "Reprodukcija započinje automatski kada otvorite pregled ili podijeljenu "
 "datoteku."
 
-#: ../doc/files.rst:125
+#: ../files.rst:135
 msgid ""
 ":guilabel:`Loop` repeats playback and is enabled by default in Preview."
 msgstr ""
 ":guilabel:`Petlja` ponavlja reprodukciju i prema zadanim postavkama je "
 "omogućena u pregledu."
 
-#: ../doc/files.rst:126
+#: ../files.rst:136
 msgid "Click the speaker to mute preview audio without changing the project."
 msgstr ""
 "Kliknite zvučnik za isključivanje zvuka pregleda bez promjene projekta."
 
-#: ../doc/files.rst:127
+#: ../files.rst:137
 msgid ""
 "Click or drag the volume slider to adjust preview audio without affecting "
 "your exported video. Save the project to remember this volume for all its "
@@ -415,7 +440,7 @@ msgstr ""
 "utjecaja na izvezeni video. Spremite projekt da zapamtite ovu glasnoću za "
 "sve njegove preglede."
 
-#: ../doc/files.rst:129
+#: ../files.rst:139
 msgid ""
 "Use Fit Window to size the video area to the source aspect ratio. Black bars"
 " already encoded in the source remain visible."
@@ -423,7 +448,7 @@ msgstr ""
 "Koristite Prilagodi prozor za veličinu video područja prema omjeru slike "
 "izvora. Crne trake već kodirane u izvoru ostaju vidljive."
 
-#: ../doc/files.rst:131
+#: ../files.rst:141
 msgid ""
 "Seeking during playback keeps playback running. Dragging to resize, move, or"
 " draw a range pauses playback so its boundary frames can be inspected."
@@ -433,17 +458,17 @@ msgstr ""
 "bi se mogli pregledati granični okviri."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:133
+#: ../files.rst:143
 msgid "Press :kbd:`Space` to toggle play/pause."
 msgstr "Pritisnite :kbd:`Space` za prebacivanje reprodukcije/pauze."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:134
+#: ../files.rst:144
 msgid "Use the mouse scroll wheel to zoom in/out."
 msgstr "Koristite kotačić miša za povećavanje/smanjivanje."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:135
+#: ../files.rst:145
 msgid ""
 "A :guilabel:`Reset Zoom` button appears when zoom is not 100%, and resets to"
 " 100%."
@@ -451,7 +476,7 @@ msgstr ""
 "Gumb :guilabel:`Poništi zum` pojavljuje se kada zum nije 100% i vraća zum na"
 " 100%."
 
-#: ../doc/files.rst:137
+#: ../files.rst:147
 msgid ""
 "Resize or maximize the window to suit your workspace. Preview and Split File"
 " remember your window size when you save the project."
@@ -459,7 +484,7 @@ msgstr ""
 "Promijenite veličinu ili maksimizirajte prozor prema vašem radnom prostoru. "
 "Pregled i Podijeljena datoteka pamte veličinu prozora kada spremite projekt."
 
-#: ../doc/files.rst:140
+#: ../files.rst:150
 msgid ""
 "The colored bar beneath the ruler shows sections already loaded for "
 "playback. If playback is choppy, try a smaller window or :ref:`optimize the "
@@ -469,7 +494,7 @@ msgstr ""
 "Ako je reprodukcija neujednačena, pokušajte manji prozor ili "
 ":ref:`optimizirajte datoteku <optimize_ref>`."
 
-#: ../doc/files.rst:143
+#: ../files.rst:153
 msgid ""
 "Preview File shows playback and scrubbing controls only. Preview Clip and "
 "Split File add range editing below the shared preview. The source ruler and "
@@ -497,7 +522,7 @@ msgstr ""
 "najmanje jedan okvir i najviše preostalu duljinu izvora. Gumbi pored "
 "Reproduciraj skaču na početak i kraj."
 
-#: ../doc/files.rst:155
+#: ../files.rst:165
 msgid ""
 "When editing a timeline clip, :guilabel:`Update Clip` updates only that "
 "clip. Its position stays fixed and its duration changes; neighboring clips "
@@ -512,7 +537,7 @@ msgstr ""
 "onemogućena. :guilabel:`Resetiraj` ponovno učitava spremljeni raspon. Svako "
 "ažuriranje je jedan korak poništavanja."
 
-#: ../doc/files.rst:160
+#: ../files.rst:170
 msgid ""
 "Split File provides Start, End, Duration, and an optional Name beside "
 ":guilabel:`Create`. Each click creates one Project Files entry and leaves "
@@ -540,7 +565,7 @@ msgstr ""
 "isječka. Koristite kontrolu zatvaranja prozora ili :kbd:`Esc` za zatvaranje "
 "bez primjene promjena."
 
-#: ../doc/files.rst:173
+#: ../files.rst:183
 msgid ""
 "Drag a filmstrip handle to trim, drag inside the selection to move it, or "
 "drag outside it to draw a new range. Click to seek, or drag on the ruler to "
@@ -550,7 +575,7 @@ msgstr ""
 "pomicanje ili povucite izvan njega za crtanje novog raspona. Kliknite za "
 "traženje ili povucite po ravnalu za pomicanje bez promjene raspona."
 
-#: ../doc/files.rst:177
+#: ../files.rst:187
 msgid ""
 "If a modified range changes elsewhere in the project, discard its local "
 "changes and reload it before saving. The dialog remains attached to its "
@@ -562,7 +587,7 @@ msgstr ""
 "promijeni odabir u glavnom prozoru."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:185
+#: ../files.rst:195
 msgid ""
 "Optimized preview files are lower-resolution copies of your source video "
 "files (sometimes referred to as proxy files), used to improve editing "
@@ -575,11 +600,11 @@ msgstr ""
 " odziva pri uređivanju bez mijenjanja izvornog medija. Posebno su korisne za"
 " velike formate poput 4K, visokih brzina kadrova ili visokih bitrateova."
 
-#: ../doc/files.rst:190
+#: ../files.rst:200
 msgid "Automatic optimization"
 msgstr "Automatska optimizacija"
 
-#: ../doc/files.rst:191
+#: ../files.rst:201
 msgid ""
 "When OpenShot creates a video's first thumbnail, it records how long the "
 "first frame takes to produce. This uses work already needed to display the "
@@ -593,7 +618,7 @@ msgstr ""
 " sličice traje dulje od :guilabel:`Praga automatske optimizacije` mogu imati"
 " koristi od manjih kopija za pregled."
 
-#: ../doc/files.rst:196
+#: ../files.rst:206
 msgid ""
 "With the default :guilabel:`Ask` preference, a banner appears when OpenShot "
 "finds a qualifying video in a project that does not yet have a saved choice:"
@@ -601,7 +626,7 @@ msgstr ""
 "S zadanim :guilabel:`Pitaj` postavkama, pojavit će se banner kada OpenShot "
 "pronađe kvalificirani video u projektu koji još nema spremljeni izbor:"
 
-#: ../doc/files.rst:199
+#: ../files.rst:209
 msgid ""
 "**Optimize videos for smoother playback?** Originals and export quality stay"
 " unchanged."
@@ -609,7 +634,7 @@ msgstr ""
 "**Optimizirati videozapise za glađu reprodukciju?** Izvorni i kvaliteta "
 "izvoza ostaju nepromijenjeni."
 
-#: ../doc/files.rst:201
+#: ../files.rst:211
 msgid ""
 "Click :guilabel:`Optimize Automatically` to enable automatic optimization "
 "for the current project. The banner disappears immediately, and qualifying "
@@ -623,7 +648,7 @@ msgstr ""
 "uvezete također se pridružuju redu kada zadovolje uvjete, čak i ako se drugi"
 " video već optimizira. Za svaku datoteku nećete biti ponovno pitani."
 
-#: ../doc/files.rst:206
+#: ../files.rst:216
 msgid ""
 "You can continue editing while optimization runs. There is no progress "
 "banner; progress appears on the files in Project Files instead."
@@ -631,7 +656,7 @@ msgstr ""
 "Možete nastaviti uređivati dok traje optimizacija. Nema bannera za napredak;"
 " napredak se prikazuje na datotekama u Datotekama projekta."
 
-#: ../doc/files.rst:209
+#: ../files.rst:219
 msgid ""
 "Click :guilabel:`Not Now` or close the banner to decline. OpenShot remembers"
 " your choice when you save the project, so reopening it or importing more "
@@ -652,7 +677,7 @@ msgstr ""
 "otkazati putem podizbornika :guilabel:`Optimize` datoteke. Postojeće "
 "optimizirane kopije ostaju dostupne."
 
-#: ../doc/files.rst:217
+#: ../files.rst:227
 msgid ""
 "In :menuselection:`Edit --> Preferences`, open the :guilabel:`Optimize` tab "
 "(see :ref:`preferences_optimize_ref`):"
@@ -660,7 +685,7 @@ msgstr ""
 "U :menuselection:`Edit --> Preferences` otvorite karticu "
 ":guilabel:`Optimize` (vidi :ref:`preferences_optimize_ref`):"
 
-#: ../doc/files.rst:220
+#: ../files.rst:230
 msgid ""
 ":guilabel:`Auto-Optimize`: :guilabel:`Ask` shows the banner and is the "
 "default. :guilabel:`Always` optimizes qualifying videos without a banner. "
@@ -674,7 +699,7 @@ msgstr ""
 "postavke vrijede za projekte bez spremljenog izbora; postavka projekta ima "
 "prednost."
 
-#: ../doc/files.rst:224
+#: ../files.rst:234
 msgid ""
 ":guilabel:`Auto-Optimize Threshold`: defaults to **200 ms**. Lower values "
 "include more videos; higher values include fewer. This measures producing "
@@ -686,7 +711,7 @@ msgstr ""
 "stvaranje prvog okvira sličice, a ne otvaranje datoteke, spremanje sličice "
 "ili čekanje u redu."
 
-#: ../doc/files.rst:227
+#: ../files.rst:237
 msgid ""
 ":guilabel:`Optimized Preview Resolution` and :guilabel:`Concurrent Optimize "
 "Jobs` control the preview copies and how many videos can be processed at "
@@ -696,7 +721,7 @@ msgstr ""
 "Jobs` kontroliraju pregledne kopije i koliko se videozapisa može obrađivati "
 "istovremeno."
 
-#: ../doc/files.rst:230
+#: ../files.rst:240
 msgid ""
 "Thumbnail timing is saved with each file in the project. OpenShot reuses a "
 "valid timing when you reopen the project on the same computer. A changed "
@@ -723,7 +748,7 @@ msgstr ""
 " taj projekt. Spremite projekt da biste sačuvali vremena za sljedeći put. "
 "Videozapise uvijek možete optimizirati ručno."
 
-#: ../doc/files.rst:240
+#: ../files.rst:250
 msgid ""
 "The threshold is a guide, not a guarantee of playback performance. Other "
 "applications can affect timing, and effects or overlapping clips can slow "
@@ -739,7 +764,7 @@ msgstr ""
 "kvaliteta izvoza ostaju nepromijenjeni. Otkazani ili neuspjeli automatski "
 "poslovi se ne ponavljaju automatski tijekom trenutne sesije projekta."
 
-#: ../doc/files.rst:246
+#: ../files.rst:256
 msgid ""
 "Closing OpenShot cancels queued and running optimization jobs. Active jobs "
 "finish their current processing step before closing, and unfinished preview "
@@ -749,11 +774,11 @@ msgstr ""
 "Aktivni poslovi dovršavaju trenutni korak obrade prije zatvaranja, a "
 "nedovršene pregledne datoteke se uklanjaju."
 
-#: ../doc/files.rst:250
+#: ../files.rst:260
 msgid "Optimization status"
 msgstr "Status optimizacije"
 
-#: ../doc/files.rst:251
+#: ../files.rst:261
 msgid ""
 "Hover over a file in Project Files to see its filename followed by a brief "
 "status:"
@@ -761,51 +786,51 @@ msgstr ""
 "Zadržite pokazivač iznad datoteke u Projekt datotekama da vidite njezin "
 "naziv datoteke praćen kratkim statusom:"
 
-#: ../doc/files.rst:257
+#: ../files.rst:267
 msgid "Tooltip status"
 msgstr "Status alatne oznake"
 
-#: ../doc/files.rst:258
+#: ../files.rst:268
 msgid "Meaning"
 msgstr "Značenje"
 
-#: ../doc/files.rst:259
+#: ../files.rst:269
 msgid "Queued for optimization"
 msgstr "U redu za optimizaciju"
 
-#: ../doc/files.rst:260
+#: ../files.rst:270
 msgid "Waiting for an available optimization job slot."
 msgstr "Čeka se dostupno mjesto za posao optimizacije."
 
-#: ../doc/files.rst:261
+#: ../files.rst:271
 msgid "Optimizing for smoother playback — 35%"
 msgstr "Optimizacija za glađu reprodukciju — 35%"
 
-#: ../doc/files.rst:262
+#: ../files.rst:272
 msgid "Creating a preview copy. The percentage shows progress."
 msgstr "Stvaranje pregledne kopije. Postotak pokazuje napredak."
 
-#: ../doc/files.rst:263
+#: ../files.rst:273
 msgid "Optimized for smoother playback"
 msgstr "Optimizirano za glađu reprodukciju"
 
-#: ../doc/files.rst:264
+#: ../files.rst:274
 msgid "The preview copy is ready to use."
 msgstr "Pregledna kopija je spremna za upotrebu."
 
-#: ../doc/files.rst:265
+#: ../files.rst:275
 msgid "Canceling optimization"
 msgstr "Otkaži optimizaciju"
 
-#: ../doc/files.rst:266
+#: ../files.rst:276
 msgid "Stopping the current job and cleaning up the unfinished copy."
 msgstr "Zaustavljanje trenutnog posla i čišćenje nedovršene kopije."
 
-#: ../doc/files.rst:267
+#: ../files.rst:277
 msgid "Optimized preview missing"
 msgstr "Nedostaje optimizirani pregled"
 
-#: ../doc/files.rst:268
+#: ../files.rst:278
 msgid ""
 "The linked preview copy cannot be found. Recreate it with Optimize Video or "
 "link an existing copy."
@@ -813,7 +838,7 @@ msgstr ""
 "Povezana pregledna kopija nije pronađena. Ponovno je stvorite pomoću "
 "Optimize Video ili povežite postojeću kopiju."
 
-#: ../doc/files.rst:270
+#: ../files.rst:280
 msgid ""
 "To stop a queued or running job, right-click the file and choose "
 ":menuselection:`Optimize --> Cancel`. Canceling a job does not turn off "
@@ -823,12 +848,12 @@ msgstr ""
 "datoteku i odaberite :menuselection:`Optimize --> Cancel`. Otkazivanje posla"
 " ne isključuje :menuselection:`File --> Auto-Optimize` za kasnije uvoze."
 
-#: ../doc/files.rst:275
+#: ../files.rst:285
 msgid "Manual optimization"
 msgstr "Ručno optimiziranje"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:276
+#: ../files.rst:286
 msgid ""
 "For video files, the file context menu includes an :guilabel:`Optimize` "
 "submenu. This feature creates or links smaller preview copies of your source"
@@ -844,22 +869,22 @@ msgstr ""
 " pri zumiranju vremenske crte."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:281
+#: ../files.rst:291
 msgid "The :guilabel:`Optimize` submenu contains these actions:"
 msgstr "Podizbornik :guilabel:`Optimiziraj` sadrži ove radnje:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:287
+#: ../files.rst:297
 msgid "Action"
 msgstr "Radnja"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:289
+#: ../files.rst:299
 msgid "Optimize Video"
 msgstr "Optimiziraj video"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:290
+#: ../files.rst:300
 msgid ""
 "Create an optimized preview file for each selected video file. OpenShot "
 "stores these files in the project's ``optimized`` assets folder."
@@ -868,12 +893,12 @@ msgstr ""
 "OpenShot pohranjuje te datoteke u mapu ``optimized`` unutar projekta."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:291
+#: ../files.rst:301
 msgid "Link to Existing..."
 msgstr "Poveži s postojećim..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:292
+#: ../files.rst:302
 msgid ""
 "Choose a folder containing already-created optimized files and link the best"
 " matching files to the selected source clips. This supports common proxy "
@@ -886,12 +911,12 @@ msgstr ""
 " ID datoteka i promjene ekstenzija."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:293
+#: ../files.rst:303
 msgid "Unlink"
 msgstr "Odveži"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:294
+#: ../files.rst:304
 msgid ""
 "Remove the optimized preview link from the selected file without deleting "
 "the optimized file from disk."
@@ -900,12 +925,12 @@ msgstr ""
 " optimizirane datoteke s diska."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:295
+#: ../files.rst:305
 msgid "Delete & Unlink"
 msgstr "Izbriši i odveži"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:296
+#: ../files.rst:306
 msgid ""
 "Delete the linked optimized file from disk, then remove the link from the "
 "selected file."
@@ -914,7 +939,7 @@ msgstr ""
 " datoteke."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:298
+#: ../files.rst:308
 msgid ""
 "When optimization is in progress, the submenu changes to a single "
 ":guilabel:`Cancel` action for the selected file(s). Optimized preview files "
@@ -927,7 +952,7 @@ msgstr ""
 "dalje koristi izvorne datoteke."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:301
+#: ../files.rst:311
 msgid ""
 "When you use :guilabel:`Link to Existing...`, OpenShot tries to match each "
 "selected source clip to an existing optimized file in a safe order. It first"
@@ -950,7 +975,7 @@ msgstr ""
 "datoteke imenovane samo po ID-u datoteke, poput ``F1.mp4``."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:308
+#: ../files.rst:318
 msgid ""
 "Best practice when bringing your own optimized files is to keep the same "
 "base filename as the source clip and add a clear proxy-style suffix, for "
@@ -968,7 +993,7 @@ msgstr ""
 "sufikse poput ``_final`` ili ``_reviewcopy``, jer OpenShot ne smatra te "
 "sigurne obrasce imenovanja proxy datoteka."
 
-#: ../doc/files.rst:317
+#: ../files.rst:327
 msgid ""
 "Use **Split File** to choose the parts of a longer recording you want to "
 "work with. Right click a file in **Project Files** and choose "
@@ -982,7 +1007,7 @@ msgstr ""
 "opcionalni naziv i kliknite :guilabel:`Create`. Prilagodite oznake i "
 "ponovite za pripremu onoliko segmenata koliko vam treba."
 
-#: ../doc/files.rst:322
+#: ../files.rst:332
 msgid ""
 "Each segment appears in Project Files and can be added to the timeline like "
 "any other file. The segments all use the original media on disk, so you can "
@@ -993,7 +1018,7 @@ msgstr ""
 " datoteku na disku, tako da ih možete pripremiti bez stvaranja dodatnih "
 "kopija snimke."
 
-#: ../doc/files.rst:325
+#: ../files.rst:335
 msgid ""
 "When you add a segment to the timeline, OpenShot gives its properties "
 "starting keyframes at the segment's beginning. For example, with "
@@ -1007,7 +1032,7 @@ msgstr ""
 "rotaciju da se okrene tijekom trajanja tog segmenta. Animacija počinje od "
 "dijela koji ste odabrali za korištenje."
 
-#: ../doc/files.rst:329
+#: ../files.rst:339
 msgid ""
 "If you have already animated a timeline clip, slicing it preserves that "
 "animation through the cut. Split File is useful for choosing your segments "
@@ -1017,7 +1042,7 @@ msgstr ""
 "animaciju kroz rez. Split File je koristan za odabir segmenata prije nego "
 "što započnete taj rad."
 
-#: ../doc/files.rst:332
+#: ../files.rst:342
 msgid ""
 "Preview an existing split-file entry to adjust its saved IN/OUT range. The "
 "ruler includes the surrounding footage, allowing you to extend the range "
@@ -1028,7 +1053,7 @@ msgstr ""
 "ponovno proširite raspon bez ponovnog uvoza izvora."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:336
+#: ../files.rst:346
 msgid ""
 "Please refer to the section :ref:`clips_cutting_slicing_ref` for more ways "
 "to cut and slice clips directly in the timeline."
@@ -1037,7 +1062,7 @@ msgstr ""
 "rezanja i dijeljenja isječaka izravno na vremenskoj liniji."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:340
+#: ../files.rst:350
 msgid ""
 "If you want your split file segments available outside of your OpenShot "
 "project, or want to copy all your video assets to one place, you can do this"
@@ -1054,7 +1079,7 @@ msgstr ""
 " odredišnu mapu i kliknite :guilabel:`Izvezi`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:345
+#: ../files.rst:355
 msgid ""
 "NOTE: This will export each file or file segment using its **original video "
 "profile** (width, height, framerate, aspect ratio, etc...). It also supports"
@@ -1071,7 +1096,7 @@ msgstr ""
 "zasebne video datoteke (koristeći izvorni video profil datoteke)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:352
+#: ../files.rst:362
 msgid ""
 "In certain cases, you might need to add many files to the timeline at the "
 "same time. For example, a photo slideshow, or a large number of short video "
@@ -1085,42 +1110,42 @@ msgstr ""
 "trebate dodati, desni klik i odaberite Dodaj na vremensku liniju."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:362 ../doc/files.rst:386
+#: ../files.rst:372 ../files.rst:396
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:362 ../doc/files.rst:386
+#: ../files.rst:372 ../files.rst:396
 msgid "Name"
 msgstr "Naziv"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:364 ../doc/files.rst:388
+#: ../files.rst:374 ../files.rst:398
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:364
+#: ../files.rst:374
 msgid "Selected Files"
 msgstr "Odabrane datoteke"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:364
+#: ../files.rst:374
 msgid "The list of selected files that need to be added to the timeline"
 msgstr "Popis odabranih datoteka koje treba dodati na vremensku liniju"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:365 ../doc/files.rst:389
+#: ../files.rst:375 ../files.rst:399
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:365
+#: ../files.rst:375
 msgid "Order of Files"
 msgstr "Redoslijed datoteka"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:365
+#: ../files.rst:375
 msgid ""
 "Use these buttons to reorder the list of files (move up, move down, "
 "randomize, remove)"
@@ -1129,17 +1154,17 @@ msgstr ""
 "dolje, nasumično, ukloni)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:366
+#: ../files.rst:376
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:366
+#: ../files.rst:376
 msgid "Timeline Position"
 msgstr "Pozicija na vremenskoj liniji"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:366
+#: ../files.rst:376
 msgid ""
 "Choose the starting position and track where these files need to be inserted"
 " on the timeline"
@@ -1148,17 +1173,17 @@ msgstr ""
 "na vremensku liniju"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:367
+#: ../files.rst:377
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:367
+#: ../files.rst:377
 msgid "Fade Options"
 msgstr "Opcije izblijedjenja"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:367
+#: ../files.rst:377
 msgid ""
 "Fade in, fade out, both, or none (only affects the image, and not audio)"
 msgstr ""
@@ -1166,32 +1191,32 @@ msgstr ""
 " zvuk)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:368
+#: ../files.rst:378
 msgid "5"
 msgstr "5"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:368
+#: ../files.rst:378
 msgid "Zoom Options"
 msgstr "Opcije zumiranja"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:368
+#: ../files.rst:378
 msgid "Zoom in, zoom out, or none"
 msgstr "Zumiraj unutra, zumiraj van ili nijedno"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:369
+#: ../files.rst:379
 msgid "6"
 msgstr "6"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:369
+#: ../files.rst:379
 msgid "Transitions"
 msgstr "Prijelazi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:369
+#: ../files.rst:379
 msgid ""
 "Choose a specific transition to use between files, random, or none (only "
 "affects the image, and not the audio)"
@@ -1200,12 +1225,12 @@ msgstr ""
 "nijedno (utječe samo na sliku, ne i na zvuk)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:375
+#: ../files.rst:385
 msgid "Properties"
 msgstr "Svojstva"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:376
+#: ../files.rst:386
 msgid ""
 "To view the properties of any imported file in your video project, right "
 "click on the file, and choose **File Properties**. This will launch the file"
@@ -1220,7 +1245,7 @@ msgstr ""
 "prilagoditi broj sličica u sekundi u ovom dijalogu."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:388
+#: ../files.rst:398
 msgid ""
 "Select an image sequence in the **Project Files** panel, right click and "
 "choose **File Properties**"
@@ -1229,19 +1254,19 @@ msgstr ""
 "odaberite **Svojstva datoteke**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:389
+#: ../files.rst:399
 msgid "Frame Rate"
 msgstr "Broj sličica u sekundi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:389
+#: ../files.rst:399
 msgid ""
 "For image sequences, you can also adjust the frame rate of the animation"
 msgstr ""
 "Za sekvence slika također možete prilagoditi broj sličica u sekundi "
 "animacije"
 
-#: ../doc/files.rst:398
+#: ../files.rst:408
 msgid ""
 "Removing an entry from **Project Files** does not delete the source media "
 "from disk."
@@ -1249,7 +1274,7 @@ msgstr ""
 "Uklanjanje unosa iz **Projektnih datoteka** ne briše izvorni medijski zapis "
 "s diska."
 
-#: ../doc/files.rst:400
+#: ../files.rst:410
 msgid ""
 "You can import the file again whenever you need it. For example, after "
 "preparing several :ref:`Split File segments <split_clip_ref>` and removing "
@@ -1266,12 +1291,12 @@ msgstr ""
 "Projektnim datotekama, ponovno uvođenje će je odabrati."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:408
+#: ../files.rst:418
 msgid "Project Assets Folder"
 msgstr "Mapa resursa projekta"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:409
+#: ../files.rst:419
 msgid ""
 "OpenShot creates and uses a few **temporary working folders** while you "
 "edit. These live under ``.openshot_qt/`` in your user profile and hold "
@@ -1283,7 +1308,7 @@ msgstr ""
 "vas:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:412
+#: ../files.rst:422
 msgid ""
 "``.openshot_qt/blender/`` - Blender animation renders created by the "
 "Animated Title dialog"
@@ -1292,13 +1317,13 @@ msgstr ""
 "dijalog Animirani naslov"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:413
+#: ../files.rst:423
 msgid "``.openshot_qt/title/`` - SVG title files created by the Title dialog"
 msgstr ""
 "``.openshot_qt/title/`` - SVG datoteke naslova stvorene dijalogom Naslov"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:414
+#: ../files.rst:424
 msgid ""
 "``.openshot_qt/thumbnail/`` - Thumbnails generated for Project Files and "
 "Timeline"
@@ -1307,7 +1332,7 @@ msgstr ""
 "vremensku liniju"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:415
+#: ../files.rst:425
 msgid ""
 "``.openshot_qt/clipboard/`` - Media created from clipboard pastes (images, "
 "audio, or video that must be saved to disk first)"
@@ -1316,7 +1341,7 @@ msgstr ""
 "međuspremnika (slike, zvuk ili video koji se prvo moraju spremiti na disk)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:416
+#: ../files.rst:426
 msgid ""
 "``.openshot_qt/optimized/`` - Optimized preview files created for smoother "
 "editing"
@@ -1325,13 +1350,13 @@ msgstr ""
 "glađe uređivanje"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:417
+#: ../files.rst:427
 msgid "``.openshot_qt/protobuf_data`` - Tracking and object detection data"
 msgstr ""
 "``.openshot_qt/protobuf_data`` - Podaci za praćenje i detekciju objekata"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:419
+#: ../files.rst:429
 msgid ""
 "When you choose **File→Save As**, OpenShot copies these folders into your "
 "project directory, inside a single folder named ``PROJECTNAME_Assets``. For "
@@ -1346,24 +1371,21 @@ msgstr ""
 " sve optimizirane pregledne datoteke povezane s projektom."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:423
-#, fuzzy
+#: ../files.rst:433
 msgid ""
 "As part of this process, all paths inside your ``*.osp`` project file are "
 "updated to be **relative** to your project folder."
 msgstr ""
-"Kao dio ovog procesa, svi putovi unutar vaše ``*.osp`` datoteke projekta "
-"ažuriraju se da budu **relativni** prema mapi vašeg projekta. Ovo održava "
-"sve samostalnim i jednostavnim za premještanje ili sigurnosno kopiranje kao "
-"jednu mapu."
+"Kao dio ovog procesa, svi putovi unutar vaše ``*.osp`` projektne datoteke "
+"ažuriraju se da budu **relativni** u odnosu na mapu vašeg projekta."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:426
+#: ../files.rst:436
 msgid "Missing Files"
 msgstr "Nedostajuće datoteke"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:428
+#: ../files.rst:438
 msgid ""
 "When you create and save a project in OpenShot, any files imported into the "
 "software (such as videos, audio, and images) must remain accessible "
@@ -1380,7 +1402,7 @@ msgstr ""
 "softver za video montažu."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:433
+#: ../files.rst:443
 msgid ""
 "For example, users might move or delete folders, unplug their USB devices, "
 "or move or delete their project files. Any of these examples cause a "
@@ -1397,7 +1419,7 @@ msgstr ""
 "tražiti da pronađete nedostajuće datoteke."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:437
+#: ../files.rst:447
 msgid ""
 "When OpenShot saves a project, all file paths are converted to **relative** "
 "file paths. As long as you keep all assets organized in the same parent "
@@ -1413,7 +1435,7 @@ msgstr ""
 "bez problema."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:441
+#: ../files.rst:451
 msgid ""
 "Everyone has their unique way of organizing files, and it's crucial to "
 "remember not to make changes to file paths, rename files, or delete files "

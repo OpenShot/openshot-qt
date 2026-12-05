@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:23
+#: ../animation.rst:23
 msgid "Animation"
 msgstr "Hreyfimynd"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:25
+#: ../animation.rst:25
 msgid ""
 "OpenShot has been designed specifically with animation in mind. The powerful"
 " curve-based animation framework can handle most jobs with ease, and is "
@@ -40,61 +40,61 @@ msgstr ""
 "að reikna út gildin á milli þeirra."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:30
+#: ../animation.rst:30
 msgid "Overview"
 msgstr "Yfirlit"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:206
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:206
 msgid "Name"
 msgstr "Nafn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:71 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:71 ../animation.rst:206
 msgid "Description"
 msgstr "Lýsing"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40 ../doc/animation.rst:41 ../doc/animation.rst:189
+#: ../animation.rst:40 ../animation.rst:41 ../animation.rst:208
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40
+#: ../animation.rst:40
 msgid "Green Property"
 msgstr "Grænn eiginleiki"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40
+#: ../animation.rst:40
 msgid "When the play-head is on a key frame, the property appears green"
 msgstr "Þegar spilunarhausinn er á lykilramma birtist eiginleikinn grænn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:41
+#: ../animation.rst:41
 msgid "Blue Property"
 msgstr "Blár eiginleiki"
 
-#: ../doc/animation.rst:41
+#: ../animation.rst:41
 msgid "When the play-head is between key frames, the property appears blue"
 msgstr ""
 "Þegar spilunarhausinn er á milli lykilramma, birtist eiginleikinn blár"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:42 ../doc/animation.rst:190
+#: ../animation.rst:42 ../animation.rst:209
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:42
+#: ../animation.rst:42
 msgid "Value Slider"
 msgstr "Gildissleði"
 
-#: ../doc/animation.rst:42
+#: ../animation.rst:42
 msgid ""
 "Drag to adjust a property. With Auto Keyframes on, this also records the "
 "value at the playhead."
@@ -103,31 +103,31 @@ msgstr ""
 "þetta einnig gildið við spilunarhausinn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "Play-head"
 msgstr "Spilunarhaus"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "Position the play-head over a clip where you need a key frame"
 msgstr "Settu spilunarhausinn yfir klippu þar sem þú þarft lykilramma"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid "Key frame Markers"
 msgstr "Merkimiðar lykilramma"
 
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid ""
 "Colorful icons line the bottom of the clip for every keyframe "
 "(`circle=Bézier`, `diamond=linear`, `square=constant`). Each icon matches "
@@ -152,11 +152,11 @@ msgstr ""
 "lykilrammans þegar þú hættir að draga."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:48
+#: ../animation.rst:48
 msgid "Key Frames"
 msgstr "Lykilrammar"
 
-#: ../doc/animation.rst:49
+#: ../animation.rst:49
 msgid ""
 "A keyframe remembers a property's value at a particular moment. For example,"
 " to make a clip gradually grow larger, you can set its scale at the "
@@ -168,7 +168,7 @@ msgstr ""
 "stærri stærð nær endanum. OpenShot reiknar breytinguna á milli þessara "
 "tveggja lykilramma við spilun."
 
-#: ../doc/animation.rst:53
+#: ../animation.rst:53
 msgid ""
 "With :ref:`auto_keyframes_ref` on (the default), move the playhead to the "
 "moment you want to change and adjust a property in the Properties dock. "
@@ -181,7 +181,7 @@ msgstr ""
 "staðar. Færðu þig á annan tíma og stilltu gildið aftur til að byggja upp "
 "hreyfimyndina þína."
 
-#: ../doc/animation.rst:57
+#: ../animation.rst:57
 msgid ""
 "A property turns green when the playhead is on one of its keyframes. Small "
 "markers along the bottom of the clip show where its keyframes are. Their "
@@ -194,7 +194,7 @@ msgstr ""
 "``circle=Bézier, diamond=linear, square=constant``."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:61
+#: ../animation.rst:61
 msgid ""
 "Use the :guilabel:`Next Marker` and :guilabel:`Previous Marker` toolbar "
 "buttons to step through the selected item's keyframes. They follow whichever"
@@ -207,7 +207,7 @@ msgstr ""
 "stöðvast leiðsögn einnig við byrjun og enda móðurklippunnar."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:65
+#: ../animation.rst:65
 msgid ""
 "To adjust the **interpolation mode**, right click on the small graph icon "
 "next to a property value."
@@ -216,17 +216,17 @@ msgstr ""
 "hlið eiginleikagildis."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:71
+#: ../animation.rst:71
 msgid "Key-frame Interpolation"
 msgstr "Milligildi lykilramma"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:73
+#: ../animation.rst:73
 msgid "Bézier"
 msgstr "Bézier"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:73
+#: ../animation.rst:73
 msgid ""
 "Interpolated values use a quadratic curve, and ease-in and ease-out. Icon: "
 ":guilabel:`Circle`."
@@ -235,12 +235,12 @@ msgstr ""
 ":guilabel:`Hringur`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:74
+#: ../animation.rst:74
 msgid "Linear"
 msgstr "Línulegt"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:74
+#: ../animation.rst:74
 msgid ""
 "Interpolated values are calculated linear (each step value is equal). Icon: "
 ":guilabel:`Diamond`."
@@ -249,12 +249,12 @@ msgstr ""
 ":guilabel:`Tígull`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:75
+#: ../animation.rst:75
 msgid "Constant"
 msgstr "Fast"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:75
+#: ../animation.rst:75
 msgid ""
 "Interpolated values stay the same until the next key frame, and jump to the "
 "new value. Icon: :guilabel:`Square`."
@@ -263,32 +263,31 @@ msgstr ""
 "gildið. Tákn: :guilabel:`Ferningur`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:78
-#, fuzzy
+#: ../animation.rst:78
 msgid ""
 "For more info on creating key frames for location, rotation, scale, shear, "
 "and origin, see :ref:`clip_transform_ref`."
 msgstr ""
 "Fyrir frekari upplýsingar um að búa til lykilramma fyrir staðsetningu, "
-"snúning, stærð, skörun og staðsetningu, sjá :ref:`clip_transform_ref`."
+"snúning, stærð, skörun og uppruna, sjá :ref:`clip_transform_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:79
+#: ../animation.rst:79
 msgid "For more info on preset animations, see :ref:`clip_presets_ref`."
 msgstr ""
 "Fyrir frekari upplýsingar um fyrirfram skilgreindar hreyfimyndir, sjá "
 ":ref:`clip_presets_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:80
+#: ../animation.rst:80
 msgid "For a full list of key frames, see :ref:`clip_properties_ref`."
 msgstr "Fyrir fulla lista yfir lykilramma, sjá :ref:`clip_properties_ref`."
 
-#: ../doc/animation.rst:85
+#: ../animation.rst:85
 msgid "Auto Keyframes"
 msgstr "Sjálfvirkir lykilrammar"
 
-#: ../doc/animation.rst:86
+#: ../animation.rst:86
 msgid ""
 "Auto Keyframes helps you animate as you edit. Leave it on to record changes "
 "at the playhead as you move, resize, or adjust a clip. You can turn it on or"
@@ -302,7 +301,7 @@ msgstr ""
 "demantstakkanum á tímalínustikunni. Sama stilling gildir fyrir breytingar í "
 "eiginleikaskiptum og umbreytingartakka í forskoðun."
 
-#: ../doc/animation.rst:90
+#: ../animation.rst:90
 msgid ""
 "Auto Keyframes starts enabled. If you prefer to place keyframes yourself, "
 "turn off **Auto Keyframes on Startup** in **Preferences → Timeline**. "
@@ -314,7 +313,7 @@ msgstr ""
 "→ Timeline**. OpenShot byrjar þá með það slökkt næst og þú getur samt kveikt"
 " á því hvenær sem þú þarft."
 
-#: ../doc/animation.rst:94
+#: ../animation.rst:94
 msgid ""
 "Turn Auto Keyframes off when you want to adjust existing values without "
 "adding more keyframes. For example, if you have not animated a clip's size, "
@@ -326,7 +325,7 @@ msgstr ""
 "hreyfimyndað stærð klippu, getur þú breytt stærð hennar meðan þú skoðar "
 "hvaða hluta klippunnar sem er og haldið þeirri stærð í gegnum spilun."
 
-#: ../doc/animation.rst:98
+#: ../animation.rst:98
 msgid ""
 "If a property is already animated, your edit changes its keyframe at the "
 "playhead, or the nearest one to the left. Suppose a clip grows from small to"
@@ -342,7 +341,7 @@ msgstr ""
 "breyta ákveðnum lykilramma, færðu spilunarhausinn á hann áður en þú breytir."
 " Að slökkva á sjálfvirkum lykilrömmum fjarlægir ekki hreyfimyndina þína."
 
-#: ../doc/animation.rst:103
+#: ../animation.rst:103
 msgid ""
 "Auto Keyframes only records on clips under the playhead. When the playhead "
 "is before or after a clip, editing it changes its nearest keyframe instead, "
@@ -358,7 +357,7 @@ msgstr ""
 "reglu sjálfstætt: klippur undir spilunarhausnum fá lykilramma við "
 "spilunarhausinn og aðrar breytast án hreyfimyndunar."
 
-#: ../doc/animation.rst:108
+#: ../animation.rst:108
 msgid ""
 "While editing between keyframes, the preview shows the animation at the "
 "playhead. The Properties dock may show the earlier keyframe you are "
@@ -370,7 +369,7 @@ msgstr ""
 " breyta, svo gildi hans getur verið öðruvísi en það sem þú sérð í forskoðun."
 " Færðu bendilinn yfir tölugildi til að athuga hvaða ramma þú ert að breyta."
 
-#: ../doc/animation.rst:112
+#: ../animation.rst:112
 msgid ""
 "You can also build an animation by placing keyframes yourself, with Auto "
 "Keyframes off:"
@@ -378,12 +377,12 @@ msgstr ""
 "Þú getur líka búið til hreyfimynd með því að setja lykilramma sjálfur, með "
 "sjálfvirka lykilramma slökkt:"
 
-#: ../doc/animation.rst:114
+#: ../animation.rst:114
 msgid "Move the playhead to where you want the animation to begin."
 msgstr ""
 "Færðu spilunarhausinn á þann stað þar sem þú vilt að hreyfimyndin byrji."
 
-#: ../doc/animation.rst:115
+#: ../animation.rst:115
 msgid ""
 "Insert a keyframe using the keyframe panel or the Properties context menu. "
 "This remembers the current value."
@@ -391,16 +390,16 @@ msgstr ""
 "Settu inn lykilramma með lykilrammapanelinu eða samhengisvalmynd "
 "eiginleikaskipta. Þetta geymir núverandi gildi."
 
-#: ../doc/animation.rst:116
+#: ../animation.rst:116
 msgid "Move to another moment and insert another keyframe."
 msgstr "Færðu þig á annan tíma og settu inn annan lykilramma."
 
-#: ../doc/animation.rst:117
+#: ../animation.rst:117
 msgid "Adjust its value. OpenShot animates between the two keyframes."
 msgstr ""
 "Stilltu gildið. OpenShot hreyfimyndar á milli þessara tveggja lykilramma."
 
-#: ../doc/animation.rst:119
+#: ../animation.rst:119
 msgid ""
 "Repeat these steps to add more changes to the animation. See "
 ":ref:`split_clip_ref` for preparing shorter segments with their own starting"
@@ -410,13 +409,59 @@ msgstr ""
 "Sjá :ref:`split_clip_ref` til að undirbúa styttri hluta með eigin "
 "upphafslykilrömmum."
 
+#: ../animation.rst:123
+msgid "Animating in the preview"
+msgstr "Hreyfimyndun í forskoðun"
+
+#: ../animation.rst:124
+msgid ""
+"With Auto Keyframes on, you can record movements during playback. Select a "
+"clip and use its Transform handles, or select a :ref:`Distort effect "
+"<distort_ref>` and drag its grid points. Start playback, then drag to record"
+" your changes at the moving playhead. Keyframe icons appear on the clip as "
+"you work."
+msgstr ""
+"Með sjálfvirkum lykilrömmum virkum geturðu tekið upp hreyfingar meðan á "
+"spilun stendur. Veldu klippu og notaðu umbreytingartökin hennar, eða veldu "
+":ref:`Distort effect <distort_ref>` og dragðu netpunkta hennar. Byrjaðu "
+"spilun og dragðu svo til að taka upp breytingar þínar við hreyfanlegan "
+"spilunarhaus. Lykilramma tákn birtast á klippunni meðan þú vinnur."
+
+#: ../animation.rst:129
+msgid ""
+"Stop playback to review the result and adjust its timing. With Distort, you "
+"can select several grid points with a rectangle, or hold :kbd:`Ctrl` or "
+":kbd:`Shift` and click points to change the selection, then animate them "
+"together. To return points to their normal positions, right-click the "
+"preview and choose :guilabel:`Reset Selected Points`, or clear the selection"
+" and choose :guilabel:`Reset All Points`."
+msgstr ""
+"Stöðvaðu spilun til að yfirfara niðurstöðuna og stilla tímasetningu hennar. "
+"Með Distort geturðu valið nokkra netpunkta með rétthyrningi, eða haldið "
+"niðri :kbd:`Ctrl` eða :kbd:`Shift` og smellt á punkta til að breyta vali, og"
+" síðan hreyft þá saman. Til að færa punkta aftur á eðlileg staða, "
+"hægrismelltu á forskoðunina og veldu :guilabel:`Endurstilla valda punkta`, "
+"eða hreinsaðu valið og veldu :guilabel:`Endurstilla alla punkta`."
+
+#: ../animation.rst:136
+msgid ""
+"For a quick starting point, the clip's :guilabel:`Motion` menu includes "
+":guilabel:`Lens Resolve`, :guilabel:`Ribbon`, and :guilabel:`Wave` entrance "
+"and exit animations, plus :guilabel:`Emphasis → Wave Pass` for a brief "
+"ripple at the playhead. See :ref:`clip_presets_ref`."
+msgstr ""
+"Fyrir fljótlegt upphaf inniheldur :guilabel:`Hreyfing` valmynd klippsins "
+":guilabel:`Lens Resolve`, :guilabel:`Ribbon` og :guilabel:`Wave` inngangs- "
+"og útgangshreyfimyndir, auk :guilabel:`Emphasis → Wave Pass` fyrir stutta "
+"bylgju við spilunarhausinn. Sjá :ref:`clip_presets_ref`."
+
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:123
+#: ../animation.rst:142
 msgid "Timing"
 msgstr "Tímasetning"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:124
+#: ../animation.rst:143
 msgid ""
 "Changing how fast a clip plays is done with the :guilabel:`Time` property "
 "and the :guilabel:`Timing` tool."
@@ -424,7 +469,7 @@ msgstr ""
 "Að breyta hraða klippunnar er gert með :guilabel:`Tíma` eiginleikanum og "
 ":guilabel:`Tímasetning` tólinu."
 
-#: ../doc/animation.rst:126
+#: ../animation.rst:145
 msgid ""
 "The :guilabel:`Speed` menu offers presets such as normal, fast, slow, "
 "freeze, reverse, and repeat. See details in :ref:`clip_time_ref`."
@@ -434,7 +479,7 @@ msgstr ""
 ":ref:`clip_time_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:127
+#: ../animation.rst:146
 msgid ""
 "The :guilabel:`Timing` tool lets you drag a clip’s edges to speed it up or "
 "slow it down. OpenShot adds the needed Time keyframes and **scales your "
@@ -448,11 +493,11 @@ msgstr ""
 ":ref:`clip_time_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:132
+#: ../animation.rst:151
 msgid "Repeating"
 msgstr "Endurtekning"
 
-#: ../doc/animation.rst:133
+#: ../animation.rst:152
 msgid ""
 "To play a clip multiple times, use :guilabel:`Right-Click → Speed → Repeat`."
 msgstr ""
@@ -460,14 +505,14 @@ msgstr ""
 " Endurtaka`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:135
+#: ../animation.rst:154
 msgid ":guilabel:`Loop` repeats in one direction (forward or reverse)."
 msgstr ""
 ":guilabel:`Endurtekning` endurtekur í eina átt (framm á við eða aftur á "
 "bak)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:136
+#: ../animation.rst:155
 msgid ""
 ":guilabel:`Ping-Pong` alternates direction (forward then backward, etc.)."
 msgstr ""
@@ -475,7 +520,7 @@ msgstr ""
 "o.s.frv.)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:137
+#: ../animation.rst:156
 msgid ""
 ":guilabel:`Custom` can add a short pause between passes, speed up or slow "
 "down each pass, including keyframes."
@@ -484,7 +529,7 @@ msgstr ""
 "hægð á hverri umferð, þar með talin lykilrammar."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:139
+#: ../animation.rst:158
 msgid ""
 "OpenShot writes the :guilabel:`Time` curve for you, and you can edit those "
 "keyframes just like any other. See more: :ref:`clip_time_repeat_ref`."
@@ -493,12 +538,12 @@ msgstr ""
 "þeim lykilrömmum eins og öðrum. Sjá nánar: :ref:`clip_time_repeat_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:143
+#: ../animation.rst:162
 msgid "Bézier Presets"
 msgstr "Bézier fyrirframstillingar"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:144
+#: ../animation.rst:163
 msgid ""
 "When using a Bézier curve for animation, OpenShot includes more than 20 "
 "curve presets (which affect the shape of the curve). For example, **Ease-"
@@ -514,7 +559,7 @@ msgstr ""
 "en fer yfir vænt gildi og svo aftur (sem veldur endurkastáhrifum)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:149
+#: ../animation.rst:168
 msgid ""
 "To choose a curve preset, right click on the small graph icon next to a key "
 "frame."
@@ -522,11 +567,11 @@ msgstr ""
 "Til að velja fyrirfram skilgreinda kúrfu, hægrismelltu á litla "
 "línuritstáknið við hliðina á lykilramma."
 
-#: ../doc/animation.rst:156
+#: ../animation.rst:175
 msgid "Ken Burns Effect"
 msgstr "Ken Burns-áhrif"
 
-#: ../doc/animation.rst:157
+#: ../animation.rst:176
 msgid ""
 "The **Ken Burns effect** is a pan-and-zoom animation technique — named after"
 " documentary filmmaker Ken Burns — that brings still images or video clips "
@@ -546,12 +591,12 @@ msgstr ""
 "stjórn. Sjá :ref:`clip_presets_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:166
+#: ../animation.rst:185
 msgid "Image Sequences"
 msgstr "Myndaraðir"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:167
+#: ../animation.rst:186
 msgid ""
 "If you have a sequence of similarly named images (such as, cat001.png, "
 "cat002.png, cat003.png, etc...), you can simply drag and drop one of them "
@@ -567,7 +612,7 @@ msgstr ""
 "myndirnar eru sýndar á byggist á rammahraða þeirra."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:172
+#: ../animation.rst:191
 msgid ""
 "**NOTE:** Be sure your image sequence starts at 0 or 1, or you will likely "
 "receive an error when importing it into OpenShot. For example, if your "
@@ -581,7 +626,7 @@ msgstr ""
 "skilja röðina. Einföld lausn er að endurnúmera myndirnar svo þær byrji á 1."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:178
+#: ../animation.rst:197
 msgid ""
 "To adjust the frame rate of the animation, right click and choose **File "
 "Properties** in the **Project Files** panel, and adjust the frame rate. Once"
@@ -593,12 +638,12 @@ msgstr ""
 "tímalínuna."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:189
+#: ../animation.rst:208
 msgid "File Properties"
 msgstr "Skráareiginleikar"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:189
+#: ../animation.rst:208
 msgid ""
 "Select an image sequence in the **Project Files** panel, right click and "
 "choose **File Properties**"
@@ -607,12 +652,12 @@ msgstr ""
 "**Skráareiginleikar**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:190
+#: ../animation.rst:209
 msgid "Frame Rate"
 msgstr "Rammahraði"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:190
+#: ../animation.rst:209
 msgid ""
 "Adjust the frame rate of the animation. Typically, hand-drawn animations use"
 " 12 frames per second."

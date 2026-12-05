@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:23
+#: ../preferences.rst:23
 msgid "Preferences"
 msgstr "পছন্দসমূহ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:25
+#: ../preferences.rst:25
 msgid ""
 "The Preferences window contains many important settings and configuration "
 "options for OpenShot. They can be found in the top menu under "
@@ -38,7 +38,7 @@ msgstr ""
 "পারে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:29
+#: ../preferences.rst:29
 msgid ""
 "NOTE: Some features such as `Animated Titles` and `external SVG editing` "
 "require setting the paths for **Blender** and **Inkscape** under the General"
@@ -51,12 +51,12 @@ msgstr ""
 "ট্যাবে অডিও সেটিংস সামঞ্জস্য করতে হতে পারে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:36
+#: ../preferences.rst:36
 msgid "General"
 msgstr "সাধারণ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:40
+#: ../preferences.rst:40
 msgid ""
 "The General tab of the Preferences window allows you to modify the settings "
 "that apply to OpenShot as a whole."
@@ -65,70 +65,63 @@ msgstr ""
 "পরিবর্তন করতে পারেন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:46 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:191
-#: ../doc/preferences.rst:248 ../doc/preferences.rst:295
-#: ../doc/preferences.rst:325 ../doc/preferences.rst:381
-#: ../doc/preferences.rst:420
+#: ../preferences.rst:46 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:195 ../preferences.rst:252 ../preferences.rst:335
+#: ../preferences.rst:370 ../preferences.rst:464 ../preferences.rst:503
 msgid "Setting"
 msgstr "সেটিং"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:47 ../doc/preferences.rst:50
-#: ../doc/preferences.rst:109 ../doc/preferences.rst:111
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:172
-#: ../doc/preferences.rst:192 ../doc/preferences.rst:248
-#: ../doc/preferences.rst:421
+#: ../preferences.rst:47 ../preferences.rst:50 ../preferences.rst:109
+#: ../preferences.rst:112 ../preferences.rst:171 ../preferences.rst:173
+#: ../preferences.rst:196 ../preferences.rst:252 ../preferences.rst:504
 msgid "Default"
 msgstr "ডিফল্ট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:48 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:193
-#: ../doc/preferences.rst:295 ../doc/preferences.rst:326
-#: ../doc/preferences.rst:381 ../doc/preferences.rst:401
-#: ../doc/preferences.rst:422
+#: ../preferences.rst:48 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:197 ../preferences.rst:335 ../preferences.rst:371
+#: ../preferences.rst:464 ../preferences.rst:484 ../preferences.rst:505
 msgid "Description"
 msgstr "বর্ণনা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:49
+#: ../preferences.rst:49
 msgid "Language"
 msgstr "ভাষা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:51
+#: ../preferences.rst:51
 msgid "Choose your preferred language for OpenShot menus and windows"
 msgstr "OpenShot মেনু এবং উইন্ডোর জন্য আপনার পছন্দের ভাষা নির্বাচন করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:52
+#: ../preferences.rst:52
 msgid "Default Theme"
 msgstr "ডিফল্ট থিম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:53
+#: ../preferences.rst:53
 msgid "Cosmic Dusk"
 msgstr "কসমিক ডাস্ক"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:54
-#, fuzzy
+#: ../preferences.rst:54
 msgid "Choose your theme for OpenShot"
-msgstr "OpenShot-এর জন্য আপনার থিম নির্বাচন করুন, Light, Dark অথবা None"
+msgstr "OpenShot এর জন্য আপনার থিম নির্বাচন করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:55
+#: ../preferences.rst:55
 msgid "User Interface Scale"
 msgstr "ব্যবহারকারী ইন্টারফেস স্কেল"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:56
+#: ../preferences.rst:56
 msgid "100%"
 msgstr "১০০%"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:57
+#: ../preferences.rst:57
 msgid ""
 "Choose a preset UI scaling factor for larger or smaller interface elements"
 msgstr ""
@@ -136,60 +129,57 @@ msgstr ""
 "নির্বাচন করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:58
-#, fuzzy
+#: ../preferences.rst:58
 msgid "Default Profile"
-msgstr "ডিফল্ট ভিডিও প্রোফাইল"
+msgstr "ডিফল্ট প্রোফাইল"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:59
-#, fuzzy
+#: ../preferences.rst:59
 msgid "HD 720p 30 fps"
-msgstr "এইচডি ৭২০পি ৩০ এফপিএস"
+msgstr "এইচডি ৭২০p ৩০ fps"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:60
-#, fuzzy
+#: ../preferences.rst:60
 msgid "Select the default profile for new projects and exports"
-msgstr "প্রিভিউ এবং এক্সপোর্ট ডিফল্টের জন্য প্রোফাইল নির্বাচন করুন"
+msgstr "নতুন প্রকল্প এবং রপ্তানির জন্য ডিফল্ট প্রোফাইল নির্বাচন করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:61
+#: ../preferences.rst:61
 msgid "Blender Command (path)"
 msgstr "Blender কমান্ড (পাথ)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:62
+#: ../preferences.rst:62
 msgid "blender"
 msgstr "ব্লেন্ডার"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:63
+#: ../preferences.rst:63
 msgid "The path to the binary for Blender (version 5.0+)"
 msgstr "Blender এর বাইনারির পাথ (ভার্সন ৫.০+)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:64
+#: ../preferences.rst:64
 msgid "Advanced Title Editor (path)"
 msgstr "অ্যাডভান্সড টাইটেল এডিটর (পাথ)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:65
+#: ../preferences.rst:65
 msgid "inkscape"
 msgstr "ইনস্কেপ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:66
+#: ../preferences.rst:66
 msgid "The path to the binary for Inkscape"
 msgstr "Inkscape এর বাইনারির পাথ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:69
+#: ../preferences.rst:69
 msgid "Themes"
 msgstr "থিম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:70
+#: ../preferences.rst:70
 msgid ""
 "OpenShot comes with 3 standard themes, which change the look and feel of the"
 " program."
@@ -198,8 +188,7 @@ msgstr ""
 "অনুভূতি পরিবর্তন করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:72
-#, fuzzy
+#: ../preferences.rst:72
 msgid ""
 "**Cosmic Dusk:** [Default Theme] A bluish theme with a more modern UI "
 "design, enhancing the visual aesthetics of the editor. This theme features "
@@ -207,14 +196,14 @@ msgid ""
 "feel. It combines modern aesthetics with functionality, offering a fresh and"
 " visually appealing workspace for video editing."
 msgstr ""
-"**Cosmic Dusk:** একটি নীলাভ থিম যা আরও আধুনিক UI ডিজাইন নিয়ে এসেছে, "
-"সম্পাদকটির ভিজ্যুয়াল নান্দনিকতা বাড়ায়। এই থিমটি নীল এবং বেগুনি রঙের শেড "
-"ব্যবহার করে, যা ইন্টারফেসকে সমসাময়িক এবং গতিশীল অনুভূতি দেয়। এটি আধুনিক "
-"নান্দনিকতা এবং কার্যকারিতা একত্রিত করে, ভিডিও এডিটিংয়ের জন্য একটি সতেজ এবং "
-"দৃষ্টিনন্দন ওয়ার্কস্পেস প্রদান করে।"
+"**Cosmic Dusk:** [ডিফল্ট থিম] একটি নীলাভ থিম যা আধুনিক UI ডিজাইনের সাথে "
+"সম্পাদকের ভিজ্যুয়াল সৌন্দর্য বৃদ্ধি করে। এই থিমে নীল এবং বেগুনি ছায়া "
+"রয়েছে, যা ইন্টারফেসকে সমসাময়িক এবং গতিশীল অনুভূতি দেয়। এটি আধুনিক "
+"নান্দনিকতা এবং কার্যকারিতা একত্রিত করে, ভিডিও সম্পাদনার জন্য একটি সতেজ এবং "
+"দৃষ্টিনন্দন কর্মক্ষেত্র প্রদান করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:73
+#: ../preferences.rst:73
 msgid ""
 "**Humanity Dark:** A dark theme with dark gray tones, providing a modern and"
 " sleek look. This theme is designed for users who prefer working in low-"
@@ -229,7 +218,7 @@ msgstr ""
 "সম্পাদনার জন্য উপযুক্ত।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:74
+#: ../preferences.rst:74
 msgid ""
 "**Retro:** A light theme that offers a classic and clean appearance. This "
 "theme uses light gray and white tones, making it ideal for users who prefer "
@@ -242,12 +231,12 @@ msgstr ""
 "দেয় যা চোখের জন্য আরামদায়ক, বিশেষ করে ভাল আলোয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:79
+#: ../preferences.rst:79
 msgid "Restoring Defaults"
 msgstr "ডিফল্ট পুনরুদ্ধার"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:80
+#: ../preferences.rst:80
 msgid ""
 "In OpenShot, each preferences category (or tab) in the Preferences window "
 "has a **Restore Defaults** button that allows you to easily reset the values"
@@ -261,7 +250,7 @@ msgstr ""
 "নির্দিষ্ট অংশগুলো রিসেট করতে চান, বাকি কাস্টম সেটিংস প্রভাবিত না করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:84
+#: ../preferences.rst:84
 msgid ""
 "**Where to Find the Restore Defaults Button:** Each category or tab in the "
 "Preferences window has a **Restore Defaults** button located in the bottom "
@@ -276,7 +265,7 @@ msgstr ""
 "Defaults: Keyboard**।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:89
+#: ../preferences.rst:89
 msgid ""
 "**How It Works:** Only the settings in the currently selected category will "
 "be restored to their default values. This selective restoration makes it "
@@ -287,7 +276,7 @@ msgstr ""
 "সহজ করে তোলে, অন্যগুলোর উপর প্রভাব না ফেলে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:93
+#: ../preferences.rst:93
 msgid ""
 "**Tip for Beginners:** - If you're not sure about a change you've made in a "
 "particular category, don’t hesitate to use the **Restore Defaults** button. "
@@ -300,11 +289,11 @@ msgstr ""
 "সেটিংসে ফিরে যাওয়ার সহজ উপায়, যা আপনার সামগ্রিক সেটআপকে প্রভাবিত করে না।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:99
+#: ../preferences.rst:99
 msgid "Timeline"
 msgstr "টাইমলাইন"
 
-#: ../doc/preferences.rst:103
+#: ../preferences.rst:103
 msgid ""
 "The Timeline tab controls default timeline behavior and clip/transition "
 "insertion defaults."
@@ -312,93 +301,103 @@ msgstr ""
 "টাইমলাইন ট্যাব ডিফল্ট টাইমলাইন আচরণ এবং ক্লিপ/ট্রানজিশন সন্নিবেশের ডিফল্ট "
 "নিয়ন্ত্রণ করে।"
 
-#: ../doc/preferences.rst:111 ../doc/preferences.rst:128
+#: ../preferences.rst:111
+msgid "Default Number of Tracks"
+msgstr "ডিফল্ট ট্র্যাক সংখ্যা"
+
+#: ../preferences.rst:111
+msgid "5"
+msgstr "৫"
+
+#: ../preferences.rst:111
+msgid "Number of tracks in a new project"
+msgstr "নতুন প্রকল্পে ট্র্যাকের সংখ্যা"
+
+#: ../preferences.rst:112 ../preferences.rst:129
 msgid "Track Size"
 msgstr "ট্র্যাকের আকার"
 
-#: ../doc/preferences.rst:111
+#: ../preferences.rst:112
 msgid "Theme-specific track sizing: Minimal, Compact, Default, or Relaxed"
 msgstr ""
 "থিম-নির্দিষ্ট ট্র্যাক সাইজিং: মিনিমাল, কমপ্যাক্ট, ডিফল্ট, অথবা রিল্যাক্সড"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail Style"
 msgstr "থাম্বনেইল স্টাইল"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Entire Clip"
 msgstr "সম্পূর্ণ ক্লিপ"
 
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail density for the timeline"
 msgstr "টাইমলাইনের জন্য থাম্বনেইল ঘনত্ব"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Image Length (seconds)"
 msgstr "ছবির দৈর্ঘ্য (সেকেন্ড)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113 ../doc/preferences.rst:114
+#: ../preferences.rst:114 ../preferences.rst:115
 msgid "10.00"
 msgstr "১০.০০"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Default duration for still images added to the timeline"
 msgstr "টাইমলাইনে যোগ করা স্থির ছবির জন্য ডিফল্ট সময়কাল"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
-#, fuzzy
+#: ../preferences.rst:115
 msgid "Transition Length (seconds)"
-msgstr "ছবির দৈর্ঘ্য (সেকেন্ড)"
+msgstr "ট্রানজিশনের দৈর্ঘ্য (সেকেন্ড)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
+#: ../preferences.rst:115
 msgid "Default duration for newly added transitions"
 msgstr "নতুন যোগ করা ট্রানজিশনের জন্য ডিফল্ট সময়কাল"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Waveform Samples (per second)"
 msgstr "ওয়েভফর্ম নমুনা (প্রতি সেকেন্ড)"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "200"
 msgstr "২০০"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Detail stored for new peak/RMS timeline waveforms (20–400)"
 msgstr "নতুন পিক/আরএমএস টাইমলাইন ওয়েভফর্মের জন্য সংরক্ষিত বিস্তারিত (২০–৪০০)"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Auto Keyframes on Startup"
 msgstr "স্টার্টআপে স্বয়ংক্রিয় কীফ্রেম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:116 ../doc/preferences.rst:117
-#: ../doc/preferences.rst:250 ../doc/preferences.rst:433
-#: ../doc/preferences.rst:439
+#: ../preferences.rst:117 ../preferences.rst:118 ../preferences.rst:254
+#: ../preferences.rst:516 ../preferences.rst:522
 msgid "Enabled"
 msgstr "সক্রিয়"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Start OpenShot with automatic keyframing enabled"
 msgstr "স্বয়ংক্রিয় কীফ্রেমিং সক্রিয় রেখে OpenShot শুরু করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Auto-Transition (overlap clips)"
 msgstr "স্বয়ংক্রিয় ট্রানজিশন (ক্লিপ ওভারল্যাপ)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Automatically create transitions when clips overlap"
 msgstr "ক্লিপ ওভারল্যাপ হলে স্বয়ংক্রিয়ভাবে ট্রানজিশন তৈরি করুন"
 
-#: ../doc/preferences.rst:120
+#: ../preferences.rst:121
 msgid ""
 "**Auto Keyframes on Startup** chooses whether your edits automatically "
 "create keyframes when OpenShot opens. Turn it off if you prefer to place "
@@ -412,7 +411,7 @@ msgstr ""
 "হবে। আপনি এখনও টাইমলাইনের স্বয়ংক্রিয় কীফ্রেম বোতাম ব্যবহার করে সম্পাদনার "
 "সময় মোড পরিবর্তন করতে পারেন, স্টার্টআপ পছন্দ পরিবর্তন না করেই।"
 
-#: ../doc/preferences.rst:130
+#: ../preferences.rst:131
 msgid ""
 "Choose **Preferences → Timeline → Track Size** to control how many tracks "
 "fit vertically in the timeline:"
@@ -420,7 +419,7 @@ msgstr ""
 "নির্বাচন করুন **Preferences → Timeline → Track Size** টাইমলাইনে কতগুলি "
 "ট্র্যাক উল্লম্বভাবে ফিট হবে তা নিয়ন্ত্রণ করতে:"
 
-#: ../doc/preferences.rst:133
+#: ../preferences.rst:134
 msgid ""
 "**Minimal:** Fit the most tracks on screen, useful for large projects with "
 "many video, audio, and overlay layers."
@@ -428,7 +427,7 @@ msgstr ""
 "**মিনিমাল:** স্ক্রিনে সর্বাধিক ট্র্যাক ফিট করে, বড় প্রকল্পের জন্য উপযোগী "
 "যেখানে অনেক ভিডিও, অডিও, এবং ওভারলে স্তর থাকে।"
 
-#: ../doc/preferences.rst:135
+#: ../preferences.rst:136
 msgid ""
 "**Compact:** Show more tracks while leaving a little more room for clip "
 "content and track controls than Minimal."
@@ -436,7 +435,7 @@ msgstr ""
 "**কমপ্যাক্ট:** মিনিমালের তুলনায় ক্লিপের বিষয়বস্তু এবং ট্র্যাক নিয়ন্ত্রণের"
 " জন্য একটু বেশি জায়গা রেখে আরও বেশি ট্র্যাক দেখায়।"
 
-#: ../doc/preferences.rst:137
+#: ../preferences.rst:138
 msgid ""
 "**Default:** Use the theme's original track height, matching the layout "
 "before changing this preference."
@@ -444,7 +443,7 @@ msgstr ""
 "**ডিফল্ট:** থিমের মূল ট্র্যাক উচ্চতা ব্যবহার করুন, এই পছন্দ পরিবর্তনের আগে "
 "লেআউটের সাথে মিল রেখে।"
 
-#: ../doc/preferences.rst:139
+#: ../preferences.rst:140
 msgid ""
 "**Relaxed:** Give clips, thumbnails, and controls more vertical room when "
 "working with fewer tracks."
@@ -452,7 +451,7 @@ msgstr ""
 "**রিল্যাক্সড:** কম ট্র্যাকের সাথে কাজ করার সময় ক্লিপ, থাম্বনেইল, এবং "
 "নিয়ন্ত্রণগুলিকে আরও উল্লম্ব স্থান দিন।"
 
-#: ../doc/preferences.rst:142
+#: ../preferences.rst:143
 msgid ""
 "Sizes are theme-specific; Cosmic Dusk offers the shortest Minimal tracks. "
 "Track gaps, clip and transition heights, and keyframe panel rows adapt with "
@@ -464,7 +463,7 @@ msgstr ""
 "নির্বাচিত আকারের সাথে মানিয়ে নেয়। মিনিমাল এবং কমপ্যাক্ট ট্র্যাক নিয়ন্ত্রণ"
 " ট্র্যাক নামের পাশে রাখে।"
 
-#: ../doc/preferences.rst:146
+#: ../preferences.rst:147
 msgid ""
 "Changes take effect immediately without restarting OpenShot. This is an "
 "application preference: it changes the timeline display, not your project's "
@@ -476,7 +475,7 @@ msgstr ""
 "ক্লিপ বা রপ্তানি করা ভিডিও নয়। বর্তমান থিমের মূল আকার পুনরুদ্ধার করতে "
 "যেকোনো সময় **ডিফল্ট** নির্বাচন করুন।"
 
-#: ../doc/preferences.rst:151
+#: ../preferences.rst:152
 msgid ""
 "Try Minimal or Compact to compare layers with less vertical scrolling. Use "
 "Relaxed when you want larger thumbnails. Track Size changes vertical space; "
@@ -490,11 +489,11 @@ msgstr ""
 "কিভাবে বিতরণ হয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:159
+#: ../preferences.rst:160
 msgid "Preview"
 msgstr "প্রিভিউ"
 
-#: ../doc/preferences.rst:163
+#: ../preferences.rst:164
 msgid ""
 "The Preview tab of the Preferences window controls real-time preview audio "
 "behavior, including device selection, sample rate, channels, buffering, and "
@@ -505,82 +504,84 @@ msgstr ""
 "প্লেব্যাক ভলিউম।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Playback Audio Device"
 msgstr "প্লেব্যাক অডিও ডিভাইস"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Audio output device used during preview playback"
 msgstr "প্রিভিউ প্লেব্যাকের সময় ব্যবহৃত অডিও আউটপুট ডিভাইস"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
+#: ../preferences.rst:174
 msgid "Default Audio Sample Rate"
 msgstr "ডিফল্ট অডিও স্যাম্পল রেট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "48000"
-msgstr "৪৪১০০"
+msgstr "৪৮০০০"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "Default preview sample rate"
-msgstr "ডিফল্ট অডিও স্যাম্পল রেট"
+msgstr "ডিফল্ট প্রিভিউ স্যাম্পল রেট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default Audio Channels"
 msgstr "ডিফল্ট অডিও চ্যানেল"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Stereo (2 Channel)"
 msgstr "স্টেরিও (২ চ্যানেল)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default preview channel layout"
 msgstr "ডিফল্ট প্রিভিউ চ্যানেল বিন্যাস"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Playback Audio Buffer Size"
 msgstr "প্লেব্যাক অডিও বাফার সাইজ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "512"
 msgstr "৫১২"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Audio samples buffered before playback begins (128 to 4096)"
 msgstr "প্লেব্যাক শুরু হওয়ার আগে বাফার করা অডিও স্যাম্পল (১২৮ থেকে ৪০৯৬)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Volume"
 msgstr "ভলিউম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "75"
 msgstr "৭৫"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Preview playback volume percentage"
 msgstr "প্রিভিউ প্লেব্যাক ভলিউম শতাংশ"
 
-#: ../doc/preferences.rst:182
+#: ../preferences.rst:183
 msgid "Optimize"
 msgstr "অপ্টিমাইজ করুন"
 
-#: ../doc/preferences.rst:184
+#: ../preferences.rst:-1
+msgid "Optimize preferences for creating smaller preview copies"
+msgstr "ছোট প্রিভিউ কপি তৈরির জন্য পছন্দসমূহ অপ্টিমাইজ করুন"
+
+#: ../preferences.rst:188
 msgid ""
 "The Optimize tab controls automatic suggestions and the smaller preview "
 "copies used for smoother editing. Original files and export quality stay "
@@ -589,15 +590,15 @@ msgstr ""
 "Optimize ট্যাব স্বয়ংক্রিয় পরামর্শ এবং মসৃণ সম্পাদনার জন্য ব্যবহৃত ছোট "
 "প্রিভিউ কপিগুলো নিয়ন্ত্রণ করে। মূল ফাইল এবং রপ্তানি মান অপরিবর্তিত থাকে।"
 
-#: ../doc/preferences.rst:194
+#: ../preferences.rst:198
 msgid "Auto-Optimize"
 msgstr "স্বয়ংক্রিয় অপ্টিমাইজ"
 
-#: ../doc/preferences.rst:195
+#: ../preferences.rst:199
 msgid "Ask"
 msgstr "জিজ্ঞাসা করুন"
 
-#: ../doc/preferences.rst:196
+#: ../preferences.rst:200
 msgid ""
 "Choose Ask, Always, or Never as the default for projects without a saved "
 "Auto-Optimize choice."
@@ -605,15 +606,15 @@ msgstr ""
 "যেসব প্রকল্পে সংরক্ষিত স্বয়ংক্রিয় অপ্টিমাইজ পছন্দ নেই তাদের জন্য ডিফল্ট "
 "হিসেবে জিজ্ঞাসা করুন, সর্বদা, অথবা কখনো নয় নির্বাচন করুন।"
 
-#: ../doc/preferences.rst:197
+#: ../preferences.rst:201
 msgid "Auto-Optimize Threshold"
 msgstr "স্বয়ংক্রিয় অপ্টিমাইজ থ্রেশহোল্ড"
 
-#: ../doc/preferences.rst:198
+#: ../preferences.rst:202
 msgid "200 ms"
 msgstr "২০০ মি.সেকেন্ড"
 
-#: ../doc/preferences.rst:199
+#: ../preferences.rst:203
 msgid ""
 "Videos qualify when their first thumbnail frame takes longer than this to "
 "generate. Lower values include more videos; higher values include fewer."
@@ -622,44 +623,44 @@ msgstr ""
 "সময় লাগে। কম মানে বেশি ভিডিও অন্তর্ভুক্ত; বেশি মানে কম ভিডিও অন্তর্ভুক্ত।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:200
+#: ../preferences.rst:204
 msgid "Concurrent Optimize Jobs"
 msgstr "একযোগে অপ্টিমাইজ কাজ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:201
+#: ../preferences.rst:205
 msgid "2"
 msgstr "২"
 
-#: ../doc/preferences.rst:202
+#: ../preferences.rst:206
 msgid "Number of videos OpenShot can optimize at the same time."
 msgstr "একসাথে OpenShot কতগুলি ভিডিও অপ্টিমাইজ করতে পারে তার সংখ্যা।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:203
+#: ../preferences.rst:207
 msgid "Optimized Preview Resolution"
 msgstr "অপ্টিমাইজড প্রিভিউ রেজোলিউশন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:204
+#: ../preferences.rst:208
 msgid "1280x720"
 msgstr "১২৮০x৭২০"
 
-#: ../doc/preferences.rst:205
+#: ../preferences.rst:209
 msgid "Maximum resolution used for optimized preview copies."
 msgstr "অপ্টিমাইজ করা প্রিভিউ কপির জন্য সর্বোচ্চ রেজোলিউশন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:206
+#: ../preferences.rst:210
 msgid "Thumbnail Preload Rate / second"
 msgstr "থাম্বনেইল প্রিলোড হার / সেকেন্ড"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:207
+#: ../preferences.rst:211
 msgid "4"
 msgstr "৪"
 
-#: ../doc/preferences.rst:208
+#: ../preferences.rst:212
 msgid ""
 "Number of thumbnail preview frames per second pre-generated while optimizing"
 " a video."
@@ -667,11 +668,11 @@ msgstr ""
 "একটি ভিডিও অপ্টিমাইজ করার সময় প্রতি সেকেন্ডে পূর্ব-তৈরি থাম্বনেইল প্রিভিউ "
 "ফ্রেমের সংখ্যা।"
 
-#: ../doc/preferences.rst:210
+#: ../preferences.rst:214
 msgid "The :guilabel:`Auto-Optimize` choices work as follows:"
 msgstr ":guilabel:`স্বয়ংক্রিয় অপ্টিমাইজ` পছন্দগুলি নিম্নরূপ কাজ করে:"
 
-#: ../doc/preferences.rst:212
+#: ../preferences.rst:216
 msgid ""
 ":guilabel:`Ask`: show a banner when qualifying videos are found. Accepting "
 "enables automatic optimization for that project; dismissing remembers your "
@@ -681,7 +682,7 @@ msgstr ""
 "গ্রহণ করলে ঐ প্রকল্পের জন্য স্বয়ংক্রিয় অপ্টিমাইজেশন সক্রিয় হয়; বাতিল "
 "করলে আপনার সিদ্ধান্ত মনে রাখে।"
 
-#: ../doc/preferences.rst:214
+#: ../preferences.rst:218
 msgid ""
 ":guilabel:`Always`: automatically optimize qualifying videos without a "
 "banner."
@@ -689,14 +690,14 @@ msgstr ""
 ":guilabel:`সর্বদা`: ব্যানার ছাড়াই যোগ্য ভিডিও স্বয়ংক্রিয়ভাবে অপ্টিমাইজ "
 "করুন।"
 
-#: ../doc/preferences.rst:215
+#: ../preferences.rst:219
 msgid ""
 ":guilabel:`Never`: do not show the banner or start automatic optimization."
 msgstr ""
 ":guilabel:`কখনো নয়`: ব্যানার দেখাবেন না বা স্বয়ংক্রিয় অপ্টিমাইজেশন শুরু "
 "করবেন না।"
 
-#: ../doc/preferences.rst:217
+#: ../preferences.rst:221
 msgid ""
 "These are defaults, not overrides of saved project choices. For example, "
 "selecting :guilabel:`Never` here does not turn off a project where you "
@@ -710,7 +711,7 @@ msgstr ""
 "প্রকল্পের সেটিং পরিবর্তনের জন্য ঐ মেনু আইটেম ব্যবহার করুন। প্রতিটি পছন্দের "
 "সাথে ম্যানুয়াল অপ্টিমাইজেশন উপলব্ধ থাকে।"
 
-#: ../doc/preferences.rst:222
+#: ../preferences.rst:226
 msgid ""
 "The threshold is measured in milliseconds (**ms**). With the default **200 "
 "ms**, a video with a recorded time of 350 ms qualifies, while one with a "
@@ -723,7 +724,7 @@ msgstr ""
 "থ্রেশহোল্ড পরিবর্তন করলে বিদ্যমান সময় পুনর্মূল্যায়ন হয় ভিডিও আবার ডিকোড "
 "না করেই; এটি ইতিমধ্যে সারিতে থাকা বা চলমান কাজ বাতিল করে না।"
 
-#: ../doc/preferences.rst:227
+#: ../preferences.rst:231
 msgid ""
 "The timing comes from normal thumbnail generation. Older projects without "
 "saved timings are checked in the background, one small thumbnail at a time, "
@@ -743,12 +744,12 @@ msgstr ""
 ":ref:`optimize_ref`\\ ।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:236
+#: ../preferences.rst:240
 msgid "Autosave"
 msgstr "অটোসেভ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:240
+#: ../preferences.rst:244
 msgid ""
 "Autosave is a feature in OpenShot which automatically saves the current "
 "changes to your project after a specific number of minutes, helping to "
@@ -761,47 +762,47 @@ msgstr ""
 "করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:250
+#: ../preferences.rst:254
 msgid "Enable Autosave"
 msgstr "অটোসেভ সক্রিয় করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "Autosave Interval (minutes)"
 msgstr "অটোসেভ অন্তর (মিনিট)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "3"
 msgstr "৩"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "History Limit (# of undo/redo)"
 msgstr "ইতিহাস সীমা (আনডু/রিডু সংখ্যা)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "15"
 msgstr "১৫"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "Recovery Limit (# of project copies)"
 msgstr "রিকভারি সীমা (প্রকল্প কপির সংখ্যা)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "30"
 msgstr "৩০"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:257
+#: ../preferences.rst:261
 msgid "Recovery"
 msgstr "রিকভারি"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:259
+#: ../preferences.rst:263
 msgid ""
 "**Before each save**, a compressed ``*.zip`` copy of the current project is "
 "saved in the recovery folder, to further reduce the risk of data loss. The "
@@ -813,33 +814,116 @@ msgstr ""
 "ফোল্ডারটি অবস্থিত ``~/.openshot_qt/recovery/`` অথবা "
 "``C:\\Users\\USERNAME\\.openshot_qt\\recovery``।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:263
+#: ../preferences.rst:267
 msgid ""
-"To recover a corrupt or broken ``*.osp`` project file, use the "
-":guilabel:`File->Recovery` menu on the main window after opening your "
-"project. If available, a list of matching project versions from the recovery"
-" folder are listed in chronological order (most recent one at the top). This"
-" will automatically rename your current project file to ``{project-"
-"name}-{time}-backup.osp``, and replace it with the recovery project file. "
-"You can repeat this process until you find the correct recovery project. "
-"NOTE: If for some unexpected reason the recovery process fails, you can "
-"always rename the \"-backup.osp\" file to the original project file name to "
-"restore it."
+"When a project cannot open, choose :guilabel:`Repair Project` or select a "
+"dated backup and choose :guilabel:`Restore Backup`. Both actions operate "
+"from the same dialog. If there are no matching backups, the list says "
+":guilabel:`No backups available` and Restore Backup is disabled."
 msgstr ""
-"দূষিত বা ভাঙা ``*.osp`` প্রকল্প ফাইল পুনরুদ্ধার করতে, আপনার প্রকল্প খোলার পর"
-" প্রধান উইন্ডোর :guilabel:`File->Recovery` মেনু ব্যবহার করুন। যদি উপলব্ধ "
-"থাকে, রিকভারি ফোল্ডার থেকে মিল থাকা প্রকল্প সংস্করণগুলির একটি তালিকা "
-"কালানুক্রমিক ক্রমে (সর্বশেষটি শীর্ষে) দেখানো হবে। এটি স্বয়ংক্রিয়ভাবে আপনার"
-" বর্তমান প্রকল্প ফাইলের নাম পরিবর্তন করে ``{project-"
-"name}-{time}-backup.osp`` করবে এবং রিকভারি প্রকল্প ফাইল দ্বারা প্রতিস্থাপন "
-"করবে। আপনি এই প্রক্রিয়া পুনরাবৃত্তি করতে পারেন যতক্ষণ না সঠিক রিকভারি "
-"প্রকল্পটি খুঁজে পান। নোট: যদি কোনো অপ্রত্যাশিত কারণে রিকভারি প্রক্রিয়া "
-"ব্যর্থ হয়, আপনি সবসময় \"-backup.osp\" ফাইলটির নাম পরিবর্তন করে মূল প্রকল্প"
-" ফাইলের নাম দিতে পারেন পুনরুদ্ধারের জন্য।"
+"যখন একটি প্রকল্প খোলা যায় না, তখন :guilabel:`Repair Project` নির্বাচন করুন "
+"অথবা একটি নির্দিষ্ট তারিখের ব্যাকআপ নির্বাচন করে :guilabel:`Restore Backup` "
+"নির্বাচন করুন। উভয় কাজ একই ডায়ালগ থেকে পরিচালিত হয়। যদি কোনো মিল থাকা "
+"ব্যাকআপ না থাকে, তালিকায় লেখা থাকবে :guilabel:`No backups available` এবং "
+"Restore Backup নিষ্ক্রিয় থাকবে।"
+
+#: ../preferences.rst:272
+msgid ""
+"A failed attempt displays its error in this dialog. Repair is disabled after"
+" a failed repair; a failed backup is disabled while other backups remain "
+"selectable. Write failures keep the options available for retry. Cancel "
+"closes the dialog."
+msgstr ""
+"ব্যর্থ প্রচেষ্টা এই ডায়ালগে এর ত্রুটি দেখায়। ব্যর্থ মেরামতের পরে মেরামত "
+"নিষ্ক্রিয় হয়; ব্যর্থ ব্যাকআপ তখন নিষ্ক্রিয় থাকে যখন অন্য ব্যাকআপ "
+"নির্বাচনযোগ্য থাকে। লেখার ব্যর্থতা পুনরায় চেষ্টা করার জন্য অপশনগুলো সক্রিয়"
+" রাখে। বাতিল করলে ডায়ালগ বন্ধ হয়।"
+
+#: ../preferences.rst:276
+msgid ""
+"A successful attempt creates a **separate project** with an automatically "
+"chosen, unused filename beside the original and attempts to open it. There "
+"is no filename picker or success confirmation. Repairs show a modeless "
+"report of their changes, including omitted incomplete clips, while the user "
+"can continue editing. The report is resizable and scrolls vertically through"
+" long lists; Close stays outside the scrolling area."
+msgstr ""
+"সফল প্রচেষ্টা একটি **স্বতন্ত্র প্রকল্প** তৈরি করে যা স্বয়ংক্রিয়ভাবে "
+"নির্বাচিত, অব্যবহৃত ফাইলনাম দিয়ে মূলটির পাশে থাকে এবং এটি খোলার চেষ্টা করে।"
+" কোনো ফাইলনাম পিকার বা সফলতার নিশ্চিতকরণ নেই। মেরামতগুলো তাদের পরিবর্তনের "
+"একটি মডেলেস রিপোর্ট দেখায়, যার মধ্যে অসম্পূর্ণ ক্লিপ বাদ দেওয়া হয়েছে, এবং"
+" ব্যবহারকারী সম্পাদনা চালিয়ে যেতে পারে। রিপোর্টটি আকার পরিবর্তনযোগ্য এবং "
+"দীর্ঘ তালিকা উল্লম্বভাবে স্ক্রোল করে; Close বোতাম স্ক্রোলিং এর বাইরে থাকে।"
+
+#: ../preferences.rst:283
+msgid ""
+"Repairs can remove a UTF-8 byte-order mark, trailing commas outside strings,"
+" or incomplete clip records, and quote damaged keys in OpenShot 2.6.0 "
+"projects. They can also discard invalid waveform caches, which can be "
+"regenerated, and repair filename quote escaping when exactly one corrected "
+"path identifies an existing file. Missing or ambiguous files prevent "
+"filename repair."
+msgstr ""
+"মেরামতগুলি UTF-8 বাইট-অর্ডার মার্ক, স্ট্রিংয়ের বাইরে থাকা ট্রেইলিং কমা, "
+"অসম্পূর্ণ ক্লিপ রেকর্ড সরাতে পারে এবং OpenShot 2.6.0 প্রকল্পে ক্ষতিগ্রস্ত কী"
+" গুলো উদ্ধৃত করতে পারে। এগুলো অবৈধ ওয়েভফর্ম ক্যাশেও বাতিল করতে পারে, যা "
+"পুনরায় তৈরি করা যায়, এবং যখন ঠিক একটি সংশোধিত পথ বিদ্যমান ফাইল নির্দেশ করে"
+" তখন ফাইলনামের উদ্ধৃতি পালানোর মেরামত করতে পারে। অনুপস্থিত বা অস্পষ্ট ফাইল "
+"ফাইলনাম মেরামত বাধা দেয়।"
+
+#: ../preferences.rst:289
+msgid ""
+"For damaged undo/redo entries, repair retains the reachable recent actions "
+"in each stack, truncating at the damaged transaction without splitting "
+"transactions. If the history JSON is unreadable but the preceding current "
+"project fields are complete, repair discards history and the unreadable "
+"remainder of the file. The report explains this loss; current clips are not "
+"reconstructed from history."
+msgstr ""
+"ক্ষতিগ্রস্ত undo/redo এন্ট্রির জন্য, মেরামত প্রতিটি স্ট্যাকের পৌঁছানো "
+"সাম্প্রতিক ক্রিয়াগুলো ধরে রাখে, ক্ষতিগ্রস্ত লেনদেনে ছেদ দিয়ে লেনদেন ভাগ "
+"করে না। যদি ইতিহাস JSON পড়া না যায় কিন্তু পূর্ববর্তী বর্তমান প্রকল্প "
+"ক্ষেত্রগুলি সম্পূর্ণ থাকে, মেরামত ইতিহাস এবং পড়া যায় না এমন ফাইলের "
+"অবশিষ্টাংশ বাতিল করে। রিপোর্ট এই ক্ষতি ব্যাখ্যা করে; বর্তমান ক্লিপগুলো "
+"ইতিহাস থেকে পুনর্গঠন করা হয় না।"
+
+#: ../preferences.rst:295
+msgid ""
+"This does not establish that omitted clips are unrecoverable by other means,"
+" or that all remaining edits and media will work. Check the timeline, relink"
+" missing media, and test playback and export. A project backup cannot "
+"restore deleted media. Recovery copies may also be incomplete, damaged, or "
+"missing recent changes."
+msgstr ""
+"এটি নির্দেশ করে না যে বাদ দেওয়া ক্লিপগুলি অন্য কোনো উপায়ে পুনরুদ্ধারযোগ্য "
+"নয়, বা যে সমস্ত অবশিষ্ট সম্পাদনা এবং মিডিয়া কাজ করবে। টাইমলাইন পরীক্ষা "
+"করুন, অনুপস্থিত মিডিয়া পুনরায় সংযুক্ত করুন, এবং প্লেব্যাক ও রপ্তানি "
+"পরীক্ষা করুন। একটি প্রকল্প ব্যাকআপ মুছে ফেলা মিডিয়া পুনরুদ্ধার করতে পারে "
+"না। পুনরুদ্ধার কপি অসম্পূর্ণ, ক্ষতিগ্রস্ত, বা সাম্প্রতিক পরিবর্তনগুলি "
+"অনুপস্থিত হতে পারে।"
+
+#: ../preferences.rst:300
+msgid ""
+"The :guilabel:`File->Recovery` menu uses the same backup matching and dates,"
+" and also chooses a separate filename automatically. Older archives identify"
+" projects by filename rather than their original folder; check the contents "
+"if different projects shared the same filename."
+msgstr ""
+":guilabel:`File->Recovery` মেনু একই ব্যাকআপ মিল এবং তারিখ ব্যবহার করে, এবং "
+"স্বয়ংক্রিয়ভাবে একটি পৃথক ফাইলনামও নির্বাচন করে। পুরানো আর্কাইভগুলি "
+"প্রকল্পগুলি তাদের মূল ফোল্ডারের পরিবর্তে ফাইলনাম দ্বারা সনাক্ত করে; যদি "
+"বিভিন্ন প্রকল্প একই ফাইলনাম ভাগ করে থাকে তবে বিষয়বস্তু পরীক্ষা করুন।"
+
+#: ../preferences.rst:305
+msgid ""
+"OpenShot 1.x pickle projects are no longer opened because that format can "
+"execute code. Modern JSON ``*.osp`` projects remain supported."
+msgstr ""
+"OpenShot 1.x pickle প্রকল্পগুলি আর খোলা হয় না কারণ সেই ফরম্যাট কোড চালাতে "
+"পারে। আধুনিক JSON ``*.osp`` প্রকল্পগুলি সমর্থিত থাকে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:271
+#: ../preferences.rst:308
 msgid ""
 "To **manually** recover a corrupt or broken ``*.osp`` project file, please "
 "find the most recent copy in the recovery folder, and copy/paste the file "
@@ -859,77 +943,87 @@ msgstr ""
 "আপনি যে সংস্করণটি পুনরুদ্ধার করতে চান তা নির্বাচন করতে পারেন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:281
+#: ../preferences.rst:318
 msgid "Cache"
 msgstr "ক্যাশে"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:285
+#: ../preferences.rst:322
 msgid ""
-"Cache settings can be adjusted to make real-time playback faster or less CPU"
-" intensive. The cache is used to store image and audio data for each frame "
-"of video requested. The more frames that are cached, the smoother the real-"
-"time playback will be. However, the more that needs to be cached requires "
-"more CPU to generate the cache. There is a balance, and the default settings"
-" provide a generally sane set of cache values, which should allow most "
-"computers to playback video and audio smoothly. See :ref:`playback_ref`."
+"The playback cache stores prepared video frames and audio so they can be "
+"reused. A larger cache can help absorb short slowdowns, but cannot make a "
+"demanding effect render faster. Start with the defaults and reduce the "
+"preview size or use optimized videos if playback cannot keep up. See "
+":ref:`playback_ref`."
 msgstr ""
-"ক্যাশে সেটিংস সামঞ্জস্য করা যেতে পারে যাতে রিয়েল-টাইম প্লেব্যাক দ্রুততর বা "
-"কম CPU ব্যবহারকারী হয়। ক্যাশে ব্যবহার করা হয় প্রতিটি ভিডিও ফ্রেমের জন্য "
-"চিত্র এবং অডিও ডেটা সংরক্ষণ করতে। যত বেশি ফ্রেম ক্যাশে করা হবে, তত মসৃণ হবে "
-"রিয়েল-টাইম প্লেব্যাক। তবে, বেশি ক্যাশে করতে হলে ক্যাশে তৈরি করতে বেশি CPU "
-"লাগে। একটি সুষমতা রয়েছে, এবং ডিফল্ট সেটিংস সাধারণত একটি যুক্তিসঙ্গত ক্যাশে "
-"মান প্রদান করে, যা অধিকাংশ কম্পিউটারকে ভিডিও এবং অডিও মসৃণভাবে প্লেব্যাক "
-"করতে সাহায্য করবে। দেখুন :ref:`playback_ref`।"
+"প্লেব্যাক ক্যাশে প্রস্তুত ভিডিও ফ্রেম এবং অডিও সংরক্ষণ করে যাতে সেগুলি "
+"পুনরায় ব্যবহার করা যায়। বড় ক্যাশে ছোট ধীরগতি শোষণ করতে সাহায্য করতে পারে,"
+" কিন্তু একটি চাহিদাসম্পন্ন ইফেক্ট দ্রুত রেন্ডার করতে পারে না। ডিফল্ট থেকে "
+"শুরু করুন এবং প্লেব্যাক যদি ধীর হয় তবে প্রিভিউ আকার কমান বা অপ্টিমাইজড "
+"ভিডিও ব্যবহার করুন। দেখুন :ref:`playback_ref`।"
+
+#: ../preferences.rst:326
+msgid ""
+"With Vulkan processing, cached video frames can stay in graphics memory "
+"(**VRAM**). CPU-rendered frames and audio use system **RAM**; integrated "
+"GPUs usually share system memory. :guilabel:`Cache Limit (MB)` is a budget "
+"for the playback cache, not a limit on OpenShot's total RAM or VRAM use. "
+"Decoding and effects also need working memory. Leave room for those "
+"operations and other applications, especially with 4K video or several "
+"layers."
+msgstr ""
+"Vulkan প্রক্রিয়াকরণের মাধ্যমে, ক্যাশে করা ভিডিও ফ্রেমগুলি গ্রাফিক্স মেমোরি "
+"(**VRAM**) তে থাকতে পারে। CPU-রেন্ডার করা ফ্রেম এবং অডিও সিস্টেম **RAM** "
+"ব্যবহার করে; ইন্টিগ্রেটেড GPU সাধারণত সিস্টেম মেমোরি শেয়ার করে। "
+":guilabel:`Cache Limit (MB)` প্লেব্যাক ক্যাশের জন্য একটি বাজেট, OpenShot এর "
+"মোট RAM বা VRAM ব্যবহারের সীমা নয়। ডিকোডিং এবং ইফেক্টগুলির জন্যও কাজের "
+"মেমোরি প্রয়োজন। বিশেষ করে 4K ভিডিও বা একাধিক লেয়ারের ক্ষেত্রে এই অপারেশন "
+"এবং অন্যান্য অ্যাপ্লিকেশনের জন্য পর্যাপ্ত স্থান রাখুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid "Cache Mode"
 msgstr "ক্যাশে মোড"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid ""
-"Choose between Memory or Disk caching (memory caching is preferred). Disk "
-"caching writes image data to the hard disk for later retrieving, and works "
-"best with an SSD."
+"Memory keeps frames in RAM or GPU memory and is recommended for Vulkan. Disk"
+" saves frames to storage, requiring extra image transfers when using Vulkan;"
+" an SSD is preferable."
 msgstr ""
-"মেমরি বা ডিস্ক ক্যাশিং এর মধ্যে নির্বাচন করুন (মেমরি ক্যাশিং "
-"প্রাধান্যপ্রাপ্ত)। ডিস্ক ক্যাশিং ইমেজ ডেটা হার্ড ডিস্কে লিখে পরে "
-"পুনরুদ্ধারের জন্য, এবং এটি SSD-র সাথে সবচেয়ে ভাল কাজ করে।"
+"মেমোরি ফ্রেমগুলি RAM বা GPU মেমোরিতে রাখে এবং Vulkan এর জন্য সুপারিশ করা "
+"হয়। ডিস্ক ফ্রেমগুলি স্টোরেজে সংরক্ষণ করে, Vulkan ব্যবহারের সময় অতিরিক্ত "
+"ইমেজ ট্রান্সফার প্রয়োজন হয়; একটি SSD পছন্দনীয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid "Cache Limit (MB)"
 msgstr "ক্যাশে সীমা (এমবি)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid ""
-"How many MB are set aside for cache related data. Larger numbers are not "
-"always better, since it takes more CPU to generate more frames to fill the "
-"cache."
+"Memory or disk-space budget for cached playback frames. This is not memory "
+"reserved in advance. Higher values do not always improve playback."
 msgstr ""
-"ক্যাশে সম্পর্কিত ডেটার জন্য কত এমবি বরাদ্দ করা হয়েছে। বড় সংখ্যা সবসময় ভাল"
-" নয়, কারণ ক্যাশে পূরণ করতে বেশি ফ্রেম তৈরি করতে বেশি CPU লাগে।"
+"ক্যাশে করা প্লেব্যাক ফ্রেমের জন্য মেমোরি বা ডিস্ক-স্পেস বাজেট। এটি পূর্বে "
+"সংরক্ষিত মেমোরি নয়। উচ্চ মান সবসময় প্লেব্যাক উন্নত করে না।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image Format (Disk Only)"
 msgstr "ইমেজ ফরম্যাট (শুধুমাত্র ডিস্ক)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image format to store disk cache image data"
 msgstr "ডিস্ক ক্যাশে ইমেজ ডেটা সংরক্ষণের জন্য ইমেজ ফরম্যাট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid "Scale Factor (Disk Only)"
 msgstr "স্কেল ফ্যাক্টর (শুধুমাত্র ডিস্ক)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid ""
 "Percentage (0.1 to 1.0) to reduce the size of disk based image files stored "
 "in the disk cache. Smaller numbers make writing and reading cached image "
@@ -939,12 +1033,12 @@ msgstr ""
 "থেকে ১.০)। ছোট সংখ্যা ক্যাশে ইমেজ ফাইল লেখন এবং পাঠন দ্রুততর করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid "Image Quality (Disk Only)"
 msgstr "ইমেজ কোয়ালিটি (শুধুমাত্র ডিস্ক)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid ""
 "Quality of the image files used in disk cache. The higher compression can "
 "cause more slowness, but results in smaller file sizes."
@@ -953,219 +1047,279 @@ msgstr ""
 " পারে, তবে ফাইলের আকার ছোট হয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid "Cache Pre-roll: Min Frames:"
 msgstr "ক্যাশে প্রি-রোল: সর্বনিম্ন ফ্রেম:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid ""
-"Minimum # of frames that must be cached before playback begins. The larger "
-"the #, the larger the wait before playback begins."
+"Starting buffer target before playback. OpenShot adjusts buffering to "
+"playback conditions and available cache space."
 msgstr ""
-"প্লেব্যাক শুরু হওয়ার আগে সর্বনিম্ন কত ফ্রেম ক্যাশে করতে হবে। সংখ্যা যত বড়,"
-" প্লেব্যাক শুরু হওয়ার আগে অপেক্ষা তত বেশি।"
+"প্লেব্যাকের আগে শুরু বাফার লক্ষ্য। OpenShot প্লেব্যাক পরিস্থিতি এবং উপলব্ধ "
+"ক্যাশ স্পেস অনুযায়ী বাফারিং সামঞ্জস্য করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid "Cache Pre-roll: Max Frames:"
 msgstr "ক্যাশে প্রি-রোল: সর্বোচ্চ ফ্রেম:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid ""
-"Maximum # of frames that can be cached during playback (in front of the "
-"playhead). The larger the #, the more CPU is required to cache ahead - vs "
-"display the already cached frames."
+"Upper limit for the pre-roll target, not the total number of frames cached "
+"ahead. Larger buffers can mean a longer wait before playback."
 msgstr ""
-"প্লেব্যাক চলাকালীন (প্লেহেডের সামনে) ক্যাশ করা যেতে পারে এমন সর্বোচ্চ "
-"ফ্রেমের সংখ্যা। সংখ্যা যত বড় হবে, ক্যাশ করার জন্য তত বেশি CPU প্রয়োজন হবে "
-"- ইতিমধ্যে ক্যাশ করা ফ্রেমগুলি প্রদর্শনের তুলনায়।"
+"প্রি-রোল লক্ষ্যটির সর্বোচ্চ সীমা, সামনের ক্যাশে করা মোট ফ্রেম সংখ্যা নয়। "
+"বড় বাফার মানে প্লেব্যাকের আগে অপেক্ষার সময় বেশি হতে পারে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid "Cache Ahead (Percent):"
 msgstr "ক্যাশ এগিয়ে (শতাংশ):"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid ""
-"Between 0.0 and 1.0. This represents how much % we cache ahead of the "
-"playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
-"playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+"Fraction of cache capacity used to prepare frames in the playback direction."
+" For example, 0.7 requests up to 70% ahead; it does not guarantee that the "
+"remaining 30% stays cached behind."
 msgstr ""
-"0.0 থেকে 1.0 এর মধ্যে। এটি নির্দেশ করে আমরা প্লেহেডের কত শতাংশ আগাম ক্যাশ "
-"করি। উদাহরণস্বরূপ, 0.5 মানে প্লেহেডের পিছনে ৫০% এবং সামনে ৫০% ক্যাশ করা। 0.8"
-" মানে পিছনে ২০% এবং সামনে ৮০% ক্যাশ করা।"
+"প্লেব্যাক দিকনির্দেশে ফ্রেম প্রস্তুত করতে ব্যবহৃত ক্যাশ ক্ষমতার অংশ। "
+"উদাহরণস্বরূপ, 0.7 মানে সর্বোচ্চ ৭০% সামনের দিকে অনুরোধ; এটি গ্যারান্টি দেয় "
+"না যে বাকি ৩০% পিছনে ক্যাশে থাকবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
+#: ../preferences.rst:345
 msgid "Cache Max Frames:"
 msgstr "ক্যাশ সর্বোচ্চ ফ্রেম:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
-#, fuzzy
+#: ../preferences.rst:345
 msgid ""
-"This is an override on the total allowed frames that can be cached by our "
-"caching thread. It defaults to 900 frames, but even if you give a huge "
-"amount of RAM to OpenShot's cache size, this will override the max # of "
-"frames cached. The reason is... sometimes when the preview window is very "
-"small, and the cache size is set very high, OpenShot might calculate that we"
-" can cache 30,000 frames, or something silly which will take a huge amount "
-"of CPU, lagging the system. This setting is designed to clamp the upper "
-"limit of the cache to something reasonable... even on systems that give "
-"OpenShot huge amounts of RAM to work with."
+"Maximum number of frames the playback caching thread prepares, even when the"
+" memory budget could hold more."
 msgstr ""
-"এটি আমাদের ক্যাশিং থ্রেড দ্বারা ক্যাশ করা যেতে পারে এমন মোট অনুমোদিত ফ্রেমের"
-" উপরে একটি ওভাররাইড। এটি ডিফল্টভাবে ৬০০ ফ্রেমে সেট করা আছে, কিন্তু আপনি "
-"OpenShot এর ক্যাশ সাইজে প্রচুর RAM দিলেও, এটি সর্বোচ্চ ক্যাশ করা ফ্রেমের "
-"সংখ্যা ওভাররাইড করবে। কারণ হলো... কখনও কখনও যখন প্রিভিউ উইন্ডো খুব ছোট হয় "
-"এবং ক্যাশ সাইজ খুব বেশি সেট করা হয়, OpenShot হিসাব করতে পারে যে আমরা ৩০,০০০"
-" ফ্রেম ক্যাশ করতে পারি, যা অনেক CPU নেবে এবং সিস্টেম ধীর করবে। এই সেটিংটি "
-"ক্যাশের সর্বোচ্চ সীমা যুক্তিসঙ্গত কিছুতে সীমাবদ্ধ করার জন্য ডিজাইন করা "
-"হয়েছে... এমনকি সিস্টেমগুলিতেও যা OpenShot কে প্রচুর RAM দেয়।"
+"সর্বোচ্চ ফ্রেম সংখ্যা যা প্লেব্যাক ক্যাশিং থ্রেড প্রস্তুত করে, যদিও মেমোরি "
+"বাজেট আরও ধারণ করতে পারে।"
+
+#: ../preferences.rst:348
+msgid ""
+"The default memory budget is **768 MB**, with **900** max frames. The memory"
+" budget, frame-count limit, preview size, and remaining video all affect how"
+" far ahead OpenShot can cache. Increasing only the memory budget may not "
+"lengthen the cached region. Larger previews need more memory per frame in "
+"both CPU and Vulkan modes."
+msgstr ""
+"ডিফল্ট মেমোরি বাজেট হল **৭৬৮ এমবি**, সর্বোচ্চ **৯০০** ফ্রেম সহ। মেমোরি "
+"বাজেট, ফ্রেম-গণনা সীমা, প্রিভিউ আকার এবং অবশিষ্ট ভিডিও সবই OpenShot কতদূর "
+"আগাম ক্যাশ করতে পারে তা প্রভাবিত করে। শুধুমাত্র মেমোরি বাজেট বাড়ানো ক্যাশ "
+"করা অঞ্চল দীর্ঘায়িত নাও করতে পারে। বড় প্রিভিউগুলির জন্য CPU এবং Vulkan মোড"
+" উভয়েই প্রতি ফ্রেমে বেশি মেমোরি প্রয়োজন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:308
-msgid ""
-"OpenShot's default cache settings now target a balanced preview experience: "
-"roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
-" and **900** max frames. In practice, this improves scrubbing and seek "
-"behavior while reducing stale preview frames on slower systems."
-msgstr ""
-"OpenShot-এর ডিফল্ট ক্যাশ সেটিংস এখন একটি সুষম প্রিভিউ অভিজ্ঞতা লক্ষ্য করে: "
-"প্লেহেডের প্রায় **৫০% পিছনে / ৫০% সামনে**, **৭৬৮ এমবি** ক্যাশ মেমরি, এবং "
-"সর্বোচ্চ **৯০০** ফ্রেম। বাস্তবে, এটি ধীর সিস্টেমে পুরানো প্রিভিউ ফ্রেম "
-"কমিয়ে স্ক্রাবিং এবং অনুসন্ধান আচরণ উন্নত করে।"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:314
+#: ../preferences.rst:355
 msgid "Performance"
 msgstr "পারফরম্যান্স"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:317
+#: ../preferences.rst:358
 msgid ""
-"Please keep in mind that GPU hardware acceleration is experimental at the "
-"moment. OpenShot supports both decoding and encoding acceleration. For more "
-"information take a look at our `Github HW-ACCEL Doc "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"NOTE: On systems with older graphics cards, hardware acceleration may not "
-"always be faster than CPU encoding."
+"Use :guilabel:`Automatic (Vulkan)` for supported GPU video processing, or "
+"choose :guilabel:`CPU compatibility mode` for CPU video processing. "
+"Availability depends on your graphics hardware, driver, and OpenShot build. "
+"Restart OpenShot after changing either :guilabel:`GPU processing` or "
+":guilabel:`Preferred GPU`."
 msgstr ""
-"দয়া করে মনে রাখবেন যে GPU হার্ডওয়্যার অ্যাক্সেলেশন বর্তমানে পরীক্ষামূলক। "
-"OpenShot ডিকোডিং এবং এনকোডিং উভয় অ্যাক্সেলেশন সমর্থন করে। আরও তথ্যের জন্য "
-"আমাদের `Github HW-ACCEL ডকুমেন্ট "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_ "
-"দেখুন। নোট: পুরনো গ্রাফিক্স কার্ডযুক্ত সিস্টেমে হার্ডওয়্যার অ্যাক্সেলেশন "
-"সবসময় CPU এনকোডিং থেকে দ্রুত নাও হতে পারে।"
+"সমর্থিত GPU ভিডিও প্রক্রিয়াকরণের জন্য :guilabel:`Automatic (Vulkan)` "
+"ব্যবহার করুন, অথবা CPU ভিডিও প্রক্রিয়াকরণের জন্য :guilabel:`CPU "
+"compatibility mode` নির্বাচন করুন। উপলব্ধতা আপনার গ্রাফিক্স হার্ডওয়্যার, "
+"ড্রাইভার এবং OpenShot বিল্ডের উপর নির্ভর করে। :guilabel:`GPU processing` "
+"অথবা :guilabel:`Preferred GPU` পরিবর্তনের পর OpenShot পুনরায় চালু করুন।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:327
-msgid "Hardware Decoder Mode"
-msgstr "হার্ডওয়্যার ডিকোডার মোড"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:328
+#: ../preferences.rst:363
 msgid ""
-"Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
-"the selected decoder mode."
+"Reading video, applying effects, and encoding an export are separate steps. "
+"Accelerating one does not guarantee that the others use the GPU. Export "
+"encoding is selected separately; see :ref:`export_hardware_accel_ref`."
 msgstr ""
-"ব্যবহারের জন্য হার্ডওয়্যার ডিকোডিং ব্যাকএন্ড নির্বাচন করুন। নির্বাচিত "
-"ডিকোডার মোড যাচাই করতে :guilabel:`Test` ব্যবহার করুন।"
+"ভিডিও পড়া, ইফেক্ট প্রয়োগ এবং রপ্তানি এনকোডিং আলাদা ধাপ। একটি দ্রুততর করলেও"
+" অন্যগুলো GPU ব্যবহার করবে এমন গ্যারান্টি নেই। রপ্তানি এনকোডিং আলাদাভাবে "
+"নির্বাচন করা হয়; দেখুন :ref:`export_hardware_accel_ref`।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:329
-msgid "Hardware Decoder Graphics Card"
-msgstr "হার্ডওয়্যার ডিকোডার গ্রাফিক্স কার্ড"
+#: ../preferences.rst:372
+msgid "GPU processing"
+msgstr "GPU প্রক্রিয়াকরণ"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:330
-msgid "Choose which GPU device is used for hardware decoding."
-msgstr ""
-"হার্ডওয়্যার ডিকোডিংয়ের জন্য কোন GPU ডিভাইস ব্যবহৃত হবে তা নির্বাচন করুন।"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:331
-msgid "Hardware Encoder Graphics Card"
-msgstr "হার্ডওয়্যার এনকোডার গ্রাফিক্স কার্ড"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:332
-msgid "Choose which GPU device is used for hardware encoding."
-msgstr ""
-"হার্ডওয়্যার এনকোডিংয়ের জন্য কোন GPU ডিভাইস ব্যবহৃত হবে তা নির্বাচন করুন।"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:333
-msgid "OMP Threads"
-msgstr "OMP থ্রেড"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:334
+#: ../preferences.rst:373
 msgid ""
-"Number of OpenMP worker threads used by performance-sensitive processing."
+"Automatic (Vulkan) enables supported GPU video processing. CPU compatibility"
+" mode uses CPU video processing. Restart after changing this setting."
 msgstr ""
-"পারফরম্যান্স-সংবেদনশীল প্রক্রিয়াকরণের জন্য ব্যবহৃত OpenMP ওয়ার্কার থ্রেডের"
-" সংখ্যা।"
+"Automatic (Vulkan) সমর্থিত GPU ভিডিও প্রক্রিয়াকরণ সক্ষম করে। CPU "
+"compatibility mode CPU ভিডিও প্রক্রিয়াকরণ ব্যবহার করে। এই সেটিং পরিবর্তনের "
+"পর পুনরায় চালু করুন।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:335
-msgid "FFmpeg Threads"
-msgstr "FFmpeg থ্রেড"
+#: ../preferences.rst:374
+msgid "Preferred GPU"
+msgstr "পছন্দসই GPU"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:336
-msgid "Number of FFmpeg threads used for decoding/encoding."
-msgstr "ডিকোডিং/এনকোডিংয়ের জন্য ব্যবহৃত FFmpeg থ্রেডের সংখ্যা।"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:337
-msgid "Hardware Decoder Max Width (0 = Default)"
-msgstr "হার্ডওয়্যার ডিকোডার সর্বোচ্চ প্রস্থ (০ = ডিফল্ট)"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:338
+#: ../preferences.rst:375
 msgid ""
-"Optional maximum width for hardware decoding. Use ``0`` for no explicit "
-"limit."
+"Leave Automatic (recommended) selected to try available GPUs, or select a "
+"specific GPU for Vulkan video processing. Restart after changing this "
+"setting."
 msgstr ""
-"হার্ডওয়্যার ডিকোডিংয়ের জন্য ঐচ্ছিক সর্বোচ্চ প্রস্থ। স্পষ্ট সীমা না দিতে "
-"``0`` ব্যবহার করুন।"
+"উপলব্ধ GPU পরীক্ষা করার জন্য Automatic (recommended) নির্বাচন রেখে দিন, অথবা"
+" Vulkan ভিডিও প্রক্রিয়াকরণের জন্য একটি নির্দিষ্ট GPU নির্বাচন করুন। এই "
+"সেটিং পরিবর্তনের পর পুনরায় চালু করুন।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:339
-msgid "Hardware Decoder Max Height (0 = Default)"
-msgstr "হার্ডওয়্যার ডিকোডার সর্বোচ্চ উচ্চতা (০ = ডিফল্ট)"
+#: ../preferences.rst:376
+msgid "CPU Processing Threads"
+msgstr "CPU প্রক্রিয়াকরণ থ্রেড"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:340
+#: ../preferences.rst:377
 msgid ""
-"Optional maximum height for hardware decoding. Use ``0`` for no explicit "
-"limit."
+"Number of CPU workers used for effects and other processing. More threads "
+"are not always faster."
 msgstr ""
-"হার্ডওয়্যার ডিকোডিংয়ের জন্য ঐচ্ছিক সর্বোচ্চ উচ্চতা। স্পষ্ট সীমা না দিতে "
-"``0`` ব্যবহার করুন।"
+"ইফেক্ট এবং অন্যান্য প্রক্রিয়াকরণের জন্য ব্যবহৃত CPU কর্মীদের সংখ্যা। বেশি "
+"থ্রেড সবসময় দ্রুত নয়।"
+
+#: ../preferences.rst:378
+msgid "CPU Video Codec Threads"
+msgstr "CPU ভিডিও কোডেক থ্রেড"
+
+#: ../preferences.rst:379
+msgid "Number of CPU workers used by video codecs for decoding and encoding."
+msgstr ""
+"ডিকোডিং এবং এনকোডিংয়ের জন্য ভিডিও কোডেক দ্বারা ব্যবহৃত CPU কর্মীদের সংখ্যা।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:341
+#: ../preferences.rst:380
 msgid "Use Blender GPU rendering for Animated Titles"
 msgstr "অ্যানিমেটেড টাইটেলগুলির জন্য Blender GPU রেন্ডারিং ব্যবহার করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:342
+#: ../preferences.rst:381
 msgid "Enable GPU rendering for Blender-based animated titles."
 msgstr ""
 "Blender-ভিত্তিক অ্যানিমেটেড টাইটেলগুলির জন্য GPU রেন্ডারিং সক্রিয় করুন।"
 
+#: ../preferences.rst:386
+msgid "Choosing a GPU"
+msgstr "একটি GPU নির্বাচন করা"
+
+#: ../preferences.rst:388
+msgid ""
+"**Recommended:** leave :guilabel:`GPU processing` on :guilabel:`Automatic "
+"(Vulkan)` and :guilabel:`Preferred GPU` on :guilabel:`Automatic "
+"(recommended)`."
+msgstr ""
+"**সুপারিশকৃত:** :guilabel:`GPU processing` :guilabel:`Automatic (Vulkan)` এ "
+"এবং :guilabel:`Preferred GPU` :guilabel:`Automatic (recommended)` এ রেখে "
+"দিন।"
+
+#: ../preferences.rst:391
+msgid ""
+"OpenShot tries discrete GPUs before integrated GPUs and uses the first one "
+"that works."
+msgstr ""
+"OpenShot ইন্টিগ্রেটেড GPU এর আগে ডিসক্রিট GPU চেষ্টা করে এবং প্রথম কাজ করা "
+"GPU ব্যবহার করে।"
+
+#: ../preferences.rst:392
+msgid "If no compatible GPU is available, OpenShot uses the CPU."
+msgstr "যদি কোনো সামঞ্জস্যপূর্ণ GPU পাওয়া না যায়, OpenShot CPU ব্যবহার করে।"
+
+#: ../preferences.rst:393
+msgid ""
+"To use a particular GPU, select its name under :guilabel:`Preferred GPU`. If"
+" it cannot be used, OpenShot uses the CPU instead."
+msgstr ""
+"একটি নির্দিষ্ট GPU ব্যবহার করতে, :guilabel:`Preferred GPU` এর অধীনে তার নাম "
+"নির্বাচন করুন। যদি এটি ব্যবহার করা না যায়, OpenShot পরিবর্তে CPU ব্যবহার "
+"করবে।"
+
+#: ../preferences.rst:395
+msgid "**Restart OpenShot after changing either setting.**"
+msgstr "**যে কোনো একটি সেটিং পরিবর্তনের পর OpenShot পুনরায় চালু করুন।**"
+
+#: ../preferences.rst:397
+msgid ""
+"Open :ref:`gpu_inspector_ref` to see the selected GPU and its activity. "
+"OpenShot uses one GPU for video processing; it does not combine GPUs. For "
+"laptops with more than one GPU, see :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"নির্বাচিত GPU এবং এর কার্যকলাপ দেখতে :ref:`gpu_inspector_ref` খুলুন। "
+"OpenShot ভিডিও প্রক্রিয়াকরণের জন্য একটি GPU ব্যবহার করে; এটি GPU গুলো "
+"একত্রিত করে না। একাধিক GPU যুক্ত ল্যাপটপের জন্য, দেখুন "
+":ref:`gpu_hybrid_graphics_ref`।"
+
+#: ../preferences.rst:403
+msgid "When the CPU Is Used"
+msgstr "যখন CPU ব্যবহার করা হয়"
+
+#: ../preferences.rst:405
+msgid ""
+"OpenShot can use the GPU for some tasks and the CPU for others. For example,"
+" a video may need CPU decoding while its effects still run on the GPU. **An "
+"amber indicator does not mean GPU acceleration is off.**"
+msgstr ""
+"OpenShot কিছু কাজের জন্য GPU এবং অন্যগুলোর জন্য CPU ব্যবহার করতে পারে। "
+"উদাহরণস্বরূপ, একটি ভিডিও CPU ডিকোডিং প্রয়োজন হতে পারে যখন এর ইফেক্টগুলি "
+"এখনও GPU তে চলে। **একটি অ্যাম্বার সূচক মানে GPU ত্বরান্বিত বন্ধ নয়।**"
+
+#: ../preferences.rst:408
+msgid ""
+"OpenShot falls back to CPU processing when a format or driver needs it. If "
+"playback becomes unstable, try :guilabel:`CPU compatibility mode` and "
+"restart. After a graphics-driver reset, restart OpenShot before trying GPU "
+"processing again. See :ref:`gpu_playback_problems_ref`."
+msgstr ""
+"যখন কোনো ফরম্যাট বা ড্রাইভার প্রয়োজন হয়, OpenShot CPU প্রক্রিয়াকরণে ফিরে "
+"যায়। প্লেব্যাক অস্থিতিশীল হলে, :guilabel:`CPU compatibility mode` চেষ্টা "
+"করুন এবং পুনরায় চালু করুন। গ্রাফিক্স ড্রাইভার রিসেটের পর GPU প্রক্রিয়াকরণ "
+"আবার চেষ্টা করার আগে OpenShot পুনরায় চালু করুন। দেখুন "
+":ref:`gpu_playback_problems_ref`।"
+
+#: ../preferences.rst:415
+msgid "Intel GPUs"
+msgstr "Intel GPU"
+
+#: ../preferences.rst:417
+msgid ""
+"Intel graphics can still accelerate supported effects, preview, and exports."
+" To avoid known decoding problems, OpenShot reads these videos using the "
+"CPU:"
+msgstr ""
+"Intel গ্রাফিক্স এখনও সমর্থিত ইফেক্ট, প্রিভিউ এবং রপ্তানি দ্রুত করতে পারে। "
+"পরিচিত ডিকোডিং সমস্যাগুলি এড়াতে, OpenShot এই ভিডিওগুলি CPU ব্যবহার করে "
+"পড়ে:"
+
+#: ../preferences.rst:420
+msgid "**AV1 videos** on Intel GPUs."
+msgstr "**Intel GPU তে AV1 ভিডিও।**"
+
+#: ../preferences.rst:421
+msgid "**Certain H.264 videos**, including some GoPro recordings."
+msgstr ""
+"**কিছু নির্দিষ্ট H.264 ভিডিও**, যার মধ্যে কিছু GoPro রেকর্ডিং অন্তর্ভুক্ত।"
+
+#: ../preferences.rst:423
+msgid ""
+"These safeguards are enabled by default on Windows and Linux. Leave them "
+"enabled for normal editing; updating your driver does not turn them off. If "
+"you see green or corrupted video, follow :ref:`gpu_intel_windows_ref`."
+msgstr ""
+"এই সুরক্ষা ব্যবস্থা উইন্ডোজ এবং লিনাক্সে ডিফল্টরূপে সক্রিয় থাকে। সাধারণ "
+"সম্পাদনার জন্য এগুলো সক্রিয় রাখুন; আপনার ড্রাইভার আপডেট করলে এগুলো বন্ধ হবে"
+" না। যদি আপনি সবুজ বা ক্ষতিগ্রস্ত ভিডিও দেখেন, তবে "
+":ref:`gpu_intel_windows_ref` অনুসরণ করুন।"
+
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:347
+#: ../preferences.rst:430
 msgid "Keyboard"
 msgstr "কীবোর্ড"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:350
+#: ../preferences.rst:433
 msgid ""
 "This section allows you to view and customize hotkeys for various actions in"
 " the application. Here, you can assign and manage multiple shortcuts for the"
@@ -1176,7 +1330,7 @@ msgstr ""
 "পরিচালনা করতে পারেন এবং প্রয়োজনে ডিফল্ট শর্টকাট পুনরুদ্ধার করতে পারেন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:353
+#: ../preferences.rst:436
 msgid ""
 "**Assign Multiple Shortcuts**: You can assign multiple keyboard shortcuts to"
 " the same action by separating them with a pipe (``|``) delimiter. This "
@@ -1188,7 +1342,7 @@ msgstr ""
 "আপনাকে প্রতিটি ক্রিয়ার জন্য যতটা প্রয়োজন শর্টকাট কনফিগার করার সুযোগ দেয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:356
+#: ../preferences.rst:439
 msgid ""
 "**Immediate Application**: No restart is required after adjusting keyboard "
 "shortcuts. Changes are applied immediately, so you can start using your "
@@ -1199,7 +1353,7 @@ msgstr ""
 "শর্টকাটগুলি অবিলম্বে ব্যবহার শুরু করতে পারেন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:359
+#: ../preferences.rst:442
 msgid ""
 "**Restore Default Shortcuts**: If needed, you can reset all keyboard "
 "shortcuts to their default settings by clicking on the :guilabel:`Restore "
@@ -1211,7 +1365,7 @@ msgstr ""
 "করে সব কীবোর্ড শর্টকাট ডিফল্ট সেটিংসে রিসেট করতে পারেন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:362
+#: ../preferences.rst:445
 msgid ""
 "**Unique Shortcuts**: Each keyboard shortcut must be unique. If there are "
 "any duplicate shortcuts, they will be highlighted in **red** and will not "
@@ -1222,7 +1376,7 @@ msgstr ""
 " পর্যন্ত কাজ করবে না।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:366
+#: ../preferences.rst:449
 msgid ""
 "For more detailed information on how to use and customize keyboard "
 "shortcuts, see :ref:`keyboard_shortcut_ref`."
@@ -1231,12 +1385,12 @@ msgstr ""
 ":ref:`keyboard_shortcut_ref`।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:369
+#: ../preferences.rst:452
 msgid "Location"
 msgstr "অবস্থান"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:373
+#: ../preferences.rst:456
 msgid ""
 "Default file path locations for saving/opening projects, importing files, "
 "and exporting videos can be configured here. This can save you time by "
@@ -1249,46 +1403,46 @@ msgstr ""
 "বর্ণিত বিকল্পসমূহ)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "File Import"
 msgstr "ফাইল আমদানি"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "Default folder to choose when importing a file"
 msgstr "ফাইল আমদানি করার সময় ডিফল্ট ফোল্ডার নির্বাচন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Save or Open Project"
 msgstr "প্রকল্প সংরক্ষণ বা খোলা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Default folder to choose when saving or opening a project file"
 msgstr "প্রকল্প ফাইল সংরক্ষণ বা খোলার সময় ডিফল্ট ফোল্ডার নির্বাচন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Video Export"
 msgstr "ভিডিও রপ্তানি"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Default folder to choose when exporting a video"
 msgstr "ভিডিও রপ্তানি করার সময় ডিফল্ট ফোল্ডার নির্বাচন"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Unsaved Project Assets Folder"
 msgstr "সংরক্ষিত নয় এমন প্রকল্প সম্পদ ফোল্ডার"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Folder for assets created before a project is saved (restart required)"
 msgstr ""
 "প্রকল্প সংরক্ষণের আগে তৈরি সম্পদগুলির জন্য ফোল্ডার (পুনরায় চালু করা "
 "প্রয়োজন)"
 
-#: ../doc/preferences.rst:389
+#: ../preferences.rst:472
 msgid ""
 "On Linux, the unsaved assets folder defaults to ``~/Videos/.openshot-tmp`` "
 "when ``~/Videos`` exists and the hidden child folder is writable. Otherwise,"
@@ -1310,17 +1464,17 @@ msgstr ""
 "ফেলবেন না।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:401
+#: ../preferences.rst:484
 msgid "Values"
 msgstr "মানসমূহ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid "**Recent Folder**"
 msgstr "**সাম্প্রতিক ফোল্ডার**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid ""
 "The last folder used for this same operation. Project folders, Import "
 "folders, and Export folders are tracked separately."
@@ -1329,12 +1483,12 @@ msgstr ""
 "ফোল্ডার এবং রপ্তানি ফোল্ডার আলাদাভাবে ট্র্যাক করা হয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid "**Project Folder**"
 msgstr "**প্রকল্প ফোল্ডার**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid ""
 "The current project folder (or the user's home folder, if the project is not"
 " yet saved)"
@@ -1343,43 +1497,41 @@ msgstr ""
 "সংরক্ষিত না হয়)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:410
+#: ../preferences.rst:493
 msgid "Advanced"
 msgstr "উন্নত"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:414
+#: ../preferences.rst:497
 msgid "The Advanced tab includes ComfyUI integration and debugging options."
 msgstr ""
 "উন্নত ট্যাবে ComfyUI ইন্টিগ্রেশন এবং ডিবাগিং বিকল্পগুলি অন্তর্ভুক্ত রয়েছে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:423
+#: ../preferences.rst:506
 msgid "Comfy UI URL"
 msgstr "Comfy UI URL"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:424
+#: ../preferences.rst:507
 msgid "``http://127.0.0.1:8188``"
 msgstr "``http://127.0.0.1:8188``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:425
+#: ../preferences.rst:508
 msgid "URL of your local or remote ComfyUI server"
 msgstr "আপনার লোকাল বা রিমোট ComfyUI সার্ভারের URL"
 
-#: ../doc/preferences.rst:426
+#: ../preferences.rst:509
 msgid "User Interface Debug Logging"
 msgstr "ইউজার ইন্টারফেস ডিবাগ লগিং"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:427 ../doc/preferences.rst:430
-#: ../doc/preferences.rst:436
-#, fuzzy
+#: ../preferences.rst:510 ../preferences.rst:513 ../preferences.rst:519
 msgid "Disabled"
-msgstr "সক্রিয়"
+msgstr "অক্ষম"
 
-#: ../doc/preferences.rst:428
+#: ../preferences.rst:511
 msgid ""
 "Record interface and project details in ``openshot-qt.log``. The matching "
 "``--debug-ui`` (or ``--debug``) argument enables these details for one "
@@ -1389,11 +1541,11 @@ msgstr ""
 "``--debug-ui`` (অথবা ``--debug``) আর্গুমেন্ট একবারের জন্য এই বিবরণ সক্রিয় "
 "করে, টার্মিনাল আউটপুটসহ। দেখুন :ref:`logging_ref`।"
 
-#: ../doc/preferences.rst:429
+#: ../preferences.rst:512
 msgid "Video & Audio Engine Debug Logging"
 msgstr "ভিডিও ও অডিও ইঞ্জিন ডিবাগ লগিং"
 
-#: ../doc/preferences.rst:431
+#: ../preferences.rst:514
 msgid ""
 "Record video and audio processing details in ``libopenshot.log``. The "
 "matching ``--debug-engine`` argument enables these details for one launch, "
@@ -1406,31 +1558,31 @@ msgstr ""
 ":ref:`logging_ref`।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:432
+#: ../preferences.rst:515
 msgid "Send Anonymous Metrics and Errors"
 msgstr "অজ্ঞাত পরিমাপ এবং ত্রুটি পাঠান"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:434
+#: ../preferences.rst:517
 msgid "Send anonymous telemetry and error reports"
 msgstr "অজ্ঞাত টেলিমেট্রি এবং ত্রুটি রিপোর্ট পাঠান"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:435
+#: ../preferences.rst:518
 msgid "Show Playback Performance (FPS)"
 msgstr "প্লেব্যাক পারফরম্যান্স (FPS) দেখান"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:437
+#: ../preferences.rst:520
 msgid "Display live FPS in preview playback"
 msgstr "প্রিভিউ প্লেব্যাকের সময় লাইভ FPS প্রদর্শন করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:438
+#: ../preferences.rst:521
 msgid "Show Export Dialog when Finished"
 msgstr "সম্পন্ন হলে Export ডায়ালগ দেখান"
 
-#: ../doc/preferences.rst:440
+#: ../preferences.rst:523
 msgid ""
 "Display the Export Video window when export completes, with a summary of the"
 " result. See :ref:`export_complete_ref`."
@@ -1438,15 +1590,15 @@ msgstr ""
 "রপ্তানি সম্পন্ন হলে রপ্তানি ভিডিও উইন্ডো প্রদর্শন করুন, ফলাফলের সারাংশ সহ। "
 "দেখুন :ref:`export_complete_ref`\\ ।"
 
-#: ../doc/preferences.rst:441
+#: ../preferences.rst:524
 msgid "Celebrate Exports"
 msgstr "রপ্তানি উদযাপন করুন"
 
-#: ../doc/preferences.rst:442
+#: ../preferences.rst:525
 msgid "First Export"
 msgstr "প্রথম রপ্তানি"
 
-#: ../doc/preferences.rst:443
+#: ../preferences.rst:526
 msgid ""
 "Show a burst of confetti when an export succeeds: on the ``First Export`` "
 "only, on ``Every Export``, or ``Never``"
@@ -1455,7 +1607,7 @@ msgstr ""
 "``প্রতিটি রপ্তানি`` তে, অথবা ``কখনো না``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:445
+#: ../preferences.rst:528
 msgid ""
 "The ComfyUI **Check** button updates an inline status icon: green checkmark "
 "for success, red icon for failure. If OpenShot cannot reach this server, AI "
@@ -1468,12 +1620,12 @@ msgstr ""
 " এবং ওয়ার্কফ্লো অপশনের জন্য :ref:`ai_ref` দেখুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:452
+#: ../preferences.rst:535
 msgid "Reset (Default Values)"
 msgstr "রিসেট (ডিফল্ট মান)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:454
+#: ../preferences.rst:537
 msgid ""
 "To reset **all** preferences to their default values, please delete the "
 "``openshot.settings`` file and re-launch OpenShot. The settings file can be "
@@ -1490,7 +1642,7 @@ msgstr ""
 "করবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:459
+#: ../preferences.rst:542
 msgid ""
 "Optionally, you can delete the entire ``.openshot_qt/`` folder and re-launch"
 " OpenShot. However, please make a **backup** of any customized folders: "
@@ -1506,7 +1658,7 @@ msgstr ""
 "ব্যাকআপ কপি থাকে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:464
+#: ../preferences.rst:547
 msgid ""
 "Deleting the ``.openshot_qt/`` folder is the quickest method to restore "
 "OpenShot preferences and settings to their Default values (i.e. also called "
@@ -1522,6 +1674,218 @@ msgstr ""
 " সম্পর্কে আরও তথ্যের জন্য আমাদের `ধাপে ধাপে গাইড "
 "<https://github.com/OpenShot/openshot-qt/wiki/Clean-Installation-of-"
 "OpenShot>`_ দেখুন।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "To recover a corrupt or broken ``*.osp`` project file, use the "
+#~ ":guilabel:`File->Recovery` menu on the main window after opening your "
+#~ "project. If available, a list of matching project versions from the recovery"
+#~ " folder are listed in chronological order (most recent one at the top). This"
+#~ " will automatically rename your current project file to ``{project-"
+#~ "name}-{time}-backup.osp``, and replace it with the recovery project file. "
+#~ "You can repeat this process until you find the correct recovery project. "
+#~ "NOTE: If for some unexpected reason the recovery process fails, you can "
+#~ "always rename the \"-backup.osp\" file to the original project file name to "
+#~ "restore it."
+#~ msgstr ""
+#~ "দূষিত বা ভাঙা ``*.osp`` প্রকল্প ফাইল পুনরুদ্ধার করতে, আপনার প্রকল্প খোলার পর"
+#~ " প্রধান উইন্ডোর :guilabel:`File->Recovery` মেনু ব্যবহার করুন। যদি উপলব্ধ "
+#~ "থাকে, রিকভারি ফোল্ডার থেকে মিল থাকা প্রকল্প সংস্করণগুলির একটি তালিকা "
+#~ "কালানুক্রমিক ক্রমে (সর্বশেষটি শীর্ষে) দেখানো হবে। এটি স্বয়ংক্রিয়ভাবে আপনার"
+#~ " বর্তমান প্রকল্প ফাইলের নাম পরিবর্তন করে ``{project-"
+#~ "name}-{time}-backup.osp`` করবে এবং রিকভারি প্রকল্প ফাইল দ্বারা প্রতিস্থাপন "
+#~ "করবে। আপনি এই প্রক্রিয়া পুনরাবৃত্তি করতে পারেন যতক্ষণ না সঠিক রিকভারি "
+#~ "প্রকল্পটি খুঁজে পান। নোট: যদি কোনো অপ্রত্যাশিত কারণে রিকভারি প্রক্রিয়া "
+#~ "ব্যর্থ হয়, আপনি সবসময় \"-backup.osp\" ফাইলটির নাম পরিবর্তন করে মূল প্রকল্প"
+#~ " ফাইলের নাম দিতে পারেন পুনরুদ্ধারের জন্য।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Cache settings can be adjusted to make real-time playback faster or less CPU"
+#~ " intensive. The cache is used to store image and audio data for each frame "
+#~ "of video requested. The more frames that are cached, the smoother the real-"
+#~ "time playback will be. However, the more that needs to be cached requires "
+#~ "more CPU to generate the cache. There is a balance, and the default settings"
+#~ " provide a generally sane set of cache values, which should allow most "
+#~ "computers to playback video and audio smoothly. See :ref:`playback_ref`."
+#~ msgstr ""
+#~ "ক্যাশে সেটিংস সামঞ্জস্য করা যেতে পারে যাতে রিয়েল-টাইম প্লেব্যাক দ্রুততর বা "
+#~ "কম CPU ব্যবহারকারী হয়। ক্যাশে ব্যবহার করা হয় প্রতিটি ভিডিও ফ্রেমের জন্য "
+#~ "চিত্র এবং অডিও ডেটা সংরক্ষণ করতে। যত বেশি ফ্রেম ক্যাশে করা হবে, তত মসৃণ হবে "
+#~ "রিয়েল-টাইম প্লেব্যাক। তবে, বেশি ক্যাশে করতে হলে ক্যাশে তৈরি করতে বেশি CPU "
+#~ "লাগে। একটি সুষমতা রয়েছে, এবং ডিফল্ট সেটিংস সাধারণত একটি যুক্তিসঙ্গত ক্যাশে "
+#~ "মান প্রদান করে, যা অধিকাংশ কম্পিউটারকে ভিডিও এবং অডিও মসৃণভাবে প্লেব্যাক "
+#~ "করতে সাহায্য করবে। দেখুন :ref:`playback_ref`।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Choose between Memory or Disk caching (memory caching is preferred). Disk "
+#~ "caching writes image data to the hard disk for later retrieving, and works "
+#~ "best with an SSD."
+#~ msgstr ""
+#~ "মেমরি বা ডিস্ক ক্যাশিং এর মধ্যে নির্বাচন করুন (মেমরি ক্যাশিং "
+#~ "প্রাধান্যপ্রাপ্ত)। ডিস্ক ক্যাশিং ইমেজ ডেটা হার্ড ডিস্কে লিখে পরে "
+#~ "পুনরুদ্ধারের জন্য, এবং এটি SSD-র সাথে সবচেয়ে ভাল কাজ করে।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "How many MB are set aside for cache related data. Larger numbers are not "
+#~ "always better, since it takes more CPU to generate more frames to fill the "
+#~ "cache."
+#~ msgstr ""
+#~ "ক্যাশে সম্পর্কিত ডেটার জন্য কত এমবি বরাদ্দ করা হয়েছে। বড় সংখ্যা সবসময় ভাল"
+#~ " নয়, কারণ ক্যাশে পূরণ করতে বেশি ফ্রেম তৈরি করতে বেশি CPU লাগে।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Minimum # of frames that must be cached before playback begins. The larger "
+#~ "the #, the larger the wait before playback begins."
+#~ msgstr ""
+#~ "প্লেব্যাক শুরু হওয়ার আগে সর্বনিম্ন কত ফ্রেম ক্যাশে করতে হবে। সংখ্যা যত বড়,"
+#~ " প্লেব্যাক শুরু হওয়ার আগে অপেক্ষা তত বেশি।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Maximum # of frames that can be cached during playback (in front of the "
+#~ "playhead). The larger the #, the more CPU is required to cache ahead - vs "
+#~ "display the already cached frames."
+#~ msgstr ""
+#~ "প্লেব্যাক চলাকালীন (প্লেহেডের সামনে) ক্যাশ করা যেতে পারে এমন সর্বোচ্চ "
+#~ "ফ্রেমের সংখ্যা। সংখ্যা যত বড় হবে, ক্যাশ করার জন্য তত বেশি CPU প্রয়োজন হবে "
+#~ "- ইতিমধ্যে ক্যাশ করা ফ্রেমগুলি প্রদর্শনের তুলনায়।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Between 0.0 and 1.0. This represents how much % we cache ahead of the "
+#~ "playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
+#~ "playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+#~ msgstr ""
+#~ "0.0 থেকে 1.0 এর মধ্যে। এটি নির্দেশ করে আমরা প্লেহেডের কত শতাংশ আগাম ক্যাশ "
+#~ "করি। উদাহরণস্বরূপ, 0.5 মানে প্লেহেডের পিছনে ৫০% এবং সামনে ৫০% ক্যাশ করা। 0.8"
+#~ " মানে পিছনে ২০% এবং সামনে ৮০% ক্যাশ করা।"
+
+# Translated with gpt-4.1-mini
+#, fuzzy
+#~ msgid ""
+#~ "This is an override on the total allowed frames that can be cached by our "
+#~ "caching thread. It defaults to 900 frames, but even if you give a huge "
+#~ "amount of RAM to OpenShot's cache size, this will override the max # of "
+#~ "frames cached. The reason is... sometimes when the preview window is very "
+#~ "small, and the cache size is set very high, OpenShot might calculate that we"
+#~ " can cache 30,000 frames, or something silly which will take a huge amount "
+#~ "of CPU, lagging the system. This setting is designed to clamp the upper "
+#~ "limit of the cache to something reasonable... even on systems that give "
+#~ "OpenShot huge amounts of RAM to work with."
+#~ msgstr ""
+#~ "এটি আমাদের ক্যাশিং থ্রেড দ্বারা ক্যাশ করা যেতে পারে এমন মোট অনুমোদিত ফ্রেমের"
+#~ " উপরে একটি ওভাররাইড। এটি ডিফল্টভাবে ৬০০ ফ্রেমে সেট করা আছে, কিন্তু আপনি "
+#~ "OpenShot এর ক্যাশ সাইজে প্রচুর RAM দিলেও, এটি সর্বোচ্চ ক্যাশ করা ফ্রেমের "
+#~ "সংখ্যা ওভাররাইড করবে। কারণ হলো... কখনও কখনও যখন প্রিভিউ উইন্ডো খুব ছোট হয় "
+#~ "এবং ক্যাশ সাইজ খুব বেশি সেট করা হয়, OpenShot হিসাব করতে পারে যে আমরা ৩০,০০০"
+#~ " ফ্রেম ক্যাশ করতে পারি, যা অনেক CPU নেবে এবং সিস্টেম ধীর করবে। এই সেটিংটি "
+#~ "ক্যাশের সর্বোচ্চ সীমা যুক্তিসঙ্গত কিছুতে সীমাবদ্ধ করার জন্য ডিজাইন করা "
+#~ "হয়েছে... এমনকি সিস্টেমগুলিতেও যা OpenShot কে প্রচুর RAM দেয়।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot's default cache settings now target a balanced preview experience: "
+#~ "roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
+#~ " and **900** max frames. In practice, this improves scrubbing and seek "
+#~ "behavior while reducing stale preview frames on slower systems."
+#~ msgstr ""
+#~ "OpenShot-এর ডিফল্ট ক্যাশ সেটিংস এখন একটি সুষম প্রিভিউ অভিজ্ঞতা লক্ষ্য করে: "
+#~ "প্লেহেডের প্রায় **৫০% পিছনে / ৫০% সামনে**, **৭৬৮ এমবি** ক্যাশ মেমরি, এবং "
+#~ "সর্বোচ্চ **৯০০** ফ্রেম। বাস্তবে, এটি ধীর সিস্টেমে পুরানো প্রিভিউ ফ্রেম "
+#~ "কমিয়ে স্ক্রাবিং এবং অনুসন্ধান আচরণ উন্নত করে।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please keep in mind that GPU hardware acceleration is experimental at the "
+#~ "moment. OpenShot supports both decoding and encoding acceleration. For more "
+#~ "information take a look at our `Github HW-ACCEL Doc "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "NOTE: On systems with older graphics cards, hardware acceleration may not "
+#~ "always be faster than CPU encoding."
+#~ msgstr ""
+#~ "দয়া করে মনে রাখবেন যে GPU হার্ডওয়্যার অ্যাক্সেলেশন বর্তমানে পরীক্ষামূলক। "
+#~ "OpenShot ডিকোডিং এবং এনকোডিং উভয় অ্যাক্সেলেশন সমর্থন করে। আরও তথ্যের জন্য "
+#~ "আমাদের `Github HW-ACCEL ডকুমেন্ট "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_ "
+#~ "দেখুন। নোট: পুরনো গ্রাফিক্স কার্ডযুক্ত সিস্টেমে হার্ডওয়্যার অ্যাক্সেলেশন "
+#~ "সবসময় CPU এনকোডিং থেকে দ্রুত নাও হতে পারে।"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Mode"
+#~ msgstr "হার্ডওয়্যার ডিকোডার মোড"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
+#~ "the selected decoder mode."
+#~ msgstr ""
+#~ "ব্যবহারের জন্য হার্ডওয়্যার ডিকোডিং ব্যাকএন্ড নির্বাচন করুন। নির্বাচিত "
+#~ "ডিকোডার মোড যাচাই করতে :guilabel:`Test` ব্যবহার করুন।"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Graphics Card"
+#~ msgstr "হার্ডওয়্যার ডিকোডার গ্রাফিক্স কার্ড"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware decoding."
+#~ msgstr ""
+#~ "হার্ডওয়্যার ডিকোডিংয়ের জন্য কোন GPU ডিভাইস ব্যবহৃত হবে তা নির্বাচন করুন।"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Encoder Graphics Card"
+#~ msgstr "হার্ডওয়্যার এনকোডার গ্রাফিক্স কার্ড"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware encoding."
+#~ msgstr ""
+#~ "হার্ডওয়্যার এনকোডিংয়ের জন্য কোন GPU ডিভাইস ব্যবহৃত হবে তা নির্বাচন করুন।"
+
+# Translated with gpt-4.1-mini
+#~ msgid "OMP Threads"
+#~ msgstr "OMP থ্রেড"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Number of OpenMP worker threads used by performance-sensitive processing."
+#~ msgstr ""
+#~ "পারফরম্যান্স-সংবেদনশীল প্রক্রিয়াকরণের জন্য ব্যবহৃত OpenMP ওয়ার্কার থ্রেডের"
+#~ " সংখ্যা।"
+
+# Translated with gpt-4.1-mini
+#~ msgid "FFmpeg Threads"
+#~ msgstr "FFmpeg থ্রেড"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Number of FFmpeg threads used for decoding/encoding."
+#~ msgstr "ডিকোডিং/এনকোডিংয়ের জন্য ব্যবহৃত FFmpeg থ্রেডের সংখ্যা।"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Width (0 = Default)"
+#~ msgstr "হার্ডওয়্যার ডিকোডার সর্বোচ্চ প্রস্থ (০ = ডিফল্ট)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum width for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr ""
+#~ "হার্ডওয়্যার ডিকোডিংয়ের জন্য ঐচ্ছিক সর্বোচ্চ প্রস্থ। স্পষ্ট সীমা না দিতে "
+#~ "``0`` ব্যবহার করুন।"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Height (0 = Default)"
+#~ msgstr "হার্ডওয়্যার ডিকোডার সর্বোচ্চ উচ্চতা (০ = ডিফল্ট)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum height for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr ""
+#~ "হার্ডওয়্যার ডিকোডিংয়ের জন্য ঐচ্ছিক সর্বোচ্চ উচ্চতা। স্পষ্ট সীমা না দিতে "
+#~ "``0`` ব্যবহার করুন।"
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

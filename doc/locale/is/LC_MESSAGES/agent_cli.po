@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../doc/agent_cli.rst:6
+#: ../agent_cli.rst:6
 msgid "Command Line Interface"
 msgstr "Skipanalínurviðmót"
 
-#: ../doc/agent_cli.rst:8
+#: ../agent_cli.rst:8
 msgid ""
 "Bring OpenShot into your command-line workflow. Import footage, trim and "
 "arrange clips, apply effects, animate properties with keyframes, and export "
@@ -36,7 +36,7 @@ msgstr ""
 "verkefni eða láttu gervigreindaraðila hjálpa til við að setja saman og "
 "fínstilla myndband."
 
-#: ../doc/agent_cli.rst:13
+#: ../agent_cli.rst:13
 msgid ""
 "The command line works with the same projects as the editor. You can control"
 " an open editor and review changes as you go, or work in a **headless "
@@ -51,11 +51,11 @@ msgstr ""
 "Vistaðu það sem ``.osp`` verkefni hvenær sem þú vilt halda áfram að breyta "
 "síðar."
 
-#: ../doc/agent_cli.rst:20
+#: ../agent_cli.rst:20
 msgid "Getting started"
 msgstr "Byrjaðu"
 
-#: ../doc/agent_cli.rst:22
+#: ../agent_cli.rst:22
 msgid ""
 "Use your installed OpenShot executable followed by ``--cli``. Start with "
 "``intro`` for a short guide to sessions, editing, animation, and saving, or "
@@ -69,15 +69,15 @@ msgstr ""
 "lotu. Dæmin hér að neðan krefjast OpenShot útgáfu sem inniheldur skipanalínu"
 " ritvinnslu."
 
-#: ../doc/agent_cli.rst:30
+#: ../agent_cli.rst:30
 msgid "Linux AppImage"
 msgstr "Linux AppImage"
 
-#: ../doc/agent_cli.rst:32
+#: ../agent_cli.rst:32
 msgid "From the directory containing your downloaded AppImage::"
 msgstr "Frá möppunni sem inniheldur niðurhalaða AppImage skrána þína::"
 
-#: ../doc/agent_cli.rst:37
+#: ../agent_cli.rst:37
 msgid ""
 "Replace ``OpenShot.AppImage`` with your downloaded filename. If "
 "**AppImageLauncher** shows desktop integration dialogs, set "
@@ -87,13 +87,13 @@ msgstr ""
 "**AppImageLauncher** sýnir skjáborðs samþættingarglugga, stilltu "
 "``APPIMAGELAUNCHER_DISABLE=1`` áður en þú keyrir skipunina::"
 
-#: ../doc/agent_cli.rst:43
+#: ../agent_cli.rst:43
 msgid "For scripts or repeated commands, set it once in your current shell::"
 msgstr ""
 "Fyrir handrit eða endurteknar skipanir, stilltu það einu sinni í núverandi "
 "skel::"
 
-#: ../doc/agent_cli.rst:48
+#: ../agent_cli.rst:48
 msgid ""
 "The variable must be set before launching the AppImage: AppImageLauncher can"
 " intercept it before OpenShot receives ``--cli``. Relative media paths and "
@@ -105,15 +105,15 @@ msgstr ""
 "fjölmiðlum og ``@batch.json`` skrár eru leystar út frá vinnumöppu þinni. "
 "Hafðu AppImage skrána tiltæka meðan lotur eða útflutningar eru í gangi."
 
-#: ../doc/agent_cli.rst:54
+#: ../agent_cli.rst:54
 msgid "Linux Snap"
 msgstr "Linux Snap"
 
-#: ../doc/agent_cli.rst:56
+#: ../agent_cli.rst:56
 msgid "For the `OpenShot Snap <https://snapcraft.io/openshot-qt>`_, use::"
 msgstr "Fyrir `OpenShot Snap <https://snapcraft.io/openshot-qt>`_, notaðu::"
 
-#: ../doc/agent_cli.rst:62
+#: ../agent_cli.rst:62
 msgid ""
 "Snap's file permissions apply to command-line editing too. Keep media, "
 "projects, and exports in locations the Snap can access, such as your home "
@@ -125,11 +125,11 @@ msgstr ""
 "og heimamöppu þinni. Til að leyfa aðgang að ytri drifum, tengdu leyfið "
 "removable-media::"
 
-#: ../doc/agent_cli.rst:69
+#: ../agent_cli.rst:69
 msgid "Windows"
 msgstr "Windows"
 
-#: ../doc/agent_cli.rst:73
+#: ../agent_cli.rst:73
 msgid ""
 "**Use openshot-qt-cmd.exe for command-line editing on Windows.** This "
 "console executable displays command results, help, and errors in your "
@@ -143,11 +143,11 @@ msgstr ""
 "ekki staðlaða úttak í gagnvirkri skipanalínu, sem skilur skipanir eftir án "
 "sýnilegs endurgjafar og gerir CLI erfitt í notkun."
 
-#: ../doc/agent_cli.rst:79
+#: ../agent_cli.rst:79
 msgid "In PowerShell, from the OpenShot installation directory::"
 msgstr "Í PowerShell, frá uppsetningarmöppu OpenShot::"
 
-#: ../doc/agent_cli.rst:85
+#: ../agent_cli.rst:85
 msgid ""
 "If you are in a different directory, use the full path to ``openshot-qt-"
 "cmd.exe``. Keep ``--cli`` after the executable name."
@@ -155,19 +155,19 @@ msgstr ""
 "Ef þú ert í annarri möppu, notaðu fulla slóð að ``openshot-qt-cmd.exe``. "
 "Hafðu ``--cli`` eftir nafn keyrsluskrárinnar."
 
-#: ../doc/agent_cli.rst:89
+#: ../agent_cli.rst:89
 msgid "macOS"
 msgstr "macOS"
 
-#: ../doc/agent_cli.rst:91
+#: ../agent_cli.rst:91
 msgid "For an installation in Applications::"
 msgstr "Fyrir uppsetningu í Applications::"
 
-#: ../doc/agent_cli.rst:97
+#: ../agent_cli.rst:97
 msgid "Finding commands"
 msgstr "Að finna skipanir"
 
-#: ../doc/agent_cli.rst:99
+#: ../agent_cli.rst:99
 msgid ""
 "Throughout this guide, ``openshot-cli`` is shorthand for your installation's"
 " command above, such as ``snap run openshot-qt --cli`` or "
@@ -181,7 +181,21 @@ msgstr ""
 "``openshot-cli`` skipun. Þegar keyrt er úr kóða, notaðu ``python3 "
 "src/launch.py --cli`` í Python umhverfi OpenShot."
 
-#: ../doc/agent_cli.rst:105
+#: ../agent_cli.rst:105
+msgid ""
+"Examples with inline JSON and ``\\`` line continuations use Bash syntax. In "
+"PowerShell, use the Windows executable shown above; for longer JSON values, "
+"save them in a file and pass ``--json \"@edits.json\"`` to avoid shell "
+"quoting differences. Replace example paths, object IDs, and layer numbers "
+"with your own."
+msgstr ""
+"Dæmi með innfelldu JSON og ``\\`` línuviðbótum nota Bash setningafræði. Í "
+"PowerShell skaltu nota Windows keyrsluskrána sem sýnd er hér að ofan; fyrir "
+"lengri JSON gildi, vistaðu þau í skrá og sendu ``--json \"@edits.json\"`` "
+"til að forðast mismunandi gæsalappasetningu í skel. Skiptu út dæmislóðum, "
+"hlutauðkennum og laganúmerum með þínum eigin."
+
+#: ../agent_cli.rst:109
 msgid ""
 "Bare ``--cli``, ``--cli help``, and ``--cli --help`` show the same overview."
 " Help becomes more specific as you navigate commands::"
@@ -189,7 +203,7 @@ msgstr ""
 "Einungis ``--cli``, ``--cli help`` og ``--cli --help`` sýna sama yfirlit. "
 "Hjálp verður sértækari eftir því sem þú skoðar skipanir::"
 
-#: ../doc/agent_cli.rst:117
+#: ../agent_cli.rst:121
 msgid ""
 "Group help explains workflows with examples; operation help describes "
 "arguments and behavior. ``--help`` is equivalent to trailing ``help``. All "
@@ -199,7 +213,7 @@ msgstr ""
 "``--help`` jafngildir að setja ``help`` aftast. Allar hjálparskipanir virka "
 "án ritlotu."
 
-#: ../doc/agent_cli.rst:121
+#: ../agent_cli.rst:125
 msgid ""
 "``effects list`` shows the available effects with short descriptions. Effect"
 " help explains their properties, defaults, choices, and ranges. ``effects "
@@ -212,11 +226,11 @@ msgstr ""
 " klippu auðkennum. Flokksheiti, sýnileg nöfn og undirstrikunar gælunöfn bera"
 " kennsl á sama áhrif."
 
-#: ../doc/agent_cli.rst:127
+#: ../agent_cli.rst:131
 msgid "Working with scripts and AI agents"
 msgstr "Að vinna með handrit og gervigreindaraðila"
 
-#: ../doc/agent_cli.rst:129
+#: ../agent_cli.rst:133
 msgid ""
 "AI coding agents such as **Codex** and **Claude Code** can use the CLI to "
 "inspect and edit OpenShot projects through terminal commands. Give your "
@@ -233,7 +247,7 @@ msgstr ""
 "Sömu skipanir virka hvort sem þú slærð þær inn sjálfur eða keyrir úr "
 "handriti."
 
-#: ../doc/agent_cli.rst:136
+#: ../agent_cli.rst:140
 msgid ""
 "Start with ``intro``, then use command-specific help as needed. A useful "
 "workflow is to select a session, inspect the project, make a small set of "
@@ -247,7 +261,7 @@ msgstr ""
 "svo handrit og aðilar geti notað hlutauðkenni og niðurstöður beint í stað "
 "þess að túlka skjáútkomu."
 
-#: ../doc/agent_cli.rst:141
+#: ../agent_cli.rst:145
 msgid ""
 "**Inspect before editing.** Use returned IDs and property information "
 "instead of guessing names, track numbers, or timing. Select a session "
@@ -257,7 +271,7 @@ msgstr ""
 "eiginleikaupplýsingar í stað þess að giska á nöfn, laganúmer eða "
 "tímastillingar. Veldu lotu skýrt þegar fleiri en eitt verkefni er opið."
 
-#: ../doc/agent_cli.rst:144
+#: ../agent_cli.rst:148
 msgid ""
 "**Group repeated edits.** Use ``edit apply`` for a sequence of changes or "
 "``edit bulk`` to apply a template to selected clips. Validate with ``--dry-"
@@ -267,7 +281,7 @@ msgstr ""
 " eða ``edit bulk`` til að beita sniðmáti á valdar klippur. Staðfestu með "
 "``--dry-run`` áður en þú beitir hóp."
 
-#: ../doc/agent_cli.rst:147
+#: ../agent_cli.rst:151
 msgid ""
 "**Check animation.** Choose a coordinate space, start with a few keyframes, "
 "and use easing presets for familiar motion. ``keyframe preview`` samples the"
@@ -280,7 +294,7 @@ msgstr ""
 "en þú flytur út. Skoðaðu einnig renderaða hreyfingu; einungis yfirlitsmynd "
 "getur ekki sýnt hvernig hreyfingin líður."
 
-#: ../doc/agent_cli.rst:151
+#: ../agent_cli.rst:155
 msgid ""
 "**Save and follow exports.** Save the project explicitly and check the "
 "export job's status before treating an output as complete. If a request "
@@ -290,26 +304,26 @@ msgstr ""
 "stöðu útflutningsvinnu áður en þú telur úttak fullklárað. Ef beiðni rennur "
 "út, skoðaðu stöðuna áður en þú endurtekur breytingu."
 
-#: ../doc/agent_cli.rst:155
+#: ../agent_cli.rst:159
 msgid ""
 "The sections below explain these workflows and their timing conventions."
 msgstr ""
 "Kaflarnir hér að neðan útskýra þessi vinnuflæði og tímasetningareglur "
 "þeirra."
 
-#: ../doc/agent_cli.rst:158
+#: ../agent_cli.rst:162
 msgid "Sessions and outputs"
 msgstr "Lotur og úttök"
 
-#: ../doc/agent_cli.rst:161
+#: ../agent_cli.rst:165
 msgid "Starting or finding a session"
 msgstr "Að hefja eða finna lotu"
 
-#: ../doc/agent_cli.rst:163
+#: ../agent_cli.rst:167
 msgid "Start one headless session (without an editor window)::"
 msgstr "Byrjaðu eina höfuðlaus lotu (án ritstjóraglugga)::"
 
-#: ../doc/agent_cli.rst:167
+#: ../agent_cli.rst:171
 msgid ""
 "To open an existing project at startup, add ``--project "
 "\"/path/project.osp\"``. The successful JSON response contains "
@@ -321,7 +335,7 @@ msgstr ""
 "Afritaðu það gildi. Ef OpenShot er þegar í gangi eða þú hefur gleymt "
 "auðkenni, finndu tiltækar lotur með::"
 
-#: ../doc/agent_cli.rst:174
+#: ../agent_cli.rst:178
 msgid ""
 "Choose the session for the project you intend to edit. You do not need to "
 "start a new session for each command."
@@ -329,11 +343,11 @@ msgstr ""
 "Veldu lotu fyrir verkefnið sem þú ætlar að breyta. Þú þarft ekki að hefja "
 "nýja lotu fyrir hvert skipun."
 
-#: ../doc/agent_cli.rst:180
+#: ../agent_cli.rst:184
 msgid "Selecting a session"
 msgstr "Að velja lotu"
 
-#: ../doc/agent_cli.rst:184
+#: ../agent_cli.rst:188
 msgid ""
 "**Set OPENSHOT_SESSION once, then run commands normally.** Your terminal "
 "remembers the selected session, so you do not need to pass ``--session`` "
@@ -343,7 +357,7 @@ msgstr ""
 "Skeljinn þinn man valda lotuna svo þú þarft ekki að nota ``--session`` með "
 "hverri skipun. Notaðu PowerShell eða Bash dæmið hér að neðan."
 
-#: ../doc/agent_cli.rst:188
+#: ../agent_cli.rst:192
 msgid ""
 "Replace ``SESSION_ID`` below with the ``session_id`` returned by ``session "
 "start`` or ``session list``."
@@ -351,15 +365,15 @@ msgstr ""
 "Skiptu út ``SESSION_ID`` hér fyrir neðan með ``session_id`` sem fæst úr "
 "``session start`` eða ``session list``."
 
-#: ../doc/agent_cli.rst:191 ../doc/agent_cli.rst:422
+#: ../agent_cli.rst:195 ../agent_cli.rst:458
 msgid "Windows PowerShell::"
 msgstr "Windows PowerShell::"
 
-#: ../doc/agent_cli.rst:197
+#: ../agent_cli.rst:201
 msgid "Linux Bash::"
 msgstr "Linux Bash::"
 
-#: ../doc/agent_cli.rst:203
+#: ../agent_cli.rst:207
 msgid ""
 "On macOS, use the same ``export`` syntax. For macOS or Snap commands, "
 "substitute your installation's executable from Getting started. The "
@@ -371,7 +385,7 @@ msgstr ""
 "fyrir þennan skel og skipanir sem keyrðar eru úr henni. Stilltu það aftur í "
 "nýjum skel eða uppfærðu þegar þú skiptir yfir í aðra lotu."
 
-#: ../doc/agent_cli.rst:208
+#: ../agent_cli.rst:212
 msgid ""
 "**The remaining editing and export examples assume OPENSHOT_SESSION is "
 "set.** The next subsection shows how to capture the ID automatically for "
@@ -381,7 +395,7 @@ msgstr ""
 "OPENSHOT_SESSION sé stillt.** Næsti undirkafli sýnir hvernig á að ná "
 "auðkenni sjálfvirkt fyrir skriftur."
 
-#: ../doc/agent_cli.rst:211
+#: ../agent_cli.rst:215
 msgid ""
 "To target a different session for just one command, use ``--session``. It "
 "overrides ``OPENSHOT_SESSION`` without changing your terminal's selection::"
@@ -389,7 +403,7 @@ msgstr ""
 "Til að beina að annarri lotu fyrir eina skipun, notaðu ``--session``. Hún "
 "sigrar á ``OPENSHOT_SESSION`` án þess að breyta vali skelsins þíns::"
 
-#: ../doc/agent_cli.rst:216
+#: ../agent_cli.rst:220
 msgid ""
 "With a packaged executable, put this override after ``--cli`` and before the"
 " command group: ``--cli --session OTHER_SESSION_ID project get``."
@@ -397,7 +411,7 @@ msgstr ""
 "Með pakkaðri keyrsluskrá skaltu setja þessa yfirsögn á eftir ``--cli`` og "
 "fyrir skipunahópinn: ``--cli --session OTHER_SESSION_ID project get``."
 
-#: ../doc/agent_cli.rst:219
+#: ../agent_cli.rst:223
 msgid ""
 "Automatic selection only works when exactly one reachable session exists. If"
 " you see ``session_required``, run ``session list`` and explicitly select "
@@ -410,11 +424,11 @@ msgstr ""
 "að nota. Ef hún er ekki lengur í listanum, byrjaðu hana aftur og notaðu nýja"
 " auðkennið. Hjálp, ``intro`` og leit að lotum krefjast ekki valinnar lotu."
 
-#: ../doc/agent_cli.rst:225
+#: ../agent_cli.rst:229
 msgid "Capturing the session ID automatically"
 msgstr "Sjálfvirk upptaka á auðkenni lotu"
 
-#: ../doc/agent_cli.rst:227
+#: ../agent_cli.rst:231
 msgid ""
 "Scripts can read ``result.session_id`` directly from the JSON returned by "
 "``session start`` and set ``OPENSHOT_SESSION`` for subsequent commands. "
@@ -426,16 +440,16 @@ msgstr ""
 "þarf að afrita auðkennið handvirkt eða lesa loggskrá. Athugaðu að ræsingu "
 "hafi tekist áður en þú notar skilaða auðkennið."
 
-#: ../doc/agent_cli.rst:232
+#: ../agent_cli.rst:236
 msgid "Windows PowerShell (set the executable path for your installation)::"
 msgstr ""
 "Windows PowerShell (stilltu keyrsluskrárslóð fyrir uppsetningu þína)::"
 
-#: ../doc/agent_cli.rst:244
+#: ../agent_cli.rst:248
 msgid "Linux Bash (requires ``jq`` to read JSON)::"
 msgstr "Linux Bash (krefst ``jq`` til að lesa JSON)::"
 
-#: ../doc/agent_cli.rst:256
+#: ../agent_cli.rst:260
 msgid ""
 "The environment variable selects a session for commands launched from this "
 "terminal; it does not change a system-wide setting. Starting a session does "
@@ -449,15 +463,15 @@ msgstr ""
 "Item Env:OPENSHOT_SESSION`` í PowerShell eða ``unset OPENSHOT_SESSION`` í "
 "Bash."
 
-#: ../doc/agent_cli.rst:263
+#: ../agent_cli.rst:267
 msgid "Showing and stopping a session"
 msgstr "Sýna og stöðva lotu"
 
-#: ../doc/agent_cli.rst:265
+#: ../agent_cli.rst:269
 msgid "To show the selected session in the editor::"
 msgstr "Til að sýna valda lotu í ritstjóra::"
 
-#: ../doc/agent_cli.rst:269
+#: ../agent_cli.rst:273
 msgid ""
 "On a desktop, ``session show`` creates the editor in the same process and "
 "keeps the live project, IDs, history, export jobs, and connection. Repeated "
@@ -465,17 +479,35 @@ msgid ""
 "immediately. Sessions started without a display, or with "
 "``QT_QPA_PLATFORM=offscreen``/``minimal``, cannot later show a desktop "
 "window. For those sessions, save and open the project in a new desktop "
-"session. Once shown, close the session through the editor window."
+"session. Close either kind of session gracefully with::"
 msgstr ""
-"Á skjáborði býr ``session show`` til ritstjóra í sama ferli og heldur "
-"lifandi verkefni, auðkennum, sögu, útflutningsverkum og tengingu. "
-"Endurteknar köll sýna núverandi glugga. ``session start --show`` opnar hann "
-"strax. Lotur sem byrjaðar eru án skjás eða með "
-"``QT_QPA_PLATFORM=offscreen``/``minimal`` geta ekki síðar sýnt "
-"skjáborðsglugga. Fyrir þessar lotur, vistaðu og opnaðu verkefnið í nýrri "
-"skjáborðslotu. Þegar sýnt er, lokaðu lotunni í gegnum ritstjóraglugga."
+"Á skjáborði býr ``session show`` til ritilinn í sama ferli og heldur lifandi"
+" verkefninu, auðkennum, sögu, útflutningsverkum og tengingu. Endurteknar "
+"köll sýna núverandi glugga. ``session start --show`` opnar hann strax. Lotur"
+" sem byrjaðar eru án skjás eða með ``QT_QPA_PLATFORM=offscreen``/``minimal``"
+" geta ekki síðar sýnt skjáborðsglugga. Fyrir þessar lotur, vistaðu og opnaðu"
+" verkefnið í nýrri skjáborðslotu. Lokaðu hvorri tegund lotu með kurteisi "
+"með::"
 
-#: ../doc/agent_cli.rst:277
+#: ../agent_cli.rst:283
+msgid ""
+"Closing refuses unsaved edits and active exports. Save first, supply "
+"``--save``, or use ``--discard`` to intentionally discard edits. ``--save`` "
+"and ``--discard`` cannot be combined. Closing follows the application's "
+"normal cleanup, including window settings, playback resources, lock files, "
+"and session discovery records. The response acknowledges the scheduled "
+"close; the session disappears when Qt finishes shutting down. ``session "
+"stop`` remains available for headless sessions."
+msgstr ""
+"Lokun hafnar ósóttu breytingum og virkum útflutningum. Vistaðu fyrst, notaðu"
+" ``--save``, eða ``--discard`` til að vísvitandi henda breytingum. "
+"``--save`` og ``--discard`` má ekki sameina. Lokun fylgir venjulegri "
+"hreinsun forritsins, þar með talið gluggastillingum, spilunarauðlindum, "
+"læsingarskrám og lotuleitarskrám. Svarið staðfestir áætlaða lokun; lotan "
+"hverfur þegar Qt lýkur lokun. ``session stop`` er enn í boði fyrir lotur án "
+"skjás."
+
+#: ../agent_cli.rst:290
 msgid ""
 "Global options (``--session``, ``--timeout``) go before the command. "
 "``session serve`` stays in the foreground for supervisors; ``session start``"
@@ -489,11 +521,11 @@ msgstr ""
 "óvistaðar breytingum og virkum útflutningum. Notaðu ``--discard`` aðeins til"
 " að vísvitandi henda óvistaðum breytingum."
 
-#: ../doc/agent_cli.rst:283
+#: ../agent_cli.rst:296
 msgid "Command output"
 msgstr "Úttak skipunar"
 
-#: ../doc/agent_cli.rst:285
+#: ../agent_cli.rst:298
 msgid ""
 "Results are JSON on stdout, except the default text timeline view. Errors "
 "are JSON on stderr with exit status 1; argument-parser errors exit 2. "
@@ -511,7 +543,7 @@ msgstr ""
 " þeirra. ``OPENSHOT_SESSION_DIR`` sigrar sjálfgefna möppu "
 "``~/.openshot_qt/sessions``."
 
-#: ../doc/agent_cli.rst:292
+#: ../agent_cli.rst:305
 msgid ""
 "Sessions accept commands locally on your computer. Keep the session registry"
 " private, since it contains the credentials used to access your editing "
@@ -523,11 +555,11 @@ msgstr ""
 "klippivinnulotur þínar. Útflutningur vinnur úr skyndimynd, svo þú getur "
 "haldið áfram að klippa á meðan verkefni keyrir."
 
-#: ../doc/agent_cli.rst:297
+#: ../agent_cli.rst:310
 msgid "Opening and saving projects"
 msgstr "Opna og vista verkefni"
 
-#: ../doc/agent_cli.rst:299
+#: ../agent_cli.rst:312
 msgid ""
 "An OpenShot project (``.osp``) stores your editable timeline. Exporting "
 "creates a finished video; saving the project lets you return to its clips, "
@@ -539,15 +571,15 @@ msgstr ""
 "að snúa aftur að klippum, áhrifum og lykilrammum síðar. Vistaðu verkefnið "
 "þitt sérstaklega jafnvel þegar þú flytur einnig út myndband."
 
-#: ../doc/agent_cli.rst:304
+#: ../agent_cli.rst:317
 msgid "Opening a project"
 msgstr "Opna verkefni"
 
-#: ../doc/agent_cli.rst:306
+#: ../agent_cli.rst:319
 msgid "Start a session with an existing project::"
 msgstr "Byrjaðu lotu með tilteknu verkefni::"
 
-#: ../doc/agent_cli.rst:310
+#: ../agent_cli.rst:323
 msgid ""
 "Add ``--show`` to open its editor window too. To use an editor that is "
 "already running, find it with ``session list``. Set ``OPENSHOT_SESSION`` to "
@@ -558,7 +590,7 @@ msgstr ""
 "``OPENSHOT_SESSION`` á skilaða lotuauðkennið, og opnaðu eða skoðaðu "
 "verkefni::"
 
-#: ../doc/agent_cli.rst:317
+#: ../agent_cli.rst:330
 msgid ""
 "Replace the example path with your own, and quote paths containing spaces. "
 "``project open`` replaces the selected session's current project. It refuses"
@@ -574,7 +606,7 @@ msgstr ""
 " gagnvirk glugga um vantar fjölmiðla, svo haltu aðgengilegum upprunalegum "
 "fjölmiðlum verkefnisins."
 
-#: ../doc/agent_cli.rst:323
+#: ../agent_cli.rst:336
 msgid ""
 "For a new, empty project, use ``session start`` without ``--project``, then "
 "import media and add clips as described under Editing."
@@ -582,11 +614,11 @@ msgstr ""
 "Fyrir nýtt, tómt verkefni, notaðu ``session start`` án ``--project``, flyttu"
 " svo inn fjölmiðla og bættu við klippum eins og lýst er undir Klippingu."
 
-#: ../doc/agent_cli.rst:327
+#: ../agent_cli.rst:340
 msgid "Saving a project or a copy"
 msgstr "Að vista verkefni eða afrit"
 
-#: ../doc/agent_cli.rst:329
+#: ../agent_cli.rst:342
 msgid ""
 "Save to a new file, or create a separate version before making more "
 "changes::"
@@ -594,26 +626,45 @@ msgstr ""
 "Vistaðu í nýja skrá, eða búðu til aðra útgáfu áður en þú gerir fleiri "
 "breytingar::"
 
-#: ../doc/agent_cli.rst:333
+#: ../agent_cli.rst:346
 msgid "To update an existing file, explicitly allow replacement::"
 msgstr ""
 "Til að uppfæra tiltekna skrá, leyfðu skýrt að hún verði endurskrifuð::"
 
-#: ../doc/agent_cli.rst:337
+#: ../agent_cli.rst:350
 msgid ""
 "Always supply the destination path. Saving an ``.osp`` does not package all "
 "your source footage into that file; keep the referenced media available when"
-" moving or reopening the project."
+" moving or reopening the project. To collect a portable copy into a new "
+"directory::"
 msgstr ""
-"Gefðu alltaf tiltekna áfangaslóð. Að vista ``.osp`` pakkar ekki öllum "
-"upprunalegum myndböndum í þá skrá; haltu viðkomandi fjölmiðlum tiltækum "
-"þegar þú flytur eða opnar verkefnið aftur."
+"Gefðu alltaf upp áfangaslóð. Að vista ``.osp`` pakkar ekki öllu upprunalegu "
+"efni þínu í þá skrá; haltu viðkomandi fjölmiðlum tiltækum þegar þú flytur "
+"eða opnar verkefnið aftur. Til að safna flytjanlegri afriti í nýja möppu::"
 
-#: ../doc/agent_cli.rst:342
+#: ../agent_cli.rst:356
+msgid ""
+"The copy includes imported media, image sequences, and referenced effect "
+"assets, with relative paths and separate names for files from different "
+"source folders. Missing media fails before publishing the copy. Existing "
+"destination directories are never replaced. The live project and its unsaved"
+" edits remain unchanged; open the returned project path separately to "
+"continue there. Undo history is omitted from the copy so it cannot restore "
+"references to uncollected media."
+msgstr ""
+"Afritið inniheldur flutt fjölmiðla, myndaröð, og tilvísuð áhrifaeignir, með "
+"hlutfallslegum slóðum og aðskildum nöfnum fyrir skrár úr mismunandi "
+"upprunamöppum. Vantar fjölmiðla mistakast áður en afritið er birt. Núverandi"
+" áfangamöppur eru aldrei skipt út. Lifandi verkefnið og ósóttar breytingar "
+"haldast óbreyttar; opnaðu skilaða verkefnaslóðina sér til að halda áfram "
+"þar. Afturkalla saga er sleppt úr afritinu svo hún geti ekki endurheimt "
+"tilvísanir í óinnheimt fjölmiðla."
+
+#: ../agent_cli.rst:364
 msgid "Exporting a video"
 msgstr "Að flytja út myndband"
 
-#: ../doc/agent_cli.rst:344
+#: ../agent_cli.rst:366
 msgid ""
 "Automate rendering and exporting from scripts or AI agents, using the "
 "project's settings or choosing a different output profile for each render. "
@@ -627,21 +678,50 @@ msgstr ""
 "keyrt í bakgrunni eða beðið eftir að ljúka áður en skriftan þín heldur "
 "áfram. Til að vinna MP4 með upplausn og rammastuðli verkefnisins::"
 
-#: ../doc/agent_cli.rst:351
+#: ../agent_cli.rst:373
 msgid ""
-"By default, OpenShot uses H.264 video and AAC audio. Replace the example "
-"path with your destination, using an existing folder and a new filename. "
-"Existing outputs are never overwritten. Exporting does not save your "
-"editable ``.osp`` project; use ``project save`` separately to keep your "
-"editing work."
+"By default, OpenShot uses H.264 video and AAC audio. ``--encoder auto`` "
+"prefers a GPU H.264 encoder that opens with the actual export settings. An "
+"explicitly selected CPU backend keeps the software default. Choose "
+"explicitly with::"
 msgstr ""
-"Sjálfgefið notar OpenShot H.264 myndband og AAC hljóð. Skiptu um dæmislóð "
-"með áfangastað þínum, notaðu tiltekið möppu og nýtt skráarnafn. Núverandi "
-"úttök eru aldrei endurskrifuð. Útflutningur vistar ekki breytanlegt ``.osp``"
-" verkefnið þitt; notaðu ``project save`` sérstaklega til að varðveita "
-"klippivinnu þína."
+"Sjálfgefið notar OpenShot H.264 myndband og AAC hljóð. ``--encoder auto`` "
+"kýs GPU H.264 kóðara sem opnast með raunverulegum útflutningsstillingum. "
+"Skýrlega valinn CPU bakendi heldur sjálfgefnu forriti. Veldu skýrt með::"
 
-#: ../doc/agent_cli.rst:356
+#: ../agent_cli.rst:380
+msgid ""
+"``auto`` reports rejected GPU candidates and any software fallback in "
+"``encoder_selection``. ``gpu`` fails if no candidate works; it never "
+"silently switches to software. Explicit preset or JSON codec choices take "
+"precedence and retain their existing failure behavior. Validation opens the "
+"encoder and container in an isolated process without rendering frames or "
+"creating the output. This proves that the settings open, not that every "
+"rendered frame stays on the GPU; effects and platform interop may require "
+"CPU processing."
+msgstr ""
+"``auto`` skráir hafnaða GPU umsækjendur og hvaða hugbúnaðarvarakóða sem er í"
+" ``encoder_selection``. ``gpu`` bilar ef enginn umsækjandi virkar; það "
+"skiptir aldrei hljóðlega yfir í hugbúnað. Skýr fyrirframstilling eða JSON "
+"kóðavalkostir hafa forgang og halda núverandi bilunarhegðun. Staðfesting "
+"opnar kóðara og umbúðir í einangruðu ferli án þess að rendera ramma eða búa "
+"til úttak. Þetta sýnir að stillingarnar opnast, ekki að hver renderaður "
+"rammi haldist á GPU; áhrif og samskipti við pallborð geta krafist CPU "
+"vinnslu."
+
+#: ../agent_cli.rst:388
+msgid ""
+"Replace the example path with your destination, using an existing folder and"
+" a new filename. Existing outputs are never overwritten. Exporting does not "
+"save your editable ``.osp`` project; use ``project save`` separately to keep"
+" your editing work."
+msgstr ""
+"Skiptu út dæmislóðinni með áfangastað þínum, notaðu núverandi möppu og nýtt "
+"skráarnafn. Núverandi úttök eru aldrei yfirmöppuð. Útflutningur vistar ekki "
+"ritvinnanlegt ``.osp`` verkefnið þitt; notaðu ``project save`` sér til að "
+"halda ritvinnslu þinni."
+
+#: ../agent_cli.rst:392
 msgid ""
 "The ``--wait`` option keeps the command running until the export completes "
 "or reports a failure. Review the finished video before sharing it."
@@ -649,11 +729,11 @@ msgstr ""
 "Valmöguleikinn ``--wait`` heldur skipuninni gangandi þar til útflutningur "
 "lýkur eða skilar villu. Skoðaðu lokið myndband áður en þú deilir því."
 
-#: ../doc/agent_cli.rst:360
+#: ../agent_cli.rst:396
 msgid "Checking export progress"
 msgstr "Að athuga framvindu útflutnings"
 
-#: ../doc/agent_cli.rst:362
+#: ../agent_cli.rst:398
 msgid ""
 "Leave off ``--wait`` to start an export in the background. The response "
 "includes a job ID you can use to check its progress::"
@@ -661,7 +741,7 @@ msgstr ""
 "Sleppa ``--wait`` til að hefja útflutning í bakgrunni. Svarið inniheldur "
 "verkefnaauðkenni sem þú getur notað til að athuga framvindu::"
 
-#: ../doc/agent_cli.rst:370
+#: ../agent_cli.rst:406
 msgid ""
 "Replace ``JOB_ID`` with the returned ID. If waiting times out, the export "
 "keeps running; check the same job instead of starting another export. To "
@@ -674,7 +754,7 @@ msgstr ""
 "verkefni tekur upp tímalínuna þegar það byrjar, svo seinni breytingar breyta"
 " ekki útflutningi sem þegar er í gangi."
 
-#: ../doc/agent_cli.rst:375
+#: ../agent_cli.rst:411
 msgid ""
 "Waiting defaults to 600 seconds; adjust this with ``--wait-timeout``. This "
 "is separate from the global per-request ``--timeout``. Export failures, "
@@ -685,11 +765,11 @@ msgstr ""
 "aflýsing og biðtímaútrunnin enda með stöðukóða 1 og innihalda upplýsingar um"
 " verkefnið."
 
-#: ../doc/agent_cli.rst:380
+#: ../agent_cli.rst:416
 msgid "Exporting in multiple profiles"
 msgstr "Útflutningur í mörgum prófílum"
 
-#: ../doc/agent_cli.rst:382
+#: ../agent_cli.rst:418
 msgid ""
 "Export the same timeline at different resolutions or aspect ratios by "
 "choosing an export profile for each output. **An export profile applies only"
@@ -703,11 +783,11 @@ msgstr ""
 " Prófíll stillir stærðir, rammastuðul og hlutföll; útflutningsforsnið velur "
 "kóðunarstillingar eins og MP4/H.264."
 
-#: ../doc/agent_cli.rst:388
+#: ../agent_cli.rst:424
 msgid "Find the available profiles and inspect their settings::"
 msgstr "Finndu tiltæka prófíla og skoðaðu stillingar þeirra::"
 
-#: ../doc/agent_cli.rst:394
+#: ../agent_cli.rst:430
 msgid ""
 "For example, export landscape versions at 720p and 1080p, then a square "
 "version at 1080 by 1080. These profiles all use 30 fps::"
@@ -715,7 +795,7 @@ msgstr ""
 "Til dæmis, flytja út landslagsútgáfur í 720p og 1080p, svo ferkantaða útgáfu"
 " í 1080 x 1080. Þessir prófílar nota allir 30 ramma á sekúndu::"
 
-#: ../doc/agent_cli.rst:401
+#: ../agent_cli.rst:437
 msgid ""
 "Use a different output filename for each version. Keep edits unchanged "
 "between jobs when you want matching versions. Changing aspect ratio can "
@@ -733,11 +813,11 @@ msgstr ""
 " áður en þú flytur út. Sjá Prófílar og útflutningsstillingar hér að neðan "
 "fyrir sérsniðna prófíla og kóðunarvalkosti."
 
-#: ../doc/agent_cli.rst:409
+#: ../agent_cli.rst:445
 msgid "Batch exporting multiple projects"
 msgstr "Magnútflutningur margra verkefna"
 
-#: ../doc/agent_cli.rst:411
+#: ../agent_cli.rst:447
 msgid ""
 "Reuse one headless session to render several saved projects in sequence. "
 "Open a project, export it with ``--wait``, then open the next project. The "
@@ -751,7 +831,7 @@ msgstr ""
 "MP4 skrár við hlið ``.osp`` skrár. Bættu við ``--profile PROFILE_ID`` í "
 "útflutningsskipunina til að nota einn úttaksprófíl fyrir öll verkefni."
 
-#: ../doc/agent_cli.rst:417
+#: ../agent_cli.rst:453
 msgid ""
 "First run the matching automatic session-ID example above successfully, in "
 "the same terminal. It defines ``openshot`` and selects the new session. "
@@ -765,11 +845,11 @@ msgstr ""
 "á úttaki sem eru ekki þegar til; dæmin athuga öll áfangastaði áður en lotan "
 "hefst."
 
-#: ../doc/agent_cli.rst:446
+#: ../agent_cli.rst:482
 msgid "Linux Bash (the parentheses keep error handling local to the batch)::"
 msgstr "Linux Bash (svigarnir halda villumeðhöndlun innan lotunnar)::"
 
-#: ../doc/agent_cli.rst:467
+#: ../agent_cli.rst:503
 msgid ""
 "Both recipes stop the batch on a command failure and leave the session "
 "available for inspection. The wait limit here is 24 hours per export. A wait"
@@ -787,15 +867,15 @@ msgstr ""
 "að hafa leyst villu, stöðvaðu lotuna og hreinsaðu umhverfisbreytuna þegar þú"
 " ert búinn."
 
-#: ../doc/agent_cli.rst:475
+#: ../agent_cli.rst:511
 msgid "Choosing presets and encoding settings"
 msgstr "Að velja forstillingar og kóðunarstillingar"
 
-#: ../doc/agent_cli.rst:477
+#: ../agent_cli.rst:513
 msgid "Discover the installed export presets and supported settings::"
 msgstr "Finndu uppsettar útflutningsforsetningar og studdar stillingar::"
 
-#: ../doc/agent_cli.rst:484
+#: ../agent_cli.rst:520
 msgid ""
 "Export also accepts ``--from-file FILE_ID`` with optional ``--create-"
 "custom``. Settings resolve in this order: project defaults, preset, advanced"
@@ -810,19 +890,29 @@ msgstr ""
 "hljóðuppsetningu/hraða/rásir, innfæddar kóðaravalkosti, stillingar "
 "vélbúnaðar og þráðafjölda."
 
-#: ../doc/agent_cli.rst:490
+#: ../agent_cli.rst:526
 msgid "For example, select an encoder option through advanced JSON::"
 msgstr "Til dæmis, veldu kóðaravalkost með háþróaðri JSON::"
 
-#: ../doc/agent_cli.rst:495
+#: ../agent_cli.rst:530
+msgid ""
+"This example uses the software H.264 encoder's ``preset`` option. Codec "
+"options differ between encoders; do not assume an option for a CPU encoder "
+"also applies to Vulkan or another hardware encoder."
+msgstr ""
+"Þetta dæmi notar hugbúnaðarkóðara H.264 með ``preset`` valkostinum. "
+"Kóðavalkostir eru mismunandi milli kóðara; ekki gera ráð fyrir að valkostur "
+"fyrir CPU kóðara gildi einnig fyrir Vulkan eða annan vélbúnaðarkóðara."
+
+#: ../agent_cli.rst:534
 msgid "Validating export settings"
 msgstr "Staðfesting útflutningsstillinga"
 
-#: ../doc/agent_cli.rst:497
+#: ../agent_cli.rst:536
 msgid "Check settings before starting a render::"
 msgstr "Athugaðu stillingar áður en útfærsla hefst::"
 
-#: ../doc/agent_cli.rst:501
+#: ../agent_cli.rst:540
 msgid ""
 "Capabilities report compiled codec availability, not physical GPU "
 "availability. Validation goes further: it opens the encoders (including "
@@ -838,16 +928,16 @@ msgstr ""
 "``incompatible_export``, skýringu FFmpeg og stillingunni sem þarf að breyta "
 "(``details.cause.path``)::"
 
-#: ../doc/agent_cli.rst:509
+#: ../agent_cli.rst:548
 msgid "The export worker runs the same check before rendering."
 msgstr ""
 "Útflutningsvinnslumaðurinn keyrir sömu athugun áður en útfærsla hefst."
 
-#: ../doc/agent_cli.rst:512
+#: ../agent_cli.rst:551
 msgid "Rendering a frame range"
 msgstr "Útfærsla á ramma bili"
 
-#: ../doc/agent_cli.rst:514
+#: ../agent_cli.rst:553
 msgid ""
 "Use ``--start-frame`` and ``--end-frame`` to render part of the timeline. "
 "Ranges are inclusive and one-based at the **export profile's FPS**. For "
@@ -858,15 +948,15 @@ msgstr ""
 "útflutningsprófílsins**. Til dæmis, útfærðu fyrstu 90 ramma við 30 fps "
 "(þrjár sekúndur)::"
 
-#: ../doc/agent_cli.rst:521
+#: ../agent_cli.rst:560
 msgid "Audio-only exports and image sequences"
 msgstr "Útflutningur eingöngu hljóðs og myndaröð"
 
-#: ../doc/agent_cli.rst:523
+#: ../agent_cli.rst:562
 msgid "Choose an output mode with advanced JSON::"
 msgstr "Veldu úttaksham með háþróaðri JSON::"
 
-#: ../doc/agent_cli.rst:528
+#: ../agent_cli.rst:567
 msgid ""
 "Image sequences require a new output directory. Existing outputs are never "
 "overwritten."
@@ -874,15 +964,15 @@ msgstr ""
 "Myndaröð krefst nýs úttaksskráarsafns. Núverandi úttök eru aldrei "
 "yfirmöppuð."
 
-#: ../doc/agent_cli.rst:532
+#: ../agent_cli.rst:571
 msgid "Editing"
 msgstr "Breytingar"
 
-#: ../doc/agent_cli.rst:535
+#: ../agent_cli.rst:574
 msgid "Adding clips and effects"
 msgstr "Bæta við klippum og áhrifum"
 
-#: ../doc/agent_cli.rst:537
+#: ../agent_cli.rst:576
 msgid ""
 "Use the IDs returned by import/add/list, and discover layer numbers with "
 "``project get``::"
@@ -890,7 +980,7 @@ msgstr ""
 "Notaðu auðkenni sem skilað er af import/add/list, og finndu laganúmer með "
 "``project get``::"
 
-#: ../doc/agent_cli.rst:549
+#: ../agent_cli.rst:588
 msgid ""
 "Choose the project profile early when possible; populated projects also "
 "support profile changes through the existing FPS conversion and undo system."
@@ -906,11 +996,35 @@ msgstr ""
 "staðinn, virkjaðu vídeóið og hljóðið og fylgdu hjálp áhrifanna fyrir gegnsæ "
 "lög og lagasetningu."
 
-#: ../doc/agent_cli.rst:556
+#: ../agent_cli.rst:595
+msgid "Inspecting and removing objects"
+msgstr "Skoða og fjarlægja hluti"
+
+#: ../agent_cli.rst:597
+msgid ""
+"List objects to find their IDs, inspect them before editing, and use "
+"``properties`` to discover editable values::"
+msgstr ""
+"Teldu upp hluti til að finna auðkenni þeirra, skoðaðu þá áður en þú breytir,"
+" og notaðu ``properties`` til að finna breytanleg gildi::"
+
+#: ../agent_cli.rst:606
+msgid "To remove an effect, clip, or unused source from the project::"
+msgstr "Til að fjarlægja áhrif, klippu eða ónotaða heimild úr verkefninu::"
+
+#: ../agent_cli.rst:612
+msgid ""
+"Removing a source does not delete the media from disk. A file cannot be "
+"removed while clips still reference it."
+msgstr ""
+"Að fjarlægja heimild eyðir ekki fjölmiðlinum af disknum. Skrá má ekki "
+"fjarlægja meðan klippur vísa enn í hana."
+
+#: ../agent_cli.rst:615
 msgid "Understanding clip timing"
 msgstr "Skilningur á tímasetningu klippa"
 
-#: ../doc/agent_cli.rst:558
+#: ../agent_cli.rst:617
 msgid ""
 "The example keyframes assume a 30fps project and a clip trimmed at source "
 "10s. Position is in timeline seconds; start/end are source seconds, with end"
@@ -926,11 +1040,11 @@ msgstr ""
 "FPS. Lykilrammar klippu nota uppsprettuhnit við verkefnis FPS, svo að "
 "klipping klippunnar færist ekki fyrsta sýnilega lykilramma hennar í ramma 1."
 
-#: ../doc/agent_cli.rst:565
+#: ../agent_cli.rst:624
 msgid "Changing properties"
 msgstr "Breyting á eiginleikum"
 
-#: ../doc/agent_cli.rst:567
+#: ../agent_cli.rst:626
 msgid ""
 "``set`` merges top-level properties. Scalars turn keyframed properties into "
 "constants. A supplied nested curve replaces that curve; use ``keyframe set``"
@@ -950,11 +1064,41 @@ msgstr ""
 "sem mögulegt er. Rennihjóla svið í GUI eru ráðgefandi þar sem vélin styður "
 "gildi umfram þau."
 
-#: ../doc/agent_cli.rst:576
+#: ../agent_cli.rst:635
+msgid "Clip labels and result IDs"
+msgstr "Merkimiðar klippa og niðurstöðuauðkenni"
+
+#: ../agent_cli.rst:637
+msgid ""
+"New clips use their source filename as the timeline label. Rename a clip "
+"with::"
+msgstr ""
+"Nýjar klippur nota upprunalegt skráarnafn sem tímalínumerki. Endurnefndu "
+"klippu með::"
+
+#: ../agent_cli.rst:641
+msgid ""
+"This changes only the clip label, not the source filename or shared text "
+"content. ``text.add`` returns its clip ID as ``id``, matching ``clip.add`` "
+"and making ``{\"$ref\":\"caption.id\"}`` usable in batches. The existing "
+"``clip.id`` field remains available for scripts using that form."
+msgstr ""
+"Þetta breytir aðeins merkimiða klippunnar, ekki upprunalegu skráarnafni eða "
+"sameiginlegu textainnihaldi. ``text.add`` skilar auðkenni klippunnar sem "
+"``id``, sem passar við ``clip.add`` og gerir ``{\"$ref\":\"caption.id\"}`` "
+"nothæft í hópum. Núverandi ``clip.id`` reiturinn er áfram tiltækur fyrir "
+"handrit sem nota þann form."
+
+#: ../agent_cli.rst:647
 msgid "Adding fades"
 msgstr "Bæta við fægjum"
 
-#: ../doc/agent_cli.rst:578
+#: ../agent_cli.rst:649
+msgid "Fade video or audio over the first and last half-second of a clip::"
+msgstr ""
+"Faðmaðu myndband eða hljóð yfir fyrstu og síðustu hálfu sekúndu klippunnar::"
+
+#: ../agent_cli.rst:654
 msgid ""
 "``clip fade ID --in 0.5 --out 0.5`` calculates source-trim keyframe "
 "coordinates automatically. It replaces the alpha curve; ``--property volume "
@@ -968,11 +1112,15 @@ msgstr ""
 "verður að passa á milli fyrsta og síðasta sýnilega ramma; fægja út nær núlli"
 " á síðasta ramma."
 
-#: ../doc/agent_cli.rst:584
+#: ../agent_cli.rst:660
 msgid "Splitting clips"
 msgstr "Skipting klippa"
 
-#: ../doc/agent_cli.rst:586
+#: ../agent_cli.rst:662
+msgid "Split at a timeline position, using a time inside the clip::"
+msgstr "Skiptu á tímalínustaðsetningu, með tíma innan klippunnar::"
+
+#: ../agent_cli.rst:666
 msgid ""
 "``clip split ID --at 6.5`` uses timeline seconds, snaps to the nearest "
 "project frame, and keeps both halves. It retains source-coordinate curves "
@@ -991,11 +1139,11 @@ msgstr ""
 "endapunktum og læstum brautum. Afturkalla endurheimtir upprunalegu klippuna "
 "í einni aðgerð."
 
-#: ../doc/agent_cli.rst:595
+#: ../agent_cli.rst:675
 msgid "Clip menu presets"
 msgstr "Forsetningar klippumats"
 
-#: ../doc/agent_cli.rst:597
+#: ../agent_cli.rst:677
 msgid ""
 "The editor's clip menu presets use the same code from the command line. Each"
 " command lists its presets in its help, and each one is a single undo step:"
@@ -1004,7 +1152,7 @@ msgstr ""
 "skipun listar valmyndir sínar í hjálp sinni, og hver þeirra er eitt "
 "afturkalla skref:"
 
-#: ../doc/agent_cli.rst:611
+#: ../agent_cli.rst:691
 msgid ""
 "Motion presets are relative to the clip's current transform. Look presets "
 "add or replace one effect, and ``none`` removes it. Speed and repeat retime "
@@ -1021,11 +1169,39 @@ msgstr ""
 "``clip set``, klippa með ``effects add Crop``. Skipanirnar virka einnig í "
 "``edit apply`` og ``edit bulk``."
 
-#: ../doc/agent_cli.rst:621
+#: ../agent_cli.rst:699
+msgid "Adding transitions"
+msgstr "Bæta við umbreytingum"
+
+#: ../agent_cli.rst:701
+msgid ""
+"For a simple fade, use ``clip fade`` above. For a wipe, supply a local "
+"grayscale mask image or SVG. Place the transition on the same layer as the "
+"clip you want to reveal, during that clip's visible range::"
+msgstr ""
+"Fyrir einfalt faðm, notaðu ``clip fade`` hér að ofan. Fyrir þurrkun, gefðu "
+"staðbundna gráskalagrímu eða SVG. Settu umbreytinguna á sama lag og klippuna"
+" sem þú vilt sýna, á sýnilegu sviði klippunnar::"
+
+#: ../agent_cli.rst:709
+msgid ""
+"The default transition reveals the clip; add ``--reverse`` when creating it "
+"to hide the clip instead. To dissolve between two videos, overlap them on "
+"separate layers and fade the upper clip. Transitions also support the "
+"keyframe commands described below. See :ref:`transitions_ref` for choosing "
+"masks."
+msgstr ""
+"Sjálfgefna umbreytingin sýnir klippuna; bættu við ``--reverse`` þegar þú "
+"býrð hana til til að fela klippuna í staðinn. Til að bræða saman tvö "
+"myndbönd, leggðu þau yfir á aðskildum lögum og faðmaðu efri klippuna. "
+"Umbreytingar styðja einnig við lykilramma skipanir sem lýst er hér að neðan."
+" Sjá :ref:`transitions_ref` til að velja grímur."
+
+#: ../agent_cli.rst:716
 msgid "Adding and styling text"
 msgstr "Að bæta við og stíla texta"
 
-#: ../doc/agent_cli.rst:623
+#: ../agent_cli.rst:718
 msgid ""
 "``text add`` creates a text and places it as a clip, using the same text as "
 "the editor's **Text** tool. Options you leave out use the editor's default "
@@ -1035,7 +1211,7 @@ msgstr ""
 "**Text** tólið í ritlinum. Valkostir sem þú sleppir nota sjálfgefna stíl "
 "ritlinsins:"
 
-#: ../doc/agent_cli.rst:637
+#: ../agent_cli.rst:732
 msgid ""
 "The words, font, size, alignment, box width and default colors belong to the"
 " text in Project Files and are shared by every clip that uses it, just like "
@@ -1061,7 +1237,7 @@ msgstr ""
 "lína (1 er venjulegt), og ``--background-corner`` gefur bakgrunni og jaðri "
 "hornin með þeim fjölda pixla."
 
-#: ../doc/agent_cli.rst:647
+#: ../agent_cli.rst:742
 msgid ""
 "A text clip is an ordinary clip. Position, scale, rotation, opacity, timing,"
 " fades, motion presets and effects all use the normal ``clip`` commands. "
@@ -1079,7 +1255,7 @@ msgstr ""
 "eigin textaliti og útlínur og jaðarbreiddir með sömu lykilramma skipunum og "
 "aðrar eignir:"
 
-#: ../doc/agent_cli.rst:659
+#: ../agent_cli.rst:754
 msgid ""
 "The animated properties are ``text_color``, ``text_background``, "
 "``text_stroke`` and ``text_border`` (colors, with ``.red``, ``.green``, "
@@ -1101,22 +1277,34 @@ msgstr ""
 "klippsins. Til að stíla marga texta í einu, veldu þá með "
 "``{\"text\":true}``:"
 
-#: ../doc/agent_cli.rst:672
+#: ../agent_cli.rst:767
 msgid "Applying a batch of edits"
 msgstr "Að beita hópi breytinga"
 
-#: ../doc/agent_cli.rst:674
+#: ../agent_cli.rst:769
 msgid ""
-"``edit apply --json @edits.json --expect-revision 12`` accepts up to 256 "
-"ordered mutation commands, using dotted command names such as ``clip.set`` "
-"and ``effects.add`` (the older ``effect.add`` spelling also works)::"
+"Save the following array as ``edits.json``, replacing the media path and "
+"layer number for your project. A batch accepts up to 256 ordered mutation "
+"commands, using dotted command names such as ``clip.set`` and "
+"``effects.add`` (the older ``effect.add`` spelling also works)::"
 msgstr ""
-"``edit apply --json @edits.json --expect-revision 12`` tekur við allt að 256"
-" röðuðum breytingaskipunum, með punktuðum skipanaforskeytum eins og "
+"Vistaðu eftirfarandi fylki sem ``edits.json``, og skiptu út slóð "
+"fjölmiðilsins og laganúmerinu fyrir verkefnið þitt. Hópur tekur við allt að "
+"256 röðuðum breytingarboðum, með punktaskilum í nöfnum skipana eins og "
 "``clip.set`` og ``effects.add`` (eldri stafsetningin ``effect.add`` virkar "
 "einnig)::"
 
-#: ../doc/agent_cli.rst:685
+#: ../agent_cli.rst:780
+msgid ""
+"Validate first, then apply. Replace ``12`` with the current revision from "
+"``project get``; use media at least 15 seconds long for this example's trim "
+"range::"
+msgstr ""
+"Staðfestu fyrst, og beittu svo. Skiptu út ``12`` með núverandi útgáfu úr "
+"``project get``; notaðu fjölmiðil sem er að minnsta kosti 15 sekúndur langur"
+" fyrir klippisvið þessa dæmis::"
+
+#: ../agent_cli.rst:787
 msgid ""
 "The optional ``as`` binds a result for later commands in the same batch. A "
 "``{\"$ref\":\"shot.id\"}`` object substitutes that result's field. "
@@ -1141,11 +1329,29 @@ msgstr ""
 "undirstrikunar stafsetningu skelmerkja (t.d. ``--fps-num`` verður "
 "``fps_num``)."
 
-#: ../doc/agent_cli.rst:696
+#: ../agent_cli.rst:798
+msgid "Undoing and redoing edits"
+msgstr "Afturkalla og endurtaka breytingar"
+
+#: ../agent_cli.rst:800
+msgid "CLI edits share the selected session's undo history with the editor::"
+msgstr "Breytingar í CLI deila afturköllunarsögu valinnar lotu með ritlinum::"
+
+#: ../agent_cli.rst:805
+msgid ""
+"Each command reverses or reapplies the most recent transaction. A successful"
+" ``edit apply`` or ``edit bulk`` batch is one transaction, so one undo "
+"reverses the whole batch."
+msgstr ""
+"Hver skipun snýr við eða endurbeitir nýjustu færslu. Vel heppnuð ``edit "
+"apply`` eða ``edit bulk`` hópur er ein færslu, svo ein afturköllun snýr við "
+"öllum hópnum."
+
+#: ../agent_cli.rst:809
 msgid "Validating batches and handling errors"
 msgstr "Staðfesting hópa og meðhöndlun villna"
 
-#: ../doc/agent_cli.rst:698
+#: ../agent_cli.rst:811
 msgid ""
 "All commands in edit batches preflight against a detached project before any"
 " live updates. Invalid input leaves the live project and revision unchanged."
@@ -1159,11 +1365,11 @@ msgstr ""
 "samt valdið hlutabreytingum; villur skrá lokið aðgerðir. Tímatakmörkun þýðir"
 " ekki aflýsingu, svo skoðaðu stöðu áður en breytingar eru reyndar aftur."
 
-#: ../doc/agent_cli.rst:705
+#: ../agent_cli.rst:818
 msgid "Precise keyframe editing"
 msgstr "Nákvæm lykilramma breyting"
 
-#: ../doc/agent_cli.rst:707
+#: ../agent_cli.rst:820
 msgid ""
 "``clip``, ``transition``, and ``effects`` support ``keyframe list``, "
 "``set``, ``remove``, ``clear``, ``transform``, ``copy``, and ``paste``. "
@@ -1186,7 +1392,7 @@ msgstr ""
 "sýna fullkomið innfædd hlut og eiginleika lýsigögn. Villur greina ógilda "
 "reiti, benda á nálæga eiginleikanöfn og útskýra leiðréttingar á hnitum."
 
-#: ../doc/agent_cli.rst:717
+#: ../agent_cli.rst:830
 msgid ""
 "Choose coordinates explicitly with ``--space native|clip|timeline`` and "
 "``--unit frames|seconds``. All frames use project FPS and are 1-based; "
@@ -1205,7 +1411,7 @@ msgstr ""
 "verkefnistíma. Tengd áhrif nota tímasetningu foreldraklippsins. Þessi hnit "
 "vísa til hreyfingartíma, ekki fjölmiðlaramma valda með tímabreytingarkúrfu."
 
-#: ../doc/agent_cli.rst:725
+#: ../agent_cli.rst:838
 msgid ""
 "For a clip positioned at 5 seconds, trimmed at 2 seconds, in a 30 fps "
 "project, clip frame 1, timeline frame 151, and native frame 61 address the "
@@ -1221,15 +1427,15 @@ msgstr ""
 "með ekki-jákvæðum klippu-/tímalínuhnitum. Gamaldags ``--frame`` þýðir enn "
 "innfæddur rammi og má ekki sameina við ``--at``."
 
-#: ../doc/agent_cli.rst:731
+#: ../agent_cli.rst:844
 msgid "Examples::"
 msgstr "Dæmi::"
 
-#: ../doc/agent_cli.rst:743
+#: ../agent_cli.rst:856
 msgid "Interpolation, easing, and preview"
 msgstr "Milligöngu, mýking og forskoðun"
 
-#: ../doc/agent_cli.rst:745
+#: ../agent_cli.rst:858
 msgid ""
 "Interpolation describes the segment **into the destination point**. Linear "
 "gives a steady rate between points. Constant holds the preceding value until"
@@ -1245,7 +1451,7 @@ msgstr ""
 " mýkta hreyfingu, byrjaðu með tvo endapunkta. Venjulega skildu handföng "
 "eftir óbreytt og veldu nafngreint fyrirframstillt fyrir ákveðinn stíl."
 
-#: ../doc/agent_cli.rst:752
+#: ../agent_cli.rst:865
 msgid ""
 "Discover the same easing presets used by the editor's menus, without a "
 "session::"
@@ -1253,12 +1459,12 @@ msgstr ""
 "Uppgötvaðu sömu mýkingarforstillingar sem notaðar eru í valmyndum ritilsins,"
 " án lotu::"
 
-#: ../doc/agent_cli.rst:756
+#: ../agent_cli.rst:869
 msgid "Apply a preset to the incoming segment by setting its destination::"
 msgstr ""
 "Beittu fyrirframstilltu á komandi hluta með því að stilla áfangastað hans::"
 
-#: ../doc/agent_cli.rst:761
+#: ../agent_cli.rst:874
 msgid ""
 "The easing option implies Bezier. It sets the previous point's outgoing "
 "handle and the destination's incoming handle together, preserving other "
@@ -1276,14 +1482,14 @@ msgstr ""
 "frábrugðin innfæddum höndum sem notaðar eru af einfaldri Bezier milligöngu. "
 "Bakforsetningar geta farið yfir endapunktsgildi."
 
-#: ../doc/agent_cli.rst:768
+#: ../agent_cli.rst:881
 msgid ""
 "Inspect motion **before rendering**, using the native curve evaluator::"
 msgstr ""
 "Skoðaðu hreyfingu **fyrir úrvinnslu**, með því að nota innfædda "
 "ferilmatara::"
 
-#: ../doc/agent_cli.rst:773
+#: ../agent_cli.rst:886
 msgid ""
 "Preview is read-only and works identically for effects and transitions. It "
 "returns values and signed incoming_rate / outgoing_rate in property units "
@@ -1301,7 +1507,7 @@ msgstr ""
 " innri punkt sýna pásu; mismunandi hraðar sýna hraðabreytingu. Fast "
 "milliganga sýnir hopp við áfangastað."
 
-#: ../doc/agent_cli.rst:781
+#: ../agent_cli.rst:894
 msgid ""
 "Without a range, preview spans the curve's first and last points. Ranges are"
 " inclusive, with 17 evenly spaced samples by default (--count: 2–256). "
@@ -1319,7 +1525,7 @@ msgstr ""
 "og raunverulegum innfæddum ramma; sekúndur festa sig við verkefnisramma eins"
 " og við klippingu."
 
-#: ../doc/agent_cli.rst:789
+#: ../agent_cli.rst:902
 msgid ""
 "For advanced custom handles, both X and Y are normalized to the segment: X "
 "is a fraction of its frame span; Y is a fraction of its value change. The "
@@ -1337,7 +1543,7 @@ msgstr ""
 "einu sér endurreiknar ekki samfellt snúning í kringum nærliggjandi punkta. "
 "Núverandi handföng eru varðveitt þegar punktur er fluttur."
 
-#: ../doc/agent_cli.rst:797
+#: ../agent_cli.rst:910
 msgid ""
 "Keyframe ranges are **inclusive**, unlike clip-selection time ranges. List "
 "emits ``points`` whose ``co.X`` values use the requested coordinate "
@@ -1357,7 +1563,7 @@ msgstr ""
 "fyrsta valda uppsprettupunktinn við ``--at`` á markinu. Aðrir ferlar og "
 "uppsprettu hlutir haldast óbreyttir."
 
-#: ../doc/agent_cli.rst:805
+#: ../agent_cli.rst:918
 msgid ""
 "``transform`` applies a positive time scale around the first selected point,"
 " or ``--pivot``, followed by a signed ``--offset`` in the chosen unit. Frame"
@@ -1376,7 +1582,7 @@ msgstr ""
 "punkti; handföng eru ekki algild rammarhnit. ``set --handles`` breytir "
 "aðeins þeim handföngum sem eru gefin. Milliganga tilheyrir áfangapunkti."
 
-#: ../doc/agent_cli.rst:813
+#: ../agent_cli.rst:926
 msgid ""
 "``clear`` retains a constant base point at native frame 1: specify "
 "``--value`` or sample the existing curve with ``--at`` (default native frame"
@@ -1388,11 +1594,11 @@ msgstr ""
 "rammi 1). Að fjarlægja síðasta punkt heldur einnig föstum grunni, svo "
 "eftirfarandi viðbætur lykilramma haldast gildar."
 
-#: ../doc/agent_cli.rst:818
+#: ../agent_cli.rst:931
 msgid "Selecting and editing many clips"
 msgstr "Val og breyting á mörgum klippum"
 
-#: ../doc/agent_cli.rst:820
+#: ../agent_cli.rst:933
 msgid ""
 "Use ``edit apply --dry-run`` to validate a batch without changing the "
 "project. Use ``edit bulk`` to repeat a small command template for each "
@@ -1402,11 +1608,11 @@ msgstr ""
 "verkefninu. Notaðu ``edit bulk`` til að endurtaka lítið skipanatempil fyrir "
 "hverja valda klippu, með öllum breytingum sameinuðum í eina afturkallaðgerð."
 
-#: ../doc/agent_cli.rst:824
+#: ../agent_cli.rst:937
 msgid "First preview a selection::"
 msgstr "Forskoðaðu fyrst valið::"
 
-#: ../doc/agent_cli.rst:828
+#: ../agent_cli.rst:941
 msgid ""
 "Selectors support ``ids`` (unique clip ID array), ``layer``, "
 "``start``/``end`` (timeline seconds), ``file_id``, ``effect`` (class name or"
@@ -1428,15 +1634,15 @@ msgstr ""
 "skýrt fyrir hvert klippu. Val eru takmörkuð við 256 klippur og eru aldrei "
 "þögult skert."
 
-#: ../doc/agent_cli.rst:837
+#: ../agent_cli.rst:950
 msgid "For example, save this array as ``templates.json``::"
 msgstr "Til dæmis, vistaðu þetta fylki sem ``templates.json``::"
 
-#: ../doc/agent_cli.rst:846
+#: ../agent_cli.rst:959
 msgid "Validate it, then apply against the revision returned by selection::"
 msgstr "Staðfestu það, og beittu síðan á útgáfuna sem valið skilar::"
 
-#: ../doc/agent_cli.rst:851
+#: ../agent_cli.rst:964
 msgid ""
 "Existing-clip commands inherit ``id``; ``effects.add`` inherits ``clip_id``."
 " Omit these target parameters in templates. Effect edits must reference an "
@@ -1454,7 +1660,7 @@ msgstr ""
 "apply``. Valin auðkennasett er föst áður en útvíkkun fer fram; breytingar á "
 "stöðu eða áhrifum breyta ekki eftirfarandi markmiðum."
 
-#: ../doc/agent_cli.rst:858
+#: ../agent_cli.rst:971
 msgid ""
 "``clip set`` applies absolute properties; ``clip adjust`` applies "
 "``multiply`` then ``add`` to a numeric property or every value in a curve, "
@@ -1468,7 +1674,7 @@ msgstr ""
 "staðfestir niðurstöðugildi, þar með talið ekki-neikvæðar stöður og "
 "hljóðstyrk. Uppbyggingarreitir haldast verndaðir."
 
-#: ../doc/agent_cli.rst:863
+#: ../agent_cli.rst:976
 msgid ""
 "Bulk operations reject empty selections, locked target tracks, and more than"
 " 256 expanded commands. Every expanded operation passes detached preflight "
@@ -1488,16 +1694,16 @@ msgstr ""
 "geta samt skilið eftir hlutlæga færslu; villuskilaboð tilkynna fullgerðar "
 "aðgerðir og afturköllun snýr við þeim hópi, eins og með ``edit apply``."
 
-#: ../doc/agent_cli.rst:872
+#: ../agent_cli.rst:985
 msgid "Profiles"
 msgstr "Prófílar"
 
-#: ../doc/agent_cli.rst:874
+#: ../agent_cli.rst:987
 msgid "Discover profiles and match imported video without guessing IDs::"
 msgstr ""
 "Uppgötva prófíla og passa innflutt myndband án þess að giska á auðkenni::"
 
-#: ../doc/agent_cli.rst:884
+#: ../agent_cli.rst:997
 msgid ""
 "Catalog entries include stable IDs, descriptions, dimensions, rational FPS, "
 "aspect ratios, and scan settings. List/search is paginated. Source matching "
@@ -1515,7 +1721,7 @@ msgstr ""
 "einangraðar heimildir geta ekki skilgreint myndbandsprófíl. Samsvörun notar "
 "tilkynnt FPS heimildar."
 
-#: ../doc/agent_cli.rst:891
+#: ../agent_cli.rst:1004
 msgid ""
 "Custom settings are embedded in the saved project, including rational rates,"
 " so reopening does not require installing a separate profile file. Project "
@@ -1532,7 +1738,7 @@ msgstr ""
 " næmar fyrir námunda. Útflutningur getur sjálfstætt valið prófíl án þess að "
 "breyta verkefninu."
 
-#: ../doc/agent_cli.rst:897
+#: ../agent_cli.rst:1010
 msgid ""
 "Saved undo history follows the editor's history-limit preference. The limit "
 "is a soft action budget: all records belonging to retained transactions are "
@@ -1546,23 +1752,31 @@ msgstr ""
 "hlutlæga afturköllunaraðgerð. Núll slökkvar á vistuðum sögu. Aðskilin "
 "takmörkun á 256 skipana hópbeiðni gildir enn."
 
-#: ../doc/agent_cli.rst:903
+#: ../agent_cli.rst:1016
 msgid "Inspecting media and timelines"
 msgstr "Skoða fjölmiðla og tímalínur"
 
-#: ../doc/agent_cli.rst:905
+#: ../agent_cli.rst:1018
 msgid ""
-"Inspect clip timing and track layout as text or JSON, or render images to "
-"review composition and framing before exporting."
+"Choose the review tool that fits the change. Text/JSON views report exact "
+"timing; contact sheets review composition and titles; zoomed timeline images"
+" expose clip boundaries and audio envelopes. Short or full exports are "
+"equally useful when you need to hear the mix, judge motion, or review the "
+"complete result. Images alone cannot establish whether a sound feels "
+"synchronized."
 msgstr ""
-"Skoðaðu tímasetningu klippa og lagaskipan sem texta eða JSON, eða renderaðu "
-"myndir til að yfirfara samsetningu og ramma áður en flutt er út."
+"Veldu yfirferðartólið sem hentar breytingunni. Texta/JSON sýningar sýna "
+"nákvæma tímasetningu; yfirlitsblöð skoða uppsetningu og titla; stækkuð "
+"tímalínumyndir sýna mörk klippa og hljóðumslög. Stuttar eða fullar "
+"útflutningar eru jafngild gagnlegar þegar þú þarft að heyra blönduna, dæma "
+"hreyfingu eða yfirfara heildarniðurstöðuna. Myndir einar geta ekki staðfest "
+"hvort hljóð virðist samstillt."
 
-#: ../doc/agent_cli.rst:909
+#: ../agent_cli.rst:1025
 msgid "Timeline summaries"
 msgstr "Samantektir tímalínu"
 
-#: ../doc/agent_cli.rst:911
+#: ../agent_cli.rst:1027
 msgid ""
 "Use a text view for a quick overview, or structured JSON for scripts and "
 "agents::"
@@ -1570,7 +1784,7 @@ msgstr ""
 "Notaðu textasýn fyrir hraðyfirlit, eða uppbyggðan JSON fyrir handrit og "
 "umboðsmenn::"
 
-#: ../doc/agent_cli.rst:917
+#: ../agent_cli.rst:1033
 msgid ""
 "``timeline view`` defaults to compact text with used tracks, object IDs, "
 "timeline/source intervals, stream state, gain, and gaps/overlaps. Use "
@@ -1584,7 +1798,7 @@ msgstr ""
 "smáatriði, ``--format json`` fyrir uppbyggðan samhengi, og "
 "``--start/--end``, ``--layer`` og síusettningu til að einbeita niðurstöðu."
 
-#: ../doc/agent_cli.rst:922
+#: ../agent_cli.rst:1038
 msgid ""
 "``timeline overview`` supplies compact structured context without image "
 "bytes: ordered IDs, sequence per track, timeline/source intervals, visible "
@@ -1606,11 +1820,11 @@ msgstr ""
 "Tímabreytt klippur halda skýrt aftur á áætluðum heimildarkortum. Notaðu "
 "skilaða útgáfu með ``edit apply --expect-revision``."
 
-#: ../doc/agent_cli.rst:932
+#: ../agent_cli.rst:1048
 msgid "Frame previews and contact sheets"
 msgstr "Rammaskoðanir og yfirlitsblöð"
 
-#: ../doc/agent_cli.rst:934
+#: ../agent_cli.rst:1050
 msgid ""
 "Render a single frame with ``thumbnail`` or sample a range with ``strip``. "
 "Use ``file`` to inspect source media and ``timeline`` to inspect the "
@@ -1620,7 +1834,7 @@ msgstr ""
 "``strip``. Notaðu ``file`` til að skoða heimildarfjölmiðla og ``timeline`` "
 "til að skoða samsett myndband, þar með talin áhrif og lagskiptingu klippa::"
 
-#: ../doc/agent_cli.rst:943
+#: ../agent_cli.rst:1059
 msgid ""
 "Frame images default to 320x180 pixels; contact sheets default to 160x90 per"
 " tile, plus timecode labels. Use ``--width`` and ``--height`` to choose "
@@ -1634,11 +1848,11 @@ msgstr ""
 "Yfirlitsblöð hjálpa til við að yfirfara samsetningu yfir röð; notaðu "
 "lykilrammasýn og renderað myndband til að meta hreyfingu milli sýnishorna."
 
-#: ../doc/agent_cli.rst:950
+#: ../agent_cli.rst:1066
 msgid "Timeline images"
 msgstr "Tímalínumyndir"
 
-#: ../doc/agent_cli.rst:952
+#: ../agent_cli.rst:1068
 msgid ""
 "Capture the editor's track layout, including its ruler, thumbnails, effects,"
 " transitions, and waveforms::"
@@ -1646,7 +1860,7 @@ msgstr ""
 "Taktu upp lagaskipan ritstjórans, þar með talið reglustiku, smámyndir, "
 "áhrif, umbreytingar og bylgjulínur::"
 
-#: ../doc/agent_cli.rst:957
+#: ../agent_cli.rst:1073
 msgid ""
 "Specifying ``--output`` selects image format; ``--format image`` also "
 "selects it explicitly. The capture does not change the editor's viewport or "
@@ -1656,7 +1870,7 @@ msgstr ""
 "einnig skýrt. Upptakan breytir ekki sýn ritstjórans né verkefninu. Svör "
 "innihalda klippuauðkenni og tímasetningu ásamt pixla mörkum."
 
-#: ../doc/agent_cli.rst:961
+#: ../agent_cli.rst:1077
 msgid ""
 "Images default to 1280 pixels wide, with height fitted to used tracks. Use "
 "``--width``, ``--height``, or ``--all-tracks`` to adjust the layout, and "
@@ -1670,28 +1884,44 @@ msgstr ""
 "lög og merkimiða. Upphafs-/lokasvið ákvarðar aðdrátt; ``--pixels-per-"
 "second`` reiknar breiddina út frá tímabili."
 
-#: ../doc/agent_cli.rst:968
+#: ../agent_cli.rst:1084
 msgid "Audio waveform views"
 msgstr "Sýn á hljóðbylgjulínur"
 
-#: ../doc/agent_cli.rst:970
+#: ../agent_cli.rst:1086
 msgid ""
 "Choose ``--mode waveforms`` to inspect audio envelopes on the timeline::"
 msgstr "Veldu ``--mode waveforms`` til að skoða hljóðumslag á tímalínunni::"
 
-#: ../doc/agent_cli.rst:974
+#: ../agent_cli.rst:1090
 msgid ""
 "``--mode auto`` uses the existing cached waveform display; ``--mode "
 "thumbnails`` shows thumbnails instead. Waveforms represent source peak/RMS "
 "levels with clip volume and timing adjustments, before audio effects or "
-"mixing."
+"mixing. For close synchronization, narrow the range and increase the "
+"timeline scale::"
 msgstr ""
-"``--mode auto`` notar núverandi skyndiminni bylgjulínusýningu; ``--mode "
-"thumbnails`` sýnir í staðinn smámyndir. Bylgjulínur sýna hámark/RMS stig "
-"upprunans með stillingum á hljóðstyrk og tímasetningu klippunnar, fyrir "
-"hljóðáhrif eða blöndun."
+"``--mode auto`` notar núverandi skyndiminni bylgjulaga sýningu; ``--mode "
+"thumbnails`` sýnir í staðinn smámyndir. Bylgjulög tákna hámark/RMS stig "
+"upprunans með hljóðstyrk og tímasetningarbreytingum klippsins, fyrir "
+"hljóðáhrif eða blöndun. Fyrir nákvæma samstillingu, þrengdu sviðið og auktu "
+"kvarða tímalínunnar::"
 
-#: ../doc/agent_cli.rst:978
+#: ../agent_cli.rst:1098
+msgid ""
+"The overview reports source and project frame boundaries; the image helps "
+"align waveform onsets with clip edges. Use ``timeline thumbnail --frame N`` "
+"for an exact composed frame. Check the rendered sound with a short or full "
+"export as needed; ``--start-frame`` and ``--end-frame`` use the export FPS, "
+"with both ends inclusive."
+msgstr ""
+"Yfirlitið sýnir mörk uppruna og verkefnisramma; myndin hjálpar til við að "
+"samræma bylgjulaga upphaf við brúnir klippsins. Notaðu ``timeline thumbnail "
+"--frame N`` fyrir nákvæman samsettan ramma. Athugaðu útflutt hljóð með "
+"stuttum eða fullum útflutningi eftir þörfum; ``--start-frame`` og ``--end-"
+"frame`` nota FPS útflutningsins, með báðum endum inniföldum."
+
+#: ../agent_cli.rst:1103
 msgid ""
 "Uncached waveform extraction decodes whole sources, limited to 600 seconds "
 "per source and 1200 source-seconds per request. Narrowing the visible range "
@@ -1705,11 +1935,11 @@ msgstr ""
 "bylgjulínur í ritstjóranum eða notaðu smámyndaham. Eftirfarandi beiðnir geta"
 " endurnýtt skyndiminni bylgjulína."
 
-#: ../doc/agent_cli.rst:984
+#: ../agent_cli.rst:1109
 msgid "Image output and limits"
 msgstr "Myndaframleiðsla og takmörk"
 
-#: ../doc/agent_cli.rst:986
+#: ../agent_cli.rst:1111
 msgid ""
 "Image paths must be new PNG files in existing directories. Images are "
 "limited to 4096 pixels per axis, 8,388,608 total pixels, and 64 contact-"
@@ -1719,7 +1949,7 @@ msgstr ""
 "takmarkaðar við 4096 pixla á ás, 8.388.608 heildarpixla og 64 sýnishorn á "
 "snertiblöð. Beiðnir umfram þessi mörk mistakast áður en myndun hefst."
 
-#: ../doc/agent_cli.rst:990
+#: ../agent_cli.rst:1115
 msgid ""
 "Images are written to files; JSON responses include their paths and "
 "``image_bytes`` sizes. Inspection waits for the image to finish, and large "
@@ -1729,11 +1959,11 @@ msgstr ""
 "``image_bytes``. Skoðun bíður eftir að myndin klárist, og stórar beiðnir "
 "geta tímabundið tekið ritstjórann."
 
-#: ../doc/agent_cli.rst:995
+#: ../agent_cli.rst:1120
 msgid "Handling command timeouts"
 msgstr "Meðhöndlun tímamarka skipana"
 
-#: ../doc/agent_cli.rst:997
+#: ../agent_cli.rst:1122
 msgid ""
 "A request timeout does not mean a mutation failed. Use the operation ID in "
 "the error with ``operation get ID`` before retrying. ``operation list`` "
@@ -1754,3 +1984,70 @@ msgstr ""
 " endast aðeins í keyrslutíma. Þau endurheimta ekki verkefni eftir bilun né "
 "koma í veg fyrir að endurtekin skipun framkvæmi sömu breytingu aftur. "
 "Útflutningsverk hafa sín eigin stöðu-/lista skipanir."
+
+#~ msgid ""
+#~ "On a desktop, ``session show`` creates the editor in the same process and "
+#~ "keeps the live project, IDs, history, export jobs, and connection. Repeated "
+#~ "calls raise the existing window. ``session start --show`` opens it "
+#~ "immediately. Sessions started without a display, or with "
+#~ "``QT_QPA_PLATFORM=offscreen``/``minimal``, cannot later show a desktop "
+#~ "window. For those sessions, save and open the project in a new desktop "
+#~ "session. Once shown, close the session through the editor window."
+#~ msgstr ""
+#~ "Á skjáborði býr ``session show`` til ritstjóra í sama ferli og heldur "
+#~ "lifandi verkefni, auðkennum, sögu, útflutningsverkum og tengingu. "
+#~ "Endurteknar köll sýna núverandi glugga. ``session start --show`` opnar hann "
+#~ "strax. Lotur sem byrjaðar eru án skjás eða með "
+#~ "``QT_QPA_PLATFORM=offscreen``/``minimal`` geta ekki síðar sýnt "
+#~ "skjáborðsglugga. Fyrir þessar lotur, vistaðu og opnaðu verkefnið í nýrri "
+#~ "skjáborðslotu. Þegar sýnt er, lokaðu lotunni í gegnum ritstjóraglugga."
+
+#~ msgid ""
+#~ "Always supply the destination path. Saving an ``.osp`` does not package all "
+#~ "your source footage into that file; keep the referenced media available when"
+#~ " moving or reopening the project."
+#~ msgstr ""
+#~ "Gefðu alltaf tiltekna áfangaslóð. Að vista ``.osp`` pakkar ekki öllum "
+#~ "upprunalegum myndböndum í þá skrá; haltu viðkomandi fjölmiðlum tiltækum "
+#~ "þegar þú flytur eða opnar verkefnið aftur."
+
+#~ msgid ""
+#~ "By default, OpenShot uses H.264 video and AAC audio. Replace the example "
+#~ "path with your destination, using an existing folder and a new filename. "
+#~ "Existing outputs are never overwritten. Exporting does not save your "
+#~ "editable ``.osp`` project; use ``project save`` separately to keep your "
+#~ "editing work."
+#~ msgstr ""
+#~ "Sjálfgefið notar OpenShot H.264 myndband og AAC hljóð. Skiptu um dæmislóð "
+#~ "með áfangastað þínum, notaðu tiltekið möppu og nýtt skráarnafn. Núverandi "
+#~ "úttök eru aldrei endurskrifuð. Útflutningur vistar ekki breytanlegt ``.osp``"
+#~ " verkefnið þitt; notaðu ``project save`` sérstaklega til að varðveita "
+#~ "klippivinnu þína."
+
+#~ msgid ""
+#~ "``edit apply --json @edits.json --expect-revision 12`` accepts up to 256 "
+#~ "ordered mutation commands, using dotted command names such as ``clip.set`` "
+#~ "and ``effects.add`` (the older ``effect.add`` spelling also works)::"
+#~ msgstr ""
+#~ "``edit apply --json @edits.json --expect-revision 12`` tekur við allt að 256"
+#~ " röðuðum breytingaskipunum, með punktuðum skipanaforskeytum eins og "
+#~ "``clip.set`` og ``effects.add`` (eldri stafsetningin ``effect.add`` virkar "
+#~ "einnig)::"
+
+#~ msgid ""
+#~ "Inspect clip timing and track layout as text or JSON, or render images to "
+#~ "review composition and framing before exporting."
+#~ msgstr ""
+#~ "Skoðaðu tímasetningu klippa og lagaskipan sem texta eða JSON, eða renderaðu "
+#~ "myndir til að yfirfara samsetningu og ramma áður en flutt er út."
+
+#~ msgid ""
+#~ "``--mode auto`` uses the existing cached waveform display; ``--mode "
+#~ "thumbnails`` shows thumbnails instead. Waveforms represent source peak/RMS "
+#~ "levels with clip volume and timing adjustments, before audio effects or "
+#~ "mixing."
+#~ msgstr ""
+#~ "``--mode auto`` notar núverandi skyndiminni bylgjulínusýningu; ``--mode "
+#~ "thumbnails`` sýnir í staðinn smámyndir. Bylgjulínur sýna hámark/RMS stig "
+#~ "upprunans með stillingum á hljóðstyrk og tímasetningu klippunnar, fyrir "
+#~ "hljóðáhrif eða blöndun."

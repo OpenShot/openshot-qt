@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:21
+#: ../main_window.rst:21
 msgid "Main Window"
 msgstr "メインウィンドウ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:23
+#: ../main_window.rst:23
 msgid ""
 "OpenShot Video Editor has one main window which contains most of the "
 "information, buttons, and menus needed to edit your video project."
@@ -33,104 +33,99 @@ msgstr ""
 "OpenShot Video Editorには、ビデオプロジェクトの編集に必要な情報、ボタン、メニューのほとんどを含むメインウィンドウが1つあります。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:27
+#: ../main_window.rst:27
 msgid "Overview"
 msgstr "概要"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:35 ../doc/main_window.rst:80
-#: ../doc/main_window.rst:101
+#: ../main_window.rst:35 ../main_window.rst:83 ../main_window.rst:104
 msgid "#"
 msgstr "＃"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:35 ../doc/main_window.rst:80
+#: ../main_window.rst:35 ../main_window.rst:83
 msgid "Name"
 msgstr "名前"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:35 ../doc/main_window.rst:80
-#: ../doc/main_window.rst:103 ../doc/main_window.rst:173
-#: ../doc/main_window.rst:303 ../doc/main_window.rst:332
+#: ../main_window.rst:35 ../main_window.rst:83 ../main_window.rst:106
+#: ../main_window.rst:176 ../main_window.rst:298 ../main_window.rst:327
 msgid "Description"
 msgstr "説明"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:37 ../doc/main_window.rst:82
-#: ../doc/main_window.rst:104
+#: ../main_window.rst:37 ../main_window.rst:85 ../main_window.rst:107
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:37
+#: ../main_window.rst:37
 msgid "Main Toolbar"
 msgstr "メインツールバー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:37
+#: ../main_window.rst:37
 msgid "Contains buttons to open, save, and export your video project."
 msgstr "ビデオプロジェクトの開く、保存、エクスポートのボタンが含まれています。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:38 ../doc/main_window.rst:83
-#: ../doc/main_window.rst:107
+#: ../main_window.rst:38 ../main_window.rst:86 ../main_window.rst:110
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:38
+#: ../main_window.rst:38
 msgid "Function Tabs"
 msgstr "機能タブ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:38
+#: ../main_window.rst:38
 msgid "Switch between Project Files, Transitions, Effects, and Emojis."
 msgstr "プロジェクトファイル、トランジション、エフェクト、絵文字の間を切り替えます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:39 ../doc/main_window.rst:84
-#: ../doc/main_window.rst:110
+#: ../main_window.rst:39 ../main_window.rst:87 ../main_window.rst:113
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:39 ../doc/main_window.rst:347
+#: ../main_window.rst:39 ../main_window.rst:342
 msgid "Project Files"
 msgstr "プロジェクトファイル"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:39
+#: ../main_window.rst:39
 msgid ""
 "All audio, video, and image files that have been imported into your project."
 msgstr "プロジェクトにインポートされたすべての音声、動画、画像ファイル。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:40 ../doc/main_window.rst:113
+#: ../main_window.rst:40 ../main_window.rst:116
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:40
+#: ../main_window.rst:40
 msgid "Preview Window"
 msgstr "プレビューウィンドウ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:40
+#: ../main_window.rst:40
 msgid "This is the area that the video will playback on the screen."
 msgstr "ここが画面上で動画が再生される領域です。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:41 ../doc/main_window.rst:116
+#: ../main_window.rst:41 ../main_window.rst:119
 msgid "5"
 msgstr "5"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:41 ../doc/main_window.rst:90
+#: ../main_window.rst:41 ../main_window.rst:93
 msgid "Timeline Toolbar"
 msgstr "タイムラインツールバー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:41
+#: ../main_window.rst:41
 msgid ""
 "This toolbar contains buttons used for snapping, inserting markers, slicing "
 "razor, jumping between markers, and centering the timeline on the playhead. "
@@ -140,16 +135,16 @@ msgstr ""
 " :ref:`timeline_toolbar_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:42 ../doc/main_window.rst:119
+#: ../main_window.rst:42 ../main_window.rst:122
 msgid "6"
 msgstr "6"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:42 ../doc/main_window.rst:120
+#: ../main_window.rst:42 ../main_window.rst:123
 msgid "Zoom Slider"
 msgstr "ズームスライダー"
 
-#: ../doc/main_window.rst:42
+#: ../main_window.rst:42
 msgid ""
 "This slider will adjust the time-scale of your timeline. Drag the left or "
 "right edge to zoom in or out. Drag the blue area to scroll the timeline left"
@@ -162,16 +157,16 @@ msgstr ""
 "このスライダーはタイムラインの時間スケールを調整します。左端または右端をドラッグしてズームインまたはズームアウトします。青い部分をドラッグすると、スナップせずにタイムラインを左右にスクロールできます。スナップが有効な場合、左のグリップは最も早いクリップの開始位置に、右のグリップは最も遅いクリップの終了位置にスナップします。ダブルクリックでタイムライン全体にフィットさせるか、前のズーム状態に戻します。クリップとトランジションは単純な長方形で表示され、特定のクリップに合わせてズームを調整する際の参考になります。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:43 ../doc/main_window.rst:122
+#: ../main_window.rst:43 ../main_window.rst:125
 msgid "7"
 msgstr "7"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:43
+#: ../main_window.rst:43
 msgid "Play-head / Ruler"
 msgstr "再生ヘッド / ルーラー"
 
-#: ../doc/main_window.rst:43
+#: ../main_window.rst:43
 msgid ""
 "The ruler shows the time-scale, and the line is the play-head. The play-head"
 " represents the current playback position. The current timecode can be "
@@ -182,17 +177,17 @@ msgstr ""
 " :kbd:`Shift` キーを押し続けると、近くのクリップにスナップします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:44
+#: ../main_window.rst:44
 msgid "8"
 msgstr "8"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:44
+#: ../main_window.rst:44
 msgid "Timeline"
 msgstr "タイムライン"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:44
+#: ../main_window.rst:44
 msgid ""
 "The timeline visualizes your video project, and each clip and transition in "
 "your project. You can drag the mouse to select, move, or delete multiple "
@@ -201,17 +196,17 @@ msgstr ""
 "タイムラインはビデオプロジェクトと、プロジェクト内の各クリップやトランジションを視覚化します。マウスをドラッグして複数のアイテムを選択、移動、削除できます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:45
+#: ../main_window.rst:45
 msgid "9"
 msgstr "9"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:45
+#: ../main_window.rst:45
 msgid "Filter"
 msgstr "フィルター"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:45
+#: ../main_window.rst:45
 msgid ""
 "Filter the list of items shown (project files, transitions, effects, and "
 "emojis) by using these buttons and filter textbox. Enter a few letters of "
@@ -220,55 +215,60 @@ msgstr ""
 "これらのボタンとフィルターテキストボックスを使って、表示されているアイテム（プロジェクトファイル、トランジション、エフェクト、絵文字）のリストを絞り込みます。探しているものの一部の文字を入力すると、結果が表示されます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:46
+#: ../main_window.rst:46
 msgid "10"
 msgstr "10"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:46
+#: ../main_window.rst:46
 msgid "Playback"
 msgstr "再生"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:46
+#: ../main_window.rst:46
 msgid ""
 "Left to Right: Jump to Start, Rewind, Play/Pause, Fast Forward, and Jump to "
 "End"
 msgstr "左から右へ：先頭へジャンプ、巻き戻し、再生/一時停止、早送り、末尾へジャンプ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:47
-#, fuzzy
+#: ../main_window.rst:47
 msgid "11"
-msgstr "1"
+msgstr "11"
 
-# Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:47
-msgid "Track"
-msgstr "トラック"
+#: ../main_window.rst:47
+msgid "Track Header"
+msgstr "トラックヘッダー"
 
-# Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:47
+#: ../main_window.rst:47
 msgid ""
-"Track area containing the track name, track menu, and per-track controls "
-"such as lock and keyframe panel icons."
-msgstr "トラック名、トラックメニュー、ロックやキーフレームパネルアイコンなどのトラックごとのコントロールを含むトラックエリア。"
+"Area to the left of each track containing its name, track menu, and per-"
+"track controls such as lock and keyframe panel icons."
+msgstr "各トラックの左側にある領域で、トラック名、トラックメニュー、ロックやキーフレームパネルアイコンなどのトラックごとのコントロールを含みます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:50
+#: ../main_window.rst:50
 msgid ""
 "For step-by-step instructions on the basic usage of OpenShot, be sure to "
 "read the :ref:`quick_tutorial_ref`."
 msgstr ""
 "OpenShotの基本的な使い方のステップバイステップの説明については、必ず :ref:`quick_tutorial_ref` をお読みください。"
 
+#: ../main_window.rst:53
+msgid ""
+"The four GPU indicators at the bottom of the :guilabel:`Video Preview` dock "
+"show acceleration activity. Click them to open :ref:`gpu_inspector_ref`."
+msgstr ""
+":guilabel:`Video Preview` ドックの下部にある4つのGPUインジケーターはアクセラレーションの活動を示します。クリックすると "
+":ref:`gpu_inspector_ref` を開きます。"
+
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:54
+#: ../main_window.rst:57
 msgid "Built-in Tutorial"
 msgstr "組み込みチュートリアル"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:55
+#: ../main_window.rst:58
 msgid ""
 "When you first launch OpenShot, you will be presented with a friendly built-"
 "in tutorial. It will demonstrate and explain the basics. Clicking "
@@ -280,12 +280,12 @@ msgstr ""
 "メニューから再度見ることができます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:63
+#: ../main_window.rst:66
 msgid "Tracks & Layers"
 msgstr "トラックとレイヤー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:65
+#: ../main_window.rst:68
 msgid ""
 "OpenShot uses tracks to layer videos and images. The top most track is the "
 "top layer, and the bottom track is the bottom layer. If you are familiar "
@@ -298,48 +298,48 @@ msgstr ""
 "OpenShotはトラックを使って動画や画像をレイヤー化します。最上位のトラックが最上層で、最下位のトラックが最下層です。写真編集アプリケーションのレイヤーに慣れているなら、この概念に馴染みがあるでしょう。OpenShotはレイヤーを積み重ねてそれぞれを混ぜ合わせます。トラック数は無制限ですが、通常のシンプルなビデオプロジェクトでは5トラック以上は必要ありません。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:72
+#: ../main_window.rst:75
 msgid "For example, imagine a 3 track video project"
 msgstr "例えば、3トラックのビデオプロジェクトを想像してください"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:82
+#: ../main_window.rst:85
 msgid "Top Track"
 msgstr "トップトラック"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:82
+#: ../main_window.rst:85
 msgid ""
 "Clips on this track will always be on top and visible. Often watermarks and "
 "titles are placed on higher tracks."
 msgstr "このトラックのクリップは常に最前面に表示されます。ウォーターマークやタイトルは通常、上位のトラックに配置されます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:83
+#: ../main_window.rst:86
 msgid "Middle Track"
 msgstr "ミドルトラック"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:83
+#: ../main_window.rst:86
 msgid ""
 "Clips in the middle (might or might not be visible, depending on what is "
 "above them)"
 msgstr "中間のトラックのクリップ（上にあるものによっては見えないこともあります）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:84
+#: ../main_window.rst:87
 msgid "Bottom Track"
 msgstr "ボトムトラック"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:84
+#: ../main_window.rst:87
 msgid ""
 "Clips on this track will always be on the bottom. Often audio clips are "
 "placed on lower tracks."
 msgstr "このトラックのクリップは常に最下層にあります。音声クリップは通常、下位のトラックに配置されます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:94
+#: ../main_window.rst:97
 msgid ""
 "For a beginner-friendly overview of timeline editing (selection, tracks, "
 "keyframes, and common workflows), see :ref:`timeline_ref`."
@@ -348,38 +348,38 @@ msgstr ""
 "を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:102
+#: ../main_window.rst:105
 msgid "Control Group"
 msgstr "コントロールグループ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:105
+#: ../main_window.rst:108
 msgid "Add Track"
 msgstr "トラックを追加"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:106
+#: ../main_window.rst:109
 msgid ""
 "Add a new track to the timeline. New projects start with 5 tracks by "
 "default."
 msgstr "タイムラインに新しいトラックを追加します。新規プロジェクトはデフォルトで5トラックから始まります。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:108
+#: ../main_window.rst:111
 msgid "Undo / Redo"
 msgstr "元に戻す / やり直す"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:109
+#: ../main_window.rst:112
 msgid "Undo or redo your latest timeline edits."
 msgstr "最新のタイムライン編集を元に戻すか、やり直します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:111
+#: ../main_window.rst:114
 msgid "Snap, Retime, Razor"
 msgstr "スナップ、リタイム、レイザー"
 
-#: ../doc/main_window.rst:112
+#: ../main_window.rst:115
 msgid ""
 "Snapping toggles magnetic alignment. Timing Tool enables retiming by "
 "dragging clip edges. The :ref:`razor_tool_ref` previews and cuts at the "
@@ -389,29 +389,29 @@ msgstr ""
 ":ref:`razor_tool_ref` はガイド位置でプレビューとカットを行います。終了するには :kbd:`Esc` を押してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:114
+#: ../main_window.rst:117
 msgid "Add Marker, Next/Prev Marker"
 msgstr "マーカー追加、次/前のマーカー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:115
+#: ../main_window.rst:118
 msgid ""
 "Add a marker at the playhead and jump to previous or next marker/clip "
 "boundaries."
 msgstr "プレイヘッドにマーカーを追加し、前または次のマーカーやクリップの境界にジャンプします。"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/main_window.rst:117
+#: ../main_window.rst:120
 msgid "Center on Playhead"
 msgstr "再生ヘッドを中心に表示"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:118
+#: ../main_window.rst:121
 msgid "Center the visible timeline area around the current playhead position."
 msgstr "現在のプレイヘッド位置を中心に表示されているタイムライン領域を配置します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:121
+#: ../main_window.rst:124
 msgid ""
 "Control the visible timeline range. Drag handles to zoom in/out, drag center"
 " to pan, and double-click to fit timeline. You can also use "
@@ -423,20 +423,20 @@ msgstr ""
 "を押しながら中ボタンでドラッグしてスムーズにズームできます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:123
+#: ../main_window.rst:126
 msgid "Track toggles (Lock, Keyframe Panel)"
 msgstr "トラック切り替え（ロック、キーフレームパネル）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:124
+#: ../main_window.rst:127
 msgid "Per-track controls such as lock and keyframe panel visibility."
 msgstr "ロックやキーフレームパネルの表示など、トラックごとのコントロール。"
 
-#: ../doc/main_window.rst:127
+#: ../main_window.rst:130
 msgid "Common Keyboard Shortcuts"
 msgstr "一般的なキーボードショートカット"
 
-#: ../doc/main_window.rst:128
+#: ../main_window.rst:131
 msgid ""
 "A few shortcuts can help you get around OpenShot and make quick edits. "
 "Timeline selection and editing shortcuts apply when the timeline has "
@@ -449,92 +449,92 @@ msgstr ""
 "Shift+Tabでコントロールやドックのタブタイトル間を移動します。フォーカスされたタブタイトルでSpaceまたはEnterを押すと、そのドックを選択し最初のコントロールに移動します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:137
+#: ../main_window.rst:140
 msgid "Action"
 msgstr "操作"
 
-#: ../doc/main_window.rst:138
+#: ../main_window.rst:141
 msgid "Shortcut"
 msgstr "ショートカット"
 
-#: ../doc/main_window.rst:139
+#: ../main_window.rst:142
 msgid "Play / pause"
 msgstr "再生 / 一時停止"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:140
+#: ../main_window.rst:143
 msgid ":kbd:`Space`"
 msgstr ":kbd:`Space`"
 
-#: ../doc/main_window.rst:141
+#: ../main_window.rst:144
 msgid "Focus timeline"
 msgstr "タイムラインにフォーカス"
 
-#: ../doc/main_window.rst:142
+#: ../main_window.rst:145
 msgid ":kbd:`Shift+3`"
 msgstr ":kbd:`Shift+3`"
 
-#: ../doc/main_window.rst:143
+#: ../main_window.rst:146
 msgid "Previous / next frame"
 msgstr "前のフレーム / 次のフレーム"
 
-#: ../doc/main_window.rst:144
+#: ../main_window.rst:147
 msgid ":kbd:`Left` / :kbd:`Right`"
 msgstr ":kbd:`Left` / :kbd:`Right`"
 
-#: ../doc/main_window.rst:145
+#: ../main_window.rst:148
 msgid "Focus Project Files / add selected assets at the playhead"
 msgstr "プロジェクトファイルにフォーカス / 選択したアセットをプレイヘッド位置に追加"
 
-#: ../doc/main_window.rst:146
+#: ../main_window.rst:149
 msgid ":kbd:`Shift+1`, then :kbd:`Ctrl+Enter`"
-msgstr ":kbd:`Shift+1`\\ 、次に :kbd:`Ctrl+Enter`"
+msgstr ":kbd:`Shift+1` \\ 、次に :kbd:`Ctrl+Enter`"
 
-#: ../doc/main_window.rst:147
+#: ../main_window.rst:150
 msgid "Select previous / next clip or transition"
 msgstr "前のクリップまたはトランジションを選択 / 次のクリップまたはトランジションを選択"
 
-#: ../doc/main_window.rst:148
+#: ../main_window.rst:151
 msgid ":kbd:`Ctrl+Left` / :kbd:`Ctrl+Right`"
 msgstr ":kbd:`Ctrl+Left` / :kbd:`Ctrl+Right`"
 
-#: ../doc/main_window.rst:149
+#: ../main_window.rst:152
 msgid "Nudge selection one frame"
 msgstr "選択を1フレームずつ移動"
 
-#: ../doc/main_window.rst:150
+#: ../main_window.rst:153
 msgid ":kbd:`,` / :kbd:`.`"
 msgstr ":kbd:`,` / :kbd:`.`"
 
-#: ../doc/main_window.rst:151
+#: ../main_window.rst:154
 msgid "Split selected clips at playhead"
 msgstr "プレイヘッド位置で選択クリップを分割"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:152
+#: ../main_window.rst:155
 msgid ":kbd:`Ctrl+K`"
 msgstr ":kbd:`Ctrl+K`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:153
+#: ../main_window.rst:156
 msgid "Undo"
 msgstr "元に戻す"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:154
+#: ../main_window.rst:157
 msgid ":kbd:`Ctrl+Z`"
 msgstr ":kbd:`Ctrl+Z`"
 
-#: ../doc/main_window.rst:155
+#: ../main_window.rst:158
 msgid "Save project"
 msgstr "プロジェクトを保存"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:156
+#: ../main_window.rst:159
 msgid ":kbd:`Ctrl+S`"
 msgstr ":kbd:`Ctrl+S`"
 
-#: ../doc/main_window.rst:158
+#: ../main_window.rst:161
 msgid ""
 "See :ref:`keyboard_shortcut_ref` for the full reference, keyboard timeline "
 "editing, and a comparison of common shortcuts in other editors. Customize "
@@ -545,12 +545,12 @@ msgstr ""
 "でカスタマイズできます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:163
+#: ../main_window.rst:166
 msgid "Menu"
 msgstr "メニュー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:164
+#: ../main_window.rst:167
 msgid ""
 "The following menu options are available on the main window on OpenShot. "
 "Most of these options can be accessed by the keyboard shortcuts mentioned "
@@ -560,65 +560,63 @@ msgstr ""
 "OpenShotのメインウィンドウで利用可能なメニューオプションは以下の通りです。これらの多くは上記のキーボードショートカットでアクセスできます。一部のOS（macOSなど）では、これらのオプションの名称や配置が変更されている場合があります。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:172
+#: ../main_window.rst:175
 msgid "Menu Name"
 msgstr "メニュー名"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:174
+#: ../main_window.rst:177
 msgid "File"
 msgstr "ファイル"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:176
+#: ../main_window.rst:179
 msgid ":guilabel:`New Project` Create a blank new project."
 msgstr ":guilabel:`新規プロジェクト` 空の新しいプロジェクトを作成します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:177
+#: ../main_window.rst:180
 msgid ":guilabel:`Open Project` Open an existing project."
 msgstr ":guilabel:`プロジェクトを開く` 既存のプロジェクトを開きます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:178
+#: ../main_window.rst:181
 msgid ":guilabel:`Recent Projects` Access recently opened projects."
 msgstr ":guilabel:`最近のプロジェクト` 最近開いたプロジェクトにアクセスします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:179
+#: ../main_window.rst:182
 msgid ""
 ":guilabel:`Recovery` Restore a previously saved version of your current "
 "project."
 msgstr ":guilabel:`復元` 現在のプロジェクトの以前に保存されたバージョンを復元します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:180
+#: ../main_window.rst:183
 msgid ":guilabel:`Save Project` Save the current project."
 msgstr ":guilabel:`プロジェクトを保存` 現在のプロジェクトを保存します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:181
+#: ../main_window.rst:184
 msgid ":guilabel:`Import Files` Import media files into the project."
 msgstr ":guilabel:`ファイルをインポート` メディアファイルをプロジェクトにインポートします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:182
+#: ../main_window.rst:185
 msgid ""
 ":guilabel:`Choose Profile` Select a project profile (*i.e. 1080p @ 30fps, "
 "720p @ 24fps, ...*)."
 msgstr ""
 ":guilabel:`プロファイルを選択` プロジェクトのプロファイルを選択します（例：1080p @ 30fps、720p @ 24fpsなど）。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:183
+#: ../main_window.rst:186
 msgid ""
 ":guilabel:`Save Current Frame` Save the current preview video frame as an "
-"image (sometimes represented with a camera icon)."
-msgstr ""
-":guilabel:`現在のフレームを保存` 現在のプレビュービデオフレームを画像として保存します（カメラアイコンで表されることがあります）。"
+"image."
+msgstr ":guilabel:`現在のフレームを保存` プレビュー中の動画フレームを画像として保存します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:184
+#: ../main_window.rst:187
 msgid ""
 ":guilabel:`Import Project` Import another project into the current project "
 "(*Adobe and Final Cut Pro formats partially supported*)."
@@ -627,7 +625,7 @@ msgstr ""
 "Pro形式の一部をサポート）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:185
+#: ../main_window.rst:188
 msgid ""
 ":guilabel:`Export Project` Export the current project to a specified format "
 "(*EDL, Adobe, and Final Cut Pro formats partially supported*)."
@@ -636,27 +634,27 @@ msgstr ""
 "Pro形式の一部をサポート）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:186
+#: ../main_window.rst:189
 msgid ":guilabel:`Quit` Exit the application."
 msgstr ":guilabel:`終了` アプリケーションを終了します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:187
+#: ../main_window.rst:190
 msgid "Edit"
 msgstr "編集"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:189
+#: ../main_window.rst:192
 msgid ":guilabel:`Undo` Undo the last action."
 msgstr ":guilabel:`元に戻す` 最後の操作を元に戻します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:190
+#: ../main_window.rst:193
 msgid ":guilabel:`Redo` Redo the last undone action."
 msgstr ":guilabel:`やり直す` 最後に元に戻した操作をやり直します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:191
+#: ../main_window.rst:194
 msgid ""
 ":guilabel:`Clear` Clear the current history or waveform cached data. This "
 "makes the `.osp project` file a much smaller file size."
@@ -665,18 +663,18 @@ msgstr ""
 "プロジェクトファイルのサイズが大幅に小さくなります。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:192
+#: ../main_window.rst:195
 msgid ""
 ":guilabel:`Preferences` Open the preferences dialog to customize settings."
 msgstr ":guilabel:`設定` 設定ダイアログを開いてカスタマイズします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:193
+#: ../main_window.rst:196
 msgid "Title"
 msgstr "タイトル"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:195
+#: ../main_window.rst:198
 msgid ""
 ":guilabel:`Title` Add a SVG vector title to the project. See "
 ":ref:`text_and_titles_ref`."
@@ -685,7 +683,7 @@ msgstr ""
 "を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:196
+#: ../main_window.rst:199
 msgid ""
 ":guilabel:`Animated Title` Add an animated title to the project. See "
 ":ref:`animated_titles_ref`."
@@ -694,11 +692,11 @@ msgstr ""
 ":ref:`animated_titles_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:197
+#: ../main_window.rst:200
 msgid "View"
 msgstr "表示"
 
-#: ../doc/main_window.rst:199
+#: ../main_window.rst:202
 msgid ""
 ":guilabel:`Simple View` and :guilabel:`Color View` switch or reset the main "
 "window layout."
@@ -706,7 +704,7 @@ msgstr ""
 ":guilabel:`Simple View` と :guilabel:`Color View` "
 "はメインウィンドウのレイアウトを切り替えたりリセットしたりします。"
 
-#: ../doc/main_window.rst:200
+#: ../main_window.rst:203
 msgid ""
 ":guilabel:`My Views` Save, load, update, and delete your own named layouts. "
 "See :ref:`my_views_ref`."
@@ -714,16 +712,16 @@ msgstr ""
 ":guilabel:`My Views` は、名前付きレイアウトを保存、読み込み、更新、削除できます。詳細は :ref:`my_views_ref` "
 "を参照してください。"
 
-#: ../doc/main_window.rst:201
+#: ../main_window.rst:204
 msgid ":guilabel:`Docks` Show or hide various dockable panels."
 msgstr ":guilabel:`Docks` はさまざまなドッカブルパネルの表示・非表示を切り替えます。"
 
-#: ../doc/main_window.rst:202
+#: ../main_window.rst:205
 msgid ""
 ":guilabel:`Scopes` Show or hide scope docks, or open all scopes at once."
 msgstr ":guilabel:`Scopes` はスコープドックの表示・非表示を切り替えたり、すべてのスコープを一度に開いたりします。"
 
-#: ../doc/main_window.rst:203
+#: ../main_window.rst:206
 msgid ""
 ":guilabel:`Window` Show or hide the main window toolbar, or toggle "
 "fullscreen mode."
@@ -731,64 +729,64 @@ msgstr ""
 ":guilabel:`Window` はメインウィンドウのツールバーの表示・非表示を切り替えたり、フルスクリーンモードを切り替えたりします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:204
+#: ../main_window.rst:207
 msgid "Help"
 msgstr "ヘルプ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:206
+#: ../main_window.rst:209
 msgid ":guilabel:`Contents` Open the user guide online."
 msgstr ":guilabel:`目次` オンラインのユーザーガイドを開きます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:207
+#: ../main_window.rst:210
 msgid ":guilabel:`Tutorial` Access the built-in tutorial for new users."
 msgstr ":guilabel:`チュートリアル` 新規ユーザー向けの組み込みチュートリアルにアクセスします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:208
+#: ../main_window.rst:211
 msgid ":guilabel:`Report a Bug` Report a bug or issue."
 msgstr ":guilabel:`バグ報告` バグや問題を報告します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:209
+#: ../main_window.rst:212
 msgid ":guilabel:`Ask a Question` Ask a question about the software."
 msgstr ":guilabel:`質問する` ソフトウェアに関する質問をします。"
 
-#: ../doc/main_window.rst:210
+#: ../main_window.rst:213
 msgid ""
 ":guilabel:`Share Feedback` Open a survey about your experience with "
 "OpenShot."
 msgstr ":guilabel:`フィードバックを共有` OpenShotの使用体験に関するアンケートを開きます。"
 
-#: ../doc/main_window.rst:211
+#: ../main_window.rst:214
 msgid ""
 ":guilabel:`Update Available` Open the download page when a newer version is "
 "available."
 msgstr ":guilabel:`アップデート利用可能` 新しいバージョンが利用可能な場合、ダウンロードページを開きます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:212
+#: ../main_window.rst:215
 msgid ":guilabel:`Translate` Contribute to translations of the software."
 msgstr ":guilabel:`翻訳` ソフトウェアの翻訳に貢献します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:213
+#: ../main_window.rst:216
 msgid ":guilabel:`Donate` Make a donation to support the project."
 msgstr ":guilabel:`寄付` プロジェクトを支援するために寄付をします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:214
+#: ../main_window.rst:217
 msgid ""
 ":guilabel:`About` View information about the software (version, "
 "contributors, translators, changelog, and supporters)."
 msgstr ":guilabel:`バージョン情報` ソフトウェアの情報（バージョン、貢献者、翻訳者、変更履歴、支援者）を表示します。"
 
-#: ../doc/main_window.rst:217
+#: ../main_window.rst:220
 msgid "Notifications"
 msgstr "通知"
 
-#: ../doc/main_window.rst:219
+#: ../main_window.rst:222
 msgid ""
 "OpenShot may show a notice near the top of the window when a newer version "
 "is available. Choose :guilabel:`Upgrade` to open the download page, or close"
@@ -800,7 +798,7 @@ msgstr ""
 ":guilabel:`アップグレード` を選択し、そのバージョンの通知を非表示にするには通知を閉じてください。アップデートが利用可能なときは、\\ "
 ":guilabel:`ヘルプ → アップデート利用可能` からもダウンロードページを開くことができ、または :kbd:`F9` を押してください。"
 
-#: ../doc/main_window.rst:224
+#: ../main_window.rst:227
 msgid ""
 "After your first successful export of each OpenShot release, a notice "
 "invites you to share feedback once you close the Export window. The survey "
@@ -812,31 +810,39 @@ msgstr ""
 " :guilabel:`ヘルプ → フィードバックを共有` を選択するか、\\ :kbd:`F8` を押して意見を共有できます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:230
+#: ../main_window.rst:233
 msgid "About OpenShot"
 msgstr "OpenShotについて"
 
-#: ../doc/main_window.rst:231
+#: ../main_window.rst:234
 msgid ""
-"Use :guilabel:`Help→About OpenShot` to check your OpenShot version. Click "
-":guilabel:`Copy` next to the version number to copy a short version and "
-"system details report, including how OpenShot was installed. This is a "
-"useful way to share the information when reporting a bug or asking for help."
+"Use :guilabel:`Help→About OpenShot` to check your OpenShot version, library "
+"versions, and build details."
 msgstr ""
-":guilabel:`ヘルプ→OpenShotについて` を使ってOpenShotのバージョンを確認してください。バージョン番号の隣にある "
-":guilabel:`コピー` "
-"をクリックすると、OpenShotのインストール方法を含む短いバージョン情報とシステム詳細のレポートをコピーできます。これはバグ報告やサポートを求める際に情報を共有するのに便利な方法です。"
+":guilabel:`ヘルプ→OpenShotについて` "
+"を使って、OpenShotのバージョン、ライブラリのバージョン、ビルドの詳細を確認してください。"
 
-#: ../doc/main_window.rst:236
-msgid "Example output:"
-msgstr "出力例:"
+#: ../main_window.rst:-1
+msgid ""
+"About OpenShot showing version and build details and the Copy Version Info "
+"button"
+msgstr "バージョンとビルドの詳細、およびバージョン情報コピー ボタンを表示する OpenShotについて の画面"
+
+#: ../main_window.rst:239
+msgid ""
+"Click :guilabel:`Copy Version Info` to copy a report you can paste into a "
+"bug report or support request. It includes version and system details, cache"
+" and performance settings, and GPU diagnostics to help identify your setup."
+msgstr ""
+":guilabel:`バージョン情報コピー` "
+"をクリックすると、バグ報告やサポート依頼に貼り付けられるレポートをコピーします。レポートにはバージョンやシステムの詳細、キャッシュやパフォーマンス設定、GPU診断情報が含まれ、環境の特定に役立ちます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:251
+#: ../main_window.rst:246
 msgid "Views"
 msgstr "ビュー"
 
-#: ../doc/main_window.rst:253
+#: ../main_window.rst:248
 msgid ""
 "The OpenShot main window is composed of multiple **docks**. These **docks** "
 "are arranged and snapped together into a grouping that we call a **View**. "
@@ -844,15 +850,16 @@ msgid ""
 ":guilabel:`My Views` (user-defined layouts)."
 msgstr ""
 "OpenShot のメインウィンドウは複数の **ドック** で構成されています。これらの **ドック** は配置されてスナップされ、\\ "
-"**ビュー** と呼ばれるグループにまとめられます。OpenShot には :guilabel:`Simple View`\\ 、\\ "
-":guilabel:`Color View`\\ 、および :guilabel:`My Views`\\ （ユーザー定義レイアウト）が含まれています。"
+"**ビュー** と呼ばれるグループにまとめられます。OpenShot には :guilabel:`Simple View` \\ 、\\ "
+":guilabel:`Color View` \\ 、および :guilabel:`My Views` \\ "
+"（ユーザー定義レイアウト）が含まれています。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:258
+#: ../main_window.rst:253
 msgid "Simple View"
 msgstr "シンプルビュー"
 
-#: ../doc/main_window.rst:259
+#: ../main_window.rst:254
 msgid ""
 "This is the **default** view, and is designed to be easy-to-use, especially "
 "for first-time users. It contains :guilabel:`Project Files` on the top left,"
@@ -861,16 +868,16 @@ msgid ""
 "all the docks back to their default location using the "
 ":guilabel:`View->Simple View` menu at the top of the screen."
 msgstr ""
-"これは **デフォルト** のビューで、特に初めてのユーザーに使いやすいよう設計されています。左上に :guilabel:`Project "
-"Files`\\ 、右上に :guilabel:`Preview Window`\\ 、下部に :guilabel:`Timeline` "
+"これは **デフォルト** のビューで、特に初めてのユーザーに使いやすいよう設計されています。左上に :guilabel:`Project Files`"
+" \\ 、右上に :guilabel:`Preview Window` \\ 、下部に :guilabel:`Timeline` "
 "が含まれています。誤ってドックを閉じたり移動した場合は、画面上部の :guilabel:`View->Simple View` "
 "メニューを使ってすべてのドックをデフォルトの位置にすばやくリセットできます。"
 
-#: ../doc/main_window.rst:265
+#: ../main_window.rst:260
 msgid "Color View"
 msgstr "カラー表示"
 
-#: ../doc/main_window.rst:266
+#: ../main_window.rst:261
 msgid ""
 "This view is focused on color correction and scopes. It enlarges the video "
 "preview, hides file-management docks, keeps the timeline and properties "
@@ -883,12 +890,12 @@ msgstr ""
 ":guilabel:`Histogram` ドックをタブ化します。"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/main_window.rst:271
+#: ../main_window.rst:266
 msgid "Recording View"
 msgstr "録音・録画ビュー"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/main_window.rst:272
+#: ../main_window.rst:267
 msgid ""
 "This view is focused on creating new recordings inside OpenShot. It shows "
 ":guilabel:`Project Files`, :guilabel:`Video Preview`, :guilabel:`Timeline`, "
@@ -896,14 +903,14 @@ msgid ""
 "grouped with :guilabel:`Project Files` as a tab, so you can show it from "
 ":guilabel:`View->Docks->Properties` without disrupting the recording layout."
 msgstr ""
-"このビューは OpenShot 内で新しい録画を作成することに焦点を当てています。\\ :guilabel:`Project Files`\\ 、\\ "
-":guilabel:`Video Preview`\\ 、\\ :guilabel:`Timeline`\\ 、および "
+"このビューは OpenShot 内で新しい録画を作成することに焦点を当てています。\\ :guilabel:`Project Files` \\ 、\\"
+" :guilabel:`Video Preview` \\ 、\\ :guilabel:`Timeline` \\ 、および "
 ":guilabel:`録音・録画` ドックを表示します。\\ :guilabel:`Properties` ドックは "
 ":guilabel:`Project Files` とタブでグループ化されているため、録画レイアウトを崩さずに "
 ":guilabel:`View->Docks->Properties` から表示できます。"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/main_window.rst:277
+#: ../main_window.rst:272
 msgid ""
 "The :guilabel:`Recording` dock can record microphone audio, screen capture, "
 "webcam video, or combinations of those sources. When screen and webcam are "
@@ -926,11 +933,11 @@ msgstr ""
 ":ref:`clip_properties_ref` を参照してください。録画の完全なワークフローとすべてのソースオプションについては "
 ":ref:`recording_ref` を参照してください。"
 
-#: ../doc/main_window.rst:288
+#: ../main_window.rst:283
 msgid "My Views"
 msgstr "My Views"
 
-#: ../doc/main_window.rst:289
+#: ../main_window.rst:284
 msgid ""
 "**My Views** lets you save any dock arrangement as a named layout and recall"
 " it instantly. This is ideal for workflows that require switching between "
@@ -941,7 +948,7 @@ msgstr ""
 "**My Views** "
 "は任意のドック配置を名前付きレイアウトとして保存し、即座に呼び出せます。これは、詳細なオーディオミックスレイアウトや集中したカラーグレーディングレイアウトなど、異なる編集モード間を切り替えるワークフローに最適で、毎回ドックを手動で再配置する必要がありません。"
 
-#: ../doc/main_window.rst:293
+#: ../main_window.rst:288
 msgid ""
 "Each saved view captures the position, size, and visibility of every dock, "
 "as well as the timeline height. Saved views are stored in your project "
@@ -949,56 +956,56 @@ msgid ""
 msgstr ""
 "保存された各ビューは、すべてのドックの位置、サイズ、表示状態、およびタイムラインの高さを記録します。保存されたビューはプロジェクト設定に保存され、セッションをまたいで保持されます。"
 
-#: ../doc/main_window.rst:296
+#: ../main_window.rst:291
 msgid "**View → My Views** menu options:"
 msgstr "**View → My Views** メニューオプション:"
 
-#: ../doc/main_window.rst:302
+#: ../main_window.rst:297
 msgid "Menu Item"
 msgstr "メニュー項目"
 
-#: ../doc/main_window.rst:304
+#: ../main_window.rst:299
 msgid "List of user-defined views"
 msgstr "ユーザー定義ビューの一覧"
 
-#: ../doc/main_window.rst:305
+#: ../main_window.rst:300
 msgid ""
 "Click to restore that layout. The currently active view shows a checkmark."
 msgstr "クリックするとそのレイアウトを復元します。現在アクティブなビューにはチェックマークが表示されます。"
 
-#: ../doc/main_window.rst:306
+#: ../main_window.rst:301
 msgid "Update \"*[name]*\""
 msgstr "\"*[name]*\" を更新"
 
-#: ../doc/main_window.rst:307
+#: ../main_window.rst:302
 msgid "Save your current dock arrangement over the active view, replacing it."
 msgstr "現在のドック配置をアクティブなビューに上書き保存します。"
 
-#: ../doc/main_window.rst:308
+#: ../main_window.rst:303
 msgid "Delete \"*[name]*\""
 msgstr "\"*[name]*\" を削除"
 
-#: ../doc/main_window.rst:309
+#: ../main_window.rst:304
 msgid "Remove the active view (asks for confirmation first)."
 msgstr "アクティブなビューを削除します（事前に確認を求めます）。"
 
-#: ../doc/main_window.rst:310
+#: ../main_window.rst:305
 msgid "Save Current View As..."
 msgstr "現在のビューを名前を付けて保存..."
 
-#: ../doc/main_window.rst:311
+#: ../main_window.rst:306
 msgid "Name and save your current dock arrangement as a new view."
 msgstr "現在のドック配置に名前を付けて新しいビューとして保存します。"
 
-#: ../doc/main_window.rst:313
+#: ../main_window.rst:308
 msgid "**Typical workflow:**"
 msgstr "**典型的なワークフロー:**"
 
-#: ../doc/main_window.rst:315
+#: ../main_window.rst:310
 msgid "Arrange your docks exactly how you like them."
 msgstr "ドックを好みの配置に整えます。"
 
-#: ../doc/main_window.rst:316
+#: ../main_window.rst:311
 msgid ""
 "Open :guilabel:`View → My Views → Save Current View As...` and enter a name "
 "(e.g. *\"Audio Mix\"*)."
@@ -1006,24 +1013,24 @@ msgstr ""
 ":guilabel:`View → My Views → Save Current View As...` を開き、名前を入力します（例: "
 "*\"Audio Mix\"*）。"
 
-#: ../doc/main_window.rst:317
+#: ../main_window.rst:312
 msgid ""
 "Later, open :guilabel:`View → My Views` and click the view name to restore "
 "that layout instantly."
 msgstr "後で :guilabel:`View → My Views` を開き、ビュー名をクリックしてそのレイアウトを即座に復元します。"
 
-#: ../doc/main_window.rst:318
+#: ../main_window.rst:313
 msgid ""
 "If you adjust the layout and want to keep the changes, choose "
 ":guilabel:`Update \"Audio Mix\"` to overwrite it."
 msgstr "レイアウトを調整して変更を保持したい場合は、\\ :guilabel:`Update \"Audio Mix\"` を選択して上書き保存します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:321
+#: ../main_window.rst:316
 msgid "Docks"
 msgstr "ドック"
 
-#: ../doc/main_window.rst:322
+#: ../main_window.rst:317
 msgid ""
 "Each widget on the OpenShot main window is contained in a **dock**. These "
 "docks can be dragged and snapped around the main window, and even grouped "
@@ -1039,17 +1046,17 @@ msgstr ""
 "の下にグループ化されています。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:331
+#: ../main_window.rst:326
 msgid "Dock Name"
 msgstr "ドック名"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:333
+#: ../main_window.rst:328
 msgid "Captions"
 msgstr "キャプション"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:334
+#: ../main_window.rst:329
 msgid ""
 "Manage and add captions or subtitles to your video project. Allows you to "
 "create, edit, and manage caption data. See :ref:`caption_effect_ref` effect."
@@ -1058,12 +1065,12 @@ msgstr ""
 ":ref:`caption_effect_ref` エフェクトを参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:335
+#: ../main_window.rst:330
 msgid "Effects"
 msgstr "エフェクト"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:336
+#: ../main_window.rst:331
 msgid ""
 "Browse and apply video and audio effects to your video clips. Includes "
 "filters, color adjustments, and special effects. See :ref:`effects_ref`."
@@ -1071,55 +1078,55 @@ msgstr ""
 "ビデオクリップにビデオおよびオーディオエフェクトを閲覧・適用します。フィルター、色調整、特殊効果を含みます。詳細は :ref:`effects_ref`"
 " を参照してください。"
 
-#: ../doc/main_window.rst:337
+#: ../main_window.rst:332
 msgid "Color Wheels"
 msgstr "カラーホイール"
 
-#: ../doc/main_window.rst:338
+#: ../main_window.rst:333
 msgid ""
 "Edit Color Grade wheel controls for global, shadows, midtones, and "
 "highlights from a dedicated right-side dock."
 msgstr "専用の右側ドックから、グローバル、シャドウ、ミッドトーン、ハイライトのカラグレードホイールコントロールを編集します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:339
+#: ../main_window.rst:334
 msgid "Emojis"
 msgstr "絵文字"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:340
+#: ../main_window.rst:335
 msgid ""
 "Add emoji graphics to your video project. Choose from a variety of emojis to"
 " enhance your video content."
 msgstr "ビデオプロジェクトに絵文字グラフィックを追加します。さまざまな絵文字から選んでビデオコンテンツを強化できます。"
 
-#: ../doc/main_window.rst:341
+#: ../main_window.rst:336
 msgid "Histogram"
 msgstr "ヒストグラム"
 
-#: ../doc/main_window.rst:342
+#: ../main_window.rst:337
 msgid ""
 "Analyze the tonal and channel distribution of the current preview frame."
 msgstr "現在のプレビューフレームのトーンおよびチャンネル分布を解析します。"
 
-#: ../doc/main_window.rst:343
+#: ../main_window.rst:338
 msgid "Luma Waveform"
 msgstr "ルマ波形"
 
-#: ../doc/main_window.rst:344
+#: ../main_window.rst:339
 msgid "Analyze brightness distribution across the current preview frame."
 msgstr "現在のプレビューフレーム全体の明るさ分布を解析します。"
 
-#: ../doc/main_window.rst:345
+#: ../main_window.rst:340
 msgid "Audio Levels"
 msgstr "オーディオレベル"
 
-#: ../doc/main_window.rst:346
+#: ../main_window.rst:341
 msgid "Monitor audio level scope data for the current preview frame."
 msgstr "現在のプレビューフレームのオーディオレベルスコープデータを監視します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:348
+#: ../main_window.rst:343
 msgid ""
 "View and manage all the media files imported into your project. Organize, "
 "filter, and tag video, audio, and image files. See :ref:`files_ref`."
@@ -1128,12 +1135,12 @@ msgstr ""
 " :ref:`files_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:349
+#: ../main_window.rst:344
 msgid "Properties"
 msgstr "プロパティ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:350
+#: ../main_window.rst:345
 msgid ""
 "View and edit the properties of a selected effect, transition, or clip. "
 "Adjust settings such as duration, size, position, etc... See "
@@ -1143,11 +1150,11 @@ msgstr ""
 ":ref:`clip_properties_ref` を参照してください。"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/main_window.rst:351
+#: ../main_window.rst:346
 msgid "Recording"
 msgstr "録音・録画"
 
-#: ../doc/main_window.rst:352
+#: ../main_window.rst:347
 msgid ""
 "Record microphone audio, screen video, webcam video, or combined recordings."
 " See :ref:`recording_ref`."
@@ -1155,12 +1162,12 @@ msgstr ""
 "マイク音声、画面動画、ウェブカメラ動画、またはそれらの組み合わせを録画します。詳細は :ref:`recording_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:353
+#: ../main_window.rst:348
 msgid "Transitions"
 msgstr "トランジション"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:354
+#: ../main_window.rst:349
 msgid ""
 "Browse and apply transitions between video clips. Choose from a variety of "
 "transition wipes to create smooth changes between scenes. See "
@@ -1170,12 +1177,12 @@ msgstr ""
 ":ref:`transitions_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:355
+#: ../main_window.rst:350
 msgid "Video Preview"
 msgstr "ビデオプレビュー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:356
+#: ../main_window.rst:351
 msgid ""
 "Preview the current state of your video project. Allows you to play back and"
 " review your edits in real-time. See :ref:`playback_ref`."
@@ -1183,7 +1190,7 @@ msgstr ""
 "ビデオプロジェクトの現在の状態をプレビューします。リアルタイムで編集内容を再生・確認できます。詳細は :ref:`playback_ref` "
 "を参照してください。"
 
-#: ../doc/main_window.rst:358
+#: ../main_window.rst:353
 msgid ""
 "If you have accidentally closed or moved a dock and can no longer find it, "
 "there are a couple easy solutions. First, you can use the "
@@ -1195,6 +1202,36 @@ msgstr ""
 "誤ってドックを閉じたり移動して見つからなくなった場合、簡単な解決策がいくつかあります。まず、画面上部の :guilabel:`View->Simple "
 "View` メニューオプションを使って、ビューをデフォルトに戻すことができます。または、\\ :guilabel:`View->Docks->...` "
 "メニューを使って、メインウィンドウ上の特定のドックウィジェットを表示または非表示にできます。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Track"
+#~ msgstr "トラック"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Track area containing the track name, track menu, and per-track controls "
+#~ "such as lock and keyframe panel icons."
+#~ msgstr "トラック名、トラックメニュー、ロックやキーフレームパネルアイコンなどのトラックごとのコントロールを含むトラックエリア。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ ":guilabel:`Save Current Frame` Save the current preview video frame as an "
+#~ "image (sometimes represented with a camera icon)."
+#~ msgstr ""
+#~ ":guilabel:`現在のフレームを保存` 現在のプレビュービデオフレームを画像として保存します（カメラアイコンで表されることがあります）。"
+
+#~ msgid ""
+#~ "Use :guilabel:`Help→About OpenShot` to check your OpenShot version. Click "
+#~ ":guilabel:`Copy` next to the version number to copy a short version and "
+#~ "system details report, including how OpenShot was installed. This is a "
+#~ "useful way to share the information when reporting a bug or asking for help."
+#~ msgstr ""
+#~ ":guilabel:`ヘルプ→OpenShotについて` を使ってOpenShotのバージョンを確認してください。バージョン番号の隣にある "
+#~ ":guilabel:`コピー` "
+#~ "をクリックすると、OpenShotのインストール方法を含む短いバージョン情報とシステム詳細のレポートをコピーできます。これはバグ報告やサポートを求める際に情報を共有するのに便利な方法です。"
+
+#~ msgid "Example output:"
+#~ msgstr "出力例:"
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: 2026-08-30 16:50-0500\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -16,11 +16,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../doc/color.rst:23
+#: ../color.rst:23
 msgid "Color"
 msgstr "রঙ"
 
-#: ../doc/color.rst:25
+#: ../color.rst:25
 msgid ""
 "Have you ever noticed that thriller films look gritty and desaturated while "
 "romantic comedies feel vibrant and warm? That is not an accident — it is "
@@ -35,7 +35,7 @@ msgstr ""
 " একটি, এবং OpenShot আপনাকে পেশাদার মানের সরঞ্জাম দেয় এটি ব্যবহার করার জন্য,"
 " আপনি সমস্যা সমাধান করছেন বা শূন্য থেকে একটি সিনেমাটিক লুক তৈরি করছেন।"
 
-#: ../doc/color.rst:32
+#: ../color.rst:32
 msgid ""
 "*The OpenShot Color View: video preview in the center, Color Wheels dock on "
 "the right, and video scopes (Luma Waveform and Histogram) below.*"
@@ -43,7 +43,7 @@ msgstr ""
 "*OpenShot রঙ ভিউ: কেন্দ্রে ভিডিও প্রিভিউ, ডানদিকে রঙের চাকা ডক, এবং নিচে "
 "ভিডিও স্কোপ (লুমা ওয়েভফর্ম এবং হিস্টোগ্রাম)।*"
 
-#: ../doc/color.rst:37
+#: ../color.rst:37
 msgid ""
 ":ref:`effects_color_grade` in :doc:`effects` — full property reference and "
 "keyframe details for the Color Grade effect."
@@ -51,11 +51,71 @@ msgstr ""
 ":ref:`effects_color_grade` :doc:`effects` এ — রঙ গ্রেড ইফেক্টের সম্পূর্ণ "
 "প্রপার্টি রেফারেন্স এবং কীফ্রেম বিবরণ।"
 
-#: ../doc/color.rst:43
+#: ../color.rst:41
+msgid "Color Profiles and Conversion"
+msgstr "রঙ প্রোফাইল এবং রূপান্তর"
+
+#: ../color.rst:43
+msgid ""
+"A color profile describes how recorded color values should be interpreted. "
+"OpenShot uses the video's color metadata to interpret its colors and full or"
+" limited brightness range automatically. Missing or incorrect metadata can "
+"make footage look different from what you expect."
+msgstr ""
+"একটি রঙ প্রোফাইল বর্ণনা করে কীভাবে রেকর্ড করা রঙের মানগুলি ব্যাখ্যা করা "
+"উচিত। OpenShot ভিডিওর রঙ মেটাডেটা ব্যবহার করে স্বয়ংক্রিয়ভাবে এর রঙ এবং "
+"পূর্ণ বা সীমিত উজ্জ্বলতা পরিসর ব্যাখ্যা করে। অনুপস্থিত বা ভুল মেটাডেটা "
+"ফুটেজকে আপনার প্রত্যাশার থেকে ভিন্ন দেখাতে পারে।"
+
+#: ../color.rst:47
+msgid ""
+"OpenShot edits video in **SDR Rec. 709**, the color space commonly used for "
+"HD video. CPU and Vulkan processing target the same SDR color space. A "
+"project profile such as :guilabel:`HD 720p 30 fps` sets the video format; it"
+" is not a camera color profile or a choice of color-grading workspace."
+msgstr ""
+"OpenShot ভিডিও সম্পাদনা করে **SDR Rec. 709** তে, যা সাধারণত HD ভিডিওর জন্য "
+"ব্যবহৃত রঙ স্থান। CPU এবং Vulkan প্রক্রিয়াকরণ একই SDR রঙ স্থান লক্ষ্য করে। "
+"একটি প্রকল্প প্রোফাইল যেমন :guilabel:`HD 720p 30 fps` ভিডিও ফরম্যাট নির্ধারণ"
+" করে; এটি ক্যামেরার রঙ প্রোফাইল বা রঙ-গ্রেডিং ওয়ার্কস্পেসের পছন্দ নয়।"
+
+#: ../color.rst:51
+msgid ""
+"Use the Color Grade effect to adjust the converted image. Scopes show these "
+"processed image values, while your display settings and calibration affect "
+"how the preview looks. Check a short export in your intended player before "
+"finishing a large project."
+msgstr ""
+"রূপান্তরিত ছবিটি সামঞ্জস্য করতে কালার গ্রেড ইফেক্ট ব্যবহার করুন। স্কোপগুলি "
+"এই প্রক্রিয়াজাত ছবির মানগুলি প্রদর্শন করে, যখন আপনার ডিসপ্লে সেটিংস এবং "
+"ক্যালিব্রেশন প্রিভিউ কেমন দেখায় তা প্রভাবিত করে। একটি বড় প্রকল্প শেষ করার "
+"আগে আপনার নির্ধারিত প্লেয়ারে একটি সংক্ষিপ্ত এক্সপোর্ট পরীক্ষা করুন।"
+
+#: ../color.rst:56
+msgid "HDR Footage"
+msgstr "HDR ফুটেজ"
+
+#: ../color.rst:58
+msgid ""
+"OpenShot converts HDR video, such as HDR phone recordings, to standard "
+"dynamic range (SDR) for editing. Bright highlights and wide colors are "
+"adjusted for SDR viewing; this is not an HDR-preserving editing or export "
+"workflow. A higher export resolution does not restore the source's HDR "
+"range. Judge the result in OpenShot and check a short export before "
+"processing a long project."
+msgstr ""
+"OpenShot HDR ভিডিও, যেমন HDR ফোন রেকর্ডিং, সম্পাদনার জন্য স্ট্যান্ডার্ড "
+"ডায়নামিক রেঞ্জ (SDR) এ রূপান্তর করে। উজ্জ্বল হাইলাইট এবং বিস্তৃত রঙগুলি SDR"
+" দেখার জন্য সামঞ্জস্য করা হয়; এটি HDR সংরক্ষণকারী সম্পাদনা বা রপ্তানি "
+"ওয়ার্কফ্লো নয়। উচ্চতর রপ্তানি রেজোলিউশন উৎসের HDR রেঞ্জ পুনরুদ্ধার করে না।"
+" OpenShot এ ফলাফল মূল্যায়ন করুন এবং দীর্ঘ প্রকল্প প্রক্রিয়াকরণের আগে একটি "
+"সংক্ষিপ্ত এক্সপোর্ট পরীক্ষা করুন।"
+
+#: ../color.rst:66
 msgid "Understanding Color"
 msgstr "রঙ বোঝা"
 
-#: ../doc/color.rst:45
+#: ../color.rst:68
 msgid ""
 "Every pixel in a digital video frame is made of three numbers: **Red**, "
 "**Green**, and **Blue** (each 0–255). White is all three at maximum; black "
@@ -69,11 +129,11 @@ msgstr ""
 "মিলিয়ে গঠিত হয় দ্বিতীয়ক রঙ (লাল + সবুজ = হলুদ, লাল + নীল = ম্যাজেন্টা, "
 "সবুজ + নীল = সায়ান)।"
 
-#: ../doc/color.rst:49
+#: ../color.rst:72
 msgid "Four properties you will adjust constantly:"
 msgstr "চারটি বৈশিষ্ট্য যা আপনি নিয়মিত সামঞ্জস্য করবেন:"
 
-#: ../doc/color.rst:51
+#: ../color.rst:74
 msgid ""
 "**Exposure** — overall brightness. Overexposed footage has many pixels near "
 "255 (blown-out highlights); underexposed footage is crushed near 0."
@@ -82,7 +142,7 @@ msgstr ""
 "২৫৫ এর কাছাকাছি থাকে (ব্লাউন-আউট হাইলাইটস); কম এক্সপোজড ফুটেজ ০ এর কাছাকাছি "
 "চাপা পড়ে।"
 
-#: ../doc/color.rst:53
+#: ../color.rst:76
 msgid ""
 "**Contrast** — the spread between brightest and darkest. High contrast is "
 "dramatic; low contrast looks flat or milky."
@@ -90,7 +150,7 @@ msgstr ""
 "**কনট্রাস্ট** — সবচেয়ে উজ্জ্বল এবং সবচেয়ে অন্ধকারের মধ্যে বিস্তার। উচ্চ "
 "কনট্রাস্ট নাটকীয়; কম কনট্রাস্ট ফ্ল্যাট বা দুধের মতো দেখায়।"
 
-#: ../doc/color.rst:55
+#: ../color.rst:78
 msgid ""
 "**Saturation** — how vivid the colors are. Zero saturation = grayscale. "
 "Cameras often record slightly less saturation than reality to give editors "
@@ -100,7 +160,7 @@ msgstr ""
 "ক্যামেরাগুলো প্রায়ই বাস্তবতার তুলনায় সামান্য কম স্যাচুরেশন রেকর্ড করে যাতে"
 " সম্পাদকদের জন্য বেশি সুযোগ থাকে।"
 
-#: ../doc/color.rst:57
+#: ../color.rst:80
 msgid ""
 "**Hue** — the actual color (red, yellow, green, blue…). Shifting hue rotates"
 " all colors around the color wheel and is mostly used for creative stylistic"
@@ -109,11 +169,11 @@ msgstr ""
 "**হিউ** — প্রকৃত রঙ (লাল, হলুদ, সবুজ, নীল…). হিউ পরিবর্তন করলে রঙের চাকা "
 "ঘুরে যায় এবং এটি প্রধানত সৃজনশীল শৈল্পিক প্রভাবের জন্য ব্যবহৃত হয়।"
 
-#: ../doc/color.rst:61
+#: ../color.rst:84
 msgid "Video Scopes — What They Are and Why They Matter"
 msgstr "ভিডিও স্কোপ — এগুলো কী এবং কেন গুরুত্বপূর্ণ"
 
-#: ../doc/color.rst:63
+#: ../color.rst:86
 msgid ""
 "Your monitor is not a reliable measuring tool — room lighting, screen "
 "brightness, and uncalibrated displays all affect what you see. **Video "
@@ -125,7 +185,7 @@ msgstr ""
 "**ভিডিও স্কোপ** আপনার ছবির প্রকৃত পিক্সেল মানগুলি সঠিক গ্রাফ আকারে প্রদর্শন "
 "করে। এগুলো কখনো মিথ্যা বলে না, যদিও আপনার মনিটর বলতে পারে।"
 
-#: ../doc/color.rst:67
+#: ../color.rst:90
 msgid ""
 "OpenShot includes three scopes, all accessible from :guilabel:`View → "
 "Scopes` or opened automatically by the clip menu options described in "
@@ -135,7 +195,7 @@ msgstr ""
 "থেকে প্রবেশযোগ্য অথবা ক্লিপ মেনু অপশন থেকে স্বয়ংক্রিয়ভাবে খোলা যায় যা "
 ":ref:`getting_started_ref` এ বর্ণিত হয়েছে:"
 
-#: ../doc/color.rst:70
+#: ../color.rst:93
 msgid ""
 "**Luma Waveform** — shows brightness across the frame, column by column. "
 "Instantly reveals overexposure, underexposure, and contrast problems. See "
@@ -145,7 +205,7 @@ msgstr ""
 "তাৎক্ষণিকভাবে অতিরিক্ত এক্সপোজার, কম এক্সপোজার, এবং কনট্রাস্ট সমস্যাগুলো "
 "প্রকাশ করে। দেখুন :ref:`luma_waveform_ref`।"
 
-#: ../doc/color.rst:72
+#: ../color.rst:95
 msgid ""
 "**Histogram** — shows how many pixels exist at each brightness level. Great "
 "for exposure and channel balance at a glance. See :ref:`histogram_ref`."
@@ -153,7 +213,7 @@ msgstr ""
 "**হিস্টোগ্রাম** — প্রতিটি উজ্জ্বলতা স্তরে কত পিক্সেল আছে তা দেখায়। এক নজরে "
 "এক্সপোজার এবং চ্যানেল ব্যালেন্সের জন্য চমৎকার। দেখুন :ref:`histogram_ref`।"
 
-#: ../doc/color.rst:74
+#: ../color.rst:97
 msgid ""
 "**Vectorscope** — a circular chroma plot showing the hue and saturation of "
 "every pixel. Ideal for checking color casts, overall saturation, and — with "
@@ -164,7 +224,7 @@ msgstr ""
 "অন্তর্নির্মিত ত্বকের রঙের রেখা দিয়ে — মুখ মূল্যায়নের জন্য আদর্শ। দেখুন "
 ":ref:`vectorscope_ref`।"
 
-#: ../doc/color.rst:78
+#: ../color.rst:101
 msgid ""
 "Every scope also has a **Region** button in its toolbar. Click it and drag a"
 " box over any part of the video preview to restrict scope analysis to just "
@@ -176,11 +236,11 @@ msgstr ""
 "অঞ্চলে সীমাবদ্ধ করুন — মুখ, আকাশ, বা ফ্রেমের যেকোনো নির্দিষ্ট অংশ আলাদা করার"
 " জন্য উপযোগী।"
 
-#: ../doc/color.rst:83
+#: ../color.rst:106
 msgid "Color Correction — Fixing What Is Wrong"
 msgstr "রঙ সংশোধন — ভুল ঠিক করা"
 
-#: ../doc/color.rst:85
+#: ../color.rst:108
 msgid ""
 "**Color correction** is the process of fixing technical problems in footage "
 "so it looks the way reality appeared: wrong white balance, bad exposure, "
@@ -193,11 +253,11 @@ msgstr ""
 " প্রাকৃতিক দেখায় এবং যেকোনো স্ক্রিনে ভালো থাকে। দেখুন "
 ":ref:`color_correction_ref`।"
 
-#: ../doc/color.rst:90
+#: ../color.rst:113
 msgid "Color Grading — Building a Look"
 msgstr "রঙ গ্রেডিং — একটি লুক তৈরি করা"
 
-#: ../doc/color.rst:92
+#: ../color.rst:115
 msgid ""
 "**Color grading** is the creative step: using the same tools to give "
 "corrected footage a deliberate visual mood or style. A warm golden "
@@ -211,11 +271,11 @@ msgstr ""
 "ফুটেজ \"ঠিক দেখায়\" থেকে \"উদ্দেশ্যমূলক দেখায়\" এ যায়। দেখুন "
 ":ref:`color_grading_ref`।"
 
-#: ../doc/color.rst:99
+#: ../color.rst:122
 msgid "Getting Started"
 msgstr "শুরু করা"
 
-#: ../doc/color.rst:101
+#: ../color.rst:124
 msgid ""
 "OpenShot offers several ways to open its color tools, depending on what you "
 "need:"
@@ -223,11 +283,11 @@ msgstr ""
 "আপনার প্রয়োজন অনুযায়ী OpenShot এর রঙের সরঞ্জাম খোলার বিভিন্ন উপায় প্রদান "
 "করে:"
 
-#: ../doc/color.rst:106
+#: ../color.rst:129
 msgid "**Right-click a clip → Look → Adjust Colors**"
 msgstr "**ক্লিপে রাইট-ক্লিক করুন → Look → রঙ সামঞ্জস্য করুন**"
 
-#: ../doc/color.rst:104
+#: ../color.rst:127
 msgid ""
 "The quickest all-in-one setup. OpenShot adds the :guilabel:`Color Grade` "
 "effect to the clip, selects it, opens the :guilabel:`Properties` panel, and "
@@ -239,7 +299,7 @@ msgstr ""
 ":guilabel:`Color Wheels` ডক ও সব তিনটি ভিডিও স্কোপ দেখায় — সঙ্গে সঙ্গেই "
 "গ্রেড করার জন্য প্রস্তুত।"
 
-#: ../doc/color.rst:110
+#: ../color.rst:133
 msgid ""
 "**Right-click a clip → Look → Color → [preset]** *(Auto Contrast, Lift "
 "Shadows, Warm Up, Boost Color…)*"
@@ -247,7 +307,7 @@ msgstr ""
 "**ক্লিপে রাইট-ক্লিক করুন → Look → রঙ → [প্রিসেট]** *(অটো কনট্রাস্ট, লিফট "
 "শ্যাডোজ, ওয়ার্ম আপ, বুস্ট কালার…)*"
 
-#: ../doc/color.rst:109
+#: ../color.rst:132
 msgid ""
 "Adds the Color Grade effect with a useful preset already applied. The Color "
 "Wheels and scopes are not opened automatically — open them any time from "
@@ -257,11 +317,11 @@ msgstr ""
 "স্বয়ংক্রিয়ভাবে খোলা হয় না — যেকোনো সময় :guilabel:`View → Scopes` থেকে "
 "এগুলো খুলুন।"
 
-#: ../doc/color.rst:115
+#: ../color.rst:138
 msgid "**Right-click a clip → Look → Analyze Colors**"
 msgstr "**ক্লিপে রাইট-ক্লিক করুন → Look → রঙ বিশ্লেষণ করুন**"
 
-#: ../doc/color.rst:113
+#: ../color.rst:136
 msgid ""
 "Opens all three scopes (Luma Waveform, Histogram, and Vectorscope, tabbed "
 "together on the right) without adding any Color Grade effect. Use this to "
@@ -273,11 +333,11 @@ msgstr ""
 "সিদ্ধান্ত নেওয়ার আগে ফুটেজ মূল্যায়নের জন্য বা প্লেব্যাকের সময় মাত্রা "
 "পর্যবেক্ষণের জন্য এটি ব্যবহার করুন।"
 
-#: ../doc/color.rst:120
+#: ../color.rst:143
 msgid "**View → Color View** *(optional immersive mode)*"
 msgstr "**View → রঙ ভিউ** *(ঐচ্ছিক ইমারসিভ মোড)*"
 
-#: ../doc/color.rst:118
+#: ../color.rst:141
 msgid ""
 "Switches the entire interface into a dedicated color grading layout: the "
 "video preview is maximized in the center, non-color docks are hidden, the "
@@ -289,11 +349,11 @@ msgstr ""
 "চাকা ডক ডানদিকে প্রদর্শিত হয়, এবং স্কোপগুলি নিচে প্রদর্শিত হয়। কাজ শেষ হলে"
 " একই মেনু থেকে আপনার সাধারণ বিন্যাসে ফিরে যান।"
 
-#: ../doc/color.rst:123
+#: ../color.rst:146
 msgid "**Effects tab → drag Color Grade onto a clip**"
 msgstr "**ইফেক্টস ট্যাব → একটি ক্লিপে কালার গ্রেড টেনে আনুন**"
 
-#: ../doc/color.rst:123
+#: ../color.rst:146
 msgid ""
 "The fully manual approach. Add the effect without opening any docks "
 "automatically."
@@ -301,11 +361,11 @@ msgstr ""
 "সম্পূর্ণ ম্যানুয়াল পদ্ধতি। কোনো ডক স্বয়ংক্রিয়ভাবে না খুলে ইফেক্ট যোগ "
 "করুন।"
 
-#: ../doc/color.rst:128
+#: ../color.rst:151
 msgid "Video Scopes"
 msgstr "ভিডিও স্কোপস"
 
-#: ../doc/color.rst:130
+#: ../color.rst:153
 msgid ""
 "Each scope updates live as the playhead moves. Use the **Region** button in "
 "any scope's toolbar to analyze just a selected area of the preview rather "
@@ -315,11 +375,11 @@ msgstr ""
 "পরিবর্তে শুধুমাত্র নির্বাচিত একটি এলাকা বিশ্লেষণ করতে যেকোনো স্কোপের টুলবারে"
 " **Region** বোতামটি ব্যবহার করুন।"
 
-#: ../doc/color.rst:136
+#: ../color.rst:159
 msgid "The Luma Waveform"
 msgstr "লুমা ওয়েভফর্ম"
 
-#: ../doc/color.rst:138
+#: ../color.rst:161
 msgid ""
 "The Luma Waveform maps every pixel by horizontal position (X axis = left-to-"
 "right across the frame) and brightness (Y axis = 0% at bottom to 100% at "
@@ -331,7 +391,7 @@ msgstr ""
 "মানচিত্রায়িত করে। যেখানে অনেক পিক্সেল একই অনুভূমিক অবস্থানে একই উজ্জ্বলতা "
 "ভাগ করে, সেখানে ট্রেসটি উজ্জ্বলভাবে জ্বলজ্বল করে।"
 
-#: ../doc/color.rst:144
+#: ../color.rst:167
 msgid ""
 "*The Luma Waveform in RGB Parade mode, showing red, green, and blue channels"
 " side by side.*"
@@ -339,15 +399,15 @@ msgstr ""
 "*RGB প্যারেড মোডে লুমা ওয়েভফর্ম, যেখানে লাল, সবুজ, এবং নীল চ্যানেল পাশাপাশি"
 " প্রদর্শিত হচ্ছে।*"
 
-#: ../doc/color.rst:146 ../doc/color.rst:188 ../doc/color.rst:230
+#: ../color.rst:169 ../color.rst:211 ../color.rst:253
 msgid "**How to read it:**"
 msgstr "**কিভাবে পড়বেন:**"
 
-#: ../doc/color.rst:148
+#: ../color.rst:171
 msgid "Waveform clustered near the **bottom** → underexposed. Raise Exposure."
 msgstr "ওয়েভফর্ম **নিচের দিকে** জমে → কম আলোযুক্ত। এক্সপোজার বাড়ান।"
 
-#: ../doc/color.rst:149
+#: ../color.rst:172
 msgid ""
 "Waveform packed against the **top** → overexposed. Lower Exposure or "
 "Highlights."
@@ -355,7 +415,7 @@ msgstr ""
 "ওয়েভফর্ম **উপরের দিকে** চাপা → অতিরিক্ত আলোযুক্ত। এক্সপোজার বা হাইলাইট "
 "কমান।"
 
-#: ../doc/color.rst:150
+#: ../color.rst:173
 msgid ""
 "A **narrow horizontal band** in the middle → low contrast, image looks "
 "milky. Increase Contrast."
@@ -363,7 +423,7 @@ msgstr ""
 "মধ্যভাগে একটি **সঙ্কীর্ণ অনুভূমিক ব্যান্ড** → কম কনট্রাস্ট, ছবি দুধের মতো "
 "দেখায়। কনট্রাস্ট বাড়ান।"
 
-#: ../doc/color.rst:151
+#: ../color.rst:174
 msgid ""
 "A **thick line at the very bottom** → blacks are crushed. Raise Shadows or "
 "lift the bottom-left point of Curve: All to restore shadow detail."
@@ -372,7 +432,7 @@ msgstr ""
 "Curve: All এর নিচে-বাম পয়েন্টটি উপরে তুলুন ছায়ার বিস্তারিত পুনরুদ্ধারের "
 "জন্য।"
 
-#: ../doc/color.rst:154
+#: ../color.rst:177
 msgid ""
 "IRE reference lines appear at 10%, 50%, and 90% as faint dashed lines. A "
 "well-exposed image keeps highlights below 90% and shadows above 5%."
@@ -381,23 +441,23 @@ msgstr ""
 "প্রদর্শিত হয়। একটি সঠিকভাবে এক্সপোজড ছবি হাইলাইট ৯০% এর নিচে এবং শ্যাডো ৫% "
 "এর উপরে রাখে।"
 
-#: ../doc/color.rst:158
+#: ../color.rst:181
 msgid "Waveform Modes"
 msgstr "ওয়েভফর্ম মোড"
 
-#: ../doc/color.rst:164
+#: ../color.rst:187
 msgid "Mode"
 msgstr "মোড"
 
-#: ../doc/color.rst:164
+#: ../color.rst:187
 msgid "What It Shows"
 msgstr "এটি যা দেখায়"
 
-#: ../doc/color.rst:166
+#: ../color.rst:189
 msgid "Luma"
 msgstr "লুমা"
 
-#: ../doc/color.rst:166
+#: ../color.rst:189
 msgid ""
 "Brightness only (ignores color). Best for exposure and contrast work. Trace "
 "color can be changed to Green, White, or Orange."
@@ -405,11 +465,11 @@ msgstr ""
 "শুধুমাত্র উজ্জ্বলতা (রঙ উপেক্ষা করে)। এক্সপোজার এবং কনট্রাস্ট কাজের জন্য "
 "সেরা। ট্রেসের রঙ সবুজ, সাদা, বা কমলা করা যেতে পারে।"
 
-#: ../doc/color.rst:168
+#: ../color.rst:191
 msgid "RGB Overlay"
 msgstr "RGB ওভারলে"
 
-#: ../doc/color.rst:168
+#: ../color.rst:191
 msgid ""
 "Red, green, and blue channels drawn on top of each other in their natural "
 "colors. Quick visual check for overall channel balance."
@@ -417,11 +477,11 @@ msgstr ""
 "লাল, সবুজ, এবং নীল চ্যানেলগুলি তাদের প্রাকৃতিক রঙে একে অপরের উপরে আঁকা হয়। "
 "সামগ্রিক চ্যানেল ভারসাম্যের দ্রুত ভিজ্যুয়াল পরীক্ষা।"
 
-#: ../doc/color.rst:170
+#: ../color.rst:193
 msgid "RGB Parade"
 msgstr "RGB প্যারেড"
 
-#: ../doc/color.rst:170
+#: ../color.rst:193
 msgid ""
 "Three side-by-side panels (R, G, B). If one panel sits noticeably higher "
 "than the others in areas that should be neutral, white balance is off. Blue "
@@ -431,19 +491,19 @@ msgstr ""
 "এলাকায় অন্যগুলোর থেকে স্পষ্টভাবে বেশি থাকে, তবে হোয়াইট ব্যালান্স ঠিক নেই। "
 "হাইলাইটে নীল লাল থেকে বেশি → ছবি খুব ঠান্ডা।"
 
-#: ../doc/color.rst:173
+#: ../color.rst:196
 msgid "Red / Green / Blue"
 msgstr "লাল / সবুজ / নীল"
 
-#: ../doc/color.rst:173
+#: ../color.rst:196
 msgid "Shows a single channel in isolation."
 msgstr "একটি চ্যানেল আলাদাভাবে দেখায়।"
 
-#: ../doc/color.rst:179
+#: ../color.rst:202
 msgid "The Histogram"
 msgstr "হিস্টোগ্রাম"
 
-#: ../doc/color.rst:181
+#: ../color.rst:204
 msgid ""
 "The Histogram sorts all pixels by brightness (0 = black on the left, 255 = "
 "white on the right) and shows how many pixels exist at each level as a bar "
@@ -453,15 +513,15 @@ msgstr ""
 " ডানদিকে সাদা) এবং প্রতিটি স্তরে কত পিক্সেল আছে তা বার চার্ট হিসেবে দেখায়। "
 "লাল, সবুজ, নীল, এবং লুমা ওভারলে করা হয়।"
 
-#: ../doc/color.rst:186
+#: ../color.rst:209
 msgid "*The Histogram in All Channels / Logarithmic mode.*"
 msgstr "*সমস্ত চ্যানেল / লগারিদমিক মোডে হিস্টোগ্রাম।*"
 
-#: ../doc/color.rst:190
+#: ../color.rst:213
 msgid "Bars **clustered left** → underexposed."
 msgstr "বারগুলো **বামে জমে** → কম আলোযুক্ত।"
 
-#: ../doc/color.rst:191
+#: ../color.rst:214
 msgid ""
 "Bars **pushed against the right edge** → overexposed, possibly clipping. A "
 "sharp wall on the right means highlight detail is gone."
@@ -469,7 +529,7 @@ msgstr ""
 "বারগুলো **ডান প্রান্তে ঠেলা** → অতিরিক্ত আলোযুক্ত, সম্ভবত ক্লিপিং। ডানদিকে "
 "একটি তীব্র প্রাচীর মানে হাইলাইটের বিস্তারিত হারিয়ে গেছে।"
 
-#: ../doc/color.rst:193
+#: ../color.rst:216
 msgid ""
 "A **narrow hill in the middle** → low contrast. Increasing Contrast will "
 "spread the bars out."
@@ -477,11 +537,11 @@ msgstr ""
 "মধ্যভাগে একটি **সঙ্কীর্ণ পাহাড়** → কম কনট্রাস্ট। কনট্রাস্ট বাড়ালে বারগুলো "
 "ছড়িয়ে পড়বে।"
 
-#: ../doc/color.rst:195
+#: ../color.rst:218
 msgid "The Histogram dock has two dropdowns:"
 msgstr "হিস্টোগ্রাম ডকে দুটি ড্রপডাউন আছে:"
 
-#: ../doc/color.rst:197
+#: ../color.rst:220
 msgid ""
 "**Channel** — *All Channels* shows R, G, B, and luma overlaid; individual "
 "options isolate one. If the Red histogram extends further right than Green "
@@ -491,7 +551,7 @@ msgstr ""
 "একটি আলাদা করে দেখায়। যদি লাল হিস্টোগ্রাম সবুজ এবং নীল থেকে ডানে বেশি "
 "বিস্তৃত হয়, ছবিটি উষ্ণ।"
 
-#: ../doc/color.rst:199
+#: ../color.rst:222
 msgid ""
 "**Scale** — *Logarithmic* (default) keeps rare tonal values visible. "
 "*Linear* shows raw counts, useful for comparing the relative weight of "
@@ -500,11 +560,11 @@ msgstr ""
 "**স্কেল** — *লগারিদমিক* (ডিফল্ট) বিরল টোনাল মান দৃশ্যমান রাখে। *লিনিয়ার* "
 "কাঁচা গণনা দেখায়, বিভিন্ন টোনের আপেক্ষিক ওজন তুলনা করার জন্য উপযোগী।"
 
-#: ../doc/color.rst:205
+#: ../color.rst:228
 msgid "The Vectorscope"
 msgstr "ভেক্টরস্কোপ"
 
-#: ../doc/color.rst:207
+#: ../color.rst:230
 msgid ""
 "The Vectorscope is a 2D chroma plot. Each pixel is placed on a circular "
 "graph by its **hue** (direction from center) and **saturation** (distance "
@@ -516,7 +576,7 @@ msgstr ""
 "স্থাপন করা হয়। কেন্দ্রে থাকা একটি পিক্সেল রঙহীন (ধূসর বা কালো); প্রান্তে "
 "থাকা পিক্সেল সম্পূর্ণ স্যাচুরেটেড।"
 
-#: ../doc/color.rst:213
+#: ../color.rst:236
 msgid ""
 "*The Vectorscope in Colorized mode, with the skin tone cluster visible near "
 "the center.*"
@@ -524,7 +584,7 @@ msgstr ""
 "*কালারাইজড মোডে ভেক্টরস্কোপ, যেখানে ত্বকের রঙের ক্লাস্টার কেন্দ্রের কাছে "
 "দৃশ্যমান।*"
 
-#: ../doc/color.rst:215
+#: ../color.rst:238
 msgid ""
 "The outer ring shows broadcast hue labels — **R** (red), **Mg** (magenta), "
 "**B** (blue), **Cy** (cyan), **G** (green), **Yi** (yellow) — at their "
@@ -538,11 +598,11 @@ msgstr ""
 "লাইন**: সব মানব ত্বকের রঙ, হালকা থেকে গাঢ় পর্যন্ত, প্রায় এই লাইনের সাথে "
 "হলুদ-কমলা অঞ্চলে Yi এবং R এর মধ্যে পড়া উচিত।"
 
-#: ../doc/color.rst:220
+#: ../color.rst:243
 msgid "**Display modes:**"
 msgstr "**ডিসপ্লে মোডস:**"
 
-#: ../doc/color.rst:222
+#: ../color.rst:245
 msgid ""
 "**Colorized** (default) — each plotted pixel adopts the hue color of its "
 "position on the wheel. Makes it easy to see which colors are present and how"
@@ -551,7 +611,7 @@ msgstr ""
 "**কালারাইজড** (ডিফল্ট) — প্রতিটি প্লট করা পিক্সেল তার অবস্থানের হিউ রঙ গ্রহণ"
 " করে। কোন রঙ উপস্থিত এবং কতটা স্যাচুরেটেড তা সহজে দেখা যায়।"
 
-#: ../doc/color.rst:224
+#: ../color.rst:247
 msgid ""
 "**Density** — monochrome brightness. Brighter = more pixels sharing that "
 "hue/saturation. Good for focusing on shape and balance rather than color "
@@ -561,7 +621,7 @@ msgstr ""
 " শেয়ার করছে। রঙের পরিচয়ের পরিবর্তে আকৃতি এবং ভারসাম্যের উপর ফোকাস করার "
 "জন্য ভালো।"
 
-#: ../doc/color.rst:226
+#: ../color.rst:249
 msgid ""
 "**Intensity** — heatmap from blue (sparse) to red (dense). Quickly shows "
 "which colors dominate."
@@ -569,7 +629,7 @@ msgstr ""
 "**ইনটেনসিটি** — নীল (দুর্লভ) থেকে লাল (ঘন) পর্যন্ত হিটম্যাপ। দ্রুত দেখায় "
 "কোন রঙগুলি আধিপত্য বিস্তার করছে।"
 
-#: ../doc/color.rst:228
+#: ../color.rst:251
 msgid ""
 "**Zoom:** 100%, 200%, or 400%. Use 200% for skin tone work — it magnifies "
 "subtle shifts near center."
@@ -577,7 +637,7 @@ msgstr ""
 "**জুম:** ১০০%, ২০০%, অথবা ৪০০%। ত্বকের রঙের কাজের জন্য ২০০% ব্যবহার করুন — "
 "এটি কেন্দ্রীয় কাছাকাছি সূক্ষ্ম পরিবর্তনগুলো বড় করে।"
 
-#: ../doc/color.rst:232
+#: ../color.rst:255
 msgid ""
 "Plot concentrated near the **center** → image is desaturated. Increase "
 "Saturation or Vibrance."
@@ -585,7 +645,7 @@ msgstr ""
 "প্লটটি **কেন্দ্রের** কাছে ঘনত্বযুক্ত → চিত্রটি রঙহীন। স্যাচুরেশন বা "
 "ভাইব্রেন্স বাড়ান।"
 
-#: ../doc/color.rst:233
+#: ../color.rst:256
 msgid ""
 "Plot tilted toward one side → color cast. Use Temperature, Tint, or the "
 "Global color wheel to push the cluster back toward center."
@@ -593,7 +653,7 @@ msgstr ""
 "প্লটটি একপাশে ঝুঁকেছে → রঙের ছায়া। ক্লাস্টারটিকে আবার কেন্দ্রে ঠেলতে "
 "Temperature, Tint, বা Global রঙের চাকা ব্যবহার করুন।"
 
-#: ../doc/color.rst:235
+#: ../color.rst:258
 msgid ""
 "For **skin tone evaluation**: use the Region selector to draw a box over a "
 "face in the preview. The cluster should fall along the dashed skin tone line"
@@ -603,11 +663,11 @@ msgstr ""
 "Region সিলেক্টর ব্যবহার করুন। ক্লাস্টারটি ছিন্ন ছিন্ন ত্বকের রঙের লাইনের "
 "সাথে সঙ্গতিপূর্ণ হওয়া উচিত (দেখুন :ref:`skin_tones_ref`)।"
 
-#: ../doc/color.rst:241
+#: ../color.rst:264
 msgid "Color Correction"
 msgstr "রঙ সংশোধন"
 
-#: ../doc/color.rst:243
+#: ../color.rst:266
 msgid ""
 "Color correction fixes technical problems — wrong white balance, bad "
 "exposure, flat contrast — so footage looks clean and natural. It is always "
@@ -617,11 +677,11 @@ msgstr ""
 "এক্সপোজার, ফ্ল্যাট কনট্রাস্ট — যাতে ফুটেজ পরিষ্কার এবং প্রাকৃতিক দেখায়। এটি"
 " সবসময় প্রথম ধাপ, যেকোন সৃজনশীল কাজের আগে।"
 
-#: ../doc/color.rst:249
+#: ../color.rst:272
 msgid "White Balance — Making Whites Look White"
 msgstr "হোয়াইট ব্যালেন্স — সাদা অংশকে সাদা দেখানো"
 
-#: ../doc/color.rst:251
+#: ../color.rst:274
 msgid ""
 "Different light sources cast different colors: incandescent bulbs are "
 "orange-warm, fluorescent lights are greenish, open shade is cool blue. When "
@@ -633,7 +693,7 @@ msgstr ""
 "ব্যালেন্স ভুল অনুমান করলে ফুটেজে রঙের ছায়া পড়ে। এটি ঠিক করা প্রায় সবসময় "
 "আপনার প্রথম কাজ।"
 
-#: ../doc/color.rst:255
+#: ../color.rst:278
 msgid ""
 "Use **Temperature** and **Tint** in the :guilabel:`Color Grade` effect "
 "properties:"
@@ -641,7 +701,7 @@ msgstr ""
 ":guilabel:`Color Grade` ইফেক্ট প্রপার্টিজে **Temperature** এবং **Tint** "
 "ব্যবহার করুন:"
 
-#: ../doc/color.rst:257
+#: ../color.rst:280
 msgid ""
 "**Temperature** — shifts the image warmer (positive) or cooler (negative). "
 "Footage that looks too orange? Slide it negative."
@@ -649,7 +709,7 @@ msgstr ""
 "**Temperature** — চিত্রকে গরম (ইতিবাচক) বা ঠান্ডা (ঋণাত্মক) করে। ফুটেজ খুব "
 "কমলা দেখাচ্ছে? এটিকে ঋণাত্মক দিকে সরান।"
 
-#: ../doc/color.rst:259
+#: ../color.rst:282
 msgid ""
 "**Tint** — fine-tunes green/magenta balance. Use this after Temperature to "
 "remove a lingering fluorescent tinge. Positive = magenta, negative = green."
@@ -658,7 +718,7 @@ msgstr ""
 "এর পরে এটি ব্যবহার করুন ফ্লুরোসেন্টের অবশিষ্ট ছায়া দূর করতে। ইতিবাচক = "
 "ম্যাজেন্টা, ঋণাত্মক = সবুজ।"
 
-#: ../doc/color.rst:262
+#: ../color.rst:285
 msgid ""
 "A quick check: find something in the shot that should be neutral — a white "
 "wall, a gray shirt, the whites of someone's eyes. The **RGB Parade** "
@@ -669,11 +729,11 @@ msgstr ""
 "দেয়াল, ধূসর শার্ট, কারো চোখের সাদা অংশ। **RGB Parade** ওয়েভফর্ম মোড এটি "
 "নিরপেক্ষ করে: তিনটি চ্যানেলই সেই নিরপেক্ষ এলাকায় একই উচ্চতায় থাকা উচিত।"
 
-#: ../doc/color.rst:269
+#: ../color.rst:292
 msgid "Skin Tones"
 msgstr "ত্বকের রঙ"
 
-#: ../doc/color.rst:271
+#: ../color.rst:294
 msgid ""
 "Human faces are the most scrutinized subjects in video. Viewers sense when "
 "skin looks wrong instantly, even if they cannot say why. Good skin tones are"
@@ -683,7 +743,7 @@ msgstr ""
 " তৎক্ষণাৎ অনুভব করেন, যদিও তারা কেন তা বলতে না পারেন। ভালো ত্বকের রঙ গরম — "
 "তারা কমলা ঝোঁকযুক্ত, সবুজ বা নীল নয়।"
 
-#: ../doc/color.rst:274
+#: ../color.rst:297
 msgid ""
 "All human skin tones — regardless of race — fall roughly along the same "
 "diagonal line on a vectorscope: the **skin tone line**. They shift lighter "
@@ -695,14 +755,14 @@ msgstr ""
 "স্যাচুরেটেড হয়, কিন্তু সবসময় কমলা থেকে হলুদ অঞ্চলে থাকে। OpenShot এর "
 "Vectorscope আপনাকে এটি সরাসরি যাচাই করতে দেয়:"
 
-#: ../doc/color.rst:278
+#: ../color.rst:301
 msgid ""
 "Right-click the clip → :guilabel:`Color → Analyze Colors` to open the "
 "scopes."
 msgstr ""
 "ক্লিপে রাইট-ক্লিক করুন → :guilabel:`Color → Analyze Colors` স্কোপ খুলতে।"
 
-#: ../doc/color.rst:279
+#: ../color.rst:302
 msgid ""
 "In the Vectorscope toolbar, click the **Region** button and drag a box over "
 "the skin in the preview."
@@ -710,7 +770,7 @@ msgstr ""
 "Vectorscope টুলবারে, **Region** বোতামে ক্লিক করুন এবং প্রিভিউতে ত্বকের উপর "
 "একটি বক্স টেনে আনুন।"
 
-#: ../doc/color.rst:280
+#: ../color.rst:303
 msgid ""
 "The cluster should sit along the dashed skin tone line. If it drifts toward "
 "green or blue, use **Temperature** (warmer) or the **Global** color wheel to"
@@ -720,7 +780,7 @@ msgstr ""
 "এটি সবুজ বা নীল দিকে সরে যায়, তবে **Temperature** (গরম) বা **Global** রঙের "
 "চাকা ব্যবহার করে এটিকে কমলা-হলুদ দিকে ফিরিয়ে আনুন।"
 
-#: ../doc/color.rst:285
+#: ../color.rst:308
 msgid ""
 "*A face region selected in the video preview (left) with the vectorscope "
 "plotting only those pixels (right). The skin tone cluster aligns with the "
@@ -730,7 +790,7 @@ msgstr ""
 " সেই পিক্সেলগুলি (ডানে) প্লট করছে। ত্বকের রঙের ক্লাস্টার হলুদ-কমলা অঞ্চলের "
 "ছিন্ন ছিন্ন ত্বকের রঙের লাইনের সাথে সঙ্গতিপূর্ণ।*"
 
-#: ../doc/color.rst:288
+#: ../color.rst:311
 msgid ""
 "Avoid pushing Saturation too high — over-saturated skin looks unnatural even"
 " when the hue is correct."
@@ -738,11 +798,11 @@ msgstr ""
 "স্যাচুরেশন খুব বেশি বাড়ানো এড়িয়ে চলুন — অতিরিক্ত স্যাচুরেটেড ত্বক "
 "অস্বাভাবিক দেখায় যদিও রঙ সঠিক থাকে।"
 
-#: ../doc/color.rst:291
+#: ../color.rst:314
 msgid "Primary Correction Controls"
 msgstr "প্রাথমিক সংশোধন নিয়ন্ত্রণ"
 
-#: ../doc/color.rst:293
+#: ../color.rst:316
 msgid ""
 "These controls appear in the :guilabel:`Properties` panel when the Color "
 "Grade effect is selected:"
@@ -751,51 +811,51 @@ msgstr ""
 ":guilabel:`Properties` প্যানেলে প্রদর্শিত হয়:"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/color.rst:299
+#: ../color.rst:322
 msgid "Property"
 msgstr "বৈশিষ্ট্য"
 
-#: ../doc/color.rst:299
+#: ../color.rst:322
 msgid "What It Does"
 msgstr "এটি কী করে"
 
-#: ../doc/color.rst:301
+#: ../color.rst:324
 msgid "Temperature"
 msgstr "তাপমাত্রা"
 
-#: ../doc/color.rst:301
+#: ../color.rst:324
 msgid "Warms (positive) or cools (negative) the entire image."
 msgstr "পুরো চিত্রকে গরম (ইতিবাচক) বা ঠান্ডা (ঋণাত্মক) করে।"
 
-#: ../doc/color.rst:302
+#: ../color.rst:325
 msgid "Tint"
 msgstr "টিন্ট"
 
-#: ../doc/color.rst:302
+#: ../color.rst:325
 msgid "Fine-tunes green/magenta balance after Temperature."
 msgstr "তাপমাত্রার পরে সবুজ/ম্যাজেন্টার ভারসাম্য সূক্ষ্মভাবে সামঞ্জস্য করে।"
 
-#: ../doc/color.rst:303
+#: ../color.rst:326
 msgid "Exposure"
 msgstr "এক্সপোজার"
 
-#: ../doc/color.rst:303
+#: ../color.rst:326
 msgid "Makes the whole image brighter or darker."
 msgstr "পুরো চিত্রকে উজ্জ্বল বা অন্ধকার করে।"
 
-#: ../doc/color.rst:304
+#: ../color.rst:327
 msgid "Contrast"
 msgstr "কনট্রাস্ট"
 
-#: ../doc/color.rst:304
+#: ../color.rst:327
 msgid "Expands (positive) or compresses (negative) the tonal range."
 msgstr "টোনাল রেঞ্জ বাড়ায় (ইতিবাচক) বা সংকুচিত করে (ঋণাত্মক)।"
 
-#: ../doc/color.rst:305 ../doc/color.rst:364
+#: ../color.rst:328 ../color.rst:387
 msgid "Highlights"
 msgstr "হাইলাইটস"
 
-#: ../doc/color.rst:305
+#: ../color.rst:328
 msgid ""
 "Brightens or darkens only the bright parts. Negative values recover "
 "overexposed highlights."
@@ -803,30 +863,30 @@ msgstr ""
 "শুধুমাত্র উজ্জ্বল অংশগুলোকে উজ্জ্বল বা অন্ধকার করে। ঋণাত্মক মান অতিরিক্ত "
 "এক্সপোজড হাইলাইটস পুনরুদ্ধার করে।"
 
-#: ../doc/color.rst:307 ../doc/color.rst:362
+#: ../color.rst:330 ../color.rst:385
 msgid "Shadows"
 msgstr "ছায়া"
 
-#: ../doc/color.rst:307
+#: ../color.rst:330
 msgid ""
 "Lifts or lowers only the dark parts. Positive values open up shadow detail."
 msgstr ""
 "শুধুমাত্র অন্ধকার অংশগুলোকে উঁচু বা নিচু করে। ইতিবাচক মান ছায়ার বিস্তারিত "
 "উন্মুক্ত করে।"
 
-#: ../doc/color.rst:309
+#: ../color.rst:332
 msgid "Saturation"
 msgstr "স্যাচুরেশন"
 
-#: ../doc/color.rst:309
+#: ../color.rst:332
 msgid "Overall color intensity. 1.0 = unchanged, 0.0 = grayscale."
 msgstr "সর্বমোট রঙের তীব্রতা। ১.০ = অপরিবর্তিত, ০.০ = ধূসরমাত্রা।"
 
-#: ../doc/color.rst:310
+#: ../color.rst:333
 msgid "Vibrance"
 msgstr "ভাইব্রেন্স"
 
-#: ../doc/color.rst:310
+#: ../color.rst:333
 msgid ""
 "Like Saturation, but preferentially boosts muted colors without "
 "oversaturating ones that are already vivid."
@@ -834,15 +894,15 @@ msgstr ""
 "স্যাচুরেশনের মতো, কিন্তু ইতিমধ্যেই জীবন্ত রঙগুলো অতিরিক্ত স্যাচুরেট না করে "
 "মৃদু রঙগুলোকে অগ্রাধিকার দিয়ে বাড়ায়।"
 
-#: ../doc/color.rst:315
+#: ../color.rst:338
 msgid "A Correction Workflow"
 msgstr "একটি সংশোধন কর্মপ্রবাহ"
 
-#: ../doc/color.rst:317
+#: ../color.rst:340
 msgid "Work in this order for the best results:"
 msgstr "সেরা ফলাফলের জন্য এই ক্রমে কাজ করুন:"
 
-#: ../doc/color.rst:319
+#: ../color.rst:342
 msgid ""
 "**Fix white balance first** — Temperature and Tint until neutrals look "
 "neutral."
@@ -850,19 +910,19 @@ msgstr ""
 "**প্রথমে হোয়াইট ব্যালেন্স ঠিক করুন** — Temperature এবং Tint ব্যবহার করুন "
 "যতক্ষণ না নিরপেক্ষ অংশগুলি নিরপেক্ষ দেখায়।"
 
-#: ../doc/color.rst:320
+#: ../color.rst:343
 msgid "**Set exposure** — Exposure until brightness feels correct."
 msgstr ""
 "**এক্সপোজার সেট করুন** — এক্সপোজার সামঞ্জস্য করুন যতক্ষণ না উজ্জ্বলতা সঠিক "
 "মনে হয়।"
 
-#: ../doc/color.rst:321
+#: ../color.rst:344
 msgid "**Adjust contrast** — expand or compress the tonal range to add depth."
 msgstr ""
 "**কনট্রাস্ট সামঞ্জস্য করুন** — গভীরতা বাড়াতে টোনাল রেঞ্জ বাড়ান বা সংকুচিত "
 "করুন।"
 
-#: ../doc/color.rst:322
+#: ../color.rst:345
 msgid ""
 "**Recover clipping** — Highlights and Shadows if bright areas are blown or "
 "shadows are crushed."
@@ -870,13 +930,13 @@ msgstr ""
 "**ক্লিপিং পুনরুদ্ধার করুন** — উজ্জ্বল অংশ অতিরিক্ত উজ্জ্বল হলে বা ছায়া চাপা"
 " পড়লে Highlights এবং Shadows ব্যবহার করুন।"
 
-#: ../doc/color.rst:323
+#: ../color.rst:346
 msgid "**Adjust saturation** — Saturation or Vibrance to taste."
 msgstr ""
 "**স্যাচুরেশন সামঞ্জস্য করুন** — আপনার পছন্দমতো Saturation বা Vibrance "
 "ব্যবহার করুন।"
 
-#: ../doc/color.rst:324
+#: ../color.rst:347
 msgid ""
 "**Check skin tones** — open the Vectorscope, use the Region selector on "
 "faces, and confirm the cluster aligns with the skin tone line."
@@ -884,7 +944,7 @@ msgstr ""
 "**ত্বকের রঙ পরীক্ষা করুন** — Vectorscope খুলুন, মুখে Region সিলেক্টর ব্যবহার"
 " করুন, এবং নিশ্চিত করুন ক্লাস্টারটি ত্বকের রঙের লাইনের সাথে সঙ্গতিপূর্ণ।"
 
-#: ../doc/color.rst:327
+#: ../color.rst:350
 msgid ""
 "Use the scopes at each step — they show you what is actually in the image, "
 "regardless of monitor calibration."
@@ -892,11 +952,11 @@ msgstr ""
 "প্রতিটি ধাপে স্কোপগুলি ব্যবহার করুন — এগুলি আপনাকে দেখায় ছবিতে আসলে কী আছে,"
 " মনিটর ক্যালিব্রেশনের পরোয়া না করে।"
 
-#: ../doc/color.rst:333
+#: ../color.rst:356
 msgid "Color Grading"
 msgstr "রঙ গ্রেডিং"
 
-#: ../doc/color.rst:335
+#: ../color.rst:358
 msgid ""
 "Color grading is the creative step: using the same tools to build a "
 "deliberate visual mood on top of corrected footage. A few classic grades to "
@@ -906,7 +966,7 @@ msgstr ""
 " সচেতন ভিজ্যুয়াল মেজাজ তৈরি করা। আপনাকে অনুপ্রাণিত করার জন্য কয়েকটি "
 "ক্লাসিক গ্রেড:"
 
-#: ../doc/color.rst:338
+#: ../color.rst:361
 msgid ""
 "**Warm, golden nostalgic** — push Highlights toward orange-yellow, nudge "
 "Midtones slightly warm."
@@ -914,7 +974,7 @@ msgstr ""
 "**উষ্ণ, সোনালী নস্টালজিক** — হাইলাইটগুলোকে কমলা-হলুদ দিকে ঠেলে দিন, "
 "মিডটোনগুলোকে সামান্য উষ্ণ করুন।"
 
-#: ../doc/color.rst:339
+#: ../color.rst:362
 msgid ""
 "**Cold, clinical** — cool the Shadows, desaturate slightly, keep Highlights "
 "neutral."
@@ -922,7 +982,7 @@ msgstr ""
 "**ঠান্ডা, ক্লিনিক্যাল** — শ্যাডোগুলো ঠান্ডা করুন, সামান্য রঙ কমান, "
 "হাইলাইটগুলো নিরপেক্ষ রাখুন।"
 
-#: ../doc/color.rst:340
+#: ../color.rst:363
 msgid ""
 "**Teal and orange** — the blockbuster look: Shadows toward teal, Highlights "
 "toward orange."
@@ -930,7 +990,7 @@ msgstr ""
 "**টিল এবং কমলা** — ব্লকবাস্টার লুক: শ্যাডোগুলো টিলের দিকে, হাইলাইটগুলো কমলার"
 " দিকে।"
 
-#: ../doc/color.rst:341
+#: ../color.rst:364
 msgid ""
 "**Faded film** — lift the black point slightly (Curves) so shadows never "
 "reach full black."
@@ -938,11 +998,11 @@ msgstr ""
 "**ফেডেড ফিল্ম** — ব্ল্যাক পয়েন্ট সামান্য বাড়ান (কার্ভস) যাতে শ্যাডোগুলো "
 "কখনো সম্পূর্ণ কালো হয় না।"
 
-#: ../doc/color.rst:346
+#: ../color.rst:369
 msgid "Color Wheels"
 msgstr "রঙের চাকা"
 
-#: ../doc/color.rst:348
+#: ../color.rst:371
 msgid ""
 "Color wheels push color into specific **tonal ranges** without affecting the"
 " others. This is the tool professional colorists reach for most."
@@ -950,44 +1010,44 @@ msgstr ""
 "রঙের চাকা নির্দিষ্ট **টোনাল পরিসরে** রঙ ঠেলে দেয় অন্যগুলিকে প্রভাবিত না "
 "করে। এটি পেশাদার রঙবিদেরা সবচেয়ে বেশি ব্যবহার করেন এমন সরঞ্জাম।"
 
-#: ../doc/color.rst:353
+#: ../color.rst:376
 msgid ""
 "*The Color Wheels dock, showing Global, Shadows, Midtones, and Highlights "
 "wheels.*"
 msgstr "*রঙের চাকা ডক, যা গ্লোবাল, শ্যাডো, মিডটোন এবং হাইলাইট চাকা দেখায়।*"
 
-#: ../doc/color.rst:359
+#: ../color.rst:382
 msgid "Wheel"
 msgstr "চাকা"
 
-#: ../doc/color.rst:359
+#: ../color.rst:382
 msgid "What It Affects"
 msgstr "এটি কী প্রভাবিত করে"
 
-#: ../doc/color.rst:361
+#: ../color.rst:384
 msgid "Global"
 msgstr "গ্লোবাল"
 
-#: ../doc/color.rst:361
+#: ../color.rst:384
 msgid "A color tint across the **entire image** at all brightness levels."
 msgstr "সমস্ত উজ্জ্বলতা স্তরে **সম্পূর্ণ ছবিতে** একটি রঙের ছোঁয়া।"
 
-#: ../doc/color.rst:362
+#: ../color.rst:385
 msgid "Color only in the **darkest parts**. Great for a cool teal tint."
 msgstr ""
 "**সবচেয়ে অন্ধকার অংশে** শুধুমাত্র রঙ। ঠান্ডা টিল টিন্টের জন্য চমৎকার।"
 
-#: ../doc/color.rst:363
+#: ../color.rst:386
 msgid "Midtones"
 msgstr "মিডটোন"
 
-#: ../doc/color.rst:363
+#: ../color.rst:386
 msgid ""
 "Color in the **middle tones** — where most skin tones live. Handle gently."
 msgstr ""
 "**মধ্যম টোনে** রঙ — যেখানে বেশিরভাগ ত্বকের রঙ থাকে। সাবধানে ব্যবহার করুন।"
 
-#: ../doc/color.rst:364
+#: ../color.rst:387
 msgid ""
 "Color only in the **brightest parts**. Warming highlights while keeping "
 "shadows cool is the foundation of the teal-and-orange look."
@@ -995,7 +1055,7 @@ msgstr ""
 "**সবচেয়ে উজ্জ্বল অংশে** শুধুমাত্র রঙ। হাইলাইট গরম করা এবং শ্যাডো ঠান্ডা "
 "রাখা টিল-কমলা লুকের ভিত্তি।"
 
-#: ../doc/color.rst:368
+#: ../color.rst:391
 msgid ""
 "Drag the **central dot** toward the desired color. Further from center = "
 "stronger effect."
@@ -1003,50 +1063,50 @@ msgstr ""
 "ইচ্ছাকৃত রঙের দিকে **মধ্যবর্তী বিন্দু** টেনে আনুন। কেন্দ্র থেকে যত দূরে, "
 "প্রভাব তত শক্তিশালী।"
 
-#: ../doc/color.rst:369
+#: ../color.rst:392
 msgid ""
 "The **Amount** slider blends the tinted result back toward the original."
 msgstr "**পরিমাণ** স্লাইডার রঙিন ফলাফলকে মূল ছবির দিকে মিশ্রিত করে।"
 
-#: ../doc/color.rst:370
+#: ../color.rst:393
 msgid "The **Luma** slider adjusts the brightness of that tonal zone."
 msgstr "**লুমা** স্লাইডার ঐ টোনাল অঞ্চলের উজ্জ্বলতা সামঞ্জস্য করে।"
 
-#: ../doc/color.rst:371
+#: ../color.rst:394
 msgid ""
 "Right-click any wheel in Properties → **Reset** to return it to neutral."
 msgstr ""
 "প্রোপার্টিজে যেকোনো চাকার উপর রাইট-ক্লিক করুন → **রিসেট** করে তা নিরপেক্ষ "
 "অবস্থায় ফিরিয়ে আনুন।"
 
-#: ../doc/color.rst:373
+#: ../color.rst:396
 msgid "**To build the classic teal-and-orange look:**"
 msgstr "**ক্লাসিক টিল-কমলা লুক তৈরি করতে:**"
 
-#: ../doc/color.rst:375
+#: ../color.rst:398
 msgid "Drag **Shadows** toward teal (blue-green)."
 msgstr "**শ্যাডো** টিল (নীল-সবুজ) দিকে টেনে আনুন।"
 
-#: ../doc/color.rst:376
+#: ../color.rst:399
 msgid "Drag **Highlights** toward orange."
 msgstr "**হাইলাইট** কমলা দিকে টেনে আনুন।"
 
-#: ../doc/color.rst:377
+#: ../color.rst:400
 msgid ""
 "Optionally nudge **Midtones** very slightly toward orange to warm skin "
 "tones."
 msgstr "ঐচ্ছিকভাবে **মিডটোন** সামান্য কমলা দিকে ঠেলে ত্বকের রঙ গরম করুন।"
 
-#: ../doc/color.rst:378
+#: ../color.rst:401
 msgid ""
 "Lower the Amount sliders to 0.3–0.5 so the effect does not become overdone."
 msgstr "প্রভাব অতিরঞ্জিত না হয় সেজন্য পরিমাণ স্লাইডার ০.৩–০.৫ পর্যন্ত নামান।"
 
-#: ../doc/color.rst:383
+#: ../color.rst:406
 msgid "Curves — Precise Tonal and Color Control"
 msgstr "কার্ভস — সুনির্দিষ্ট টোনাল এবং রঙ নিয়ন্ত্রণ"
 
-#: ../doc/color.rst:385
+#: ../color.rst:408
 msgid ""
 "A curve is a graph where the horizontal axis is the input value and the "
 "vertical axis is the output value. A straight diagonal line means no change."
@@ -1057,7 +1117,7 @@ msgstr ""
 "মান। সরল তির্যক রেখা মানে কোনো পরিবর্তন নেই। কার্ভ বাঁকালে আপনি ঐ টোনাল "
 "পরিসরের ইনপুট ও আউটপুটের সম্পর্ক পরিবর্তন করেন।"
 
-#: ../doc/color.rst:391
+#: ../color.rst:414
 msgid ""
 "*The OpenShot Curve Editor. Click to add points, drag to reshape, right-"
 "click to change interpolation.*"
@@ -1065,11 +1125,11 @@ msgstr ""
 "*OpenShot কার্ভ এডিটর। পয়েন্ট যোগ করতে ক্লিক করুন, আকৃতি পরিবর্তন করতে টেনে"
 " আনুন, ইন্টারপোলেশন পরিবর্তন করতে রাইট-ক্লিক করুন।*"
 
-#: ../doc/color.rst:393
+#: ../color.rst:416
 msgid "**Common curve shapes:**"
 msgstr "**সাধারণ কার্ভ আকৃতি:**"
 
-#: ../doc/color.rst:395
+#: ../color.rst:418
 msgid ""
 "**S-curve** — pull the upper-right quarter up, the lower-left quarter down. "
 "Adds contrast and pop without shifting mid-gray. The most common starting "
@@ -1079,7 +1139,7 @@ msgstr ""
 "টানুন। মাঝারি ধূসর পরিবর্তন না করে কনট্রাস্ট এবং প্রাণ যোগ করে। সবচেয়ে "
 "সাধারণ শুরু।"
 
-#: ../doc/color.rst:397
+#: ../color.rst:420
 msgid ""
 "**Lifted blacks** — drag the bottom-left corner upward. Shadows never go "
 "fully to black — the faded-film look."
@@ -1087,7 +1147,7 @@ msgstr ""
 "**উঠানো কালো** — নিচের বাম কোণ উপরে টানুন। শ্যাডো কখনো সম্পূর্ণ কালো হয় না "
 "— ফেডেড ফিল্ম লুক।"
 
-#: ../doc/color.rst:399
+#: ../color.rst:422
 msgid ""
 "**Lower highlights** — add a point in the upper-right and pull it down. "
 "Recovers bright areas without affecting the rest."
@@ -1095,17 +1155,17 @@ msgstr ""
 "**হাইলাইট কমানো** — উপরের ডানদিকে একটি পয়েন্ট যোগ করুন এবং নিচে টানুন। বাকি"
 " অংশকে প্রভাবিত না করে উজ্জ্বল অংশ পুনরুদ্ধার করে।"
 
-#: ../doc/color.rst:402
+#: ../color.rst:425
 msgid "**The four channels:**"
 msgstr "**চারটি চ্যানেল:**"
 
-#: ../doc/color.rst:404
+#: ../color.rst:427
 msgid ""
 "**Curve: All** — overall brightness across all channels. Used most often."
 msgstr ""
 "**কার্ভ: সব** — সব চ্যানেলের সামগ্রিক উজ্জ্বলতা। সবচেয়ে বেশি ব্যবহৃত।"
 
-#: ../doc/color.rst:405
+#: ../color.rst:428
 msgid ""
 "**Curve: Red** — up adds red (warms), down adds cyan. Pull shadows down for "
 "a cool shadow tint."
@@ -1113,11 +1173,11 @@ msgstr ""
 "**কার্ভ: লাল** — উপরে টানলে লাল (উষ্ণ), নিচে টানলে সায়ান যোগ হয়। ঠান্ডা "
 "শ্যাডো টিন্টের জন্য শ্যাডো নিচে টানুন।"
 
-#: ../doc/color.rst:406
+#: ../color.rst:429
 msgid "**Curve: Green** — up adds green, down adds magenta."
 msgstr "**কার্ভ: সবুজ** — উপরে টানলে সবুজ, নিচে টানলে ম্যাজেন্টা যোগ হয়।"
 
-#: ../doc/color.rst:407
+#: ../color.rst:430
 msgid ""
 "**Curve: Blue** — up cools, down warms. Classic move: pull Blue Shadows up "
 "(cool teal shadows) and Blue Highlights down (warm orange highlights)."
@@ -1126,7 +1186,7 @@ msgstr ""
 " নীল শ্যাডো উপরে টানুন (ঠান্ডা টিল শ্যাডো) এবং নীল হাইলাইট নিচে টানুন (উষ্ণ "
 "কমলা হাইলাইট)।"
 
-#: ../doc/color.rst:410
+#: ../color.rst:433
 msgid ""
 "Curves beat sliders because you can apply *different* adjustments to "
 "*different* tonal ranges in a single operation — for example, warming "
@@ -1136,11 +1196,11 @@ msgstr ""
 " *বিভিন্ন* সমন্বয় করতে পারেন — যেমন, হাইলাইট গরম করা এবং শ্যাডো ঠান্ডা করা "
 "একসাথে।"
 
-#: ../doc/color.rst:416
+#: ../color.rst:439
 msgid "LUT Files — One-Click Color Looks"
 msgstr "LUT ফাইল — এক-ক্লিকে রঙের লুক"
 
-#: ../doc/color.rst:418
+#: ../color.rst:441
 msgid ""
 "A **LUT** (Lookup Table) is a pre-made color transformation: for every input"
 " color, output a specific different color. Professional colorists use LUTs "
@@ -1152,7 +1212,7 @@ msgstr ""
 "স্টক, ক্যামেরা লুক বা সিনেমাটিক স্টাইল পুনরায় তৈরি করতে LUT ব্যবহার করেন। "
 "OpenShot শিল্প-মানের **.cube** ফাইল সমর্থন করে।"
 
-#: ../doc/color.rst:422
+#: ../color.rst:445
 msgid ""
 "OpenShot ships with a built-in LUT collection — see the :ref:`effects_ref` "
 "page for a visual gallery. Free **.cube** packs are widely available from "
@@ -1162,19 +1222,19 @@ msgstr ""
 " :ref:`effects_ref` পৃষ্ঠা দেখুন। ফ্রি **.cube** প্যাক অনলাইনে ফটোগ্রাফি "
 "কমিউনিটিগুলো থেকে ব্যাপকভাবে পাওয়া যায়।"
 
-#: ../doc/color.rst:425
+#: ../color.rst:448
 msgid "**How to apply a LUT:**"
 msgstr "**কিভাবে LUT প্রয়োগ করবেন:**"
 
-#: ../doc/color.rst:427
+#: ../color.rst:450
 msgid "Select the :guilabel:`Color Grade` effect properties."
 msgstr ":guilabel:`Color Grade` ইফেক্ট প্রোপার্টিজ নির্বাচন করুন।"
 
-#: ../doc/color.rst:428
+#: ../color.rst:451
 msgid "Click :guilabel:`LUT File` and browse to a **.cube** file."
 msgstr ":guilabel:`LUT File` ক্লিক করুন এবং একটি **.cube** ফাইল ব্রাউজ করুন।"
 
-#: ../doc/color.rst:429
+#: ../color.rst:452
 msgid ""
 "Use :guilabel:`LUT Intensity` (0.0–1.0) to blend the LUT with your corrected"
 " image. Most professionals land between 0.4–0.7 for a natural feel."
@@ -1183,11 +1243,11 @@ msgstr ""
 "সাথে মিশ্রিত করুন। বেশিরভাগ পেশাদার ০.৪–০.৭ এর মধ্যে ব্যবহার করেন প্রাকৃতিক "
 "অনুভূতির জন্য।"
 
-#: ../doc/color.rst:432
+#: ../color.rst:455
 msgid "**Tips:**"
 msgstr "**টিপস:**"
 
-#: ../doc/color.rst:434
+#: ../color.rst:457
 msgid ""
 "Correct first, then grade. LUTs assume properly balanced footage — applied "
 "to a color-cast image, they will look wrong."
@@ -1195,7 +1255,7 @@ msgstr ""
 "প্রথমে সঠিক করুন, তারপর গ্রেড করুন। LUT গুলো সঠিকভাবে ব্যালান্স করা ফুটেজের "
 "জন্য তৈরি — রঙের ছায়াযুক্ত ছবিতে প্রয়োগ করলে এগুলো ভুল দেখাবে।"
 
-#: ../doc/color.rst:436
+#: ../color.rst:459
 msgid ""
 "Most included LUTs target Rec. 709 footage (HD cameras, smartphones). If "
 "your camera records in a LOG profile, apply the appropriate LOG conversion "
@@ -1205,7 +1265,7 @@ msgstr ""
 " আপনার ক্যামেরা যদি LOG প্রোফাইলে রেকর্ড করে, তাহলে প্রথমে উপযুক্ত LOG "
 "রূপান্তর LUT প্রয়োগ করুন।"
 
-#: ../doc/color.rst:438
+#: ../color.rst:461
 msgid ""
 "Stack Color Grade with separate Color Map / Lookup effects to layer multiple"
 " LUTs."
@@ -1213,11 +1273,11 @@ msgstr ""
 "একাধিক LUT স্তর করার জন্য আলাদা Color Map / Lookup প্রভাবের সাথে Color Grade"
 " স্তর করুন।"
 
-#: ../doc/color.rst:443
+#: ../color.rst:466
 msgid "The Mix Control"
 msgstr "মিক্স নিয়ন্ত্রণ"
 
-#: ../doc/color.rst:445
+#: ../color.rst:468
 msgid ""
 "The **Mix** control (0.0–1.0) at the bottom of the Color Grade effect blends"
 " the graded result with the original image. At 1.0, the full grade applies. "
@@ -1227,7 +1287,7 @@ msgstr ""
 "ফলাফলকে মূল ছবির সাথে মিশ্রিত করে। ১.০ এ সম্পূর্ণ গ্রেড প্রয়োগ হয়। ০.০ এ "
 "মূল ছবি প্রদর্শিত হয়।"
 
-#: ../doc/color.rst:448
+#: ../color.rst:471
 msgid ""
 "If your grade is correct but feels slightly heavy, dial Mix back to 0.7–0.9 "
 "to soften everything at once — no need to revisit every individual control."
@@ -1235,7 +1295,7 @@ msgstr ""
 "আপনার গ্রেড সঠিক হলেও যদি একটু ভারী মনে হয়, তাহলে সবকিছু একসাথে নরম করতে "
 "Mix 0.7–0.9 এ নামান — প্রতিটি নিয়ন্ত্রণ আবার দেখার দরকার নেই।"
 
-#: ../doc/color.rst:451
+#: ../color.rst:474
 msgid ""
 "Mix is keyframable: animate the grade fading in or out over time, for "
 "example opening a scene flat and letting it bloom into full color."
@@ -1243,11 +1303,11 @@ msgstr ""
 "Mix কিফ্রেমযোগ্য: সময়ের সাথে গ্রেডের ফেড ইন বা আউট অ্যানিমেট করুন, যেমন "
 "একটি দৃশ্য ফ্ল্যাট থেকে খুলে সম্পূর্ণ রঙে বিকশিত হওয়া।"
 
-#: ../doc/color.rst:457
+#: ../color.rst:480
 msgid "Putting It All Together — A Complete Workflow"
 msgstr "সবকিছু একত্রিত করা — একটি সম্পূর্ণ কর্মপ্রবাহ"
 
-#: ../doc/color.rst:459
+#: ../color.rst:482
 msgid ""
 "Select your clip. Right-click → :guilabel:`Color → Adjust Colors` to add the"
 " effect and open the Color Wheels and scopes in one step. Or use "
@@ -1259,7 +1319,7 @@ msgstr ""
 "ফুটেজ মূল্যায়নের জন্য প্রথমে :guilabel:`Color → Analyze Colors` ব্যবহার "
 "করুন।"
 
-#: ../doc/color.rst:462
+#: ../color.rst:485
 msgid ""
 "**Check the scopes before touching anything** — is the waveform too high or "
 "too low? A cast on the RGB Parade? The histogram clipping against the right "
@@ -1268,11 +1328,11 @@ msgstr ""
 "**কিছু করার আগে স্কোপগুলো পরীক্ষা করুন** — ওয়েভফর্ম কি খুব বেশি বা কম? RGB "
 "Parade-এ কোনো ছায়া আছে? হিস্টোগ্রাম কি ডান প্রান্তে ক্লিপ হচ্ছে?"
 
-#: ../doc/color.rst:464
+#: ../color.rst:487
 msgid "Fix **Temperature** and **Tint** to neutralize white balance."
 msgstr "সাদা ভারসাম্য নিরপেক্ষ করতে **Temperature** এবং **Tint** ঠিক করুন।"
 
-#: ../doc/color.rst:465
+#: ../color.rst:488
 msgid ""
 "Fix **Exposure**, then **Contrast**. Use **Highlights** and **Shadows** to "
 "recover clipping."
@@ -1280,11 +1340,11 @@ msgstr ""
 "**Exposure** ঠিক করুন, তারপর **Contrast**। ক্লিপিং পুনরুদ্ধারের জন্য "
 "**Highlights** এবং **Shadows** ব্যবহার করুন।"
 
-#: ../doc/color.rst:466
+#: ../color.rst:489
 msgid "Gently adjust **Saturation** or **Vibrance**."
 msgstr "সাবধানে **Saturation** বা **Vibrance** সামঞ্জস্য করুন।"
 
-#: ../doc/color.rst:467
+#: ../color.rst:490
 msgid ""
 "Open the **Vectorscope**, click Region, and draw a box over any faces. "
 "Confirm the skin tone cluster aligns with the dashed line. If not, adjust "
@@ -1294,7 +1354,7 @@ msgstr ""
 "আঁকুন। নিশ্চিত করুন ত্বকের রঙের ক্লাস্টার ড্যাশ করা লাইনের সাথে সঙ্গতিপূর্ণ।"
 " না হলে Temperature বা Global color wheel সামঞ্জস্য করুন।"
 
-#: ../doc/color.rst:469
+#: ../color.rst:492
 msgid ""
 "Open the **Color Wheels** dock and build your creative grade — push Shadows "
 "one direction, Highlights the opposite, handle Midtones carefully."
@@ -1302,7 +1362,7 @@ msgstr ""
 "**Color Wheels** ডক খুলুন এবং আপনার সৃজনশীল গ্রেড তৈরি করুন — Shadows একদিকে"
 " ঠেলুন, Highlights বিপরীত দিকে, Midtones সাবধানে সামলান।"
 
-#: ../doc/color.rst:471
+#: ../color.rst:494
 msgid ""
 "Fine-tune with **Curves**: a gentle S-curve on Curve: All; Curve: Blue for a"
 " cinematic push (cool shadows up, warm highlights down)."
@@ -1311,18 +1371,18 @@ msgstr ""
 "Curve: Blue এ সিনেমাটিক প্রভাবের জন্য (ঠান্ডা ছায়া উপরে, উষ্ণ হাইলাইট "
 "নিচে)।"
 
-#: ../doc/color.rst:473
+#: ../color.rst:496
 msgid ""
 "Optionally browse to a **.cube** LUT and blend it in with **LUT Intensity**."
 msgstr ""
 "ঐচ্ছিকভাবে একটি **.cube** LUT ব্রাউজ করুন এবং **LUT Intensity** দিয়ে "
 "মিশ্রিত করুন।"
 
-#: ../doc/color.rst:474
+#: ../color.rst:497
 msgid "If the overall grade feels heavy, lower **Mix** to 0.7–0.9."
 msgstr "যদি সামগ্রিক গ্রেড ভারী মনে হয়, তাহলে **Mix** 0.7–0.9 এ নামান।"
 
-#: ../doc/color.rst:475
+#: ../color.rst:498
 msgid ""
 "To compare before/after, drag **Mix** to 0.0 to see the original, then back "
 "to 1.0."
@@ -1330,7 +1390,7 @@ msgstr ""
 "আগে/পরে তুলনা করতে, **Mix** 0.0 এ টেনে মূলটি দেখুন, তারপর 1.0 এ ফিরিয়ে "
 "আনুন।"
 
-#: ../doc/color.rst:476
+#: ../color.rst:499
 msgid ""
 "Happy with the result? Right-click the effect → **Copy**, select other "
 "clips, and **Paste Effects**. Or use the **Parent** property to link "
@@ -1341,7 +1401,7 @@ msgstr ""
 "গ্রেডের সাথে যুক্ত করতে **Parent** বৈশিষ্ট্য ব্যবহার করুন (দেখুন "
 ":ref:`effect_parent_ref`)।"
 
-#: ../doc/color.rst:480
+#: ../color.rst:503
 msgid ""
 "For animating color properties over time, see :ref:`animation_ref`. For a "
 "complete list of all Color Grade properties, see :ref:`effects_ref`."

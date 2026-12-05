@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:21
+#: ../main_window.rst:21
 msgid "Main Window"
 msgstr "প্রধান উইন্ডো"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:23
+#: ../main_window.rst:23
 msgid ""
 "OpenShot Video Editor has one main window which contains most of the "
 "information, buttons, and menus needed to edit your video project."
@@ -34,105 +34,100 @@ msgstr ""
 "সম্পাদনার জন্য প্রয়োজনীয় অধিকাংশ তথ্য, বোতাম এবং মেনু ধারণ করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:27
+#: ../main_window.rst:27
 msgid "Overview"
 msgstr "সংক্ষিপ্ত বিবরণ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:35 ../doc/main_window.rst:80
-#: ../doc/main_window.rst:101
+#: ../main_window.rst:35 ../main_window.rst:83 ../main_window.rst:104
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:35 ../doc/main_window.rst:80
+#: ../main_window.rst:35 ../main_window.rst:83
 msgid "Name"
 msgstr "নাম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:35 ../doc/main_window.rst:80
-#: ../doc/main_window.rst:103 ../doc/main_window.rst:173
-#: ../doc/main_window.rst:303 ../doc/main_window.rst:332
+#: ../main_window.rst:35 ../main_window.rst:83 ../main_window.rst:106
+#: ../main_window.rst:176 ../main_window.rst:298 ../main_window.rst:327
 msgid "Description"
 msgstr "বর্ণনা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:37 ../doc/main_window.rst:82
-#: ../doc/main_window.rst:104
+#: ../main_window.rst:37 ../main_window.rst:85 ../main_window.rst:107
 msgid "1"
 msgstr "১"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:37
+#: ../main_window.rst:37
 msgid "Main Toolbar"
 msgstr "প্রধান টুলবার"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:37
+#: ../main_window.rst:37
 msgid "Contains buttons to open, save, and export your video project."
 msgstr ""
 "আপনার ভিডিও প্রকল্প খুলতে, সংরক্ষণ করতে এবং রপ্তানি করতে বোতামগুলি রয়েছে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:38 ../doc/main_window.rst:83
-#: ../doc/main_window.rst:107
+#: ../main_window.rst:38 ../main_window.rst:86 ../main_window.rst:110
 msgid "2"
 msgstr "২"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:38
+#: ../main_window.rst:38
 msgid "Function Tabs"
 msgstr "ফাংশন ট্যাব"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:38
+#: ../main_window.rst:38
 msgid "Switch between Project Files, Transitions, Effects, and Emojis."
 msgstr "প্রকল্প ফাইল, ট্রানজিশন, ইফেক্ট এবং ইমোজির মধ্যে পরিবর্তন করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:39 ../doc/main_window.rst:84
-#: ../doc/main_window.rst:110
+#: ../main_window.rst:39 ../main_window.rst:87 ../main_window.rst:113
 msgid "3"
 msgstr "৩"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:39 ../doc/main_window.rst:347
+#: ../main_window.rst:39 ../main_window.rst:342
 msgid "Project Files"
 msgstr "প্রকল্প ফাইল"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:39
+#: ../main_window.rst:39
 msgid ""
 "All audio, video, and image files that have been imported into your project."
 msgstr "আপনার প্রকল্পে আমদানি করা সমস্ত অডিও, ভিডিও এবং ইমেজ ফাইল।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:40 ../doc/main_window.rst:113
+#: ../main_window.rst:40 ../main_window.rst:116
 msgid "4"
 msgstr "৪"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:40
+#: ../main_window.rst:40
 msgid "Preview Window"
 msgstr "প্রিভিউ উইন্ডো"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:40
+#: ../main_window.rst:40
 msgid "This is the area that the video will playback on the screen."
 msgstr "এটি সেই এলাকা যেখানে ভিডিওটি স্ক্রিনে প্লেব্যাক হবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:41 ../doc/main_window.rst:116
+#: ../main_window.rst:41 ../main_window.rst:119
 msgid "5"
 msgstr "৫"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:41 ../doc/main_window.rst:90
+#: ../main_window.rst:41 ../main_window.rst:93
 msgid "Timeline Toolbar"
 msgstr "টাইমলাইন টুলবার"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:41
+#: ../main_window.rst:41
 msgid ""
 "This toolbar contains buttons used for snapping, inserting markers, slicing "
 "razor, jumping between markers, and centering the timeline on the playhead. "
@@ -143,16 +138,16 @@ msgstr ""
 ":ref:`timeline_toolbar_ref`।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:42 ../doc/main_window.rst:119
+#: ../main_window.rst:42 ../main_window.rst:122
 msgid "6"
 msgstr "৬"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:42 ../doc/main_window.rst:120
+#: ../main_window.rst:42 ../main_window.rst:123
 msgid "Zoom Slider"
 msgstr "জুম স্লাইডার"
 
-#: ../doc/main_window.rst:42
+#: ../main_window.rst:42
 msgid ""
 "This slider will adjust the time-scale of your timeline. Drag the left or "
 "right edge to zoom in or out. Drag the blue area to scroll the timeline left"
@@ -171,16 +166,16 @@ msgstr ""
 " ক্লিপের জন্য জুম সামঞ্জস্য করার প্রেক্ষাপট পাওয়া যায়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:43 ../doc/main_window.rst:122
+#: ../main_window.rst:43 ../main_window.rst:125
 msgid "7"
 msgstr "৭"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:43
+#: ../main_window.rst:43
 msgid "Play-head / Ruler"
 msgstr "প্লে-হেড / রুলার"
 
-#: ../doc/main_window.rst:43
+#: ../main_window.rst:43
 msgid ""
 "The ruler shows the time-scale, and the line is the play-head. The play-head"
 " represents the current playback position. The current timecode can be "
@@ -193,17 +188,17 @@ msgstr ""
 "ক্লিপগুলিতে স্ন্যাপ হবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:44
+#: ../main_window.rst:44
 msgid "8"
 msgstr "৮"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:44
+#: ../main_window.rst:44
 msgid "Timeline"
 msgstr "টাইমলাইন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:44
+#: ../main_window.rst:44
 msgid ""
 "The timeline visualizes your video project, and each clip and transition in "
 "your project. You can drag the mouse to select, move, or delete multiple "
@@ -214,17 +209,17 @@ msgstr ""
 "পারেন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:45
+#: ../main_window.rst:45
 msgid "9"
 msgstr "৯"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:45
+#: ../main_window.rst:45
 msgid "Filter"
 msgstr "ফিল্টার"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:45
+#: ../main_window.rst:45
 msgid ""
 "Filter the list of items shown (project files, transitions, effects, and "
 "emojis) by using these buttons and filter textbox. Enter a few letters of "
@@ -235,17 +230,17 @@ msgstr ""
 "তার কয়েকটি অক্ষর লিখুন, ফলাফল দেখানো হবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:46
+#: ../main_window.rst:46
 msgid "10"
 msgstr "১০"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:46
+#: ../main_window.rst:46
 msgid "Playback"
 msgstr "প্লেব্যাক"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:46
+#: ../main_window.rst:46
 msgid ""
 "Left to Right: Jump to Start, Rewind, Play/Pause, Fast Forward, and Jump to "
 "End"
@@ -254,27 +249,24 @@ msgstr ""
 "ঝাঁপ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:47
-#, fuzzy
+#: ../main_window.rst:47
 msgid "11"
-msgstr "১"
+msgstr "১১"
 
-# Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:47
-msgid "Track"
-msgstr "ট্র্যাক"
+#: ../main_window.rst:47
+msgid "Track Header"
+msgstr "ট্র্যাক হেডার"
 
-# Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:47
+#: ../main_window.rst:47
 msgid ""
-"Track area containing the track name, track menu, and per-track controls "
-"such as lock and keyframe panel icons."
+"Area to the left of each track containing its name, track menu, and per-"
+"track controls such as lock and keyframe panel icons."
 msgstr ""
-"ট্র্যাকের নাম, ট্র্যাক মেনু, এবং প্রতিটি ট্র্যাকের নিয়ন্ত্রণ যেমন লক এবং "
-"কীফ্রেম প্যানেল আইকনসহ ট্র্যাক এলাকা।"
+"প্রতিটি ট্র্যাকের বাম পাশে এমন একটি এলাকা যা তার নাম, ট্র্যাক মেনু, এবং "
+"প্রতিটি ট্র্যাকের নিয়ন্ত্রণ যেমন লক এবং কীফ্রেম প্যানেল আইকন ধারণ করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:50
+#: ../main_window.rst:50
 msgid ""
 "For step-by-step instructions on the basic usage of OpenShot, be sure to "
 "read the :ref:`quick_tutorial_ref`."
@@ -282,13 +274,21 @@ msgstr ""
 "OpenShot এর মৌলিক ব্যবহারের ধাপে ধাপে নির্দেশনার জন্য অবশ্যই "
 ":ref:`quick_tutorial_ref` পড়ুন।"
 
+#: ../main_window.rst:53
+msgid ""
+"The four GPU indicators at the bottom of the :guilabel:`Video Preview` dock "
+"show acceleration activity. Click them to open :ref:`gpu_inspector_ref`."
+msgstr ""
+":guilabel:`Video Preview` ডকের নিচে চারটি GPU সূচক ত্বরান্বিতকরণের কার্যকলাপ"
+" দেখায়। সেগুলোতে ক্লিক করে :ref:`gpu_inspector_ref` খুলুন।"
+
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:54
+#: ../main_window.rst:57
 msgid "Built-in Tutorial"
 msgstr "অন্তর্নির্মিত টিউটোরিয়াল"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:55
+#: ../main_window.rst:58
 msgid ""
 "When you first launch OpenShot, you will be presented with a friendly built-"
 "in tutorial. It will demonstrate and explain the basics. Clicking "
@@ -301,12 +301,12 @@ msgstr ""
 ":guilabel:`Help→Tutorial` মেনু থেকে এই টিউটোরিয়াল আবার দেখতে পারেন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:63
+#: ../main_window.rst:66
 msgid "Tracks & Layers"
 msgstr "ট্র্যাক ও লেয়ার"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:65
+#: ../main_window.rst:68
 msgid ""
 "OpenShot uses tracks to layer videos and images. The top most track is the "
 "top layer, and the bottom track is the bottom layer. If you are familiar "
@@ -324,17 +324,17 @@ msgstr ""
 "তবে সাধারণত একটি সহজ ভিডিও প্রকল্পে ৫টির বেশি ট্র্যাকের প্রয়োজন হয় না।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:72
+#: ../main_window.rst:75
 msgid "For example, imagine a 3 track video project"
 msgstr "উদাহরণস্বরূপ, একটি ৩ ট্র্যাক ভিডিও প্রকল্প কল্পনা করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:82
+#: ../main_window.rst:85
 msgid "Top Track"
 msgstr "শীর্ষ ট্র্যাক"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:82
+#: ../main_window.rst:85
 msgid ""
 "Clips on this track will always be on top and visible. Often watermarks and "
 "titles are placed on higher tracks."
@@ -343,12 +343,12 @@ msgstr ""
 "ওয়াটারমার্ক এবং শিরোনাম উচ্চতর ট্র্যাকে রাখা হয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:83
+#: ../main_window.rst:86
 msgid "Middle Track"
 msgstr "মধ্যবর্তী ট্র্যাক"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:83
+#: ../main_window.rst:86
 msgid ""
 "Clips in the middle (might or might not be visible, depending on what is "
 "above them)"
@@ -357,12 +357,12 @@ msgstr ""
 "হতে পারে)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:84
+#: ../main_window.rst:87
 msgid "Bottom Track"
 msgstr "নিচের ট্র্যাক"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:84
+#: ../main_window.rst:87
 msgid ""
 "Clips on this track will always be on the bottom. Often audio clips are "
 "placed on lower tracks."
@@ -371,7 +371,7 @@ msgstr ""
 "ট্র্যাকে রাখা হয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:94
+#: ../main_window.rst:97
 msgid ""
 "For a beginner-friendly overview of timeline editing (selection, tracks, "
 "keyframes, and common workflows), see :ref:`timeline_ref`."
@@ -380,17 +380,17 @@ msgstr ""
 "কীফ্রেম, এবং সাধারণ ওয়ার্কফ্লো) দেখতে :ref:`timeline_ref` দেখুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:102
+#: ../main_window.rst:105
 msgid "Control Group"
 msgstr "নিয়ন্ত্রণ গ্রুপ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:105
+#: ../main_window.rst:108
 msgid "Add Track"
 msgstr "ট্র্যাক যোগ করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:106
+#: ../main_window.rst:109
 msgid ""
 "Add a new track to the timeline. New projects start with 5 tracks by "
 "default."
@@ -399,21 +399,21 @@ msgstr ""
 "ট্র্যাক দিয়ে শুরু হয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:108
+#: ../main_window.rst:111
 msgid "Undo / Redo"
 msgstr "পূর্বাবস্থা / পুনরায় করা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:109
+#: ../main_window.rst:112
 msgid "Undo or redo your latest timeline edits."
 msgstr "আপনার সর্বশেষ টাইমলাইন সম্পাদনাগুলো পূর্বাবস্থা বা পুনরায় করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:111
+#: ../main_window.rst:114
 msgid "Snap, Retime, Razor"
 msgstr "স্ন্যাপ, রিটাইম, রেজর"
 
-#: ../doc/main_window.rst:112
+#: ../main_window.rst:115
 msgid ""
 "Snapping toggles magnetic alignment. Timing Tool enables retiming by "
 "dragging clip edges. The :ref:`razor_tool_ref` previews and cuts at the "
@@ -424,12 +424,12 @@ msgstr ""
 " এবং কাটিং করে; বের হতে :kbd:`Esc` চাপুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:114
+#: ../main_window.rst:117
 msgid "Add Marker, Next/Prev Marker"
 msgstr "মার্কার যোগ করুন, পরবর্তী/পূর্ববর্তী মার্কার"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:115
+#: ../main_window.rst:118
 msgid ""
 "Add a marker at the playhead and jump to previous or next marker/clip "
 "boundaries."
@@ -438,18 +438,18 @@ msgstr ""
 "সীমানায় যান।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:117
+#: ../main_window.rst:120
 msgid "Center on Playhead"
 msgstr "প্লেহেডে কেন্দ্র করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:118
+#: ../main_window.rst:121
 msgid "Center the visible timeline area around the current playhead position."
 msgstr ""
 "বর্তমান প্লেহেড অবস্থানের চারপাশে দৃশ্যমান টাইমলাইন এলাকা কেন্দ্র করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:121
+#: ../main_window.rst:124
 msgid ""
 "Control the visible timeline range. Drag handles to zoom in/out, drag center"
 " to pan, and double-click to fit timeline. You can also use "
@@ -462,21 +462,21 @@ msgstr ""
 ":kbd:`Ctrl` ধরে মাঝের মাউস বোতাম দিয়ে টেনে মসৃণ জুমিং করতে পারেন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:123
+#: ../main_window.rst:126
 msgid "Track toggles (Lock, Keyframe Panel)"
 msgstr "ট্র্যাক টগলসমূহ (লক, কীফ্রেম প্যানেল)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:124
+#: ../main_window.rst:127
 msgid "Per-track controls such as lock and keyframe panel visibility."
 msgstr ""
 "প্রতিটি ট্র্যাকের নিয়ন্ত্রণ যেমন লক এবং কীফ্রেম প্যানেলের দৃশ্যমানতা।"
 
-#: ../doc/main_window.rst:127
+#: ../main_window.rst:130
 msgid "Common Keyboard Shortcuts"
 msgstr "সাধারণ কীবোর্ড শর্টকাট"
 
-#: ../doc/main_window.rst:128
+#: ../main_window.rst:131
 msgid ""
 "A few shortcuts can help you get around OpenShot and make quick edits. "
 "Timeline selection and editing shortcuts apply when the timeline has "
@@ -491,92 +491,92 @@ msgstr ""
 "হয় এবং প্রথম নিয়ন্ত্রণে প্রবেশ করা যায়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:137
+#: ../main_window.rst:140
 msgid "Action"
 msgstr "কর্ম"
 
-#: ../doc/main_window.rst:138
+#: ../main_window.rst:141
 msgid "Shortcut"
 msgstr "শর্টকাট"
 
-#: ../doc/main_window.rst:139
+#: ../main_window.rst:142
 msgid "Play / pause"
 msgstr "চালান / বিরতি"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:140
+#: ../main_window.rst:143
 msgid ":kbd:`Space`"
 msgstr ":kbd:`Space`"
 
-#: ../doc/main_window.rst:141
+#: ../main_window.rst:144
 msgid "Focus timeline"
 msgstr "টাইমলাইনে ফোকাস করুন"
 
-#: ../doc/main_window.rst:142
+#: ../main_window.rst:145
 msgid ":kbd:`Shift+3`"
 msgstr ":kbd:`Shift+3`"
 
-#: ../doc/main_window.rst:143
+#: ../main_window.rst:146
 msgid "Previous / next frame"
 msgstr "পূর্ববর্তী / পরবর্তী ফ্রেম"
 
-#: ../doc/main_window.rst:144
+#: ../main_window.rst:147
 msgid ":kbd:`Left` / :kbd:`Right`"
 msgstr ":kbd:`Left` / :kbd:`Right`"
 
-#: ../doc/main_window.rst:145
+#: ../main_window.rst:148
 msgid "Focus Project Files / add selected assets at the playhead"
 msgstr "প্রকল্প ফাইলগুলিতে ফোকাস করুন / প্লেহেডে নির্বাচিত সম্পদ যোগ করুন"
 
-#: ../doc/main_window.rst:146
+#: ../main_window.rst:149
 msgid ":kbd:`Shift+1`, then :kbd:`Ctrl+Enter`"
 msgstr ":kbd:`Shift+1`, তারপর :kbd:`Ctrl+Enter`"
 
-#: ../doc/main_window.rst:147
+#: ../main_window.rst:150
 msgid "Select previous / next clip or transition"
 msgstr "পূর্ববর্তী / পরবর্তী ক্লিপ বা ট্রানজিশন নির্বাচন করুন"
 
-#: ../doc/main_window.rst:148
+#: ../main_window.rst:151
 msgid ":kbd:`Ctrl+Left` / :kbd:`Ctrl+Right`"
 msgstr ":kbd:`Ctrl+Left` / :kbd:`Ctrl+Right`"
 
-#: ../doc/main_window.rst:149
+#: ../main_window.rst:152
 msgid "Nudge selection one frame"
 msgstr "নির্বাচন এক ফ্রেম এগিয়ে নিন"
 
-#: ../doc/main_window.rst:150
+#: ../main_window.rst:153
 msgid ":kbd:`,` / :kbd:`.`"
 msgstr ":kbd:`,` / :kbd:`.`"
 
-#: ../doc/main_window.rst:151
+#: ../main_window.rst:154
 msgid "Split selected clips at playhead"
 msgstr "প্লেহেডে নির্বাচিত ক্লিপগুলি ভাগ করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:152
+#: ../main_window.rst:155
 msgid ":kbd:`Ctrl+K`"
 msgstr ":kbd:`Ctrl+K`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:153
+#: ../main_window.rst:156
 msgid "Undo"
 msgstr "পূর্বাবস্থা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:154
+#: ../main_window.rst:157
 msgid ":kbd:`Ctrl+Z`"
 msgstr ":kbd:`Ctrl+Z`"
 
-#: ../doc/main_window.rst:155
+#: ../main_window.rst:158
 msgid "Save project"
 msgstr "প্রকল্প সংরক্ষণ করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:156
+#: ../main_window.rst:159
 msgid ":kbd:`Ctrl+S`"
 msgstr ":kbd:`Ctrl+S`"
 
-#: ../doc/main_window.rst:158
+#: ../main_window.rst:161
 msgid ""
 "See :ref:`keyboard_shortcut_ref` for the full reference, keyboard timeline "
 "editing, and a comparison of common shortcuts in other editors. Customize "
@@ -587,12 +587,12 @@ msgstr ""
 " করতে :guilabel:`Preferences → Keyboard` যান।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:163
+#: ../main_window.rst:166
 msgid "Menu"
 msgstr "মেনু"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:164
+#: ../main_window.rst:167
 msgid ""
 "The following menu options are available on the main window on OpenShot. "
 "Most of these options can be accessed by the keyboard shortcuts mentioned "
@@ -604,33 +604,33 @@ msgstr ""
 "(যেমন macOS) কিছু অপশন পুনঃনামকরণ বা পুনর্বিন্যাস করা হয়েছে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:172
+#: ../main_window.rst:175
 msgid "Menu Name"
 msgstr "মেনুর নাম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:174
+#: ../main_window.rst:177
 msgid "File"
 msgstr "ফাইল"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:176
+#: ../main_window.rst:179
 msgid ":guilabel:`New Project` Create a blank new project."
 msgstr ":guilabel:`নতুন প্রকল্প` একটি নতুন খালি প্রকল্প তৈরি করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:177
+#: ../main_window.rst:180
 msgid ":guilabel:`Open Project` Open an existing project."
 msgstr ":guilabel:`প্রকল্প খুলুন` একটি বিদ্যমান প্রকল্প খুলুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:178
+#: ../main_window.rst:181
 msgid ":guilabel:`Recent Projects` Access recently opened projects."
 msgstr ""
 ":guilabel:`সাম্প্রতিক প্রকল্প` সম্প্রতি খোলা প্রকল্পগুলোতে প্রবেশ করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:179
+#: ../main_window.rst:182
 msgid ""
 ":guilabel:`Recovery` Restore a previously saved version of your current "
 "project."
@@ -639,17 +639,17 @@ msgstr ""
 "পুনরুদ্ধার করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:180
+#: ../main_window.rst:183
 msgid ":guilabel:`Save Project` Save the current project."
 msgstr ":guilabel:`প্রকল্প সংরক্ষণ` বর্তমান প্রকল্প সংরক্ষণ করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:181
+#: ../main_window.rst:184
 msgid ":guilabel:`Import Files` Import media files into the project."
 msgstr ":guilabel:`ফাইল আমদানি` প্রকল্পে মিডিয়া ফাইল আমদানি করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:182
+#: ../main_window.rst:185
 msgid ""
 ":guilabel:`Choose Profile` Select a project profile (*i.e. 1080p @ 30fps, "
 "720p @ 24fps, ...*)."
@@ -657,17 +657,16 @@ msgstr ""
 ":guilabel:`প্রোফাইল নির্বাচন করুন` একটি প্রকল্প প্রোফাইল নির্বাচন করুন "
 "(*যেমন 1080p @ 30fps, 720p @ 24fps, ...*)."
 
-# Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:183
+#: ../main_window.rst:186
 msgid ""
 ":guilabel:`Save Current Frame` Save the current preview video frame as an "
-"image (sometimes represented with a camera icon)."
+"image."
 msgstr ""
-":guilabel:`বর্তমান ফ্রেম সংরক্ষণ` বর্তমান প্রিভিউ ভিডিও ফ্রেম একটি ছবি "
-"হিসেবে সংরক্ষণ করুন (কখনও কখনও ক্যামেরা আইকন দ্বারা চিহ্নিত)।"
+":guilabel:`Save Current Frame` বর্তমান প্রিভিউ ভিডিও ফ্রেমটি একটি চিত্র "
+"হিসেবে সংরক্ষণ করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:184
+#: ../main_window.rst:187
 msgid ""
 ":guilabel:`Import Project` Import another project into the current project "
 "(*Adobe and Final Cut Pro formats partially supported*)."
@@ -676,7 +675,7 @@ msgstr ""
 "(*Adobe এবং Final Cut Pro ফরম্যাট আংশিকভাবে সমর্থিত*)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:185
+#: ../main_window.rst:188
 msgid ""
 ":guilabel:`Export Project` Export the current project to a specified format "
 "(*EDL, Adobe, and Final Cut Pro formats partially supported*)."
@@ -685,28 +684,28 @@ msgstr ""
 "করুন (*EDL, Adobe, এবং Final Cut Pro ফরম্যাট আংশিকভাবে সমর্থিত*)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:186
+#: ../main_window.rst:189
 msgid ":guilabel:`Quit` Exit the application."
 msgstr ":guilabel:`প্রস্থান` অ্যাপ্লিকেশন থেকে বেরিয়ে যান।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:187
+#: ../main_window.rst:190
 msgid "Edit"
 msgstr "সম্পাদনা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:189
+#: ../main_window.rst:192
 msgid ":guilabel:`Undo` Undo the last action."
 msgstr ":guilabel:`পূর্বাবস্থা` শেষ কাজ পূর্বাবস্থায় ফিরিয়ে আনুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:190
+#: ../main_window.rst:193
 msgid ":guilabel:`Redo` Redo the last undone action."
 msgstr ""
 ":guilabel:`পুনরায় করুন` শেষ পূর্বাবস্থায় ফিরিয়ে আনা কাজ পুনরায় করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:191
+#: ../main_window.rst:194
 msgid ""
 ":guilabel:`Clear` Clear the current history or waveform cached data. This "
 "makes the `.osp project` file a much smaller file size."
@@ -715,19 +714,19 @@ msgstr ""
 "এটি `.osp প্রকল্প` ফাইলের আকার অনেক ছোট করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:192
+#: ../main_window.rst:195
 msgid ""
 ":guilabel:`Preferences` Open the preferences dialog to customize settings."
 msgstr ""
 ":guilabel:`পছন্দসমূহ` সেটিংস কাস্টমাইজ করার জন্য পছন্দসমূহ ডায়ালগ খুলুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:193
+#: ../main_window.rst:196
 msgid "Title"
 msgstr "শিরোনাম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:195
+#: ../main_window.rst:198
 msgid ""
 ":guilabel:`Title` Add a SVG vector title to the project. See "
 ":ref:`text_and_titles_ref`."
@@ -736,7 +735,7 @@ msgstr ""
 ":ref:`text_and_titles_ref`।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:196
+#: ../main_window.rst:199
 msgid ""
 ":guilabel:`Animated Title` Add an animated title to the project. See "
 ":ref:`animated_titles_ref`."
@@ -745,11 +744,11 @@ msgstr ""
 "দেখুন :ref:`animated_titles_ref`।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:197
+#: ../main_window.rst:200
 msgid "View"
 msgstr "দৃশ্য"
 
-#: ../doc/main_window.rst:199
+#: ../main_window.rst:202
 msgid ""
 ":guilabel:`Simple View` and :guilabel:`Color View` switch or reset the main "
 "window layout."
@@ -757,7 +756,7 @@ msgstr ""
 ":guilabel:`Simple View` এবং :guilabel:`Color View` প্রধান উইন্ডোর বিন্যাস "
 "পরিবর্তন বা রিসেট করে।"
 
-#: ../doc/main_window.rst:200
+#: ../main_window.rst:203
 msgid ""
 ":guilabel:`My Views` Save, load, update, and delete your own named layouts. "
 "See :ref:`my_views_ref`."
@@ -765,17 +764,17 @@ msgstr ""
 ":guilabel:`My Views` আপনার নিজস্ব নামকৃত বিন্যাস সংরক্ষণ, লোড, আপডেট এবং "
 "মুছে ফেলার জন্য। দেখুন :ref:`my_views_ref`।"
 
-#: ../doc/main_window.rst:201
+#: ../main_window.rst:204
 msgid ":guilabel:`Docks` Show or hide various dockable panels."
 msgstr ":guilabel:`Docks` বিভিন্ন ডকযোগ্য প্যানেল দেখান বা লুকান।"
 
-#: ../doc/main_window.rst:202
+#: ../main_window.rst:205
 msgid ""
 ":guilabel:`Scopes` Show or hide scope docks, or open all scopes at once."
 msgstr ""
 ":guilabel:`Scopes` স্কোপ ডক দেখান বা লুকান, অথবা একসাথে সব স্কোপ খুলুন।"
 
-#: ../doc/main_window.rst:203
+#: ../main_window.rst:206
 msgid ""
 ":guilabel:`Window` Show or hide the main window toolbar, or toggle "
 "fullscreen mode."
@@ -784,33 +783,33 @@ msgstr ""
 " চালু/বন্ধ করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:204
+#: ../main_window.rst:207
 msgid "Help"
 msgstr "সাহায্য"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:206
+#: ../main_window.rst:209
 msgid ":guilabel:`Contents` Open the user guide online."
 msgstr ":guilabel:`বিষয়বস্তু` অনলাইনে ব্যবহারকারী গাইড খুলুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:207
+#: ../main_window.rst:210
 msgid ":guilabel:`Tutorial` Access the built-in tutorial for new users."
 msgstr ""
 ":guilabel:`টিউটোরিয়াল` নতুন ব্যবহারকারীদের জন্য অন্তর্নির্মিত টিউটোরিয়ালে "
 "প্রবেশ করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:208
+#: ../main_window.rst:211
 msgid ":guilabel:`Report a Bug` Report a bug or issue."
 msgstr ":guilabel:`বাগ রিপোর্ট করুন` একটি বাগ বা সমস্যা রিপোর্ট করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:209
+#: ../main_window.rst:212
 msgid ":guilabel:`Ask a Question` Ask a question about the software."
 msgstr ":guilabel:`প্রশ্ন করুন` সফটওয়্যার সম্পর্কে একটি প্রশ্ন করুন।"
 
-#: ../doc/main_window.rst:210
+#: ../main_window.rst:213
 msgid ""
 ":guilabel:`Share Feedback` Open a survey about your experience with "
 "OpenShot."
@@ -818,7 +817,7 @@ msgstr ""
 ":guilabel:`প্রতিক্রিয়া শেয়ার করুন` OpenShot ব্যবহারের অভিজ্ঞতা সম্পর্কে "
 "একটি জরিপ খুলুন।"
 
-#: ../doc/main_window.rst:211
+#: ../main_window.rst:214
 msgid ""
 ":guilabel:`Update Available` Open the download page when a newer version is "
 "available."
@@ -826,17 +825,17 @@ msgstr ""
 ":guilabel:`আপডেট উপলব্ধ` নতুন সংস্করণ উপলব্ধ হলে ডাউনলোড পৃষ্ঠা খুলুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:212
+#: ../main_window.rst:215
 msgid ":guilabel:`Translate` Contribute to translations of the software."
 msgstr ":guilabel:`অনুবাদ করুন` সফটওয়্যারের অনুবাদে অবদান রাখুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:213
+#: ../main_window.rst:216
 msgid ":guilabel:`Donate` Make a donation to support the project."
 msgstr ":guilabel:`দান করুন` প্রকল্পকে সমর্থন করার জন্য দান করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:214
+#: ../main_window.rst:217
 msgid ""
 ":guilabel:`About` View information about the software (version, "
 "contributors, translators, changelog, and supporters)."
@@ -844,11 +843,11 @@ msgstr ""
 ":guilabel:`সম্পর্কে` সফটওয়্যার সম্পর্কে তথ্য দেখুন (সংস্করণ, অবদানকারীরা, "
 "অনুবাদকরা, পরিবর্তনলিপি, এবং সমর্থকরা)।"
 
-#: ../doc/main_window.rst:217
+#: ../main_window.rst:220
 msgid "Notifications"
 msgstr "বিজ্ঞপ্তি"
 
-#: ../doc/main_window.rst:219
+#: ../main_window.rst:222
 msgid ""
 "OpenShot may show a notice near the top of the window when a newer version "
 "is available. Choose :guilabel:`Upgrade` to open the download page, or close"
@@ -862,7 +861,7 @@ msgstr ""
 " এখনও :guilabel:`সাহায্য → আপডেট উপলব্ধ` থেকে ডাউনলোড পৃষ্ঠা খুলতে পারেন "
 "অথবা :kbd:`F9` চাপতে পারেন।"
 
-#: ../doc/main_window.rst:224
+#: ../main_window.rst:227
 msgid ""
 "After your first successful export of each OpenShot release, a notice "
 "invites you to share feedback once you close the Export window. The survey "
@@ -877,33 +876,43 @@ msgstr ""
 ":guilabel:`Help → Share Feedback` নির্বাচন করুন অথবা :kbd:`F8` চাপুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:230
+#: ../main_window.rst:233
 msgid "About OpenShot"
 msgstr "OpenShot সম্পর্কে"
 
-#: ../doc/main_window.rst:231
+#: ../main_window.rst:234
 msgid ""
-"Use :guilabel:`Help→About OpenShot` to check your OpenShot version. Click "
-":guilabel:`Copy` next to the version number to copy a short version and "
-"system details report, including how OpenShot was installed. This is a "
-"useful way to share the information when reporting a bug or asking for help."
+"Use :guilabel:`Help→About OpenShot` to check your OpenShot version, library "
+"versions, and build details."
 msgstr ""
-":guilabel:`সাহায্য→OpenShot সম্পর্কে` ব্যবহার করে আপনার OpenShot সংস্করণ "
-"পরীক্ষা করুন। সংস্করণ নম্বরের পাশে :guilabel:`কপি` ক্লিক করে একটি সংক্ষিপ্ত "
-"সংস্করণ এবং সিস্টেম বিবরণ রিপোর্ট কপি করুন, যার মধ্যে OpenShot কীভাবে ইনস্টল"
-" করা হয়েছে তাও অন্তর্ভুক্ত। বাগ রিপোর্ট করার সময় বা সাহায্য চাইলে তথ্য "
-"শেয়ার করার জন্য এটি একটি কার্যকর উপায়।"
+":guilabel:`Help→About OpenShot` ব্যবহার করে আপনার OpenShot সংস্করণ, "
+"লাইব্রেরি সংস্করণ এবং বিল্ড বিবরণ পরীক্ষা করুন।"
 
-#: ../doc/main_window.rst:236
-msgid "Example output:"
-msgstr "উদাহরণ আউটপুট:"
+#: ../main_window.rst:-1
+msgid ""
+"About OpenShot showing version and build details and the Copy Version Info "
+"button"
+msgstr ""
+"OpenShot সম্পর্কে যা সংস্করণ এবং বিল্ড বিবরণ এবং Copy Version Info বোতাম "
+"প্রদর্শন করে"
+
+#: ../main_window.rst:239
+msgid ""
+"Click :guilabel:`Copy Version Info` to copy a report you can paste into a "
+"bug report or support request. It includes version and system details, cache"
+" and performance settings, and GPU diagnostics to help identify your setup."
+msgstr ""
+":guilabel:`Copy Version Info` ক্লিক করে একটি রিপোর্ট কপি করুন যা আপনি বাগ "
+"রিপোর্ট বা সাপোর্ট অনুরোধে পেস্ট করতে পারেন। এতে সংস্করণ এবং সিস্টেম বিবরণ, "
+"ক্যাশ এবং পারফরম্যান্স সেটিংস, এবং GPU ডায়াগনস্টিক্স অন্তর্ভুক্ত থাকে যা "
+"আপনার সেটআপ সনাক্ত করতে সাহায্য করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:251
+#: ../main_window.rst:246
 msgid "Views"
 msgstr "দৃশ্য"
 
-#: ../doc/main_window.rst:253
+#: ../main_window.rst:248
 msgid ""
 "The OpenShot main window is composed of multiple **docks**. These **docks** "
 "are arranged and snapped together into a grouping that we call a **View**. "
@@ -916,11 +925,11 @@ msgstr ""
 "Views` (ব্যবহারকারী-সংজ্ঞায়িত বিন্যাস)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:258
+#: ../main_window.rst:253
 msgid "Simple View"
 msgstr "সরল দৃশ্য"
 
-#: ../doc/main_window.rst:259
+#: ../main_window.rst:254
 msgid ""
 "This is the **default** view, and is designed to be easy-to-use, especially "
 "for first-time users. It contains :guilabel:`Project Files` on the top left,"
@@ -936,11 +945,11 @@ msgstr ""
 "তাহলে স্ক্রিনের উপরের :guilabel:`View->Simple View` মেনু ব্যবহার করে দ্রুত "
 "সব ডক তাদের ডিফল্ট অবস্থানে রিসেট করতে পারেন।"
 
-#: ../doc/main_window.rst:265
+#: ../main_window.rst:260
 msgid "Color View"
 msgstr "রঙের দৃশ্য"
 
-#: ../doc/main_window.rst:266
+#: ../main_window.rst:261
 msgid ""
 "This view is focused on color correction and scopes. It enlarges the video "
 "preview, hides file-management docks, keeps the timeline and properties "
@@ -953,11 +962,11 @@ msgstr ""
 " :guilabel:`Color Wheels` ডকটি ডান পাশে রাখে, এবং এর নিচে :guilabel:`Luma "
 "Waveform` ও :guilabel:`Histogram` ডকগুলো ট্যাব আকারে একসাথে রাখে।"
 
-#: ../doc/main_window.rst:271
+#: ../main_window.rst:266
 msgid "Recording View"
 msgstr "রেকর্ডিং ভিউ"
 
-#: ../doc/main_window.rst:272
+#: ../main_window.rst:267
 msgid ""
 "This view is focused on creating new recordings inside OpenShot. It shows "
 ":guilabel:`Project Files`, :guilabel:`Video Preview`, :guilabel:`Timeline`, "
@@ -972,7 +981,7 @@ msgstr ""
 "আপনি :guilabel:`View->Docks->Properties` থেকে এটি দেখাতে পারেন রেকর্ডিং "
 "বিন্যাস বিঘ্নিত না করে।"
 
-#: ../doc/main_window.rst:277
+#: ../main_window.rst:272
 msgid ""
 "The :guilabel:`Recording` dock can record microphone audio, screen capture, "
 "webcam video, or combinations of those sources. When screen and webcam are "
@@ -998,11 +1007,11 @@ msgstr ""
 "ছাড়াই। বিস্তারিত জানতে দেখুন :ref:`clip_properties_ref`। সম্পূর্ণ রেকর্ডিং "
 "ওয়ার্কফ্লো এবং সব উৎস বিকল্পের জন্য দেখুন :ref:`recording_ref`।"
 
-#: ../doc/main_window.rst:288
+#: ../main_window.rst:283
 msgid "My Views"
 msgstr "আমার ভিউ"
 
-#: ../doc/main_window.rst:289
+#: ../main_window.rst:284
 msgid ""
 "**My Views** lets you save any dock arrangement as a named layout and recall"
 " it instantly. This is ideal for workflows that require switching between "
@@ -1016,7 +1025,7 @@ msgstr ""
 "লেআউট এবং কেন্দ্রীভূত রঙ গ্রেডিং লেআউট — প্রতিবার ডকগুলো ম্যানুয়ালি "
 "পুনর্বিন্যাস না করেই।"
 
-#: ../doc/main_window.rst:293
+#: ../main_window.rst:288
 msgid ""
 "Each saved view captures the position, size, and visibility of every dock, "
 "as well as the timeline height. Saved views are stored in your project "
@@ -1026,61 +1035,61 @@ msgstr ""
 "টাইমলাইন উচ্চতা ধারণ করে। সংরক্ষিত ভিউগুলো আপনার প্রকল্প সেটিংসে সংরক্ষিত "
 "থাকে এবং সেশন জুড়ে টিকে থাকে।"
 
-#: ../doc/main_window.rst:296
+#: ../main_window.rst:291
 msgid "**View → My Views** menu options:"
 msgstr "**View → My Views** মেনু অপশনসমূহ:"
 
-#: ../doc/main_window.rst:302
+#: ../main_window.rst:297
 msgid "Menu Item"
 msgstr "মেনু আইটেম"
 
-#: ../doc/main_window.rst:304
+#: ../main_window.rst:299
 msgid "List of user-defined views"
 msgstr "ব্যবহারকারী-সংজ্ঞায়িত ভিউগুলোর তালিকা"
 
-#: ../doc/main_window.rst:305
+#: ../main_window.rst:300
 msgid ""
 "Click to restore that layout. The currently active view shows a checkmark."
 msgstr ""
 "সেই লেআউট পুনরুদ্ধার করতে ক্লিক করুন। বর্তমানে সক্রিয় ভিউতে একটি চেকমার্ক "
 "দেখানো হয়।"
 
-#: ../doc/main_window.rst:306
+#: ../main_window.rst:301
 msgid "Update \"*[name]*\""
 msgstr "\"*[name]*\" আপডেট করুন"
 
-#: ../doc/main_window.rst:307
+#: ../main_window.rst:302
 msgid "Save your current dock arrangement over the active view, replacing it."
 msgstr ""
 "সক্রিয় ভিউয়ের উপর আপনার বর্তমান ডক বিন্যাস সংরক্ষণ করুন, এটি প্রতিস্থাপন "
 "করে।"
 
-#: ../doc/main_window.rst:308
+#: ../main_window.rst:303
 msgid "Delete \"*[name]*\""
 msgstr "\"*[name]*\" মুছে ফেলুন"
 
-#: ../doc/main_window.rst:309
+#: ../main_window.rst:304
 msgid "Remove the active view (asks for confirmation first)."
 msgstr "সক্রিয় ভিউ মুছে ফেলুন (প্রথমে নিশ্চিতকরণ চায়)।"
 
-#: ../doc/main_window.rst:310
+#: ../main_window.rst:305
 msgid "Save Current View As..."
 msgstr "বর্তমান ভিউ সংরক্ষণ করুন..."
 
-#: ../doc/main_window.rst:311
+#: ../main_window.rst:306
 msgid "Name and save your current dock arrangement as a new view."
 msgstr ""
 "আপনার বর্তমান ডক বিন্যাস একটি নতুন ভিউ হিসেবে নামকরণ করে সংরক্ষণ করুন।"
 
-#: ../doc/main_window.rst:313
+#: ../main_window.rst:308
 msgid "**Typical workflow:**"
 msgstr "**সাধারণ ওয়ার্কফ্লো:**"
 
-#: ../doc/main_window.rst:315
+#: ../main_window.rst:310
 msgid "Arrange your docks exactly how you like them."
 msgstr "আপনার ডকগুলো ঠিক যেমন চান তেমন সাজান।"
 
-#: ../doc/main_window.rst:316
+#: ../main_window.rst:311
 msgid ""
 "Open :guilabel:`View → My Views → Save Current View As...` and enter a name "
 "(e.g. *\"Audio Mix\"*)."
@@ -1088,7 +1097,7 @@ msgstr ""
 ":guilabel:`View → My Views → Save Current View As...` খুলুন এবং একটি নাম দিন"
 " (যেমন *\"Audio Mix\"*)।"
 
-#: ../doc/main_window.rst:317
+#: ../main_window.rst:312
 msgid ""
 "Later, open :guilabel:`View → My Views` and click the view name to restore "
 "that layout instantly."
@@ -1096,7 +1105,7 @@ msgstr ""
 "পরবর্তীতে, :guilabel:`View → My Views` খুলুন এবং ভিউ নাম ক্লিক করে সেই লেআউট"
 " তৎক্ষণাৎ পুনরুদ্ধার করুন।"
 
-#: ../doc/main_window.rst:318
+#: ../main_window.rst:313
 msgid ""
 "If you adjust the layout and want to keep the changes, choose "
 ":guilabel:`Update \"Audio Mix\"` to overwrite it."
@@ -1105,11 +1114,11 @@ msgstr ""
 ":guilabel:`Update \"Audio Mix\"` নির্বাচন করে ওভাররাইট করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:321
+#: ../main_window.rst:316
 msgid "Docks"
 msgstr "ডকস"
 
-#: ../doc/main_window.rst:322
+#: ../main_window.rst:317
 msgid ""
 "Each widget on the OpenShot main window is contained in a **dock**. These "
 "docks can be dragged and snapped around the main window, and even grouped "
@@ -1126,17 +1135,17 @@ msgstr ""
 ":guilabel:`View->Scopes` এর অধীনে গোষ্ঠীভুক্ত।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:331
+#: ../main_window.rst:326
 msgid "Dock Name"
 msgstr "ডক নাম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:333
+#: ../main_window.rst:328
 msgid "Captions"
 msgstr "ক্যাপশনস"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:334
+#: ../main_window.rst:329
 msgid ""
 "Manage and add captions or subtitles to your video project. Allows you to "
 "create, edit, and manage caption data. See :ref:`caption_effect_ref` effect."
@@ -1146,12 +1155,12 @@ msgstr ""
 ":ref:`caption_effect_ref` ইফেক্ট।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:335
+#: ../main_window.rst:330
 msgid "Effects"
 msgstr "ইফেক্টস"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:336
+#: ../main_window.rst:331
 msgid ""
 "Browse and apply video and audio effects to your video clips. Includes "
 "filters, color adjustments, and special effects. See :ref:`effects_ref`."
@@ -1160,11 +1169,11 @@ msgstr ""
 "ফিল্টার, রঙের সমন্বয় এবং বিশেষ ইফেক্ট অন্তর্ভুক্ত। দেখুন "
 ":ref:`effects_ref`।"
 
-#: ../doc/main_window.rst:337
+#: ../main_window.rst:332
 msgid "Color Wheels"
 msgstr "রঙের চাকা"
 
-#: ../doc/main_window.rst:338
+#: ../main_window.rst:333
 msgid ""
 "Edit Color Grade wheel controls for global, shadows, midtones, and "
 "highlights from a dedicated right-side dock."
@@ -1173,12 +1182,12 @@ msgstr ""
 "গ্রেড চাকা নিয়ন্ত্রণ সম্পাদনা করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:339
+#: ../main_window.rst:334
 msgid "Emojis"
 msgstr "ইমোজিস"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:340
+#: ../main_window.rst:335
 msgid ""
 "Add emoji graphics to your video project. Choose from a variety of emojis to"
 " enhance your video content."
@@ -1186,33 +1195,33 @@ msgstr ""
 "আপনার ভিডিও প্রজেক্টে ইমোজি গ্রাফিক্স যোগ করুন। আপনার ভিডিও কন্টেন্ট উন্নত "
 "করতে বিভিন্ন ইমোজি থেকে নির্বাচন করুন।"
 
-#: ../doc/main_window.rst:341
+#: ../main_window.rst:336
 msgid "Histogram"
 msgstr "হিস্টোগ্রাম"
 
-#: ../doc/main_window.rst:342
+#: ../main_window.rst:337
 msgid ""
 "Analyze the tonal and channel distribution of the current preview frame."
 msgstr "বর্তমান প্রিভিউ ফ্রেমের টোনাল এবং চ্যানেল বণ্টন বিশ্লেষণ করুন।"
 
-#: ../doc/main_window.rst:343
+#: ../main_window.rst:338
 msgid "Luma Waveform"
 msgstr "লুমা ওয়েভফর্ম"
 
-#: ../doc/main_window.rst:344
+#: ../main_window.rst:339
 msgid "Analyze brightness distribution across the current preview frame."
 msgstr "বর্তমান প্রিভিউ ফ্রেম জুড়ে উজ্জ্বলতার বণ্টন বিশ্লেষণ করুন।"
 
-#: ../doc/main_window.rst:345
+#: ../main_window.rst:340
 msgid "Audio Levels"
 msgstr "অডিও স্তর"
 
-#: ../doc/main_window.rst:346
+#: ../main_window.rst:341
 msgid "Monitor audio level scope data for the current preview frame."
 msgstr "বর্তমান প্রিভিউ ফ্রেমের অডিও স্তর স্কোপ ডেটা পর্যবেক্ষণ করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:348
+#: ../main_window.rst:343
 msgid ""
 "View and manage all the media files imported into your project. Organize, "
 "filter, and tag video, audio, and image files. See :ref:`files_ref`."
@@ -1221,12 +1230,12 @@ msgstr ""
 "অডিও, এবং ইমেজ ফাইল সংগঠিত, ফিল্টার এবং ট্যাগ করুন। দেখুন :ref:`files_ref`।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:349
+#: ../main_window.rst:344
 msgid "Properties"
 msgstr "গুণাবলী"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:350
+#: ../main_window.rst:345
 msgid ""
 "View and edit the properties of a selected effect, transition, or clip. "
 "Adjust settings such as duration, size, position, etc... See "
@@ -1236,11 +1245,11 @@ msgstr ""
 "সময়কাল, আকার, অবস্থান ইত্যাদি সেটিংস সমন্বয় করুন। দেখুন "
 ":ref:`clip_properties_ref`।"
 
-#: ../doc/main_window.rst:351
+#: ../main_window.rst:346
 msgid "Recording"
 msgstr "রেকর্ডিং"
 
-#: ../doc/main_window.rst:352
+#: ../main_window.rst:347
 msgid ""
 "Record microphone audio, screen video, webcam video, or combined recordings."
 " See :ref:`recording_ref`."
@@ -1249,12 +1258,12 @@ msgstr ""
 "করুন। দেখুন :ref:`recording_ref`।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:353
+#: ../main_window.rst:348
 msgid "Transitions"
 msgstr "ট্রানজিশনস"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:354
+#: ../main_window.rst:349
 msgid ""
 "Browse and apply transitions between video clips. Choose from a variety of "
 "transition wipes to create smooth changes between scenes. See "
@@ -1265,12 +1274,12 @@ msgstr ""
 ":ref:`transitions_ref`।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:355
+#: ../main_window.rst:350
 msgid "Video Preview"
 msgstr "ভিডিও প্রিভিউ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:356
+#: ../main_window.rst:351
 msgid ""
 "Preview the current state of your video project. Allows you to play back and"
 " review your edits in real-time. See :ref:`playback_ref`."
@@ -1279,7 +1288,7 @@ msgstr ""
 "সম্পাদনাগুলো প্লে ব্যাক এবং পর্যালোচনা করার সুযোগ দেয়। দেখুন "
 ":ref:`playback_ref`।"
 
-#: ../doc/main_window.rst:358
+#: ../main_window.rst:353
 msgid ""
 "If you have accidentally closed or moved a dock and can no longer find it, "
 "there are a couple easy solutions. First, you can use the "
@@ -1293,6 +1302,41 @@ msgstr ""
 ":guilabel:`View->Simple View` মেনু অপশন ব্যবহার করে ভিউকে তার ডিফল্ট "
 "অবস্থায় ফিরিয়ে আনতে পারেন। অথবা আপনি :guilabel:`View->Docks->...` মেনু "
 "ব্যবহার করে প্রধান উইন্ডোতে নির্দিষ্ট ডক উইজেট দেখানো বা লুকাতে পারেন।"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Track"
+#~ msgstr "ট্র্যাক"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Track area containing the track name, track menu, and per-track controls "
+#~ "such as lock and keyframe panel icons."
+#~ msgstr ""
+#~ "ট্র্যাকের নাম, ট্র্যাক মেনু, এবং প্রতিটি ট্র্যাকের নিয়ন্ত্রণ যেমন লক এবং "
+#~ "কীফ্রেম প্যানেল আইকনসহ ট্র্যাক এলাকা।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ ":guilabel:`Save Current Frame` Save the current preview video frame as an "
+#~ "image (sometimes represented with a camera icon)."
+#~ msgstr ""
+#~ ":guilabel:`বর্তমান ফ্রেম সংরক্ষণ` বর্তমান প্রিভিউ ভিডিও ফ্রেম একটি ছবি "
+#~ "হিসেবে সংরক্ষণ করুন (কখনও কখনও ক্যামেরা আইকন দ্বারা চিহ্নিত)।"
+
+#~ msgid ""
+#~ "Use :guilabel:`Help→About OpenShot` to check your OpenShot version. Click "
+#~ ":guilabel:`Copy` next to the version number to copy a short version and "
+#~ "system details report, including how OpenShot was installed. This is a "
+#~ "useful way to share the information when reporting a bug or asking for help."
+#~ msgstr ""
+#~ ":guilabel:`সাহায্য→OpenShot সম্পর্কে` ব্যবহার করে আপনার OpenShot সংস্করণ "
+#~ "পরীক্ষা করুন। সংস্করণ নম্বরের পাশে :guilabel:`কপি` ক্লিক করে একটি সংক্ষিপ্ত "
+#~ "সংস্করণ এবং সিস্টেম বিবরণ রিপোর্ট কপি করুন, যার মধ্যে OpenShot কীভাবে ইনস্টল"
+#~ " করা হয়েছে তাও অন্তর্ভুক্ত। বাগ রিপোর্ট করার সময় বা সাহায্য চাইলে তথ্য "
+#~ "শেয়ার করার জন্য এটি একটি কার্যকর উপায়।"
+
+#~ msgid "Example output:"
+#~ msgstr "উদাহরণ আউটপুট:"
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

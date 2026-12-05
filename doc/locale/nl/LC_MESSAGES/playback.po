@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:23
+#: ../playback.rst:23
 msgid "Playback"
 msgstr "Weergave"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:24
+#: ../playback.rst:24
 msgid ""
 "The preview window is where video & audio playback takes place in OpenShot "
 "Video Editor. The preview window utilizes real-time video rendering, "
@@ -41,7 +41,7 @@ msgstr ""
 "ook een van de meest belastende processen voor je CPU en vereist een moderne"
 " computer en enkele redelijke aannames en factoren (hieronder vermeld)."
 
-#: ../doc/playback.rst:29
+#: ../playback.rst:29
 msgid ""
 "To watch a file or choose a section before adding it to the timeline, right-"
 "click it in Project Files and choose :guilabel:`Preview File` or "
@@ -53,40 +53,37 @@ msgstr ""
 ":guilabel:`Bestand Splitsen`. Zie :ref:`source_preview_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:34
+#: ../playback.rst:34
 msgid "Real-Time Preview"
 msgstr "Realtime Voorbeeld"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:35
+#: ../playback.rst:35
 msgid ""
-"Many factors affect how smoothly the **real-time video preview** can "
-"playback on your computer. This requires a fast, modern multi-threaded CPU, "
-"lots of RAM (memory), and a modern GPU. We have listed many of the important"
-" factors below."
+"Many factors affect how smoothly the **real-time video preview** plays, "
+"including CPU speed, available memory, and GPU support. The important "
+"factors are listed below."
 msgstr ""
-"Veel factoren beïnvloeden hoe soepel de **realtime video-voorbeeldweergave**"
-" op je computer kan afspelen. Dit vereist een snelle, moderne multi-threaded"
-" CPU, veel RAM (geheugen) en een moderne GPU. We hebben hieronder veel van "
-"de belangrijke factoren opgesomd."
+"Veel factoren beïnvloeden hoe soepel de **real-time videovoorvertoning** "
+"afspeelt, waaronder CPU-snelheid, beschikbare geheugen en GPU-ondersteuning."
+" De belangrijkste factoren staan hieronder vermeld."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:42
+#: ../playback.rst:42
 msgid "Factor"
 msgstr "Factor"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:42 ../doc/playback.rst:101
+#: ../playback.rst:42 ../playback.rst:116
 msgid "Description"
 msgstr "Beschrijving"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:44
+#: ../playback.rst:44
 msgid "CPU"
 msgstr "CPU"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:44
+#: ../playback.rst:44
 msgid ""
 "If your CPU is too slow or has too few cores, you will likely experience a "
 "slow, choppy preview. We recommend installing OpenShot on fairly modern "
@@ -99,12 +96,12 @@ msgstr ""
 " meer details over de hardwarevereisten voor OpenShot Video Editor."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:47
+#: ../playback.rst:47
 msgid "Memory"
 msgstr "Geheugen"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:47
+#: ../playback.rst:47
 msgid ""
 "If your available RAM memory is too limited, you will likely see huge drops "
 "in real-time performance, and your entire system will lag. We recommend "
@@ -117,159 +114,121 @@ msgstr ""
 ":ref:`min_system_req_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:50
+#: ../playback.rst:50
 msgid "Cache"
 msgstr "Cache"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:50
+#: ../playback.rst:50
 msgid ""
-"Your cache settings in the OpenShot Preferences are very important for "
-"determining how many frames to processes in advance. A value too low or too "
-"high can cause lag during the real-time video preview. The cache is also "
-"related to the available RAM. The higher the cache values, the more RAM and "
-"CPU is needed. We recommend experimenting with the Cache Preferences in "
-"OpenShot if you are experiencing issues with smooth playback. This same "
-"caching system also prepares frames ahead of time during export, speeding up"
-" the final render. See :ref:`preferences_cache_ref`."
+"Caching prepares frames ahead of playback. It can absorb short slowdowns, "
+"but cannot sustain smooth playback if frames take too long to render. Vulkan"
+" can keep video frames in GPU memory; CPU processing uses system RAM. See "
+":ref:`preferences_cache_ref` for memory budgets and buffering controls."
 msgstr ""
-"Je cache-instellingen in de OpenShot-voorkeuren zijn erg belangrijk om te "
-"bepalen hoeveel frames vooraf verwerkt worden. Een te lage of te hoge waarde"
-" kan vertraging veroorzaken tijdens de realtime video-voorbeeldweergave. De "
-"cache is ook gerelateerd aan het beschikbare RAM. Hoe hoger de cachewaarden,"
-" hoe meer RAM en CPU nodig is. We raden aan te experimenteren met de cache-"
-"voorkeuren in OpenShot als je problemen hebt met vloeiende weergave. "
-"Ditzelfde cachesysteem bereidt ook frames vooraf voor tijdens het "
-"exporteren, wat de uiteindelijke rendering versnelt. Zie "
-":ref:`preferences_cache_ref`."
+"Caching bereidt frames voor op afspelen. Het kan korte vertragingen "
+"opvangen, maar kan geen vloeiende weergave garanderen als frames te lang "
+"duren om te renderen. Vulkan kan videoframes in GPU-geheugen houden; CPU-"
+"verwerking gebruikt systeem-RAM. Zie :ref:`preferences_cache_ref` voor "
+"geheugenbudgetten en bufferinstellingen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:56
+#: ../playback.rst:53
 msgid "Preview Size"
 msgstr "Voorbeeldgrootte"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:56
+#: ../playback.rst:53
 msgid ""
 "The height x width of your preview dock (widget) is very important for "
 "smooth real-time previews. The larger the window size, the more pixels must "
-"be rendered per frame, and the more CPU and RAM are required. It is "
-"recommended to keep reducing the preview window size until you achieve "
-"smooth video playback. On a slower computer, the preview window size might "
-"need to be very small for real-time previews (i.e. 320 x 240)."
+"be rendered per frame, and the more CPU and RAM are required, along with GPU"
+" memory when using Vulkan. It is recommended to keep reducing the preview "
+"window size until you achieve smooth video playback. On a slower computer, "
+"the preview window size might need to be very small for real-time previews "
+"(i.e. 320 x 240)."
 msgstr ""
-"De hoogte x breedte van je voorbeelddock (widget) is erg belangrijk voor "
-"vloeiende realtime voorbeelden. Hoe groter het venster, hoe meer pixels per "
-"frame gerenderd moeten worden, en hoe meer CPU en RAM nodig zijn. Het wordt "
-"aanbevolen om de grootte van het voorbeeldvenster te blijven verkleinen "
-"totdat je vloeiende videoweergave bereikt. Op een langzamere computer moet "
-"het voorbeeldvenster mogelijk erg klein zijn voor realtime voorbeelden "
-"(bijv. 320 x 240)."
+"De hoogte x breedte van uw preview dock (widget) is erg belangrijk voor "
+"vloeiende realtime previews. Hoe groter het venster, hoe meer pixels per "
+"frame moeten worden gerenderd, en hoe meer CPU en RAM nodig zijn, samen met "
+"GPU-geheugen bij gebruik van Vulkan. Het wordt aanbevolen om de preview "
+"venstergrootte te blijven verkleinen totdat u vloeiende videoweergave "
+"bereikt. Op een langzamere computer moet het preview venster mogelijk erg "
+"klein zijn voor realtime previews (bijv. 320 x 240)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:61
+#: ../playback.rst:58
 msgid "Profile"
 msgstr "Profiel"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:61
+#: ../playback.rst:58
 msgid ""
-"Your project profile determines which size (width x height) and frame rate "
-"(FPS) are used during both playback and exporting. For example, if you are "
-"using a FHD 1920x1080 sized profile, you can also choose a smaller profile "
-"with the same aspect ratio (``16x9`` in this example), to improve the "
-"preview speed on slower computers. See :ref:`profiles_ref` for more "
-"information on available profiles."
+"Choose the project profile for your intended video. To improve editing "
+"speed, try a smaller preview or optimized videos before changing the "
+"project's resolution or frame rate. See :ref:`profiles_ref`."
 msgstr ""
-"Je projectprofiel bepaalt welke grootte (breedte x hoogte) en frame rate "
-"(FPS) worden gebruikt tijdens zowel weergave als exporteren. Bijvoorbeeld, "
-"als je een FHD 1920x1080 profiel gebruikt, kun je ook een kleiner profiel "
-"met dezelfde beeldverhouding (``16x9`` in dit voorbeeld) kiezen om de "
-"voorbeeldsnelheid op langzamere computers te verbeteren. Zie "
-":ref:`profiles_ref` voor meer informatie over beschikbare profielen."
+"Kies het projectprofiel voor uw beoogde video. Om de bewerksnelheid te "
+"verbeteren, probeer eerst een kleinere preview of geoptimaliseerde video's "
+"voordat u de resolutie of het aantal frames per seconde van het project "
+"wijzigt. Zie :ref:`profiles_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:65
+#: ../playback.rst:60
 msgid "FPS (Frame Rate)"
 msgstr "FPS (Framesnelheid)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:65
+#: ../playback.rst:60
 msgid ""
 "The FPS of your project is also very important, and a large factor for "
 "smooth video playback. For example, a 60 FPS video must render twice the "
-"number of frames, compared to a 30 FPS video. If you are experiencing slow "
-"downs in real-time performance, it can be helpful to reduce your project's "
-"FPS to a lower value, such as 30 or 24."
+"number of frames, compared to a 30 FPS video. Choose a lower project FPS "
+"only if it suits your final video; it changes how smooth motion looks."
 msgstr ""
-"De FPS van je project is ook erg belangrijk en een grote factor voor "
-"vloeiende videoweergave. Bijvoorbeeld, een 60 FPS-video moet twee keer "
-"zoveel frames renderen vergeleken met een 30 FPS-video. Als je vertragingen "
-"ervaart in realtime prestaties, kan het helpen om de FPS van je project te "
-"verlagen naar een lagere waarde, zoals 30 of 24."
+"De FPS van uw project is ook erg belangrijk en een grote factor voor "
+"vloeiende videoweergave. Bijvoorbeeld, een video van 60 FPS moet twee keer "
+"zoveel frames renderen als een video van 30 FPS. Kies een lagere FPS voor "
+"het project alleen als dit past bij uw uiteindelijke video; het verandert "
+"hoe vloeiend beweging eruitziet."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:69
+#: ../playback.rst:63
 msgid "Matching Rates"
 msgstr "Overeenkomende Snelheden"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:69
+#: ../playback.rst:63
 msgid ""
-"It is very important to match your source assets FPS and Sample Rate with "
-"your Project FPS and Project sample rate. If either rate does not match "
-"exactly, it requires lots of additional CPU and RAM for OpenShot to "
-"normalize the mismatching rates. This can lead to audio pops, mis-"
-"alignments, duplicate frames, and extra lag in the real-time video preview. "
-"You can right-click a file and choose :guilabel:`File Properties`, to "
-"inspect the source asset rates, and ensure they match your Project settings "
-"(shown at the top of OpenShot). See :ref:`file_properties_ref`."
-msgstr ""
-"Het is erg belangrijk om de FPS en samplefrequentie van je bronbestanden te "
-"laten overeenkomen met de FPS en samplefrequentie van je project. Als een "
-"van beide niet exact overeenkomt, vereist OpenShot veel extra CPU en RAM om "
-"de niet-overeenkomende snelheden te normaliseren. Dit kan leiden tot audio-"
-"popgeluiden, verkeerde uitlijningen, dubbele frames en extra vertraging in "
-"de realtime video-voorbeeldweergave. Je kunt met de rechtermuisknop op een "
-"bestand klikken en :guilabel:`Bestandseigenschappen` kiezen om de snelheden "
-"van de bronbestanden te controleren en te zorgen dat ze overeenkomen met je "
-"projectinstellingen (bovenaan OpenShot weergegeven). Zie "
+"OpenShot converts source frame rates and audio sample rates to the project "
+"settings when needed. Matching your main footage can reduce conversion work."
+" Check source rates under :guilabel:`File Properties`; see "
 ":ref:`file_properties_ref`."
+msgstr ""
+"OpenShot zet bronframefrequenties en audio-samplefrequenties om naar de "
+"projectinstellingen indien nodig. Het afstemmen op uw hoofdbeeldmateriaal "
+"kan conversiewerk verminderen. Controleer de bronfrequenties onder "
+":guilabel:`Bestandseigenschappen`; zie :ref:`file_properties_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:75
+#: ../playback.rst:66
 msgid "Source Assets"
 msgstr "Bronbestanden"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:75
+#: ../playback.rst:66
 msgid ""
-"For example, if you are editing 4K 60 FPS source assets, this is likely "
-"going to put a strain on your system. A common solution is using another "
-"tool (such as FFmpeg) to create a copy (or proxy) of all your source assets,"
-" at a lower resolution (and maybe even a lower FPS). It is recommended to "
-"keep these proxy video files in their own folder, separate from the original"
-" video files. Once you have completed your video editing with the proxy "
-"files, simply copy/paste your `*.osp` project file back into the original "
-"folder, and export the higher quality, original files."
+"Large or difficult-to-decode videos, such as 4K 60 FPS footage, can strain "
+"your system. Use :guilabel:`Optimize` or :guilabel:`File → Auto-Optimize` to"
+" create smaller editing copies. Exports still use the originals. See "
+":ref:`optimize_ref`."
 msgstr ""
-"Als je bijvoorbeeld 4K 60 FPS bronbestanden bewerkt, zal dit waarschijnlijk "
-"een zware belasting voor je systeem zijn. Een veelgebruikte oplossing is het"
-" gebruik van een ander hulpmiddel (zoals FFmpeg) om een kopie (of proxy) van"
-" al je bronbestanden te maken, met een lagere resolutie (en misschien zelfs "
-"een lagere FPS). Het wordt aanbevolen om deze proxy-videobestanden in een "
-"eigen map te bewaren, gescheiden van de originele videobestanden. Zodra je "
-"klaar bent met het bewerken van je video met de proxy-bestanden, "
-"kopieer/plak je eenvoudig je `*.osp` projectbestand terug in de originele "
-"map en exporteer je de hogere kwaliteit, originele bestanden."
+"Grote of moeilijk te decoderen video's, zoals 4K 60 FPS-opnamen, kunnen uw "
+"systeem belasten. Gebruik :guilabel:`Optimaliseren` of :guilabel:`Bestand → "
+"Auto-optimaliseren` om kleinere bewerkingskopieën te maken. Exporten "
+"gebruiken nog steeds de originele bestanden. Zie :ref:`optimize_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:81 ../doc/playback.rst:105
+#: ../playback.rst:69 ../playback.rst:120
 msgid "Audio Device"
 msgstr "Audiapparaat"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:81
+#: ../playback.rst:69
 msgid ""
 "If you are still having issues with audio lag or sync, please verify you are"
 " using the correct :guilabel:`Playback Audio Device` for playback (in the "
@@ -300,13 +259,97 @@ msgstr ""
 "verlagen (of verhogen) voor een soepele en vertragingvrije audio-weergave. "
 "Start OpenShot opnieuw op nadat u de audio-instellingen hebt gewijzigd."
 
+#: ../playback.rst:83
+msgid "GPU Inspector"
+msgstr "GPU-inspecteur"
+
+#: ../playback.rst:85
+msgid ""
+"Click the GPU indicator below the preview to open :guilabel:`GPU Inspector`."
+" It shows the selected GPU and which tasks use it. Play a few seconds to "
+"collect results. :guilabel:`Reset` clears the measurements."
+msgstr ""
+"Klik op de GPU-indicator onder de preview om :guilabel:`GPU-inspecteur` te "
+"openen. Het toont de geselecteerde GPU en welke taken deze gebruiken. Speel "
+"een paar seconden af om resultaten te verzamelen. :guilabel:`Reset` wist de "
+"metingen."
+
+#: ../playback.rst:-1
+msgid "GPU Inspector's processing stages and transfer counters"
+msgstr "Verwerkingsfasen en overdrachtstellers van de GPU-inspecteur"
+
+#: ../playback.rst:91
+msgid ""
+"**Read / Decode** shows GPU video decoding; **Process / Render** shows GPU "
+"video rendering."
+msgstr ""
+"**Lezen / Decoderen** toont GPU-videodecodering; **Verwerken / Renderen** "
+"toont GPU-videorendering."
+
+#: ../playback.rst:92
+msgid ""
+"**Copy-free** shows how much measured work avoids image transfers between "
+"GPU and CPU."
+msgstr ""
+"**Kopieervrij** toont hoeveel gemeten werk beeldoverdrachten tussen GPU en "
+"CPU vermijdt."
+
+#: ../playback.rst:93
+msgid ""
+"**Display** shows GPU presentation of the preview. During export, **Encode**"
+" replaces Display."
+msgstr ""
+"**Weergave** toont de GPU-presentatie van de preview. Tijdens export "
+"vervangt **Coderen** Weergave."
+
+#: ../playback.rst:95
+msgid ""
+"Green indicates mostly GPU work, amber indicates CPU involvement, and gray "
+"means there is not enough data yet or measurements are unavailable. These "
+"percentages describe observed work, not GPU load or a speed increase. "
+":guilabel:`Readbacks` copy images from GPU to CPU; :guilabel:`Uploads` copy "
+"images in the other direction. Software-decoded video, images, and changing "
+"text can need uploads, so CPU involvement is not automatically a problem."
+msgstr ""
+"Groen geeft voornamelijk GPU-werk aan, amber duidt op CPU-betrokkenheid, en "
+"grijs betekent dat er nog niet genoeg gegevens zijn of dat metingen niet "
+"beschikbaar zijn. Deze percentages beschrijven waargenomen werk, niet de "
+"GPU-belasting of een snelheidsverhoging. :guilabel:`Readbacks` kopiëren "
+"beelden van GPU naar CPU; :guilabel:`Uploads` kopiëren beelden in de andere "
+"richting. Software-gedecodeerde video, afbeeldingen en veranderende tekst "
+"kunnen uploads vereisen, dus CPU-betrokkenheid is niet automatisch een "
+"probleem."
+
+#: ../playback.rst:100
+msgid ""
+"**CPU decoding can be normal**, including for some videos on Intel GPUs. "
+"Effects may still use the GPU. See :ref:`gpu_intel_compatibility_ref`. For a"
+" CPU-backed **Display** stage on a multi-GPU laptop, see "
+":ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"**CPU-decodering kan normaal zijn**, ook voor sommige video's op Intel "
+"GPU's. Effecten kunnen nog steeds de GPU gebruiken. Zie "
+":ref:`gpu_intel_compatibility_ref`. Voor een CPU-ondersteunde "
+"**Weergave**-fase op een laptop met meerdere GPU's, zie "
+":ref:`gpu_hybrid_graphics_ref`."
+
+#: ../playback.rst:104
+msgid ""
+"GPU video processing does not move audio processing or initial tracking and "
+"object analysis onto Vulkan. Those tasks can still use the CPU or their own "
+"processing-device settings."
+msgstr ""
+"GPU-videobewerking verplaatst de audiobewerking of de initiële tracking en "
+"objectanalyse niet naar Vulkan. Die taken kunnen nog steeds de CPU of hun "
+"eigen verwerkingsapparaatinstellingen gebruiken."
+
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:93
+#: ../playback.rst:108
 msgid "Audio Troubleshooting"
 msgstr "Audioproblemen oplossen"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:94
+#: ../playback.rst:109
 msgid ""
 "If you are still experiencing audio related issues, and the above real-time "
 "playback factors did not resolve your issue, here are some additional "
@@ -317,17 +360,17 @@ msgstr ""
 "aanvullende stappen voor probleemoplossing die u kunt proberen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:101
+#: ../playback.rst:116
 msgid "Step"
 msgstr "Stap"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:103
+#: ../playback.rst:118
 msgid "Latest Daily Build"
 msgstr "Laatste dagelijkse build"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:103
+#: ../playback.rst:118
 msgid ""
 "Verify you are running the latest daily build of OpenShot: "
 "https://www.openshot.org/download#daily"
@@ -336,17 +379,17 @@ msgstr ""
 "https://www.openshot.org/download#daily"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:104
+#: ../playback.rst:119
 msgid "Clean Install"
 msgstr "Schone installatie"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:104
+#: ../playback.rst:119
 msgid "See :ref:`preferences_reset_ref` for a clean install"
 msgstr "Zie :ref:`preferences_reset_ref` voor een schone installatie"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:105
+#: ../playback.rst:120
 msgid ""
 "Check that the Playback Audio Device is set correctly for your sound output "
 "under Preferences in the Preview tab. Restart OpenShot after changing the "
@@ -368,12 +411,12 @@ msgstr ""
 "instellingen). Zie :ref:`preferences_preview_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:111
+#: ../playback.rst:126
 msgid "Audio Buffer Size"
 msgstr "Grootte van de audiobuffer"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:111
+#: ../playback.rst:126
 msgid ""
 "The audio buffer size is the amount of audio samples which must first be "
 "buffered in OpenShot before audio playback can begin. If this value is too "
@@ -396,12 +439,12 @@ msgstr ""
 "lag-vrije audio. Het bereik is 128 tot 4096."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:117
+#: ../playback.rst:132
 msgid "Sample Rate"
 msgstr "Samplefrequentie"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:117
+#: ../playback.rst:132
 msgid ""
 "Ensure that the `Default Audio Sample Rate` and `Default Audio Channels` on "
 "the Preview tab of the Preferences window match your hardware. You can also "
@@ -415,12 +458,12 @@ msgstr ""
 ":ref:`preferences_preview_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:120
+#: ../playback.rst:135
 msgid "Volume"
 msgstr "Volume"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:120
+#: ../playback.rst:135
 msgid ""
 "Ensure that the volume does not exceed 100% on overlapping clips (such as an"
 " audio track combined with a video track). Lower the volume on individual "
@@ -431,12 +474,12 @@ msgstr ""
 "van individuele clips indien nodig. Zie :ref:`clip_volume_mixing_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:122
+#: ../playback.rst:137
 msgid "Headphones"
 msgstr "Koptelefoon"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:122
+#: ../playback.rst:137
 msgid ""
 "If you're using headphones, plug them in before starting OpenShot. Launching"
 " OpenShot with no speakers, headphones, or valid audio playback device can "
@@ -447,12 +490,12 @@ msgstr ""
 "kan ervoor zorgen dat OpenShot vastloopt tijdens het afspelen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:124
+#: ../playback.rst:139
 msgid "OS Updates"
 msgstr "Besturingssysteemupdates"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:124
+#: ../playback.rst:139
 msgid ""
 "Update your operating system and any pending security updates. Some audio "
 "issues, especially audio device specific issues, can be resolved with an "
@@ -462,11 +505,11 @@ msgstr ""
 "Sommige audio-problemen, vooral apparaat-specifieke, kunnen worden opgelost "
 "met een besturingssysteemupdate."
 
-#: ../doc/playback.rst:129
+#: ../playback.rst:144
 msgid "Smoother playback with optimized videos"
 msgstr "Vloeiendere weergave met geoptimaliseerde video's"
 
-#: ../doc/playback.rst:130
+#: ../playback.rst:145
 msgid ""
 "If your source videos are difficult to play smoothly, enable "
 ":menuselection:`File --> Auto-Optimize`. OpenShot identifies videos on your "
@@ -485,7 +528,7 @@ msgstr ""
 "bewerken terwijl kopieën worden gemaakt; exporteren gebruikt nog steeds uw "
 "originele bestanden."
 
-#: ../doc/playback.rst:137
+#: ../playback.rst:152
 msgid ""
 "See :ref:`optimize_ref` for the banner, progress indicators, and manual "
 "optimization options, or :ref:`preferences_optimize_ref` to adjust the "
@@ -494,3 +537,126 @@ msgstr ""
 "Zie :ref:`optimize_ref` voor de banner, voortgangsindicatoren en handmatige "
 "optimalisatie-opties, of :ref:`preferences_optimize_ref` om de drempel en "
 "standaardgedrag aan te passen."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Many factors affect how smoothly the **real-time video preview** can "
+#~ "playback on your computer. This requires a fast, modern multi-threaded CPU, "
+#~ "lots of RAM (memory), and a modern GPU. We have listed many of the important"
+#~ " factors below."
+#~ msgstr ""
+#~ "Veel factoren beïnvloeden hoe soepel de **realtime video-voorbeeldweergave**"
+#~ " op je computer kan afspelen. Dit vereist een snelle, moderne multi-threaded"
+#~ " CPU, veel RAM (geheugen) en een moderne GPU. We hebben hieronder veel van "
+#~ "de belangrijke factoren opgesomd."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Your cache settings in the OpenShot Preferences are very important for "
+#~ "determining how many frames to processes in advance. A value too low or too "
+#~ "high can cause lag during the real-time video preview. The cache is also "
+#~ "related to the available RAM. The higher the cache values, the more RAM and "
+#~ "CPU is needed. We recommend experimenting with the Cache Preferences in "
+#~ "OpenShot if you are experiencing issues with smooth playback. This same "
+#~ "caching system also prepares frames ahead of time during export, speeding up"
+#~ " the final render. See :ref:`preferences_cache_ref`."
+#~ msgstr ""
+#~ "Je cache-instellingen in de OpenShot-voorkeuren zijn erg belangrijk om te "
+#~ "bepalen hoeveel frames vooraf verwerkt worden. Een te lage of te hoge waarde"
+#~ " kan vertraging veroorzaken tijdens de realtime video-voorbeeldweergave. De "
+#~ "cache is ook gerelateerd aan het beschikbare RAM. Hoe hoger de cachewaarden,"
+#~ " hoe meer RAM en CPU nodig is. We raden aan te experimenteren met de cache-"
+#~ "voorkeuren in OpenShot als je problemen hebt met vloeiende weergave. "
+#~ "Ditzelfde cachesysteem bereidt ook frames vooraf voor tijdens het "
+#~ "exporteren, wat de uiteindelijke rendering versnelt. Zie "
+#~ ":ref:`preferences_cache_ref`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The height x width of your preview dock (widget) is very important for "
+#~ "smooth real-time previews. The larger the window size, the more pixels must "
+#~ "be rendered per frame, and the more CPU and RAM are required. It is "
+#~ "recommended to keep reducing the preview window size until you achieve "
+#~ "smooth video playback. On a slower computer, the preview window size might "
+#~ "need to be very small for real-time previews (i.e. 320 x 240)."
+#~ msgstr ""
+#~ "De hoogte x breedte van je voorbeelddock (widget) is erg belangrijk voor "
+#~ "vloeiende realtime voorbeelden. Hoe groter het venster, hoe meer pixels per "
+#~ "frame gerenderd moeten worden, en hoe meer CPU en RAM nodig zijn. Het wordt "
+#~ "aanbevolen om de grootte van het voorbeeldvenster te blijven verkleinen "
+#~ "totdat je vloeiende videoweergave bereikt. Op een langzamere computer moet "
+#~ "het voorbeeldvenster mogelijk erg klein zijn voor realtime voorbeelden "
+#~ "(bijv. 320 x 240)."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Your project profile determines which size (width x height) and frame rate "
+#~ "(FPS) are used during both playback and exporting. For example, if you are "
+#~ "using a FHD 1920x1080 sized profile, you can also choose a smaller profile "
+#~ "with the same aspect ratio (``16x9`` in this example), to improve the "
+#~ "preview speed on slower computers. See :ref:`profiles_ref` for more "
+#~ "information on available profiles."
+#~ msgstr ""
+#~ "Je projectprofiel bepaalt welke grootte (breedte x hoogte) en frame rate "
+#~ "(FPS) worden gebruikt tijdens zowel weergave als exporteren. Bijvoorbeeld, "
+#~ "als je een FHD 1920x1080 profiel gebruikt, kun je ook een kleiner profiel "
+#~ "met dezelfde beeldverhouding (``16x9`` in dit voorbeeld) kiezen om de "
+#~ "voorbeeldsnelheid op langzamere computers te verbeteren. Zie "
+#~ ":ref:`profiles_ref` voor meer informatie over beschikbare profielen."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The FPS of your project is also very important, and a large factor for "
+#~ "smooth video playback. For example, a 60 FPS video must render twice the "
+#~ "number of frames, compared to a 30 FPS video. If you are experiencing slow "
+#~ "downs in real-time performance, it can be helpful to reduce your project's "
+#~ "FPS to a lower value, such as 30 or 24."
+#~ msgstr ""
+#~ "De FPS van je project is ook erg belangrijk en een grote factor voor "
+#~ "vloeiende videoweergave. Bijvoorbeeld, een 60 FPS-video moet twee keer "
+#~ "zoveel frames renderen vergeleken met een 30 FPS-video. Als je vertragingen "
+#~ "ervaart in realtime prestaties, kan het helpen om de FPS van je project te "
+#~ "verlagen naar een lagere waarde, zoals 30 of 24."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "It is very important to match your source assets FPS and Sample Rate with "
+#~ "your Project FPS and Project sample rate. If either rate does not match "
+#~ "exactly, it requires lots of additional CPU and RAM for OpenShot to "
+#~ "normalize the mismatching rates. This can lead to audio pops, mis-"
+#~ "alignments, duplicate frames, and extra lag in the real-time video preview. "
+#~ "You can right-click a file and choose :guilabel:`File Properties`, to "
+#~ "inspect the source asset rates, and ensure they match your Project settings "
+#~ "(shown at the top of OpenShot). See :ref:`file_properties_ref`."
+#~ msgstr ""
+#~ "Het is erg belangrijk om de FPS en samplefrequentie van je bronbestanden te "
+#~ "laten overeenkomen met de FPS en samplefrequentie van je project. Als een "
+#~ "van beide niet exact overeenkomt, vereist OpenShot veel extra CPU en RAM om "
+#~ "de niet-overeenkomende snelheden te normaliseren. Dit kan leiden tot audio-"
+#~ "popgeluiden, verkeerde uitlijningen, dubbele frames en extra vertraging in "
+#~ "de realtime video-voorbeeldweergave. Je kunt met de rechtermuisknop op een "
+#~ "bestand klikken en :guilabel:`Bestandseigenschappen` kiezen om de snelheden "
+#~ "van de bronbestanden te controleren en te zorgen dat ze overeenkomen met je "
+#~ "projectinstellingen (bovenaan OpenShot weergegeven). Zie "
+#~ ":ref:`file_properties_ref`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "For example, if you are editing 4K 60 FPS source assets, this is likely "
+#~ "going to put a strain on your system. A common solution is using another "
+#~ "tool (such as FFmpeg) to create a copy (or proxy) of all your source assets,"
+#~ " at a lower resolution (and maybe even a lower FPS). It is recommended to "
+#~ "keep these proxy video files in their own folder, separate from the original"
+#~ " video files. Once you have completed your video editing with the proxy "
+#~ "files, simply copy/paste your `*.osp` project file back into the original "
+#~ "folder, and export the higher quality, original files."
+#~ msgstr ""
+#~ "Als je bijvoorbeeld 4K 60 FPS bronbestanden bewerkt, zal dit waarschijnlijk "
+#~ "een zware belasting voor je systeem zijn. Een veelgebruikte oplossing is het"
+#~ " gebruik van een ander hulpmiddel (zoals FFmpeg) om een kopie (of proxy) van"
+#~ " al je bronbestanden te maken, met een lagere resolutie (en misschien zelfs "
+#~ "een lagere FPS). Het wordt aanbevolen om deze proxy-videobestanden in een "
+#~ "eigen map te bewaren, gescheiden van de originele videobestanden. Zodra je "
+#~ "klaar bent met het bewerken van je video met de proxy-bestanden, "
+#~ "kopieer/plak je eenvoudig je `*.osp` projectbestand terug in de originele "
+#~ "map en exporteer je de hogere kwaliteit, originele bestanden."

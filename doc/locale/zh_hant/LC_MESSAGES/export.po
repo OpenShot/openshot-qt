@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,43 +18,122 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:21
+#: ../export.rst:21
 msgid "Export"
 msgstr "匯出"
 
-# Translated with gpt-4.1-mini
-#: ../doc/export.rst:23
+#: ../export.rst:23
 msgid ""
 "Exporting converts your OpenShot project (clips, effects, animations, "
 "titles) into a single video output file (using a process called ``video "
 "encoding``). By using the default settings, the exported video will be "
 "compatible with most media players (such as VLC) and websites (such as "
-"YouTube, Vimeo, Facebook) and creates a ``MP4 (h.264 + AAC)`` formatted "
-"video file. See :ref:`profiles_mp4_h264_ref`."
+"YouTube, Vimeo, Facebook) and creates a MP4 file with H.264 video and AAC "
+"audio. See :ref:`profiles_mp4_h264_ref`."
 msgstr ""
-"匯出會將您的 OpenShot 專案（剪輯、特效、動畫、標題）轉換成單一影片輸出檔案（使用稱為 ``video encoding`` "
-"的過程）。使用預設設定，匯出影片將與大多數媒體播放器（如 VLC）和網站（如 YouTube、Vimeo、Facebook）相容，並產生 ``MP4 "
-"(h.264 + AAC)`` 格式的影片檔。詳見 :ref:`profiles_mp4_h264_ref` 。"
+"匯出會將您的 OpenShot 專案（剪輯、效果、動畫、標題）轉換成單一影片輸出檔案（使用稱為 ``video encoding`` "
+"的過程）。使用預設設定，匯出影片將與大多數媒體播放器（如 VLC）和網站（如 YouTube、Vimeo、Facebook）相容，並產生包含 H.264"
+" 視訊與 AAC 音訊的 MP4 檔案。請參閱 :ref:`profiles_mp4_h264_ref`。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/export.rst:28
+#: ../export.rst:28
 msgid ""
 "Click on the :guilabel:`Export Video` icon at the top of the screen (or use "
-"the :guilabel:`File→Export Video` menu). The default values will work fine, "
-"so just click the :guilabel:`Export Video` button to render your new video. "
-"You can also create your own custom export profiles, see "
+":guilabel:`File → Export Project → Export Video`). The default values will "
+"work fine, so just click the :guilabel:`Export Video` button to render your "
+"new video. You can also create your own custom export profiles, see "
 ":ref:`profiles_ref`."
 msgstr ""
-"點擊畫面頂端的 :guilabel:`匯出影片` 圖示（或使用 :guilabel:` 檔案→匯出影片` 選單）。預設值即可正常運作，因此只需點擊 "
-":guilabel:` 匯出影片` 按鈕來渲染新影片。您也可以建立自訂匯出設定檔，詳見 :ref:`profiles_ref` 。"
+"點擊畫面頂端的 :guilabel:`匯出影片` 圖示（或使用 :guilabel:`檔案 → 匯出專案 → "
+"匯出影片`）。預設值即可正常運作，因此只需點擊 :guilabel:`匯出影片` 按鈕來渲染您的新影片。您也可以建立自訂匯出設定檔，請參閱 "
+":ref:`profiles_ref`。"
+
+#: ../export.rst:33
+msgid "Choosing an Output Format"
+msgstr "選擇輸出格式"
+
+#: ../export.rst:35
+msgid ""
+"The :guilabel:`Target` chooses the file format and codecs. A container such "
+"as MP4 can hold different video codecs, so check both when sharing files. "
+"Available choices depend on the codecs included in your OpenShot build."
+msgstr ""
+":guilabel:`目標` 用於選擇檔案格式與編碼器。像 MP4 這類容器可以包含不同的視訊編碼器，因此分享檔案時請同時確認兩者。可用選項取決於您 "
+"OpenShot 版本中包含的編碼器。"
+
+#: ../export.rst:38
+msgid "Common output choices"
+msgstr "常見輸出選項"
+
+#: ../export.rst:42
+msgid "Format / Codec"
+msgstr "格式 / 編碼器"
+
+#: ../export.rst:43
+msgid "Typical Use"
+msgstr "典型用途"
+
+#: ../export.rst:44
+msgid "MP4 / H.264"
+msgstr "MP4 / H.264"
+
+#: ../export.rst:45
+msgid "General sharing and broad playback compatibility."
+msgstr "一般分享與廣泛播放相容性。"
+
+#: ../export.rst:46
+msgid "MP4 / H.265 (HEVC) or AV1"
+msgstr "MP4 / H.265 (HEVC) 或 AV1"
+
+#: ../export.rst:47
+msgid ""
+"Smaller files, with playback support depending on the receiving device or "
+"app."
+msgstr "檔案較小，播放支援視接收裝置或應用程式而定。"
+
+#: ../export.rst:48
+msgid "MOV / ProRes 422"
+msgstr "MOV / ProRes 422"
+
+#: ../export.rst:49
+msgid "Passing rendered video to another editor; files are usually larger."
+msgstr "將渲染後影片傳給其他編輯器；檔案通常較大。"
+
+#: ../export.rst:50
+msgid "WebM / VP8 or VP9"
+msgstr "WebM / VP8 或 VP9"
+
+#: ../export.rst:51
+msgid "Web video where WebM playback is supported."
+msgstr "適用於支援 WebM 播放的網頁影片。"
+
+#: ../export.rst:52
+msgid "Animated GIF"
+msgstr "動畫 GIF"
+
+#: ../export.rst:53
+msgid "Short looping animations without audio."
+msgstr "無音訊的短迴圈動畫。"
+
+#: ../export.rst:55
+msgid ""
+"For sound alone, select an audio target such as **MP3**, or choose "
+":guilabel:`Advanced → Advanced Options → Export To → Audio Only` with a "
+"compatible format and audio codec. For numbered still frames, choose "
+":guilabel:`Image Sequence` and set :guilabel:`Image Format`, for example "
+"``-%05d.png``. Use a separate destination folder to keep the exported images"
+" together. See :ref:`preset_list_ref` for more presets."
+msgstr ""
+"僅輸出音訊時，請選擇音訊目標如 **MP3**，或在 :guilabel:`進階 → 進階選項 → 匯出至 → 僅音訊` "
+"選擇相容的格式與音訊編碼器。若輸出編號靜態影格，請選擇 :guilabel:`影像序列` 並設定 :guilabel:`影像格式`，例如 "
+"``-%05d.png``。請使用獨立的目的資料夾以便將匯出影像集中存放。更多預設請參閱 :ref:`preset_list_ref`。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:33
+#: ../export.rst:61
 msgid "Simple Mode"
 msgstr "簡易模式"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:35
+#: ../export.rst:63
 msgid ""
 "While video encoding is very complicated, with dozens of interrelated "
 "settings and options, OpenShot makes it easy, with sensible defaults, and "
@@ -64,47 +143,47 @@ msgstr ""
 "雖然影片編碼非常複雜，包含數十個相互關聯的設定與選項，OpenShot 透過合理的預設值讓操作變得簡單，大部分複雜性隱藏在預設的 `簡易` 標籤頁中。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:45
+#: ../export.rst:73
 msgid "Simple Setting"
 msgstr "簡易設定"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:45 ../doc/export.rst:69 ../doc/export.rst:96
-#: ../doc/export.rst:117 ../doc/export.rst:131 ../doc/export.rst:147
+#: ../export.rst:73 ../export.rst:97 ../export.rst:125 ../export.rst:147
+#: ../export.rst:162 ../export.rst:179
 msgid "Description"
 msgstr "描述"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:47 ../doc/export.rst:79 ../doc/export.rst:98
+#: ../export.rst:75 ../export.rst:107 ../export.rst:127
 msgid "Profile"
 msgstr "設定檔"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:47
+#: ../export.rst:75
 msgid ""
 "Common presets (combinations of presets and video profiles grouped by "
 "category, for example: **Web**)"
 msgstr "常用預設組合（預設與影片設定檔依類別分組，例如：\\ **網路** ）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:48 ../doc/export.rst:192
+#: ../export.rst:76 ../export.rst:231
 msgid "Target"
 msgstr "目標"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:48
+#: ../export.rst:76
 msgid ""
 "Target presets related to the current profile (collections of common "
 "formats, codecs, and quality settings, see :ref:`preset_list_ref`)"
 msgstr "與目前設定檔相關的目標預設（常用格式、編碼器與品質設定的集合，詳見 :ref:`preset_list_ref` ）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:49 ../doc/export.rst:193
+#: ../export.rst:77 ../export.rst:232
 msgid "Video Profile"
 msgstr "影片設定檔"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:49
+#: ../export.rst:77
 msgid ""
 "Video profiles related to the current target (collections of common size, "
 "frame rate, and aspect ratios, see :ref:`profile_list_ref` or create your "
@@ -114,24 +193,24 @@ msgstr ""
 ":ref:`profiles_ref` ）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:50
+#: ../export.rst:78
 msgid "Quality"
 msgstr "品質"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:50
+#: ../export.rst:78
 msgid ""
 "Quality settings (low, med, high), which relate to various video and audio "
 "bitrates."
 msgstr "品質設定（低、中、高），與各種影片與音訊位元率相關。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:54
+#: ../export.rst:82
 msgid "Advanced Mode"
 msgstr "進階模式"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:56
+#: ../export.rst:84
 msgid ""
 "Most users will never need to switch to the `Advanced` tab, but if you need "
 "to customize any of the video encoding settings, for example, custom "
@@ -140,68 +219,67 @@ msgid ""
 msgstr "大多數使用者不需要切換到 `進階` 標籤頁，但若您需要自訂影片編碼設定，例如自訂位元率、不同編碼器，或限制匯出幀範圍，這裡是您的選擇。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:61
+#: ../export.rst:89
 msgid "Advanced Options"
 msgstr "進階選項"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:69
+#: ../export.rst:97
 msgid "Advanced Setting"
 msgstr "進階設定"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:71
+#: ../export.rst:99
 msgid "Export To"
 msgstr "匯出至"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:71
+#: ../export.rst:99
 msgid ""
 "Export both `video & audio`, `only audio`, `only video`, or an `image "
 "sequence`"
 msgstr "匯出 `影片與音訊` 、`僅音訊` 、`僅影片` ，或 `影像序列`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:72
+#: ../export.rst:100
 msgid "Start Frame"
 msgstr "起始幀"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:72
+#: ../export.rst:100
 msgid "The first frame to export (default is 1)"
 msgstr "匯出的第一幀（預設為 1）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:73
+#: ../export.rst:101
 msgid "End Frame"
 msgstr "結束幀"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:73
+#: ../export.rst:101
 msgid ""
 "The final frame to export (default is the last frame in your project to "
 "contain a clip)"
 msgstr "匯出的最後一幀（預設為專案中包含剪輯的最後一幀）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:74
+#: ../export.rst:102
 msgid "Start at First Clip"
 msgstr "從第一個剪輯開始"
 
-# Translated with gpt-4.1-mini
-#: ../doc/export.rst:74
+#: ../export.rst:102
 msgid ""
-"This checkbox will toggle the **Start Frame** between `0.0` and the `start` "
-"of the first clip/transition position."
-msgstr "此核取方塊會在 **起始幀** 於 `0.0` 與第一個剪輯/轉場的 ` 起始` 位置間切換。"
+"Sets Start Frame to the first clip or transition, skipping any empty lead-"
+"in."
+msgstr "將起始影格設定為第一個剪輯或轉場，跳過任何空白前導。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:75
+#: ../export.rst:103
 msgid "End at Last Clip"
 msgstr "結束於最後剪輯"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:75
+#: ../export.rst:103
 msgid ""
 "This checkbox will toggle the **End Frame** between the `end` of the "
 "furthest clip/transition and the full `project duration`. The project "
@@ -213,7 +291,7 @@ msgstr ""
 "間切換。專案長度可透過拖曳任一軌道的右邊緣調整。您需要先縮小時間軸視圖（\\ :guilabel:`Ctrl+滾輪` ）才能拖曳軌道右邊緣。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:81
+#: ../export.rst:109
 msgid ""
 "A video profile is a collection of common video settings (*size, frame rate,"
 " aspect ratio*). Profiles are used during editing, previewing, and exporting"
@@ -225,7 +303,7 @@ msgstr ""
 ":guilabel:`匯出對話框` 預設會使用與專案相同的設定檔。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:85
+#: ../export.rst:113
 msgid ""
 "*NOTE: It is important to choose a **Profile** with the same **aspect "
 "ratio** used when editing your project. If you are exporting at a "
@@ -237,45 +315,49 @@ msgstr ""
 "*注意：選擇與編輯專案時相同 **長寬比** 的 **設定檔** 非常重要。若您以 **不同長寬比** "
 "匯出，可能會導致影像拉伸、裁切、加黑邊，或其他問題，造成匯出影片與 OpenShot 內的 :guilabel:`預覽` 不同。*"
 
+#: ../export.rst:-1
+msgid "Advanced export profile settings"
+msgstr "進階匯出設定檔設定"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:96
+#: ../export.rst:125
 msgid "Profile Setting"
 msgstr "設定檔設定"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:98
+#: ../export.rst:127
 msgid ""
 "The video profile to use during export (collection of size, frame rate, and "
 "aspect ratios, see :ref:`profile_list_ref`)"
 msgstr "匯出時使用的影片設定檔（尺寸、幀率與長寬比的集合，詳見 :ref:`profile_list_ref` ）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:99
+#: ../export.rst:128
 msgid "Width"
 msgstr "寬度"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:99
+#: ../export.rst:128
 msgid "The width of the video export (in pixels)"
 msgstr "匯出影片的寬度（像素）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:100
+#: ../export.rst:129
 msgid "Height"
 msgstr "高度"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:100
+#: ../export.rst:129
 msgid "The height of the video export (in pixels)"
 msgstr "匯出影片的高度（像素）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:101
+#: ../export.rst:130
 msgid "Aspect Ratio"
 msgstr "長寬比"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:101
+#: ../export.rst:130
 msgid ""
 "The aspect ratio of the final exported video. 1920×1080 reduces to 16:9. "
 "This also takes into account the pixel ratio, for example 2:1 rectangular "
@@ -283,68 +365,72 @@ msgid ""
 msgstr "最終匯出影片的長寬比。1920×1080 簡化為 16:9。此設定也會考慮像素比例，例如 2:1 的矩形像素會影響長寬比。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:102
+#: ../export.rst:131
 msgid "Pixel Ratio"
 msgstr "像素比例"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:102
+#: ../export.rst:131
 msgid ""
 "The ratio representing pixel shape. Most video profiles use a 1:1 square "
 "pixel shape, but others will use rectangular pixels."
 msgstr "代表像素形狀的比例。大多數影片設定檔使用 1:1 的方形像素，但也有使用矩形像素的。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:103
+#: ../export.rst:132
 msgid "Frame Rate"
 msgstr "幀率"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:103
+#: ../export.rst:132
 msgid "The frequency that the frames will be displayed at."
 msgstr "影片顯示的幀率頻率。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:104
+#: ../export.rst:133
 msgid "Interlaced"
 msgstr "交錯掃描"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:104
+#: ../export.rst:133
 msgid ""
 "Is this format used on alternating scan lines (i.e. broadcast and analog "
 "formats)"
 msgstr "此格式是否使用交錯掃描（即交替掃描線，例如廣播與類比格式）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:105
+#: ../export.rst:134
 msgid "Spherical"
 msgstr "球面"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:105
+#: ../export.rst:134
 msgid ""
 "When enabled, injects spherical 360° metadata (SV3D atom) into the exported "
 "file so compatible players immediately recognize it as a 360° video."
 msgstr "啟用時，將球面 360° 元資料（SV3D atom）注入匯出檔案，使相容播放器能立即識別為 360° 影片。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:109
+#: ../export.rst:138
 msgid "Image Sequence Settings"
 msgstr "影像序列設定"
 
+#: ../export.rst:-1
+msgid "Advanced export image sequence settings"
+msgstr "進階匯出影像序列設定"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:117
+#: ../export.rst:147
 msgid "Image Setting Name"
 msgstr "影像設定名稱"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:119
+#: ../export.rst:149
 msgid "Image Format"
 msgstr "影像格式"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:119
+#: ../export.rst:149
 msgid ""
 "The string format that represents the output file name in a sequence of "
 "images. For example, %05d.png would pad a number with 5 digits: 00001.png, "
@@ -352,109 +438,117 @@ msgid ""
 msgstr "表示影像序列輸出檔名的字串格式。例如，%05d.png 會將數字補足為 5 位數：00001.png、00002.png。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:123
+#: ../export.rst:153
 msgid "Video Settings"
 msgstr "影片設定"
 
+#: ../export.rst:-1
+msgid "Advanced export video encoding settings"
+msgstr "進階匯出影片編碼設定"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:131
+#: ../export.rst:162
 msgid "Video Setting Name"
 msgstr "影片設定名稱"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:133
+#: ../export.rst:164
 msgid "Video Format"
 msgstr "影片格式"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:133
+#: ../export.rst:164
 msgid ""
 "The name of the container format (``mp4``, ``mov``, ``avi``, ``webm``, "
 "etc...)"
 msgstr "容器格式名稱（\\ ``mp4`` 、\\ ``mov`` 、\\ ``avi`` 、\\ ``webm`` 等）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:134
+#: ../export.rst:165
 msgid "Video Codec"
 msgstr "影片編碼器"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:134
+#: ../export.rst:165
 msgid ""
 "The name of the video codec used during video encoding (``libx264``, "
 "``mpeg4``, ``libaom-av1``, etc...)"
 msgstr "影片編碼時使用的編碼器名稱（\\ ``libx264`` 、\\ ``mpeg4`` 、\\ ``libaom-av1`` 等）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:135 ../doc/export.rst:152
+#: ../export.rst:166 ../export.rst:184
 msgid "Bit Rate / Quality"
 msgstr "位元率 / 品質"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:135
+#: ../export.rst:166
 msgid ""
 "The bitrate to use for video encoding. Accepts the following formats: ``5 "
 "Mb/s``, ``96 kb/s``, ``23 crf``, etc..."
 msgstr "影片編碼使用的位元率。接受以下格式：\\ ``5 Mb/s`` 、\\ ``96 kb/s`` 、\\ ``23 crf`` 等。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:139
+#: ../export.rst:170
 msgid "Audio Settings"
 msgstr "音訊設定"
 
+#: ../export.rst:-1
+msgid "Advanced export audio encoding settings"
+msgstr "進階匯出音訊編碼設定"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:147
+#: ../export.rst:179
 msgid "Audio Setting Name"
 msgstr "音訊設定名稱"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:149
+#: ../export.rst:181
 msgid "Audio Codec"
 msgstr "音訊編碼器"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:149
+#: ../export.rst:181
 msgid ""
 "The name of the audio codec used during audio encoding (``aac``, ``mp2``, "
 "``libmp3lame``, etc...)"
 msgstr "音訊編碼時使用的編碼器名稱（\\ ``aac`` 、\\ ``mp2`` 、\\ ``libmp3lame`` 等）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:150
+#: ../export.rst:182
 msgid "Sample Rate"
 msgstr "取樣率"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:150
+#: ../export.rst:182
 msgid ""
 "The number of audio samples per second. Common values are ``44100`` and "
 "``48000``."
 msgstr "每秒音訊取樣數。常見值為 ``44100`` 和 ``48000`` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:151
+#: ../export.rst:183
 msgid "Channel Layout"
 msgstr "聲道配置"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:151
+#: ../export.rst:183
 msgid ""
 "The number and layout of audio channels (``Stereo``, ``Mono``, ``Surround``,"
 " etc...)"
 msgstr "音訊聲道數量與配置（\\ ``Stereo`` 、\\ ``Mono`` 、\\ ``Surround`` 等）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:152
+#: ../export.rst:184
 msgid ""
 "The bitrate to use for audio encoding. Accepts the following formats: ``96 "
 "kb/s``, ``128 kb/s``, ``192 kb/s``, etc..."
 msgstr "音訊編碼使用的位元率。接受以下格式：\\ ``96 kb/s`` 、\\ ``128 kb/s`` 、\\ ``192 kb/s`` 等。"
 
-#: ../doc/export.rst:158
+#: ../export.rst:190
 msgid "Export Complete"
 msgstr "匯出完成"
 
-#: ../doc/export.rst:160
+#: ../export.rst:192
 msgid ""
 "When an export finishes, a :guilabel:`Complete` tab opens in the Export "
 "window (unless :guilabel:`Show Export Dialog when Finished` is turned off in"
@@ -463,29 +557,47 @@ msgid ""
 "quality, file size, duration, and how long the export took."
 msgstr ""
 "當匯出完成時，匯出視窗會開啟一個 :guilabel:`完成` 分頁（除非在 :ref:`preferences_ref` 中關閉了 "
-":guilabel:`完成後顯示匯出對話框`\\ "
+":guilabel:`完成後顯示匯出對話框` \\ "
 "）。該分頁會顯示檔案儲存位置，並有按鈕可複製路徑，還會顯示匯出摘要：格式、解析度、品質、檔案大小、長度，以及匯出所花費的時間。"
 
-#: ../doc/export.rst:165
+#: ../export.rst:197
+msgid ""
+"For video exports, the GPU summary reports full, partial, or no acceleration"
+" for the file just exported. A partially accelerated export can still "
+"benefit from GPU effects even when the CPU encodes the file. The indicators "
+"show reading, processing, image transfers, and encoding; see "
+":ref:`gpu_inspector_ref`."
+msgstr ""
+"對於影片匯出，GPU 摘要會報告剛匯出檔案的完整、部分或無加速。即使由 CPU 編碼，部分加速的匯出仍可受益於 GPU "
+"效果。指標顯示讀取、處理、影像傳輸與編碼；請參閱 :ref:`gpu_inspector_ref`。"
+
+#: ../export.rst:-1
+msgid "Export Complete tab with file details and GPU acceleration summary"
+msgstr "匯出完成分頁，包含檔案詳細資訊與 GPU 加速摘要"
+
+#: ../export.rst:204
 msgid ""
 ":guilabel:`Watch Video` opens the exported file in your default video player"
 " (:guilabel:`Play Audio` for audio-only exports)."
-msgstr ":guilabel:`觀看影片` 會在預設的影片播放器中開啟匯出檔案（純音訊匯出則為 :guilabel:`播放音訊`\\ ）。"
+msgstr ":guilabel:`觀看影片` 會在預設的影片播放器中開啟匯出檔案（純音訊匯出則為 :guilabel:`播放音訊` \\ ）。"
 
-#: ../doc/export.rst:167
+#: ../export.rst:206
 msgid ""
 ":guilabel:`Open Containing Folder` opens your file manager with the exported"
 " file selected."
 msgstr ":guilabel:`開啟所在資料夾` 會在檔案管理員中開啟並選取匯出檔案。"
 
-#: ../doc/export.rst:169
+#: ../export.rst:208
 msgid ""
-"The `Simple` and `Advanced` tabs are still available, but read-only, so you "
-"can review exactly which settings were used. Click :guilabel:`Done` to close"
-" the window."
-msgstr "`簡易` 和 `進階` 分頁仍可使用，但為唯讀狀態，讓您能檢視所使用的設定。點擊 :guilabel:`完成` 以關閉視窗。"
+"Return to the `Simple` or `Advanced` tab to adjust settings and export "
+"again, or click :guilabel:`Done` to close the window. The Complete tab's GPU"
+" summary describes the finished export, even if you change the next export's"
+" settings."
+msgstr ""
+"返回 `簡易` 或 `進階` 分頁以調整設定並重新匯出，或點擊 :guilabel:`完成` 關閉視窗。完成分頁的 GPU "
+"摘要描述已完成的匯出，即使您更改下一次匯出的設定。"
 
-#: ../doc/export.rst:172
+#: ../export.rst:211
 msgid ""
 "If an export fails, an :guilabel:`Export Failed` tab explains what went "
 "wrong. :guilabel:`Copy Error Details` copies the error and export settings "
@@ -495,7 +607,7 @@ msgstr ""
 "若匯出失敗，會顯示一個 :guilabel:`匯出失敗` 分頁說明錯誤原因。\\ :guilabel:`複製錯誤詳情` "
 "可複製錯誤訊息與匯出設定（有助於回報問題），而 :guilabel:`重試` 則會以相同設定重新開啟匯出視窗。"
 
-#: ../doc/export.rst:176
+#: ../export.rst:215
 msgid ""
 "A successful export also fires a burst of confetti. Use the "
 ":guilabel:`Celebrate Exports` preference to show it on the first export only"
@@ -503,11 +615,11 @@ msgid ""
 msgstr ""
 "成功匯出時會有一陣紙花慶祝。可透過 :guilabel:`慶祝匯出` 偏好設定選擇只在第一次匯出時顯示（預設）、每次匯出時顯示，或從不顯示。"
 
-#: ../doc/export.rst:182
+#: ../export.rst:221
 msgid "Social Media Quick Reference"
 msgstr "社群媒體快速參考"
 
-#: ../doc/export.rst:184
+#: ../export.rst:223
 msgid ""
 "The table below shows the recommended :guilabel:`Target` and "
 ":guilabel:`Video Profile` settings for common social media platforms. Select"
@@ -516,235 +628,360 @@ msgstr ""
 "下表顯示常見社群媒體平台的建議 :guilabel:`目標` 和 :guilabel:`影片設定檔` 設定。請在匯出對話框的 **簡易** "
 "分頁中選擇這些設定。"
 
-#: ../doc/export.rst:191
+#: ../export.rst:230
 msgid "Platform"
 msgstr "平台"
 
-#: ../doc/export.rst:194
+#: ../export.rst:233
 msgid "Notes"
 msgstr "備註"
 
-#: ../doc/export.rst:195
+#: ../export.rst:234
 msgid "YouTube (landscape)"
 msgstr "YouTube（橫向）"
 
-#: ../doc/export.rst:196
+#: ../export.rst:235
 msgid "``YouTube``"
 msgstr "``YouTube``"
 
-#: ../doc/export.rst:197 ../doc/export.rst:213 ../doc/export.rst:221
-#: ../doc/export.rst:225 ../doc/export.rst:229 ../doc/export.rst:233
+#: ../export.rst:236 ../export.rst:252 ../export.rst:260 ../export.rst:264
+#: ../export.rst:268 ../export.rst:272
 msgid "``FHD 1080p 30 fps``"
 msgstr "``FHD 1080p 30 fps``"
 
-#: ../doc/export.rst:198
+#: ../export.rst:237
 msgid "Use ``YouTube (4K)`` for 4K"
 msgstr "4K 請使用 ``YouTube (4K)``"
 
-#: ../doc/export.rst:199
+#: ../export.rst:238
 msgid "YouTube Shorts (vertical)"
 msgstr "YouTube Shorts（直向）"
 
-#: ../doc/export.rst:200
+#: ../export.rst:239
 msgid "``YouTube Shorts``"
 msgstr "``YouTube Shorts``"
 
-#: ../doc/export.rst:201 ../doc/export.rst:205 ../doc/export.rst:209
-#: ../doc/export.rst:217
+#: ../export.rst:240 ../export.rst:244 ../export.rst:248 ../export.rst:256
 msgid "``FHD Vertical 1080p 30 fps``"
 msgstr "``FHD 直向 1080p 30 fps``"
 
-#: ../doc/export.rst:202 ../doc/export.rst:206 ../doc/export.rst:210
-#: ../doc/export.rst:218
+#: ../export.rst:241 ../export.rst:245 ../export.rst:249 ../export.rst:257
 msgid "Up to 60 fps"
 msgstr "最高 60 fps"
 
-#: ../doc/export.rst:203
+#: ../export.rst:242
 msgid "TikTok (vertical)"
 msgstr "TikTok（直向）"
 
-#: ../doc/export.rst:204
+#: ../export.rst:243
 msgid "``TikTok``"
 msgstr "``TikTok``"
 
-#: ../doc/export.rst:207
+#: ../export.rst:246
 msgid "Instagram Reels (vertical)"
 msgstr "Instagram Reels（直向）"
 
-#: ../doc/export.rst:208
+#: ../export.rst:247
 msgid "``Instagram Reels``"
 msgstr "``Instagram Reels``"
 
-#: ../doc/export.rst:211
+#: ../export.rst:250
 msgid "Instagram (landscape/square)"
 msgstr "Instagram（橫向/方形）"
 
-#: ../doc/export.rst:212
+#: ../export.rst:251
 msgid "``Instagram``"
 msgstr "``Instagram``"
 
-#: ../doc/export.rst:214
+#: ../export.rst:253
 msgid "Square (1:1) also available"
 msgstr "也可使用方形（1:1）"
 
-#: ../doc/export.rst:215
+#: ../export.rst:254
 msgid "Snapchat (vertical)"
 msgstr "Snapchat（直向）"
 
-#: ../doc/export.rst:216
+#: ../export.rst:255
 msgid "``Snapchat``"
 msgstr "``Snapchat``"
 
-#: ../doc/export.rst:219
+#: ../export.rst:258
 msgid "Facebook"
 msgstr "Facebook"
 
-#: ../doc/export.rst:220
+#: ../export.rst:259
 msgid "``Facebook``"
 msgstr "``Facebook``"
 
-#: ../doc/export.rst:222
+#: ../export.rst:261
 msgid "Square and vertical also available"
 msgstr "也可使用方形及直向"
 
-#: ../doc/export.rst:223
+#: ../export.rst:262
 msgid "LinkedIn (landscape)"
 msgstr "LinkedIn（橫向）"
 
-#: ../doc/export.rst:224
+#: ../export.rst:263
 msgid "``LinkedIn``"
 msgstr "``LinkedIn``"
 
-#: ../doc/export.rst:226
+#: ../export.rst:265
 msgid "Square and 4:5 portrait also available"
 msgstr "也可使用方形及 4:5 直向"
 
-#: ../doc/export.rst:227
+#: ../export.rst:266
 msgid "Twitter / X"
 msgstr "Twitter / X"
 
-#: ../doc/export.rst:228
+#: ../export.rst:267
 msgid "``Twitter / X``"
 msgstr "``Twitter / X``"
 
-#: ../doc/export.rst:230
+#: ../export.rst:269
 msgid "Vertical also available"
 msgstr "也可使用直向"
 
-#: ../doc/export.rst:231
+#: ../export.rst:270
 msgid "Vimeo"
 msgstr "Vimeo"
 
-#: ../doc/export.rst:232
+#: ../export.rst:271
 msgid "``Vimeo``"
 msgstr "``Vimeo``"
 
-#: ../doc/export.rst:234
+#: ../export.rst:273
 msgid "Use High quality setting"
 msgstr "使用高品質設定"
 
-#: ../doc/export.rst:239
+#: ../export.rst:278
 msgid "Hardware-Accelerated Export"
 msgstr "硬體加速匯出"
 
-#: ../doc/export.rst:241
+#: ../export.rst:280
 msgid ""
-"OpenShot supports GPU-accelerated video encoding on supported hardware, "
-"dramatically reducing export times. Hardware-accelerated targets are shown "
-"with a badge in the :guilabel:`Target` dropdown. Select the appropriate "
-"target for your hardware:"
+"GPU video encoding can reduce export time, depending on your hardware, "
+"settings, and effects. Check the :guilabel:`Target` dropdown before "
+"exporting: new exports can default to an available GPU encoder, while saved "
+"export settings are preserved. CPU and GPU choices can share a name such as "
+":guilabel:`MP4 (H.264)`; use their badges and hover over a choice for "
+"encoder details."
 msgstr ""
-"OpenShot 支援在支援的硬體上使用 GPU 加速影片編碼，大幅縮短匯出時間。硬體加速目標會在 :guilabel:`目標` "
-"下拉選單中以徽章顯示。請選擇適合您硬體的目標："
+"GPU 影片編碼可根據您的硬體、設定與效果減少匯出時間。匯出前請檢查 :guilabel:`目標` 下拉選單：新匯出可預設為可用的 GPU "
+"編碼器，而已儲存的匯出設定會被保留。CPU 與 GPU 選項可能共用名稱，如 :guilabel:`MP4 "
+"(H.264)`；請使用其徽章並將滑鼠移至選項以查看編碼器詳細資訊。"
 
-#: ../doc/export.rst:249
-msgid "Target (Export Dialog)"
-msgstr "目標（匯出對話框）"
+#: ../export.rst:285
+msgid ""
+"CPU decoding does not prevent GPU export encoding. This also applies to "
+"videos covered by :ref:`Intel's compatibility safeguards "
+"<gpu_intel_compatibility_ref>`. Check the completion summary to see which "
+"tasks used your GPU."
+msgstr ""
+"CPU 解碼不會阻止 GPU 匯出編碼。此規則亦適用於受 :ref:`Intel 相容性保護 "
+"<gpu_intel_compatibility_ref>` 涵蓋的影片。請檢查完成摘要以查看哪些任務使用了您的 GPU。"
 
-#: ../doc/export.rst:249
-msgid "Badge"
-msgstr "徽章"
+#: ../export.rst:293
+msgid "GPU label"
+msgstr "GPU 標籤"
 
-#: ../doc/export.rst:249
+#: ../export.rst:293
+msgid "Technology"
+msgstr "技術"
+
+#: ../export.rst:293
 msgid "Requires"
 msgstr "需求"
 
-#: ../doc/export.rst:251
-msgid "``MP4 (h.264 nv)``"
-msgstr "``MP4 (h.264 nv)``"
+#: ../export.rst:295
+msgid "Cross-platform"
+msgstr "跨平台"
 
-#: ../doc/export.rst:251
+#: ../export.rst:295
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: ../export.rst:295
+msgid "GPU and driver with Vulkan video encoding support"
+msgstr "支援 Vulkan 影片編碼的 GPU 與驅動程式"
+
+#: ../export.rst:296
+msgid "NVIDIA"
+msgstr "NVIDIA"
+
+#: ../export.rst:296
 msgid "NVENC"
 msgstr "NVENC"
 
-#: ../doc/export.rst:251
-msgid "NVIDIA GPU (Kepler or newer)"
-msgstr "NVIDIA GPU（Kepler 或更新）"
+#: ../export.rst:296
+msgid "Supported NVIDIA hardware encoder"
+msgstr "支援的 NVIDIA 硬體編碼器"
 
-#: ../doc/export.rst:252
-msgid "``MP4 (h.264 va)``"
-msgstr "``MP4 (h.264 va)``"
+#: ../export.rst:297
+msgid "Intel"
+msgstr "Intel"
 
-#: ../doc/export.rst:252 ../doc/export.rst:256
-msgid "VA-API"
-msgstr "VA-API"
-
-#: ../doc/export.rst:252
-msgid "Linux with AMD or Intel GPU (VAAPI driver)"
-msgstr "搭載 AMD 或 Intel GPU（VAAPI 驅動程式）的 Linux"
-
-#: ../doc/export.rst:253
-msgid "``MP4 (h.264 qsv)``"
-msgstr "``MP4 (h.264 qsv)``"
-
-#: ../doc/export.rst:253
+#: ../export.rst:297
 msgid "QSV"
 msgstr "QSV"
 
-#: ../doc/export.rst:253
-msgid "Intel GPU with Quick Sync Video"
-msgstr "搭載 Quick Sync Video 的 Intel GPU"
+#: ../export.rst:297
+msgid "Intel Quick Sync Video support"
+msgstr "支援 Intel Quick Sync Video"
 
-#: ../doc/export.rst:254
-msgid "``MP4 (h.264 videotoolbox)``"
-msgstr "``MP4 (h.264 videotoolbox)``"
+#: ../export.rst:298
+msgid "AMD"
+msgstr "AMD"
 
-#: ../doc/export.rst:254
+#: ../export.rst:298
+msgid "AMF"
+msgstr "AMF"
+
+#: ../export.rst:298
+msgid "Supported AMD hardware encoder"
+msgstr "支援的 AMD 硬體編碼器"
+
+#: ../export.rst:299
+msgid "Apple"
+msgstr "Apple"
+
+#: ../export.rst:299
 msgid "VideoToolbox"
 msgstr "VideoToolbox"
 
-#: ../doc/export.rst:254
-msgid "macOS with Apple or Intel GPU"
-msgstr "搭載 Apple 或 Intel GPU 的 macOS"
+#: ../export.rst:299
+msgid "Supported macOS hardware encoder"
+msgstr "支援的 macOS 硬體編碼器"
 
-#: ../doc/export.rst:255
-msgid "``MP4 (h.264 dx)``"
-msgstr "``MP4 (h.264 dx)``"
+#: ../export.rst:300
+msgid "Linux"
+msgstr "Linux"
 
-#: ../doc/export.rst:255
+#: ../export.rst:300
+msgid "VA-API"
+msgstr "VA-API"
+
+#: ../export.rst:300
+msgid "Supported GPU and VA-API driver on Linux"
+msgstr "支援 Linux 上的 GPU 與 VA-API 驅動程式"
+
+#: ../export.rst:301
+msgid "Windows"
+msgstr "Windows"
+
+#: ../export.rst:301
 msgid "DirectX"
 msgstr "DirectX"
 
-#: ../doc/export.rst:255
-msgid "Windows with DirectX-compatible GPU"
-msgstr "搭載 DirectX 相容 GPU 的 Windows"
+#: ../export.rst:301
+msgid "Supported Windows hardware encoder"
+msgstr "支援的 Windows 硬體編碼器"
 
-#: ../doc/export.rst:256
-msgid "``MP4 (HEVC va)``"
-msgstr "``MP4 (HEVC va)``"
-
-#: ../doc/export.rst:256
-msgid "Linux VA-API — produces smaller HEVC files"
-msgstr "Linux VA-API — 產生較小的 HEVC 檔案"
-
-#: ../doc/export.rst:259
+#: ../export.rst:304
 msgid ""
-"MKV variants (``MKV (h.264 nv)``, ``MKV (h.264 va)``, etc.) are also "
-"available for each accelerator. If none of these targets appear or export "
-"fails, your system either lacks the required driver or the hardware encoder "
-"is not supported — fall back to the standard ``MP4 (h.264 + AAC)`` target, "
-"which uses the CPU-based ``libx264`` encoder and works on all systems."
+"Available choices depend on the OpenShot build, GPU, driver, and codec. "
+"Vulkan effect processing does not require Vulkan video encoding support. If "
+"hardware encoding is unavailable or fails, choose :guilabel:`MP4 (H.264)` "
+"with the **CPU** badge. This uses the software encoder and can still work "
+"with GPU video processing enabled."
 msgstr ""
-"每種加速器也提供 MKV 變體（如 ``MKV (h.264 nv)``, ``MKV (h.264 va)`` "
-"等）。如果這些目標都未顯示或匯出失敗，表示您的系統缺少必要驅動程式或硬體編碼器不受支援 — 請改用標準的 ``MP4 (h.264 + AAC)`` "
-"目標，該目標使用基於 CPU 的 ``libx264`` 編碼器，適用於所有系統。"
+"可用選項取決於 OpenShot 版本、GPU、驅動程式與編碼器。Vulkan 效果處理不需要 Vulkan "
+"影片編碼支援。若硬體編碼不可用或失敗，請選擇帶有 **CPU** 徽章的 :guilabel:`MP4 "
+"(H.264)`。此選項使用軟體編碼器，且仍可啟用 GPU 影片處理。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Exporting converts your OpenShot project (clips, effects, animations, "
+#~ "titles) into a single video output file (using a process called ``video "
+#~ "encoding``). By using the default settings, the exported video will be "
+#~ "compatible with most media players (such as VLC) and websites (such as "
+#~ "YouTube, Vimeo, Facebook) and creates a ``MP4 (h.264 + AAC)`` formatted "
+#~ "video file. See :ref:`profiles_mp4_h264_ref`."
+#~ msgstr ""
+#~ "匯出會將您的 OpenShot 專案（剪輯、特效、動畫、標題）轉換成單一影片輸出檔案（使用稱為 ``video encoding`` "
+#~ "的過程）。使用預設設定，匯出影片將與大多數媒體播放器（如 VLC）和網站（如 YouTube、Vimeo、Facebook）相容，並產生 ``MP4 "
+#~ "(h.264 + AAC)`` 格式的影片檔。詳見 :ref:`profiles_mp4_h264_ref` 。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Click on the :guilabel:`Export Video` icon at the top of the screen (or use "
+#~ "the :guilabel:`File→Export Video` menu). The default values will work fine, "
+#~ "so just click the :guilabel:`Export Video` button to render your new video. "
+#~ "You can also create your own custom export profiles, see "
+#~ ":ref:`profiles_ref`."
+#~ msgstr ""
+#~ "點擊畫面頂端的 :guilabel:`匯出影片` 圖示（或使用 :guilabel:` 檔案→匯出影片` 選單）。預設值即可正常運作，因此只需點擊 "
+#~ ":guilabel:` 匯出影片` 按鈕來渲染新影片。您也可以建立自訂匯出設定檔，詳見 :ref:`profiles_ref` 。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "This checkbox will toggle the **Start Frame** between `0.0` and the `start` "
+#~ "of the first clip/transition position."
+#~ msgstr "此核取方塊會在 **起始幀** 於 `0.0` 與第一個剪輯/轉場的 ` 起始` 位置間切換。"
+
+#~ msgid ""
+#~ "The `Simple` and `Advanced` tabs are still available, but read-only, so you "
+#~ "can review exactly which settings were used. Click :guilabel:`Done` to close"
+#~ " the window."
+#~ msgstr "`簡易` 和 `進階` 分頁仍可使用，但為唯讀狀態，讓您能檢視所使用的設定。點擊 :guilabel:`完成` 以關閉視窗。"
+
+#~ msgid ""
+#~ "OpenShot supports GPU-accelerated video encoding on supported hardware, "
+#~ "dramatically reducing export times. Hardware-accelerated targets are shown "
+#~ "with a badge in the :guilabel:`Target` dropdown. Select the appropriate "
+#~ "target for your hardware:"
+#~ msgstr ""
+#~ "OpenShot 支援在支援的硬體上使用 GPU 加速影片編碼，大幅縮短匯出時間。硬體加速目標會在 :guilabel:`目標` "
+#~ "下拉選單中以徽章顯示。請選擇適合您硬體的目標："
+
+#~ msgid "Target (Export Dialog)"
+#~ msgstr "目標（匯出對話框）"
+
+#~ msgid "Badge"
+#~ msgstr "徽章"
+
+#~ msgid "``MP4 (h.264 nv)``"
+#~ msgstr "``MP4 (h.264 nv)``"
+
+#~ msgid "NVIDIA GPU (Kepler or newer)"
+#~ msgstr "NVIDIA GPU（Kepler 或更新）"
+
+#~ msgid "``MP4 (h.264 va)``"
+#~ msgstr "``MP4 (h.264 va)``"
+
+#~ msgid "Linux with AMD or Intel GPU (VAAPI driver)"
+#~ msgstr "搭載 AMD 或 Intel GPU（VAAPI 驅動程式）的 Linux"
+
+#~ msgid "``MP4 (h.264 qsv)``"
+#~ msgstr "``MP4 (h.264 qsv)``"
+
+#~ msgid "Intel GPU with Quick Sync Video"
+#~ msgstr "搭載 Quick Sync Video 的 Intel GPU"
+
+#~ msgid "``MP4 (h.264 videotoolbox)``"
+#~ msgstr "``MP4 (h.264 videotoolbox)``"
+
+#~ msgid "macOS with Apple or Intel GPU"
+#~ msgstr "搭載 Apple 或 Intel GPU 的 macOS"
+
+#~ msgid "``MP4 (h.264 dx)``"
+#~ msgstr "``MP4 (h.264 dx)``"
+
+#~ msgid "Windows with DirectX-compatible GPU"
+#~ msgstr "搭載 DirectX 相容 GPU 的 Windows"
+
+#~ msgid "``MP4 (HEVC va)``"
+#~ msgstr "``MP4 (HEVC va)``"
+
+#~ msgid "Linux VA-API — produces smaller HEVC files"
+#~ msgstr "Linux VA-API — 產生較小的 HEVC 檔案"
+
+#~ msgid ""
+#~ "MKV variants (``MKV (h.264 nv)``, ``MKV (h.264 va)``, etc.) are also "
+#~ "available for each accelerator. If none of these targets appear or export "
+#~ "fails, your system either lacks the required driver or the hardware encoder "
+#~ "is not supported — fall back to the standard ``MP4 (h.264 + AAC)`` target, "
+#~ "which uses the CPU-based ``libx264`` encoder and works on all systems."
+#~ msgstr ""
+#~ "每種加速器也提供 MKV 變體（如 ``MKV (h.264 nv)``, ``MKV (h.264 va)`` "
+#~ "等）。如果這些目標都未顯示或匯出失敗，表示您的系統缺少必要驅動程式或硬體編碼器不受支援 — 請改用標準的 ``MP4 (h.264 + AAC)`` "
+#~ "目標，該目標使用基於 CPU 的 ``libx264`` 編碼器，適用於所有系統。"

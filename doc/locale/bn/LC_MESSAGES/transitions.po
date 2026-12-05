@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,86 +18,86 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:23
+#: ../transitions.rst:23
 msgid "Transitions"
 msgstr "ট্রানজিশনসমূহ"
 
-#: ../doc/transitions.rst:25
+#: ../transitions.rst:25
 msgid ""
 "A transition is used to gradually fade (also called a **cross dissolve** or "
-"**crossfade**) or wipe between two clip images. In OpenShot, transitions are"
-" represented by blue, rounded rectangles on the timeline. They are "
+"**crossfade**) or wipe between two clip images. In OpenShot, transitions are "
+"represented by blue, rounded rectangles on the timeline. They are "
 "automatically created when you overlap two clips, and can be added manually "
 "by dragging one onto the timeline from the **Transitions** panel. A "
 "transition must be placed on top of a clip (overlapping it), with the most "
 "common location being the beginning or end of a clip."
 msgstr ""
 "একটি ট্রানজিশন ধীরে ধীরে ফেড করার জন্য ব্যবহৃত হয় (যাকে **ক্রস ডিজলভ** বা "
-"**ক্রসফেড** বলা হয়) অথবা দুটি ক্লিপ ইমেজের মধ্যে ওয়াইপ করার জন্য। "
-"OpenShot-এ, ট্রানজিশনগুলি টাইমলাইনে নীল, গোলাকার আকারের আয়তক্ষেত্র দ্বারা "
-"উপস্থাপিত হয়। এগুলি স্বয়ংক্রিয়ভাবে তৈরি হয় যখন আপনি দুটি ক্লিপ ওভারল্যাপ"
-" করেন, এবং ম্যানুয়ালি **Transitions** প্যানেল থেকে একটি টেনে এনে টাইমলাইনে "
-"যোগ করা যায়। একটি ট্রানজিশন অবশ্যই একটি ক্লিপের উপরে (ওভারল্যাপ করে) স্থাপন"
-" করতে হবে, সাধারণত ক্লিপের শুরু বা শেষে।"
+"**ক্রসফেড** বলা হয়) অথবা দুটি ক্লিপ ইমেজের মধ্যে ওয়াইপ করার জন্য। OpenShot-এ, "
+"ট্রানজিশনগুলি টাইমলাইনে নীল, গোলাকার আকারের আয়তক্ষেত্র দ্বারা উপস্থাপিত হয়। এগুলি "
+"স্বয়ংক্রিয়ভাবে তৈরি হয় যখন আপনি দুটি ক্লিপ ওভারল্যাপ করেন, এবং ম্যানুয়ালি "
+"**Transitions** প্যানেল থেকে একটি টেনে এনে টাইমলাইনে যোগ করা যায়। একটি "
+"ট্রানজিশন অবশ্যই একটি ক্লিপের উপরে (ওভারল্যাপ করে) স্থাপন করতে হবে, সাধারণত "
+"ক্লিপের শুরু বা শেষে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:31
+#: ../transitions.rst:31
 msgid ""
 "NOTE: Transitions **do not** affect **audio**, so if you are intending to "
 "fade in/out the audio volume of a clip, you must adjust the ``volume`` clip "
 "property. See :ref:`clip_properties_ref`"
 msgstr ""
-"দ্রষ্টব্য: ট্রানজিশনগুলি **অডিও**-কে প্রভাবিত করে না, তাই যদি আপনি একটি "
-"ক্লিপের অডিও ভলিউম ফেড ইন/আউট করতে চান, তবে আপনাকে ``volume`` ক্লিপ "
-"প্রপার্টি সামঞ্জস্য করতে হবে। দেখুন :ref:`clip_properties_ref`"
+"দ্রষ্টব্য: ট্রানজিশনগুলি **অডিও**-কে প্রভাবিত করে না, তাই যদি আপনি একটি ক্লিপের "
+"অডিও ভলিউম ফেড ইন/আউট করতে চান, তবে আপনাকে ``volume`` ক্লিপ প্রপার্টি সামঞ্জস্য "
+"করতে হবে। দেখুন :ref:`clip_properties_ref`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:35
+#: ../transitions.rst:35
 msgid "Overview"
 msgstr "সংক্ষিপ্ত বিবরণ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:40
+#: ../transitions.rst:40
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:40
+#: ../transitions.rst:40
 msgid "Name"
 msgstr "নাম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:40 ../doc/transitions.rst:106
+#: ../transitions.rst:40 ../transitions.rst:106
 msgid "Description"
 msgstr "বর্ণনা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:42
+#: ../transitions.rst:42
 msgid "1"
 msgstr "১"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:42
+#: ../transitions.rst:42
 msgid "Clip 1"
 msgstr "ক্লিপ ১"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:42
+#: ../transitions.rst:42
 msgid "A video clip"
 msgstr "একটি ভিডিও ক্লিপ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:43
+#: ../transitions.rst:43
 msgid "2"
 msgstr "২"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:43
+#: ../transitions.rst:43
 msgid "Transition"
 msgstr "ট্রানজিশন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:43
+#: ../transitions.rst:43
 msgid ""
 "A gradual fade transition between the 2 clip images, created automatically "
 "by overlapping the clips (does not affect the audio)"
@@ -106,78 +106,77 @@ msgstr ""
 "স্বয়ংক্রিয়ভাবে তৈরি হয় (অডিও প্রভাবিত করে না)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:44
+#: ../transitions.rst:44
 msgid "3"
 msgstr "৩"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:44
+#: ../transitions.rst:44
 msgid "Clip 2"
 msgstr "ক্লিপ ২"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:44
+#: ../transitions.rst:44
 msgid "An image clip"
 msgstr "একটি ইমেজ ক্লিপ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:48
+#: ../transitions.rst:48
 msgid "Direction"
 msgstr "দিক"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:49
+#: ../transitions.rst:49
 msgid ""
-"Transitions adjust the alpha/transparency of the overlapping clip image "
-"(i.e. the clip under the transition), and can either fade from opaque to "
+"Transitions adjust the alpha/transparency of the overlapping clip image (i."
+"e. the clip under the transition), and can either fade from opaque to "
 "transparent, or transparent to opaque (does not affect the audio). Right "
 "click and choose :guilabel:`Reverse Transition` to change the direction of "
 "the fade. You can also manually adjust the **Brightness** curve, animating "
 "the visual fade in any way you wish."
 msgstr ""
-"ট্রানজিশন ওভারল্যাপ করা ক্লিপ ইমেজের আলফা/স্বচ্ছতা সামঞ্জস্য করে (অর্থাৎ "
-"ট্রানজিশনের নিচে থাকা ক্লিপ), এবং এটি অস্বচ্ছ থেকে স্বচ্ছ বা স্বচ্ছ থেকে "
-"অস্বচ্ছ ফেড হতে পারে (অডিও প্রভাবিত করে না)। ফেডের দিক পরিবর্তন করতে রাইট "
-"ক্লিক করে :guilabel:`Reverse Transition` নির্বাচন করুন। আপনি ম্যানুয়ালি "
-"**Brightness** কার্ভও সামঞ্জস্য করতে পারেন, যেকোনোভাবে ভিজ্যুয়াল ফেড "
-"অ্যানিমেট করতে।"
+"ট্রানজিশন ওভারল্যাপ করা ক্লিপ ইমেজের আলফা/স্বচ্ছতা সামঞ্জস্য করে (অর্থাৎ ট্রানজিশনের "
+"নিচে থাকা ক্লিপ), এবং এটি অস্বচ্ছ থেকে স্বচ্ছ বা স্বচ্ছ থেকে অস্বচ্ছ ফেড হতে পারে "
+"(অডিও প্রভাবিত করে না)। ফেডের দিক পরিবর্তন করতে রাইট ক্লিক করে :guilabel:"
+"`Reverse Transition` নির্বাচন করুন। আপনি ম্যানুয়ালি **Brightness** কার্ভও সামঞ্জস্য "
+"করতে পারেন, যেকোনোভাবে ভিজ্যুয়াল ফেড অ্যানিমেট করতে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:56
+#: ../transitions.rst:56
 msgid "Transparency"
 msgstr "স্বচ্ছতা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:57
+#: ../transitions.rst:57
 msgid ""
-"If transitions are used on images or videos that contain transparency (*i.e."
-" alpha channel*) this will result in the original clip disappearing abruptly"
-" (or popping out of existence), since OpenShot's transition system expects "
+"If transitions are used on images or videos that contain transparency (*i.e. "
+"alpha channel*) this will result in the original clip disappearing abruptly "
+"(or popping out of existence), since OpenShot's transition system expects "
 "the 2nd clip to fully cover up the first clip. For example, if the 2nd clip "
-"does not fully cover the first clip, a transition might not be the best tool"
-" to use. Instead, you should consider adjusting the ``alpha`` property of "
-"the first clip to make it fade out where needed, see "
-":ref:`clip_properties_ref` or :ref:`clip_presets_ref`. Alternatively, you "
-"can combine a transition and ``alpha`` fade when using transparent clips to "
-"more smoothly fade between then."
+"does not fully cover the first clip, a transition might not be the best tool "
+"to use. Instead, you should consider adjusting the ``alpha`` property of the "
+"first clip to make it fade out where needed, see :ref:`clip_properties_ref` "
+"or :ref:`clip_presets_ref`. Alternatively, you can combine a transition and "
+"``alpha`` fade when using transparent clips to more smoothly fade between "
+"then."
 msgstr ""
-"যদি ট্রানজিশন স্বচ্ছতা (অর্থাৎ আলফা চ্যানেল) যুক্ত ইমেজ বা ভিডিওতে ব্যবহৃত "
-"হয়, তবে এটি মূল ক্লিপটি হঠাৎ করে অদৃশ্য হয়ে যাওয়ার কারণ হতে পারে, কারণ "
-"OpenShot-এর ট্রানজিশন সিস্টেম আশা করে যে দ্বিতীয় ক্লিপটি প্রথম ক্লিপকে "
-"সম্পূর্ণরূপে ঢেকে রাখবে। উদাহরণস্বরূপ, যদি দ্বিতীয় ক্লিপ প্রথম ক্লিপকে "
-"সম্পূর্ণরূপে ঢেকে না রাখে, তবে ট্রানজিশন ব্যবহার করা সর্বোত্তম নাও হতে পারে।"
-" এর পরিবর্তে, প্রথম ক্লিপের ``alpha`` প্রপার্টি সামঞ্জস্য করে যেখানে "
-"প্রয়োজন সেখানে ফেড আউট করার কথা ভাবুন, দেখুন :ref:`clip_properties_ref` "
-"অথবা :ref:`clip_presets_ref`। বিকল্পভাবে, স্বচ্ছ ক্লিপ ব্যবহার করার সময় "
-"ট্রানজিশন এবং ``alpha`` ফেড একত্রিত করে আরও মসৃণ ফেড তৈরি করতে পারেন।"
+"যদি ট্রানজিশন স্বচ্ছতা (অর্থাৎ আলফা চ্যানেল) যুক্ত ইমেজ বা ভিডিওতে ব্যবহৃত হয়, তবে "
+"এটি মূল ক্লিপটি হঠাৎ করে অদৃশ্য হয়ে যাওয়ার কারণ হতে পারে, কারণ OpenShot-এর "
+"ট্রানজিশন সিস্টেম আশা করে যে দ্বিতীয় ক্লিপটি প্রথম ক্লিপকে সম্পূর্ণরূপে ঢেকে রাখবে। "
+"উদাহরণস্বরূপ, যদি দ্বিতীয় ক্লিপ প্রথম ক্লিপকে সম্পূর্ণরূপে ঢেকে না রাখে, তবে ট্রানজিশন "
+"ব্যবহার করা সর্বোত্তম নাও হতে পারে। এর পরিবর্তে, প্রথম ক্লিপের ``alpha`` প্রপার্টি "
+"সামঞ্জস্য করে যেখানে প্রয়োজন সেখানে ফেড আউট করার কথা ভাবুন, দেখুন :ref:"
+"`clip_properties_ref` অথবা :ref:`clip_presets_ref`। বিকল্পভাবে, স্বচ্ছ ক্লিপ "
+"ব্যবহার করার সময় ট্রানজিশন এবং ``alpha`` ফেড একত্রিত করে আরও মসৃণ ফেড তৈরি করতে "
+"পারেন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:65
+#: ../transitions.rst:65
 msgid "Cutting & Slicing"
 msgstr "কাটিং ও স্লাইসিং"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:66
+#: ../transitions.rst:66
 msgid ""
 "OpenShot has many easy ways to adjust the start and end trim positions of a "
 "transition (otherwise known as cutting or trimming). The most common method "
@@ -186,44 +185,43 @@ msgid ""
 "the :ref:`clips_cutting_slicing_ref` and :ref:`keyboard_shortcut_ref` "
 "sections."
 msgstr ""
-"OpenShot-এ একটি ট্রানজিশনের শুরু এবং শেষ ট্রিম পজিশন (যাকে কাটিং বা ট্রিমিংও"
-" বলা হয়) সামঞ্জস্য করার অনেক সহজ উপায় রয়েছে। সবচেয়ে সাধারণ পদ্ধতি হল "
-"ট্রানজিশনের বাম (বা ডান) প্রান্ত ধরে টেনে আনা। স্লাইসিং এবং সমস্ত উপলব্ধ "
-"কীবোর্ড শর্টকাটের সম্পূর্ণ গাইডের জন্য, দেখুন "
-":ref:`clips_cutting_slicing_ref` এবং :ref:`keyboard_shortcut_ref` বিভাগ।"
+"OpenShot-এ একটি ট্রানজিশনের শুরু এবং শেষ ট্রিম পজিশন (যাকে কাটিং বা ট্রিমিংও বলা "
+"হয়) সামঞ্জস্য করার অনেক সহজ উপায় রয়েছে। সবচেয়ে সাধারণ পদ্ধতি হল ট্রানজিশনের বাম "
+"(বা ডান) প্রান্ত ধরে টেনে আনা। স্লাইসিং এবং সমস্ত উপলব্ধ কীবোর্ড শর্টকাটের সম্পূর্ণ "
+"গাইডের জন্য, দেখুন :ref:`clips_cutting_slicing_ref` এবং :ref:"
+"`keyboard_shortcut_ref` বিভাগ।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:71
+#: ../transitions.rst:71
 msgid "Mask"
 msgstr "মাস্ক"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:72
+#: ../transitions.rst:72
 msgid ""
 "In video editing, masks are powerful tools that allow you to selectively "
-"display specific areas of a video clip. Similar to masking in image editing,"
-" video masks define a region where changes will be applied while leaving "
+"display specific areas of a video clip. Similar to masking in image editing, "
+"video masks define a region where changes will be applied while leaving "
 "other parts of the video unaffected."
 msgstr ""
-"ভিডিও সম্পাদনায়, মাস্কগুলি শক্তিশালী সরঞ্জাম যা আপনাকে একটি ভিডিও ক্লিপের "
-"নির্দিষ্ট অংশগুলি নির্বাচিতভাবে প্রদর্শন করতে দেয়। ইমেজ সম্পাদনার "
-"মাস্কিংয়ের মতো, ভিডিও মাস্ক একটি অঞ্চল নির্ধারণ করে যেখানে পরিবর্তন প্রয়োগ"
-" করা হবে এবং ভিডিওর অন্যান্য অংশ অপরিবর্তিত থাকবে।"
+"ভিডিও সম্পাদনায়, মাস্কগুলি শক্তিশালী সরঞ্জাম যা আপনাকে একটি ভিডিও ক্লিপের নির্দিষ্ট "
+"অংশগুলি নির্বাচিতভাবে প্রদর্শন করতে দেয়। ইমেজ সম্পাদনার মাস্কিংয়ের মতো, ভিডিও মাস্ক "
+"একটি অঞ্চল নির্ধারণ করে যেখানে পরিবর্তন প্রয়োগ করা হবে এবং ভিডিওর অন্যান্য অংশ "
+"অপরিবর্তিত থাকবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:76
+#: ../transitions.rst:76
 msgid ""
 "A mask can be thought of as a shape or path that outlines the area you want "
 "to target. Commonly used shapes include rectangles, circles, and freeform "
 "paths. The masked area is referred to as the \"masked region.\""
 msgstr ""
 "মাস্ককে একটি আকার বা পথ হিসেবে ভাবা যেতে পারে যা আপনি লক্ষ্য করতে চান এমন "
-"এলাকার সীমানা নির্ধারণ করে। সাধারণত ব্যবহৃত আকারগুলির মধ্যে রয়েছে "
-"আয়তক্ষেত্র, বৃত্ত, এবং মুক্ত আকারের পথ। মাস্ক করা এলাকা \"মাস্ক করা অঞ্চল\""
-" নামে পরিচিত।"
+"এলাকার সীমানা নির্ধারণ করে। সাধারণত ব্যবহৃত আকারগুলির মধ্যে রয়েছে আয়তক্ষেত্র, বৃত্ত, "
+"এবং মুক্ত আকারের পথ। মাস্ক করা এলাকা \"মাস্ক করা অঞ্চল\" নামে পরিচিত।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:79
+#: ../transitions.rst:79
 msgid ""
 "Masks can be animated, allowing you to change the shape or position over "
 "time. This enables dynamic effects like revealing hidden elements or "
@@ -233,38 +231,37 @@ msgid ""
 "fixed mask location. Combine this with custom transition images, or even "
 "custom image sequences, to create animated, complex masks."
 msgstr ""
-"মাস্কগুলি অ্যানিমেট করা যায়, যা আপনাকে সময়ের সাথে আকার বা অবস্থান পরিবর্তন"
-" করতে দেয়। এটি লুকানো উপাদান প্রকাশ করা বা বিভিন্ন ভিজ্যুয়াল অবস্থার মধ্যে"
-" ট্রানজিশন করার মতো গতিশীল প্রভাব সক্ষম করে। OpenShot-এ, আপনি "
-":guilabel:`Brightness` কী-ফ্রেম কার্ভ কাস্টমাইজ করে একটি ট্রানজিশনকে মাস্কে "
-"রূপান্তর করতে পারেন। উজ্জ্বলতার একটি স্থির (অপরিবর্তিত) মান রাখলে মাস্কের "
-"অবস্থান স্থির থাকবে। এটি কাস্টম ট্রানজিশন ইমেজ বা কাস্টম ইমেজ সিকোয়েন্সের "
-"সাথে মিলিয়ে অ্যানিমেটেড, জটিল মাস্ক তৈরি করুন।"
+"মাস্কগুলি অ্যানিমেট করা যায়, যা আপনাকে সময়ের সাথে আকার বা অবস্থান পরিবর্তন করতে "
+"দেয়। এটি লুকানো উপাদান প্রকাশ করা বা বিভিন্ন ভিজ্যুয়াল অবস্থার মধ্যে ট্রানজিশন করার "
+"মতো গতিশীল প্রভাব সক্ষম করে। OpenShot-এ, আপনি :guilabel:`Brightness` কী-ফ্রেম "
+"কার্ভ কাস্টমাইজ করে একটি ট্রানজিশনকে মাস্কে রূপান্তর করতে পারেন। উজ্জ্বলতার একটি "
+"স্থির (অপরিবর্তিত) মান রাখলে মাস্কের অবস্থান স্থির থাকবে। এটি কাস্টম ট্রানজিশন ইমেজ "
+"বা কাস্টম ইমেজ সিকোয়েন্সের সাথে মিলিয়ে অ্যানিমেটেড, জটিল মাস্ক তৈরি করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:86
+#: ../transitions.rst:86
 msgid "Custom Transition"
 msgstr "কাস্টম ট্রানজিশন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:87
+#: ../transitions.rst:87
 msgid ""
 "Any greyscale image can be used as a transition (or mask), by adding it to "
 "your ``~/.openshot_qt/transitions/`` folder. Just be sure to name your file "
 "something that is easily recognizable, and restart OpenShot. Your custom "
 "transition/mask will now show up in the list of transitions."
 msgstr ""
-"যেকোনো গ্রেস্কেল ইমেজকে ট্রানজিশন (বা মাস্ক) হিসেবে ব্যবহার করা যেতে পারে, "
-"আপনার ``~/.openshot_qt/transitions/`` ফোল্ডারে যোগ করে। শুধু নিশ্চিত করুন যে"
-" আপনার ফাইলের নাম সহজে চিন্হিতযোগ্য, এবং OpenShot পুনরায় চালু করুন। আপনার "
-"কাস্টম ট্রানজিশন/মাস্ক এখন ট্রানজিশনের তালিকায় প্রদর্শিত হবে।"
+"যেকোনো গ্রেস্কেল ইমেজকে ট্রানজিশন (বা মাস্ক) হিসেবে ব্যবহার করা যেতে পারে, আপনার "
+"``~/.openshot_qt/transitions/`` ফোল্ডারে যোগ করে। শুধু নিশ্চিত করুন যে আপনার "
+"ফাইলের নাম সহজে চিন্হিতযোগ্য, এবং OpenShot পুনরায় চালু করুন। আপনার কাস্টম ট্রানজিশন/"
+"মাস্ক এখন ট্রানজিশনের তালিকায় প্রদর্শিত হবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:92
+#: ../transitions.rst:92
 msgid "Transition Properties"
 msgstr "ট্রানজিশন প্রপার্টি"
 
-#: ../doc/transitions.rst:93
+#: ../transitions.rst:93
 msgid ""
 "Below is a list of transition properties which can be edited, and in most "
 "cases, animated over time. To view a transition's properties, right click "
@@ -274,339 +271,330 @@ msgid ""
 "keyframes, leave :ref:`auto_keyframes_ref` on and edit at the new position. "
 "With it off, editing between keyframes adjusts the earlier one instead."
 msgstr ""
-"নিচে একটি তালিকা রয়েছে ট্রানজিশন বৈশিষ্ট্যগুলির যা সম্পাদনা করা যায়, এবং "
-"বেশিরভাগ ক্ষেত্রে, সময়ের সাথে অ্যানিমেট করা যায়। একটি ট্রানজিশনের "
-"বৈশিষ্ট্য দেখতে, রাইট ক্লিক করুন এবং :guilabel:`Properties` নির্বাচন করুন। "
-"বৈশিষ্ট্য সম্পাদক প্রদর্শিত হবে, যেখানে আপনি এই বৈশিষ্ট্যগুলি পরিবর্তন করতে "
-"পারবেন। ট্রানজিশনের সেই অংশটি সামঞ্জস্য করতে প্লেহেডকে একটি কীফ্রেমে সরান। "
-"যদি আপনি বিদ্যমান কীফ্রেমগুলির মধ্যে একটি পরিবর্তন যোগ করতে চান, তবে "
-":ref:`auto_keyframes_ref` চালু রাখুন এবং নতুন অবস্থানে সম্পাদনা করুন। এটি "
-"বন্ধ থাকলে, কীফ্রেমগুলির মধ্যে সম্পাদনা পূর্ববর্তী কীফ্রেমটিকে সামঞ্জস্য "
-"করে।"
+"নিচে একটি তালিকা রয়েছে ট্রানজিশন বৈশিষ্ট্যগুলির যা সম্পাদনা করা যায়, এবং বেশিরভাগ "
+"ক্ষেত্রে, সময়ের সাথে অ্যানিমেট করা যায়। একটি ট্রানজিশনের বৈশিষ্ট্য দেখতে, রাইট "
+"ক্লিক করুন এবং :guilabel:`Properties` নির্বাচন করুন। বৈশিষ্ট্য সম্পাদক প্রদর্শিত হবে, "
+"যেখানে আপনি এই বৈশিষ্ট্যগুলি পরিবর্তন করতে পারবেন। ট্রানজিশনের সেই অংশটি সামঞ্জস্য "
+"করতে প্লেহেডকে একটি কীফ্রেমে সরান। যদি আপনি বিদ্যমান কীফ্রেমগুলির মধ্যে একটি "
+"পরিবর্তন যোগ করতে চান, তবে :ref:`auto_keyframes_ref` চালু রাখুন এবং নতুন অবস্থানে "
+"সম্পাদনা করুন। এটি বন্ধ থাকলে, কীফ্রেমগুলির মধ্যে সম্পাদনা পূর্ববর্তী কীফ্রেমটিকে "
+"সামঞ্জস্য করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:99
+#: ../transitions.rst:99
 msgid ""
-"NOTE: Transitions do not affect audio, so if you are intending to fade "
-"in/out the audio volume of a clip, you must adjust the ``volume`` clip "
+"NOTE: Transitions do not affect audio, so if you are intending to fade in/"
+"out the audio volume of a clip, you must adjust the ``volume`` clip "
 "property. See :ref:`clip_properties_ref`."
 msgstr ""
-"দ্রষ্টব্য: ট্রানজিশন অডিওকে প্রভাবিত করে না, তাই যদি আপনি একটি ক্লিপের অডিও "
-"ভলিউম ফেড ইন/আউট করতে চান, তবে আপনাকে ``volume`` ক্লিপ প্রপার্টি সামঞ্জস্য "
-"করতে হবে। দেখুন :ref:`clip_properties_ref`।"
+"দ্রষ্টব্য: ট্রানজিশন অডিওকে প্রভাবিত করে না, তাই যদি আপনি একটি ক্লিপের অডিও ভলিউম "
+"ফেড ইন/আউট করতে চান, তবে আপনাকে ``volume`` ক্লিপ প্রপার্টি সামঞ্জস্য করতে হবে। "
+"দেখুন :ref:`clip_properties_ref`।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:106
+#: ../transitions.rst:106
 msgid "Transition Property Name"
 msgstr "ট্রানজিশন প্রপার্টির নাম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:106
+#: ../transitions.rst:106
 msgid "Type"
 msgstr "ধরন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:108
+#: ../transitions.rst:108
 msgid "Brightness"
 msgstr "উজ্জ্বলতা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:108 ../doc/transitions.rst:109
+#: ../transitions.rst:108 ../transitions.rst:109
 msgid "Key-frame"
 msgstr "কী-ফ্রেম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:108
+#: ../transitions.rst:108
 msgid ""
-"Curve representing the brightness of the transition image, which affects the"
-" fade/wipe (-1 to 1)"
+"Curve representing the brightness of the transition image, which affects the "
+"fade/wipe (-1 to 1)"
 msgstr ""
-"ট্রানজিশন ছবির উজ্জ্বলতা প্রতিনিধিত্বকারী কার্ভ, যা ফেড/ওয়াইপে প্রভাব ফেলে "
-"(-1 থেকে 1)"
+"ট্রানজিশন ছবির উজ্জ্বলতা প্রতিনিধিত্বকারী কার্ভ, যা ফেড/ওয়াইপে প্রভাব ফেলে (-1 থেকে "
+"1)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:109
+#: ../transitions.rst:109
 msgid "Contrast"
 msgstr "বৈপরীত্য"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:109
+#: ../transitions.rst:109
 msgid ""
 "Curve representing the contrast of the transition image, which affects the "
 "softness/hardness of the fade/wipe (0 to 20)"
 msgstr ""
-"ট্রানজিশন ছবির বৈপরীত্য প্রতিনিধিত্বকারী কার্ভ, যা ফেড/ওয়াইপের নরম/কঠোরতায়"
-" প্রভাব ফেলে (0 থেকে 20)"
+"ট্রানজিশন ছবির বৈপরীত্য প্রতিনিধিত্বকারী কার্ভ, যা ফেড/ওয়াইপের নরম/কঠোরতায় প্রভাব "
+"ফেলে (0 থেকে 20)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:110 ../doc/transitions.rst:125
+#: ../transitions.rst:110 ../transitions.rst:125
 msgid "Duration"
 msgstr "সময়কাল"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:110 ../doc/transitions.rst:111
-#: ../doc/transitions.rst:118 ../doc/transitions.rst:120
+#: ../transitions.rst:110 ../transitions.rst:111 ../transitions.rst:118
+#: ../transitions.rst:120
 msgid "Float"
 msgstr "ফ্লোট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:110
+#: ../transitions.rst:110
 msgid "The length of the transition (in seconds). Read-only property."
 msgstr "ট্রানজিশনের দৈর্ঘ্য (সেকেন্ডে)। শুধুমাত্র-পাঠযোগ্য বৈশিষ্ট্য।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:111 ../doc/transitions.rst:133
+#: ../transitions.rst:111 ../transitions.rst:133
 msgid "End"
 msgstr "শেষ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:111
+#: ../transitions.rst:111
 msgid "The end trimming position of the transition (in seconds)."
 msgstr "ট্রানজিশনের শেষ ট্রিমিং অবস্থান (সেকেন্ডে)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:112 ../doc/transitions.rst:141
+#: ../transitions.rst:112 ../transitions.rst:141
 msgid "ID"
 msgstr "আইডি"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:112 ../doc/transitions.rst:117
+#: ../transitions.rst:112 ../transitions.rst:117
 msgid "String"
 msgstr "স্ট্রিং"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:112
+#: ../transitions.rst:112
 msgid ""
 "A randomly generated GUID (globally unique identifier) assigned to each "
 "transition. Read-only property."
 msgstr ""
-"প্রতিটি ট্রানজিশনের জন্য এলোমেলোভাবে তৈরি GUID (গ্লোবালি ইউনিক "
-"আইডেন্টিফায়ার) বরাদ্দ করা হয়। শুধুমাত্র-পাঠযোগ্য বৈশিষ্ট্য।"
+"প্রতিটি ট্রানজিশনের জন্য এলোমেলোভাবে তৈরি GUID (গ্লোবালি ইউনিক আইডেন্টিফায়ার) "
+"বরাদ্দ করা হয়। শুধুমাত্র-পাঠযোগ্য বৈশিষ্ট্য।"
 
-#: ../doc/transitions.rst:113
+#: ../transitions.rst:113
 msgid "Mask: Invert"
 msgstr "মাস্ক: উল্টানো"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:113 ../doc/transitions.rst:114
-#: ../doc/transitions.rst:119
+#: ../transitions.rst:113 ../transitions.rst:114 ../transitions.rst:119
 msgid "Bool"
 msgstr "বুল"
 
-#: ../doc/transitions.rst:113
+#: ../transitions.rst:113
 msgid ""
 "Invert the mask source so light areas become dark and dark areas become "
 "light."
 msgstr ""
-"মাস্ক সোর্স উল্টিয়ে দিন যাতে হালকা অংশ গুলো অন্ধকার হয় এবং অন্ধকার অংশ "
-"গুলো হালকা হয়।"
+"মাস্ক সোর্স উল্টিয়ে দিন যাতে হালকা অংশ গুলো অন্ধকার হয় এবং অন্ধকার অংশ গুলো হালকা "
+"হয়।"
 
-#: ../doc/transitions.rst:114
+#: ../transitions.rst:114
 msgid "Mask: Loop"
 msgstr "মাস্ক: লুপ"
 
-#: ../doc/transitions.rst:114
+#: ../transitions.rst:114
 msgid ""
 "Loop an animated mask source when the transition is longer than the source."
 msgstr ""
-"যখন ট্রানজিশন সোর্সের চেয়ে দীর্ঘ হয়, তখন একটি অ্যানিমেটেড মাস্ক সোর্স লুপ "
-"করুন।"
+"যখন ট্রানজিশন সোর্সের চেয়ে দীর্ঘ হয়, তখন একটি অ্যানিমেটেড মাস্ক সোর্স লুপ করুন।"
 
-#: ../doc/transitions.rst:115
+#: ../transitions.rst:115
 msgid "Mask: Source"
 msgstr "মাস্ক: সোর্স"
 
-#: ../doc/transitions.rst:115
+#: ../transitions.rst:115
 msgid "Reader"
 msgstr "রিডার"
 
-#: ../doc/transitions.rst:115
+#: ../transitions.rst:115
 msgid ""
 "The image, image sequence, or video used as the transition's grayscale mask "
 "source."
-msgstr ""
-"ট্রানজিশনের গ্রেস্কেল মাস্ক সোর্স হিসেবে ব্যবহৃত ছবি, ছবি সিকোয়েন্স, বা "
-"ভিডিও।"
+msgstr "ট্রানজিশনের গ্রেস্কেল মাস্ক সোর্স হিসেবে ব্যবহৃত ছবি, ছবি সিকোয়েন্স, বা ভিডিও।"
 
-#: ../doc/transitions.rst:116
+#: ../transitions.rst:116
 msgid "Mask: Time Mode"
 msgstr "মাস্ক: সময় মোড"
 
-#: ../doc/transitions.rst:116
+#: ../transitions.rst:116
 msgid "Enum"
 msgstr "এনাম"
 
-#: ../doc/transitions.rst:116
+#: ../transitions.rst:116
 msgid "Controls how OpenShot maps transition time to an animated mask source."
 msgstr ""
-"OpenShot কীভাবে ট্রানজিশন সময়কে একটি অ্যানিমেটেড মাস্ক সোর্সের সাথে "
-"মানচিত্র করে তা নিয়ন্ত্রণ করে।"
+"OpenShot কীভাবে ট্রানজিশন সময়কে একটি অ্যানিমেটেড মাস্ক সোর্সের সাথে মানচিত্র করে "
+"তা নিয়ন্ত্রণ করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:117
+#: ../transitions.rst:117
 msgid "Parent"
 msgstr "প্যারেন্ট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:117
+#: ../transitions.rst:117
 msgid ""
 "The parent object to this transition, which makes many of these keyframe "
 "values initialize to the parent value."
 msgstr ""
-"এই ট্রানজিশনের প্যারেন্ট অবজেক্ট, যা অনেক কীফ্রেম মানকে প্যারেন্ট মানে আরম্ভ"
-" করে।"
+"এই ট্রানজিশনের প্যারেন্ট অবজেক্ট, যা অনেক কীফ্রেম মানকে প্যারেন্ট মানে আরম্ভ করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:118
+#: ../transitions.rst:118
 msgid "Position"
 msgstr "অবস্থান"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:118
+#: ../transitions.rst:118
 msgid "The position of the transition on the timeline (in seconds)."
 msgstr "টাইমলাইনে ট্রানজিশনের অবস্থান (সেকেন্ডে)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:119
+#: ../transitions.rst:119
 msgid "Replace Image"
 msgstr "ছবি প্রতিস্থাপন করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:119
+#: ../transitions.rst:119
 msgid ""
 "For debugging a problem, this property displays the transition image "
 "(instead of becoming a transparency)."
 msgstr ""
-"সমস্যা ডিবাগ করার জন্য, এই বৈশিষ্ট্যটি ট্রানজিশন ছবিটি প্রদর্শন করে "
-"(স্বচ্ছতা হওয়ার পরিবর্তে)।"
+"সমস্যা ডিবাগ করার জন্য, এই বৈশিষ্ট্যটি ট্রানজিশন ছবিটি প্রদর্শন করে (স্বচ্ছতা হওয়ার "
+"পরিবর্তে)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:120
+#: ../transitions.rst:120
 msgid "Start"
 msgstr "শুরু"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:120
+#: ../transitions.rst:120
 msgid "The start trimming position of the transition (in seconds)."
 msgstr "ট্রানজিশনের শুরু ট্রিমিং অবস্থান (সেকেন্ডে)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:121 ../doc/transitions.rst:159
+#: ../transitions.rst:121 ../transitions.rst:159
 msgid "Track"
 msgstr "ট্র্যাক"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:121
+#: ../transitions.rst:121
 msgid "Int"
 msgstr "ইন্ট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:121
+#: ../transitions.rst:121
 msgid ""
 "The layer which holds the transition (higher tracks are rendered on top of "
 "lower tracks)."
 msgstr ""
-"যে লেয়ারটি ট্রানজিশন ধারণ করে (উচ্চতর ট্র্যাকগুলি নিম্নতর ট্র্যাকের উপরে "
-"রেন্ডার হয়)।"
+"যে লেয়ারটি ট্রানজিশন ধারণ করে (উচ্চতর ট্র্যাকগুলি নিম্নতর ট্র্যাকের উপরে রেন্ডার হয়)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:126
+#: ../transitions.rst:126
 msgid ""
 "The :guilabel:`Duration` property is a float value indicating the length of "
 "the transition in seconds. This is a Read-only property. This is calculated "
-"by: End - Start. To modify duration, you must edit the :guilabel:`Start` "
-"and/or :guilabel:`End` transition properties."
+"by: End - Start. To modify duration, you must edit the :guilabel:`Start` and/"
+"or :guilabel:`End` transition properties."
 msgstr ""
-":guilabel:`Duration` বৈশিষ্ট্যটি একটি ফ্লোট মান যা ট্রানজিশনের দৈর্ঘ্য "
-"সেকেন্ডে নির্দেশ করে। এটি একটি শুধুমাত্র-পাঠযোগ্য বৈশিষ্ট্য। এটি হিসাব করা "
-"হয়: End - Start। সময়কাল পরিবর্তন করতে, আপনাকে :guilabel:`Start` এবং/অথবা "
-":guilabel:`End` ট্রানজিশন বৈশিষ্ট্যগুলি সম্পাদনা করতে হবে।"
+":guilabel:`Duration` বৈশিষ্ট্যটি একটি ফ্লোট মান যা ট্রানজিশনের দৈর্ঘ্য সেকেন্ডে "
+"নির্দেশ করে। এটি একটি শুধুমাত্র-পাঠযোগ্য বৈশিষ্ট্য। এটি হিসাব করা হয়: End - Start। "
+"সময়কাল পরিবর্তন করতে, আপনাকে :guilabel:`Start` এবং/অথবা :guilabel:`End` "
+"ট্রানজিশন বৈশিষ্ট্যগুলি সম্পাদনা করতে হবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:129
+#: ../transitions.rst:129
 msgid ""
 "**Usage Example:** Inspect the duration of a transition to ensure it fits a "
 "specific time slot in the project."
 msgstr ""
-"**ব্যবহারের উদাহরণ:** একটি ট্রানজিশনের সময়কাল পরীক্ষা করুন যাতে এটি "
-"প্রকল্পের নির্দিষ্ট সময়সীমার সাথে মেলে।"
+"**ব্যবহারের উদাহরণ:** একটি ট্রানজিশনের সময়কাল পরীক্ষা করুন যাতে এটি প্রকল্পের "
+"নির্দিষ্ট সময়সীমার সাথে মেলে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:130
+#: ../transitions.rst:130
 msgid ""
 "**Tip:** Consider using the \"Duration\" property for transitions that need "
 "to match specific time intervals, such as dialogue or scenes."
 msgstr ""
-"**টিপ:** এমন ট্রানজিশনের জন্য \"Duration\" বৈশিষ্ট্য ব্যবহার করার কথা "
-"বিবেচনা করুন যেগুলো নির্দিষ্ট সময় অন্তরাল যেমন সংলাপ বা দৃশ্যের সাথে মেলাতে"
-" হবে।"
+"**টিপ:** এমন ট্রানজিশনের জন্য \"Duration\" বৈশিষ্ট্য ব্যবহার করার কথা বিবেচনা করুন "
+"যেগুলো নির্দিষ্ট সময় অন্তরাল যেমন সংলাপ বা দৃশ্যের সাথে মেলাতে হবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:134
+#: ../transitions.rst:134
 msgid ""
 "The :guilabel:`End` property defines the trimming point at the end of the "
-"transition in seconds, allowing you to control how much of the transition is"
-" visible in the timeline. Changing this property will impact the "
-":guilabel:`Duration` transition property."
+"transition in seconds, allowing you to control how much of the transition is "
+"visible in the timeline. Changing this property will impact the :guilabel:"
+"`Duration` transition property."
 msgstr ""
-":guilabel:`End` বৈশিষ্ট্যটি ট্রানজিশনের শেষের ট্রিমিং পয়েন্ট সেকেন্ডে "
-"নির্ধারণ করে, যা আপনাকে নিয়ন্ত্রণ করতে দেয় ট্রানজিশনের কত অংশ টাইমলাইনে "
-"দৃশ্যমান হবে। এই বৈশিষ্ট্য পরিবর্তন করলে :guilabel:`Duration` ট্রানজিশন "
-"বৈশিষ্ট্যে প্রভাব পড়বে।"
+":guilabel:`End` বৈশিষ্ট্যটি ট্রানজিশনের শেষের ট্রিমিং পয়েন্ট সেকেন্ডে নির্ধারণ করে, "
+"যা আপনাকে নিয়ন্ত্রণ করতে দেয় ট্রানজিশনের কত অংশ টাইমলাইনে দৃশ্যমান হবে। এই "
+"বৈশিষ্ট্য পরিবর্তন করলে :guilabel:`Duration` ট্রানজিশন বৈশিষ্ট্যে প্রভাব পড়বে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:137
+#: ../transitions.rst:137
 msgid ""
 "**Usage Example:** Trimming the end of a transition to align with another "
 "clip or trimming off unwanted sections of the transition."
 msgstr ""
-"**ব্যবহারের উদাহরণ:** অন্য ক্লিপের সাথে সামঞ্জস্য করার জন্য ট্রানজিশনের শেষ "
-"অংশ ট্রিম করা বা অনাকাঙ্ক্ষিত অংশগুলি কেটে ফেলা।"
+"**ব্যবহারের উদাহরণ:** অন্য ক্লিপের সাথে সামঞ্জস্য করার জন্য ট্রানজিশনের শেষ অংশ "
+"ট্রিম করা বা অনাকাঙ্ক্ষিত অংশগুলি কেটে ফেলা।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:138
+#: ../transitions.rst:138
 msgid ""
 "**Tip:** Combine the \"Start\" and \"End\" properties to precisely control "
 "the visible portion of the transition."
 msgstr ""
-"**টিপ:** ট্রানজিশনের দৃশ্যমান অংশ সঠিকভাবে নিয়ন্ত্রণ করতে \"Start\" এবং "
-"\"End\" বৈশিষ্ট্যগুলি একত্রিত করুন।"
+"**টিপ:** ট্রানজিশনের দৃশ্যমান অংশ সঠিকভাবে নিয়ন্ত্রণ করতে \"Start\" এবং \"End\" "
+"বৈশিষ্ট্যগুলি একত্রিত করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:142
+#: ../transitions.rst:142
 msgid ""
-"The :guilabel:`ID` property holds a randomly generated GUID (Globally Unique"
-" Identifier) assigned to each transition, ensuring its uniqueness. This is a"
-" Read-only property, and assigned by OpenShot when a transition is created."
+"The :guilabel:`ID` property holds a randomly generated GUID (Globally Unique "
+"Identifier) assigned to each transition, ensuring its uniqueness. This is a "
+"Read-only property, and assigned by OpenShot when a transition is created."
 msgstr ""
 ":guilabel:`ID` বৈশিষ্ট্যটি প্রতিটি ট্রানজিশনের জন্য এলোমেলোভাবে তৈরি GUID "
-"(গ্লোবালি ইউনিক আইডেন্টিফায়ার) ধারণ করে, যা এর অনন্যতা নিশ্চিত করে। এটি "
-"একটি শুধুমাত্র-পাঠযোগ্য বৈশিষ্ট্য এবং OpenShot দ্বারা ট্রানজিশন তৈরি করার "
-"সময় বরাদ্দ করা হয়।"
+"(গ্লোবালি ইউনিক আইডেন্টিফায়ার) ধারণ করে, যা এর অনন্যতা নিশ্চিত করে। এটি একটি "
+"শুধুমাত্র-পাঠযোগ্য বৈশিষ্ট্য এবং OpenShot দ্বারা ট্রানজিশন তৈরি করার সময় বরাদ্দ করা "
+"হয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:145
+#: ../transitions.rst:145
 msgid ""
-"**Usage Example:** Referencing specific transitions within custom scripts or"
-" automation tasks."
+"**Usage Example:** Referencing specific transitions within custom scripts or "
+"automation tasks."
 msgstr ""
-"**ব্যবহারের উদাহরণ:** কাস্টম স্ক্রিপ্ট বা অটোমেশন টাস্কে নির্দিষ্ট ট্রানজিশন"
-" রেফারেন্স করা।"
+"**ব্যবহারের উদাহরণ:** কাস্টম স্ক্রিপ্ট বা অটোমেশন টাস্কে নির্দিষ্ট ট্রানজিশন রেফারেন্স "
+"করা।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:146
+#: ../transitions.rst:146
 msgid ""
-"**Tip:** While typically managed behind the scenes, understanding transition"
-" IDs can aid in advanced project customization."
+"**Tip:** While typically managed behind the scenes, understanding transition "
+"IDs can aid in advanced project customization."
 msgstr ""
-"**টিপ:** যদিও সাধারণত পেছনের প্রক্রিয়ায় পরিচালিত হয়, ট্রানজিশন আইডি বোঝা "
-"উন্নত প্রকল্প কাস্টমাইজেশনে সাহায্য করতে পারে।"
+"**টিপ:** যদিও সাধারণত পেছনের প্রক্রিয়ায় পরিচালিত হয়, ট্রানজিশন আইডি বোঝা উন্নত "
+"প্রকল্প কাস্টমাইজেশনে সাহায্য করতে পারে।"
 
-#: ../doc/transitions.rst:149
+#: ../transitions.rst:149
 msgid "Mask Properties"
 msgstr "মাস্ক বৈশিষ্ট্যসমূহ"
 
-#: ../doc/transitions.rst:150
+#: ../transitions.rst:150
 msgid ""
 "The :guilabel:`Mask: Source`, :guilabel:`Mask: Time Mode`, :guilabel:`Mask: "
 "Loop`, and :guilabel:`Mask: Invert` properties control the grayscale mask "
@@ -615,56 +603,54 @@ msgid ""
 "determining which source frame is used at each point in the transition."
 msgstr ""
 ":guilabel:`Mask: Source`, :guilabel:`Mask: Time Mode`, :guilabel:`Mask: "
-"Loop`, এবং :guilabel:`Mask: Invert` বৈশিষ্ট্যগুলি একটি ট্রানজিশনে ব্যবহৃত "
-"গ্রেস্কেল মাস্ক নিয়ন্ত্রণ করে। স্থির মাস্ক একটি একক ছবি ব্যবহার করে। "
-"অ্যানিমেটেড মাস্ক ভিডিও বা ছবি সিকোয়েন্স ব্যবহার করতে পারে, যেখানে সময় "
-"মানচিত্র এবং লুপিং বিকল্পগুলি নির্ধারণ করে ট্রানজিশনের প্রতিটি পয়েন্টে কোন "
-"সোর্স ফ্রেম ব্যবহার হবে।"
+"Loop`, এবং :guilabel:`Mask: Invert` বৈশিষ্ট্যগুলি একটি ট্রানজিশনে ব্যবহৃত গ্রেস্কেল "
+"মাস্ক নিয়ন্ত্রণ করে। স্থির মাস্ক একটি একক ছবি ব্যবহার করে। অ্যানিমেটেড মাস্ক ভিডিও "
+"বা ছবি সিকোয়েন্স ব্যবহার করতে পারে, যেখানে সময় মানচিত্র এবং লুপিং বিকল্পগুলি "
+"নির্ধারণ করে ট্রানজিশনের প্রতিটি পয়েন্টে কোন সোর্স ফ্রেম ব্যবহার হবে।"
 
-#: ../doc/transitions.rst:155
+#: ../transitions.rst:155
 msgid ""
 "**Usage Example:** Use :guilabel:`Mask: Invert` when the visible and hidden "
 "areas of a custom mask are reversed."
 msgstr ""
-"**ব্যবহারের উদাহরণ:** যখন একটি কাস্টম মাস্কের দৃশ্যমান এবং লুকানো অংশ উল্টে "
-"যায় তখন :guilabel:`Mask: Invert` ব্যবহার করুন।"
+"**ব্যবহারের উদাহরণ:** যখন একটি কাস্টম মাস্কের দৃশ্যমান এবং লুকানো অংশ উল্টে যায় "
+"তখন :guilabel:`Mask: Invert` ব্যবহার করুন।"
 
-#: ../doc/transitions.rst:156
+#: ../transitions.rst:156
 msgid ""
 "**Tip:** When using an animated mask, trim the mask source carefully before "
 "enabling loop behavior."
 msgstr ""
-"**টিপ:** একটি অ্যানিমেটেড মাস্ক ব্যবহার করার সময়, লুপ আচরণ সক্রিয় করার আগে"
-" মাস্ক সোর্সটি সাবধানে ট্রিম করুন।"
+"**টিপ:** একটি অ্যানিমেটেড মাস্ক ব্যবহার করার সময়, লুপ আচরণ সক্রিয় করার আগে মাস্ক "
+"সোর্সটি সাবধানে ট্রিম করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:160
+#: ../transitions.rst:160
 msgid ""
 "The :guilabel:`Track` property is an integer indicating the layer on which "
 "the transition is placed. Transitions on higher tracks are rendered above "
 "those on lower tracks."
 msgstr ""
-":guilabel:`Track` বৈশিষ্ট্যটি একটি পূর্ণসংখ্যা যা নির্দেশ করে ট্রানজিশন কোন "
-"লেয়ারে রাখা হয়েছে। উচ্চতর ট্র্যাকের ট্রানজিশনগুলি নিম্নতর ট্র্যাকের উপরে "
-"রেন্ডার হয়।"
+":guilabel:`Track` বৈশিষ্ট্যটি একটি পূর্ণসংখ্যা যা নির্দেশ করে ট্রানজিশন কোন লেয়ারে "
+"রাখা হয়েছে। উচ্চতর ট্র্যাকের ট্রানজিশনগুলি নিম্নতর ট্র্যাকের উপরে রেন্ডার হয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:163
+#: ../transitions.rst:163
 msgid ""
 "**Usage Example:** Arranging transitions in different layers for creating "
 "visual depth and complexity."
 msgstr ""
-"**ব্যবহারের উদাহরণ:** ভিজ্যুয়াল গভীরতা এবং জটিলতা তৈরির জন্য বিভিন্ন "
-"লেয়ারে ট্রানজিশন সাজানো।"
+"**ব্যবহারের উদাহরণ:** ভিজ্যুয়াল গভীরতা এবং জটিলতা তৈরির জন্য বিভিন্ন লেয়ারে "
+"ট্রানজিশন সাজানো।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:164
+#: ../transitions.rst:164
 msgid ""
 "**Tip:** Use higher tracks for elements that need to appear above others, "
 "like text overlays or graphics."
 msgstr ""
-"**টিপ:** এমন উপাদানের জন্য উচ্চতর ট্র্যাক ব্যবহার করুন যা অন্যদের উপরে "
-"প্রদর্শিত হতে হবে, যেমন টেক্সট ওভারলে বা গ্রাফিক্স।"
+"**টিপ:** এমন উপাদানের জন্য উচ্চতর ট্র্যাক ব্যবহার করুন যা অন্যদের উপরে প্রদর্শিত হতে "
+"হবে, যেমন টেক্সট ওভারলে বা গ্রাফিক্স।"
 
 # Translated with gpt-4.1-mini
 #~ msgid ""
@@ -672,30 +658,29 @@ msgstr ""
 #~ "cases, animated over time. To view a transition's properties, right click "
 #~ "and choose :guilabel:`Properties`. The property editor will appear, where "
 #~ "you can change these properties. NOTE: Pay close attention to where the "
-#~ "play-head (i.e. red playback line) is. Key frames are automatically created "
-#~ "at the current playback position, to help create animations."
+#~ "play-head (i.e. red playback line) is. Key frames are automatically "
+#~ "created at the current playback position, to help create animations."
 #~ msgstr ""
 #~ "নিচে ট্রানজিশনের প্রপার্টিগুলোর একটি তালিকা রয়েছে যা সম্পাদনা করা যায় এবং "
-#~ "বেশিরভাগ ক্ষেত্রে সময়ের সাথে অ্যানিমেট করা যায়। একটি ট্রানজিশনের প্রপার্টি"
-#~ " দেখতে, রাইট ক্লিক করে :guilabel:`Properties` নির্বাচন করুন। প্রপার্টি এডিটর"
-#~ " প্রদর্শিত হবে, যেখানে আপনি এই প্রপার্টিগুলো পরিবর্তন করতে পারবেন। "
-#~ "দ্রষ্টব্য: প্লে-হেড (অর্থাৎ লাল প্লেব্যাক লাইন) কোথায় আছে তা মনোযোগ দিয়ে "
-#~ "দেখুন। অ্যানিমেশন তৈরিতে সাহায্যের জন্য বর্তমান প্লেব্যাক অবস্থানে কী ফ্রেম "
-#~ "স্বয়ংক্রিয়ভাবে তৈরি হয়।"
+#~ "বেশিরভাগ ক্ষেত্রে সময়ের সাথে অ্যানিমেট করা যায়। একটি ট্রানজিশনের প্রপার্টি "
+#~ "দেখতে, রাইট ক্লিক করে :guilabel:`Properties` নির্বাচন করুন। প্রপার্টি এডিটর "
+#~ "প্রদর্শিত হবে, যেখানে আপনি এই প্রপার্টিগুলো পরিবর্তন করতে পারবেন। দ্রষ্টব্য: প্লে-"
+#~ "হেড (অর্থাৎ লাল প্লেব্যাক লাইন) কোথায় আছে তা মনোযোগ দিয়ে দেখুন। অ্যানিমেশন "
+#~ "তৈরিতে সাহায্যের জন্য বর্তমান প্লেব্যাক অবস্থানে কী ফ্রেম স্বয়ংক্রিয়ভাবে তৈরি হয়।"
 
 # Translated with gpt-4.1-mini
 #~ msgid ""
-#~ "A transition is used to gradually fade (or wipe) between two clip images. In"
-#~ " OpenShot, transitions are represented by blue, rounded rectangles on the "
-#~ "timeline. They are automatically created when you overlap two clips, and can"
-#~ " be added manually by dragging one onto the timeline from the "
+#~ "A transition is used to gradually fade (or wipe) between two clip images. "
+#~ "In OpenShot, transitions are represented by blue, rounded rectangles on "
+#~ "the timeline. They are automatically created when you overlap two clips, "
+#~ "and can be added manually by dragging one onto the timeline from the "
 #~ "**Transitions** panel. A transition must be placed on top of a clip "
-#~ "(overlapping it), with the most common location being the beginning or end "
-#~ "of a clip."
+#~ "(overlapping it), with the most common location being the beginning or "
+#~ "end of a clip."
 #~ msgstr ""
-#~ "ট্রানজিশন দুটি ক্লিপ ইমেজের মধ্যে ধীরে ধীরে ফেড (বা ওয়াইপ) করার জন্য "
-#~ "ব্যবহৃত হয়। OpenShot-এ, ট্রানজিশনগুলি টাইমলাইনে নীল, গোলাকার আয়তক্ষেত্র "
-#~ "দ্বারা উপস্থাপিত হয়। এগুলি স্বয়ংক্রিয়ভাবে তৈরি হয় যখন আপনি দুটি ক্লিপ "
-#~ "ওভারল্যাপ করেন, এবং ম্যানুয়ালি **Transitions** প্যানেল থেকে একটি টেনে এনে "
-#~ "টাইমলাইনে যোগ করতে পারেন। একটি ট্রানজিশন অবশ্যই একটি ক্লিপের উপরে (ওভারল্যাপ"
-#~ " করে) স্থাপন করতে হবে, সাধারণত ক্লিপের শুরু বা শেষে।"
+#~ "ট্রানজিশন দুটি ক্লিপ ইমেজের মধ্যে ধীরে ধীরে ফেড (বা ওয়াইপ) করার জন্য ব্যবহৃত হয়। "
+#~ "OpenShot-এ, ট্রানজিশনগুলি টাইমলাইনে নীল, গোলাকার আয়তক্ষেত্র দ্বারা উপস্থাপিত "
+#~ "হয়। এগুলি স্বয়ংক্রিয়ভাবে তৈরি হয় যখন আপনি দুটি ক্লিপ ওভারল্যাপ করেন, এবং "
+#~ "ম্যানুয়ালি **Transitions** প্যানেল থেকে একটি টেনে এনে টাইমলাইনে যোগ করতে "
+#~ "পারেন। একটি ট্রানজিশন অবশ্যই একটি ক্লিপের উপরে (ওভারল্যাপ করে) স্থাপন করতে "
+#~ "হবে, সাধারণত ক্লিপের শুরু বা শেষে।"

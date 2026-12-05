@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:23
+#: ../clips.rst:23
 msgid "Clips"
 msgstr "کلیپ‌ها"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:25
+#: ../clips.rst:25
 msgid ""
 "In OpenShot, when you add project files (videos, images, and audio) to the "
 "timeline, they appear as **clips** represented by rounded rectangles. These "
@@ -43,7 +43,7 @@ msgstr ""
 ":guilabel:`آلفا` و :guilabel:`ترکیب (حالت ترکیب)` کلیپ می‌شوند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:30
+#: ../clips.rst:30
 msgid ""
 "You can examine a clip's properties by either right-clicking and selecting "
 ":guilabel:`Properties` or by double-clicking the clip. The properties are "
@@ -58,17 +58,17 @@ msgstr ""
 ":ref:`clip_properties_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:34
+#: ../clips.rst:34
 msgid "To **make adjustments** to a property:"
 msgstr "برای **اعمال تغییرات** روی یک ویژگی:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:36
+#: ../clips.rst:36
 msgid "For **rough** changes, you can drag the slider."
 msgstr "برای تغییرات **تقریبی**، می‌توانید نوار لغزنده را بکشید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:37
+#: ../clips.rst:37
 msgid ""
 "For **precise** adjustments, double-click the property to enter exact "
 "values."
@@ -77,7 +77,7 @@ msgstr ""
 "کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:38
+#: ../clips.rst:38
 msgid ""
 "If the property involves **non-numerical choices**, right-click or double-"
 "click for options."
@@ -85,7 +85,7 @@ msgstr ""
 "اگر ویژگی شامل گزینه‌های **غیرعددی** است، برای مشاهده گزینه‌ها کلیک راست یا "
 "دوبار کلیک کنید."
 
-#: ../doc/clips.rst:40
+#: ../clips.rst:40
 msgid ""
 "You can use properties to change a clip's appearance or to :ref:`animate it "
 "over time <animation_ref>`. For example, set a smaller scale at the "
@@ -100,75 +100,75 @@ msgstr ""
 "می‌خواهید مقادیر موجود را بدون افزودن کی‌فریم تنظیم کنید، آن را خاموش کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:51
+#: ../clips.rst:51
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:51
+#: ../clips.rst:51
 msgid "Name"
 msgstr "نام"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:51 ../doc/clips.rst:81 ../doc/clips.rst:200
-#: ../doc/clips.rst:239 ../doc/clips.rst:733
+#: ../clips.rst:51 ../clips.rst:81 ../clips.rst:200 ../clips.rst:239
+#: ../clips.rst:738
 msgid "Description"
 msgstr "توضیحات"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:53
+#: ../clips.rst:53
 msgid "1"
 msgstr "۱"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:53
+#: ../clips.rst:53
 msgid "Clip 1"
 msgstr "کلیپ ۱"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:53
+#: ../clips.rst:53
 msgid "A video clip"
 msgstr "یک کلیپ ویدیویی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:54
+#: ../clips.rst:54
 msgid "2"
 msgstr "۲"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/clips.rst:54
+#: ../clips.rst:54
 msgid "Transition"
 msgstr "گذار"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:54
+#: ../clips.rst:54
 msgid ""
 "A gradual fade transition between the 2 clip images (does not affect the "
 "audio)"
 msgstr "یک ترنزیشن محو تدریجی بین دو تصویر کلیپ (روی صدا تأثیر ندارد)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:55
+#: ../clips.rst:55
 msgid "3"
 msgstr "۳"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:55
+#: ../clips.rst:55
 msgid "Clip 2"
 msgstr "کلیپ ۲"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:55
+#: ../clips.rst:55
 msgid "An image clip"
 msgstr "یک کلیپ تصویری"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:61
+#: ../clips.rst:61
 msgid "Trimming & Slicing"
 msgstr "برش و تقسیم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:62
+#: ../clips.rst:62
 msgid ""
 "OpenShot provides multiple ways to adjust the start and end trim positions "
 "of a clip (also known as trimming). The most common method is to click and "
@@ -181,7 +181,7 @@ msgstr ""
 "کلیپ استفاده شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:66
+#: ../clips.rst:66
 msgid ""
 "To **slice** a clip into smaller sections, OpenShot offers several options, "
 "including dividing or slicing a clip at the play-head (*vertical playback "
@@ -193,7 +193,7 @@ msgstr ""
 "تقسیم کلیپ‌ها ابزارهای قدرتمندی هستند که به کاربران امکان می‌دهند بخش‌های "
 "ویدیو را جابجا کرده و قسمت‌های ناخواسته را حذف کنند."
 
-#: ../doc/clips.rst:70
+#: ../clips.rst:70
 msgid ""
 "Trimming and slicing preserve the timing of any animation you have already "
 "added. If you cut a clip halfway through a zoom, the right-hand piece "
@@ -209,24 +209,24 @@ msgstr ""
 "کنید. این بخش‌ها هنگام افزودن به جدول زمانی آماده انیمیت شدن از ابتدا هستند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:75
+#: ../clips.rst:75
 msgid ""
 "Here is a list of all methods for cutting and/or trimming clips in OpenShot:"
 msgstr ""
 "در اینجا فهرستی از تمام روش‌های برش و/یا برش کلیپ‌ها در OpenShot آمده است:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:81
+#: ../clips.rst:81
 msgid "Trim & Slice Method"
 msgstr "روش برش و تقسیم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:83
+#: ../clips.rst:83
 msgid "**Resizing Edge**"
 msgstr "**تغییر اندازه لبه**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:83
+#: ../clips.rst:83
 msgid ""
 "Mouse over the edge of a clip and resize it by dragging **left** or "
 "**right**. The left edge of a clip can not be resized smaller than 0.0 "
@@ -239,12 +239,12 @@ msgstr ""
 " لبه راست کلیپ نمی‌تواند بزرگتر از مدت زمان فایل (یعنی آخرین فریم فایل) شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:84
+#: ../clips.rst:84
 msgid "**Slice All**"
 msgstr "**برش همه**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:84
+#: ../clips.rst:84
 msgid ""
 "When the play-head overlaps multiple clips, right-click the play-head and "
 "choose :guilabel:`Slice All`. This will cut/slice all intersecting clips on "
@@ -259,12 +259,12 @@ msgstr ""
 ":kbd:`Ctrl+Shift+L` برای نگه داشتن سمت راست کلیپ‌ها استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:88
+#: ../clips.rst:88
 msgid "**Slice Selected**"
 msgstr "**برش انتخاب شده**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:88
+#: ../clips.rst:88
 msgid ""
 "When the play-head overlaps a clip, right-click the clip and choose "
 ":guilabel:`Slice`. This provides options to keep the left side, the right "
@@ -279,12 +279,12 @@ msgstr ""
 " یا :kbd:`Ctrl+L` برای نگه داشتن سمت راست استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:91
+#: ../clips.rst:91
 msgid "**Slice Selected (Ripple)**"
 msgstr "**برش انتخاب شده (ریپل)**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:91
+#: ../clips.rst:91
 msgid ""
 "Slice the selected clip(s) at the play-head position, keeping either the "
 "left side (shortcut: :kbd:`W`) or the right side (shortcut: :kbd:`Q`), while"
@@ -295,11 +295,11 @@ msgstr ""
 "صورت ریپل در ترک جاری اعمال می‌شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:93
+#: ../clips.rst:93
 msgid "**Razor Tool**"
 msgstr "**ابزار تیغ**"
 
-#: ../doc/clips.rst:93
+#: ../clips.rst:93
 msgid ""
 "The :guilabel:`razor tool` from the **Timeline Toolbar** cuts a clip at the "
 "position where it is clicked. See :ref:`razor_tool_ref` for cut guides and "
@@ -312,12 +312,12 @@ msgstr ""
 "چپ، یا :kbd:`CTRL` برای نگه داشتن سمت راست استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:95
+#: ../clips.rst:95
 msgid "**Split File Dialog**"
 msgstr "**پنجره تقسیم فایل**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:95
+#: ../clips.rst:95
 msgid ""
 "Right-click on a file and choose :guilabel:`Split File`. This opens a dialog"
 " that allows you to create multiple clips from a single video file."
@@ -327,7 +327,7 @@ msgstr ""
 "ایجاد کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:99
+#: ../clips.rst:99
 msgid ""
 "Keep in mind that the above cutting methods also have "
 ":ref:`keyboard_shortcut_ref`, to save even more time."
@@ -335,7 +335,7 @@ msgstr ""
 "به خاطر داشته باشید که روش‌های برش فوق همچنین دارای "
 ":ref:`keyboard_shortcut_ref` هستند تا زمان بیشتری صرفه‌جویی شود."
 
-#: ../doc/clips.rst:101
+#: ../clips.rst:101
 msgid ""
 "If multiple selected clips and/or transitions share the selection's leftmost"
 " or rightmost edge, you can drag that shared edge once to trim them "
@@ -347,7 +347,7 @@ msgstr ""
 " برش دهید. کشیدن لبه داخلی بین کلیپ‌های انتخاب شده فقط کلیپی را که لبه آن را"
 " گرفته‌اید برش می‌دهد."
 
-#: ../doc/clips.rst:105
+#: ../clips.rst:105
 msgid ""
 "On the QWidget timeline, grab just inside an edge when two clips touch. "
 "Where there is empty space, you can also grab just outside the edge. The "
@@ -360,11 +360,11 @@ msgstr ""
 "مشخص می‌کنند. این نواحی هدف مشابه با ابزار :guilabel:`Timing` نیز کار "
 "می‌کنند."
 
-#: ../doc/clips.rst:113
+#: ../clips.rst:113
 msgid "Razor Tool"
 msgstr "ابزار تیغ"
 
-#: ../doc/clips.rst:115
+#: ../clips.rst:115
 msgid ""
 "Use the **Razor Tool** to preview a cut and split a clip or transition "
 "directly on the timeline. Each click affects only the item under the "
@@ -373,11 +373,11 @@ msgstr ""
 "از **ابزار تیغ** برای پیش‌نمایش برش و تقسیم مستقیم یک کلیپ یا انتقال روی "
 "جدول زمانی استفاده کنید. هر کلیک فقط روی آیتم زیر نشانگر تأثیر می‌گذارد."
 
-#: ../doc/clips.rst:118
+#: ../clips.rst:118
 msgid "Enable :guilabel:`Razor Tool` in the **Timeline Toolbar**."
 msgstr "ابزار :guilabel:`تیغ` را در **نوار ابزار جدول زمانی** فعال کنید."
 
-#: ../doc/clips.rst:119
+#: ../clips.rst:119
 msgid ""
 "Move over the clip you want to cut. A vertical dashed guide marks the exact "
 "frame boundary, with a timecode and the action that clicking will perform."
@@ -385,7 +385,7 @@ msgstr ""
 "روی کلیپی که می‌خواهید برش دهید حرکت کنید. یک راهنمای خط‌چین عمودی مرز دقیق "
 "فریم را نشان می‌دهد، همراه با کد زمان و عملی که کلیک انجام خواهد داد."
 
-#: ../doc/clips.rst:121
+#: ../clips.rst:121
 msgid ""
 "While playback is paused, **Video Preview** shows the source frame of the "
 "hovered clip, including its time mapping. Higher tracks cannot obscure this "
@@ -397,13 +397,13 @@ msgstr ""
 "بپوشانند. سر پخش در جای خود باقی می‌ماند و کد زمان راهنما زمان جدول زمانی "
 "است."
 
-#: ../doc/clips.rst:124
+#: ../clips.rst:124
 msgid "Click to split. Razor stays enabled so you can make more cuts."
 msgstr ""
 "برای تقسیم کلیک کنید. ابزار تیغ فعال می‌ماند تا بتوانید برش‌های بیشتری انجام"
 " دهید."
 
-#: ../doc/clips.rst:125
+#: ../clips.rst:125
 msgid ""
 "Press :kbd:`Esc`, or toggle the toolbar button again, to return to normal "
 "editing."
@@ -411,7 +411,7 @@ msgstr ""
 "برای بازگشت به ویرایش عادی، :kbd:`Esc` را فشار دهید یا دوباره دکمه نوار "
 "ابزار را تغییر دهید."
 
-#: ../doc/clips.rst:127
+#: ../clips.rst:127
 msgid ""
 "Moving away from the clip or leaving Razor mode restores the preview at the "
 "playhead. Hovering during playback does not interrupt playback. Like edge "
@@ -423,23 +423,23 @@ msgstr ""
 " منبع جداگانه را به جای جدول زمانی ترکیب‌شده نشان می‌دهد. نگه داشتن نشانگر "
 "روی یک انتقال، منبع ماسک آن را پیش‌نمایش می‌کند."
 
-#: ../doc/clips.rst:132
+#: ../clips.rst:132
 msgid "Razor actions"
 msgstr "عملیات تیغ"
 
-#: ../doc/clips.rst:136
+#: ../clips.rst:136
 msgid "Action"
 msgstr "عمل"
 
-#: ../doc/clips.rst:137
+#: ../clips.rst:137
 msgid "Result"
 msgstr "نتیجه"
 
-#: ../doc/clips.rst:138
+#: ../clips.rst:138
 msgid "Click"
 msgstr "کلیک"
 
-#: ../doc/clips.rst:139
+#: ../clips.rst:139
 msgid ""
 "Split at the guide and keep both sides. The previewed frame starts the right"
 " side."
@@ -447,11 +447,11 @@ msgstr ""
 "در راهنما تقسیم کنید و هر دو طرف را نگه دارید. فریم پیش‌نمایش شده شروع سمت "
 "راست است."
 
-#: ../doc/clips.rst:140
+#: ../clips.rst:140
 msgid ":kbd:`Shift+Click`"
 msgstr ":kbd:`Shift+Click`"
 
-#: ../doc/clips.rst:141
+#: ../clips.rst:141
 msgid ""
 "Keep the left side of the guide. The right side is shaded to show what will "
 "be removed."
@@ -459,21 +459,21 @@ msgstr ""
 "سمت چپ راهنما را نگه دارید. سمت راست سایه‌دار شده تا نشان دهد چه چیزی حذف "
 "خواهد شد."
 
-#: ../doc/clips.rst:142
+#: ../clips.rst:142
 msgid ":kbd:`Ctrl+Click`"
 msgstr ":kbd:`Ctrl+Click`"
 
-#: ../doc/clips.rst:143
+#: ../clips.rst:143
 msgid ""
 "Keep the right side. The left side is shaded to show what will be removed."
 msgstr ""
 "سمت راست را نگه دارید. سمت چپ سایه‌دار شده تا نشان دهد چه چیزی حذف خواهد شد."
 
-#: ../doc/clips.rst:144
+#: ../clips.rst:144
 msgid ":kbd:`Alt+Shift+Click`"
 msgstr ":kbd:`Alt+Shift+Click`"
 
-#: ../doc/clips.rst:145
+#: ../clips.rst:145
 msgid ""
 "Keep the left side and close the gap, shifting later items on the same track"
 " left."
@@ -481,11 +481,11 @@ msgstr ""
 "سمت چپ را نگه دارید و فاصله را ببندید، آیتم‌های بعدی در همان ترک را به سمت "
 "چپ منتقل کنید."
 
-#: ../doc/clips.rst:146
+#: ../clips.rst:146
 msgid ":kbd:`Alt+Ctrl+Click`"
 msgstr ":kbd:`Alt+Ctrl+Click`"
 
-#: ../doc/clips.rst:147
+#: ../clips.rst:147
 msgid ""
 "Keep the right side and close the gap, shifting later items on the same "
 "track left."
@@ -493,11 +493,11 @@ msgstr ""
 "سمت راست را نگه دارید و فاصله را ببندید، آیتم‌های بعدی در همان ترک را به سمت"
 " چپ منتقل کنید."
 
-#: ../doc/clips.rst:148
+#: ../clips.rst:148
 msgid ":kbd:`W` / :kbd:`Q` while hovering"
 msgstr ":kbd:`W` / :kbd:`Q` هنگام نگه داشتن نشانگر"
 
-#: ../doc/clips.rst:149
+#: ../clips.rst:149
 msgid ""
 "Use the existing ripple-slice shortcuts at the pointer: keep left (:kbd:`W`)"
 " or right (:kbd:`Q`) and close the gap. Customized bindings work too."
@@ -505,7 +505,7 @@ msgstr ""
 "از میانبرهای برش موجی موجود در نشانگر استفاده کنید: نگه داشتن سمت چپ "
 "(:kbd:`W`) یا راست (:kbd:`Q`) و بستن فاصله. تنظیمات سفارشی نیز کار می‌کنند."
 
-#: ../doc/clips.rst:152
+#: ../clips.rst:152
 msgid ""
 "Holding :kbd:`Alt` with :kbd:`Shift` or :kbd:`Ctrl` adds **Close gap** to "
 "the hint. The red shading shows the portion being removed. These operations "
@@ -522,7 +522,7 @@ msgstr ""
 "نگه داشتن نشانگر تیغ، میانبرهای موجی رفتار معمول انتخاب‌شده/سر پخش را حفظ "
 "می‌کنند. هدف تیغ قفل‌شده یا نامعتبر به برش کلیپ انتخاب‌شده دیگر بازنمی‌گردد."
 
-#: ../doc/clips.rst:159
+#: ../clips.rst:159
 msgid ""
 "Cuts align to project frames. With **Snapping** enabled, the Razor guide "
 "uses the same snap targets and distance tolerance as other timeline edits: "
@@ -540,7 +540,7 @@ msgstr ""
 "برش آزادانه بین این اهداف، دکمه **چسبندگی** موجود در جدول زمانی را تغییر "
 "دهید."
 
-#: ../doc/clips.rst:166
+#: ../clips.rst:166
 msgid ""
 "Without snapping to a target, :kbd:`Shift+Click` includes the frame under "
 "the pointer in the left side, placing the guide at the following frame "
@@ -551,7 +551,7 @@ msgstr ""
 "می‌شود و راهنما را در مرز فریم بعدی قرار می‌دهد. هنگام چسبیدن، مرز چسبیده "
 "برای همه حالت‌های برش اولویت دارد."
 
-#: ../doc/clips.rst:170
+#: ../clips.rst:170
 msgid ""
 "Locked tracks, empty space, and boundaries that would leave an empty side do"
 " not show a valid cut guide. Zoom in for finer frame selection, and use "
@@ -561,7 +561,7 @@ msgstr ""
 "برش معتبری نشان نمی‌دهند. برای انتخاب دقیق‌تر فریم بزرگ‌نمایی کنید و از "
 "**بازگشت** برای برگرداندن برش استفاده کنید."
 
-#: ../doc/clips.rst:174
+#: ../clips.rst:174
 msgid ""
 "To cut several clips at the playhead instead, use **Slice Selected** or "
 "**Slice All**, described above."
@@ -569,11 +569,11 @@ msgstr ""
 "برای برش چند کلیپ در سر پخش، از **برش انتخاب‌شده** یا **برش همه** که در بالا"
 " توضیح داده شده استفاده کنید."
 
-#: ../doc/clips.rst:178
+#: ../clips.rst:178
 msgid "Clip controls while zoomed in"
 msgstr "کنترل‌های کلیپ هنگام بزرگ‌نمایی"
 
-#: ../doc/clips.rst:180
+#: ../clips.rst:180
 msgid ""
 "When a clip's start scrolls off screen, its title, effect badges, and menu "
 "stay near the left side of the visible timeline. Click an effect badge to "
@@ -587,7 +587,7 @@ msgstr ""
 "کنید. کنترل‌ها در بخش قابل مشاهده کلیپ باقی می‌مانند و با کمبود فضا کوتاه "
 "می‌شوند."
 
-#: ../doc/clips.rst:185
+#: ../clips.rst:185
 msgid ""
 "Only these controls follow the viewport. The clip's outline, thumbnails, "
 "waveform, and trim handles remain at their actual timeline positions. A "
@@ -598,12 +598,12 @@ msgstr ""
 "فاصله کوچک کنترل‌های ثابت شده را از لبه نمای دید جدا می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:190
+#: ../clips.rst:190
 msgid "Selections"
 msgstr "انتخاب‌ها"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:191
+#: ../clips.rst:191
 msgid ""
 "Selecting clips and transitions on the timeline is an essential part of "
 "editing in OpenShot. Multiple selection methods are available to streamline "
@@ -614,22 +614,22 @@ msgstr ""
 "ویرایش مؤثر کلیپ‌ها و ترنزیشن‌ها را ممکن می‌سازد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:194
+#: ../clips.rst:194
 msgid "Here is a list of all methods for selecting clips in OpenShot:"
 msgstr "در اینجا فهرستی از تمام روش‌های انتخاب کلیپ‌ها در OpenShot آمده است:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:200
+#: ../clips.rst:200
 msgid "Selection Method"
 msgstr "روش انتخاب"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:202
+#: ../clips.rst:202
 msgid "**Box Selection**"
 msgstr "**انتخاب با کادر**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:202
+#: ../clips.rst:202
 msgid ""
 "Click and drag a selection box around clips or transitions to select "
 "multiple items at once. Hold down :kbd:`Ctrl` to add to your current "
@@ -640,12 +640,12 @@ msgstr ""
 "دارید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:203
+#: ../clips.rst:203
 msgid "**Click Selection**"
 msgstr "**انتخاب با کلیک**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:203
+#: ../clips.rst:203
 msgid ""
 "Click on a clip or transition to select it. This will deselect all other "
 "items unless you hold down :kbd:`Ctrl`."
@@ -654,12 +654,12 @@ msgstr ""
 "انتخاب خارج می‌کند مگر اینکه کلید :kbd:`Ctrl` را نگه دارید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:204
+#: ../clips.rst:204
 msgid "**Add to Selection**"
 msgstr "**افزودن به انتخاب**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:204
+#: ../clips.rst:204
 msgid ""
 "Hold down :kbd:`Ctrl` while clicking to add or remove clips from the current"
 " selection, allowing you to select non-adjacent clips."
@@ -668,12 +668,12 @@ msgstr ""
 "اضافه یا از آن حذف کنید و بتوانید کلیپ‌های غیرمجاور را انتخاب کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:205
+#: ../clips.rst:205
 msgid "**Range Selection**"
 msgstr "**انتخاب بازه‌ای**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:205
+#: ../clips.rst:205
 msgid ""
 "Hold down :kbd:`Shift` while clicking to select a range of clips/transitions"
 " from the previous selection to the new selection. This supports ranges that"
@@ -684,12 +684,12 @@ msgstr ""
 "بازه‌هایی است که چندین ترک را در بر می‌گیرد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:206
+#: ../clips.rst:206
 msgid "**Ripple Selection**"
 msgstr "**انتخاب موجی**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:206
+#: ../clips.rst:206
 msgid ""
 "Hold down :kbd:`Alt` while clicking to ripple select all clips/transitions "
 "from your selection to the end of the track. This always adds to your "
@@ -700,12 +700,12 @@ msgstr ""
 "شما اضافه می‌کند، حتی اگر کلید :kbd:`Ctrl` نگه داشته نشده باشد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:207
+#: ../clips.rst:207
 msgid "**Clear Selection**"
 msgstr "**پاک کردن انتخاب**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:207
+#: ../clips.rst:207
 msgid ""
 "Click anywhere on the timeline or on a new clip/transition to reset the "
 "current selection, unless :kbd:`Ctrl` is pressed."
@@ -714,12 +714,12 @@ msgstr ""
 "جدید کلیک کنید، مگر اینکه کلید :kbd:`Ctrl` نگه داشته شده باشد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:208
+#: ../clips.rst:208
 msgid "**Select All**"
 msgstr "**انتخاب همه**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:208
+#: ../clips.rst:208
 msgid ""
 "Press :kbd:`Ctrl+A` to select all clips and transitions on the timeline."
 msgstr ""
@@ -727,12 +727,12 @@ msgstr ""
 "فشار دهید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:209
+#: ../clips.rst:209
 msgid "**Select None**"
 msgstr "**لغو انتخاب همه**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:209
+#: ../clips.rst:209
 msgid ""
 "Press :kbd:`Ctrl+Shift+A` to deselect all clips and transitions on the "
 "timeline."
@@ -741,7 +741,7 @@ msgstr ""
 ":kbd:`Ctrl+Shift+A` را فشار دهید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:212
+#: ../clips.rst:212
 msgid ""
 "Mastering these selection techniques will streamline your editing process, "
 "especially when dealing with complex projects. For more advanced tips on "
@@ -753,12 +753,12 @@ msgstr ""
 ":ref:`clips_cutting_slicing_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:218
+#: ../clips.rst:218
 msgid "Context Menu"
 msgstr "منوی زمینه"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:219
+#: ../clips.rst:219
 msgid ""
 "OpenShot has tons of great preset animations and clip properties, such as "
 "fading, sliding, zooming, reversing time, adjusting volume, etc... These "
@@ -774,7 +774,7 @@ msgstr ""
 "تنظیم دستی فریم‌های کلیدی، تنظیم می‌کند. به بخش :ref:`clip_properties_ref` "
 "مراجعه کنید."
 
-#: ../doc/clips.rst:224
+#: ../clips.rst:224
 msgid ""
 "Some presets allow the user to target either the start, end, or entire clip,"
 " and most presets allow the user to reset a specific clip property. For "
@@ -786,34 +786,34 @@ msgstr ""
 "را بازنشانی کند. به عنوان مثال، هنگام استفاده از پیش‌تنظیم‌های "
 ":guilabel:`Audio → Volume`، کاربر گزینه‌های منوی زیر را دارد:"
 
-#: ../doc/clips.rst:228
+#: ../clips.rst:228
 msgid "**Reset Volume** — resets the volume to the original level."
 msgstr "**بازنشانی حجم صدا** — حجم صدا را به سطح اصلی بازنشانی می‌کند."
 
-#: ../doc/clips.rst:229
+#: ../clips.rst:229
 msgid ""
 "**Start of Clip** — the volume change applies at the beginning of the clip."
 msgstr "**شروع کلیپ** — تغییر حجم صدا در ابتدای کلیپ اعمال می‌شود."
 
-#: ../doc/clips.rst:230
+#: ../clips.rst:230
 msgid "**End of Clip** — the volume change applies at the end of the clip."
 msgstr "**پایان کلیپ** — تغییر حجم صدا در انتهای کلیپ اعمال می‌شود."
 
-#: ../doc/clips.rst:231
+#: ../clips.rst:231
 msgid "**Entire Clip** — the volume change applies to the entire clip."
 msgstr "**کل کلیپ** — تغییر حجم صدا به کل کلیپ اعمال می‌شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:239
+#: ../clips.rst:239
 msgid "Preset Name"
 msgstr "نام پیش‌تنظیم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:241 ../doc/clips.rst:648
+#: ../clips.rst:241 ../clips.rst:653
 msgid "Copy / Cut / Paste"
 msgstr "کپی / برش / چسباندن"
 
-#: ../doc/clips.rst:241
+#: ../clips.rst:241
 msgid ""
 "Copy selected clip data, cut selected clips, or paste copied clip data. Copy"
 " supports full clips, effects, keyframe groups, and text styles."
@@ -822,11 +822,11 @@ msgstr ""
 "داده‌های کپی شده کلیپ را بچسبانید. کپی از کلیپ‌های کامل، افکت‌ها، گروه‌های "
 "کی‌فریم و سبک‌های متنی پشتیبانی می‌کند."
 
-#: ../doc/clips.rst:242
+#: ../clips.rst:242
 msgid "Align"
 msgstr "تراز کردن"
 
-#: ../doc/clips.rst:242
+#: ../clips.rst:242
 msgid ""
 "Align the left or right edge of multiple selected clips and transitions "
 "(only shown when multiple clips are selected)."
@@ -835,11 +835,11 @@ msgstr ""
 " انتخاب شده باشد نمایش داده می‌شود)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:243 ../doc/clips.rst:255
+#: ../clips.rst:243 ../clips.rst:255
 msgid "Fade"
 msgstr "محو شدن"
 
-#: ../doc/clips.rst:243
+#: ../clips.rst:243
 msgid ""
 "Fade the clip in or out — automatically fades video (alpha) and/or audio "
 "(volume) based on what the clip contains."
@@ -847,11 +847,11 @@ msgstr ""
 "کلیپ را محو کنید (ورود یا خروج) — به طور خودکار ویدئو (آلفا) و/یا صدا (حجم) "
 "را بر اساس محتوای کلیپ محو می‌کند."
 
-#: ../doc/clips.rst:244 ../doc/clips.rst:272
+#: ../clips.rst:244 ../clips.rst:272
 msgid "Motion"
 msgstr "حرکت"
 
-#: ../doc/clips.rst:244
+#: ../clips.rst:244
 msgid ""
 "Add animated motion to a clip: slide in/out, bounce, blur, wipe/focus-wipe, "
 "zoom, emphasis effects at the playhead, camera movements, and scrolling "
@@ -862,11 +862,11 @@ msgstr ""
 " فقط برای کلیپ‌های تصویری نمایش داده می‌شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:245 ../doc/clips.rst:508
+#: ../clips.rst:245 ../clips.rst:513
 msgid "Transform"
 msgstr "تبدیل"
 
-#: ../doc/clips.rst:245
+#: ../clips.rst:245
 msgid ""
 "Apply geometric presets to a clip: rotate/flip, crop, or snap to a corner "
 "layout. Also provides a **No Transform** reset. Only shown for visual clips."
@@ -875,11 +875,11 @@ msgstr ""
 "طرح گوشه. همچنین بازنشانی **بدون تغییر شکل** را فراهم می‌کند. فقط برای "
 "کلیپ‌های تصویری نمایش داده می‌شود."
 
-#: ../doc/clips.rst:246 ../doc/clips.rst:409
+#: ../clips.rst:246 ../clips.rst:414
 msgid "Look"
 msgstr "ظاهر"
 
-#: ../doc/clips.rst:246
+#: ../clips.rst:246
 msgid ""
 "Apply visual style presets: color grades, film grain, analog tape, sharpen, "
 "blur, shadow, and glow effects. Includes **Adjust Colors** (Color Wheels "
@@ -890,11 +890,11 @@ msgstr ""
 "رنگ) و **تحلیل رنگ‌ها** (محدوده‌های ویدئو). فقط برای کلیپ‌های تصویری نمایش "
 "داده می‌شود."
 
-#: ../doc/clips.rst:247 ../doc/clips.rst:340
+#: ../clips.rst:247 ../clips.rst:345
 msgid "Speed"
 msgstr "سرعت"
 
-#: ../doc/clips.rst:247
+#: ../clips.rst:247
 msgid ""
 "Reverse, repeat, speed up, or slow down video. Includes Freeze and Freeze & "
 "Zoom options."
@@ -902,11 +902,11 @@ msgstr ""
 "ویدئو را معکوس، تکرار، سرعت بخشیدن یا کند کنید. شامل گزینه‌های توقف و توقف و"
 " بزرگ‌نمایی است."
 
-#: ../doc/clips.rst:248 ../doc/clips.rst:456
+#: ../clips.rst:248 ../clips.rst:461
 msgid "Audio"
 msgstr "صدا"
 
-#: ../doc/clips.rst:248
+#: ../clips.rst:248
 msgid ""
 "Control audio properties: adjust volume levels, fade volume in/out, separate"
 " audio channels, show/hide the timeline waveform, or open the Audio Levels "
@@ -917,11 +917,11 @@ msgstr ""
 "صدا."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:249 ../doc/clips.rst:483
+#: ../clips.rst:249 ../clips.rst:488
 msgid "Slice"
 msgstr "برش"
 
-#: ../doc/clips.rst:249
+#: ../clips.rst:249
 msgid ""
 "Cut the clip at the play-head position, with options to keep either side, "
 "both sides, or ripple-delete one side. Only shown when the playhead overlaps"
@@ -932,24 +932,24 @@ msgstr ""
 "قرار داشته باشد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:250 ../doc/clips.rst:640
+#: ../clips.rst:250 ../clips.rst:645
 msgid "Properties"
 msgstr "ویژگی‌ها"
 
-#: ../doc/clips.rst:250
+#: ../clips.rst:250
 msgid "Show the properties panel for a clip."
 msgstr "نمایش پنل ویژگی‌ها برای یک کلیپ."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:251 ../doc/clips.rst:673
+#: ../clips.rst:251 ../clips.rst:678
 msgid "Remove Clip"
 msgstr "حذف کلیپ"
 
-#: ../doc/clips.rst:251
+#: ../clips.rst:251
 msgid "Remove a clip from the timeline."
 msgstr "حذف یک کلیپ از خط زمانی."
 
-#: ../doc/clips.rst:256
+#: ../clips.rst:256
 msgid ""
 "The :guilabel:`Fade` preset creates a smooth fade-in or fade-out on the "
 "selected clip. It automatically fades **video** (alpha/opacity) and/or "
@@ -963,11 +963,11 @@ msgstr ""
 "را دریافت می‌کند، کلیپ فقط صوتی فقط محو حجم را دریافت می‌کند، و کلیپ تصویری "
 "فقط محو آلفا را دریافت می‌کند."
 
-#: ../doc/clips.rst:260
+#: ../clips.rst:260
 msgid ":guilabel:`No Fade` — removes all fade keyframes."
 msgstr ":guilabel:`بدون محو` — تمام کلیدفریم‌های محو را حذف می‌کند."
 
-#: ../doc/clips.rst:261
+#: ../clips.rst:261
 msgid ""
 ":guilabel:`Fade In` → :guilabel:`Fast` / :guilabel:`Slow` — fades from "
 "transparent/silent at the start of the clip."
@@ -975,7 +975,7 @@ msgstr ""
 ":guilabel:`محو به داخل` → :guilabel:`سریع` / :guilabel:`کند` — از "
 "شفاف/بی‌صدا در ابتدای کلیپ محو می‌شود."
 
-#: ../doc/clips.rst:262
+#: ../clips.rst:262
 msgid ""
 ":guilabel:`Fade Out` → :guilabel:`Fast` / :guilabel:`Slow` — fades to "
 "transparent/silent at the end of the clip."
@@ -983,7 +983,7 @@ msgstr ""
 ":guilabel:`محو به خارج` → :guilabel:`سریع` / :guilabel:`کند` — در انتهای "
 "کلیپ به شفاف/بی‌صدا محو می‌شود."
 
-#: ../doc/clips.rst:263
+#: ../clips.rst:263
 msgid ""
 ":guilabel:`Fade In and Out` → :guilabel:`Fast` / :guilabel:`Slow` — applies "
 "both a fade-in at the start and a fade-out at the end."
@@ -991,7 +991,7 @@ msgstr ""
 ":guilabel:`محو به داخل و خارج` → :guilabel:`سریع` / :guilabel:`کند` — هم محو"
 " به داخل در ابتدا و هم محو به خارج در انتها را اعمال می‌کند."
 
-#: ../doc/clips.rst:265
+#: ../clips.rst:265
 msgid ""
 "Fast fades span approximately 1 second; Slow fades span approximately 3 "
 "seconds. See :ref:`clip_alpha_ref` and :ref:`clip_volume_ref` key-frames."
@@ -1001,7 +1001,7 @@ msgstr ""
 "ببینید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:268
+#: ../clips.rst:268
 msgid ""
 "**Usage Example:** Applying a fade-out to a video clip to gently conclude a "
 "scene."
@@ -1009,7 +1009,7 @@ msgstr ""
 "**مثال کاربردی:** اعمال محو شدن به بیرون روی یک کلیپ ویدیویی برای پایان دادن"
 " ملایم به یک صحنه."
 
-#: ../doc/clips.rst:269
+#: ../clips.rst:269
 msgid ""
 "**Tip:** Fade and Volume fade are independent — use :guilabel:`Fade` for a "
 "combined video+audio fade, or use :guilabel:`Audio → Volume` to fade only "
@@ -1019,7 +1019,7 @@ msgstr ""
 "ویدئو+صدا استفاده کنید، یا از :guilabel:`Audio → Volume` برای محو فقط صدا "
 "استفاده کنید."
 
-#: ../doc/clips.rst:273
+#: ../clips.rst:273
 msgid ""
 "The :guilabel:`Motion` menu adds animated movement to visual clips using "
 "keyframe presets. It is organized into several submenus. See "
@@ -1029,15 +1029,15 @@ msgstr ""
 "پیش‌تنظیم‌های کلیدفریم اضافه می‌کند. این منو به چند زیرمنو تقسیم شده است. "
 "کلیدفریم‌های :ref:`clip_location_x_ref` و :ref:`clip_scale_x_ref` را ببینید."
 
-#: ../doc/clips.rst:276
+#: ../clips.rst:276
 msgid ":guilabel:`No Motion` — removes all motion keyframes from the clip."
 msgstr ":guilabel:`بدون حرکت` — تمام کلیدفریم‌های حرکت را از کلیپ حذف می‌کند."
 
-#: ../doc/clips.rst:277
+#: ../clips.rst:277
 msgid ":guilabel:`In` — entrance animations applied at the start of the clip:"
 msgstr ":guilabel:`ورود` — انیمیشن‌های ورود که در ابتدای کلیپ اعمال می‌شوند:"
 
-#: ../doc/clips.rst:279
+#: ../clips.rst:279
 msgid ""
 "**Back In** (From Bottom / Left / Right / Top) — clip overshoots and springs"
 " back into position."
@@ -1045,11 +1045,11 @@ msgstr ""
 "**بازگشت به داخل** (از پایین / چپ / راست / بالا) — کلیپ بیش از حد حرکت "
 "می‌کند و به موقعیت بازمی‌گردد."
 
-#: ../doc/clips.rst:280
+#: ../clips.rst:280
 msgid "**Blur In** — clip fades in from a motion blur."
 msgstr "**محو تاری به داخل** — کلیپ از تاری حرکتی محو می‌شود."
 
-#: ../doc/clips.rst:281
+#: ../clips.rst:281
 msgid ""
 "**Bounce In** (Center / From Bottom / Left / Right / Top) — clip bounces as "
 "it enters."
@@ -1057,7 +1057,7 @@ msgstr ""
 "**پرش به داخل** (مرکز / از پایین / چپ / راست / بالا) — کلیپ هنگام ورود پرش "
 "می‌کند."
 
-#: ../doc/clips.rst:282
+#: ../clips.rst:282
 msgid ""
 "**Focus Wipe In** (Circle Expand / Circle Shrink / From Bottom / Left / "
 "Right / Top) — clip is revealed by a wipe while sharpening from blur into "
@@ -1067,11 +1067,27 @@ msgstr ""
 "راست / بالا) — کلیپ با پاک‌کن نمایان می‌شود در حالی که از تاری به فوکوس تیز "
 "می‌شود."
 
-#: ../doc/clips.rst:283
+#: ../clips.rst:283
+msgid ""
+"**Lens Resolve In** — a curved, lens-like image settles into place as it "
+"fades in. Useful for product shots and photographic cards."
+msgstr ""
+"**Lens Resolve In** — تصویری خمیده و شبیه لنز هنگام محو شدن به آرامی در جای "
+"خود قرار می‌گیرد. برای عکس‌های محصول و کارت‌های عکاسی مفید است."
+
+#: ../clips.rst:284
 msgid "**Pop In** — clip scales up quickly from nothing."
 msgstr "**نمایش ناگهانی** — کلیپ به سرعت از هیچ به اندازه بزرگ می‌شود."
 
-#: ../doc/clips.rst:284
+#: ../clips.rst:285
+msgid ""
+"**Ribbon In** — a bowed, compressed ribbon progressively opens into the "
+"title or logo."
+msgstr ""
+"**Ribbon In** — یک روبان خمیده و فشرده به تدریج به عنوان عنوان یا لوگو باز "
+"می‌شود."
+
+#: ../clips.rst:286
 msgid ""
 "**Slide In** (From Bottom / Left / Right / Top) — clip slides onto the "
 "screen."
@@ -1079,11 +1095,19 @@ msgstr ""
 "**لغزش به داخل** (از پایین / چپ / راست / بالا) — کلیپ روی صفحه لغزیده وارد "
 "می‌شود."
 
-#: ../doc/clips.rst:285
+#: ../clips.rst:287
 msgid "**Spiral In** — clip rotates in while scaling up."
 msgstr "**مارپیچ به داخل** — کلیپ در حالی که بزرگ می‌شود می‌چرخد."
 
-#: ../doc/clips.rst:286
+#: ../clips.rst:288
+msgid ""
+"**Wave In** — the image stretches into place with a gentle return ripple. "
+"Wave Out carries a matching return ripple as it pulls away."
+msgstr ""
+"**Wave In** — تصویر با یک موج بازگشتی ملایم به جای خود کشیده می‌شود. Wave "
+"Out نیز هنگام دور شدن، موج بازگشتی مشابهی دارد."
+
+#: ../clips.rst:289
 msgid ""
 "**Wipe In** (Circle Expand / Circle Shrink / From Bottom / Left / Right / "
 "Top) — clip is revealed by a wipe."
@@ -1091,30 +1115,35 @@ msgstr ""
 "**پاک‌کن به داخل** (گسترش دایره / کوچک شدن دایره / از پایین / چپ / راست / "
 "بالا) — کلیپ با پاک‌کن نمایان می‌شود."
 
-#: ../doc/clips.rst:288
+#: ../clips.rst:291
 msgid ""
 ":guilabel:`Out` — exit animations applied at the end of the clip (mirrors "
-"the In options: Back Out, Blur Out, Bounce Out, Focus Wipe Out, Pop Out, "
-"Slide Out, Spiral Out, Wipe Out)."
+"the In options: Back Out, Blur Out, Bounce Out, Focus Wipe Out, Lens Resolve"
+" Out, Pop Out, Ribbon Out, Slide Out, Spiral Out, Wave Out, Wipe Out)."
 msgstr ""
-":guilabel:`خروج` — انیمیشن‌های خروج که در انتهای کلیپ اعمال می‌شوند (آینه "
-"گزینه‌های ورود: بازگشت به خارج، تاری به خارج، پرش به خارج، پاک‌کن فوکوس به "
-"خارج، نمایش ناگهانی به خارج، لغزش به خارج، مارپیچ به خارج، پاک‌کن به خارج)."
+":guilabel:`Out` — انیمیشن‌های خروج که در انتهای کلیپ اعمال می‌شوند (آینه "
+"گزینه‌های ورود: Back Out، Blur Out، Bounce Out، Focus Wipe Out، Lens Resolve"
+" Out، Pop Out، Ribbon Out، Slide Out، Spiral Out، Wave Out، Wipe Out)."
 
-#: ../doc/clips.rst:290
+#: ../clips.rst:293
 msgid ""
 ":guilabel:`Emphasis` — short attention-grabbing animations **inserted at the"
 " current playhead position** (not applied across the whole clip). Useful for"
 " mid-clip highlights: **Bounce**, **Flash**, **Heartbeat**, **Jello**, "
 "**Pulse**, **Rubber Band**, **Shake X**, **Shake Y**, **Swing**, **Tada**, "
-"**Wobble**."
+"**Wave Pass**, **Wobble**. Wave Pass sends a visible bend across the "
+"interior while holding the outer frame still; it changes neither clip "
+"opacity nor position."
 msgstr ""
-":guilabel:`تأکید` — انیمیشن‌های کوتاه جلب توجه که **در موقعیت فعلی سر پخش "
-"قرار می‌گیرند** (در کل کلیپ اعمال نمی‌شوند). برای برجسته‌سازی وسط کلیپ مفید "
-"است: **پرش**، **فلاش**، **ضربان قلب**، **ژله‌ای**، **پالس**، **کش لاستیکی**،"
-" **لرزش X**، **لرزش Y**، **تاب خوردن**، **تادا**، **لرزش**."
+":guilabel:`Emphasis` — انیمیشن‌های کوتاه جلب توجه که **در موقعیت فعلی محل "
+"پخش درج می‌شوند** (در سراسر کلیپ اعمال نمی‌شوند). برای نکات برجسته وسط کلیپ "
+"مفیدند: **Bounce**، **Flash**، **Heartbeat**، **Jello**، **Pulse**، **Rubber"
+" Band**، **Shake X**، **Shake Y**، **Swing**، **Tada**، **Wave Pass**، "
+"**Wobble**. Wave Pass خمیدگی قابل مشاهده‌ای در داخل ایجاد می‌کند در حالی که "
+"قاب بیرونی ثابت می‌ماند؛ این انیمیشن نه شفافیت کلیپ و نه موقعیت آن را تغییر "
+"می‌دهد."
 
-#: ../doc/clips.rst:292
+#: ../clips.rst:295
 msgid ""
 ":guilabel:`Camera` — simulates camera movement on the clip by animating "
 "scale and position:"
@@ -1122,11 +1151,11 @@ msgstr ""
 ":guilabel:`دوربین` — شبیه‌سازی حرکت دوربین روی کلیپ با انیمیشن دادن به مقیاس"
 " و موقعیت:"
 
-#: ../doc/clips.rst:294
+#: ../clips.rst:297
 msgid "**Zoom** → In / Out — a simple push-in or pull-out."
 msgstr "**بزرگ‌نمایی** → داخل / خارج — یک حرکت ساده به سمت داخل یا خارج."
 
-#: ../doc/clips.rst:295
+#: ../clips.rst:298
 msgid ""
 "**Pan** → Auto Direction / Left to Right / Right to Left / Top to Bottom / "
 "Bottom to Top — a lateral camera pan. *Auto Direction* picks the best "
@@ -1136,7 +1165,7 @@ msgstr ""
 " به بالا — حرکت جانبی دوربین. *جهت خودکار* بهترین جهت را بر اساس نسبت تصویر "
 "کلیپ انتخاب می‌کند."
 
-#: ../doc/clips.rst:296
+#: ../clips.rst:299
 msgid ""
 "**Zoom & Pan** → In or Out, with directional variants — combines a zoom with"
 " a pan (Ken Burns style). *Auto Direction* picks the best direction based on"
@@ -1146,7 +1175,7 @@ msgstr ""
 "بزرگ‌نمایی و حرکت افقی (سبک کن برنز). *جهت خودکار* بهترین جهت را بر اساس "
 "نسبت تصویر کلیپ انتخاب می‌کند."
 
-#: ../doc/clips.rst:298
+#: ../clips.rst:301
 msgid ""
 ":guilabel:`Credits` — scrolling credit animations: **Scroll Up** and "
 "**Scroll Down**."
@@ -1154,7 +1183,37 @@ msgstr ""
 ":guilabel:`اعتبارها` — انیمیشن‌های اسکرول اعتبار: **اسکرول به بالا** و "
 "**اسکرول به پایین**."
 
-#: ../doc/clips.rst:300
+#: ../clips.rst:303
+msgid ""
+"**Tip:** Lens Resolve, Ribbon, and Wave have matching entrance and exit "
+"presets. They bend and stretch the image as it fades in or out. You can "
+"adjust their shapes with the :ref:`Distort effect <distort_ref>`. Each end "
+"lasts up to one second, shortened to half the clip for clips under two "
+"seconds. Choosing a different preset for the same end replaces that "
+"animation and keeps the animation at the other end. :guilabel:`No Motion` "
+"also removes Distort effects added by these presets, while keeping Distort "
+"effects you added yourself."
+msgstr ""
+"**نکته:** Lens Resolve، Ribbon و Wave دارای پیش‌تنظیم‌های ورود و خروج هماهنگ"
+" هستند. آنها تصویر را هنگام محو شدن خم و کش می‌دهند. می‌توانید شکل آنها را "
+"با :ref:`افکت Distort <distort_ref>` تنظیم کنید. هر انتها تا یک ثانیه طول "
+"می‌کشد، برای کلیپ‌های کمتر از دو ثانیه به نصف کلیپ کوتاه می‌شود. انتخاب "
+"پیش‌تنظیم متفاوت برای همان انتها آن انیمیشن را جایگزین می‌کند و انیمیشن "
+"انتهای دیگر را حفظ می‌کند. :guilabel:`No Motion` همچنین افکت‌های Distort "
+"اضافه شده توسط این پیش‌تنظیم‌ها را حذف می‌کند، در حالی که افکت‌های Distort "
+"که خودتان اضافه کرده‌اید را نگه می‌دارد."
+
+#: ../clips.rst:304
+msgid ""
+"**Tip:** Distortion motion presets work best on artwork with modest "
+"transparent margins. They deform the whole source image, so heavily padded "
+"logos may need cropping first."
+msgstr ""
+"**نکته:** پیش‌تنظیم‌های حرکت تحریف بهترین عملکرد را روی آثار هنری با "
+"حاشیه‌های شفاف متوسط دارند. آنها کل تصویر منبع را تغییر شکل می‌دهند، "
+"بنابراین لوگوهای با حاشیه زیاد ممکن است ابتدا نیاز به برش داشته باشند."
+
+#: ../clips.rst:305
 msgid ""
 "**Tip:** Emphasis presets are placed at the current playhead position, so "
 "position the playhead over the moment you want to highlight before applying "
@@ -1163,7 +1222,7 @@ msgstr ""
 "**نکته:** پیش‌تنظیم‌های تأکید در موقعیت فعلی سر پخش قرار می‌گیرند، بنابراین "
 "قبل از اعمال آن، سر پخش را روی لحظه‌ای که می‌خواهید برجسته کنید قرار دهید."
 
-#: ../doc/clips.rst:301
+#: ../clips.rst:306
 msgid ""
 "**Tip:** Camera presets use *Auto Direction* by default, which picks the "
 "optimal pan direction for wide or tall media to avoid black bars."
@@ -1172,7 +1231,7 @@ msgstr ""
 "می‌کنند که بهترین جهت حرکت افقی را برای رسانه‌های عریض یا بلند برای جلوگیری "
 "از نوارهای سیاه انتخاب می‌کند."
 
-#: ../doc/clips.rst:302
+#: ../clips.rst:307
 msgid ""
 "**Tip:** In, Out and Emphasis presets build on the clip's current position, "
 "scale and opacity, so a clip you scaled and moved into a corner stays there,"
@@ -1187,11 +1246,11 @@ msgstr ""
 ":guilabel:`No Motion` کلیپ را از مرکز قاب‌بندی می‌کنند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:307
+#: ../clips.rst:312
 msgid "Rotate"
 msgstr "چرخش"
 
-#: ../doc/clips.rst:308
+#: ../clips.rst:313
 msgid ""
 "The :guilabel:`Transform → Rotate` submenu introduces easy rotation and "
 "flipping of clips. It enables orientation adjustment by rotating and "
@@ -1202,28 +1261,28 @@ msgstr ""
 "می‌کند. این امکان تنظیم جهت را با چرخش و برگرداندن کلیپ برای تغییرات بصری "
 "خلاقانه فراهم می‌کند. به :ref:`clip_rotation_ref` کلید-فریم مراجعه کنید."
 
-#: ../doc/clips.rst:312
+#: ../clips.rst:317
 msgid ":guilabel:`No Rotation` — removes any rotation keyframes."
 msgstr ":guilabel:`بدون چرخش` — تمام کلید-فریم‌های چرخش را حذف می‌کند."
 
-#: ../doc/clips.rst:313
+#: ../clips.rst:318
 msgid ":guilabel:`Rotate 90 (Right)` — rotates the clip 90 degrees clockwise."
 msgstr ""
 ":guilabel:`چرخش ۹۰ درجه (به راست)` — کلیپ را ۹۰ درجه در جهت عقربه‌های ساعت "
 "می‌چرخاند."
 
-#: ../doc/clips.rst:314
+#: ../clips.rst:319
 msgid ""
 ":guilabel:`Rotate 90 (Left)` — rotates the clip 90 degrees counterclockwise."
 msgstr ""
 ":guilabel:`چرخش ۹۰ درجه (به چپ)` — کلیپ را ۹۰ درجه در جهت خلاف عقربه‌های "
 "ساعت می‌چرخاند."
 
-#: ../doc/clips.rst:315
+#: ../clips.rst:320
 msgid ":guilabel:`Rotate 180 (Flip)` — flips the clip upside down."
 msgstr ":guilabel:`چرخش ۱۸۰ درجه (برگرداندن)` — کلیپ را وارونه می‌کند."
 
-#: ../doc/clips.rst:317
+#: ../clips.rst:322
 msgid ""
 "**Usage Example:** Rotating a photo or video by 90 degrees (a portrait video"
 " to a landscape)."
@@ -1231,7 +1290,7 @@ msgstr ""
 "**مثال کاربردی:** چرخش یک عکس یا ویدیو به اندازه ۹۰ درجه (تبدیل ویدیوی پرتره"
 " به منظره)."
 
-#: ../doc/clips.rst:318
+#: ../clips.rst:323
 msgid ""
 "**Usage Example:** If your video is upside down, rotate it by 180 degrees to"
 " correct the orientation."
@@ -1240,11 +1299,11 @@ msgstr ""
 "آن اصلاح شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:323
+#: ../clips.rst:328
 msgid "Layout"
 msgstr "چیدمان"
 
-#: ../doc/clips.rst:324
+#: ../clips.rst:329
 msgid ""
 "The :guilabel:`Transform → Layout` submenu adjusts the size of a clip and "
 "snaps it to a chosen corner of the screen, useful for picture-in-picture or "
@@ -1256,12 +1315,12 @@ msgstr ""
 "است. به :ref:`clip_location_x_ref`، :ref:`clip_scale_x_ref`، "
 ":guilabel:`حاشیه` و :guilabel:`شعاع گوشه` کلید-فریم‌ها مراجعه کنید."
 
-#: ../doc/clips.rst:329
+#: ../clips.rst:334
 msgid ":guilabel:`Reset Layout` — removes any layout keyframes."
 msgstr ""
 ":guilabel:`بازنشانی چیدمان` — تمام کلید-فریم‌های چیدمان را حذف می‌کند."
 
-#: ../doc/clips.rst:330
+#: ../clips.rst:335
 msgid ""
 ":guilabel:`1/4 Size` — positions the clip at 1/4 of the screen in the "
 "Center, Top Left, Top Right, Bottom Left, or Bottom Right corner."
@@ -1269,7 +1328,7 @@ msgstr ""
 ":guilabel:`یک چهارم اندازه` — کلیپ را در یک چهارم صفحه در مرکز، بالا چپ، "
 "بالا راست، پایین چپ یا پایین راست قرار می‌دهد."
 
-#: ../doc/clips.rst:331
+#: ../clips.rst:336
 msgid ""
 ":guilabel:`Show All (Maintain Ratio)` — fits the entire clip frame within "
 "the screen while preserving its aspect ratio."
@@ -1277,7 +1336,7 @@ msgstr ""
 ":guilabel:`نمایش همه (حفظ نسبت)` — کل قاب کلیپ را در صفحه جا می‌دهد و نسبت "
 "تصویر را حفظ می‌کند."
 
-#: ../doc/clips.rst:332
+#: ../clips.rst:337
 msgid ""
 ":guilabel:`Show All (Distort)` — stretches the entire clip frame to fill the"
 " screen, ignoring aspect ratio."
@@ -1286,7 +1345,7 @@ msgstr ""
 "نسبت تصویر را نادیده می‌گیرد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:334
+#: ../clips.rst:339
 msgid ""
 "**Usage Example:** Placing a logo in the corner of a video using the layout "
 "preset."
@@ -1294,7 +1353,7 @@ msgstr ""
 "**مثال کاربردی:** قرار دادن لوگو در گوشه ویدیو با استفاده از پیش‌تنظیم "
 "Layout."
 
-#: ../doc/clips.rst:335
+#: ../clips.rst:340
 msgid ""
 "**Tip:** Use :guilabel:`Margin` to create an inset layout area for a clip, "
 "and :guilabel:`Corner Radius` to round picture-in-picture camera clips "
@@ -1305,7 +1364,7 @@ msgstr ""
 "تصویر دوربین بدون افزودن افکت ماسک بهره ببرید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:337
+#: ../clips.rst:342
 msgid ""
 "**Tip:** Combine with animation presets for dynamic transitions involving "
 "resizing and repositioning."
@@ -1313,7 +1372,7 @@ msgstr ""
 "**نکته:** با پیش‌تنظیم‌های انیمیشن ترکیب کنید تا انتقال‌های پویا شامل تغییر "
 "اندازه و جابجایی ایجاد شود."
 
-#: ../doc/clips.rst:341
+#: ../clips.rst:346
 msgid ""
 "The :guilabel:`Speed` menu manipulates clip playback speed, allowing for "
 "reverse playback, time-lapse, slow-motion, freezes, and looping effects. See"
@@ -1323,16 +1382,16 @@ msgstr ""
 "لپس، حرکت آهسته، فریز و حلقه زدن را فراهم می‌آورد. به :ref:`clip_time_ref` "
 "کلید-فریم مراجعه کنید."
 
-#: ../doc/clips.rst:344
+#: ../clips.rst:349
 msgid ":guilabel:`Reset Speed` — restores the clip to normal 1× speed."
 msgstr ""
 ":guilabel:`بازنشانی سرعت` — سرعت کلیپ را به حالت عادی ۱× بازمی‌گرداند."
 
-#: ../doc/clips.rst:345
+#: ../clips.rst:350
 msgid ":guilabel:`Reverse` — plays the clip backwards at normal speed."
 msgstr ":guilabel:`معکوس` — کلیپ را با سرعت عادی به صورت معکوس پخش می‌کند."
 
-#: ../doc/clips.rst:346
+#: ../clips.rst:351
 msgid ""
 ":guilabel:`Speed Up` → Forward / Backward → 2×, 4×, 8×, 16× — speeds up "
 "playback in either direction."
@@ -1340,7 +1399,7 @@ msgstr ""
 ":guilabel:`افزایش سرعت` → جلو / عقب → ۲×، ۴×، ۸×، ۱۶× — سرعت پخش را در هر دو"
 " جهت افزایش می‌دهد."
 
-#: ../doc/clips.rst:347
+#: ../clips.rst:352
 msgid ""
 ":guilabel:`Slow Down` → Forward / Backward → 1/2×, 1/4×, 1/8×, 1/16× — slows"
 " down playback in either direction."
@@ -1348,11 +1407,11 @@ msgstr ""
 ":guilabel:`کاهش سرعت` → جلو / عقب → ۱/۲×، ۱/۴×، ۱/۸×، ۱/۱۶× — سرعت پخش را در"
 " هر دو جهت کاهش می‌دهد."
 
-#: ../doc/clips.rst:348
+#: ../clips.rst:353
 msgid ":guilabel:`Repeat` — see below."
 msgstr ":guilabel:`تکرار` — در ادامه ببینید."
 
-#: ../doc/clips.rst:349
+#: ../clips.rst:354
 msgid ""
 ":guilabel:`Freeze` — freezes on the frame at the current playhead position "
 "for 2, 4, 6, 8, 10, 20, or 30 seconds."
@@ -1360,14 +1419,14 @@ msgstr ""
 ":guilabel:`فریز` — در فریم موقعیت فعلی سر پخش برای ۲، ۴، ۶، ۸، ۱۰، ۲۰ یا ۳۰ "
 "ثانیه ثابت می‌ماند."
 
-#: ../doc/clips.rst:350
+#: ../clips.rst:355
 msgid ""
 ":guilabel:`Freeze && Zoom` — freezes and simultaneously zooms in on that "
 "frozen frame."
 msgstr ""
 ":guilabel:`فریز و بزرگ‌نمایی` — فریم ثابت شده را همزمان بزرگ‌نمایی می‌کند."
 
-#: ../doc/clips.rst:352
+#: ../clips.rst:357
 msgid ""
 "**Slow motion** — :guilabel:`Slow Down → 1/2×` or :guilabel:`1/4×` for "
 "dreamy or dramatic footage."
@@ -1375,7 +1434,7 @@ msgstr ""
 "**حرکت آهسته** — :guilabel:`کاهش سرعت → ۱/۲×` یا :guilabel:`۱/۴×` برای "
 "فیلم‌های رویایی یا دراماتیک."
 
-#: ../doc/clips.rst:353
+#: ../clips.rst:358
 msgid ""
 "**Time-lapse** — :guilabel:`Speed Up → 8×` or :guilabel:`16×` to compress "
 "hours into seconds."
@@ -1383,7 +1442,7 @@ msgstr ""
 "**تایم لپس** — :guilabel:`افزایش سرعت → ۸×` یا :guilabel:`۱۶×` برای "
 "فشرده‌سازی ساعت‌ها به ثانیه‌ها."
 
-#: ../doc/clips.rst:354
+#: ../clips.rst:359
 msgid ""
 "**Speed ramp** — use the :guilabel:`Timing` tool to drag clip edges and "
 "create a natural-feeling speed change; OpenShot scales all keyframes "
@@ -1393,7 +1452,7 @@ msgstr ""
 "کلیپ و ایجاد تغییر سرعت طبیعی استفاده کنید؛ OpenShot به طور خودکار تمام "
 "کلید-فریم‌ها را مقیاس‌بندی می‌کند."
 
-#: ../doc/clips.rst:355
+#: ../clips.rst:360
 msgid ""
 "**Tip:** Combine :guilabel:`Freeze` with :guilabel:`Speed Up` for an impact-"
 "freeze-then-fast-forward effect."
@@ -1402,11 +1461,11 @@ msgstr ""
 "توقف ناگهانی و سپس جلو بردن سریع ایجاد شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:360
+#: ../clips.rst:365
 msgid "Repeat"
 msgstr "تکرار"
 
-#: ../doc/clips.rst:361
+#: ../clips.rst:366
 msgid ""
 "Use :guilabel:`Speed → Repeat` to play a clip multiple times, without "
 "building the time curve by hand. OpenShot writes the needed :guilabel:`Time`"
@@ -1417,11 +1476,11 @@ msgstr ""
 "برای شما می‌نویسد (می‌توانید بعداً آنها را ویرایش کنید)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:364
+#: ../clips.rst:369
 msgid "**Menu path**"
 msgstr "**مسیر منو**"
 
-#: ../doc/clips.rst:366
+#: ../clips.rst:371
 msgid ""
 ":guilabel:`Speed → Repeat → Loop → Forward` – plays left to right, then "
 "starts again from the beginning"
@@ -1429,7 +1488,7 @@ msgstr ""
 ":guilabel:`سرعت → تکرار → حلقه → جلو` – از چپ به راست پخش می‌کند، سپس دوباره"
 " از ابتدا شروع می‌کند"
 
-#: ../doc/clips.rst:367
+#: ../clips.rst:372
 msgid ""
 ":guilabel:`Speed → Repeat → Loop → Reverse` – plays right to left, then "
 "starts again from the end"
@@ -1437,13 +1496,13 @@ msgstr ""
 ":guilabel:`سرعت → تکرار → حلقه → معکوس` – از راست به چپ پخش می‌کند، سپس "
 "دوباره از انتها شروع می‌کند"
 
-#: ../doc/clips.rst:368
+#: ../clips.rst:373
 msgid ""
 ":guilabel:`Speed → Repeat → Ping-Pong → Forward` – forward, then backward, "
 "then forward…"
 msgstr ":guilabel:`سرعت → تکرار → پینگ‌پنگ → جلو` – جلو، سپس عقب، سپس جلو…"
 
-#: ../doc/clips.rst:369
+#: ../clips.rst:374
 msgid ""
 ":guilabel:`Speed → Repeat → Ping-Pong → Reverse` – backward, then forward, "
 "then backward…"
@@ -1452,14 +1511,14 @@ msgstr ""
 "دوباره به عقب…"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:370
+#: ../clips.rst:375
 msgid ":guilabel:`Custom…` – opens a dialog for extra options (see below)"
 msgstr ""
 ":guilabel:`Custom…` – یک پنجره برای گزینه‌های اضافی باز می‌کند (زیر را "
 "ببینید)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:372
+#: ../clips.rst:377
 msgid ""
 "Counts are **finite** (2x, 3x, 4x, 5x, 8x, 10x, or a custom number). "
 "Example: “Forward then Back and stop” = :guilabel:`Ping-Pong → Forward → "
@@ -1470,17 +1529,17 @@ msgstr ""
 "Forward → 2x`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:375
+#: ../clips.rst:380
 msgid "**What gets repeated**"
 msgstr "**چه چیزی تکرار می‌شود**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:377
+#: ../clips.rst:382
 msgid "Repeat always acts on the **currently trimmed** in/out of the clip."
 msgstr "تکرار همیشه روی بخش **فعلاً برش‌خورده** ورودی/خروجی کلیپ عمل می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:378
+#: ../clips.rst:383
 msgid ""
 "The :guilabel:`Time` curve is stamped as a simple shape: - Loop Forward = "
 "rising saw - Loop Reverse = falling saw - Ping-Pong = triangle (direction "
@@ -1491,7 +1550,7 @@ msgstr ""
 " در هر بار عبور تغییر می‌کند)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:382
+#: ../clips.rst:387
 msgid ""
 "To avoid a double frame at the seam, the last frame of each pass is not "
 "duplicated."
@@ -1499,12 +1558,12 @@ msgstr ""
 "برای جلوگیری از دو فریمی شدن در محل اتصال، آخرین فریم هر بار تکرار نمی‌شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:384
+#: ../clips.rst:389
 msgid "**Keyframes during Repeat**"
 msgstr "**کلیدفریم‌ها در طول تکرار**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:386
+#: ../clips.rst:391
 msgid ""
 "When you use Repeat, OpenShot will also **repeat other keyframes** found "
 "inside the trimmed section (location, scale, effects, etc.) into each pass "
@@ -1515,34 +1574,34 @@ msgstr ""
 "انیمیشن‌های شما هماهنگ باقی بمانند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:387
+#: ../clips.rst:392
 msgid "Repeated keyframes keep their relative timing inside each pass."
 msgstr "کلیدفریم‌های تکراری زمان‌بندی نسبی خود را در هر بار حفظ می‌کنند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:389
+#: ../clips.rst:394
 msgid "**Custom Repeat** (dialog options)"
 msgstr "**تکرار سفارشی** (گزینه‌های پنجره)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:391
+#: ../clips.rst:396
 msgid ":guilabel:`Pattern:` Loop | Ping-Pong"
 msgstr ":guilabel:`Pattern:` حلقه | پینگ‌پنگ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:392
+#: ../clips.rst:397
 msgid ":guilabel:`Direction:` Forward | Reverse"
 msgstr ":guilabel:`Direction:` جلو | عقب"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:393
+#: ../clips.rst:398
 msgid ""
 ":guilabel:`Passes:` integer (2 or more). This is the number of times it will"
 " play."
 msgstr ":guilabel:`Passes:` عدد صحیح (۲ یا بیشتر). این تعداد دفعات پخش است."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:394
+#: ../clips.rst:399
 msgid ""
 ":guilabel:`Delay:` number + units [frames | ms | sec]. This is an optional "
 "delay between each repeated pass."
@@ -1551,7 +1610,7 @@ msgstr ""
 " بین هر بار تکرار است."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:395
+#: ../clips.rst:400
 msgid ""
 ":guilabel:`Speed Ramp (%):` % speed change per pass (optional). Positive "
 "speeds up each pass; negative slows down each pass."
@@ -1560,11 +1619,11 @@ msgstr ""
 " هر بار را سریع‌تر و مقادیر منفی هر بار را کندتر می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:397
+#: ../clips.rst:402
 msgid "**Reset**"
 msgstr "**بازنشانی**"
 
-#: ../doc/clips.rst:399
+#: ../clips.rst:404
 msgid ""
 ":guilabel:`Speed → Reset Speed` completely removes any Time curve (including"
 " Repeat) and restores the clip to its original playback, **without deleting "
@@ -1575,12 +1634,12 @@ msgstr ""
 "غیرزمانی اصلی شما**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:403
+#: ../clips.rst:408
 msgid "Timing Tool"
 msgstr "ابزار زمان‌بندی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:404
+#: ../clips.rst:409
 msgid ""
 "Another way to change a clip's speed is with the :guilabel:`Timing` tool on "
 "the timeline toolbar. Enable the clock icon and drag a clip's edges. "
@@ -1594,7 +1653,7 @@ msgstr ""
 " افزایش می‌دهد. تمام کی‌فریم‌های کلیپ و افکت‌های آن مقیاس‌بندی می‌شوند تا "
 "موقعیت نسبی آن‌ها حفظ شود."
 
-#: ../doc/clips.rst:410
+#: ../clips.rst:415
 msgid ""
 "The :guilabel:`Look` menu applies one-click visual style presets to clips. "
 "All presets work by adding or updating effects on the clip — you can inspect"
@@ -1606,7 +1665,7 @@ msgstr ""
 "می‌کنند — شما می‌توانید آن‌ها را در پنل Properties بررسی یا انیمیت کنید. منو"
 " به چهار زیرمنو به‌علاوه دو عمل مستقیم در پایین تقسیم شده است."
 
-#: ../doc/clips.rst:414
+#: ../clips.rst:419
 msgid ""
 ":guilabel:`Reset Look` — removes all Look-managed effects (Color Grade, Film"
 " Grain, Analog Tape, Sharpen, Blur, Shadow, Glow) from the selected clips in"
@@ -1616,7 +1675,7 @@ msgstr ""
 "دانه فیلم، نوار آنالوگ، تیزکردن، تاری، سایه، درخشش) را از کلیپ‌های "
 "انتخاب‌شده در یک مرحله حذف می‌کند."
 
-#: ../doc/clips.rst:417
+#: ../clips.rst:422
 msgid ""
 "**Color** — applies a :guilabel:`Color Grade` effect with one of four quick "
 "presets:"
@@ -1624,7 +1683,7 @@ msgstr ""
 "**رنگ** — افکت :guilabel:`رنگ‌بندی` را با یکی از چهار پیش‌تنظیم سریع اعمال "
 "می‌کند:"
 
-#: ../doc/clips.rst:419
+#: ../clips.rst:424
 msgid ""
 "**Auto Contrast** — boosts contrast by lifting shadows and pulling "
 "highlights."
@@ -1632,24 +1691,24 @@ msgstr ""
 "**کنتراست خودکار** — کنتراست را با روشن کردن سایه‌ها و کاهش برجستگی‌ها "
 "افزایش می‌دهد."
 
-#: ../doc/clips.rst:420
+#: ../clips.rst:425
 msgid "**Lift Shadows** — brightens the dark areas of the image."
 msgstr "**روشن کردن سایه‌ها** — مناطق تاریک تصویر را روشن می‌کند."
 
-#: ../doc/clips.rst:421
+#: ../clips.rst:426
 msgid "**Warm Up** — shifts the color balance toward warm orange/amber tones."
 msgstr ""
 "**گرم کردن** — تعادل رنگ را به سمت تون‌های گرم نارنجی/کهربایی تغییر می‌دهد."
 
-#: ../doc/clips.rst:422
+#: ../clips.rst:427
 msgid "**Boost Color** — increases color saturation."
 msgstr "**افزایش رنگ** — اشباع رنگ را افزایش می‌دهد."
 
-#: ../doc/clips.rst:424
+#: ../clips.rst:429
 msgid "**Film** — cinematic film simulation:"
 msgstr "**فیلم** — شبیه‌سازی فیلم سینمایی:"
 
-#: ../doc/clips.rst:426
+#: ../clips.rst:431
 msgid ""
 ":guilabel:`Film Grain` → **No Film Grain**, then: **35mm Fine**, **35mm "
 "Classic**, **35mm Gritty**, **16mm Classic**, **Super 8**, **High ISO** — "
@@ -1659,7 +1718,7 @@ msgstr ""
 "میلی‌متر کلاسیک**، **35 میلی‌متر زبر**، **16 میلی‌متر کلاسیک**، **سوپر 8**، "
 "**ISO بالا** — دانه‌های عکاسی را با قدرت‌ها و اندازه‌های مختلف اضافه می‌کند."
 
-#: ../doc/clips.rst:428
+#: ../clips.rst:433
 msgid ""
 ":guilabel:`Analog Tape` → **No Analog Tape**, then: **Subtle**, **VHS**, "
 "**Heavy** — adds tape noise and color degradation for a retro video look."
@@ -1667,11 +1726,11 @@ msgstr ""
 ":guilabel:`نوار آنالوگ` → **بدون نوار آنالوگ**، سپس: **ملایم**، **VHS**، "
 "**سنگین** — نویز نوار و کاهش کیفیت رنگ برای ظاهر ویدیوی قدیمی اضافه می‌کند."
 
-#: ../doc/clips.rst:431
+#: ../clips.rst:436
 msgid "**Focus** — sharpness adjustments:"
 msgstr "**تمرکز** — تنظیمات تیزی تصویر:"
 
-#: ../doc/clips.rst:433
+#: ../clips.rst:438
 msgid ""
 ":guilabel:`Sharpen` → **No Sharpen**, then: **Subtle**, **Medium**, "
 "**Strong** — sharpens fine detail."
@@ -1679,7 +1738,7 @@ msgstr ""
 ":guilabel:`تیزکردن` → **بدون تیزکردن**، سپس: **ملایم**، **متوسط**، **قوی** —"
 " جزئیات ریز را تیز می‌کند."
 
-#: ../doc/clips.rst:434
+#: ../clips.rst:439
 msgid ""
 ":guilabel:`Blur` → **No Blur**, then: **Soft Focus**, **Medium**, **Heavy** "
 "— softens the image."
@@ -1687,11 +1746,11 @@ msgstr ""
 ":guilabel:`تاری` → **بدون تاری**، سپس: **تمرکز نرم**، **متوسط**، **سنگین** —"
 " تصویر را نرم می‌کند."
 
-#: ../doc/clips.rst:436
+#: ../clips.rst:441
 msgid "**Lighting** — light and shadow overlays:"
 msgstr "**نورپردازی** — پوشش‌های نور و سایه:"
 
-#: ../doc/clips.rst:438
+#: ../clips.rst:443
 msgid ""
 ":guilabel:`Shadow` → **No Shadow**, then: **Subtle**, **Soft**, **Strong**, "
 "**Long** — casts a drop shadow across the clip."
@@ -1699,7 +1758,7 @@ msgstr ""
 ":guilabel:`سایه` → **بدون سایه**، سپس: **ملایم**، **نرم**، **قوی**، "
 "**طولانی** — سایه‌ای روی کلیپ ایجاد می‌کند."
 
-#: ../doc/clips.rst:440
+#: ../clips.rst:445
 msgid ""
 ":guilabel:`Glow` → **No Glow**, then: **Soft White**, **Warm**, **Neon**, "
 "**Inner Glow** — adds a soft halo or glow effect."
@@ -1707,11 +1766,11 @@ msgstr ""
 ":guilabel:`درخشش` → **بدون درخشش**، سپس: **سفید نرم**، **گرم**، **نئون**، "
 "**درخشش داخلی** — هاله یا اثر درخشش نرم اضافه می‌کند."
 
-#: ../doc/clips.rst:443
+#: ../clips.rst:448
 msgid "At the bottom of the Look menu:"
 msgstr "در پایین منوی ظاهر:"
 
-#: ../doc/clips.rst:445
+#: ../clips.rst:450
 msgid ""
 ":guilabel:`Adjust Colors` — opens the :guilabel:`Color Wheels` dock for full"
 " manual color grading with lift/gamma/gain wheels, curves, and an "
@@ -1722,7 +1781,7 @@ msgstr ""
 "باز می‌کند."
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/clips.rst:447
+#: ../clips.rst:452
 msgid ""
 ":guilabel:`Analyze Colors` — opens the :guilabel:`Luma Waveform` and "
 ":guilabel:`Histogram` video scopes on the right side of the window, tabified"
@@ -1732,7 +1791,7 @@ msgstr ""
 ":guilabel:`هیستوگرام` را در سمت راست پنجره باز می‌کند که به صورت تب کنار هم "
 "قرار گرفته‌اند."
 
-#: ../doc/clips.rst:450
+#: ../clips.rst:455
 msgid ""
 "**Tip:** Each Look submenu has a \"No …\" option at the top to remove just "
 "that single effect without affecting the others."
@@ -1740,7 +1799,7 @@ msgstr ""
 "**نکته:** هر زیرمنوی ظاهر گزینه «بدون …» در بالا دارد که فقط آن افکت خاص را "
 "بدون تأثیر بر بقیه حذف می‌کند."
 
-#: ../doc/clips.rst:452
+#: ../clips.rst:457
 msgid ""
 "**Tip:** After applying a Look preset, double-click the effect badge on the "
 "clip (or use Properties) to fine-tune every parameter or animate it over "
@@ -1750,14 +1809,14 @@ msgstr ""
 " از Properties استفاده کنید) تا هر پارامتر را دقیق تنظیم کرده یا در طول زمان"
 " انیمیت کنید."
 
-#: ../doc/clips.rst:457
+#: ../clips.rst:462
 msgid ""
 "The :guilabel:`Audio` menu groups all audio-related clip actions in one "
 "place."
 msgstr ""
 "منوی :guilabel:`صدا` تمام عملیات مرتبط با صدای کلیپ را در یکجا جمع می‌کند."
 
-#: ../doc/clips.rst:459
+#: ../clips.rst:464
 msgid ""
 "**Volume** — controls the clip's audio level. See :ref:`clip_volume_ref` "
 "key-frame."
@@ -1765,7 +1824,7 @@ msgstr ""
 "**صدا** — سطح صدای کلیپ را کنترل می‌کند. کلیدفریم را در "
 ":ref:`clip_volume_ref` ببینید."
 
-#: ../doc/clips.rst:461
+#: ../clips.rst:466
 msgid ""
 ":guilabel:`Reset Volume` — removes all volume keyframes, returning to full "
 "(1×) volume."
@@ -1773,14 +1832,14 @@ msgstr ""
 ":guilabel:`بازنشانی صدا` — تمام کلیدفریم‌های صدا را حذف کرده و به صدای کامل "
 "(1×) بازمی‌گردد."
 
-#: ../doc/clips.rst:462
+#: ../clips.rst:467
 msgid ""
 ":guilabel:`Level` — sets a fixed volume percentage (0 % to 130 %) for the "
 "entire clip."
 msgstr ""
 ":guilabel:`سطح` — درصد صدای ثابت (۰٪ تا ۱۳۰٪) را برای کل کلیپ تنظیم می‌کند."
 
-#: ../doc/clips.rst:463
+#: ../clips.rst:468
 msgid ""
 ":guilabel:`Fade In` → :guilabel:`Fast` / :guilabel:`Slow` — fades volume "
 "from silence at the start of the clip."
@@ -1788,7 +1847,7 @@ msgstr ""
 ":guilabel:`افزایش صدا` → :guilabel:`سریع` / :guilabel:`آهسته` — صدا را از "
 "سکوت در ابتدای کلیپ افزایش می‌دهد."
 
-#: ../doc/clips.rst:464
+#: ../clips.rst:469
 msgid ""
 ":guilabel:`Fade Out` → :guilabel:`Fast` / :guilabel:`Slow` — fades volume to"
 " silence at the end of the clip."
@@ -1796,7 +1855,7 @@ msgstr ""
 ":guilabel:`کاهش صدا` → :guilabel:`سریع` / :guilabel:`آهسته` — صدا را به سکوت"
 " در انتهای کلیپ کاهش می‌دهد."
 
-#: ../doc/clips.rst:465
+#: ../clips.rst:470
 msgid ""
 ":guilabel:`Fade In and Out` → :guilabel:`Fast` / :guilabel:`Slow` — applies "
 "both a volume fade-in and fade-out."
@@ -1804,11 +1863,11 @@ msgstr ""
 ":guilabel:`افزایش و کاهش صدا` → :guilabel:`سریع` / :guilabel:`آهسته` — هم "
 "افزایش و هم کاهش صدا را اعمال می‌کند."
 
-#: ../doc/clips.rst:467
+#: ../clips.rst:472
 msgid "**Separate** — splits the audio track out of a clip:"
 msgstr "**جدا کردن** — ترک صوتی را از کلیپ جدا می‌کند:"
 
-#: ../doc/clips.rst:469
+#: ../clips.rst:474
 msgid ""
 ":guilabel:`Single Clip (all channels)` — creates one detached audio clip on "
 "a layer below the original."
@@ -1816,7 +1875,7 @@ msgstr ""
 ":guilabel:`کلیپ تکی (تمام کانال‌ها)` — یک کلیپ صوتی جدا شده روی لایه‌ای زیر "
 "کلیپ اصلی ایجاد می‌کند."
 
-#: ../doc/clips.rst:470
+#: ../clips.rst:475
 msgid ""
 ":guilabel:`Multiple Clips (each channel)` — creates separate detached audio "
 "clips, one per audio channel, on multiple layers below the original."
@@ -1824,7 +1883,7 @@ msgstr ""
 ":guilabel:`چند کلیپ (هر کانال)` — کلیپ‌های صوتی جداگانه‌ای، یکی برای هر "
 "کانال صوتی، روی لایه‌های مختلف زیر کلیپ اصلی ایجاد می‌کند."
 
-#: ../doc/clips.rst:472
+#: ../clips.rst:477
 msgid ""
 "**Show Waveform / Hide Waveform** — toggles the audio waveform visualization"
 " on the timeline for audio-only clips. Only shown for clips that do not have"
@@ -1834,7 +1893,7 @@ msgstr ""
 " فقط صوتی تغییر می‌دهد. فقط برای کلیپ‌هایی که ترک ویدیو ندارند نمایش داده "
 "می‌شود."
 
-#: ../doc/clips.rst:475
+#: ../clips.rst:480
 msgid ""
 "**Analyze Levels** — opens the :guilabel:`Audio Levels` scope dock. If other"
 " scope docks are already open, OpenShot tabifies :guilabel:`Audio Levels` "
@@ -1844,14 +1903,14 @@ msgstr ""
 "باز باشند، OpenShot آن را به صورت تب با آن‌ها ترکیب می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:478
+#: ../clips.rst:483
 msgid ""
 "**Usage Example:** Applying a gradual volume fade-out to transition between "
 "scenes."
 msgstr ""
 "**مثال کاربردی:** اعمال محو شدن تدریجی حجم صدا برای انتقال بین صحنه‌ها."
 
-#: ../doc/clips.rst:479
+#: ../clips.rst:484
 msgid ""
 "**Usage Example:** Extracting background music from a video clip for "
 "independent volume control."
@@ -1859,7 +1918,7 @@ msgstr ""
 "**مثال کاربردی:** استخراج موسیقی پس‌زمینه از کلیپ ویدیویی برای کنترل مستقل "
 "صدا."
 
-#: ../doc/clips.rst:480
+#: ../clips.rst:485
 msgid ""
 "**Tip:** Use :guilabel:`Audio → Volume → Fade In/Out` for audio-only fades. "
 "Use the top-level :guilabel:`Fade` menu for a combined video+audio fade."
@@ -1869,7 +1928,7 @@ msgstr ""
 "استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:484
+#: ../clips.rst:489
 msgid ""
 "The :guilabel:`Slice` tool lets you cut a clip at the position of the play-"
 "head (*the vertical line that shows your current position in the timeline*)."
@@ -1881,7 +1940,7 @@ msgstr ""
 "کلیپ را در همان نقطه‌ای که سر پخش قرار دارد به دو بخش جداگانه تقسیم می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:487
+#: ../clips.rst:492
 msgid ""
 "Slicing is a key feature for making precise edits and rearranging sections "
 "of your video. You can slice a clip and choose to keep one side or both, and"
@@ -1894,12 +1953,12 @@ msgstr ""
 "برای پر کردن هر شکافی که برش ایجاد کرده جابجا کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:491
+#: ../clips.rst:496
 msgid "**Slicing Options:**"
 msgstr "**گزینه‌های برش:**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:493
+#: ../clips.rst:498
 msgid ""
 "**Keep Both Sides**: This option splits the clip into two parts, keeping "
 "everything on both sides of the play-head. It’s useful when you want to "
@@ -1910,7 +1969,7 @@ msgstr ""
 "تقسیم کنید اما نمی‌خواهید چیزی حذف شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:494
+#: ../clips.rst:499
 msgid ""
 "**Keep Left Side**: This option cuts the clip and removes the part to the "
 "right of the play-head, keeping only the part before the play-head. Use this"
@@ -1921,7 +1980,7 @@ msgstr ""
 " کلیپ که بعد از نقطه فعلی قرار دارد استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:495
+#: ../clips.rst:500
 msgid ""
 "**Keep Right Side**: This option cuts the clip and removes the part to the "
 "left of the play-head, keeping only the part after the play-head. It’s handy"
@@ -1932,7 +1991,7 @@ msgstr ""
 "ابتدای کلیپ و نگه داشتن بقیه مفید است."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:496
+#: ../clips.rst:501
 msgid ""
 "**Ripple Slicing**: Ripple slicing not only cuts the clip but also moves any"
 " clips and transitions that follow to close the gap. This way, your timeline"
@@ -1945,12 +2004,12 @@ msgstr ""
 "دستی کلیپ‌های بعدی جلوگیری می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:498 ../doc/clips.rst:691
+#: ../clips.rst:503 ../clips.rst:696
 msgid "**Tips for Beginners:**"
 msgstr "**نکات برای مبتدیان:**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:500
+#: ../clips.rst:505
 msgid ""
 "**Example**: If there’s a part of a clip you don’t want (like the end of a "
 "scene), use **Keep Left Side** or **Keep Right Side** to remove it. If you "
@@ -1963,7 +2022,7 @@ msgstr ""
 "دو طرف** استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:501
+#: ../clips.rst:506
 msgid ""
 "**Quick Tip**: Slicing can also be used to break a long clip into smaller "
 "parts, making it easier to manage and edit each section separately."
@@ -1972,7 +2031,7 @@ msgstr ""
 "کوچکتر استفاده شود، که مدیریت و ویرایش هر بخش را جداگانه آسان‌تر می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:503
+#: ../clips.rst:508
 msgid ""
 "For a complete guide to slicing and all available keyboard shortcuts, see "
 "the :ref:`clips_cutting_slicing_ref` section."
@@ -1980,7 +2039,7 @@ msgstr ""
 "برای راهنمای کامل برش و تمام کلیدهای میانبر موجود، به بخش "
 ":ref:`clips_cutting_slicing_ref` مراجعه کنید."
 
-#: ../doc/clips.rst:509
+#: ../clips.rst:514
 msgid ""
 "The :guilabel:`Transform` context menu provides geometric preset actions for"
 " visual clips:"
@@ -1988,7 +2047,7 @@ msgstr ""
 "منوی زمینه‌ای :guilabel:`تبدیل` عملیات پیش‌تنظیم هندسی را برای کلیپ‌های "
 "تصویری فراهم می‌کند:"
 
-#: ../doc/clips.rst:511
+#: ../clips.rst:516
 msgid ""
 ":guilabel:`No Transform` — removes all Rotate, Layout, and crop presets from"
 " the selected clips in one step."
@@ -1996,7 +2055,7 @@ msgstr ""
 ":guilabel:`بدون تبدیل` — تمام پیش‌تنظیم‌های چرخش، چیدمان و برش را از "
 "کلیپ‌های انتخاب‌شده در یک مرحله حذف می‌کند."
 
-#: ../doc/clips.rst:512
+#: ../clips.rst:517
 msgid ""
 ":guilabel:`Rotate` — rotate or flip the clip. See the :ref:`Rotate "
 "<clip_presets_rotate_ref>` section above."
@@ -2004,7 +2063,7 @@ msgstr ""
 ":guilabel:`چرخش` — کلیپ را بچرخانید یا برگردانید. بخش :ref:`Rotate "
 "<clip_presets_rotate_ref>` را در بالا ببینید."
 
-#: ../doc/clips.rst:513
+#: ../clips.rst:518
 msgid ""
 ":guilabel:`Crop` — add or remove a crop effect. See the :ref:`Crop "
 "<clip_presets_crop_ref>` section below."
@@ -2012,7 +2071,7 @@ msgstr ""
 ":guilabel:`برش` — افکت برش را اضافه یا حذف کنید. بخش :ref:`Crop "
 "<clip_presets_crop_ref>` را در پایین ببینید."
 
-#: ../doc/clips.rst:514
+#: ../clips.rst:519
 msgid ""
 ":guilabel:`Layout` — resize and snap the clip to a corner or fit position. "
 "See the :ref:`Layout <clip_presets_layout_ref>` section above."
@@ -2021,12 +2080,12 @@ msgstr ""
 "مناسب بچسبانید. بخش :ref:`Layout <clip_presets_layout_ref>` را در بالا "
 "ببینید."
 
-#: ../doc/clips.rst:519
+#: ../clips.rst:524
 msgid "Transform Tool"
 msgstr "ابزار تبدیل"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:520
+#: ../clips.rst:525
 msgid ""
 "The **Transform Tool** lets you quickly adjust a clip directly in the "
 "preview window, instead of changing location, scale, rotation, shear, and "
@@ -2047,24 +2106,24 @@ msgstr ""
 " به همه کلیپ‌های انتخاب شده به طور همزمان اعمال می‌شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:529
+#: ../clips.rst:534
 msgid "Dragging the blue squares will adjust the **scale** of the image."
 msgstr "کشیدن مربع‌های آبی، **مقیاس** تصویر را تنظیم می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:530
+#: ../clips.rst:535
 msgid "Dragging the center will move the **location** of the image."
 msgstr "کشیدن مرکز، **موقعیت** تصویر را جابجا می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:531
+#: ../clips.rst:536
 msgid ""
 "Dragging the mouse on the outside of the blue lines will **rotate** the "
 "image."
 msgstr "کشیدن ماوس در خارج خطوط آبی، تصویر را **می‌چرخاند**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:532
+#: ../clips.rst:537
 msgid ""
 "Hold :kbd:`Ctrl` or :kbd:`Shift` while rotating to snap to 15-degree "
 "increments."
@@ -2073,13 +2132,13 @@ msgstr ""
 "درجه‌ای بچسبد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:533
+#: ../clips.rst:538
 msgid ""
 "Dragging along the blue lines will **shear** the image in that direction."
 msgstr "کشیدن در امتداد خطوط آبی، تصویر را در آن جهت **برش** می‌دهد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:534
+#: ../clips.rst:539
 msgid ""
 "Dragging the circle in the middle will move the **origin point** that "
 "controls the center of **rotation**."
@@ -2087,7 +2146,7 @@ msgstr ""
 "کشیدن دایره وسط، **نقطه مبدأ** که مرکز **چرخش** را کنترل می‌کند جابجا "
 "می‌کند."
 
-#: ../doc/clips.rst:536
+#: ../clips.rst:541
 msgid ""
 "To give a clip a fixed size and position before animating it, turn "
 ":ref:`auto_keyframes_ref` off and adjust the handles while viewing the clip."
@@ -2099,7 +2158,7 @@ msgstr ""
 "تنظیم کنید. برای انیمیت حرکت یا تغییر اندازه، آن را روشن کنید، سر پخش را "
 "حرکت دهید و در هر لحظه‌ای که می‌خواهید تغییر دهید دسته‌ها را تنظیم کنید."
 
-#: ../doc/clips.rst:540
+#: ../clips.rst:545
 msgid ""
 "If the clip already has animation, editing with Auto Keyframes off changes "
 "the keyframe at or before the playhead. Move directly to a keyframe to "
@@ -2112,27 +2171,25 @@ msgstr ""
 " :ref:`clip_properties_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:546
-#, fuzzy
+#: ../clips.rst:551
 msgid ""
 "**Usage Example:** Use the transform handles to resize and reposition a clip"
 " for a picture-in-picture effect."
 msgstr ""
-"**مثال کاربردی:** استفاده از حالت تبدیل برای تغییر اندازه و جابجایی کلیپ به "
-"منظور ایجاد افکت تصویر در تصویر."
+"**مثال کاربردی:** از دسته‌های تبدیل برای تغییر اندازه و جابجایی کلیپ برای "
+"ایجاد افکت تصویر در تصویر استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:547
-#, fuzzy
+#: ../clips.rst:552
 msgid "**Tip:** Use these handles to precisely control a clip's appearance."
-msgstr "**نکته:** از این پیش‌تنظیم برای کنترل دقیق ظاهر کلیپ استفاده کنید."
+msgstr "**نکته:** از این دسته‌ها برای کنترل دقیق ظاهر کلیپ استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:552
+#: ../clips.rst:557
 msgid "Crop"
 msgstr "برش"
 
-#: ../doc/clips.rst:553
+#: ../clips.rst:558
 msgid ""
 "The :guilabel:`Transform → Crop` submenu adds a crop effect to the selected "
 "clip and displays interactive crop handles in the video preview. The submenu"
@@ -2143,12 +2200,12 @@ msgstr ""
 "می‌دهد:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:556
+#: ../clips.rst:561
 msgid ":guilabel:`No Crop` – remove any existing crop effect."
 msgstr ":guilabel:`بدون برش` – حذف هر افکت برش موجود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:557
+#: ../clips.rst:562
 msgid ""
 ":guilabel:`Crop (No Resize)` – trim the clip without scaling the remaining "
 "area."
@@ -2157,7 +2214,7 @@ msgstr ""
 "باقی‌مانده."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:558
+#: ../clips.rst:563
 msgid ""
 ":guilabel:`Crop (Resize)` – trim the clip and scale the cropped region to "
 "fill the frame."
@@ -2166,7 +2223,7 @@ msgstr ""
 "پر کردن قاب."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:560
+#: ../clips.rst:565
 msgid ""
 "Drag the blue handles to adjust the crop boundaries, move the cropped area "
 "around, or move the center handle to reposition the image inside the cropped"
@@ -2177,11 +2234,11 @@ msgstr ""
 "دهید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:566 ../doc/clips.rst:766 ../doc/clips.rst:1099
+#: ../clips.rst:571 ../clips.rst:771 ../clips.rst:1104
 msgid "Waveform"
 msgstr "موج صوتی"
 
-#: ../doc/clips.rst:567
+#: ../clips.rst:572
 msgid ""
 "The :guilabel:`Audio → Show Waveform` / :guilabel:`Hide Waveform` action "
 "toggles whether an audio-only clip shows its waveform visualization on the "
@@ -2193,13 +2250,13 @@ msgstr ""
 "بندانگشتی پیش‌فرض نمایش دهد یا خیر. این گزینه فقط برای کلیپ‌هایی که هیچ ترک "
 "ویدئویی ندارند ظاهر می‌شود."
 
-#: ../doc/clips.rst:571
+#: ../clips.rst:576
 msgid ""
 "**Usage Example:** Displaying the audio waveform for precise audio editing "
 "and alignment."
 msgstr "**مثال کاربردی:** نمایش شکل موج صدا برای ویرایش دقیق و تراز کردن صوت."
 
-#: ../doc/clips.rst:572
+#: ../clips.rst:577
 msgid ""
 "**Tip:** Use this to visually spot loud or quiet sections in a music clip "
 "without opening the audio scopes."
@@ -2207,11 +2264,11 @@ msgstr ""
 "**نکته:** از این برای شناسایی بصری بخش‌های بلند یا آرام در کلیپ موسیقی بدون "
 "باز کردن ابزارهای صوتی استفاده کنید."
 
-#: ../doc/clips.rst:574
+#: ../clips.rst:579
 msgid "**How timeline waveforms are scaled**"
 msgstr "**نحوه مقیاس‌بندی شکل موج‌های جدول زمانی**"
 
-#: ../doc/clips.rst:576
+#: ../clips.rst:581
 msgid ""
 "Timeline waveforms are an editing aid: they help you find speech, beats, "
 "silence, and transients, and compare the approximate levels of different "
@@ -2226,7 +2283,7 @@ msgstr ""
 "بزرگ نمی‌کند، بنابراین ضبط آرام به طور قابل مشاهده‌ای آرام‌تر از ضبط بلند "
 "باقی می‌ماند."
 
-#: ../doc/clips.rst:581
+#: ../clips.rst:586
 msgid ""
 "Pure linear amplitude is accurate but makes ordinary speech difficult to "
 "see. OpenShot therefore applies a fixed, gentle square-root display curve. "
@@ -2240,95 +2297,95 @@ msgstr ""
 " همیشه بلندتر از منبع آرام‌تر به نظر می‌رسد. این منحنی فقط رسم را تغییر "
 "می‌دهد؛ صدا ضبط‌شده را تغییر، نرمال‌سازی یا پردازش نمی‌کند."
 
-#: ../doc/clips.rst:586
+#: ../clips.rst:591
 msgid "Approximate waveform height for new clips"
 msgstr "ارتفاع تقریبی شکل موج برای کلیپ‌های جدید"
 
-#: ../doc/clips.rst:590
+#: ../clips.rst:595
 msgid "Peak Level"
 msgstr "سطح قله"
 
-#: ../doc/clips.rst:590
+#: ../clips.rst:595
 msgid "Display Height"
 msgstr "ارتفاع نمایش"
 
-#: ../doc/clips.rst:590
+#: ../clips.rst:595
 msgid "What It Often Looks Like"
 msgstr "شکل معمول آن"
 
-#: ../doc/clips.rst:592
+#: ../clips.rst:597
 msgid "``0 dBFS``"
 msgstr "``0 dBFS``"
 
-#: ../doc/clips.rst:592
+#: ../clips.rst:597
 msgid "100%"
 msgstr "۱۰۰٪"
 
-#: ../doc/clips.rst:592
+#: ../clips.rst:597
 msgid "Full-scale peak; check for possible clipping."
 msgstr "قله تمام مقیاس؛ برای احتمال بریدگی بررسی کنید."
 
-#: ../doc/clips.rst:593
+#: ../clips.rst:598
 msgid "``-6 dBFS``"
 msgstr "``-6 dBFS``"
 
-#: ../doc/clips.rst:593
+#: ../clips.rst:598
 msgid "71%"
 msgstr "۷۱٪"
 
-#: ../doc/clips.rst:593
+#: ../clips.rst:598
 msgid "Strong transient or loud program audio."
 msgstr "گذرای قوی یا صدای بلند برنامه."
 
-#: ../doc/clips.rst:594
+#: ../clips.rst:599
 msgid "``-12 dBFS``"
 msgstr "``-12 dBFS``"
 
-#: ../doc/clips.rst:594
+#: ../clips.rst:599
 msgid "50%"
 msgstr "۵۰٪"
 
-#: ../doc/clips.rst:594
+#: ../clips.rst:599
 msgid "Healthy speech or other prominent audio."
 msgstr "گفتار سالم یا صدای برجسته دیگر."
 
-#: ../doc/clips.rst:595
+#: ../clips.rst:600
 msgid "``-20 dBFS``"
 msgstr "``-20 dBFS``"
 
-#: ../doc/clips.rst:595
+#: ../clips.rst:600
 msgid "32%"
 msgstr "۳۲٪"
 
-#: ../doc/clips.rst:595
+#: ../clips.rst:600
 msgid "Moderate speech or background program audio."
 msgstr "گفتار متوسط یا صدای پس‌زمینه برنامه."
 
-#: ../doc/clips.rst:596
+#: ../clips.rst:601
 msgid "``-40 dBFS``"
 msgstr "``-40 dBFS``"
 
-#: ../doc/clips.rst:596
+#: ../clips.rst:601
 msgid "10%"
 msgstr "۱۰٪"
 
-#: ../doc/clips.rst:596
+#: ../clips.rst:601
 msgid "Quiet room tone or microphone noise floor."
 msgstr "صدای آرام اتاق یا نویز پایه میکروفون."
 
-#: ../doc/clips.rst:597
+#: ../clips.rst:602
 msgid "``-60 dBFS``"
 msgstr "``-60 dBFS``"
 
-#: ../doc/clips.rst:597
+#: ../clips.rst:602
 msgid "3%"
 msgstr "۳٪"
 
-#: ../doc/clips.rst:597
+#: ../clips.rst:602
 msgid "Very quiet detail near the center line."
 msgstr "جزئیات بسیار آرام نزدیک خط مرکزی."
 
-#: ../doc/clips.rst:600
+#: ../clips.rst:605
 msgid ""
 "OpenShot samples both **peak** and **RMS** envelopes at regular time "
 "intervals. The lighter outer envelope shows brief peaks and transients; the "
@@ -2344,7 +2401,7 @@ msgstr ""
 "بخش‌های سکوت را قابل شناسایی نگه می‌دارد بدون اینکه آن‌ها را بلندتر از "
 "واقعیت نشان دهد."
 
-#: ../doc/clips.rst:605
+#: ../clips.rst:610
 msgid ""
 "New waveforms use 200 samples per second by default, providing several "
 "measurements within a typical video frame. Change this density with "
@@ -2365,7 +2422,7 @@ msgstr ""
 "میکروفون از چگالی انتخاب شده و همان نمایش اوج/RMS مانند ضبط‌های کامل استفاده"
 " می‌کنند."
 
-#: ../doc/clips.rst:611
+#: ../clips.rst:616
 msgid ""
 "Projects saved by older OpenShot versions can contain independently peak-"
 "normalized waveform data. These waveforms have no format marker, so OpenShot"
@@ -2384,11 +2441,11 @@ msgstr ""
 "باقی می‌مانند. یک پروژه می‌تواند به طور ایمن شکل موج‌های قدیمی و جدید را با "
 "هم داشته باشد."
 
-#: ../doc/clips.rst:617
+#: ../clips.rst:622
 msgid "**Where waveform data is stored**"
 msgstr "**محل ذخیره داده‌های موج صوتی**"
 
-#: ../doc/clips.rst:619
+#: ../clips.rst:624
 msgid ""
 "Timeline waveforms are saved as compressed ``.wfc`` files in the "
 "``waveforms`` subfolder of your project's ``_assets`` folder. The ``.osp`` "
@@ -2400,7 +2457,7 @@ msgstr ""
 "اندازه‌گیری‌های موج، مراجع کوچکی را نگه می‌دارد. هنگام جابجایی یا "
 "پشتیبان‌گیری، پوشه assets را همراه پروژه نگه دارید."
 
-#: ../doc/clips.rst:624
+#: ../clips.rst:629
 msgid ""
 "Older projects with embedded waveform data are converted automatically when "
 "opened. Saving writes the smaller project file and its waveform assets; the "
@@ -2414,7 +2471,7 @@ msgstr ""
 "قدیمی به طور غیرمعمول بزرگ یا کند باز می‌شود، به "
 ":ref:`large_waveform_projects_ref` مراجعه کنید."
 
-#: ../doc/clips.rst:630
+#: ../clips.rst:635
 msgid ""
 "To regenerate cached waveform data using the current method, choose "
 ":guilabel:`Edit → Clear → Waveform Display Data`, then show the waveform "
@@ -2426,7 +2483,7 @@ msgstr ""
 "دوباره شکل موج را نمایش دهید. این فقط داده‌های نمایش کش شده را تحت تأثیر "
 "قرار می‌دهد و فایل رسانه یا صدای آن را تغییر نمی‌دهد."
 
-#: ../doc/clips.rst:635
+#: ../clips.rst:640
 msgid ""
 "The peak envelope identifies transient level and possible clipping; RMS "
 "summarizes sustained energy but is not a loudness-standard measurement. Use "
@@ -2439,7 +2496,7 @@ msgstr ""
 ":ref:`playback_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:641
+#: ../clips.rst:646
 msgid ""
 "The :guilabel:`Properties` preset opens the properties panel for a clip, "
 "allowing quick access for adjustments to clip properties, such as location, "
@@ -2450,7 +2507,7 @@ msgstr ""
 "می‌کند... رجوع کنید به :ref:`clip_properties_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:644
+#: ../clips.rst:649
 msgid ""
 "**Usage Example:** Adjusting clip properties like opacity, volume, or "
 "position."
@@ -2458,7 +2515,7 @@ msgstr ""
 "**مثال کاربردی:** تنظیم ویژگی‌های کلیپ مانند شفافیت، حجم صدا یا موقعیت."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:645
+#: ../clips.rst:650
 msgid ""
 "**Tip:** Apply this preset to streamline adjustments to all clip properties "
 "in a single dock."
@@ -2467,7 +2524,7 @@ msgstr ""
 "پنل استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:649
+#: ../clips.rst:654
 msgid ""
 "The :guilabel:`Copy / Paste` preset allows copying and pasting keyframes, "
 "effects, or duplicating an entire clip along with its keyframes. Paste will "
@@ -2481,7 +2538,7 @@ msgstr ""
 "را انتخاب کنید، می‌توانید کلیپ فعلی خود را روی آن‌ها بچسبانید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:653
+#: ../clips.rst:658
 msgid ""
 "**Usage Example:** Duplicating a clip with intricate animations for reuse in"
 " different parts of the project."
@@ -2490,7 +2547,7 @@ msgstr ""
 "بخش‌های مختلف پروژه."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:654
+#: ../clips.rst:659
 msgid ""
 "**Tip:** Use this preset to replicate animations or effects across multiple "
 "clips."
@@ -2499,7 +2556,7 @@ msgstr ""
 "استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:655
+#: ../clips.rst:660
 msgid ""
 "**Tip:** Selecting multiple clips before pasting, sets keyframes and/or "
 "effects for all clips."
@@ -2508,7 +2565,7 @@ msgstr ""
 "همه کلیپ‌ها تنظیم می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:656
+#: ../clips.rst:661
 msgid ""
 "**Tip:** You can copy a single effect, and paste it to multiple selected "
 "clips."
@@ -2516,7 +2573,7 @@ msgstr ""
 "**نکته:** می‌توانید یک افکت را کپی کرده و آن را به چند کلیپ انتخاب‌شده "
 "بچسبانید."
 
-#: ../doc/clips.rst:657
+#: ../clips.rst:662
 msgid ""
 "**Tip:** For text clips, :guilabel:`Copy → Text Style` copies a text's look "
 "(font, colors, outline, border, corners and spacing) to paste onto other "
@@ -2530,12 +2587,12 @@ msgstr ""
 "مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:660
+#: ../clips.rst:665
 msgid "Remove Gaps"
 msgstr "حذف فاصله‌ها"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:661
+#: ../clips.rst:666
 msgid ""
 "The :guilabel:`Remove Gap` and :guilabel:`Remove All Gaps` options help you "
 "quickly eliminate gaps between clips on the timeline by rippling (i.e., "
@@ -2548,7 +2605,7 @@ msgstr ""
 "هستند و فقط زمانی فعال‌اند که فاصله‌ای شناسایی شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:664
+#: ../clips.rst:669
 msgid ""
 "**Remove Gap:** - This option deletes a specific gap between two clips on "
 "the timeline. Right-click on the gap between clips to access the "
@@ -2561,7 +2618,7 @@ msgstr ""
 " برش یا استفاده از ابزار تیغ ایجاد شده استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:668
+#: ../clips.rst:673
 msgid ""
 "**Remove All Gaps:** - This option removes all gaps between clips on the "
 "timeline for the entire track. Right-click on the track name to access the "
@@ -2574,7 +2631,7 @@ msgstr ""
 "سر هم هستند، مانند نمایش اسلاید عکس، که در آن فاصله‌ای مطلوب نیست."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:674
+#: ../clips.rst:679
 msgid ""
 "The :guilabel:`Remove Clip` option lets you delete a clip from the timeline."
 " Removing clips is an essential part of organizing your project and getting "
@@ -2589,7 +2646,7 @@ msgstr ""
 " دارید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:678
+#: ../clips.rst:683
 msgid ""
 "**How to Remove a Clip:** To delete a clip, simply select it and press "
 ":kbd:`Delete` on your keyboard, or right-click the clip and choose "
@@ -2604,7 +2661,7 @@ msgstr ""
 "کرده و همه را یکجا حذف کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:682
+#: ../clips.rst:687
 msgid ""
 "**Ripple Delete:** If you want to delete a clip and automatically remove the"
 " empty space (gap) it leaves behind, use the **Ripple Delete** feature by "
@@ -2619,7 +2676,7 @@ msgstr ""
 "شما را روان و پیوسته نگه می‌دارد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:687
+#: ../clips.rst:692
 msgid ""
 "**Remove Gap:** After deleting a clip, if you have gaps left in your "
 "timeline that you want to remove, simply right-click in the empty space and "
@@ -2633,7 +2690,7 @@ msgstr ""
 "سمت چپ جابجا کرده، فاصله را می‌بندد و جریان ویدیو را حفظ می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:693
+#: ../clips.rst:698
 msgid ""
 "**Example**: If you have a clip that’s no longer needed, such as an intro "
 "you’ve decided not to use, you can quickly select it and either delete it or"
@@ -2646,7 +2703,7 @@ msgstr ""
 " کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:695
+#: ../clips.rst:700
 msgid ""
 "For more advanced editing options and shortcuts, refer to the "
 ":ref:`clips_cutting_slicing_ref` section."
@@ -2655,11 +2712,11 @@ msgstr ""
 ":ref:`clips_cutting_slicing_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:698
+#: ../clips.rst:703
 msgid "Effects"
 msgstr "افکت‌ها"
 
-#: ../doc/clips.rst:699
+#: ../clips.rst:704
 msgid ""
 "In addition to the many clip properties which can be animated and adjusted, "
 "you can also drop an effect directly onto a clip from the effects dock. Each"
@@ -2679,12 +2736,12 @@ msgstr ""
 "کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:711
+#: ../clips.rst:716
 msgid "Clip Properties"
 msgstr "ویژگی‌های کلیپ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:712
+#: ../clips.rst:717
 msgid ""
 "Below is a list of clip properties which can be edited, and in most cases, "
 "animated over time. To view a clip's properties, right click and choose "
@@ -2707,7 +2764,7 @@ msgstr ""
 "باشد، مقادیر بین آیتم‌ها متفاوت است، اما هنوز می‌توانید آن را تغییر دهید یا "
 "برای همه آن‌ها یک کلید فریم وارد کنید."
 
-#: ../doc/clips.rst:720
+#: ../clips.rst:725
 msgid ""
 "When animating clip properties, you can fade a clip from opaque to "
 "transparent with ``alpha``, slide a clip around the screen with "
@@ -2729,49 +2786,48 @@ msgstr ""
 "کی‌فریم‌ها را توضیح می‌دهد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:727
+#: ../clips.rst:732
 msgid "See the table below for a full list of clip properties."
 msgstr "برای فهرست کامل ویژگی‌های کلیپ، جدول زیر را ببینید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:733
+#: ../clips.rst:738
 msgid "Clip Property Name"
 msgstr "نام ویژگی کلیپ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:733
+#: ../clips.rst:738
 msgid "Type"
 msgstr "نوع"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:735 ../doc/clips.rst:816
+#: ../clips.rst:740 ../clips.rst:821
 msgid "Alpha"
 msgstr "آلفا"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:735 ../doc/clips.rst:736 ../doc/clips.rst:737
-#: ../doc/clips.rst:739 ../doc/clips.rst:747 ../doc/clips.rst:748
-#: ../doc/clips.rst:749 ../doc/clips.rst:750 ../doc/clips.rst:751
-#: ../doc/clips.rst:754 ../doc/clips.rst:756 ../doc/clips.rst:757
-#: ../doc/clips.rst:758 ../doc/clips.rst:759 ../doc/clips.rst:761
-#: ../doc/clips.rst:763 ../doc/clips.rst:765
+#: ../clips.rst:740 ../clips.rst:741 ../clips.rst:742 ../clips.rst:744
+#: ../clips.rst:752 ../clips.rst:753 ../clips.rst:754 ../clips.rst:755
+#: ../clips.rst:756 ../clips.rst:759 ../clips.rst:761 ../clips.rst:762
+#: ../clips.rst:763 ../clips.rst:764 ../clips.rst:766 ../clips.rst:768
+#: ../clips.rst:770
 msgid "Key-Frame"
 msgstr "کلید فریم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:735
+#: ../clips.rst:740
 msgid ""
 "Curve representing the alpha for fading the image and adding transparency (1"
 " to 0)"
 msgstr "منحنی نمایانگر آلفا برای محو کردن تصویر و افزودن شفافیت (از ۱ تا ۰)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:736 ../doc/clips.rst:833
+#: ../clips.rst:741 ../clips.rst:838
 msgid "Channel Filter"
 msgstr "فیلتر کانال"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:736
+#: ../clips.rst:741
 msgid ""
 "A number representing an audio channel to filter (clears all other channels)"
 msgstr ""
@@ -2779,12 +2835,12 @@ msgstr ""
 "می‌کند)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:737 ../doc/clips.rst:841
+#: ../clips.rst:742 ../clips.rst:846
 msgid "Channel Mapping"
 msgstr "نگاشت کانال"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:737
+#: ../clips.rst:742
 msgid ""
 "A number representing an audio channel to output (only works when filtering "
 "a channel)"
@@ -2793,19 +2849,18 @@ msgstr ""
 " می‌کند)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:738 ../doc/clips.rst:773
+#: ../clips.rst:743 ../clips.rst:778
 msgid "Composite (Blend Mode)"
 msgstr "ترکیب (حالت ترکیب)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:738 ../doc/clips.rst:741 ../doc/clips.rst:742
-#: ../doc/clips.rst:744 ../doc/clips.rst:745 ../doc/clips.rst:755
-#: ../doc/clips.rst:764 ../doc/clips.rst:767
+#: ../clips.rst:743 ../clips.rst:746 ../clips.rst:747 ../clips.rst:749
+#: ../clips.rst:750 ../clips.rst:760 ../clips.rst:769 ../clips.rst:772
 msgid "Enum"
 msgstr "انتخابی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:738
+#: ../clips.rst:743
 msgid ""
 "The blend mode used to composite this clip into lower layers. Default is "
 "**Normal**. See :ref:`clip_composite_ref`."
@@ -2813,29 +2868,28 @@ msgstr ""
 "حالت ترکیبی که برای ترکیب این کلیپ با لایه‌های پایین‌تر استفاده می‌شود. "
 "پیش‌فرض **Normal** است. به :ref:`clip_composite_ref` مراجعه کنید."
 
-#: ../doc/clips.rst:739 ../doc/clips.rst:824
+#: ../clips.rst:744 ../clips.rst:829
 msgid "Corner Radius"
 msgstr "شعاع گوشه"
 
-#: ../doc/clips.rst:739
+#: ../clips.rst:744
 msgid ""
 "Curve representing the radius used to round the clip's corners (0 to 0.5)"
 msgstr ""
 "منحنی نمایانگر شعاع استفاده‌شده برای گرد کردن گوشه‌های کلیپ (۰ تا ۰.۵)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:740 ../doc/clips.rst:856
+#: ../clips.rst:745 ../clips.rst:861
 msgid "Duration"
 msgstr "مدت زمان"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:740 ../doc/clips.rst:743 ../doc/clips.rst:753
-#: ../doc/clips.rst:760
+#: ../clips.rst:745 ../clips.rst:748 ../clips.rst:758 ../clips.rst:765
 msgid "Float"
 msgstr "عدد اعشاری"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:740
+#: ../clips.rst:745
 msgid ""
 "The length of the clip (in seconds). Read-only property. This is calculated "
 "by: End - Start."
@@ -2844,12 +2898,12 @@ msgstr ""
 " محاسبه می‌شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:741 ../doc/clips.rst:889
+#: ../clips.rst:746 ../clips.rst:894
 msgid "Enable Audio"
 msgstr "فعال‌سازی صدا"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:741
+#: ../clips.rst:746
 msgid ""
 "An optional override to determine if this clip has audio (-1=undefined, "
 "0=no, 1=yes)"
@@ -2858,12 +2912,12 @@ msgstr ""
 "۰=خیر، ۱=بله)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:742 ../doc/clips.rst:897
+#: ../clips.rst:747 ../clips.rst:902
 msgid "Enable Video"
 msgstr "فعال‌سازی ویدئو"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:742
+#: ../clips.rst:747
 msgid ""
 "An optional override to determine if this clip has video (-1=undefined, "
 "0=no, 1=yes)"
@@ -2872,32 +2926,32 @@ msgstr ""
 "۰=خیر، ۱=بله)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:743 ../doc/clips.rst:864
+#: ../clips.rst:748 ../clips.rst:869
 msgid "End"
 msgstr "پایان"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:743
+#: ../clips.rst:748
 msgid "The end trimming position of the clip (in seconds)"
 msgstr "موقعیت برش انتهایی کلیپ (بر حسب ثانیه)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:744 ../doc/clips.rst:849
+#: ../clips.rst:749 ../clips.rst:854
 msgid "Frame Number"
 msgstr "شماره فریم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:744
+#: ../clips.rst:749
 msgid "The format to display the frame number (if any)"
 msgstr "قالب نمایش شماره فریم (در صورت وجود)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:745 ../doc/clips.rst:872
+#: ../clips.rst:750 ../clips.rst:877
 msgid "Gravity"
 msgstr "گرایش"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:745
+#: ../clips.rst:750
 msgid ""
 "The gravity of a clip determines where it snaps to its parent (details "
 "below)"
@@ -2906,17 +2960,17 @@ msgstr ""
 "در ادامه)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:746 ../doc/clips.rst:905
+#: ../clips.rst:751 ../clips.rst:910
 msgid "ID"
 msgstr "شناسه"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:746 ../doc/clips.rst:752
+#: ../clips.rst:751 ../clips.rst:757
 msgid "String"
 msgstr "رشته"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:746
+#: ../clips.rst:751
 msgid ""
 "A randomly generated GUID (globally unique identifier) assigned to each "
 "clip. Read-only property."
@@ -2925,68 +2979,68 @@ msgstr ""
 "خواندنی."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:747
+#: ../clips.rst:752
 msgid "Location X"
 msgstr "موقعیت X"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:747
+#: ../clips.rst:752
 msgid ""
 "Curve representing the relative X position in percent based on the gravity "
 "(-1 to 1)"
 msgstr "منحنی نمایانگر موقعیت نسبی X به درصد بر اساس گرایش (-۱ تا ۱)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:748
+#: ../clips.rst:753
 msgid "Location Y"
 msgstr "موقعیت Y"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:748
+#: ../clips.rst:753
 msgid ""
 "Curve representing the relative Y position in percent based on the gravity "
 "(-1 to 1)"
 msgstr "منحنی نمایانگر موقعیت نسبی Y به درصد بر اساس گرایش (-۱ تا ۱)"
 
-#: ../doc/clips.rst:749 ../doc/clips.rst:931
+#: ../clips.rst:754 ../clips.rst:936
 msgid "Margin"
 msgstr "حاشیه"
 
-#: ../doc/clips.rst:749
+#: ../clips.rst:754
 msgid "Curve representing edge spacing for gravity-aligned clips (0 to 0.5)"
 msgstr "منحنی نمایانگر فاصله لبه برای کلیپ‌های تراز شده با گرانش (۰ تا ۰.۵)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:750
+#: ../clips.rst:755
 msgid "Origin X"
 msgstr "مبدا X"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:750
+#: ../clips.rst:755
 msgid ""
 "Curve representing the rotation origin point, X position in percent (-1 to "
 "1)"
 msgstr "منحنی نمایانگر نقطه مبدا چرخش، موقعیت X به درصد (-۱ تا ۱)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:751
+#: ../clips.rst:756
 msgid "Origin Y"
 msgstr "مبدا Y"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:751
+#: ../clips.rst:756
 msgid ""
 "Curve representing the rotation origin point, Y position in percent (-1 to "
 "1)"
 msgstr "منحنی نشان‌دهنده نقطه مبدأ چرخش، موقعیت Y به درصد (-1 تا 1)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:752
+#: ../clips.rst:757
 msgid "Parent"
 msgstr "والد"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:752
+#: ../clips.rst:757
 msgid ""
 "The parent object to this clip, which makes many of these keyframe values "
 "initialize to the parent value"
@@ -2995,34 +3049,34 @@ msgstr ""
 "مقداردهی اولیه شوند"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:753 ../doc/clips.rst:988
+#: ../clips.rst:758 ../clips.rst:993
 msgid "Position"
 msgstr "موقعیت"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:753
+#: ../clips.rst:758
 msgid ""
 "The position of the clip on the timeline (in seconds, 0.0 is the beginning "
 "of the timeline)"
 msgstr "موقعیت کلیپ روی جدول زمانی (بر حسب ثانیه، 0.0 ابتدای جدول زمانی است)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:754 ../doc/clips.rst:997
+#: ../clips.rst:759 ../clips.rst:1002
 msgid "Rotation"
 msgstr "چرخش"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:754
+#: ../clips.rst:759
 msgid "Curve representing the rotation (0 to 360)"
 msgstr "منحنی نشان‌دهنده چرخش (0 تا 360)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:755 ../doc/clips.rst:1013
+#: ../clips.rst:760 ../clips.rst:1018
 msgid "Scale"
 msgstr "مقیاس"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:755
+#: ../clips.rst:760
 msgid ""
 "The scale determines how a clip should be resized to fit its parent (details"
 " below)"
@@ -3031,62 +3085,62 @@ msgstr ""
 "دهد (جزئیات در ادامه)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:756
+#: ../clips.rst:761
 msgid "Scale X"
 msgstr "مقیاس X"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:756
+#: ../clips.rst:761
 msgid "Curve representing the horizontal scaling in percent (0 to 1)"
 msgstr "منحنی نشان‌دهنده مقیاس افقی به درصد (0 تا 1)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:757
+#: ../clips.rst:762
 msgid "Scale Y"
 msgstr "مقیاس Y"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:757
+#: ../clips.rst:762
 msgid "Curve representing the vertical scaling in percent (0 to 1)"
 msgstr "منحنی نشان‌دهنده مقیاس عمودی به درصد (0 تا 1)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:758
+#: ../clips.rst:763
 msgid "Shear X"
 msgstr "شیب X"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:758
+#: ../clips.rst:763
 msgid "Curve representing X shear angle in degrees (-45.0=left, 45.0=right)"
 msgstr "منحنی نشان‌دهنده زاویه شیب X بر حسب درجه (-45.0=چپ، 45.0=راست)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:759
+#: ../clips.rst:764
 msgid "Shear Y"
 msgstr "شیب Y"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:759
+#: ../clips.rst:764
 msgid "Curve representing Y shear angle in degrees (-45.0=down, 45.0=up)"
 msgstr "منحنی نشان‌دهنده زاویه شیب Y بر حسب درجه (-45.0=پایین، 45.0=بالا)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:760 ../doc/clips.rst:1047
+#: ../clips.rst:765 ../clips.rst:1052
 msgid "Start"
 msgstr "شروع"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:760
+#: ../clips.rst:765
 msgid "The start trimming position of the clip (in seconds)"
 msgstr "موقعیت شروع برش کلیپ (بر حسب ثانیه)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:761 ../doc/clips.rst:1057
+#: ../clips.rst:766 ../clips.rst:1062
 msgid "Time"
 msgstr "زمان"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:761
+#: ../clips.rst:766
 msgid ""
 "Curve representing the frames over time to play (used for speed and "
 "direction of video)"
@@ -3095,17 +3149,17 @@ msgstr ""
 " می‌شود)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:762 ../doc/clips.rst:913
+#: ../clips.rst:767 ../clips.rst:918
 msgid "Track"
 msgstr "ردیف"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:762
+#: ../clips.rst:767
 msgid "Int"
 msgstr "عدد صحیح"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:762
+#: ../clips.rst:767
 msgid ""
 "The layer which holds the clip (higher tracks are rendered on top of lower "
 "tracks)"
@@ -3114,12 +3168,12 @@ msgstr ""
 "داده می‌شوند)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:763 ../doc/clips.rst:1083
+#: ../clips.rst:768 ../clips.rst:1088
 msgid "Volume"
 msgstr "صدا"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:763
+#: ../clips.rst:768
 msgid ""
 "Curve representing the volume for fading audio quieter/louder, mute, or "
 "adjusting levels (0 to 1)"
@@ -3128,12 +3182,12 @@ msgstr ""
 "سطح‌ها (0 تا 1)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:764 ../doc/clips.rst:949
+#: ../clips.rst:769 ../clips.rst:954
 msgid "Volume Mixing"
 msgstr "میکس صدا"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:764
+#: ../clips.rst:769
 msgid ""
 "The volume mixing choices control how volume is adjusted before mixing "
 "(None=don't adjust volume of this clip, Reduce=lower the volume to 80%, "
@@ -3144,36 +3198,36 @@ msgstr ""
 "را بر اساس تعداد کلیپ‌های همزمان تقسیم کن، جزئیات در ادامه)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:765 ../doc/clips.rst:1092
+#: ../clips.rst:770 ../clips.rst:1097
 msgid "Wave Color"
 msgstr "رنگ موج"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:765
+#: ../clips.rst:770
 msgid "Curve representing the color of the audio waveform"
 msgstr "منحنی نشان‌دهنده رنگ موج صوتی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:766
+#: ../clips.rst:771
 msgid "Bool"
 msgstr "بولی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:766
+#: ../clips.rst:771
 msgid "Should a waveform be used instead of the clip's image"
 msgstr "آیا باید به جای تصویر کلیپ از موج صوتی استفاده شود"
 
-#: ../doc/clips.rst:767 ../doc/clips.rst:1106
+#: ../clips.rst:772 ../clips.rst:1111
 msgid "Waveform Mode"
 msgstr "حالت موج‌نما"
 
-#: ../doc/clips.rst:767
+#: ../clips.rst:772
 msgid ""
 "The visualization style used when displaying the clip as an audio waveform"
 msgstr "سبک نمایش تصویری که هنگام نمایش کلیپ به صورت موج صوتی استفاده می‌شود"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:774
+#: ../clips.rst:779
 msgid ""
 "The :guilabel:`Composite (Blend Mode)` property controls **how the pixels of"
 " this clip mix with the clips on lower tracks**. If you are new to this, "
@@ -3186,12 +3240,12 @@ msgstr ""
 "سریع بدون افزودن افکت داشته باشید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:777
+#: ../clips.rst:782
 msgid "**Beginner tips**"
 msgstr "**نکات مبتدی**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:779
+#: ../clips.rst:784
 msgid ""
 "Want to **brighten** light effects, flares, or smoke over a dark scene? Try "
 "**Screen** or **Add**."
@@ -3200,7 +3254,7 @@ msgstr ""
 "از **Screen** یا **Add** استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:780
+#: ../clips.rst:785
 msgid ""
 "Want to **darken** or place a texture over footage (paper grain, grids, "
 "shadows)? Try **Multiply** or **Color Burn**."
@@ -3209,7 +3263,7 @@ msgstr ""
 "شبکه‌ها، سایه‌ها)؟ از **Multiply** یا **Color Burn** استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:781
+#: ../clips.rst:786
 msgid ""
 "Want **more contrast** without crushing blacks and whites too much? Try "
 "**Overlay** or **Soft Light**."
@@ -3218,7 +3272,7 @@ msgstr ""
 "از **Overlay** یا **Soft Light** استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:782
+#: ../clips.rst:787
 msgid ""
 "Want a **creative/inverted look** or to line things up? Try **Difference** "
 "or **Exclusion**."
@@ -3227,101 +3281,101 @@ msgstr ""
 "**Exclusion** استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:784
+#: ../clips.rst:789
 msgid "**Common modes (recommended)**"
 msgstr "**حالت‌های رایج (توصیه شده)**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:790
+#: ../clips.rst:795
 msgid "Mode"
 msgstr "حالت"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:790
+#: ../clips.rst:795
 msgid "What it does"
 msgstr "عملکرد آن"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:792
+#: ../clips.rst:797
 msgid "Normal"
 msgstr "عادی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:792
+#: ../clips.rst:797
 msgid "Standard alpha compositing. Respects transparency from the clip."
 msgstr "ترکیب آلفای استاندارد. شفافیت کلیپ را رعایت می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:793
+#: ../clips.rst:798
 msgid "Darken"
 msgstr "تیره کردن"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:793
+#: ../clips.rst:798
 msgid "Chooses the darker pixel from the two layers, per channel."
 msgstr "تاریک‌ترین پیکسل را از دو لایه، به ازای هر کانال انتخاب می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:794
+#: ../clips.rst:799
 msgid "Multiply"
 msgstr "ضرب"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:794
+#: ../clips.rst:799
 msgid "Multiplies colors. Darkens and helps textures sit on top of footage."
 msgstr ""
 "رنگ‌ها را ضرب می‌کند. تیره‌تر می‌کند و به بافت‌ها کمک می‌کند روی فیلم قرار "
 "بگیرند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:795
+#: ../clips.rst:800
 msgid "Color Burn"
 msgstr "سوزاندن رنگ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:795
+#: ../clips.rst:800
 msgid "Pushes shadows darker and boosts contrast; can clip to black."
 msgstr ""
 "سایه‌ها را تیره‌تر می‌کند و کنتراست را افزایش می‌دهد؛ ممکن است به سیاه برش "
 "بخورد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:796
+#: ../clips.rst:801
 msgid "Lighten"
 msgstr "روشن کردن"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:796
+#: ../clips.rst:801
 msgid "Chooses the lighter pixel from the two layers, per channel."
 msgstr "روشن‌ترین پیکسل را از دو لایه، به ازای هر کانال انتخاب می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:797
+#: ../clips.rst:802
 msgid "Screen"
 msgstr "اسکرین"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:797
+#: ../clips.rst:802
 msgid "The opposite of Multiply. Brightens; great for light, glow, fire, fog."
 msgstr "برعکس Multiply است. روشن می‌کند؛ عالی برای نور، درخشش، آتش، مه."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:798
+#: ../clips.rst:803
 msgid "Color Dodge"
 msgstr "رنگ دوژ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:798
+#: ../clips.rst:803
 msgid "Brightens highlights strongly; can blow out to white."
 msgstr "هایلایت‌ها را به شدت روشن می‌کند؛ ممکن است به سفید برسد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:799
+#: ../clips.rst:804
 msgid "Add"
 msgstr "جمع"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:799
+#: ../clips.rst:804
 msgid ""
 "Adds pixel values. Strong brightening; clips at white. Also called *Linear "
 "Dodge (Add)*."
@@ -3330,12 +3384,12 @@ msgstr ""
 "*Linear Dodge (Add)* شناخته می‌شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:800
+#: ../clips.rst:805
 msgid "Overlay"
 msgstr "اورلی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:800
+#: ../clips.rst:805
 msgid ""
 "Mix of Multiply and Screen using the lower layer to decide. Adds punchy "
 "contrast."
@@ -3344,32 +3398,32 @@ msgstr ""
 "اضافه می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:801
+#: ../clips.rst:806
 msgid "Soft Light"
 msgstr "نور نرم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:801
+#: ../clips.rst:806
 msgid "Gentle contrast curve; softer than Overlay."
 msgstr "منحنی کنتراست ملایم؛ نرم‌تر از Overlay."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:802
+#: ../clips.rst:807
 msgid "Hard Light"
 msgstr "نور سخت"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:802
+#: ../clips.rst:807
 msgid "Stronger, edgy contrast using the upper layer to drive the change."
 msgstr "کنتراست قوی‌تر و تند با استفاده از لایه بالایی برای هدایت تغییر."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:803
+#: ../clips.rst:808
 msgid "Difference"
 msgstr "تفاوت"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:803
+#: ../clips.rst:808
 msgid ""
 "Absolute difference between layers. Creates inverted/psychedelic colors; "
 "useful for alignment."
@@ -3378,22 +3432,22 @@ msgstr ""
 "مفید است."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:804
+#: ../clips.rst:809
 msgid "Exclusion"
 msgstr "حذف"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:804
+#: ../clips.rst:809
 msgid "Softer version of Difference with less contrast."
 msgstr "نسخه نرم‌تر Difference با کنتراست کمتر."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:807
+#: ../clips.rst:812
 msgid "**Notes**"
 msgstr "**یادداشت‌ها**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:809
+#: ../clips.rst:814
 msgid ""
 "Blend modes affect **color**, while alpha (the :guilabel:`Alpha` property) "
 "affects **transparency**. You can use both."
@@ -3403,7 +3457,7 @@ msgstr ""
 "کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:810
+#: ../clips.rst:815
 msgid ""
 "Some modes can create very bright or very dark results. If needed, lower the"
 " :guilabel:`Alpha` property to soften."
@@ -3412,7 +3466,7 @@ msgstr ""
 "نیاز، ویژگی :guilabel:`Alpha` را برای نرم‌تر کردن کاهش دهید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:811
+#: ../clips.rst:816
 msgid ""
 "The exact look of Multiply/Screen/Overlay family is best when project colors"
 " are in a linear color space."
@@ -3421,7 +3475,7 @@ msgstr ""
 "در فضای رنگی خطی باشند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:817
+#: ../clips.rst:822
 msgid ""
 "The :guilabel:`Alpha` property is a key-frame curve that represents the "
 "alpha value, determining fading and transparency of the image in the clip. "
@@ -3432,7 +3486,7 @@ msgstr ""
 "مات) تا ۰ (کاملاً شفاف) متغیر است."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:820
+#: ../clips.rst:825
 msgid ""
 "**Usage Example:** Applying a gradual fade-in or fade-out effect to smoothly"
 " transition clips."
@@ -3440,7 +3494,7 @@ msgstr ""
 "**مثال کاربردی:** اعمال افکت محو شدن تدریجی برای انتقال نرم بین کلیپ‌ها."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:821
+#: ../clips.rst:826
 msgid ""
 "**Tip:** Use keyframes to create complex fading patterns, such as fading in "
 "and then fading out for a ghostly effect."
@@ -3448,7 +3502,7 @@ msgstr ""
 "**نکته:** از کلید فریم‌ها برای ایجاد الگوهای پیچیده محو شدن استفاده کنید، "
 "مانند محو شدن تدریجی به داخل و سپس محو شدن به بیرون برای ایجاد افکت شبح‌وار."
 
-#: ../doc/clips.rst:825
+#: ../clips.rst:830
 msgid ""
 "The :guilabel:`Corner Radius` property is a key-frame curve that rounds the "
 "visible corners of a clip. The curve ranges from 0 (square corners) to 0.5 "
@@ -3458,7 +3512,7 @@ msgstr ""
 "مشاهده یک کلیپ را گرد می‌کند. این منحنی از ۰ (گوشه‌های مربعی) تا ۰.۵ (حداکثر"
 " گردشدگی، بر اساس کوتاه‌ترین ضلع کلیپ) متغیر است."
 
-#: ../doc/clips.rst:828
+#: ../clips.rst:833
 msgid ""
 "**Usage Example:** Rounding the corners of a picture-in-picture camera "
 "recording without adding a separate mask effect."
@@ -3466,7 +3520,7 @@ msgstr ""
 "**مثال کاربردی:** گرد کردن گوشه‌های ضبط دوربین تصویر در تصویر بدون افزودن "
 "افکت ماسک جداگانه."
 
-#: ../doc/clips.rst:829
+#: ../clips.rst:834
 msgid ""
 "**Usage Example:** In :guilabel:`Recording View`, corner webcam clips use "
 "this property for the :guilabel:`Corners` setting."
@@ -3474,7 +3528,7 @@ msgstr ""
 "**مثال کاربردی:** در :guilabel:`Recording View`، کلیپ‌های وب‌کم گوشه‌ای از "
 "این ویژگی برای تنظیم :guilabel:`Corners` استفاده می‌کنند."
 
-#: ../doc/clips.rst:830
+#: ../clips.rst:835
 msgid ""
 "**Tip:** Use 0 for normal full-frame video, a small value for rounded "
 "rectangles, or 0.5 for a pill or oval-like shape."
@@ -3483,7 +3537,7 @@ msgstr ""
 "مستطیل‌های گرد و ۰.۵ برای شکل کپسولی یا بیضی مانند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:834
+#: ../clips.rst:839
 msgid ""
 "The :guilabel:`Channel Filter` property is a key-frame curve used for audio "
 "manipulation. It specifies a single audio channel to be filtered while "
@@ -3494,7 +3548,7 @@ msgstr ""
 "را پاک می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:837
+#: ../clips.rst:842
 msgid ""
 "**Usage Example:** Isolating and enhancing specific audio elements, like "
 "isolating vocals from a song."
@@ -3503,7 +3557,7 @@ msgstr ""
 "خواننده از یک آهنگ."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:838
+#: ../clips.rst:843
 msgid ""
 "**Tip:** Combine with the \"Channel Mapping\" property to route the filtered"
 " channel to a specific audio output."
@@ -3512,7 +3566,7 @@ msgstr ""
 "شده را به خروجی صوتی خاصی هدایت کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:842
+#: ../clips.rst:847
 msgid ""
 "The :guilabel:`Channel Mapping` property is a key-frame curve that defines "
 "the output audio channel for the clip. This property works in conjunction "
@@ -3524,7 +3578,7 @@ msgstr ""
 "و مشخص می‌کند کدام کانال در خروجی حفظ شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:845
+#: ../clips.rst:850
 msgid ""
 "**Usage Example:** Keeping the filtered channel's audio while discarding "
 "others for an unconventional audio mix."
@@ -3533,7 +3587,7 @@ msgstr ""
 "میکس صوتی غیرمعمول."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:846
+#: ../clips.rst:851
 msgid ""
 "**Tip:** Experiment with mapping different channels to create unique audio "
 "effects, like panning sounds between speakers."
@@ -3542,7 +3596,7 @@ msgstr ""
 "فردی ایجاد کنید، مانند جابه‌جایی صدا بین بلندگوها."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:850
+#: ../clips.rst:855
 msgid ""
 "The :guilabel:`Frame Number` property specifies the format in which the "
 "frame numbers are displayed within the clip, if applicable."
@@ -3551,7 +3605,7 @@ msgstr ""
 " می‌کند، در صورت وجود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:852
+#: ../clips.rst:857
 msgid ""
 "**Usage Example:** Displaying frame numbers in the top left corner of the "
 "clip, as either absolute frame number or relative to the start of the clip."
@@ -3560,7 +3614,7 @@ msgstr ""
 "شماره فریم مطلق یا نسبی به شروع کلیپ."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:853
+#: ../clips.rst:858
 msgid ""
 "**Tip:** This can help with identifying precise frame numbers or "
 "troubleshooting a problem."
@@ -3568,7 +3622,7 @@ msgstr ""
 "**نکته:** این می‌تواند در شناسایی شماره فریم دقیق یا رفع اشکال کمک کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:857
+#: ../clips.rst:862
 msgid ""
 "The :guilabel:`Duration` property is a float value indicating the length of "
 "the clip in seconds. This is a Read-only property. This is calculated by: "
@@ -3581,7 +3635,7 @@ msgstr ""
 ":guilabel:`End` کلیپ را ویرایش کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:860
+#: ../clips.rst:865
 msgid ""
 "**Usage Example:** Inspect the duration of a clip to ensure it fits a "
 "specific time slot in the project."
@@ -3590,7 +3644,7 @@ msgstr ""
 " مشخص در پروژه."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:861
+#: ../clips.rst:866
 msgid ""
 "**Tip:** Consider using the \"Duration\" property for clips that need to "
 "match specific time intervals, such as dialogue or scenes."
@@ -3599,7 +3653,7 @@ msgstr ""
 "دیالوگ‌ها یا صحنه‌ها، از ویژگی «Duration» استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:865
+#: ../clips.rst:870
 msgid ""
 "The :guilabel:`End` property defines the trimming point at the end of the "
 "clip in seconds, allowing you to control how much of the clip is visible in "
@@ -3611,7 +3665,7 @@ msgstr ""
 "تغییر این ویژگی بر ویژگی :guilabel:`Duration` کلیپ تأثیر می‌گذارد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:868
+#: ../clips.rst:873
 msgid ""
 "**Usage Example:** Trimming the end of a clip to align with another clip or "
 "trimming off unwanted sections of the clip."
@@ -3620,7 +3674,7 @@ msgstr ""
 "بخش‌های ناخواسته کلیپ."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:869
+#: ../clips.rst:874
 msgid ""
 "**Tip:** Combine the \"Start\" and \"End\" properties to precisely control "
 "the visible portion of the clip."
@@ -3629,7 +3683,7 @@ msgstr ""
 " به دقت کنترل کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:873
+#: ../clips.rst:878
 msgid ""
 "The :guilabel:`Gravity` clip property sets the initial display position "
 "coordinate (X,Y) for the clip, after it has been scaled (see "
@@ -3645,7 +3699,7 @@ msgstr ""
 "صفحه نمایش می‌دهد. گزینه‌های گراویتی عبارتند از:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:878
+#: ../clips.rst:883
 msgid ""
 "**Top Left** – The top and left edges of the clip align with the top and "
 "left edges of the screen"
@@ -3654,7 +3708,7 @@ msgstr ""
 "هم‌تراز می‌شوند"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:879
+#: ../clips.rst:884
 msgid ""
 "**Top Center** – The top edge of the clip aligns with the top edge of the "
 "screen; the clip is horizontally centered on the screen."
@@ -3663,7 +3717,7 @@ msgstr ""
 " صورت افقی در مرکز صفحه قرار دارد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:880
+#: ../clips.rst:885
 msgid ""
 "**Top Right** – The top and right edges of the clip align with the top and "
 "right edges of the screen"
@@ -3672,7 +3726,7 @@ msgstr ""
 "هم‌تراز می‌شوند"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:881
+#: ../clips.rst:886
 msgid ""
 "**Left** – The left edge of the clip aligns with the left edge of the "
 "screen; the clip is vertically centered on the screen."
@@ -3681,7 +3735,7 @@ msgstr ""
 "در مرکز صفحه قرار دارد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:882
+#: ../clips.rst:887
 msgid ""
 "**Center** (default) – The clip is centered horizontally and vertically on "
 "the screen."
@@ -3689,7 +3743,7 @@ msgstr ""
 "**Center** (پیش‌فرض) – کلیپ به صورت افقی و عمودی در مرکز صفحه قرار دارد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:883
+#: ../clips.rst:888
 msgid ""
 "**Right** – The right edge of the clip aligns with the right edge of the "
 "screen; the clip is vertically centered on the screen."
@@ -3698,7 +3752,7 @@ msgstr ""
 "عمودی در مرکز صفحه قرار دارد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:884
+#: ../clips.rst:889
 msgid ""
 "**Bottom Left** – The bottom and left edges of the clip align with the "
 "bottom and left edges of the screen"
@@ -3707,7 +3761,7 @@ msgstr ""
 "هم‌تراز می‌شوند"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:885
+#: ../clips.rst:890
 msgid ""
 "**Bottom Center** – The bottom edge of the clip aligns with the bottom edge "
 "of the screen; the clip is horizontally centered on the screen."
@@ -3716,7 +3770,7 @@ msgstr ""
 " به صورت افقی در مرکز صفحه قرار دارد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:886
+#: ../clips.rst:891
 msgid ""
 "**Bottom Right** – The bottom and right edges of the clip align with the "
 "bottom and right edges of the screen"
@@ -3725,7 +3779,7 @@ msgstr ""
 "نمایش هم‌تراز می‌شوند"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:890
+#: ../clips.rst:895
 msgid ""
 "The :guilabel:`Enable Audio` property is an enumeration that overrides the "
 "default audio setting for the clip. Possible values: -1 (undefined), 0 (no "
@@ -3735,7 +3789,7 @@ msgstr ""
 "بازنویسی می‌کند. مقادیر ممکن: -۱ (تعریف نشده)، ۰ (بدون صدا)، ۱ (صدا فعال)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:893
+#: ../clips.rst:898
 msgid ""
 "**Usage Example:** Turning off unwanted audio for a clip, like ambient "
 "noise."
@@ -3743,7 +3797,7 @@ msgstr ""
 "**مثال کاربردی:** خاموش کردن صدای ناخواسته برای یک کلیپ، مانند صدای محیط."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:894
+#: ../clips.rst:899
 msgid ""
 "**Tip:** Use this property to control audio playback for specific clips, "
 "especially clips which have no useful audio track."
@@ -3752,7 +3806,7 @@ msgstr ""
 " که ترک صوتی مفیدی ندارند، استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:898
+#: ../clips.rst:903
 msgid ""
 "The :guilabel:`Enable Video` property is an enumeration that overrides the "
 "default video setting for the clip. Possible values: -1 (undefined), 0 (no "
@@ -3763,7 +3817,7 @@ msgstr ""
 "فعال)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:901
+#: ../clips.rst:906
 msgid ""
 "**Usage Example:** Disabling the video of a clip while retaining its audio "
 "for creating audio-only sequences."
@@ -3772,7 +3826,7 @@ msgstr ""
 "برای ایجاد توالی‌های فقط صوتی."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:902
+#: ../clips.rst:907
 msgid ""
 "**Tip:** This property can be helpful when creating scenes with audio "
 "commentary or voiceovers."
@@ -3781,7 +3835,7 @@ msgstr ""
 "مفید باشد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:906
+#: ../clips.rst:911
 msgid ""
 "The :guilabel:`ID` property holds a randomly generated GUID (Globally Unique"
 " Identifier) assigned to each clip, ensuring its uniqueness. This is a Read-"
@@ -3792,7 +3846,7 @@ msgstr ""
 "فقط خواندنی است و توسط OpenShot هنگام ایجاد کلیپ اختصاص داده می‌شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:909
+#: ../clips.rst:914
 msgid ""
 "**Usage Example:** Referencing specific clips within custom scripts or "
 "automation tasks."
@@ -3801,7 +3855,7 @@ msgstr ""
 "خودکار."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:910
+#: ../clips.rst:915
 msgid ""
 "**Tip:** While typically managed behind the scenes, understanding clip IDs "
 "can aid in advanced project customization."
@@ -3810,7 +3864,7 @@ msgstr ""
 "می‌تواند در سفارشی‌سازی پیشرفته پروژه کمک کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:914
+#: ../clips.rst:919
 msgid ""
 "The :guilabel:`Track` property is an integer indicating the layer on which "
 "the clip is placed. Clips on higher tracks are rendered above those on lower"
@@ -3821,7 +3875,7 @@ msgstr ""
 "نمایش داده می‌شوند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:917
+#: ../clips.rst:922
 msgid ""
 "**Usage Example:** Arranging clips in different layers for creating visual "
 "depth and complexity."
@@ -3830,7 +3884,7 @@ msgstr ""
 "پیچیدگی بصری."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:918
+#: ../clips.rst:923
 msgid ""
 "**Tip:** Use higher tracks for elements that need to appear above others, "
 "like text overlays or graphics."
@@ -3839,12 +3893,12 @@ msgstr ""
 "مانند پوشش‌های متنی یا گرافیک‌ها، استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:923
+#: ../clips.rst:928
 msgid "Location X and Location Y"
 msgstr "موقعیت X و موقعیت Y"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:924
+#: ../clips.rst:929
 msgid ""
 "The :guilabel:`Location X` and :guilabel:`Location Y` properties are key-"
 "frame curves that determine the relative position of the clip, expressed in "
@@ -3857,7 +3911,7 @@ msgstr ""
 ":ref:`clip_transform_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:927
+#: ../clips.rst:932
 msgid ""
 "**Usage Example:** Animating a clip's movement across the screen using key-"
 "frame curves for both X and Y locations."
@@ -3866,7 +3920,7 @@ msgstr ""
 " کلید فریم برای موقعیت‌های X و Y."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:928
+#: ../clips.rst:933
 msgid ""
 "**Tip:** Combine with gravity settings to create dynamic animations that "
 "adhere to consistent alignment rules."
@@ -3874,7 +3928,7 @@ msgstr ""
 "**نکته:** با تنظیمات گرانش ترکیب کنید تا انیمیشن‌های پویا با قوانین تراز "
 "ثابت ایجاد کنید."
 
-#: ../doc/clips.rst:932
+#: ../clips.rst:937
 msgid ""
 "The :guilabel:`Margin` property is a key-frame curve that creates an inset "
 "layout area for a clip. The curve is measured as a percentage of the "
@@ -3888,7 +3942,7 @@ msgstr ""
 "۱۹۲۰x۱۰۸۰، حاشیه ۰.۰۵ یک تو رفتگی ۵۴ پیکسلی در هر طرف ایجاد می‌کند و کلیپ در"
 " داخل مستطیل باقی‌مانده قرار می‌گیرد."
 
-#: ../doc/clips.rst:936
+#: ../clips.rst:941
 msgid ""
 "Margin is applied before the clip's scale and gravity are calculated. This "
 "means :guilabel:`Scale` modes such as ``Fit``, ``Crop``, and ``Stretch`` use"
@@ -3902,7 +3956,7 @@ msgstr ""
 "تمام گزینه‌های :guilabel:`Gravity`، از جمله ``Center``، در داخل ناحیه تو "
 "رفته حل می‌شوند."
 
-#: ../doc/clips.rst:940
+#: ../clips.rst:945
 msgid ""
 "**Usage Example:** Keeping a corner webcam clip slightly away from the "
 "screen edge during a screen recording."
@@ -3910,7 +3964,7 @@ msgstr ""
 "**مثال کاربردی:** نگه داشتن کلیپ وب‌کم گوشه‌ای کمی دورتر از لبه صفحه در "
 "هنگام ضبط صفحه."
 
-#: ../doc/clips.rst:941
+#: ../clips.rst:946
 msgid ""
 "**Usage Example:** Adding a clean border around a full-frame image by using "
 "``Fit`` or ``Stretch`` with a small margin."
@@ -3918,7 +3972,7 @@ msgstr ""
 "**مثال کاربردی:** افزودن حاشیه‌ای تمیز به دور تصویر تمام‌فریم با استفاده از "
 "``Fit`` یا ``Stretch`` همراه با حاشیه کوچک."
 
-#: ../doc/clips.rst:942
+#: ../clips.rst:947
 msgid ""
 "**Usage Example:** Creating safe-area layouts, split-screen spacing, or "
 "picture-in-picture spacing without adding Crop or Mask effects."
@@ -3926,7 +3980,7 @@ msgstr ""
 "**مثال کاربردی:** ایجاد چیدمان ناحیه امن، فاصله‌بندی صفحه تقسیم شده یا "
 "فاصله‌بندی تصویر در تصویر بدون افزودن افکت‌های Crop یا Mask."
 
-#: ../doc/clips.rst:943
+#: ../clips.rst:948
 msgid ""
 "**Usage Example:** In :guilabel:`Recording View`, screen-plus-camera "
 "recordings use this property to inset the corner webcam clip."
@@ -3934,7 +3988,7 @@ msgstr ""
 "**مثال کاربردی:** در :guilabel:`Recording View`، ضبط‌های صفحه به همراه "
 "دوربین از این ویژگی برای تو رفتگی کلیپ وب‌کم گوشه استفاده می‌کنند."
 
-#: ../doc/clips.rst:944
+#: ../clips.rst:949
 msgid ""
 "**Tip:** Use a small value such as 0.02 to 0.05 for normal edge spacing. "
 "Larger values intentionally shrink the available layout area."
@@ -3943,7 +3997,7 @@ msgstr ""
 "استفاده کنید. مقادیر بزرگ‌تر به طور عمدی ناحیه چیدمان موجود را کوچک می‌کنند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:950
+#: ../clips.rst:955
 msgid ""
 "The :guilabel:`Volume Mixing` property is an enumeration that controls how "
 "volume adjustments are applied before mixing audio. Options: None (no "
@@ -3955,7 +4009,7 @@ msgstr ""
 " به ۸۰٪)، میانگین (تقسیم حجم بر اساس تعداد کلیپ‌های همزمان)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:953
+#: ../clips.rst:958
 msgid ""
 "**Usage Example:** Automatically lowering the volume of a clip to allow "
 "background music to stand out more prominently."
@@ -3964,7 +4018,7 @@ msgstr ""
 "پس‌زمینه."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:954
+#: ../clips.rst:959
 msgid ""
 "**Tip:** Experiment with volume mixing options to achieve balanced audio "
 "levels across different clips."
@@ -3973,7 +4027,7 @@ msgstr ""
 "کلیپ‌های مختلف به دست آورید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:956
+#: ../clips.rst:961
 msgid ""
 "Mixing audio involves adjusting volume levels so that **overlapping clips** "
 "do not become too loud (creating audio distortion and loss of audio "
@@ -3989,7 +4043,7 @@ msgstr ""
 "حجم کلیپ‌های همپوشان را کاهش دهد. روش‌های میکس صدا زیر در دسترس هستند:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:960
+#: ../clips.rst:965
 msgid ""
 "**None** - Make no adjustments to volume data before mixing audio. "
 "Overlapping clips will combine audio at full volume, with no reduction."
@@ -3998,7 +4052,7 @@ msgstr ""
 "کلیپ‌های همپوشان صدا را با حجم کامل ترکیب می‌کنند، بدون کاهش."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:961
+#: ../clips.rst:966
 msgid ""
 "**Average** - Automatically divide the volume of each clip based on the # of"
 " overlapping clips. For example, 2 overlapping clips would each have 50% "
@@ -4009,7 +4063,7 @@ msgstr ""
 "همپوشان هر کدام ۳۳٪ حجم و غیره..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:962
+#: ../clips.rst:967
 msgid ""
 "**Reduce** - Automatically reduce overlapping clips volume by 20%, which "
 "reduces the likelihood of becoming too loud, but does not always prevent "
@@ -4022,7 +4076,7 @@ msgstr ""
 "برای مثال، اگر ۱۰ کلیپ بلند همپوشان داشته باشید که هر کدام ۲۰٪ کاهش حجم "
 "دارند، ممکن است هنوز از حداکثر حجم مجاز فراتر رفته و اعوجاج صوتی رخ دهد."
 
-#: ../doc/clips.rst:964
+#: ../clips.rst:969
 msgid ""
 "For quickly adjusting the volume of a clip, you can use the :guilabel:`Audio"
 " → Volume` menu. See :ref:`clip_presets_ref`. For precise control over the "
@@ -4035,12 +4089,12 @@ msgstr ""
 "کنید. به :ref:`clip_volume_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:968
+#: ../clips.rst:973
 msgid "Origin X and Origin Y"
 msgstr "مبدأ X و مبدأ Y"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:969
+#: ../clips.rst:974
 msgid ""
 "The :guilabel:`Origin X` and :guilabel:`Origin Y` properties are key-frame "
 "curves that define the rotation origin point's position in percentages. The "
@@ -4051,7 +4105,7 @@ msgstr ""
 "منحنی‌ها از -1 تا 1 است. مراجعه کنید به :ref:`clip_transform_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:972
+#: ../clips.rst:977
 msgid ""
 "**Usage Example:** Rotating a clip around a specific point, such as a "
 "character's pivot joint."
@@ -4059,7 +4113,7 @@ msgstr ""
 "**مثال کاربردی:** چرخش یک کلیپ حول یک نقطه خاص، مانند مفصل محور یک شخصیت."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:973
+#: ../clips.rst:978
 msgid ""
 "**Tip:** Set the origin point to achieve controlled and natural-looking "
 "rotations during animations."
@@ -4068,12 +4122,12 @@ msgstr ""
 "انیمیشن‌ها داشته باشید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:978
+#: ../clips.rst:983
 msgid "Clip Parent"
 msgstr "والد کلیپ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:979
+#: ../clips.rst:984
 msgid ""
 "The :guilabel:`Parent` property of a clip sets the initial keyframe values "
 "to the parent object. For example, if many clips all point to the same "
@@ -4089,7 +4143,7 @@ msgstr ""
 "مفید است، مانند زمانی که چندین کلیپ باید با هم حرکت یا تغییر اندازه دهند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:983
+#: ../clips.rst:988
 msgid ""
 "**Usage Example:** Creating complex animations by establishing a parent-"
 "child relationship between clips."
@@ -4098,7 +4152,7 @@ msgstr ""
 "کلیپ‌ها."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:984
+#: ../clips.rst:989
 msgid ""
 "**Tip:** Utilize this property to propagate changes from the parent clip to "
 "child clips for consistent animations."
@@ -4107,7 +4161,7 @@ msgstr ""
 "برای انیمیشن‌های هماهنگ استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:985
+#: ../clips.rst:990
 msgid ""
 "**Tip:** You can also set the ``parent`` attribute to a ``Tracker`` or "
 "``Object Detector`` tracked object, so the clip follows the location and "
@@ -4118,7 +4172,7 @@ msgstr ""
 "ردیابی شده را دنبال کند. همچنین مراجعه کنید به :ref:`effect_parent_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:989
+#: ../clips.rst:994
 msgid ""
 "The :guilabel:`Position` property determines the clip's position on the "
 "timeline in seconds, with 0.0 indicating the beginning."
@@ -4127,7 +4181,7 @@ msgstr ""
 "می‌کند، که مقدار ۰.۰ نشان‌دهنده شروع است."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:991
+#: ../clips.rst:996
 msgid ""
 "**Usage Example:** Timing a clip's appearance to coincide with specific "
 "events in the project."
@@ -4136,7 +4190,7 @@ msgstr ""
 "پروژه."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:992
+#: ../clips.rst:997
 msgid ""
 "**Tip:** Adjust the position to synchronize clips with audio cues or visual "
 "elements."
@@ -4145,7 +4199,7 @@ msgstr ""
 "هماهنگ شوند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:998
+#: ../clips.rst:1003
 msgid ""
 "The :guilabel:`Rotation` property is a key-frame curve that controls the "
 "rotation angle of the clip, ranging from -360 to 360 degrees. You can rotate"
@@ -4160,14 +4214,14 @@ msgstr ""
 ":ref:`clip_transform_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1002
+#: ../clips.rst:1007
 msgid ""
 "**Usage Example:** Simulating a spinning effect by animating the rotation "
 "curve."
 msgstr "**مثال کاربردی:** شبیه‌سازی اثر چرخش با انیمیت کردن منحنی چرخش."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1003
+#: ../clips.rst:1008
 msgid ""
 "**Tip:** Use this property creatively for effects like rotating text or "
 "emulating camera movement."
@@ -4176,7 +4230,7 @@ msgstr ""
 "شبیه‌سازی حرکت دوربین استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1004
+#: ../clips.rst:1009
 msgid ""
 "**Tip:** In the preview transform tool, hold :kbd:`Ctrl` or :kbd:`Shift` "
 "while rotating to snap to 15-degree increments."
@@ -4185,7 +4239,7 @@ msgstr ""
 ":kbd:`Shift` را نگه دارید تا به گام‌های ۱۵ درجه‌ای بچسبد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1005
+#: ../clips.rst:1010
 msgid ""
 "**Tip:** Experiment with rotating your video at different angles, not just "
 "90 or 180 degrees. Sometimes a slight tilt or a specific angle can add "
@@ -4197,7 +4251,7 @@ msgstr ""
 "شما بدهد، به‌ویژه برای اهداف هنری یا داستان‌گویی."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1006
+#: ../clips.rst:1011
 msgid ""
 "**Tip:** After rotating your video, you might end up with black bars around "
 "the edges. Consider cropping and resizing the video to eliminate these bars "
@@ -4208,7 +4262,7 @@ msgstr ""
 "در نظر بگیرید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1007
+#: ../clips.rst:1012
 msgid ""
 "**Tip:** If you're dealing with vertical videos that are meant to be watched"
 " on horizontal screens, rotate them by 90 degrees and then scale them up to "
@@ -4220,7 +4274,7 @@ msgstr ""
 "به این ترتیب، ویدیوی عمودی شما فضای بیشتری از صفحه را اشغال خواهد کرد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1008
+#: ../clips.rst:1013
 msgid ""
 "**Tip:** If the horizon in your video appears slanted due to camera tilt, "
 "use rotation to level it. This is particularly important for landscape shots"
@@ -4231,7 +4285,7 @@ msgstr ""
 "اهمیت دارد تا ظاهر حرفه‌ای و خوشایندی حفظ شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1014
+#: ../clips.rst:1019
 msgid ""
 "The :guilabel:`Scale` property is the initial resizing or scaling method "
 "used to display the picture of a clip, which may be further adjusted by the "
@@ -4250,7 +4304,7 @@ msgstr ""
 "روش‌های مقیاس‌دهی عبارتند از:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1019
+#: ../clips.rst:1024
 msgid ""
 "**Best Fit** (default) – The clip is as large as possible without changing "
 "the aspect ratio. This might result in black bars on certain sides of the "
@@ -4261,7 +4315,7 @@ msgstr ""
 "نوارهای سیاه در برخی طرف‌های تصویر ظاهر شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1020
+#: ../clips.rst:1025
 msgid ""
 "**Crop** – The aspect ratio of the clip is maintained while the clip is "
 "enlarged to fill the entire screen, even if that means some of it will be "
@@ -4275,7 +4329,7 @@ msgstr ""
 "پروژه مطابقت نداشته باشد، بخشی از تصویر برش داده خواهد شد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1021
+#: ../clips.rst:1026
 msgid ""
 "**None** – The clip is displayed in its original size. This is not "
 "recommended, since the picture will not scale correctly if you change the "
@@ -4286,7 +4340,7 @@ msgstr ""
 " تغییر دهید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1022
+#: ../clips.rst:1027
 msgid ""
 "**Stretch** – The clip is stretched to fill the entire screen, changing the "
 "aspect ratio if necessary."
@@ -4295,12 +4349,12 @@ msgstr ""
 "تصویر تغییر می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1027
+#: ../clips.rst:1032
 msgid "Scale X and Scale Y"
 msgstr "مقیاس X و مقیاس Y"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1028
+#: ../clips.rst:1033
 msgid ""
 "The :guilabel:`Scale X` and :guilabel:`Scale Y` properties are key-frame "
 "curves that represent horizontal and vertical scaling in percentages, "
@@ -4315,7 +4369,7 @@ msgstr ""
 " تا از کرش و مشکلات عملکرد جلوگیری شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1032
+#: ../clips.rst:1037
 msgid ""
 "**Usage Example:** Creating a zoom-in effect by animating the Scale X and "
 "Scale Y curves simultaneously."
@@ -4324,7 +4378,7 @@ msgstr ""
 " Scale Y."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1033
+#: ../clips.rst:1038
 msgid ""
 "**Tip:** Scale the image larger than the screen, only revealing a portion of"
 " the video. This is a simple way to crop a portion of the video."
@@ -4333,7 +4387,7 @@ msgstr ""
 "نشان دهید. این روش ساده‌ای برای برش بخشی از ویدیو است."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1034
+#: ../clips.rst:1039
 msgid ""
 "**Tip:** Scale the horizontal and vertical elements separately, to squash "
 "and stretch the image in fun ways."
@@ -4342,7 +4396,7 @@ msgstr ""
 "جالب فشرده یا کشیده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1035
+#: ../clips.rst:1040
 msgid ""
 "**Tip:** Combine scaling with rotation and location properties for dynamic "
 "transformations."
@@ -4351,12 +4405,12 @@ msgstr ""
 "پویا ایجاد کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1038
+#: ../clips.rst:1043
 msgid "Shear X and Shear Y"
 msgstr "شیب X و شیب Y"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1039
+#: ../clips.rst:1044
 msgid ""
 "The :guilabel:`Shear X` and :guilabel:`Shear Y` properties are key-frame "
 "curves that represent X and Y shear angles in degrees, respectively. See "
@@ -4369,7 +4423,7 @@ msgstr ""
 " نوع فایل و اندازه پروژه محدود می‌کند تا از کرش و مشکلات عملکرد جلوگیری شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1043
+#: ../clips.rst:1048
 msgid ""
 "**Usage Example:** Adding a dynamic tilt effect to a clip by animating the "
 "shear angles."
@@ -4377,14 +4431,14 @@ msgstr ""
 "**مثال کاربردی:** افزودن افکت کج شدن پویا به کلیپ با انیمیت زاویه‌های شیب."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1044
+#: ../clips.rst:1049
 msgid ""
 "**Tip:** Use shear properties for creating slanted or skewed animations."
 msgstr ""
 "**نکته:** از ویژگی‌های شیب برای ایجاد انیمیشن‌های مایل یا کج استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1048
+#: ../clips.rst:1053
 msgid ""
 "The :guilabel:`Start` property defines the trimming point at the beginning "
 "of the clip in seconds. Changing this property will impact the "
@@ -4394,7 +4448,7 @@ msgstr ""
 "تغییر این ویژگی بر ویژگی :guilabel:`Duration` کلیپ تأثیر می‌گذارد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1051
+#: ../clips.rst:1056
 msgid ""
 "**Usage Example:** Removing the initial portion of a clip to focus on a "
 "specific scene or moment."
@@ -4402,7 +4456,7 @@ msgstr ""
 "**مثال کاربردی:** حذف بخش ابتدایی کلیپ برای تمرکز بر صحنه یا لحظه خاص."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1052
+#: ../clips.rst:1057
 msgid ""
 "**Tip:** Utilize the \"Start\" property in combination with the \"End\" "
 "property for precise clip trimming."
@@ -4410,7 +4464,7 @@ msgstr ""
 "**نکته:** از ویژگی «Start» همراه با ویژگی «End» برای برش دقیق کلیپ استفاده "
 "کنید."
 
-#: ../doc/clips.rst:1058
+#: ../clips.rst:1063
 msgid ""
 "The :guilabel:`Time` property is a key-frame curve that represents frames "
 "played over time, affecting the speed and direction of the video. You can "
@@ -4434,7 +4488,7 @@ msgstr ""
 "سایر کلید فریم‌ها را به طور خودکار مقیاس‌بندی می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1065
+#: ../clips.rst:1070
 msgid ""
 "Optionally, you can manually set key-frame values for the :guilabel:`Time` "
 "property. The value represents the `frame number` at the position of the "
@@ -4460,7 +4514,7 @@ msgstr ""
 " 1128 فریم کل``)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1073
+#: ../clips.rst:1078
 msgid ""
 "This allows for some very complex scenarios, such as jump cutting inside a "
 "clip, reversing a portion of a clip, slowing down a portion of a clip, "
@@ -4473,7 +4527,7 @@ msgstr ""
 "به :ref:`animation_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1077
+#: ../clips.rst:1082
 msgid ""
 "**Usage Example:** Creating a slow-motion or time-lapse effect by modifying "
 "the time curve."
@@ -4481,7 +4535,7 @@ msgstr ""
 "**مثال کاربردی:** ایجاد افکت حرکت آهسته یا تایم لپس با تغییر منحنی زمان."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1078
+#: ../clips.rst:1083
 msgid ""
 "**Tip:** Adjust the \"Time\" property to control video playback speed for "
 "dramatic visual impact."
@@ -4490,7 +4544,7 @@ msgstr ""
 "چشمگیر کنترل کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1084
+#: ../clips.rst:1089
 msgid ""
 "The :guilabel:`Volume` property is a key-frame curve that controls audio "
 "volume or level, ranging from 0 (mute) to 1 (full volume). For automatic "
@@ -4501,7 +4555,7 @@ msgstr ""
 ":ref:`clip_volume_mixing_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1087
+#: ../clips.rst:1092
 msgid ""
 "**Usage Example:** Gradually fading out background music as dialogue becomes"
 " more prominent, or increasing or lowering the volume of a clip."
@@ -4510,7 +4564,7 @@ msgstr ""
 " افزایش یا کاهش حجم یک کلیپ."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1088
+#: ../clips.rst:1093
 msgid ""
 "**Tip:** Combine multiple volume key-frames for nuanced audio adjustments, "
 "such as ducking the level of the music when dialog is spoken."
@@ -4518,7 +4572,7 @@ msgstr ""
 "**نکته:** چندین کلید-فریم حجم را برای تنظیمات دقیق‌تر صدا ترکیب کنید، مانند "
 "کاهش سطح موسیقی هنگام صحبت دیالوگ."
 
-#: ../doc/clips.rst:1089
+#: ../clips.rst:1094
 msgid ""
 "**Tip:** For **quickly** adjusting the volume of a clip you can use the "
 ":guilabel:`Audio → Volume` menu. See :ref:`clip_presets_ref`."
@@ -4528,7 +4582,7 @@ msgstr ""
 "کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1093
+#: ../clips.rst:1098
 msgid ""
 "The :guilabel:`Wave Color` property is a key-frame curve that represents the"
 " color of the audio waveform visualization."
@@ -4537,14 +4591,14 @@ msgstr ""
 " نشان می‌دهد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1095
+#: ../clips.rst:1100
 msgid ""
 "**Usage Example:** Matching the waveform color to the project's overall "
 "visual theme."
 msgstr "**مثال کاربردی:** هماهنگ کردن رنگ موج صوتی با تم بصری کلی پروژه."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1096
+#: ../clips.rst:1101
 msgid ""
 "**Tip:** Experiment with different colors to enhance the visual appeal of "
 "the waveform or animate the color over time."
@@ -4553,7 +4607,7 @@ msgstr ""
 "دهید یا رنگ را در طول زمان متحرک کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1100
+#: ../clips.rst:1105
 msgid ""
 "The :guilabel:`Waveform` property is a boolean that determines whether a "
 "waveform visualization is used instead of the clip's image."
@@ -4562,7 +4616,7 @@ msgstr ""
 "صوتی به جای تصویر کلیپ استفاده شود یا خیر."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1102
+#: ../clips.rst:1107
 msgid ""
 "**Usage Example:** Displaying an audio waveform in place of the video for "
 "visually highlighting audio patterns."
@@ -4571,7 +4625,7 @@ msgstr ""
 "صوتی."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1103
+#: ../clips.rst:1108
 msgid ""
 "**Tip:** Use waveform visualization for emphasizing music beats or voice "
 "modulations."
@@ -4579,7 +4633,7 @@ msgstr ""
 "**نکته:** از نمایش موج صوتی برای تأکید بر ضرب‌آهنگ موسیقی یا تغییرات صدا "
 "استفاده کنید."
 
-#: ../doc/clips.rst:1107
+#: ../clips.rst:1112
 msgid ""
 "The :guilabel:`Waveform Mode` property controls the visualization style used"
 " when :guilabel:`Waveform` is enabled. It uses the same choices as the "
@@ -4593,7 +4647,7 @@ msgstr ""
 ":guilabel:`Audio Visualization` موجود است: موج‌نما، موج‌نمای پر شده، "
 "میله‌ها، شعاعی، میله‌های شعاعی، طیف، فازسنج، ذرات و VU متر."
 
-#: ../doc/clips.rst:1111
+#: ../clips.rst:1116
 msgid ""
 "**Usage Example:** Switching an audio-only clip from a standard waveform to "
 "bars or a spectrum display."
@@ -4601,7 +4655,7 @@ msgstr ""
 "**مثال کاربردی:** تغییر یک کلیپ فقط صوتی از موج‌نمای استاندارد به نمایش "
 "میله‌ای یا طیف."
 
-#: ../doc/clips.rst:1112
+#: ../clips.rst:1117
 msgid ""
 "**Tip:** Use :guilabel:`Wave Color` with :guilabel:`Waveform Mode` to tune "
 "both the visualization style and color."
@@ -4610,16 +4664,37 @@ msgstr ""
 "تنظیم همزمان سبک نمایش و رنگ استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1115
+#: ../clips.rst:1120
 msgid "More Information"
 msgstr "اطلاعات بیشتر"
 
 # Translated with gpt-4.1-mini
-#: ../doc/clips.rst:1116
+#: ../clips.rst:1121
 msgid "For more info on key frames and animation, see :ref:`animation_ref`."
 msgstr ""
 "برای اطلاعات بیشتر درباره کلید-فریم‌ها و انیمیشن، به :ref:`animation_ref` "
 "مراجعه کنید."
+
+#~ msgid ""
+#~ ":guilabel:`Out` — exit animations applied at the end of the clip (mirrors "
+#~ "the In options: Back Out, Blur Out, Bounce Out, Focus Wipe Out, Pop Out, "
+#~ "Slide Out, Spiral Out, Wipe Out)."
+#~ msgstr ""
+#~ ":guilabel:`خروج` — انیمیشن‌های خروج که در انتهای کلیپ اعمال می‌شوند (آینه "
+#~ "گزینه‌های ورود: بازگشت به خارج، تاری به خارج، پرش به خارج، پاک‌کن فوکوس به "
+#~ "خارج، نمایش ناگهانی به خارج، لغزش به خارج، مارپیچ به خارج، پاک‌کن به خارج)."
+
+#~ msgid ""
+#~ ":guilabel:`Emphasis` — short attention-grabbing animations **inserted at the"
+#~ " current playhead position** (not applied across the whole clip). Useful for"
+#~ " mid-clip highlights: **Bounce**, **Flash**, **Heartbeat**, **Jello**, "
+#~ "**Pulse**, **Rubber Band**, **Shake X**, **Shake Y**, **Swing**, **Tada**, "
+#~ "**Wobble**."
+#~ msgstr ""
+#~ ":guilabel:`تأکید` — انیمیشن‌های کوتاه جلب توجه که **در موقعیت فعلی سر پخش "
+#~ "قرار می‌گیرند** (در کل کلیپ اعمال نمی‌شوند). برای برجسته‌سازی وسط کلیپ مفید "
+#~ "است: **پرش**، **فلاش**، **ضربان قلب**، **ژله‌ای**، **پالس**، **کش لاستیکی**،"
+#~ " **لرزش X**، **لرزش Y**، **تاب خوردن**، **تادا**، **لرزش**."
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,23 +18,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/index.rst:21
+#: ../index.rst:21
 msgid "OpenShot User Guide"
 msgstr "OpenShot ユーザーガイド"
 
-#: ../doc/index.rst:23
+#: ../index.rst:23
 msgid ""
 "OpenShot Video Editor is a free, award-winning, open-source video editor, "
 "available on Linux, Mac, Chrome OS, and Windows. OpenShot can create "
 "stunning videos, films, and animations with an easy-to-use interface and "
 "rich set of features."
 msgstr ""
-"OpenShot Video Editor は、Linux、Mac、Chrome OS、Windows "
-"で利用可能な無料の受賞歴のあるオープンソースのビデオエディターです。OpenShot "
-"は使いやすいインターフェースと豊富な機能セットで、魅力的なビデオ、映画、アニメーションを作成できます。"
+"OpenShot Video Editor は、Linux、Mac、Chrome OS、Windows で利用可能な無料の受"
+"賞歴のあるオープンソースのビデオエディターです。OpenShot は使いやすいインター"
+"フェースと豊富な機能セットで、魅力的なビデオ、映画、アニメーションを作成でき"
+"ます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/index.rst:30
+#: ../index.rst:30
 msgid "Table of Contents:"
 msgstr "目次："
 
@@ -45,6 +46,7 @@ msgstr "目次："
 #~ "stunning videos, films, and animations with an easy-to-use interface and "
 #~ "rich set of features."
 #~ msgstr ""
-#~ "OpenShot Video Editor は、Linux、Mac、Chrome OS、Windows "
-#~ "で利用可能な受賞歴のあるオープンソースのビデオ編集ソフトです。OpenShot "
-#~ "は使いやすいインターフェースと豊富な機能で、魅力的なビデオ、映画、アニメーションを作成できます。"
+#~ "OpenShot Video Editor は、Linux、Mac、Chrome OS、Windows で利用可能な受賞"
+#~ "歴のあるオープンソースのビデオ編集ソフトです。OpenShot は使いやすいイン"
+#~ "ターフェースと豊富な機能で、魅力的なビデオ、映画、アニメーションを作成でき"
+#~ "ます。"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:21
+#: ../developers.rst:21
 msgid "Developers"
 msgstr "Geliştiriciler"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:23
+#: ../developers.rst:23
 msgid ""
 "If you are a programmer (or want to become a programmer), and are interested"
 " in developing new features, fixing bugs, or improving the user interface "
@@ -36,80 +36,81 @@ msgstr ""
 "başlayacağınızı ve nasıl katılacağınızı açıklayacaktır!"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:28
+#: ../developers.rst:28
 msgid "The Big Picture"
 msgstr "Genel Bakış"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:29
+#: ../developers.rst:29
 msgid ""
-"OpenShot Video Editor has 3 main components, a Python & PyQt user interface "
+"OpenShot Video Editor has 3 main components, a Python and Qt user interface "
 "(:openshot-github:`openshot-qt`), a C++ audio library (:openshot-"
 "github:`libopenshot-audio`) and a C++ video library (:openshot-"
-"github:`libopenshot`). If you are not familiar with Python, PyQt, or C++, "
+"github:`libopenshot`). If you are not familiar with Python, Qt, or C++, "
 "those would be great topics to research and learn more about at this point."
 msgstr ""
-"OpenShot Video Editor'ın 3 ana bileşeni vardır: Python & PyQt kullanıcı "
+"OpenShot Video Editor'ın 3 ana bileşeni vardır: Python ve Qt kullanıcı "
 "arayüzü (:openshot-github:`openshot-qt`), C++ ses kütüphanesi (:openshot-"
 "github:`libopenshot-audio`) ve C++ video kütüphanesi (:openshot-"
-"github:`libopenshot`). Python, PyQt veya C++ hakkında bilginiz yoksa, bu "
-"konuları araştırmak ve öğrenmek için iyi bir zamandır."
+"github:`libopenshot`). Python, Qt veya C++ hakkında bilginiz yoksa, bu "
+"konuları araştırmak ve öğrenmek için iyi bir zaman."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:35
+#: ../developers.rst:35
 msgid ""
-"However, many bugs can be fixed and new features added with only Python "
-"knowledge, since the C++ components are not involved in the user interface "
-"at all. Python is an amazing language, and is super fun to learn, and is the"
-" only prerequisite skill needed to become an OpenShot developer!"
+"Many interface changes need only Python. Video processing, effects, text "
+"rendering, and playback also use the C++ libraries, so changes to those "
+"features may require work in more than one repository."
 msgstr ""
-"Ancak, C++ bileşenleri kullanıcı arayüzüne hiç dahil olmadığından, birçok "
-"hata sadece Python bilgisiyle düzeltilebilir ve yeni özellikler eklenebilir."
-" Python harika bir dildir, öğrenmesi çok eğlencelidir ve OpenShot "
-"geliştiricisi olmak için gereken tek ön koşuldur!"
+"Birçok arayüz değişikliği yalnızca Python gerektirir. Video işleme, "
+"efektler, metin işleme ve oynatma ise C++ kütüphanelerini de kullanır, bu "
+"nedenle bu özelliklerdeki değişiklikler birden fazla depoda çalışma "
+"gerektirebilir."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:42
+#: ../developers.rst:38
 msgid ""
-"The instructions that follow are for Ubuntu Linux, which is the easiest "
-"environment to configure for OpenShot development. If you are using another "
-"OS, I suggest running a virtual machine with Ubuntu LTS before continuing "
-"any further."
+"In ``openshot-qt``, window and dialog code is under ``src/windows``, shared "
+"application logic is under ``src/classes``, and tests are under "
+"``src/tests``. Import Qt classes through ``qt_api`` rather than directly "
+"from PyQt or PySide, so changes work with all supported bindings."
 msgstr ""
-"Aşağıdaki talimatlar, OpenShot geliştirme için yapılandırması en kolay ortam"
-" olan Ubuntu Linux içindir. Başka bir işletim sistemi kullanıyorsanız, devam"
-" etmeden önce Ubuntu LTS ile bir sanal makine çalıştırmanızı öneririm."
+"``openshot-qt`` içinde, pencere ve diyalog kodları ``src/windows`` altında, "
+"paylaşılan uygulama mantığı ``src/classes`` altında ve testler ``src/tests``"
+" altında bulunur. Qt sınıflarını doğrudan PyQt veya PySide'dan değil, "
+"``qt_api`` üzerinden içe aktarın, böylece değişiklikler desteklenen tüm "
+"bağlayıcılarla çalışır."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:47
+#: ../developers.rst:42
 msgid ""
-"If you must use a Windows or Mac system for development, start by referring "
-"to the build notes in the ``libopenshot`` wiki. Building the library with "
-"all of its dependencies is the most challenging part of the process."
+"The examples below use Ubuntu 24.04 LTS with Qt5/PyQt5. For platform-"
+"specific dependencies and build options, see:"
 msgstr ""
-"Geliştirme için Windows veya Mac sistemi kullanmanız gerekiyorsa, önce "
-"``libopenshot`` wiki'sindeki derleme notlarına bakın. Kütüphaneyi tüm "
-"bağımlılıklarıyla derlemek sürecin en zor kısmıdır."
+"Aşağıdaki örnekler Ubuntu 24.04 LTS ve Qt5/PyQt5 kullanmaktadır. Platforma "
+"özgü bağımlılıklar ve derleme seçenekleri için bkz:"
+
+#: ../developers.rst:44
+msgid ""
+":libopenshot-wiki:`Linux Build Instructions <Linux-Build-Instructions>`"
+msgstr ""
+":libopenshot-wiki:`Linux Build Instructions <Linux-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:51
+#: ../developers.rst:45
 msgid ""
 ":libopenshot-wiki:`Windows Build Instructions <Windows-Build-Instructions>`"
 msgstr ""
 ":libopenshot-wiki:`Windows Derleme Talimatları <Windows-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:52
+#: ../developers.rst:46
 msgid ":libopenshot-wiki:`Mac Build Instructions <Mac-Build-Instructions>`"
 msgstr ":libopenshot-wiki:`Mac Derleme Talimatları <Mac-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:55
+#: ../developers.rst:49
 msgid "Getting the Latest Source Code"
 msgstr "En Son Kaynak Kodunu Alma"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:56
+#: ../developers.rst:50
 msgid ""
 "Before we can fix any bugs or add any features, we need to get the source "
 "code onto your computer."
@@ -117,92 +118,130 @@ msgstr ""
 "Herhangi bir hatayı düzeltmeden veya özellik eklemeden önce, kaynak kodunu "
 "bilgisayarınıza almamız gerekiyor."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:59
-msgid "Use git to clone our 3 repositories:"
-msgstr "3 depomuzu klonlamak için git kullanın:"
+#: ../developers.rst:53
+msgid ""
+"Clone the ``develop`` branch of each repository into the same parent "
+"directory:"
+msgstr "Her bir deponun ``develop`` dalını aynı üst dizine klonlayın:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:68
+#: ../developers.rst:62
 msgid "Configuring your Development Environment"
 msgstr "Geliştirme Ortamınızı Yapılandırma"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:69
+#: ../developers.rst:63
 msgid ""
-"In order to actually compile or run OpenShot, we need to install some "
-"dependencies on your system. The easiest way to accomplish this is with our "
-"`Daily PPA <https://www.openshot.org/ppa/>`_. A PPA is an unofficial Ubuntu "
-"repository, which has our software packages available to download and "
-"install."
+"Install the compiler, native-library dependencies, and Python runtime "
+"packages. The following is a Qt5 starting point, including Wayland screen-"
+"capture dependencies. Package requirements for supported Ubuntu releases are"
+" maintained in the `OpenShot packaging repository "
+"<https://git.launchpad.net/openshot-packaging/tree/>`_ under each "
+"component's ``debian/control`` and ``debian/rules``. Automated build "
+"examples are also available in the source repositories' "
+"``.github/workflows`` and ``.gitlab-ci.yml`` files."
 msgstr ""
-"OpenShot'u derlemek veya çalıştırmak için sisteminize bazı bağımlılıkları "
-"yüklememiz gerekiyor. Bunu yapmanın en kolay yolu `Daily PPA "
-"<https://www.openshot.org/ppa/>`_ kullanmaktır. PPA, yazılım paketlerimizi "
-"indirip yükleyebileceğiniz resmi olmayan bir Ubuntu deposudur."
+"Derleyiciyi, yerel kütüphane bağımlılıklarını ve Python çalışma zamanı "
+"paketlerini yükleyin. Aşağıdakiler, Wayland ekran yakalama bağımlılıklarını "
+"da içeren Qt5 başlangıç noktasıdır. Desteklenen Ubuntu sürümleri için paket "
+"gereksinimleri, `OpenShot paketleme deposu "
+"<https://git.launchpad.net/openshot-packaging/tree/>`_ içinde her bileşenin "
+"``debian/control`` ve ``debian/rules`` dosyalarında tutulur. Otomatik "
+"derleme örnekleri ayrıca kaynak depoların ``.github/workflows`` ve "
+"``.gitlab-ci.yml`` dosyalarında mevcuttur."
 
-#: ../doc/developers.rst:110
+#: ../developers.rst:83
+msgid ""
+"This source-build recipe does not need Debian package-building tools such as"
+" ``debhelper`` or ``dh-python``, or the packaged OpenShot libraries: the "
+"following steps build those libraries from source. Optional FFmpeg encoders "
+"depend on how FFmpeg itself was built; installing an encoder's development "
+"package does not enable it in an already-built FFmpeg library."
+msgstr ""
+"Bu kaynak derleme yöntemi, ``debhelper`` veya ``dh-python`` gibi Debian "
+"paket oluşturma araçlarına veya paketlenmiş OpenShot kütüphanelerine ihtiyaç"
+" duymaz: aşağıdaki adımlar bu kütüphaneleri kaynaktan derler. İsteğe bağlı "
+"FFmpeg kodlayıcıları, FFmpeg'in nasıl derlendiğine bağlıdır; bir "
+"kodlayıcının geliştirme paketini yüklemek, zaten derlenmiş bir FFmpeg "
+"kütüphanesinde onu etkinleştirmez."
+
+#: ../developers.rst:88
 msgid ""
 "OpenShot supports PyQt5, PyQt6, and PySide6. libopenshot must be built "
 "against the correct Qt version for the binding you are using (Qt5: PyQt5, "
-"Qt6: PyQt6 or PySide6)."
+"Qt6: PyQt6 or PySide6). Select the Python binding with "
+"``OPENSHOT_QT_API=pyqt5``, ``pyqt6``, or ``pyside6``. Use ``-DUSE_QT6=OFF`` "
+"for Qt5 or ``-DUSE_QT6=ON`` for Qt6 when configuring libopenshot. Use the "
+"same Python interpreter to build the native bindings and launch OpenShot."
 msgstr ""
 "OpenShot, PyQt5, PyQt6 ve PySide6'yı destekler. libopenshot, kullandığınız "
-"bağlama için doğru Qt sürümüne karşı derlenmelidir (Qt5: PyQt5, Qt6: PyQt6 "
-"veya PySide6)."
+"bağlayıcı için doğru Qt sürümüne göre derlenmelidir (Qt5: PyQt5, Qt6: PyQt6 "
+"veya PySide6). Python bağlayıcısını ``OPENSHOT_QT_API=pyqt5``, ``pyqt6`` "
+"veya ``pyside6`` ile seçin. libopenshot yapılandırılırken Qt5 için "
+"``-DUSE_QT6=OFF``, Qt6 için ``-DUSE_QT6=ON`` kullanın. Yerel bağlayıcıları "
+"derlemek ve OpenShot'u başlatmak için aynı Python yorumlayıcısını kullanın."
 
-#: ../doc/developers.rst:114
-msgid "For PySide6 (Qt6) bindings, install these packages:"
-msgstr "PySide6 (Qt6) bağlamaları için, bu paketleri yükleyin:"
-
-#: ../doc/developers.rst:127
-msgid "For PyQt6, install these packages:"
-msgstr "PyQt6 için, bu paketleri yükleyin:"
-
-#: ../doc/developers.rst:137
+#: ../developers.rst:95
 msgid ""
-"The PyQt6 runtime must provide ``QtCore``, ``QtGui``, ``QtWidgets``, "
-"``QtSvg``, ``QtStateMachine``, and ``uic``. Some distributions split these "
-"modules into separate packages. In particular, Ubuntu 24.04's "
-"``python3-pyqt6`` package does not include ``QtStateMachine``. On that "
-"release, use the PySide6 packages above or install the complete PyQt6 wheel "
-"in a Python virtual environment:"
+"For Qt6 development, use a complete PyQt6 or PySide6 environment and build "
+"libopenshot against its matching Qt6 development libraries. Required Python "
+"modules include ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, and "
+"``QtStateMachine``, plus ``uic`` for PyQt or ``QtUiTools`` for PySide. Avoid"
+" mixing Qt libraries from different installations."
 msgstr ""
-"PyQt6 çalışma zamanı, ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, "
-"``QtStateMachine`` ve ``uic`` sağlamalıdır. Bazı dağıtımlar bu modülleri "
-"ayrı paketlere böler. Özellikle, Ubuntu 24.04'ün ``python3-pyqt6`` paketi "
-"``QtStateMachine`` içermemektedir. Bu sürümde, yukarıdaki PySide6 "
-"paketlerini kullanın veya tam PyQt6 wheel dosyasını bir Python sanal "
-"ortamında yükleyin:"
+"Qt6 geliştirme için, tam bir PyQt6 veya PySide6 ortamı kullanın ve "
+"libopenshot'u eşleşen Qt6 geliştirme kütüphanelerine karşı derleyin. Gerekli"
+" Python modülleri ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg`` ve "
+"``QtStateMachine``'i içerir; ayrıca PyQt için ``uic``, PySide için "
+"``QtUiTools`` gereklidir. Farklı kurulumlardan Qt kütüphanelerini "
+"karıştırmaktan kaçının."
 
-#: ../doc/developers.rst:149
+#: ../developers.rst:100
 msgid ""
-"Verify the selected Qt binding and its required modules before launching "
-"OpenShot:"
+"On **Ubuntu 26.04 or newer**, the following commands can also be used for "
+"Qt6 development. Install the Qt6 development libraries, then choose one "
+"Python binding:"
 msgstr ""
-"OpenShot'u başlatmadan önce seçilen Qt bağlamasını ve gerekli modüllerini "
-"doğrulayın:"
+"**Ubuntu 26.04 veya daha yeni** sürümlerde, Qt6 geliştirme için aşağıdaki "
+"komutlar da kullanılabilir. Qt6 geliştirme kütüphanelerini yükleyin, "
+"ardından bir Python bağlayıcısı seçin:"
+
+#: ../developers.rst:107
+msgid "For **PyQt6**:"
+msgstr "**PyQt6** için:"
+
+#: ../developers.rst:113
+msgid "For **PySide6**:"
+msgstr "**PySide6** için:"
+
+#: ../developers.rst:121
+msgid ""
+"When following the build steps below, use a separate Qt6 build directory and"
+" installation prefix, replace ``-DUSE_QT6=OFF`` with ``-DUSE_QT6=ON``, and "
+"select ``OPENSHOT_QT_API=pyqt6`` or ``pyside6`` when launching. The main "
+"examples below continue to use Qt5/PyQt5."
+msgstr ""
+"Aşağıdaki derleme adımlarını izlerken, ayrı bir Qt6 derleme dizini ve "
+"kurulum öneki kullanın, ``-DUSE_QT6=OFF`` yerine ``-DUSE_QT6=ON`` koyun ve "
+"başlatırken ``OPENSHOT_QT_API=pyqt6`` veya ``pyside6`` seçin. Aşağıdaki ana "
+"örnekler Qt5/PyQt5 kullanmaya devam eder."
+
+#: ../developers.rst:125
+msgid ""
+"The build commands below run from the parent directory containing all three "
+"checkouts. Install the libraries into a private prefix so development builds"
+" do not replace your system libraries:"
+msgstr ""
+"Aşağıdaki derleme komutları, üç kontrol noktasını içeren üst dizinden "
+"çalıştırılır. Kütüphaneleri, geliştirme derlemelerinin sistem "
+"kütüphanelerinizi değiştirmemesi için özel bir öneke kurun:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:157
-msgid ""
-"At this point, you should have all 3 OpenShot components source code cloned "
-"into local folders, the OpenShot daily PPA installed, and all of the "
-"required development and runtime dependencies installed. This is a great "
-"start, and we are now ready to start compiling some code!"
-msgstr ""
-"Bu noktada, tüm 3 OpenShot bileşeninin kaynak kodunu yerel klasörlere "
-"klonlamış, OpenShot günlük PPA'sını yüklemiş ve gerekli tüm geliştirme ve "
-"çalışma zamanı bağımlılıklarını kurmuş olmalısınız. Bu harika bir "
-"başlangıçtır ve şimdi kod derlemeye başlayabiliriz!"
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:162
+#: ../developers.rst:133
 msgid "libopenshot-audio (Build Instructions)"
 msgstr "libopenshot-audio (Derleme Talimatları)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:163
+#: ../developers.rst:134
 msgid ""
 "This library is required for audio playback and audio effects. It is based "
 "on the JUCE audio framework. Here are the commands to build it:"
@@ -210,32 +249,21 @@ msgstr ""
 "Bu kütüphane ses oynatma ve ses efektleri için gereklidir. JUCE ses "
 "çerçevesine dayanır. İşte derlemek için komutlar:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:176
+#: ../developers.rst:145
 msgid ""
-"Essentially, we are switching to the ``libopenshot-audio/build`` folder, "
-"then running ``cmake ..`` on the parent folder. This finds dependencies and "
-"creates all the needed Makefiles used to compile this library. Then ``make``"
-" uses those Makefiles to compile this library, and ``make install`` installs"
-" them in the location we specified. If ``CMAKE_INSTALL_PREFIX`` isn't set, "
-"the files will install to ``/usr/local/`` (by default) and ``make install`` "
-"will require administrative privileges to run."
+"The private installation does not require administrator permissions. Adjust "
+"the parallel build count for your computer."
 msgstr ""
-"Temelde, ``libopenshot-audio/build`` klasörüne geçiyoruz, ardından üst "
-"klasörde ``cmake ..`` komutunu çalıştırıyoruz. Bu, bağımlılıkları bulur ve "
-"bu kütüphaneyi derlemek için gereken tüm Makefile dosyalarını oluşturur. "
-"Sonra ``make`` bu Makefile'ları kullanarak kütüphaneyi derler ve ``make "
-"install`` belirtilen konuma kurar. Eğer ``CMAKE_INSTALL_PREFIX`` "
-"ayarlanmadıysa, dosyalar varsayılan olarak ``/usr/local/`` dizinine "
-"kurulacak ve ``make install`` yönetici yetkileri gerektirecektir."
+"Özel kurulum yönetici izinleri gerektirmez. Bilgisayarınız için paralel "
+"derleme sayısını ayarlayın."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:184
+#: ../developers.rst:148
 msgid "libopenshot (Build Instructions)"
 msgstr "libopenshot (Derleme Talimatları)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:185
+#: ../developers.rst:149
 msgid ""
 "This library is required for video decoding, encoding, animation, and just "
 "about everything else. It does all the heavy lifting of video editing and "
@@ -245,41 +273,113 @@ msgstr ""
 " gereklidir. Video düzenleme ve oynatma işlemlerinin çoğunu yapar. İşte "
 "derlemek için komutlar:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:197
+#: ../developers.rst:163
 msgid ""
-"Essentially, we are switching to the ``libopenshot/build`` folder, then "
-"running ``cmake ..`` on the parent folder. This finds dependencies and "
-"creates all the needed Makefiles used to compile this library. Then ``make``"
-" uses those Makefiles to compile this library. Because we provided the "
-"location of our compiled ``libopenshot-audio`` installation, that version of"
-" the library will be used instead of the system version (if any)."
+"``CMAKE_PREFIX_PATH`` selects the audio library installed above. Python "
+"bindings are installed under ``$OPENSHOT_DEV_PREFIX/python``. If you use "
+"another Python interpreter, replace ``/usr/bin/python3`` accordingly."
 msgstr ""
-"Temelde, ``libopenshot/build`` klasörüne geçiyoruz, ardından üst klasörde "
-"``cmake ..`` komutunu çalıştırıyoruz. Bu, bağımlılıkları bulur ve bu "
-"kütüphaneyi derlemek için gereken tüm Makefile dosyalarını oluşturur. Sonra "
-"``make`` bu Makefile'ları kullanarak kütüphaneyi derler. Derlenmiş "
-"``libopenshot-audio`` kurulumumuzun konumunu belirttiğimiz için, sistemdeki "
-"sürüm yerine bu sürüm kullanılacaktır (varsa)."
+"``CMAKE_PREFIX_PATH`` yukarıda kurulan ses kütüphanesini seçer. Python "
+"bağlayıcıları ``$OPENSHOT_DEV_PREFIX/python`` altında kurulur. Başka bir "
+"Python yorumlayıcısı kullanıyorsanız, ``/usr/bin/python3``'ü uygun şekilde "
+"değiştirin."
+
+#: ../developers.rst:167
+msgid "Vulkan Development"
+msgstr "Vulkan Geliştirme"
+
+#: ../developers.rst:169
+msgid ""
+"The packaging rules enable GPU frame processing with FFmpeg 6.1 or newer, "
+"Vulkan development files version 1.3.275 or newer, and ``glslangValidator``."
+" Ubuntu 24.04 provides this baseline. Stock Ubuntu 22.04 packages are older;"
+" use the CPU build above or supply a newer compatible dependency stack."
+msgstr ""
+"Paketleme kuralları, FFmpeg 6.1 veya daha yenisi, Vulkan geliştirme "
+"dosyaları sürüm 1.3.275 veya daha yenisi ve ``glslangValidator`` ile GPU "
+"kare işleme etkinleştirir. Ubuntu 24.04 bu temel sürümü sağlar. Standart "
+"Ubuntu 22.04 paketleri daha eskidir; yukarıdaki CPU derlemesini kullanın "
+"veya daha yeni uyumlu bir bağımlılık yığını sağlayın."
+
+#: ../developers.rst:173
+msgid ""
+"To include GPU frame processing on Ubuntu 24.04, install Vulkan headers and "
+"the shader compiler, then enable it in the same build:"
+msgstr ""
+"Ubuntu 24.04'te GPU kare işlemesini dahil etmek için Vulkan başlıklarını ve "
+"gölgelendirici derleyicisini yükleyin, ardından aynı derlemede "
+"etkinleştirin:"
+
+#: ../developers.rst:183
+msgid ""
+"Running this path also requires a compatible GPU and driver. Hardware "
+"decoding and encoding depend on the FFmpeg build as well. Check "
+":ref:`gpu_inspector_ref` for actual activity; compiling Vulkan support alone"
+" does not mean every processing stage uses the GPU."
+msgstr ""
+"Bu yolu çalıştırmak ayrıca uyumlu bir GPU ve sürücü gerektirir. Donanım kod "
+"çözme ve kodlama da FFmpeg derlemesine bağlıdır. Gerçek etkinliği görmek "
+"için :ref:`gpu_inspector_ref`'i kontrol edin; yalnızca Vulkan desteğini "
+"derlemek, her işlem aşamasının GPU kullandığı anlamına gelmez."
+
+#: ../developers.rst:188
+msgid "GPU Compatibility Testing"
+msgstr "GPU Uyumluluk Testi"
+
+#: ../developers.rst:190
+msgid ""
+"See :ref:`gpu_automatic_selection_ref` and "
+":ref:`gpu_intel_compatibility_ref` for user-facing behavior."
+msgstr ""
+"Kullanıcıya yönelik davranış için :ref:`gpu_automatic_selection_ref` ve "
+":ref:`gpu_intel_compatibility_ref`'e bakın."
+
+#: ../developers.rst:192
+msgid ""
+"``ENABLE_INTEL_VULKAN_WORKAROUNDS`` defaults to ``ON`` in libopenshot. For "
+"controlled driver tests, ``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` disables "
+"the safeguards; ``=1`` enables them regardless of the build default. Rules "
+"apply to Intel Vulkan decoding outside macOS, based on codec and stream "
+"parameters rather than driver version. Disabling them can cause incorrect "
+"pictures or crashes; remove the override afterward."
+msgstr ""
+"``ENABLE_INTEL_VULKAN_WORKAROUNDS`` libopenshot'ta varsayılan olarak ``ON`` "
+"durumundadır. Kontrollü sürücü testleri için, "
+"``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` korumaları devre dışı bırakır; "
+"``=1`` ise derleme varsayılanından bağımsız olarak etkinleştirir. Kurallar, "
+"macOS dışındaki Intel Vulkan kod çözme için sürücü sürümü yerine kodek ve "
+"akış parametrelerine göre uygulanır. Bunları devre dışı bırakmak yanlış "
+"görüntülere veya çökmelere neden olabilir; geçersiz kılmayı sonrasında "
+"kaldırın."
+
+#: ../developers.rst:196
+msgid ""
+"``OPENSHOT_RENDER_BACKEND`` and ``OPENSHOT_VULKAN_DEVICE`` override saved "
+"preferences. Set them before launch and restart between comparisons."
+msgstr ""
+"``OPENSHOT_RENDER_BACKEND`` ve ``OPENSHOT_VULKAN_DEVICE`` kaydedilmiş "
+"tercihleri geçersiz kılar. Bunları başlatmadan önce ayarlayın ve "
+"karşılaştırmalar arasında yeniden başlatın."
+
+#: ../developers.rst:198
+msgid ""
+"Collect :guilabel:`Copy Version Info`, driver and FFmpeg versions, a media "
+"sample, and Inspector results. Compare default settings with CPU mode. Run "
+"libopenshot's reader recovery tests, which also work without a physical GPU,"
+" alongside GPU-enabled tests."
+msgstr ""
+":guilabel:`Sürüm Bilgisini Kopyala`, sürücü ve FFmpeg sürümlerini, bir medya"
+" örneğini ve Denetçi sonuçlarını toplayın. Varsayılan ayarları CPU modu ile "
+"karşılaştırın. Fiziksel GPU olmadan da çalışan libopenshot okuyucu kurtarma "
+"testlerini, GPU etkin testlerle birlikte çalıştırın."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:204
-msgid ""
-"We don't install our ``libopenshot`` after building, because we don't need "
-"to. For testing purposes, we can tell OpenShot to use ``libopenshot`` right "
-"from our ``build`` directory."
-msgstr ""
-"Derledikten sonra ``libopenshot`` kütüphanesini kurmuyoruz çünkü buna gerek "
-"yok. Test amaçlı, OpenShot'a ``libopenshot``'ı doğrudan ``build`` "
-"dizinimizden kullanmasını söyleyebiliriz."
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:208
+#: ../developers.rst:203
 msgid "Language Bindings"
 msgstr "Dil Bağlayıcıları"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:209
+#: ../developers.rst:204
 msgid ""
 "The ``libopenshot`` API is available in several languages through SWIG "
 "bindings.  Python is used by the OpenShot user interface, and we also "
@@ -296,25 +396,26 @@ msgstr ""
 " bağlanır, böylece tercih ettiğiniz ortamdan video düzenleyebilirsiniz."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:215
+#: ../developers.rst:210
 msgid "openshot-qt (Launch Instructions)"
 msgstr "openshot-qt (Başlatma Talimatları)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:216
+#: ../developers.rst:211
 msgid ""
-"This is our main PyQt Python application. Because it is written in Python, "
-"it does not require any compiling to run. To launch OpenShot from the source"
-" code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
+"This is our main Python/Qt application. Python and UI-file changes do not "
+"require compiling the application; native-library changes require rebuilding"
+" and reinstalling the affected library. To launch OpenShot from the source "
+"code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
 "libraries, use the following commands:"
 msgstr ""
-"Bu, ana PyQt Python uygulamamızdır. Python ile yazıldığı için çalıştırmak "
-"için derlemeye gerek yoktur. Yeni derlenmiş ``libopenshot-audio`` ve "
-"``libopenshot`` kütüphanelerimizle kaynak koddan OpenShot'u başlatmak için "
-"aşağıdaki komutları kullanın:"
+"Bu bizim ana Python/Qt uygulamamızdır. Python ve UI dosyası değişiklikleri "
+"uygulamanın derlenmesini gerektirmez; yerel kütüphane değişiklikleri ise "
+"etkilenen kütüphanenin yeniden derlenip yeniden yüklenmesini gerektirir. "
+"Yeni derlenmiş ``libopenshot-audio`` ve ``libopenshot`` kütüphanelerimizle "
+"kaynak koddan OpenShot'u başlatmak için aşağıdaki komutları kullanın:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:227
+#: ../developers.rst:225
 msgid ""
 "This should launch the OpenShot user interface. Any changes you have made to"
 " the source code files (``*.py`` Python files, ``*.ui`` PyQt UI files, "
@@ -328,24 +429,87 @@ msgstr ""
 "``libopenshot`` kütüphanelerini gerektirir ve yukarıdaki adımlarda bir sorun"
 " olursa, OpenShot muhtemelen başlatılamaz."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:233
+#: ../developers.rst:231
 msgid ""
-"If OpenShot launches at this point, congratulations! You now have a working "
-"local version of OpenShot, which is running off your local source code. Try "
-"making some changes to the source code and re-launch OpenShot... you should "
-"now see your changes!"
+"If you prefer to run without installing libopenshot, its build-tree Python "
+"bindings are under ``libopenshot/build/bindings/python``. Set ``PYTHONPATH``"
+" to that directory and make the matching native libraries available to the "
+"loader. Check ``openshot.__file__`` to confirm which build Python actually "
+"imported."
 msgstr ""
-"Eğer OpenShot bu noktada başlarsa, tebrikler! Artık yerel kaynak kodunuzdan "
-"çalışan çalışan bir OpenShot yerel sürümüne sahipsiniz. Kaynak kodda bazı "
-"değişiklikler yapmayı deneyin ve OpenShot'ı yeniden başlatın... şimdi "
-"değişikliklerinizi görmelisiniz!"
+"libopenshot'u yüklemeden çalıştırmayı tercih ederseniz, derleme ağacı Python"
+" bağlayıcıları ``libopenshot/build/bindings/python`` dizinindedir. "
+"``PYTHONPATH``'i bu dizine ayarlayın ve uyumlu yerel kütüphaneleri "
+"yükleyiciye erişilebilir hale getirin. Python'un hangi derlemeyi gerçekten "
+"içe aktardığını doğrulamak için ``openshot.__file__``'ı kontrol edin."
 
-#: ../doc/developers.rst:241
+#: ../developers.rst:236
+msgid "Testing Changes"
+msgstr "Değişiklikleri Test Etme"
+
+#: ../developers.rst:238
+msgid ""
+"From the ``openshot-qt`` checkout, using the same interpreter and library "
+"environment as the launch command:"
+msgstr ""
+"``openshot-qt`` kontrolünden, başlatma komutuyla aynı yorumlayıcı ve "
+"kütüphane ortamını kullanarak:"
+
+#: ../developers.rst:244
+msgid ""
+"For a focused change, run the relevant test module instead, for example "
+"``PYTHONPATH=\"src:$PYTHONPATH\" /usr/bin/python3 -m unittest "
+"tests.test_agent_cli.HelpTests``. Some tests need native libraries, optional"
+" dependencies, or a working GPU. Offscreen tests do not replace checking "
+"changed interactions in the editor. For engine changes, also run the "
+"libopenshot tests:"
+msgstr ""
+"Odaklanmış bir değişiklik için, ilgili test modülünü çalıştırın, örneğin "
+"``PYTHONPATH=\"src:$PYTHONPATH\" /usr/bin/python3 -m unittest "
+"tests.test_agent_cli.HelpTests``. Bazı testler yerel kütüphaneler, isteğe "
+"bağlı bağımlılıklar veya çalışan bir GPU gerektirir. Ekran dışı testler, "
+"editördeki değişen etkileşimlerin kontrolünün yerine geçmez. Motor "
+"değişiklikleri için ayrıca libopenshot testlerini de çalıştırın:"
+
+#: ../developers.rst:253
+msgid ""
+"Catch2 must be available when configuring libopenshot to build its tests. "
+"For GPU changes, compare CPU and Vulkan results and check transfers with GPU"
+" Inspector where applicable."
+msgstr ""
+"libopenshot testlerini derlemek için yapılandırılırken Catch2 mevcut "
+"olmalıdır. GPU değişikliklerinde, CPU ve Vulkan sonuçlarını karşılaştırın ve"
+" uygun olduğunda GPU Denetçisi ile aktarım kontrolleri yapın."
+
+#: ../developers.rst:257
+msgid "Building the User Guide"
+msgstr "Kullanıcı Kılavuzunu Oluşturma"
+
+#: ../developers.rst:259
+msgid ""
+"Documentation-only changes do not need the video libraries. From ``openshot-"
+"qt``, install Sphinx and the theme dependencies in a Python environment, "
+"then build the English guide:"
+msgstr ""
+"Sadece dokümantasyon değişiklikleri video kütüphanelerine ihtiyaç duymaz. "
+"``openshot-qt`` dizininden, bir Python ortamında Sphinx ve tema "
+"bağımlılıklarını yükleyin, ardından İngilizce kılavuzu oluşturun:"
+
+#: ../developers.rst:267
+msgid ""
+"Open ``doc/_build/html/index.html`` to review the result. Keep user-facing "
+"instructions clear and concise; translation updates and localized builds are"
+" described in ``doc/README.md``."
+msgstr ""
+"Sonucu incelemek için ``doc/_build/html/index.html`` dosyasını açın. "
+"Kullanıcıya yönelik talimatları açık ve öz tutun; çeviri güncellemeleri ve "
+"yerelleştirilmiş derlemeler ``doc/README.md`` dosyasında açıklanmıştır."
+
+#: ../developers.rst:273
 msgid "Command-Line Launch Options"
 msgstr "Komut Satırı Başlatma Seçenekleri"
 
-#: ../doc/developers.rst:243
+#: ../developers.rst:275
 msgid ""
 "For editing, animation, batch changes, and exports from a terminal or "
 "script, see :ref:`cli_ref`. Start with ``openshot-qt --cli intro`` (or "
@@ -357,7 +521,22 @@ msgstr ""
 "(veya kaynaktan ``python3 src/launch.py --cli intro``) ile başlayın. Önce "
 "``--cli`` koyun, ardından düzenleme komutu ve seçenekleri gelsin."
 
-#: ../doc/developers.rst:248
+#: ../developers.rst:280
+msgid ""
+"The CLI supports shared GUI/headless sessions, graceful ``session close``, "
+"portable copies with ``project collect``, and runtime-checked export encoder"
+" selection. For review, choose timeline summaries, zoomed waveform views, "
+"contact sheets, exact frame previews, or rendered video as appropriate; the "
+"CLI guide covers timing conventions and examples."
+msgstr ""
+"CLI, paylaşılan GUI/headless oturumlarını, düzgün ``session close``, "
+"``project collect`` ile taşınabilir kopyaları ve çalışma zamanında kontrol "
+"edilen dışa aktarma kodlayıcı seçimini destekler. İnceleme için uygun "
+"şekilde zaman çizelgesi özetleri, yakınlaştırılmış dalga formu görünümleri, "
+"iletişim sayfaları, kesin kare önizlemeleri veya işlenmiş videoyu seçin; CLI"
+" kılavuzu zamanlama kuralları ve örnekleri içerir."
+
+#: ../developers.rst:286
 msgid ""
 "The launch options below work with the installed OpenShot application, "
 "including ``openshot-qt-cmd.exe`` on Windows for visible terminal output. "
@@ -373,33 +552,33 @@ msgstr ""
 "yerine ``python3 src/launch.py`` kullanın. OpenShot'ın açmasını istediğiniz "
 "dosya yollarından önce seçenekleri koyun."
 
-#: ../doc/developers.rst:255
+#: ../developers.rst:293
 msgid "OpenShot command-line options"
 msgstr "OpenShot komut satırı seçenekleri"
 
-#: ../doc/developers.rst:259
+#: ../developers.rst:297
 msgid "Option"
 msgstr "Seçenek"
 
-#: ../doc/developers.rst:260
+#: ../developers.rst:298
 msgid "What it does"
 msgstr "Ne yapar"
 
-#: ../doc/developers.rst:261
+#: ../developers.rst:299
 msgid "``--cli``"
 msgstr "``--cli``"
 
-#: ../doc/developers.rst:262
+#: ../developers.rst:300
 msgid "Enter the :ref:`cli_ref`. Use ``--cli help`` for editing commands."
 msgstr ""
 ":ref:`cli_ref` bölümüne girin. Düzenleme komutları için ``--cli help`` "
 "kullanın."
 
-#: ../doc/developers.rst:263
+#: ../developers.rst:301
 msgid "``-h``, ``--help``"
 msgstr "``-h``, ``--help``"
 
-#: ../doc/developers.rst:264
+#: ../developers.rst:302
 msgid ""
 "Show application launch options and exit. Use ``--cli help`` for editing "
 "commands."
@@ -407,19 +586,19 @@ msgstr ""
 "Uygulama başlatma seçeneklerini göster ve çık. Düzenleme komutları için "
 "``--cli help`` kullanın."
 
-#: ../doc/developers.rst:265
+#: ../developers.rst:303
 msgid "``-V``, ``--version``"
 msgstr "``-V``, ``--version``"
 
-#: ../doc/developers.rst:266
+#: ../developers.rst:304
 msgid "Print the OpenShot version and exit."
 msgstr "OpenShot sürümünü yazdırır ve çıkar."
 
-#: ../doc/developers.rst:267
+#: ../developers.rst:305
 msgid "``-l CODE``, ``--lang CODE``"
 msgstr "``-l CODE``, ``--lang CODE``"
 
-#: ../doc/developers.rst:268
+#: ../developers.rst:306
 msgid ""
 "Use the chosen interface language for this launch. The code must be one of "
 "those shown by ``--list-languages``."
@@ -427,19 +606,19 @@ msgstr ""
 "Bu başlatma için seçilen arayüz dilini kullanır. Kod, ``--list-languages`` "
 "ile gösterilenlerden biri olmalıdır."
 
-#: ../doc/developers.rst:270
+#: ../developers.rst:308
 msgid "``--list-languages``"
 msgstr "``--list-languages``"
 
-#: ../doc/developers.rst:271
+#: ../developers.rst:309
 msgid "List supported language codes and exit."
 msgstr "Desteklenen dil kodlarını listeler ve çıkar."
 
-#: ../doc/developers.rst:272
+#: ../developers.rst:310
 msgid "``--path FOLDER``"
 msgstr "``--path FOLDER``"
 
-#: ../doc/developers.rst:273
+#: ../developers.rst:311
 msgid ""
 "Add a folder to the Python module search path. You can repeat this option to"
 " add more than one folder."
@@ -447,11 +626,11 @@ msgstr ""
 "Python modül arama yoluna bir klasör ekler. Birden fazla klasör eklemek için"
 " bu seçeneği tekrarlayabilirsiniz."
 
-#: ../doc/developers.rst:275
+#: ../developers.rst:313
 msgid "``--feedback-preview``"
 msgstr "``--feedback-preview``"
 
-#: ../doc/developers.rst:276
+#: ../developers.rst:314
 msgid ""
 "Show the feedback notice on launch without marking the invitation as shown "
 "in saved settings."
@@ -459,80 +638,80 @@ msgstr ""
 "Kaydedilen ayarlarda daveti gösterildi olarak işaretlemeden başlatmada geri "
 "bildirim bildirimini gösterir."
 
-#: ../doc/developers.rst:278
+#: ../developers.rst:316
 msgid "``--update-preview``"
 msgstr "``--update-preview``"
 
-#: ../doc/developers.rst:279
+#: ../developers.rst:317
 msgid ""
 "Show the update notice on launch. Both preview options can be used together."
 msgstr ""
 "Başlatmada güncelleme bildirimini gösterir. Her iki önizleme seçeneği "
 "birlikte kullanılabilir."
 
-#: ../doc/developers.rst:280
+#: ../developers.rst:318
 msgid "``--test-models``"
 msgstr "``--test-models``"
 
-#: ../doc/developers.rst:281
+#: ../developers.rst:319
 msgid ""
 "Enable Qt's data model tester for development (requires Qt 5.11 or later)."
 msgstr ""
 "Geliştirme için Qt'nin veri modeli test cihazını etkinleştirir (Qt 5.11 veya"
 " sonrası gerekir)."
 
-#: ../doc/developers.rst:282
+#: ../developers.rst:320
 msgid "``-d``, ``--debug``, ``--debug-ui``"
 msgstr "``-d``, ``--debug``, ``--debug-ui``"
 
-#: ../doc/developers.rst:283
+#: ../developers.rst:321
 msgid "Add detailed interface messages to its log file and the terminal."
 msgstr "Detaylı arayüz mesajlarını günlük dosyasına ve terminale ekler."
 
-#: ../doc/developers.rst:284
+#: ../developers.rst:322
 msgid "``--debug-engine``"
 msgstr "``--debug-engine``"
 
-#: ../doc/developers.rst:285
+#: ../developers.rst:323
 msgid ""
 "Add detailed video and audio engine messages to its log file and the "
 "terminal."
 msgstr ""
 "Detaylı video ve ses motoru mesajlarını günlük dosyasına ve terminale ekler."
 
-#: ../doc/developers.rst:286
+#: ../developers.rst:324
 msgid "``--log-level LEVEL``"
 msgstr "``--log-level LEVEL``"
 
-#: ../doc/developers.rst:287
+#: ../developers.rst:325
 msgid ""
 "Set the logging level for both parts of OpenShot, in files and the terminal."
 msgstr ""
 "OpenShot'un her iki parçası için dosyalarda ve terminalde günlükleme "
 "seviyesini ayarlar."
 
-#: ../doc/developers.rst:288
+#: ../developers.rst:326
 msgid "``--log-file-level LEVEL``"
 msgstr "``--log-file-level LEVEL``"
 
-#: ../doc/developers.rst:289
+#: ../developers.rst:327
 msgid "Set the logging level in both log files."
 msgstr "Her iki günlük dosyasındaki günlükleme seviyesini ayarlar."
 
-#: ../doc/developers.rst:290
+#: ../developers.rst:328
 msgid "``--log-console-level LEVEL``"
 msgstr "``--log-console-level LEVEL``"
 
-#: ../doc/developers.rst:291
+#: ../developers.rst:329
 msgid "Set the logging level in the terminal for both parts of OpenShot."
 msgstr ""
 "OpenShot'un her iki parçası için terminalde günlükleme seviyesini ayarlar."
 
-#: ../doc/developers.rst:292
+#: ../developers.rst:330
 msgid "``--debug-file``"
 msgstr "``--debug-file``"
 
-#: ../doc/developers.rst:293
+#: ../developers.rst:331
 msgid ""
 "Add detailed interface messages to its log file only. This older option is "
 "accepted but is not shown by ``--help``."
@@ -540,11 +719,11 @@ msgstr ""
 "Detaylı arayüz mesajlarını sadece günlük dosyasına ekler. Bu eski seçenek "
 "kabul edilir ancak ``--help`` ile gösterilmez."
 
-#: ../doc/developers.rst:295
+#: ../developers.rst:333
 msgid "``--debug-console``"
 msgstr "``--debug-console``"
 
-#: ../doc/developers.rst:296
+#: ../developers.rst:334
 msgid ""
 "Add detailed interface messages to the terminal only. This older option is "
 "accepted but is not shown by ``--help``."
@@ -552,11 +731,11 @@ msgstr ""
 "Detaylı arayüz mesajlarını sadece terminale ekler. Bu eski seçenek kabul "
 "edilir ancak ``--help`` ile gösterilmez."
 
-#: ../doc/developers.rst:298
+#: ../developers.rst:336
 msgid "``PROJECT.osp`` or media file paths"
 msgstr "``PROJECT.osp`` veya medya dosyası yolları"
 
-#: ../doc/developers.rst:299
+#: ../developers.rst:337
 msgid ""
 "Open a project when the first file path ends in ``.osp``. Otherwise, start a"
 " new project and import the supplied media files."
@@ -564,7 +743,7 @@ msgstr ""
 "İlk dosya yolu ``.osp`` ile bitiyorsa bir proje açar. Aksi takdirde, yeni "
 "bir proje başlatır ve verilen medya dosyalarını içe aktarır."
 
-#: ../doc/developers.rst:302
+#: ../developers.rst:340
 msgid ""
 "For ``LEVEL``, use ``debug``, ``info``, ``warning``, ``error``, "
 "``critical``, or ``off``. See :ref:`logging_ref` for log file locations, "
@@ -575,12 +754,12 @@ msgstr ""
 "seçenekleri hakkında daha fazla bilgi için :ref:`logging_ref` bakınız."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:307
+#: ../developers.rst:345
 msgid "GitHub Issues"
 msgstr "GitHub Sorunları"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:308
+#: ../developers.rst:346
 msgid ""
 "Now that you have successfully compiled and launched OpenShot Video Editor "
 "from source code, be sure to check out our list of bug reports on GitHub: "
@@ -595,29 +774,231 @@ msgstr ""
 "teşvik edilir!"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:314
+#: ../developers.rst:352
 msgid "Share your Changes"
 msgstr "Değişikliklerinizi Paylaşın"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:315
+#: ../developers.rst:353
 msgid ""
-"Once you have fixed a bug or added an amazing new feature, be sure to share "
-"it with the OpenShot team. Ideally, we can merge this into our main source "
-"code branch. The easiest way to share your changes is by creating a fork of "
-"our repo, pushing your changes back to GitHub, and creating a `Pull "
-"Request`_. A Pull Request lets the OpenShot team know you have changes ready"
-" to be merged. Then we can review things, give feedback, and hopefully merge"
-" your changes into the main branch."
+"Create a descriptive branch from ``develop`` in your fork, make your "
+"changes, and include relevant tests and documentation. See `CONTRIBUTING.md "
+"<https://github.com/OpenShot/openshot-qt/blob/develop/CONTRIBUTING.md>`_ for"
+" the contribution workflow. The easiest way to share your changes is by "
+"creating a fork of our repo, pushing your changes back to GitHub, and "
+"creating a `Pull Request`_. A Pull Request lets the OpenShot team know you "
+"have changes ready to be merged. Target the ``develop`` branch, explain what"
+" changed and why, link related issues, and address any failing checks."
 msgstr ""
-"Bir hatayı düzelttikten veya harika yeni bir özellik ekledikten sonra, bunu "
-"OpenShot ekibiyle paylaşmayı unutmayın. İdeal olarak, bunu ana kaynak kodu "
-"dalımıza birleştirebiliriz. Değişikliklerinizi paylaşmanın en kolay yolu, "
-"depomuzun bir çatallanmasını oluşturmak, değişikliklerinizi GitHub'a "
-"göndermek ve bir `Pull Request`_ oluşturmaktır. Bir Pull Request, OpenShot "
-"ekibine değişikliklerinizin birleştirilmeye hazır olduğunu bildirir. "
-"Ardından, inceleyebilir, geri bildirim verebilir ve umarız "
-"değişikliklerinizi ana dala birleştirebiliriz."
+"Fork'unuzda ``develop`` dalından açıklayıcı bir dal oluşturun, "
+"değişikliklerinizi yapın ve ilgili testler ile dokümantasyonu ekleyin. Katkı"
+" süreci için `CONTRIBUTING.md <https://github.com/OpenShot/openshot-"
+"qt/blob/develop/CONTRIBUTING.md>`_ dosyasına bakın. Değişikliklerinizi "
+"paylaşmanın en kolay yolu, depomuzun bir fork'unu oluşturmak, "
+"değişikliklerinizi GitHub'a göndermek ve bir `Pull Request`_ oluşturmaktır. "
+"Bir Pull Request, OpenShot ekibine değişikliklerin birleştirilmeye hazır "
+"olduğunu bildirir. Hedef dal olarak ``develop`` seçin, neyin değiştiğini ve "
+"nedenini açıklayın, ilgili sorunlara bağlantı verin ve başarısız kontrolleri"
+" giderin."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot Video Editor has 3 main components, a Python & PyQt user interface "
+#~ "(:openshot-github:`openshot-qt`), a C++ audio library (:openshot-"
+#~ "github:`libopenshot-audio`) and a C++ video library (:openshot-"
+#~ "github:`libopenshot`). If you are not familiar with Python, PyQt, or C++, "
+#~ "those would be great topics to research and learn more about at this point."
+#~ msgstr ""
+#~ "OpenShot Video Editor'ın 3 ana bileşeni vardır: Python & PyQt kullanıcı "
+#~ "arayüzü (:openshot-github:`openshot-qt`), C++ ses kütüphanesi (:openshot-"
+#~ "github:`libopenshot-audio`) ve C++ video kütüphanesi (:openshot-"
+#~ "github:`libopenshot`). Python, PyQt veya C++ hakkında bilginiz yoksa, bu "
+#~ "konuları araştırmak ve öğrenmek için iyi bir zamandır."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "However, many bugs can be fixed and new features added with only Python "
+#~ "knowledge, since the C++ components are not involved in the user interface "
+#~ "at all. Python is an amazing language, and is super fun to learn, and is the"
+#~ " only prerequisite skill needed to become an OpenShot developer!"
+#~ msgstr ""
+#~ "Ancak, C++ bileşenleri kullanıcı arayüzüne hiç dahil olmadığından, birçok "
+#~ "hata sadece Python bilgisiyle düzeltilebilir ve yeni özellikler eklenebilir."
+#~ " Python harika bir dildir, öğrenmesi çok eğlencelidir ve OpenShot "
+#~ "geliştiricisi olmak için gereken tek ön koşuldur!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The instructions that follow are for Ubuntu Linux, which is the easiest "
+#~ "environment to configure for OpenShot development. If you are using another "
+#~ "OS, I suggest running a virtual machine with Ubuntu LTS before continuing "
+#~ "any further."
+#~ msgstr ""
+#~ "Aşağıdaki talimatlar, OpenShot geliştirme için yapılandırması en kolay ortam"
+#~ " olan Ubuntu Linux içindir. Başka bir işletim sistemi kullanıyorsanız, devam"
+#~ " etmeden önce Ubuntu LTS ile bir sanal makine çalıştırmanızı öneririm."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you must use a Windows or Mac system for development, start by referring "
+#~ "to the build notes in the ``libopenshot`` wiki. Building the library with "
+#~ "all of its dependencies is the most challenging part of the process."
+#~ msgstr ""
+#~ "Geliştirme için Windows veya Mac sistemi kullanmanız gerekiyorsa, önce "
+#~ "``libopenshot`` wiki'sindeki derleme notlarına bakın. Kütüphaneyi tüm "
+#~ "bağımlılıklarıyla derlemek sürecin en zor kısmıdır."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Use git to clone our 3 repositories:"
+#~ msgstr "3 depomuzu klonlamak için git kullanın:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "In order to actually compile or run OpenShot, we need to install some "
+#~ "dependencies on your system. The easiest way to accomplish this is with our "
+#~ "`Daily PPA <https://www.openshot.org/ppa/>`_. A PPA is an unofficial Ubuntu "
+#~ "repository, which has our software packages available to download and "
+#~ "install."
+#~ msgstr ""
+#~ "OpenShot'u derlemek veya çalıştırmak için sisteminize bazı bağımlılıkları "
+#~ "yüklememiz gerekiyor. Bunu yapmanın en kolay yolu `Daily PPA "
+#~ "<https://www.openshot.org/ppa/>`_ kullanmaktır. PPA, yazılım paketlerimizi "
+#~ "indirip yükleyebileceğiniz resmi olmayan bir Ubuntu deposudur."
+
+#~ msgid ""
+#~ "OpenShot supports PyQt5, PyQt6, and PySide6. libopenshot must be built "
+#~ "against the correct Qt version for the binding you are using (Qt5: PyQt5, "
+#~ "Qt6: PyQt6 or PySide6)."
+#~ msgstr ""
+#~ "OpenShot, PyQt5, PyQt6 ve PySide6'yı destekler. libopenshot, kullandığınız "
+#~ "bağlama için doğru Qt sürümüne karşı derlenmelidir (Qt5: PyQt5, Qt6: PyQt6 "
+#~ "veya PySide6)."
+
+#~ msgid "For PySide6 (Qt6) bindings, install these packages:"
+#~ msgstr "PySide6 (Qt6) bağlamaları için, bu paketleri yükleyin:"
+
+#~ msgid "For PyQt6, install these packages:"
+#~ msgstr "PyQt6 için, bu paketleri yükleyin:"
+
+#~ msgid ""
+#~ "The PyQt6 runtime must provide ``QtCore``, ``QtGui``, ``QtWidgets``, "
+#~ "``QtSvg``, ``QtStateMachine``, and ``uic``. Some distributions split these "
+#~ "modules into separate packages. In particular, Ubuntu 24.04's "
+#~ "``python3-pyqt6`` package does not include ``QtStateMachine``. On that "
+#~ "release, use the PySide6 packages above or install the complete PyQt6 wheel "
+#~ "in a Python virtual environment:"
+#~ msgstr ""
+#~ "PyQt6 çalışma zamanı, ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, "
+#~ "``QtStateMachine`` ve ``uic`` sağlamalıdır. Bazı dağıtımlar bu modülleri "
+#~ "ayrı paketlere böler. Özellikle, Ubuntu 24.04'ün ``python3-pyqt6`` paketi "
+#~ "``QtStateMachine`` içermemektedir. Bu sürümde, yukarıdaki PySide6 "
+#~ "paketlerini kullanın veya tam PyQt6 wheel dosyasını bir Python sanal "
+#~ "ortamında yükleyin:"
+
+#~ msgid ""
+#~ "Verify the selected Qt binding and its required modules before launching "
+#~ "OpenShot:"
+#~ msgstr ""
+#~ "OpenShot'u başlatmadan önce seçilen Qt bağlamasını ve gerekli modüllerini "
+#~ "doğrulayın:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "At this point, you should have all 3 OpenShot components source code cloned "
+#~ "into local folders, the OpenShot daily PPA installed, and all of the "
+#~ "required development and runtime dependencies installed. This is a great "
+#~ "start, and we are now ready to start compiling some code!"
+#~ msgstr ""
+#~ "Bu noktada, tüm 3 OpenShot bileşeninin kaynak kodunu yerel klasörlere "
+#~ "klonlamış, OpenShot günlük PPA'sını yüklemiş ve gerekli tüm geliştirme ve "
+#~ "çalışma zamanı bağımlılıklarını kurmuş olmalısınız. Bu harika bir "
+#~ "başlangıçtır ve şimdi kod derlemeye başlayabiliriz!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Essentially, we are switching to the ``libopenshot-audio/build`` folder, "
+#~ "then running ``cmake ..`` on the parent folder. This finds dependencies and "
+#~ "creates all the needed Makefiles used to compile this library. Then ``make``"
+#~ " uses those Makefiles to compile this library, and ``make install`` installs"
+#~ " them in the location we specified. If ``CMAKE_INSTALL_PREFIX`` isn't set, "
+#~ "the files will install to ``/usr/local/`` (by default) and ``make install`` "
+#~ "will require administrative privileges to run."
+#~ msgstr ""
+#~ "Temelde, ``libopenshot-audio/build`` klasörüne geçiyoruz, ardından üst "
+#~ "klasörde ``cmake ..`` komutunu çalıştırıyoruz. Bu, bağımlılıkları bulur ve "
+#~ "bu kütüphaneyi derlemek için gereken tüm Makefile dosyalarını oluşturur. "
+#~ "Sonra ``make`` bu Makefile'ları kullanarak kütüphaneyi derler ve ``make "
+#~ "install`` belirtilen konuma kurar. Eğer ``CMAKE_INSTALL_PREFIX`` "
+#~ "ayarlanmadıysa, dosyalar varsayılan olarak ``/usr/local/`` dizinine "
+#~ "kurulacak ve ``make install`` yönetici yetkileri gerektirecektir."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Essentially, we are switching to the ``libopenshot/build`` folder, then "
+#~ "running ``cmake ..`` on the parent folder. This finds dependencies and "
+#~ "creates all the needed Makefiles used to compile this library. Then ``make``"
+#~ " uses those Makefiles to compile this library. Because we provided the "
+#~ "location of our compiled ``libopenshot-audio`` installation, that version of"
+#~ " the library will be used instead of the system version (if any)."
+#~ msgstr ""
+#~ "Temelde, ``libopenshot/build`` klasörüne geçiyoruz, ardından üst klasörde "
+#~ "``cmake ..`` komutunu çalıştırıyoruz. Bu, bağımlılıkları bulur ve bu "
+#~ "kütüphaneyi derlemek için gereken tüm Makefile dosyalarını oluşturur. Sonra "
+#~ "``make`` bu Makefile'ları kullanarak kütüphaneyi derler. Derlenmiş "
+#~ "``libopenshot-audio`` kurulumumuzun konumunu belirttiğimiz için, sistemdeki "
+#~ "sürüm yerine bu sürüm kullanılacaktır (varsa)."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "We don't install our ``libopenshot`` after building, because we don't need "
+#~ "to. For testing purposes, we can tell OpenShot to use ``libopenshot`` right "
+#~ "from our ``build`` directory."
+#~ msgstr ""
+#~ "Derledikten sonra ``libopenshot`` kütüphanesini kurmuyoruz çünkü buna gerek "
+#~ "yok. Test amaçlı, OpenShot'a ``libopenshot``'ı doğrudan ``build`` "
+#~ "dizinimizden kullanmasını söyleyebiliriz."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "This is our main PyQt Python application. Because it is written in Python, "
+#~ "it does not require any compiling to run. To launch OpenShot from the source"
+#~ " code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
+#~ "libraries, use the following commands:"
+#~ msgstr ""
+#~ "Bu, ana PyQt Python uygulamamızdır. Python ile yazıldığı için çalıştırmak "
+#~ "için derlemeye gerek yoktur. Yeni derlenmiş ``libopenshot-audio`` ve "
+#~ "``libopenshot`` kütüphanelerimizle kaynak koddan OpenShot'u başlatmak için "
+#~ "aşağıdaki komutları kullanın:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If OpenShot launches at this point, congratulations! You now have a working "
+#~ "local version of OpenShot, which is running off your local source code. Try "
+#~ "making some changes to the source code and re-launch OpenShot... you should "
+#~ "now see your changes!"
+#~ msgstr ""
+#~ "Eğer OpenShot bu noktada başlarsa, tebrikler! Artık yerel kaynak kodunuzdan "
+#~ "çalışan çalışan bir OpenShot yerel sürümüne sahipsiniz. Kaynak kodda bazı "
+#~ "değişiklikler yapmayı deneyin ve OpenShot'ı yeniden başlatın... şimdi "
+#~ "değişikliklerinizi görmelisiniz!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Once you have fixed a bug or added an amazing new feature, be sure to share "
+#~ "it with the OpenShot team. Ideally, we can merge this into our main source "
+#~ "code branch. The easiest way to share your changes is by creating a fork of "
+#~ "our repo, pushing your changes back to GitHub, and creating a `Pull "
+#~ "Request`_. A Pull Request lets the OpenShot team know you have changes ready"
+#~ " to be merged. Then we can review things, give feedback, and hopefully merge"
+#~ " your changes into the main branch."
+#~ msgstr ""
+#~ "Bir hatayı düzelttikten veya harika yeni bir özellik ekledikten sonra, bunu "
+#~ "OpenShot ekibiyle paylaşmayı unutmayın. İdeal olarak, bunu ana kaynak kodu "
+#~ "dalımıza birleştirebiliriz. Değişikliklerinizi paylaşmanın en kolay yolu, "
+#~ "depomuzun bir çatallanmasını oluşturmak, değişikliklerinizi GitHub'a "
+#~ "göndermek ve bir `Pull Request`_ oluşturmaktır. Bir Pull Request, OpenShot "
+#~ "ekibine değişikliklerinizin birleştirilmeye hazır olduğunu bildirir. "
+#~ "Ardından, inceleyebilir, geri bildirim verebilir ve umarız "
+#~ "değişikliklerinizi ana dala birleştirebiliriz."
 
 #~ msgid "Command-Line Options"
 #~ msgstr "Komut Satırı Seçenekleri"
