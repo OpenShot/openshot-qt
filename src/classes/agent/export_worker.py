@@ -31,6 +31,10 @@ import shutil
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 os.environ['QT_QPA_PLATFORM'] = 'offscreen'
+if os.name == 'nt':
+    # Offscreen Qt does not discover Windows system fonts on its own.
+    fonts = Path(os.environ.get('SystemRoot') or r'C:\Windows') / 'Fonts'
+    os.environ.setdefault('QT_QPA_FONTDIR', str(fonts))
 import openshot
 from qt_api import QApplication
 from classes.agent.render import make_timeline
