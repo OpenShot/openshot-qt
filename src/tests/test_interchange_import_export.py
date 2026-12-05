@@ -259,6 +259,75 @@ class InterchangeImportExportTests(unittest.TestCase):
         self.assertEqual(contexts[0]["clip_title"], clip_name)
         self.assertEqual(contexts[0]["clip_path"], media_path)
 
+    def test_edl_import_preserves_unicode_and_legacy_encodings(self):
+        cases = (
+            ("ascii", "ascii", "ordinary.mp4"),
+            ("utf-8", "ascii", "Caf\u00e9 \ud55c\uae00.mp4"),
+            ("utf-8-sig", "cp1252", "Caf\u00e9 \ud55c\uae00.mp4"),
+            ("cp1252", "cp1252", "Caf\u00e9.mp4"),
+            ("cp949", "cp949", "\ucea0\ud551.mp4"),
+        )
+        for encoding, legacy_encoding, name in cases:
+            with self.subTest(encoding=encoding), tempfile.TemporaryDirectory() as directory:
+                path = os.path.join(directory, "input.edl")
+                text = (
+                    "TITLE: Unicode \r\nFCM: NON-DROP FRAME\r\n\r\n"
+                    "001  AX       V     C        00:00:00:00 00:00:01:00 00:00:02:00 00:00:03:00\r\n"
+                    "* FROM CLIP NAME: %s\r\n* SOURCE FILE: %s\r\n" % (name, name)
+                )
+                with open(path, "wb") as handle:
+                    handle.write(text.encode(encoding))
+                contexts = []
+                app = _App(_Project(layers=[{"number": 1, "label": "Existing"}]))
+                with patch.object(self.edl_importer.locale, "getpreferredencoding", return_value=legacy_encoding), \
+                     patch.object(self.edl_importer, "get_app", return_value=app), \
+                     patch.object(self.edl_importer.QFileDialog, "getOpenFileName", return_value=(path, "")), \
+                     patch.object(self.edl_importer, "Track", _TrackRecord), \
+                     patch.object(self.edl_importer, "create_clip", side_effect=lambda ctx, track: contexts.append(dict(ctx))):
+                    self.edl_importer.import_edl()
+                self.assertEqual(len(contexts), 1)
+                self.assertEqual(contexts[0]["title"], "Unicode ")
+                self.assertEqual(contexts[0]["clip_title"], name)
+                self.assertEqual(contexts[0]["clip_path"], os.path.join(directory, name))
+
+    def test_edl_decode_failure_does_not_add_tracks_or_clips(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = os.path.join(directory, "invalid.edl")
+            with open(path, "wb") as handle:
+                handle.write(b"TITLE: Test\n\xff")
+            app = _App()
+            with patch.object(self.edl_importer.locale, "getpreferredencoding", return_value="ascii"), \
+                 patch.object(self.edl_importer, "get_app", return_value=app), \
+                 patch.object(self.edl_importer.QFileDialog, "getOpenFileName", return_value=(path, "")), \
+                 patch.object(self.edl_importer, "Track") as track, \
+                 patch.object(self.edl_importer, "create_clip") as create_clip:
+                with self.assertRaises(UnicodeDecodeError):
+                    self.edl_importer.import_edl()
+                track.assert_not_called()
+                create_clip.assert_not_called()
+
+    def test_edl_read_failure_does_not_add_tracks_or_clips(self):
+        app = _App()
+        with patch.object(self.edl_importer, "get_app", return_value=app), \
+             patch.object(self.edl_importer.QFileDialog, "getOpenFileName", return_value=("input.edl", "")), \
+             patch.object(self.edl_importer.os.path, "exists", return_value=True), \
+             patch.object(self.edl_importer, "open", side_effect=PermissionError("denied"), create=True), \
+             patch.object(self.edl_importer, "Track") as track, \
+             patch.object(self.edl_importer, "create_clip") as create_clip:
+            with self.assertRaises(PermissionError):
+                self.edl_importer.import_edl()
+            track.assert_not_called()
+            create_clip.assert_not_called()
+
+    def test_edl_cancelled_dialog_does_not_read_or_mutate(self):
+        with patch.object(self.edl_importer, "get_app", return_value=_App()), \
+             patch.object(self.edl_importer.QFileDialog, "getOpenFileName", return_value=("", "")), \
+             patch.object(self.edl_importer, "_read_edl_text") as read, \
+             patch.object(self.edl_importer, "Track") as track:
+            self.edl_importer.import_edl()
+            read.assert_not_called()
+            track.assert_not_called()
+
     def test_edl_export_writes_tracks_gap_media_rows_and_keyframe_comments(self):
         with tempfile.TemporaryDirectory() as tmpdir:
             media_path = os.path.join(tmpdir, "media.mp4")
