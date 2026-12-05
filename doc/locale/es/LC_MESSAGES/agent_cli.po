@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../doc/agent_cli.rst:6
+#: ../agent_cli.rst:6
 msgid "Command Line Interface"
 msgstr "Interfaz de Línea de Comandos"
 
-#: ../doc/agent_cli.rst:8
+#: ../agent_cli.rst:8
 msgid ""
 "Bring OpenShot into your command-line workflow. Import footage, trim and "
 "arrange clips, apply effects, animate properties with keyframes, and export "
@@ -36,7 +36,7 @@ msgstr ""
 " recurrente o dejar que un agente de IA ayude a ensamblar y refinar un "
 "video."
 
-#: ../doc/agent_cli.rst:13
+#: ../agent_cli.rst:13
 msgid ""
 "The command line works with the same projects as the editor. You can control"
 " an open editor and review changes as you go, or work in a **headless "
@@ -51,11 +51,11 @@ msgstr ""
 "ediciones, historial de deshacer y trabajos de exportación. Guárdalo como un"
 " proyecto ``.osp`` cuando quieras continuar editando más tarde."
 
-#: ../doc/agent_cli.rst:20
+#: ../agent_cli.rst:20
 msgid "Getting started"
 msgstr "Primeros pasos"
 
-#: ../doc/agent_cli.rst:22
+#: ../agent_cli.rst:22
 msgid ""
 "Use your installed OpenShot executable followed by ``--cli``. Start with "
 "``intro`` for a short guide to sessions, editing, animation, and saving, or "
@@ -69,15 +69,15 @@ msgstr ""
 "una sesión activa. Los ejemplos a continuación requieren una versión de "
 "OpenShot que incluya edición por línea de comandos."
 
-#: ../doc/agent_cli.rst:30
+#: ../agent_cli.rst:30
 msgid "Linux AppImage"
 msgstr "Linux AppImage"
 
-#: ../doc/agent_cli.rst:32
+#: ../agent_cli.rst:32
 msgid "From the directory containing your downloaded AppImage::"
 msgstr "Desde el directorio que contiene tu AppImage descargado::"
 
-#: ../doc/agent_cli.rst:37
+#: ../agent_cli.rst:37
 msgid ""
 "Replace ``OpenShot.AppImage`` with your downloaded filename. If "
 "**AppImageLauncher** shows desktop integration dialogs, set "
@@ -87,12 +87,12 @@ msgstr ""
 " **AppImageLauncher** muestra diálogos de integración de escritorio, "
 "configura ``APPIMAGELAUNCHER_DISABLE=1`` antes de ejecutar el comando::"
 
-#: ../doc/agent_cli.rst:43
+#: ../agent_cli.rst:43
 msgid "For scripts or repeated commands, set it once in your current shell::"
 msgstr ""
 "Para scripts o comandos repetidos, configúralo una vez en tu shell actual::"
 
-#: ../doc/agent_cli.rst:48
+#: ../agent_cli.rst:48
 msgid ""
 "The variable must be set before launching the AppImage: AppImageLauncher can"
 " intercept it before OpenShot receives ``--cli``. Relative media paths and "
@@ -105,15 +105,15 @@ msgstr ""
 "directorio de trabajo. Mantén el archivo AppImage disponible mientras sus "
 "sesiones o exportaciones estén en ejecución."
 
-#: ../doc/agent_cli.rst:54
+#: ../agent_cli.rst:54
 msgid "Linux Snap"
 msgstr "Linux Snap"
 
-#: ../doc/agent_cli.rst:56
+#: ../agent_cli.rst:56
 msgid "For the `OpenShot Snap <https://snapcraft.io/openshot-qt>`_, use::"
 msgstr "Para el `OpenShot Snap <https://snapcraft.io/openshot-qt>`_, usa::"
 
-#: ../doc/agent_cli.rst:62
+#: ../agent_cli.rst:62
 msgid ""
 "Snap's file permissions apply to command-line editing too. Keep media, "
 "projects, and exports in locations the Snap can access, such as your home "
@@ -125,11 +125,11 @@ msgstr ""
 "las que Snap pueda acceder, como tu carpeta personal. Para permitir acceso a"
 " unidades externas, conecta el permiso removable-media::"
 
-#: ../doc/agent_cli.rst:69
+#: ../agent_cli.rst:69
 msgid "Windows"
 msgstr "Windows"
 
-#: ../doc/agent_cli.rst:73
+#: ../agent_cli.rst:73
 msgid ""
 "**Use openshot-qt-cmd.exe for command-line editing on Windows.** This "
 "console executable displays command results, help, and errors in your "
@@ -143,11 +143,11 @@ msgstr ""
 "no muestra salida estándar en un terminal interactivo, dejando los comandos "
 "sin retroalimentación visible y dificultando el uso de la CLI."
 
-#: ../doc/agent_cli.rst:79
+#: ../agent_cli.rst:79
 msgid "In PowerShell, from the OpenShot installation directory::"
 msgstr "En PowerShell, desde el directorio de instalación de OpenShot::"
 
-#: ../doc/agent_cli.rst:85
+#: ../agent_cli.rst:85
 msgid ""
 "If you are in a different directory, use the full path to ``openshot-qt-"
 "cmd.exe``. Keep ``--cli`` after the executable name."
@@ -155,19 +155,19 @@ msgstr ""
 "Si estás en un directorio diferente, usa la ruta completa a ``openshot-qt-"
 "cmd.exe``. Mantén ``--cli`` después del nombre del ejecutable."
 
-#: ../doc/agent_cli.rst:89
+#: ../agent_cli.rst:89
 msgid "macOS"
 msgstr "macOS"
 
-#: ../doc/agent_cli.rst:91
+#: ../agent_cli.rst:91
 msgid "For an installation in Applications::"
 msgstr "Para una instalación en Aplicaciones::"
 
-#: ../doc/agent_cli.rst:97
+#: ../agent_cli.rst:97
 msgid "Finding commands"
 msgstr "Encontrar comandos"
 
-#: ../doc/agent_cli.rst:99
+#: ../agent_cli.rst:99
 msgid ""
 "Throughout this guide, ``openshot-cli`` is shorthand for your installation's"
 " command above, such as ``snap run openshot-qt --cli`` or "
@@ -181,7 +181,22 @@ msgstr ""
 " comando ``openshot-cli`` directamente. Al ejecutar desde el código fuente, "
 "usa ``python3 src/launch.py --cli`` en el entorno Python de OpenShot."
 
-#: ../doc/agent_cli.rst:105
+#: ../agent_cli.rst:105
+msgid ""
+"Examples with inline JSON and ``\\`` line continuations use Bash syntax. In "
+"PowerShell, use the Windows executable shown above; for longer JSON values, "
+"save them in a file and pass ``--json \"@edits.json\"`` to avoid shell "
+"quoting differences. Replace example paths, object IDs, and layer numbers "
+"with your own."
+msgstr ""
+"Los ejemplos con JSON en línea y continuaciones de línea ``\\`` usan "
+"sintaxis Bash. En PowerShell, use el ejecutable de Windows mostrado arriba; "
+"para valores JSON más largos, guárdelos en un archivo y pase ``--json "
+"\"@edits.json\"`` para evitar diferencias en las comillas del shell. "
+"Reemplace las rutas de ejemplo, IDs de objetos y números de capa por los "
+"suyos."
+
+#: ../agent_cli.rst:109
 msgid ""
 "Bare ``--cli``, ``--cli help``, and ``--cli --help`` show the same overview."
 " Help becomes more specific as you navigate commands::"
@@ -190,7 +205,7 @@ msgstr ""
 "visión general. La ayuda se vuelve más específica a medida que navegas por "
 "los comandos::"
 
-#: ../doc/agent_cli.rst:117
+#: ../agent_cli.rst:121
 msgid ""
 "Group help explains workflows with examples; operation help describes "
 "arguments and behavior. ``--help`` is equivalent to trailing ``help``. All "
@@ -201,7 +216,7 @@ msgstr ""
 "usar ``help`` al final. Todos los comandos de ayuda funcionan sin una sesión"
 " de edición."
 
-#: ../doc/agent_cli.rst:121
+#: ../agent_cli.rst:125
 msgid ""
 "``effects list`` shows the available effects with short descriptions. Effect"
 " help explains their properties, defaults, choices, and ranges. ``effects "
@@ -214,11 +229,11 @@ msgstr ""
 "clips, con los IDs de clips padres. Los nombres de clase, nombres para "
 "mostrar y alias con guiones bajos identifican el mismo efecto."
 
-#: ../doc/agent_cli.rst:127
+#: ../agent_cli.rst:131
 msgid "Working with scripts and AI agents"
 msgstr "Trabajando con scripts y agentes de IA"
 
-#: ../doc/agent_cli.rst:129
+#: ../agent_cli.rst:133
 msgid ""
 "AI coding agents such as **Codex** and **Claude Code** can use the CLI to "
 "inspect and edit OpenShot projects through terminal commands. Give your "
@@ -235,7 +250,7 @@ msgstr ""
 "``--cli intro`` antes de comenzar. Los mismos comandos funcionan cuando los "
 "escribes tú mismo o los ejecutas desde un script."
 
-#: ../doc/agent_cli.rst:136
+#: ../agent_cli.rst:140
 msgid ""
 "Start with ``intro``, then use command-specific help as needed. A useful "
 "workflow is to select a session, inspect the project, make a small set of "
@@ -250,7 +265,7 @@ msgstr ""
 " puedan usar directamente los IDs de objetos y resultados en lugar de "
 "interpretar la salida en pantalla."
 
-#: ../doc/agent_cli.rst:141
+#: ../agent_cli.rst:145
 msgid ""
 "**Inspect before editing.** Use returned IDs and property information "
 "instead of guessing names, track numbers, or timing. Select a session "
@@ -260,7 +275,7 @@ msgstr ""
 " devueltos en lugar de adivinar nombres, números de pista o tiempos. "
 "Selecciona una sesión explícitamente cuando haya más de un proyecto abierto."
 
-#: ../doc/agent_cli.rst:144
+#: ../agent_cli.rst:148
 msgid ""
 "**Group repeated edits.** Use ``edit apply`` for a sequence of changes or "
 "``edit bulk`` to apply a template to selected clips. Validate with ``--dry-"
@@ -270,7 +285,7 @@ msgstr ""
 "cambios o ``edit bulk`` para aplicar una plantilla a clips seleccionados. "
 "Valida con ``--dry-run`` antes de aplicar un lote."
 
-#: ../doc/agent_cli.rst:147
+#: ../agent_cli.rst:151
 msgid ""
 "**Check animation.** Choose a coordinate space, start with a few keyframes, "
 "and use easing presets for familiar motion. ``keyframe preview`` samples the"
@@ -284,7 +299,7 @@ msgstr ""
 " una hoja de contacto por sí sola no puede mostrar cómo se siente una "
 "animación."
 
-#: ../doc/agent_cli.rst:151
+#: ../agent_cli.rst:155
 msgid ""
 "**Save and follow exports.** Save the project explicitly and check the "
 "export job's status before treating an output as complete. If a request "
@@ -295,26 +310,26 @@ msgstr ""
 "salida como completa. Si una solicitud expira, inspeccione su estado antes "
 "de repetir una edición."
 
-#: ../doc/agent_cli.rst:155
+#: ../agent_cli.rst:159
 msgid ""
 "The sections below explain these workflows and their timing conventions."
 msgstr ""
 "Las secciones a continuación explican estos flujos de trabajo y sus "
 "convenciones de tiempo."
 
-#: ../doc/agent_cli.rst:158
+#: ../agent_cli.rst:162
 msgid "Sessions and outputs"
 msgstr "Sesiones y salidas"
 
-#: ../doc/agent_cli.rst:161
+#: ../agent_cli.rst:165
 msgid "Starting or finding a session"
 msgstr "Iniciar o encontrar una sesión"
 
-#: ../doc/agent_cli.rst:163
+#: ../agent_cli.rst:167
 msgid "Start one headless session (without an editor window)::"
 msgstr "Inicie una sesión sin interfaz gráfica (sin ventana del editor)::"
 
-#: ../doc/agent_cli.rst:167
+#: ../agent_cli.rst:171
 msgid ""
 "To open an existing project at startup, add ``--project "
 "\"/path/project.osp\"``. The successful JSON response contains "
@@ -326,7 +341,7 @@ msgstr ""
 "``result.session_id``. Copie ese valor. Si OpenShot ya está en ejecución o "
 "ha olvidado el ID, encuentre las sesiones disponibles con::"
 
-#: ../doc/agent_cli.rst:174
+#: ../agent_cli.rst:178
 msgid ""
 "Choose the session for the project you intend to edit. You do not need to "
 "start a new session for each command."
@@ -334,11 +349,11 @@ msgstr ""
 "Elija la sesión para el proyecto que desea editar. No es necesario iniciar "
 "una nueva sesión para cada comando."
 
-#: ../doc/agent_cli.rst:180
+#: ../agent_cli.rst:184
 msgid "Selecting a session"
 msgstr "Seleccionar una sesión"
 
-#: ../doc/agent_cli.rst:184
+#: ../agent_cli.rst:188
 msgid ""
 "**Set OPENSHOT_SESSION once, then run commands normally.** Your terminal "
 "remembers the selected session, so you do not need to pass ``--session`` "
@@ -349,7 +364,7 @@ msgstr ""
 "necesita pasar ``--session`` con cada comando. Use el ejemplo de PowerShell "
 "o Bash a continuación."
 
-#: ../doc/agent_cli.rst:188
+#: ../agent_cli.rst:192
 msgid ""
 "Replace ``SESSION_ID`` below with the ``session_id`` returned by ``session "
 "start`` or ``session list``."
@@ -357,15 +372,15 @@ msgstr ""
 "Reemplace ``SESSION_ID`` abajo con el ``session_id`` devuelto por ``session "
 "start`` o ``session list``."
 
-#: ../doc/agent_cli.rst:191 ../doc/agent_cli.rst:422
+#: ../agent_cli.rst:195 ../agent_cli.rst:458
 msgid "Windows PowerShell::"
 msgstr "Windows PowerShell::"
 
-#: ../doc/agent_cli.rst:197
+#: ../agent_cli.rst:201
 msgid "Linux Bash::"
 msgstr "Linux Bash::"
 
-#: ../doc/agent_cli.rst:203
+#: ../agent_cli.rst:207
 msgid ""
 "On macOS, use the same ``export`` syntax. For macOS or Snap commands, "
 "substitute your installation's executable from Getting started. The "
@@ -378,7 +393,7 @@ msgstr ""
 "Establézcalo nuevamente en un terminal nuevo o actualícelo al cambiar a una "
 "sesión diferente."
 
-#: ../doc/agent_cli.rst:208
+#: ../agent_cli.rst:212
 msgid ""
 "**The remaining editing and export examples assume OPENSHOT_SESSION is "
 "set.** The next subsection shows how to capture the ID automatically for "
@@ -388,7 +403,7 @@ msgstr ""
 "OPENSHOT_SESSION está configurado.** La siguiente subsección muestra cómo "
 "capturar el ID automáticamente para scripts."
 
-#: ../doc/agent_cli.rst:211
+#: ../agent_cli.rst:215
 msgid ""
 "To target a different session for just one command, use ``--session``. It "
 "overrides ``OPENSHOT_SESSION`` without changing your terminal's selection::"
@@ -397,7 +412,7 @@ msgstr ""
 "``--session``. Esto anula ``OPENSHOT_SESSION`` sin cambiar la selección de "
 "su terminal::"
 
-#: ../doc/agent_cli.rst:216
+#: ../agent_cli.rst:220
 msgid ""
 "With a packaged executable, put this override after ``--cli`` and before the"
 " command group: ``--cli --session OTHER_SESSION_ID project get``."
@@ -406,7 +421,7 @@ msgstr ""
 " antes del grupo de comandos: ``--cli --session OTHER_SESSION_ID project "
 "get``."
 
-#: ../doc/agent_cli.rst:219
+#: ../agent_cli.rst:223
 msgid ""
 "Automatic selection only works when exactly one reachable session exists. If"
 " you see ``session_required``, run ``session list`` and explicitly select "
@@ -420,11 +435,11 @@ msgstr ""
 "nuevamente y use el nuevo ID. Ayuda, ``intro`` y el descubrimiento de "
 "sesiones no requieren una sesión seleccionada."
 
-#: ../doc/agent_cli.rst:225
+#: ../agent_cli.rst:229
 msgid "Capturing the session ID automatically"
 msgstr "Capturar el ID de sesión automáticamente"
 
-#: ../doc/agent_cli.rst:227
+#: ../agent_cli.rst:231
 msgid ""
 "Scripts can read ``result.session_id`` directly from the JSON returned by "
 "``session start`` and set ``OPENSHOT_SESSION`` for subsequent commands. "
@@ -437,16 +452,16 @@ msgstr ""
 "registro. Verifique que el inicio haya sido exitoso antes de usar el ID "
 "devuelto."
 
-#: ../doc/agent_cli.rst:232
+#: ../agent_cli.rst:236
 msgid "Windows PowerShell (set the executable path for your installation)::"
 msgstr ""
 "Windows PowerShell (configure la ruta del ejecutable para su instalación)::"
 
-#: ../doc/agent_cli.rst:244
+#: ../agent_cli.rst:248
 msgid "Linux Bash (requires ``jq`` to read JSON)::"
 msgstr "Linux Bash (requiere ``jq`` para leer JSON)::"
 
-#: ../doc/agent_cli.rst:256
+#: ../agent_cli.rst:260
 msgid ""
 "The environment variable selects a session for commands launched from this "
 "terminal; it does not change a system-wide setting. Starting a session does "
@@ -460,15 +475,15 @@ msgstr ""
 "detener la sesión, borre la selección con ``Remove-Item "
 "Env:OPENSHOT_SESSION`` en PowerShell o ``unset OPENSHOT_SESSION`` en Bash."
 
-#: ../doc/agent_cli.rst:263
+#: ../agent_cli.rst:267
 msgid "Showing and stopping a session"
 msgstr "Mostrar y detener una sesión"
 
-#: ../doc/agent_cli.rst:265
+#: ../agent_cli.rst:269
 msgid "To show the selected session in the editor::"
 msgstr "Para mostrar la sesión seleccionada en el editor::"
 
-#: ../doc/agent_cli.rst:269
+#: ../agent_cli.rst:273
 msgid ""
 "On a desktop, ``session show`` creates the editor in the same process and "
 "keeps the live project, IDs, history, export jobs, and connection. Repeated "
@@ -476,7 +491,7 @@ msgid ""
 "immediately. Sessions started without a display, or with "
 "``QT_QPA_PLATFORM=offscreen``/``minimal``, cannot later show a desktop "
 "window. For those sessions, save and open the project in a new desktop "
-"session. Once shown, close the session through the editor window."
+"session. Close either kind of session gracefully with::"
 msgstr ""
 "En un escritorio, ``session show`` crea el editor en el mismo proceso y "
 "mantiene el proyecto activo, IDs, historial, trabajos de exportación y "
@@ -484,10 +499,29 @@ msgstr ""
 "--show`` lo abre inmediatamente. Las sesiones iniciadas sin pantalla, o con "
 "``QT_QPA_PLATFORM=offscreen``/``minimal``, no pueden mostrar luego una "
 "ventana de escritorio. Para esas sesiones, guarde y abra el proyecto en una "
-"nueva sesión de escritorio. Una vez mostrada, cierre la sesión desde la "
-"ventana del editor."
+"nueva sesión de escritorio. Cierre cualquier tipo de sesión de forma "
+"ordenada con::"
 
-#: ../doc/agent_cli.rst:277
+#: ../agent_cli.rst:283
+msgid ""
+"Closing refuses unsaved edits and active exports. Save first, supply "
+"``--save``, or use ``--discard`` to intentionally discard edits. ``--save`` "
+"and ``--discard`` cannot be combined. Closing follows the application's "
+"normal cleanup, including window settings, playback resources, lock files, "
+"and session discovery records. The response acknowledges the scheduled "
+"close; the session disappears when Qt finishes shutting down. ``session "
+"stop`` remains available for headless sessions."
+msgstr ""
+"Cerrar rechaza ediciones no guardadas y exportaciones activas. Guarde "
+"primero, use ``--save``, o use ``--discard`` para descartar ediciones "
+"intencionalmente. ``--save`` y ``--discard`` no pueden combinarse. El cierre"
+" sigue la limpieza normal de la aplicación, incluyendo configuraciones de "
+"ventana, recursos de reproducción, archivos de bloqueo y registros de "
+"descubrimiento de sesión. La respuesta reconoce el cierre programado; la "
+"sesión desaparece cuando Qt termina de apagarse. ``session stop`` sigue "
+"disponible para sesiones sin interfaz."
+
+#: ../agent_cli.rst:290
 msgid ""
 "Global options (``--session``, ``--timeout``) go before the command. "
 "``session serve`` stays in the foreground for supervisors; ``session start``"
@@ -501,11 +535,11 @@ msgstr ""
 "``session stop`` rechaza cambios no guardados y exportaciones activas. Use "
 "``--discard`` solo para descartar intencionalmente ediciones no guardadas."
 
-#: ../doc/agent_cli.rst:283
+#: ../agent_cli.rst:296
 msgid "Command output"
 msgstr "Salida del comando"
 
-#: ../doc/agent_cli.rst:285
+#: ../agent_cli.rst:298
 msgid ""
 "Results are JSON on stdout, except the default text timeline view. Errors "
 "are JSON on stderr with exit status 1; argument-parser errors exit 2. "
@@ -525,7 +559,7 @@ msgstr ""
 "registro. ``OPENSHOT_SESSION_DIR`` anula el directorio predeterminado "
 "``~/.openshot_qt/sessions``."
 
-#: ../doc/agent_cli.rst:292
+#: ../agent_cli.rst:305
 msgid ""
 "Sessions accept commands locally on your computer. Keep the session registry"
 " private, since it contains the credentials used to access your editing "
@@ -538,11 +572,11 @@ msgstr ""
 "una instantánea, por lo que puede continuar editando mientras se ejecuta un "
 "trabajo."
 
-#: ../doc/agent_cli.rst:297
+#: ../agent_cli.rst:310
 msgid "Opening and saving projects"
 msgstr "Abrir y guardar proyectos"
 
-#: ../doc/agent_cli.rst:299
+#: ../agent_cli.rst:312
 msgid ""
 "An OpenShot project (``.osp``) stores your editable timeline. Exporting "
 "creates a finished video; saving the project lets you return to its clips, "
@@ -554,15 +588,15 @@ msgstr ""
 "sus clips, efectos y fotogramas clave más tarde. Guarde su proyecto por "
 "separado incluso cuando también exporte un video."
 
-#: ../doc/agent_cli.rst:304
+#: ../agent_cli.rst:317
 msgid "Opening a project"
 msgstr "Abrir un proyecto"
 
-#: ../doc/agent_cli.rst:306
+#: ../agent_cli.rst:319
 msgid "Start a session with an existing project::"
 msgstr "Inicie una sesión con un proyecto existente::"
 
-#: ../doc/agent_cli.rst:310
+#: ../agent_cli.rst:323
 msgid ""
 "Add ``--show`` to open its editor window too. To use an editor that is "
 "already running, find it with ``session list``. Set ``OPENSHOT_SESSION`` to "
@@ -573,7 +607,7 @@ msgstr ""
 " ``OPENSHOT_SESSION`` con el ID de sesión devuelto, luego abra o inspeccione"
 " un proyecto::"
 
-#: ../doc/agent_cli.rst:317
+#: ../agent_cli.rst:330
 msgid ""
 "Replace the example path with your own, and quote paths containing spaces. "
 "``project open`` replaces the selected session's current project. It refuses"
@@ -590,7 +624,7 @@ msgstr ""
 "interactivos de medios faltantes, así que mantenga disponible el material "
 "fuente del proyecto."
 
-#: ../doc/agent_cli.rst:323
+#: ../agent_cli.rst:336
 msgid ""
 "For a new, empty project, use ``session start`` without ``--project``, then "
 "import media and add clips as described under Editing."
@@ -598,11 +632,11 @@ msgstr ""
 "Para un proyecto nuevo y vacío, use ``session start`` sin ``--project``, "
 "luego importe medios y agregue clips como se describe en Edición."
 
-#: ../doc/agent_cli.rst:327
+#: ../agent_cli.rst:340
 msgid "Saving a project or a copy"
 msgstr "Guardar un proyecto o una copia"
 
-#: ../doc/agent_cli.rst:329
+#: ../agent_cli.rst:342
 msgid ""
 "Save to a new file, or create a separate version before making more "
 "changes::"
@@ -610,27 +644,48 @@ msgstr ""
 "Guarde en un archivo nuevo o cree una versión separada antes de hacer más "
 "cambios::"
 
-#: ../doc/agent_cli.rst:333
+#: ../agent_cli.rst:346
 msgid "To update an existing file, explicitly allow replacement::"
 msgstr ""
 "Para actualizar un archivo existente, permita explícitamente la "
 "sustitución::"
 
-#: ../doc/agent_cli.rst:337
+#: ../agent_cli.rst:350
 msgid ""
 "Always supply the destination path. Saving an ``.osp`` does not package all "
 "your source footage into that file; keep the referenced media available when"
-" moving or reopening the project."
+" moving or reopening the project. To collect a portable copy into a new "
+"directory::"
 msgstr ""
 "Siempre proporcione la ruta de destino. Guardar un archivo ``.osp`` no "
 "empaqueta todo su material fuente en ese archivo; mantenga los medios "
-"referenciados disponibles al mover o reabrir el proyecto."
+"referenciados disponibles al mover o reabrir el proyecto. Para recopilar una"
+" copia portátil en un nuevo directorio::"
 
-#: ../doc/agent_cli.rst:342
+#: ../agent_cli.rst:356
+msgid ""
+"The copy includes imported media, image sequences, and referenced effect "
+"assets, with relative paths and separate names for files from different "
+"source folders. Missing media fails before publishing the copy. Existing "
+"destination directories are never replaced. The live project and its unsaved"
+" edits remain unchanged; open the returned project path separately to "
+"continue there. Undo history is omitted from the copy so it cannot restore "
+"references to uncollected media."
+msgstr ""
+"La copia incluye medios importados, secuencias de imágenes y activos de "
+"efectos referenciados, con rutas relativas y nombres separados para archivos"
+" de diferentes carpetas fuente. La falta de medios falla antes de publicar "
+"la copia. Los directorios de destino existentes nunca se reemplazan. El "
+"proyecto activo y sus ediciones no guardadas permanecen sin cambios; abra la"
+" ruta del proyecto devuelta por separado para continuar allí. El historial "
+"de deshacer se omite en la copia para que no pueda restaurar referencias a "
+"medios no recopilados."
+
+#: ../agent_cli.rst:364
 msgid "Exporting a video"
 msgstr "Exportar un video"
 
-#: ../doc/agent_cli.rst:344
+#: ../agent_cli.rst:366
 msgid ""
 "Automate rendering and exporting from scripts or AI agents, using the "
 "project's settings or choosing a different output profile for each render. "
@@ -645,21 +700,51 @@ msgstr ""
 "continúe. Para renderizar un MP4 usando la resolución y la tasa de cuadros "
 "del proyecto::"
 
-#: ../doc/agent_cli.rst:351
+#: ../agent_cli.rst:373
 msgid ""
-"By default, OpenShot uses H.264 video and AAC audio. Replace the example "
-"path with your destination, using an existing folder and a new filename. "
-"Existing outputs are never overwritten. Exporting does not save your "
-"editable ``.osp`` project; use ``project save`` separately to keep your "
-"editing work."
+"By default, OpenShot uses H.264 video and AAC audio. ``--encoder auto`` "
+"prefers a GPU H.264 encoder that opens with the actual export settings. An "
+"explicitly selected CPU backend keeps the software default. Choose "
+"explicitly with::"
 msgstr ""
-"Por defecto, OpenShot usa video H.264 y audio AAC. Reemplace la ruta de "
-"ejemplo con su destino, usando una carpeta existente y un nombre de archivo "
-"nuevo. Los archivos de salida existentes nunca se sobrescriben. Exportar no "
-"guarda su proyecto editable ``.osp``; use ``project save`` por separado para"
-" conservar su trabajo de edición."
+"Por defecto, OpenShot usa video H.264 y audio AAC. ``--encoder auto`` "
+"prefiere un codificador H.264 GPU que se abre con la configuración real de "
+"exportación. Un backend CPU seleccionado explícitamente mantiene el valor "
+"predeterminado del software. Elija explícitamente con::"
 
-#: ../doc/agent_cli.rst:356
+#: ../agent_cli.rst:380
+msgid ""
+"``auto`` reports rejected GPU candidates and any software fallback in "
+"``encoder_selection``. ``gpu`` fails if no candidate works; it never "
+"silently switches to software. Explicit preset or JSON codec choices take "
+"precedence and retain their existing failure behavior. Validation opens the "
+"encoder and container in an isolated process without rendering frames or "
+"creating the output. This proves that the settings open, not that every "
+"rendered frame stays on the GPU; effects and platform interop may require "
+"CPU processing."
+msgstr ""
+"``auto`` informa candidatos GPU rechazados y cualquier fallback de software "
+"en ``encoder_selection``. ``gpu`` falla si ningún candidato funciona; nunca "
+"cambia silenciosamente a software. Las opciones explícitas de preset o codec"
+" JSON tienen prioridad y mantienen su comportamiento de fallo existente. La "
+"validación abre el codificador y contenedor en un proceso aislado sin "
+"renderizar fotogramas ni crear la salida. Esto prueba que la configuración "
+"se abre, no que cada fotograma renderizado permanezca en la GPU; efectos e "
+"interoperabilidad de plataforma pueden requerir procesamiento en CPU."
+
+#: ../agent_cli.rst:388
+msgid ""
+"Replace the example path with your destination, using an existing folder and"
+" a new filename. Existing outputs are never overwritten. Exporting does not "
+"save your editable ``.osp`` project; use ``project save`` separately to keep"
+" your editing work."
+msgstr ""
+"Reemplace la ruta de ejemplo con su destino, usando una carpeta existente y "
+"un nombre de archivo nuevo. Las salidas existentes nunca se sobrescriben. "
+"Exportar no guarda su proyecto editable ``.osp``; use ``project save`` por "
+"separado para conservar su trabajo de edición."
+
+#: ../agent_cli.rst:392
 msgid ""
 "The ``--wait`` option keeps the command running until the export completes "
 "or reports a failure. Review the finished video before sharing it."
@@ -668,11 +753,11 @@ msgstr ""
 "exportación se complete o reporte un fallo. Revise el video terminado antes "
 "de compartirlo."
 
-#: ../doc/agent_cli.rst:360
+#: ../agent_cli.rst:396
 msgid "Checking export progress"
 msgstr "Comprobando el progreso de la exportación"
 
-#: ../doc/agent_cli.rst:362
+#: ../agent_cli.rst:398
 msgid ""
 "Leave off ``--wait`` to start an export in the background. The response "
 "includes a job ID you can use to check its progress::"
@@ -681,7 +766,7 @@ msgstr ""
 "respuesta incluye un ID de trabajo que puede usar para verificar su "
 "progreso::"
 
-#: ../doc/agent_cli.rst:370
+#: ../agent_cli.rst:406
 msgid ""
 "Replace ``JOB_ID`` with the returned ID. If waiting times out, the export "
 "keeps running; check the same job instead of starting another export. To "
@@ -694,7 +779,7 @@ msgstr ""
 "JOB_ID``. Cada trabajo captura la línea de tiempo cuando comienza, por lo "
 "que las ediciones posteriores no cambian una exportación ya en curso."
 
-#: ../doc/agent_cli.rst:375
+#: ../agent_cli.rst:411
 msgid ""
 "Waiting defaults to 600 seconds; adjust this with ``--wait-timeout``. This "
 "is separate from the global per-request ``--timeout``. Export failures, "
@@ -705,11 +790,11 @@ msgstr ""
 "solicitud. Fallos en la exportación, cancelaciones y tiempos de espera "
 "terminan con estado 1 e incluyen detalles del trabajo."
 
-#: ../doc/agent_cli.rst:380
+#: ../agent_cli.rst:416
 msgid "Exporting in multiple profiles"
 msgstr "Exportar en múltiples perfiles"
 
-#: ../doc/agent_cli.rst:382
+#: ../agent_cli.rst:418
 msgid ""
 "Export the same timeline at different resolutions or aspect ratios by "
 "choosing an export profile for each output. **An export profile applies only"
@@ -724,12 +809,12 @@ msgstr ""
 "aspecto; un preajuste de exportación selecciona configuraciones de "
 "codificación como MP4/H.264."
 
-#: ../doc/agent_cli.rst:388
+#: ../agent_cli.rst:424
 msgid "Find the available profiles and inspect their settings::"
 msgstr ""
 "Encuentre los perfiles disponibles e inspeccione sus configuraciones::"
 
-#: ../doc/agent_cli.rst:394
+#: ../agent_cli.rst:430
 msgid ""
 "For example, export landscape versions at 720p and 1080p, then a square "
 "version at 1080 by 1080. These profiles all use 30 fps::"
@@ -737,7 +822,7 @@ msgstr ""
 "Por ejemplo, exporte versiones en formato horizontal a 720p y 1080p, luego "
 "una versión cuadrada a 1080 por 1080. Estos perfiles usan todos 30 fps::"
 
-#: ../doc/agent_cli.rst:401
+#: ../agent_cli.rst:437
 msgid ""
 "Use a different output filename for each version. Keep edits unchanged "
 "between jobs when you want matching versions. Changing aspect ratio can "
@@ -756,11 +841,11 @@ msgstr ""
 " la configuración de exportación a continuación para perfiles personalizados"
 " y opciones de codificación."
 
-#: ../doc/agent_cli.rst:409
+#: ../agent_cli.rst:445
 msgid "Batch exporting multiple projects"
 msgstr "Exportación por lotes de múltiples proyectos"
 
-#: ../doc/agent_cli.rst:411
+#: ../agent_cli.rst:447
 msgid ""
 "Reuse one headless session to render several saved projects in sequence. "
 "Open a project, export it with ``--wait``, then open the next project. The "
@@ -775,7 +860,7 @@ msgstr ""
 "``.osp``. Agregue ``--profile PROFILE_ID`` al comando de exportación para "
 "usar un perfil de salida para cada proyecto."
 
-#: ../doc/agent_cli.rst:417
+#: ../agent_cli.rst:453
 msgid ""
 "First run the matching automatic session-ID example above successfully, in "
 "the same terminal. It defines ``openshot`` and selects the new session. "
@@ -789,12 +874,12 @@ msgstr ""
 "tuyas. Usa nombres de salida distintos que no existan ya; los ejemplos "
 "verifican todos los destinos antes de iniciar el lote."
 
-#: ../doc/agent_cli.rst:446
+#: ../agent_cli.rst:482
 msgid "Linux Bash (the parentheses keep error handling local to the batch)::"
 msgstr ""
 "Linux Bash (los paréntesis mantienen el manejo de errores local al lote)::"
 
-#: ../doc/agent_cli.rst:467
+#: ../agent_cli.rst:503
 msgid ""
 "Both recipes stop the batch on a command failure and leave the session "
 "available for inspection. The wait limit here is 24 hours per export. A wait"
@@ -812,17 +897,17 @@ msgstr ""
 "del lote antes de continuar. Tras resolver un fallo, detén la sesión y "
 "limpia su variable de entorno cuando termines."
 
-#: ../doc/agent_cli.rst:475
+#: ../agent_cli.rst:511
 msgid "Choosing presets and encoding settings"
 msgstr "Elegir preajustes y configuraciones de codificación"
 
-#: ../doc/agent_cli.rst:477
+#: ../agent_cli.rst:513
 msgid "Discover the installed export presets and supported settings::"
 msgstr ""
 "Descubre los preajustes de exportación instalados y las configuraciones "
 "soportadas::"
 
-#: ../doc/agent_cli.rst:484
+#: ../agent_cli.rst:520
 msgid ""
 "Export also accepts ``--from-file FILE_ID`` with optional ``--create-"
 "custom``. Settings resolve in this order: project defaults, preset, advanced"
@@ -837,20 +922,31 @@ msgstr ""
 "bitrate, disposición/tasa/canales de audio, opciones nativas de códec, "
 "configuraciones de dispositivos hardware y conteo de hilos."
 
-#: ../doc/agent_cli.rst:490
+#: ../agent_cli.rst:526
 msgid "For example, select an encoder option through advanced JSON::"
 msgstr ""
 "Por ejemplo, selecciona una opción de codificador mediante JSON avanzado::"
 
-#: ../doc/agent_cli.rst:495
+#: ../agent_cli.rst:530
+msgid ""
+"This example uses the software H.264 encoder's ``preset`` option. Codec "
+"options differ between encoders; do not assume an option for a CPU encoder "
+"also applies to Vulkan or another hardware encoder."
+msgstr ""
+"Este ejemplo usa la opción ``preset`` del codificador H.264 por software. "
+"Las opciones de codec difieren entre codificadores; no asuma que una opción "
+"para un codificador CPU también aplica a Vulkan u otro codificador de "
+"hardware."
+
+#: ../agent_cli.rst:534
 msgid "Validating export settings"
 msgstr "Validando configuraciones de exportación"
 
-#: ../doc/agent_cli.rst:497
+#: ../agent_cli.rst:536
 msgid "Check settings before starting a render::"
 msgstr "Verifica las configuraciones antes de iniciar una renderización::"
 
-#: ../doc/agent_cli.rst:501
+#: ../agent_cli.rst:540
 msgid ""
 "Capabilities report compiled codec availability, not physical GPU "
 "availability. Validation goes further: it opens the encoders (including "
@@ -867,17 +963,17 @@ msgstr ""
 "``incompatible_export``, la explicación propia de FFmpeg, y la configuración"
 " a cambiar (``details.cause.path``)::"
 
-#: ../doc/agent_cli.rst:509
+#: ../agent_cli.rst:548
 msgid "The export worker runs the same check before rendering."
 msgstr ""
 "El trabajador de exportación realiza la misma verificación antes de "
 "renderizar."
 
-#: ../doc/agent_cli.rst:512
+#: ../agent_cli.rst:551
 msgid "Rendering a frame range"
 msgstr "Renderizando un rango de fotogramas"
 
-#: ../doc/agent_cli.rst:514
+#: ../agent_cli.rst:553
 msgid ""
 "Use ``--start-frame`` and ``--end-frame`` to render part of the timeline. "
 "Ranges are inclusive and one-based at the **export profile's FPS**. For "
@@ -888,15 +984,15 @@ msgstr ""
 "**perfil de exportación**. Por ejemplo, renderiza los primeros 90 fotogramas"
 " a 30 fps (tres segundos)::"
 
-#: ../doc/agent_cli.rst:521
+#: ../agent_cli.rst:560
 msgid "Audio-only exports and image sequences"
 msgstr "Exportaciones solo de audio y secuencias de imágenes"
 
-#: ../doc/agent_cli.rst:523
+#: ../agent_cli.rst:562
 msgid "Choose an output mode with advanced JSON::"
 msgstr "Elige un modo de salida con JSON avanzado::"
 
-#: ../doc/agent_cli.rst:528
+#: ../agent_cli.rst:567
 msgid ""
 "Image sequences require a new output directory. Existing outputs are never "
 "overwritten."
@@ -904,15 +1000,15 @@ msgstr ""
 "Las secuencias de imágenes requieren un nuevo directorio de salida. Las "
 "salidas existentes nunca se sobrescriben."
 
-#: ../doc/agent_cli.rst:532
+#: ../agent_cli.rst:571
 msgid "Editing"
 msgstr "Edición"
 
-#: ../doc/agent_cli.rst:535
+#: ../agent_cli.rst:574
 msgid "Adding clips and effects"
 msgstr "Añadiendo clips y efectos"
 
-#: ../doc/agent_cli.rst:537
+#: ../agent_cli.rst:576
 msgid ""
 "Use the IDs returned by import/add/list, and discover layer numbers with "
 "``project get``::"
@@ -920,7 +1016,7 @@ msgstr ""
 "Usa los IDs devueltos por import/add/list, y descubre los números de capa "
 "con ``project get``::"
 
-#: ../doc/agent_cli.rst:549
+#: ../agent_cli.rst:588
 msgid ""
 "Choose the project profile early when possible; populated projects also "
 "support profile changes through the existing FPS conversion and undo system."
@@ -937,11 +1033,35 @@ msgstr ""
 "video y audio, y sigue la ayuda del efecto para superposiciones "
 "transparentes y colocación de capas."
 
-#: ../doc/agent_cli.rst:556
+#: ../agent_cli.rst:595
+msgid "Inspecting and removing objects"
+msgstr "Inspección y eliminación de objetos"
+
+#: ../agent_cli.rst:597
+msgid ""
+"List objects to find their IDs, inspect them before editing, and use "
+"``properties`` to discover editable values::"
+msgstr ""
+"Liste objetos para encontrar sus IDs, inspecciónelos antes de editar y use "
+"``properties`` para descubrir valores editables::"
+
+#: ../agent_cli.rst:606
+msgid "To remove an effect, clip, or unused source from the project::"
+msgstr "Para eliminar un efecto, clip o fuente no usada del proyecto::"
+
+#: ../agent_cli.rst:612
+msgid ""
+"Removing a source does not delete the media from disk. A file cannot be "
+"removed while clips still reference it."
+msgstr ""
+"Eliminar una fuente no borra el medio del disco. Un archivo no puede "
+"eliminarse mientras clips aún lo referencien."
+
+#: ../agent_cli.rst:615
 msgid "Understanding clip timing"
 msgstr "Entendiendo la sincronización del clip"
 
-#: ../doc/agent_cli.rst:558
+#: ../agent_cli.rst:617
 msgid ""
 "The example keyframes assume a 30fps project and a clip trimmed at source "
 "10s. Position is in timeline seconds; start/end are source seconds, with end"
@@ -959,11 +1079,11 @@ msgstr ""
 "por lo que recortar el clip no mueve su primer fotograma clave visible al "
 "fotograma 1."
 
-#: ../doc/agent_cli.rst:565
+#: ../agent_cli.rst:624
 msgid "Changing properties"
 msgstr "Cambiando propiedades"
 
-#: ../doc/agent_cli.rst:567
+#: ../agent_cli.rst:626
 msgid ""
 "``set`` merges top-level properties. Scalars turn keyframed properties into "
 "constants. A supplied nested curve replaces that curve; use ``keyframe set``"
@@ -984,11 +1104,41 @@ msgstr ""
 "corrección cuando es posible. Los rangos de los deslizadores GUI son "
 "orientativos cuando el motor soporta valores más allá de ellos."
 
-#: ../doc/agent_cli.rst:576
+#: ../agent_cli.rst:635
+msgid "Clip labels and result IDs"
+msgstr "Etiquetas de clips e IDs de resultados"
+
+#: ../agent_cli.rst:637
+msgid ""
+"New clips use their source filename as the timeline label. Rename a clip "
+"with::"
+msgstr ""
+"Los clips nuevos usan el nombre de archivo fuente como etiqueta en la línea "
+"de tiempo. Renombre un clip con::"
+
+#: ../agent_cli.rst:641
+msgid ""
+"This changes only the clip label, not the source filename or shared text "
+"content. ``text.add`` returns its clip ID as ``id``, matching ``clip.add`` "
+"and making ``{\"$ref\":\"caption.id\"}`` usable in batches. The existing "
+"``clip.id`` field remains available for scripts using that form."
+msgstr ""
+"Esto cambia solo la etiqueta del clip, no el nombre de archivo fuente ni el "
+"contenido de texto compartido. ``text.add`` devuelve su ID de clip como "
+"``id``, coincidiendo con ``clip.add`` y haciendo que "
+"``{\"$ref\":\"caption.id\"}`` sea usable en lotes. El campo ``clip.id`` "
+"existente sigue disponible para scripts que usan esa forma."
+
+#: ../agent_cli.rst:647
 msgid "Adding fades"
 msgstr "Añadiendo fundidos"
 
-#: ../doc/agent_cli.rst:578
+#: ../agent_cli.rst:649
+msgid "Fade video or audio over the first and last half-second of a clip::"
+msgstr ""
+"Fundir video o audio durante el primer y último medio segundo de un clip::"
+
+#: ../agent_cli.rst:654
 msgid ""
 "``clip fade ID --in 0.5 --out 0.5`` calculates source-trim keyframe "
 "coordinates automatically. It replaces the alpha curve; ``--property volume "
@@ -1003,11 +1153,17 @@ msgstr ""
 " fotograma visible; el fundido de salida llega a cero en el último "
 "fotograma."
 
-#: ../doc/agent_cli.rst:584
+#: ../agent_cli.rst:660
 msgid "Splitting clips"
 msgstr "Dividiendo clips"
 
-#: ../doc/agent_cli.rst:586
+#: ../agent_cli.rst:662
+msgid "Split at a timeline position, using a time inside the clip::"
+msgstr ""
+"Dividir en una posición de la línea de tiempo, usando un tiempo dentro del "
+"clip::"
+
+#: ../agent_cli.rst:666
 msgid ""
 "``clip split ID --at 6.5`` uses timeline seconds, snaps to the nearest "
 "project frame, and keeps both halves. It retains source-coordinate curves "
@@ -1026,11 +1182,11 @@ msgstr ""
 "``{\"$ref\":\"cut.right.id\"}``. Los cortes rechazan puntos finales y pistas"
 " bloqueadas. Deshacer restaura el clip original en una sola transacción."
 
-#: ../doc/agent_cli.rst:595
+#: ../agent_cli.rst:675
 msgid "Clip menu presets"
 msgstr "Preajustes del menú de clips"
 
-#: ../doc/agent_cli.rst:597
+#: ../agent_cli.rst:677
 msgid ""
 "The editor's clip menu presets use the same code from the command line. Each"
 " command lists its presets in its help, and each one is a single undo step:"
@@ -1039,7 +1195,7 @@ msgstr ""
 "código que la línea de comandos. Cada comando lista sus ajustes "
 "preestablecidos en su ayuda, y cada uno es un solo paso de deshacer:"
 
-#: ../doc/agent_cli.rst:611
+#: ../agent_cli.rst:691
 msgid ""
 "Motion presets are relative to the clip's current transform. Look presets "
 "add or replace one effect, and ``none`` removes it. Speed and repeat retime "
@@ -1056,11 +1212,40 @@ msgstr ""
 "distribuir con ``clip set``, recortar con ``effects add Crop``. Los comandos"
 " también funcionan en ``edit apply`` y ``edit bulk``."
 
-#: ../doc/agent_cli.rst:621
+#: ../agent_cli.rst:699
+msgid "Adding transitions"
+msgstr "Agregar transiciones"
+
+#: ../agent_cli.rst:701
+msgid ""
+"For a simple fade, use ``clip fade`` above. For a wipe, supply a local "
+"grayscale mask image or SVG. Place the transition on the same layer as the "
+"clip you want to reveal, during that clip's visible range::"
+msgstr ""
+"Para una fundido simple, use ``clip fade`` arriba. Para un barrido, "
+"proporcione una máscara local en escala de grises o SVG. Coloque la "
+"transición en la misma capa que el clip que desea revelar, durante el rango "
+"visible de ese clip::"
+
+#: ../agent_cli.rst:709
+msgid ""
+"The default transition reveals the clip; add ``--reverse`` when creating it "
+"to hide the clip instead. To dissolve between two videos, overlap them on "
+"separate layers and fade the upper clip. Transitions also support the "
+"keyframe commands described below. See :ref:`transitions_ref` for choosing "
+"masks."
+msgstr ""
+"La transición predeterminada revela el clip; agregue ``--reverse`` al "
+"crearla para ocultar el clip en su lugar. Para disolver entre dos videos, "
+"superpóngalos en capas separadas y funda el clip superior. Las transiciones "
+"también soportan los comandos de fotogramas clave descritos abajo. Vea "
+":ref:`transitions_ref` para elegir máscaras."
+
+#: ../agent_cli.rst:716
 msgid "Adding and styling text"
 msgstr "Agregar y dar estilo al texto"
 
-#: ../doc/agent_cli.rst:623
+#: ../agent_cli.rst:718
 msgid ""
 "``text add`` creates a text and places it as a clip, using the same text as "
 "the editor's **Text** tool. Options you leave out use the editor's default "
@@ -1070,7 +1255,7 @@ msgstr ""
 "que la herramienta **Texto** del editor. Las opciones que omitas usarán el "
 "estilo predeterminado del editor:"
 
-#: ../doc/agent_cli.rst:637
+#: ../agent_cli.rst:732
 msgid ""
 "The words, font, size, alignment, box width and default colors belong to the"
 " text in Project Files and are shared by every clip that uses it, just like "
@@ -1097,7 +1282,7 @@ msgstr ""
 "``--background-corner`` redondea las esquinas del fondo y borde por esa "
 "cantidad de píxeles."
 
-#: ../doc/agent_cli.rst:647
+#: ../agent_cli.rst:742
 msgid ""
 "A text clip is an ordinary clip. Position, scale, rotation, opacity, timing,"
 " fades, motion presets and effects all use the normal ``clip`` commands. "
@@ -1116,7 +1301,7 @@ msgstr ""
 "propios colores de texto y los anchos de contorno y borde con los mismos "
 "comandos de fotogramas clave que cualquier otra propiedad:"
 
-#: ../doc/agent_cli.rst:659
+#: ../agent_cli.rst:754
 msgid ""
 "The animated properties are ``text_color``, ``text_background``, "
 "``text_stroke`` and ``text_border`` (colors, with ``.red``, ``.green``, "
@@ -1138,22 +1323,34 @@ msgstr ""
 "solo elimina la animación propia del clip. Para dar estilo a muchos textos a"
 " la vez, selecciónalos con ``{\"text\":true}``:"
 
-#: ../doc/agent_cli.rst:672
+#: ../agent_cli.rst:767
 msgid "Applying a batch of edits"
 msgstr "Aplicando un lote de ediciones"
 
-#: ../doc/agent_cli.rst:674
+#: ../agent_cli.rst:769
 msgid ""
-"``edit apply --json @edits.json --expect-revision 12`` accepts up to 256 "
-"ordered mutation commands, using dotted command names such as ``clip.set`` "
-"and ``effects.add`` (the older ``effect.add`` spelling also works)::"
+"Save the following array as ``edits.json``, replacing the media path and "
+"layer number for your project. A batch accepts up to 256 ordered mutation "
+"commands, using dotted command names such as ``clip.set`` and "
+"``effects.add`` (the older ``effect.add`` spelling also works)::"
 msgstr ""
-"``edit apply --json @edits.json --expect-revision 12`` acepta hasta 256 "
+"Guarde la siguiente matriz como ``edits.json``, reemplazando la ruta del "
+"medio y el número de capa para su proyecto. Un lote acepta hasta 256 "
 "comandos de mutación ordenados, usando nombres de comando con puntos como "
 "``clip.set`` y ``effects.add`` (la ortografía antigua ``effect.add`` también"
 " funciona)::"
 
-#: ../doc/agent_cli.rst:685
+#: ../agent_cli.rst:780
+msgid ""
+"Validate first, then apply. Replace ``12`` with the current revision from "
+"``project get``; use media at least 15 seconds long for this example's trim "
+"range::"
+msgstr ""
+"Valide primero, luego aplique. Reemplace ``12`` con la revisión actual de "
+"``project get``; use medios de al menos 15 segundos para el rango de recorte"
+" de este ejemplo::"
+
+#: ../agent_cli.rst:787
 msgid ""
 "The optional ``as`` binds a result for later commands in the same batch. A "
 "``{\"$ref\":\"shot.id\"}`` object substitutes that result's field. "
@@ -1179,11 +1376,31 @@ msgstr ""
 "ortografía con guion bajo de las banderas de shell (por ejemplo, ``--fps-"
 "num`` se convierte en ``fps_num``)."
 
-#: ../doc/agent_cli.rst:696
+#: ../agent_cli.rst:798
+msgid "Undoing and redoing edits"
+msgstr "Deshacer y rehacer ediciones"
+
+#: ../agent_cli.rst:800
+msgid "CLI edits share the selected session's undo history with the editor::"
+msgstr ""
+"Las ediciones CLI comparten el historial de deshacer de la sesión "
+"seleccionada con el editor::"
+
+#: ../agent_cli.rst:805
+msgid ""
+"Each command reverses or reapplies the most recent transaction. A successful"
+" ``edit apply`` or ``edit bulk`` batch is one transaction, so one undo "
+"reverses the whole batch."
+msgstr ""
+"Cada comando revierte o reaplica la transacción más reciente. Un lote "
+"exitoso de ``edit apply`` o ``edit bulk`` es una sola transacción, por lo "
+"que un deshacer revierte todo el lote."
+
+#: ../agent_cli.rst:809
 msgid "Validating batches and handling errors"
 msgstr "Validando lotes y manejando errores"
 
-#: ../doc/agent_cli.rst:698
+#: ../agent_cli.rst:811
 msgid ""
 "All commands in edit batches preflight against a detached project before any"
 " live updates. Invalid input leaves the live project and revision unchanged."
@@ -1199,11 +1416,11 @@ msgstr ""
 "Un tiempo de espera no implica cancelación, así que inspecciona el estado "
 "antes de reintentar mutaciones."
 
-#: ../doc/agent_cli.rst:705
+#: ../agent_cli.rst:818
 msgid "Precise keyframe editing"
 msgstr "Edición precisa de fotogramas clave"
 
-#: ../doc/agent_cli.rst:707
+#: ../agent_cli.rst:820
 msgid ""
 "``clip``, ``transition``, and ``effects`` support ``keyframe list``, "
 "``set``, ``remove``, ``clear``, ``transform``, ``copy``, and ``paste``. "
@@ -1228,7 +1445,7 @@ msgstr ""
 "identifican campos inválidos, sugieren nombres de propiedades cercanos y "
 "explican correcciones de coordenadas."
 
-#: ../doc/agent_cli.rst:717
+#: ../agent_cli.rst:830
 msgid ""
 "Choose coordinates explicitly with ``--space native|clip|timeline`` and "
 "``--unit frames|seconds``. All frames use project FPS and are 1-based; "
@@ -1250,7 +1467,7 @@ msgstr ""
 "animación, no a los fotogramas de medios seleccionados por una curva de "
 "remapeo de tiempo."
 
-#: ../doc/agent_cli.rst:725
+#: ../agent_cli.rst:838
 msgid ""
 "For a clip positioned at 5 seconds, trimmed at 2 seconds, in a 30 fps "
 "project, clip frame 1, timeline frame 151, and native frame 61 address the "
@@ -1267,15 +1484,15 @@ msgstr ""
 "coordenadas de clip/línea de tiempo no positivas. El antiguo ``--frame`` "
 "sigue significando un fotograma nativo y no puede combinarse con ``--at``."
 
-#: ../doc/agent_cli.rst:731
+#: ../agent_cli.rst:844
 msgid "Examples::"
 msgstr "Ejemplos::"
 
-#: ../doc/agent_cli.rst:743
+#: ../agent_cli.rst:856
 msgid "Interpolation, easing, and preview"
 msgstr "Interpolación, suavizado y vista previa"
 
-#: ../doc/agent_cli.rst:745
+#: ../agent_cli.rst:858
 msgid ""
 "Interpolation describes the segment **into the destination point**. Linear "
 "gives a steady rate between points. Constant holds the preceding value until"
@@ -1293,7 +1510,7 @@ msgstr ""
 " manejadores tal cual y elige un preajuste nombrado para un estilo "
 "específico."
 
-#: ../doc/agent_cli.rst:752
+#: ../agent_cli.rst:865
 msgid ""
 "Discover the same easing presets used by the editor's menus, without a "
 "session::"
@@ -1301,11 +1518,11 @@ msgstr ""
 "Descubre los mismos preajustes de suavizado usados por los menús del editor,"
 " sin una sesión::"
 
-#: ../doc/agent_cli.rst:756
+#: ../agent_cli.rst:869
 msgid "Apply a preset to the incoming segment by setting its destination::"
 msgstr "Aplica un preajuste al segmento entrante configurando su destino::"
 
-#: ../doc/agent_cli.rst:761
+#: ../agent_cli.rst:874
 msgid ""
 "The easing option implies Bezier. It sets the previous point's outgoing "
 "handle and the destination's incoming handle together, preserving other "
@@ -1324,14 +1541,14 @@ msgstr ""
 "nativos usados por la interpolación Bezier simple. Los preajustes de "
 "retroceso pueden sobrepasar los valores de los puntos finales."
 
-#: ../doc/agent_cli.rst:768
+#: ../agent_cli.rst:881
 msgid ""
 "Inspect motion **before rendering**, using the native curve evaluator::"
 msgstr ""
 "Inspecciona el movimiento **antes de renderizar**, usando el evaluador "
 "nativo de curvas::"
 
-#: ../doc/agent_cli.rst:773
+#: ../agent_cli.rst:886
 msgid ""
 "Preview is read-only and works identically for effects and transitions. It "
 "returns values and signed incoming_rate / outgoing_rate in property units "
@@ -1351,7 +1568,7 @@ msgstr ""
 "diferentes revelan un cambio de velocidad. La interpolación constante revela"
 " un salto en el destino."
 
-#: ../doc/agent_cli.rst:781
+#: ../agent_cli.rst:894
 msgid ""
 "Without a range, preview spans the curve's first and last points. Ranges are"
 " inclusive, with 17 evenly spaced samples by default (--count: 2–256). "
@@ -1371,7 +1588,7 @@ msgstr ""
 "fotogramas nativos reales; los segundos se ajustan a los fotogramas del "
 "proyecto como en la edición."
 
-#: ../doc/agent_cli.rst:789
+#: ../agent_cli.rst:902
 msgid ""
 "For advanced custom handles, both X and Y are normalized to the segment: X "
 "is a fraction of its frame span; Y is a fraction of its value change. The "
@@ -1390,7 +1607,7 @@ msgstr ""
 "tangente continua a través de los puntos circundantes. Los manejadores "
 "existentes se preservan al mover un punto."
 
-#: ../doc/agent_cli.rst:797
+#: ../agent_cli.rst:910
 msgid ""
 "Keyframe ranges are **inclusive**, unlike clip-selection time ranges. List "
 "emits ``points`` whose ``co.X`` values use the requested coordinate "
@@ -1411,7 +1628,7 @@ msgstr ""
 "el primer punto fuente seleccionado en ``--at`` sobre el objetivo. Otras "
 "curvas y objetos fuente permanecen sin cambios."
 
-#: ../doc/agent_cli.rst:805
+#: ../agent_cli.rst:918
 msgid ""
 "``transform`` applies a positive time scale around the first selected point,"
 " or ``--pivot``, followed by a signed ``--offset`` in the chosen unit. Frame"
@@ -1432,7 +1649,7 @@ msgstr ""
 "cambia solo los manejadores suministrados. La interpolación pertenece al "
 "punto de destino."
 
-#: ../doc/agent_cli.rst:813
+#: ../agent_cli.rst:926
 msgid ""
 "``clear`` retains a constant base point at native frame 1: specify "
 "``--value`` or sample the existing curve with ``--at`` (default native frame"
@@ -1445,11 +1662,11 @@ msgstr ""
 "constante, por lo que las adiciones posteriores de fotogramas clave siguen "
 "siendo válidas."
 
-#: ../doc/agent_cli.rst:818
+#: ../agent_cli.rst:931
 msgid "Selecting and editing many clips"
 msgstr "Seleccionar y editar muchos clips"
 
-#: ../doc/agent_cli.rst:820
+#: ../agent_cli.rst:933
 msgid ""
 "Use ``edit apply --dry-run`` to validate a batch without changing the "
 "project. Use ``edit bulk`` to repeat a small command template for each "
@@ -1460,11 +1677,11 @@ msgstr ""
 "clip seleccionado, con todos los cambios agrupados en un solo paso de "
 "deshacer."
 
-#: ../doc/agent_cli.rst:824
+#: ../agent_cli.rst:937
 msgid "First preview a selection::"
 msgstr "Primero previsualiza una selección::"
 
-#: ../doc/agent_cli.rst:828
+#: ../agent_cli.rst:941
 msgid ""
 "Selectors support ``ids`` (unique clip ID array), ``layer``, "
 "``start``/``end`` (timeline seconds), ``file_id``, ``effect`` (class name or"
@@ -1487,16 +1704,16 @@ msgstr ""
 "Las selecciones están limitadas a 256 clips y nunca se truncan "
 "silenciosamente."
 
-#: ../doc/agent_cli.rst:837
+#: ../agent_cli.rst:950
 msgid "For example, save this array as ``templates.json``::"
 msgstr "Por ejemplo, guarde esta matriz como ``templates.json``::"
 
-#: ../doc/agent_cli.rst:846
+#: ../agent_cli.rst:959
 msgid "Validate it, then apply against the revision returned by selection::"
 msgstr ""
 "Valídelo, luego aplíquelo contra la revisión devuelta por la selección::"
 
-#: ../doc/agent_cli.rst:851
+#: ../agent_cli.rst:964
 msgid ""
 "Existing-clip commands inherit ``id``; ``effects.add`` inherits ``clip_id``."
 " Omit these target parameters in templates. Effect edits must reference an "
@@ -1515,7 +1732,7 @@ msgstr ""
 "conjunto de IDs seleccionado está fijo antes de la expansión; los cambios en"
 " posición o efectos no modifican los objetivos restantes."
 
-#: ../doc/agent_cli.rst:858
+#: ../agent_cli.rst:971
 msgid ""
 "``clip set`` applies absolute properties; ``clip adjust`` applies "
 "``multiply`` then ``add`` to a numeric property or every value in a curve, "
@@ -1530,7 +1747,7 @@ msgstr ""
 "posiciones no negativas y volumen. Los campos estructurales permanecen "
 "protegidos."
 
-#: ../doc/agent_cli.rst:863
+#: ../agent_cli.rst:976
 msgid ""
 "Bulk operations reject empty selections, locked target tracks, and more than"
 " 256 expanded commands. Every expanded operation passes detached preflight "
@@ -1551,15 +1768,15 @@ msgstr ""
 "dejar una transacción parcial; el error informa las operaciones completadas "
 "y deshacer revierte ese grupo, como con ``edit apply``."
 
-#: ../doc/agent_cli.rst:872
+#: ../agent_cli.rst:985
 msgid "Profiles"
 msgstr "Perfiles"
 
-#: ../doc/agent_cli.rst:874
+#: ../agent_cli.rst:987
 msgid "Discover profiles and match imported video without guessing IDs::"
 msgstr "Descubrir perfiles y coincidir video importado sin adivinar IDs::"
 
-#: ../doc/agent_cli.rst:884
+#: ../agent_cli.rst:997
 msgid ""
 "Catalog entries include stable IDs, descriptions, dimensions, rational FPS, "
 "aspect ratios, and scan settings. List/search is paginated. Source matching "
@@ -1578,7 +1795,7 @@ msgstr ""
 "imágenes fijas y fuentes solo de audio no pueden definir un perfil de video."
 " La coincidencia usa el FPS declarado de la fuente."
 
-#: ../doc/agent_cli.rst:891
+#: ../agent_cli.rst:1004
 msgid ""
 "Custom settings are embedded in the saved project, including rational rates,"
 " so reopening does not require installing a separate profile file. Project "
@@ -1595,7 +1812,7 @@ msgstr ""
 "incluyendo posiciones sensibles al redondeo. La exportación puede "
 "seleccionar un perfil independientemente sin cambiar el proyecto."
 
-#: ../doc/agent_cli.rst:897
+#: ../agent_cli.rst:1010
 msgid ""
 "Saved undo history follows the editor's history-limit preference. The limit "
 "is a soft action budget: all records belonging to retained transactions are "
@@ -1610,24 +1827,32 @@ msgstr ""
 "parcial. Cero desactiva el historial guardado. El límite separado de "
 "solicitud por lotes de 256 comandos aún se aplica."
 
-#: ../doc/agent_cli.rst:903
+#: ../agent_cli.rst:1016
 msgid "Inspecting media and timelines"
 msgstr "Inspeccionando medios y líneas de tiempo"
 
-#: ../doc/agent_cli.rst:905
+#: ../agent_cli.rst:1018
 msgid ""
-"Inspect clip timing and track layout as text or JSON, or render images to "
-"review composition and framing before exporting."
+"Choose the review tool that fits the change. Text/JSON views report exact "
+"timing; contact sheets review composition and titles; zoomed timeline images"
+" expose clip boundaries and audio envelopes. Short or full exports are "
+"equally useful when you need to hear the mix, judge motion, or review the "
+"complete result. Images alone cannot establish whether a sound feels "
+"synchronized."
 msgstr ""
-"Inspeccione el tiempo del clip y la disposición de pistas como texto o JSON,"
-" o renderice imágenes para revisar la composición y el encuadre antes de "
-"exportar."
+"Elija la herramienta de revisión que se adapte al cambio. Las vistas de "
+"texto/JSON informan el tiempo exacto; las hojas de contacto revisan la "
+"composición y los títulos; las imágenes ampliadas de la línea de tiempo "
+"muestran los límites del clip y las envolventes de audio. Las exportaciones "
+"cortas o completas son igualmente útiles cuando necesita escuchar la mezcla,"
+" juzgar el movimiento o revisar el resultado completo. Las imágenes por sí "
+"solas no pueden determinar si un sonido está sincronizado."
 
-#: ../doc/agent_cli.rst:909
+#: ../agent_cli.rst:1025
 msgid "Timeline summaries"
 msgstr "Resúmenes de la línea de tiempo"
 
-#: ../doc/agent_cli.rst:911
+#: ../agent_cli.rst:1027
 msgid ""
 "Use a text view for a quick overview, or structured JSON for scripts and "
 "agents::"
@@ -1635,7 +1860,7 @@ msgstr ""
 "Use una vista de texto para una visión rápida, o JSON estructurado para "
 "scripts y agentes::"
 
-#: ../doc/agent_cli.rst:917
+#: ../agent_cli.rst:1033
 msgid ""
 "``timeline view`` defaults to compact text with used tracks, object IDs, "
 "timeline/source intervals, stream state, gain, and gaps/overlaps. Use "
@@ -1649,7 +1874,7 @@ msgstr ""
 "detalle, ``--format json`` para contexto estructurado, y ``--start/--end``, "
 "``--layer`` y paginación para enfocar el resultado."
 
-#: ../doc/agent_cli.rst:922
+#: ../agent_cli.rst:1038
 msgid ""
 "``timeline overview`` supplies compact structured context without image "
 "bytes: ordered IDs, sequence per track, timeline/source intervals, visible "
@@ -1673,11 +1898,11 @@ msgstr ""
 "explícitamente los mapeos de fuente inferidos. Use la revisión devuelta con "
 "``edit apply --expect-revision``."
 
-#: ../doc/agent_cli.rst:932
+#: ../agent_cli.rst:1048
 msgid "Frame previews and contact sheets"
 msgstr "Previsualizaciones de fotogramas y hojas de contacto"
 
-#: ../doc/agent_cli.rst:934
+#: ../agent_cli.rst:1050
 msgid ""
 "Render a single frame with ``thumbnail`` or sample a range with ``strip``. "
 "Use ``file`` to inspect source media and ``timeline`` to inspect the "
@@ -1687,7 +1912,7 @@ msgstr ""
 "``strip``. Use ``file`` para inspeccionar medios fuente y ``timeline`` para "
 "inspeccionar el video compuesto, incluyendo efectos y clips en capas::"
 
-#: ../doc/agent_cli.rst:943
+#: ../agent_cli.rst:1059
 msgid ""
 "Frame images default to 320x180 pixels; contact sheets default to 160x90 per"
 " tile, plus timecode labels. Use ``--width`` and ``--height`` to choose "
@@ -1703,11 +1928,11 @@ msgstr ""
 "previsualizaciones de fotogramas clave y video renderizado para evaluar el "
 "movimiento entre esas muestras."
 
-#: ../doc/agent_cli.rst:950
+#: ../agent_cli.rst:1066
 msgid "Timeline images"
 msgstr "Imágenes de la línea de tiempo"
 
-#: ../doc/agent_cli.rst:952
+#: ../agent_cli.rst:1068
 msgid ""
 "Capture the editor's track layout, including its ruler, thumbnails, effects,"
 " transitions, and waveforms::"
@@ -1715,7 +1940,7 @@ msgstr ""
 "Captura la disposición de las pistas del editor, incluyendo su regla, "
 "miniaturas, efectos, transiciones y formas de onda::"
 
-#: ../doc/agent_cli.rst:957
+#: ../agent_cli.rst:1073
 msgid ""
 "Specifying ``--output`` selects image format; ``--format image`` also "
 "selects it explicitly. The capture does not change the editor's viewport or "
@@ -1726,7 +1951,7 @@ msgstr ""
 "proyecto del editor. Las respuestas incluyen IDs de clips y tiempos junto "
 "con los límites en píxeles."
 
-#: ../doc/agent_cli.rst:961
+#: ../agent_cli.rst:1077
 msgid ""
 "Images default to 1280 pixels wide, with height fitted to used tracks. Use "
 "``--width``, ``--height``, or ``--all-tracks`` to adjust the layout, and "
@@ -1740,30 +1965,47 @@ msgstr ""
 " pistas y etiquetas. El rango de inicio/fin determina el zoom; ``--pixels-"
 "per-second`` deriva el ancho a partir del rango de tiempo."
 
-#: ../doc/agent_cli.rst:968
+#: ../agent_cli.rst:1084
 msgid "Audio waveform views"
 msgstr "Vistas de formas de onda de audio"
 
-#: ../doc/agent_cli.rst:970
+#: ../agent_cli.rst:1086
 msgid ""
 "Choose ``--mode waveforms`` to inspect audio envelopes on the timeline::"
 msgstr ""
 "Elige ``--mode waveforms`` para inspeccionar envolventes de audio en la "
 "línea de tiempo::"
 
-#: ../doc/agent_cli.rst:974
+#: ../agent_cli.rst:1090
 msgid ""
 "``--mode auto`` uses the existing cached waveform display; ``--mode "
 "thumbnails`` shows thumbnails instead. Waveforms represent source peak/RMS "
 "levels with clip volume and timing adjustments, before audio effects or "
-"mixing."
+"mixing. For close synchronization, narrow the range and increase the "
+"timeline scale::"
 msgstr ""
 "``--mode auto`` usa la visualización de forma de onda en caché existente; "
 "``--mode thumbnails`` muestra miniaturas en su lugar. Las formas de onda "
-"representan niveles pico/RMS de la fuente con ajustes de volumen y tiempo "
-"del clip, antes de efectos de audio o mezcla."
+"representan los niveles pico/RMS de la fuente con ajustes de volumen y "
+"tiempo del clip, antes de efectos de audio o mezcla. Para una sincronización"
+" precisa, reduzca el rango y aumente la escala de la línea de tiempo::"
 
-#: ../doc/agent_cli.rst:978
+#: ../agent_cli.rst:1098
+msgid ""
+"The overview reports source and project frame boundaries; the image helps "
+"align waveform onsets with clip edges. Use ``timeline thumbnail --frame N`` "
+"for an exact composed frame. Check the rendered sound with a short or full "
+"export as needed; ``--start-frame`` and ``--end-frame`` use the export FPS, "
+"with both ends inclusive."
+msgstr ""
+"La vista general informa los límites de fotogramas de la fuente y del "
+"proyecto; la imagen ayuda a alinear los inicios de la forma de onda con los "
+"bordes del clip. Use ``timeline thumbnail --frame N`` para un fotograma "
+"compuesto exacto. Verifique el sonido renderizado con una exportación corta "
+"o completa según sea necesario; ``--start-frame`` y ``--end-frame`` usan los"
+" FPS de exportación, con ambos extremos incluidos."
+
+#: ../agent_cli.rst:1103
 msgid ""
 "Uncached waveform extraction decodes whole sources, limited to 600 seconds "
 "per source and 1200 source-seconds per request. Narrowing the visible range "
@@ -1778,11 +2020,11 @@ msgstr ""
 " miniaturas. Las solicitudes posteriores pueden reutilizar formas de onda en"
 " caché."
 
-#: ../doc/agent_cli.rst:984
+#: ../agent_cli.rst:1109
 msgid "Image output and limits"
 msgstr "Salida de imagen y límites"
 
-#: ../doc/agent_cli.rst:986
+#: ../agent_cli.rst:1111
 msgid ""
 "Image paths must be new PNG files in existing directories. Images are "
 "limited to 4096 pixels per axis, 8,388,608 total pixels, and 64 contact-"
@@ -1793,7 +2035,7 @@ msgstr ""
 "totales y 64 muestras de hoja de contacto. Las solicitudes que excedan estos"
 " límites fallan antes de renderizar."
 
-#: ../doc/agent_cli.rst:990
+#: ../agent_cli.rst:1115
 msgid ""
 "Images are written to files; JSON responses include their paths and "
 "``image_bytes`` sizes. Inspection waits for the image to finish, and large "
@@ -1803,11 +2045,11 @@ msgstr ""
 " y tamaños en ``image_bytes``. La inspección espera a que la imagen termine,"
 " y las solicitudes grandes pueden ocupar brevemente el editor."
 
-#: ../doc/agent_cli.rst:995
+#: ../agent_cli.rst:1120
 msgid "Handling command timeouts"
 msgstr "Manejo de tiempos de espera de comandos"
 
-#: ../doc/agent_cli.rst:997
+#: ../agent_cli.rst:1122
 msgid ""
 "A request timeout does not mean a mutation failed. Use the operation ID in "
 "the error with ``operation get ID`` before retrying. ``operation list`` "
@@ -1830,3 +2072,72 @@ msgstr ""
 "un fallo ni evitan que un comando repetido aplique la misma edición "
 "nuevamente. Los trabajos de exportación tienen sus propios comandos de "
 "estado/lista."
+
+#~ msgid ""
+#~ "On a desktop, ``session show`` creates the editor in the same process and "
+#~ "keeps the live project, IDs, history, export jobs, and connection. Repeated "
+#~ "calls raise the existing window. ``session start --show`` opens it "
+#~ "immediately. Sessions started without a display, or with "
+#~ "``QT_QPA_PLATFORM=offscreen``/``minimal``, cannot later show a desktop "
+#~ "window. For those sessions, save and open the project in a new desktop "
+#~ "session. Once shown, close the session through the editor window."
+#~ msgstr ""
+#~ "En un escritorio, ``session show`` crea el editor en el mismo proceso y "
+#~ "mantiene el proyecto activo, IDs, historial, trabajos de exportación y "
+#~ "conexión. Llamadas repetidas elevan la ventana existente. ``session start "
+#~ "--show`` lo abre inmediatamente. Las sesiones iniciadas sin pantalla, o con "
+#~ "``QT_QPA_PLATFORM=offscreen``/``minimal``, no pueden mostrar luego una "
+#~ "ventana de escritorio. Para esas sesiones, guarde y abra el proyecto en una "
+#~ "nueva sesión de escritorio. Una vez mostrada, cierre la sesión desde la "
+#~ "ventana del editor."
+
+#~ msgid ""
+#~ "Always supply the destination path. Saving an ``.osp`` does not package all "
+#~ "your source footage into that file; keep the referenced media available when"
+#~ " moving or reopening the project."
+#~ msgstr ""
+#~ "Siempre proporcione la ruta de destino. Guardar un archivo ``.osp`` no "
+#~ "empaqueta todo su material fuente en ese archivo; mantenga los medios "
+#~ "referenciados disponibles al mover o reabrir el proyecto."
+
+#~ msgid ""
+#~ "By default, OpenShot uses H.264 video and AAC audio. Replace the example "
+#~ "path with your destination, using an existing folder and a new filename. "
+#~ "Existing outputs are never overwritten. Exporting does not save your "
+#~ "editable ``.osp`` project; use ``project save`` separately to keep your "
+#~ "editing work."
+#~ msgstr ""
+#~ "Por defecto, OpenShot usa video H.264 y audio AAC. Reemplace la ruta de "
+#~ "ejemplo con su destino, usando una carpeta existente y un nombre de archivo "
+#~ "nuevo. Los archivos de salida existentes nunca se sobrescriben. Exportar no "
+#~ "guarda su proyecto editable ``.osp``; use ``project save`` por separado para"
+#~ " conservar su trabajo de edición."
+
+#~ msgid ""
+#~ "``edit apply --json @edits.json --expect-revision 12`` accepts up to 256 "
+#~ "ordered mutation commands, using dotted command names such as ``clip.set`` "
+#~ "and ``effects.add`` (the older ``effect.add`` spelling also works)::"
+#~ msgstr ""
+#~ "``edit apply --json @edits.json --expect-revision 12`` acepta hasta 256 "
+#~ "comandos de mutación ordenados, usando nombres de comando con puntos como "
+#~ "``clip.set`` y ``effects.add`` (la ortografía antigua ``effect.add`` también"
+#~ " funciona)::"
+
+#~ msgid ""
+#~ "Inspect clip timing and track layout as text or JSON, or render images to "
+#~ "review composition and framing before exporting."
+#~ msgstr ""
+#~ "Inspeccione el tiempo del clip y la disposición de pistas como texto o JSON,"
+#~ " o renderice imágenes para revisar la composición y el encuadre antes de "
+#~ "exportar."
+
+#~ msgid ""
+#~ "``--mode auto`` uses the existing cached waveform display; ``--mode "
+#~ "thumbnails`` shows thumbnails instead. Waveforms represent source peak/RMS "
+#~ "levels with clip volume and timing adjustments, before audio effects or "
+#~ "mixing."
+#~ msgstr ""
+#~ "``--mode auto`` usa la visualización de forma de onda en caché existente; "
+#~ "``--mode thumbnails`` muestra miniaturas en su lugar. Las formas de onda "
+#~ "representan niveles pico/RMS de la fuente con ajustes de volumen y tiempo "
+#~ "del clip, antes de efectos de audio o mezcla."

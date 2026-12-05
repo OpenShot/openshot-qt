@@ -124,6 +124,14 @@ def isdeleted(obj):
     return not mod.isValid(obj)
 
 
+def delete(obj):
+    """Destroy the C++ side of a Qt object now, if it still exists."""
+    backend, mod = _load_sip_like()
+    if obj is None or mod is None or isdeleted(obj):
+        return
+    mod.delete(obj)
+
+
 def modifiers_has(modifiers, flag):
     """Return True if a modifier flag is set on a modifiers bitmask."""
     try:

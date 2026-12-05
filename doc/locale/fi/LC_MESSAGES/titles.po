@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,54 +20,50 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:23
+#: ../titles.rst:23
 msgid "Text & Titles"
 msgstr "Teksti & Otsikot"
 
-#: ../doc/titles.rst:25
+#: ../titles.rst:25
 msgid ""
-"Adding text overlays, lower thirds, and titles is an important aspect of "
-"video editing, and OpenShot comes with an easy-to-use Title Editor. Use the "
-"Title menu (located in the main menu of OpenShot) to launch the Title "
-"Editor. You can also use the keyboard shortcut :kbd:`Ctrl+T`."
+"For most headings, labels, and lower thirds, **edit text directly in the "
+"preview**. This is the recommended way to add text: type your words, adjust "
+"their style, and position them over your video."
 msgstr ""
-"Tekstikerrosten, alaotsikoiden ja otsikoiden lisääminen on tärkeä osa "
-"videoeditointia, ja OpenShot sisältää helppokäyttöisen otsikkotyökalun. "
-"Käytä Otsikko-valikkoa (sijaitsee OpenShotin päävalikossa) käynnistääksesi "
-"otsikkotyökalun. Voit myös käyttää pikanäppäintä :kbd:`Ctrl+T`."
+"Useimpiin otsikoihin, tunnisteisiin ja alateksteihin **muokkaa tekstiä "
+"suoraan esikatselussa**. Tämä on suositeltu tapa lisätä tekstiä: kirjoita "
+"sanasi, säädä tyyliä ja sijoita ne videosi päälle."
 
-# Translated with gpt-4.1-mini
-#: ../doc/titles.rst:29
+#: ../titles.rst:28
 msgid ""
-"Titles are simply vector image files with transparent backgrounds "
-"(``*.svg``). OpenShot comes with many easy-to-use templates, but you can "
-"also create your own or import new templates into OpenShot. These templates "
-"allow you to quickly change the text, font, size, color, and background "
-"color. You can also launch an advanced, external SVG editor for further "
-"customizations (if needed). Once the title is added to your project, drag "
-"and drop the title on a Track above a video clip. The transparent background"
-" will allow the video below to appear behind the text."
+"For timed subtitles or dialogue, use the :ref:`Caption effect "
+"<caption_effect_ref>`, which supports SRT and VTT captions and an editor for"
+" their timing. For more graphical designs, use :ref:`title templates "
+"<title_editor_ref>`: customizable layouts with text, shapes, and artwork. "
+"See :ref:`animated_titles_ref` for Blender-based 3D titles."
 msgstr ""
-"Otsikot ovat yksinkertaisesti vektorigrafiikkatiedostoja, joissa on "
-"läpinäkyvä tausta (``*.svg``). OpenShot sisältää monia helppokäyttöisiä "
-"malleja, mutta voit myös luoda omia tai tuoda uusia malleja OpenShotiin. "
-"Näillä malleilla voit nopeasti muuttaa tekstiä, fonttia, kokoa, väriä ja "
-"taustaväriä. Voit myös avata kehittyneen ulkoisen SVG-editorin "
-"lisämuokkauksia varten. Kun otsikko on lisätty projektiisi, vedä ja pudota "
-"se raidalle videoleikkeen yläpuolelle. Läpinäkyvä tausta sallii videon näkyä"
-" tekstin takana."
+"Aikataulutettuihin tekstityksiin tai dialogiin käytä :ref:`Tekstitys-efektiä"
+" <caption_effect_ref>`, joka tukee SRT- ja VTT-tekstityksiä sekä niiden "
+"ajoituksen muokkausta. Graafisempaan suunnitteluun käytä :ref:`otsikkopohjia"
+" <title_editor_ref>`: muokattavia asetteluja tekstillä, muodoilla ja "
+"grafiikalla. Katso :ref:`animated_titles_ref` Blender-pohjaisista "
+"3D-otsikoista."
 
-#: ../doc/titles.rst:38
+#: ../titles.rst:35
 msgid "Edit text directly in the preview"
 msgstr "Muokkaa tekstiä suoraan esikatselussa"
 
-#: ../doc/titles.rst:40
+#: ../titles.rst:37
 msgid ""
 "The quickest way to add text is to type it straight onto the video preview."
 msgstr ""
 "Nopein tapa lisätä tekstiä on kirjoittaa se suoraan videon esikatseluun."
 
-#: ../doc/titles.rst:42
+#: ../titles.rst:-1
+msgid "Timeline toolbar with the Tt Add Text button"
+msgstr "Aikajanan työkalupalkki, jossa on Tt Lisää teksti -painike"
+
+#: ../titles.rst:42
 msgid ""
 "Click **Tt** in the **Timeline** toolbar, choose **Title → Text**, or press "
 ":kbd:`Shift+T`. A text clip is added at the playhead, above the clips "
@@ -79,11 +75,11 @@ msgstr ""
 "leikkeiden päälle, ja sen paikkamerkkiteksti valitaan valmiiksi "
 "korvattavaksi kirjoittamalla."
 
-#: ../doc/titles.rst:45
+#: ../titles.rst:45
 msgid "Type your text. Press :kbd:`Shift+Enter` for a new line."
 msgstr "Kirjoita tekstisi. Paina :kbd:`Shift+Enter` uutta riviä varten."
 
-#: ../doc/titles.rst:46
+#: ../titles.rst:46
 msgid ""
 "Press :kbd:`Enter`, or click outside the text, to finish. Clicking anywhere "
 "else (the preview, the timeline, another dock), moving the playhead, or "
@@ -102,84 +98,96 @@ msgstr ""
 "juuri lisäämäsi tekstin (tai olemassa olevaa tekstiä muokatessasi "
 "hylätäksesi tämän muokkaussession)."
 
-#: ../doc/titles.rst:53
+#: ../titles.rst:53
 msgid ""
 "To edit an existing text, double-click it in the preview, select its clip "
 "and press :kbd:`Enter`, or right-click the clip and choose **Text → Edit "
-"Text**. All of its text is selected, so typing replaces it. Starting "
-"playback or seeking ends editing without keeping unfinished changes, so "
-"press :kbd:`Enter` first to keep them."
+"Text**. All of its text is selected, so typing replaces it."
 msgstr ""
-"Muokataksesi olemassa olevaa tekstiä kaksoisnapsauta sitä esikatselussa, "
-"valitse sen leike ja paina :kbd:`Enter`, tai napsauta leikkeen päällä hiiren"
-" oikealla ja valitse **Text → Edit Text**. Kaikki teksti valitaan, joten "
-"kirjoittaminen korvaa sen. Toiston aloittaminen tai siirtyminen lopettaa "
-"muokkauksen tallentamatta keskeneräisiä muutoksia, joten paina ensin "
-":kbd:`Enter` tallentaaksesi ne."
+"Muokataksesi olemassa olevaa tekstiä, kaksoisnapsauta sitä esikatselussa, "
+"valitse sen klippi ja paina :kbd:`Enter`, tai napsauta klippiä hiiren "
+"oikealla ja valitse **Teksti → Muokkaa tekstiä**. Kaikki teksti valitaan, "
+"joten kirjoittaminen korvaa sen."
 
-#: ../doc/titles.rst:61
+#: ../titles.rst:-1
+msgid ""
+"Editing a text clip directly in the Video Preview with the floating style "
+"bar visible"
+msgstr ""
+"Tekstiklipin muokkaus suoraan Videoesikatselussa kelluvan tyylipalkin "
+"ollessa näkyvissä"
+
+#: ../titles.rst:63
 msgid "Text style bar"
 msgstr "Tekstin tyylipalkki"
 
-#: ../doc/titles.rst:63
+#: ../titles.rst:65
 msgid "While you type, a small style bar floats over the video preview:"
 msgstr "Kirjoittaessasi pieni tyylipalkki kelluu videon esikatselun päällä:"
 
-#: ../doc/titles.rst:69
+#: ../titles.rst:-1
+msgid ""
+"Text style bar with font, size, bold, italic, color, alignment, and More "
+"controls"
+msgstr ""
+"Tekstityylipalkki, jossa fontti, koko, lihavointi, kursivointi, väri, tasaus"
+" ja Lisää-ohjaimet"
+
+#: ../titles.rst:74
 msgid "Control"
 msgstr "Ohjaus"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:69 ../doc/titles.rst:165 ../doc/titles.rst:184
-#: ../doc/titles.rst:306 ../doc/titles.rst:325
+#: ../titles.rst:74 ../titles.rst:179 ../titles.rst:198 ../titles.rst:320
+#: ../titles.rst:339
 msgid "Description"
 msgstr "Kuvaus"
 
-#: ../doc/titles.rst:71
+#: ../titles.rst:76
 msgid "Font"
 msgstr "Fontti"
 
-#: ../doc/titles.rst:71
+#: ../titles.rst:76
 msgid "The font family, from the fonts installed on your computer"
 msgstr "Fonttiperhe tietokoneellesi asennetuista fonteista"
 
-#: ../doc/titles.rst:72
+#: ../titles.rst:77
 msgid "Size"
 msgstr "Koko"
 
-#: ../doc/titles.rst:72
+#: ../titles.rst:77
 msgid "The font size, in project pixels"
 msgstr "Fontin koko projektin pikseleinä"
 
-#: ../doc/titles.rst:73
+#: ../titles.rst:78
 msgid "Bold / Italic"
 msgstr "Lihavoitu / Kursivoitu"
 
-#: ../doc/titles.rst:73
+#: ../titles.rst:78
 msgid "Toggle bold and italic for the whole text"
 msgstr "Vaihda lihavointi ja kursivointi koko tekstille"
 
-#: ../doc/titles.rst:74
+#: ../titles.rst:79
 msgid "Color"
 msgstr "Väri"
 
-#: ../doc/titles.rst:74
+#: ../titles.rst:79
 msgid "The text color (choose a transparent color to show only the outline)"
 msgstr "Tekstin väri (valitse läpinäkyvä väri näyttääksesi vain ääriviivat)"
 
-#: ../doc/titles.rst:75
+#: ../titles.rst:80
 msgid "Alignment"
 msgstr "Tasaus"
 
-#: ../doc/titles.rst:75
+#: ../titles.rst:80
 msgid "Align lines left, center or right inside the text box"
 msgstr "Tasaa rivit vasemmalle, keskelle tai oikealle tekstiruudussa"
 
-#: ../doc/titles.rst:76
+#: ../titles.rst:81
 msgid "More (…)"
 msgstr "Lisää (…)"
 
-#: ../doc/titles.rst:76
+#: ../titles.rst:81
 msgid ""
 "Open **Edit Style** for background, padding, rounded corners, outline, "
 "border, box width, and letter and line spacing"
@@ -188,7 +196,7 @@ msgstr ""
 "ääriviivalle, reunukselle, laatikon leveydelle sekä kirjainten ja rivien "
 "välille"
 
-#: ../doc/titles.rst:80
+#: ../titles.rst:85
 msgid ""
 "The style bar sits at the **top** of the video preview. If that would cover "
 "the text you are editing, it jumps to the **bottom** of the preview instead,"
@@ -203,11 +211,11 @@ msgstr ""
 " jälkeen). Tyylipalkki kelluu videon päällä, joten se ei koskaan muuta "
 "esikatselun kokoa. Tyylipalkin muutokset näkyvät videossa heti."
 
-#: ../doc/titles.rst:89
+#: ../titles.rst:94
 msgid "Edit Style"
 msgstr "Muokkaa tyyliä"
 
-#: ../doc/titles.rst:91
+#: ../titles.rst:96
 msgid ""
 "**Edit Style** has every text setting in one place. **Text** holds the "
 "words. **Font** has the style bar controls, the text outline (color and "
@@ -232,7 +240,14 @@ msgstr ""
 "uuden rivin ja **Peruuta** hylkää muutokset. **Palauta oletukset** palauttaa"
 " kaiken paitsi tekstin oletustyyliin."
 
-#: ../doc/titles.rst:100
+#: ../titles.rst:-1
+msgid ""
+"Edit Style dialog with text, font, outline, spacing, and background controls"
+msgstr ""
+"Muokkaa tyyliä -valintaikkuna, jossa teksti-, fontti-, ääriviiva-, väli- ja "
+"taustasäätimet"
+
+#: ../titles.rst:108
 msgid ""
 "**Line spacing** sets the distance between lines as a multiple of the normal"
 " distance: 1.0 is normal, 1.5 adds half a line of space, and values below "
@@ -252,7 +267,7 @@ msgstr ""
 "ääriviiva ja aseta tekstin värin läpinäkyvyys värivalitsimessa arvoon 0: "
 "vain ääriviiva piirretään ja video näkyy kirjainten läpi."
 
-#: ../doc/titles.rst:107
+#: ../titles.rst:115
 msgid ""
 "Select several text clips (or several texts in Project Files) and choose "
 "**Edit Style…** to change their style together. The text box is grayed out, "
@@ -264,7 +279,7 @@ msgstr ""
 "Tekstikenttä on harmaana, koska jokainen teksti säilyttää omat sanansa, ja "
 "vain tekemäsi asetukset sovelletaan kaikkiin."
 
-#: ../doc/titles.rst:111
+#: ../titles.rst:119
 msgid ""
 "To reset text clips without opening the dialog, right-click them and choose "
 "**Text → Reset Style**. Their font, size, colors and outlines return to the "
@@ -276,7 +291,7 @@ msgstr ""
 "ääriviivat palautuvat oletuksiin, kaikki värin tai ääriviivan avainkehykset "
 "poistetaan ja sanat säilyvät."
 
-#: ../doc/titles.rst:115
+#: ../titles.rst:123
 msgid ""
 "To give other text clips the same look, right-click a text clip and choose "
 "**Copy → Text Style**, then select the other text clips, right-click and "
@@ -295,7 +310,7 @@ msgstr ""
 "muihin leikketyyppeihin ei muuta mitään. **Copy → Keyframes → All** sisältää"
 " myös tekstileikkeen omat tekstin avainkehykset."
 
-#: ../doc/titles.rst:122
+#: ../titles.rst:130
 msgid ""
 "A new text starts with the style you used last (font, size, colors, outline,"
 " border and spacing), so a series of titles stays consistent. Without a "
@@ -305,11 +320,11 @@ msgstr ""
 "ääriviiva, reunus ja välit), joten otsikkosarja pysyy yhtenäisenä. Ilman "
 "aiempaa tekstiä se käyttää tietokoneellesi asennettua vakiotyyliä."
 
-#: ../doc/titles.rst:127
+#: ../titles.rst:135
 msgid "Project Files and Properties"
 msgstr "Projektitiedostot ja ominaisuudet"
 
-#: ../doc/titles.rst:129
+#: ../titles.rst:137
 msgid ""
 "Each text also appears in **Project Files**, with a thumbnail on black. Drag"
 " it onto the timeline like an image to use it again. Right-click it and "
@@ -324,7 +339,7 @@ msgstr ""
 "**Kopioi** avaa kopion, johon voi kirjoittaa, ja **Käytä** lisää sen uutena,"
 " itsenäisenä tekstinä."
 
-#: ../doc/titles.rst:134
+#: ../titles.rst:142
 msgid ""
 "The words, font, size, spacing, alignment, box width, padding and default "
 "colors belong to the text in Project Files, so editing them updates every "
@@ -340,7 +355,7 @@ msgstr ""
 "**Tekstiruudun leveys** ja **Tekstin taustan täyte**), ja muutokset näkyvät "
 "videossa heti (myös kirjoittaessasi)."
 
-#: ../doc/titles.rst:140
+#: ../titles.rst:148
 msgid ""
 "Text color, background, outline and border colors, outline and border "
 "widths, and corner radius can be animated on each clip with keyframes in "
@@ -359,7 +374,7 @@ msgstr ""
 " koon animointiin animoidaan leikkeen skaalausta. Kumoa ja Tee uudelleen "
 "toimivat kaikissa tekstimuutoksissa."
 
-#: ../doc/titles.rst:146
+#: ../titles.rst:154
 msgid ""
 "Text is saved in the project file and drawn by OpenShot's video library, so "
 "it needs no image files. Fonts come from your computer: to see the same text"
@@ -371,7 +386,7 @@ msgstr ""
 "nähdäksesi saman tekstin toisella tietokoneella, asenna samat fontit sinne. "
 "Yksi tyyli koskee kaikkia tekstin rivejä."
 
-#: ../doc/titles.rst:150
+#: ../titles.rst:158
 msgid ""
 "Text can also be added and styled from the command line; see "
 ":ref:`cli_text_ref`."
@@ -379,72 +394,85 @@ msgstr ""
 "Tekstiä voi myös lisätä ja muotoilla komentoriviltä; katso "
 ":ref:`cli_text_ref`."
 
-#: ../doc/titles.rst:152
+#: ../titles.rst:163
+msgid "Title Editor"
+msgstr "Otsikkoeditori"
+
+#: ../titles.rst:165
 msgid ""
-"The **Title** editor (SVG templates and animated titles) and **Captions** "
-"(timed subtitles) remain available for more elaborate designs."
+"Use :guilabel:`Title → Title` or press :kbd:`Ctrl+T` to open the Title "
+"Editor. Title templates are vector image files with transparent backgrounds "
+"(``*.svg``). Choose a template and change its text, font, size, and colors. "
+"For more customization, open it in an external SVG editor such as Inkscape. "
+"You can also create or import your own templates."
 msgstr ""
-"**Otsikko**-editori (SVG-mallit ja animoidut otsikot) sekä **Tekstitykset** "
-"(ajastetut tekstitykset) ovat edelleen käytettävissä monimutkaisempia "
-"suunnitelmia varten."
+"Käytä :guilabel:`Otsikko → Otsikko` tai paina :kbd:`Ctrl+T` avataksesi "
+"otsikkoeditorin. Otsikkopohjat ovat vektorikuvia, joissa on läpinäkyvä "
+"tausta (``*.svg``). Valitse pohja ja muuta sen tekstiä, fonttia, kokoa ja "
+"värejä. Lisämuokkaukseen avaa se ulkoisessa SVG-editorissa, kuten "
+"Inkscapessa. Voit myös luoda tai tuoda omia pohjiasi."
+
+#: ../titles.rst:170
+msgid ""
+"Once the title is added to your project, drag it onto a track above a video "
+"clip. Its transparent background allows the video below to appear behind the"
+" design."
+msgstr ""
+"Kun otsikko on lisätty projektiisi, vedä se videoklipin yläpuolella olevalle"
+" raidalle. Sen läpinäkyvä tausta sallii videon näkyä suunnittelun takana."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:157
-msgid "Overview"
-msgstr "Yleiskatsaus"
-
-# Translated with gpt-4.1-mini
-#: ../doc/titles.rst:165 ../doc/titles.rst:306
+#: ../titles.rst:179 ../titles.rst:320
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:165 ../doc/titles.rst:306
+#: ../titles.rst:179 ../titles.rst:320
 msgid "Name"
 msgstr "Nimi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167 ../doc/titles.rst:308
+#: ../titles.rst:181 ../titles.rst:322
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167 ../doc/titles.rst:308
+#: ../titles.rst:181 ../titles.rst:322
 msgid "Choose a Template"
 msgstr "Valitse malli"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167
+#: ../titles.rst:181
 msgid "Choose from any available vector title template"
 msgstr "Valitse käytettävissä olevista vektoripohjaisista otsikkomalleista"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "Preview Title"
 msgstr "Esikatsele otsikkoa"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "Preview your title as you make changes"
 msgstr "Esikatsele otsikkoa muokatessasi sitä"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169 ../doc/titles.rst:310
+#: ../titles.rst:183 ../titles.rst:324
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169 ../doc/titles.rst:310
+#: ../titles.rst:183 ../titles.rst:324
 msgid "Title Properties"
 msgstr "Otsikon ominaisuudet"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169
+#: ../titles.rst:183
 msgid ""
 "Change the text, font, size, colors, or edit in an advanced, external SVG "
 "image editor (such as Inkscape)"
@@ -453,27 +481,27 @@ msgstr ""
 "SVG-kuvankäsittelyohjelmassa (kuten Inkscape)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170 ../doc/titles.rst:311
+#: ../titles.rst:184 ../titles.rst:325
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170
+#: ../titles.rst:184
 msgid "Save"
 msgstr "Tallenna"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170
+#: ../titles.rst:184
 msgid "Save and add the title to your project"
 msgstr "Tallenna ja lisää otsikko projektiisi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:174
+#: ../titles.rst:188
 msgid "Title Templates"
 msgstr "Otsikkopohjat"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:176
+#: ../titles.rst:190
 msgid ""
 "OpenShot includes a variety of vector title templates that can be used to "
 "enhance your video projects. Below is a table listing the available titles "
@@ -484,122 +512,121 @@ msgstr ""
 "saatavilla olevat otsikot ja niiden kuvaukset:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:183
+#: ../titles.rst:197
 msgid "Title Name"
 msgstr "Otsikon nimi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:185
+#: ../titles.rst:199
 msgid "Bar 1"
 msgstr "Palkki 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:186
+#: ../titles.rst:200
 msgid "A simple bar with text centered."
 msgstr "Yksinkertainen palkki, jossa teksti on keskitetty."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:187
+#: ../titles.rst:201
 msgid "Bar 2"
 msgstr "Palkki 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:188
+#: ../titles.rst:202
 msgid "A simple bar, centered, with 2 lines of text."
 msgstr "Yksinkertainen palkki, keskitetty, jossa on kaksi tekstiriviä."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:189
+#: ../titles.rst:203
 msgid "Bar 3"
 msgstr "Palkki 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:190
+#: ../titles.rst:204
 msgid "Another variation of a simple bar with text, for lower 3rds."
 msgstr ""
 "Toinen versio yksinkertaisesta palkista tekstillä, käytettäväksi "
 "alalaidassa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:191
+#: ../titles.rst:205
 msgid "Box"
 msgstr "Laatikko"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:192
-#, fuzzy
+#: ../titles.rst:206
 msgid "A simple boxed title layout for centered text."
-msgstr "Yksinkertainen palkki, jossa teksti on keskitetty."
+msgstr "Yksinkertainen laatikkootsikko keskitetylle tekstille."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:193
+#: ../titles.rst:207
 msgid "Bubbles 1"
 msgstr "Kuplat 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:194
+#: ../titles.rst:208
 msgid "A title with bubble graphics for a playful look."
 msgstr "Otsikko, jossa on kuplagrafiikkaa leikkisän ilmeen luomiseksi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:195
+#: ../titles.rst:209
 msgid "Bubbles 2"
 msgstr "Kuplat 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:196
+#: ../titles.rst:210
 msgid "A different bubble design for a fun and creative title."
 msgstr "Eri kuplamalli hauskaa ja luovaa otsikkoa varten."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:197
+#: ../titles.rst:211
 msgid "Camera Border"
 msgstr "Kameran kehys"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:198
+#: ../titles.rst:212
 msgid "A border that mimics a camera viewfinder with centered text."
 msgstr "Kehys, joka jäljittelee kameran etsintä keskitetyn tekstin kanssa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:199
+#: ../titles.rst:213
 msgid "Cloud 1"
 msgstr "Pilvi 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:200
+#: ../titles.rst:214
 msgid "A title with a playful cloud graphic and text."
 msgstr "Otsikko, jossa on leikkisä pilvikuva ja teksti."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:201
+#: ../titles.rst:215
 msgid "Cloud 2"
 msgstr "Pilvi 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:202
+#: ../titles.rst:216
 msgid "Another playful cloud design with 3 clouds and text."
 msgstr "Toinen leikkisä pilvimalli, jossa on kolme pilveä ja tekstiä."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:203
+#: ../titles.rst:217
 msgid "Creative Commons 1"
 msgstr "Creative Commons 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:204
+#: ../titles.rst:218
 msgid "Contains text and icons for Creative Commons attribution."
 msgstr ""
 "Sisältää tekstiä ja kuvakkeita Creative Commons -tekijänoikeusmerkintää "
 "varten."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:205
+#: ../titles.rst:219
 msgid "Creative Commons 2"
 msgstr "Creative Commons 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:206
+#: ../titles.rst:220
 msgid ""
 "Another Creative Commons design with different styling plus website text."
 msgstr ""
@@ -607,144 +634,142 @@ msgstr ""
 "verkkosivustotekstillä."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:207
+#: ../titles.rst:221
 msgid "Film Rating 1"
 msgstr "Elokuvaluokitus 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:208
+#: ../titles.rst:222
 msgid "Displays a film rating for all audiences."
 msgstr "Näyttää elokuvaluokituksen kaikille yleisöille."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:209
+#: ../titles.rst:223
 msgid "Film Rating 2"
 msgstr "Elokuvaluokitus 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:210
+#: ../titles.rst:224
 msgid "Displays a film rating of \"R\" restricted."
 msgstr "Näyttää elokuvaluokituksen \"R\" (rajoitettu)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:211
+#: ../titles.rst:225
 msgid "Film Rating 3"
 msgstr "Elokuvaluokitus 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:212
+#: ../titles.rst:226
 msgid "Displays a film rating of \"G\" for general audiences."
 msgstr "Näyttää elokuvaluokituksen \"G\" (yleisölle sopiva)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:213
+#: ../titles.rst:227
 msgid "Film Rating 4"
 msgstr "Elokuvaluokitus 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:214
+#: ../titles.rst:228
 msgid "Displays a film rating of \"PG-13\", parents strongly cautioned."
 msgstr "Näyttää elokuvaluokituksen \"PG-13\", vanhempien tulee olla varovaisia."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:215
-#, fuzzy
+#: ../titles.rst:229
 msgid "Flare"
-msgstr "Heijastus"
+msgstr "Hehku"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:216
-#, fuzzy
+#: ../titles.rst:230
 msgid "A title with a bright flare effect for a cinematic look."
-msgstr "Otsikko savuefekteillä dramaattista ilmettä varten."
+msgstr "Otsikko kirkkaalla hehku-efektillä elokuvamaista ilmettä varten."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:217
+#: ../titles.rst:231
 msgid "Flames"
 msgstr "Liekit"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:218
+#: ../titles.rst:232
 msgid "A title with flame graphics for a fiery effect."
 msgstr "Otsikko, jossa on liekkigrafiikkaa tulisen vaikutelman luomiseksi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:219
+#: ../titles.rst:233
 msgid "Footer 1"
 msgstr "Alatunniste 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:220
+#: ../titles.rst:234
 msgid "A footer bar for lower thirds (left aligned)."
 msgstr "Alatunniste palkki alalaidassa (vasemmalle tasattu)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:221
+#: ../titles.rst:235
 msgid "Footer 2"
 msgstr "Alatunniste 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:222
+#: ../titles.rst:236
 msgid "A footer bar for lower thirds (center aligned)."
 msgstr "Alatunniste palkki alalaidassa (keskitetty)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:223
+#: ../titles.rst:237
 msgid "Footer 3"
 msgstr "Alatunniste 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:224
+#: ../titles.rst:238
 msgid "A footer bar for lower thirds (right aligned)."
 msgstr "Alatunniste palkki alalaidassa (oikealle tasattu)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:225
+#: ../titles.rst:239
 msgid "Gold 1"
 msgstr "Kulta 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:226
+#: ../titles.rst:240
 msgid "A title with a gold color scheme, centered with one line of text."
 msgstr "Otsikko kultaisella värimaailmalla, keskitetty yhdellä tekstirivillä."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:227
+#: ../titles.rst:241
 msgid "Gold 2"
 msgstr "Kulta 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:228
+#: ../titles.rst:242
 msgid "Another gold-themed title, centered with two lines of text."
 msgstr "Toinen kultateemainen otsikko, keskitetty kahdella tekstirivillä."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:229
+#: ../titles.rst:243
 msgid "Gold Bottom"
 msgstr "Kulta Alhaalla"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:230
+#: ../titles.rst:244
 msgid "Gold title positioned at the bottom of the screen."
 msgstr "Kultainen otsikko sijoitettuna näytön alareunaan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:231
+#: ../titles.rst:245
 msgid "Gold Top"
 msgstr "Kulta Ylhäällä"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:232
+#: ../titles.rst:246
 msgid "Gold title positioned at the top of the screen."
 msgstr "Kultainen otsikko sijoitettuna näytön yläreunaan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:233
+#: ../titles.rst:247
 msgid "Gray Box 1"
 msgstr "Harmaa laatikko 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:234
+#: ../titles.rst:248
 msgid ""
 "A simple gray box for highlighting text (one line of text, top-left "
 "aligned)."
@@ -753,12 +778,12 @@ msgstr ""
 " yläkulma)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:235
+#: ../titles.rst:249
 msgid "Gray Box 2"
 msgstr "Harmaa laatikko 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:236
+#: ../titles.rst:250
 msgid ""
 "A simple gray box for highlighting text (two lins of text, top-left "
 "aligned)."
@@ -767,12 +792,12 @@ msgstr ""
 "vasen yläkulma)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:237
+#: ../titles.rst:251
 msgid "Gray Box 3"
 msgstr "Harmaa laatikko 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:238
+#: ../titles.rst:252
 msgid ""
 "A simple gray box for highlighting text (one line of text, bottom-right "
 "aligned)."
@@ -781,12 +806,12 @@ msgstr ""
 "oikeassa alakulmassa)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:239
+#: ../titles.rst:253
 msgid "Gray Box 4"
 msgstr "Harmaa laatikko 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:240
+#: ../titles.rst:254
 msgid ""
 "A simple gray box for highlighting text (two lines of text, bottom-right "
 "aligned)."
@@ -795,72 +820,72 @@ msgstr ""
 "oikeassa alakulmassa)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:241
+#: ../titles.rst:255
 msgid "Header 1"
 msgstr "Otsikko 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:242
+#: ../titles.rst:256
 msgid "A header bar for titles or section headers (top-left aligned)."
 msgstr "Otsikkopalkki otsikoille tai osioiden otsikoille (vasen yläkulma)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:243
+#: ../titles.rst:257
 msgid "Header 2"
 msgstr "Otsikko 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:244
+#: ../titles.rst:258
 msgid "A header bar for titles or section headers (center aligned)."
 msgstr "Otsikkopalkki otsikoille tai osioiden otsikoille (keskitetty)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:245
+#: ../titles.rst:259
 msgid "Header 3"
 msgstr "Otsikko 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:246
+#: ../titles.rst:260
 msgid "A header bar for titles or section headers (top-right aligned)."
 msgstr "Otsikkopalkki otsikoille tai osioiden otsikoille (oikea yläkulma)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:247
+#: ../titles.rst:261
 msgid "OpenShot"
 msgstr "OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:248
+#: ../titles.rst:262
 msgid "A title featuring OpenShot branding."
 msgstr "Otsikko, jossa on OpenShot-brändäys."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:249
+#: ../titles.rst:263
 msgid "Oval 1"
 msgstr "Soikio 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:250
+#: ../titles.rst:264
 msgid "An oval shape for highlighting or decorative purposes, text centered."
 msgstr "Soikion muotoinen korostus- tai koriste-elementti, teksti keskitetty."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:251
+#: ../titles.rst:265
 msgid "Oval 2"
 msgstr "Soikio 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:252
+#: ../titles.rst:266
 msgid "Another oval design with a different style, text centered."
 msgstr "Toinen soikion muotoinen malli eri tyylillä, teksti keskitetty."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:253
+#: ../titles.rst:267
 msgid "Oval 3"
 msgstr "Soikio 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:254
+#: ../titles.rst:268
 msgid ""
 "Another oval design with two-lines of text, one at the top, one at the "
 "bottom."
@@ -869,168 +894,168 @@ msgstr ""
 "yksi alhaalla."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:255
+#: ../titles.rst:269
 msgid "Oval 4"
 msgstr "Soikio 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:256
+#: ../titles.rst:270
 msgid "Yet another oval design, with text centered plus refection."
 msgstr ""
 "Vielä yksi soikion muotoinen malli, teksti keskitetty ja heijastus mukana."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:257
+#: ../titles.rst:271
 msgid "Post it"
 msgstr "Post-it"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:258
+#: ../titles.rst:272
 msgid "Mimics a sticky note for annotations or reminders."
 msgstr "Jäljittelee muistilappua merkintöjä tai muistutuksia varten."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:259
+#: ../titles.rst:273
 msgid "Ribbon 1"
 msgstr "Nauha 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:260
+#: ../titles.rst:274
 msgid "A ribbon graphic with text."
 msgstr "Nauhakuva, jossa on tekstiä."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:261
+#: ../titles.rst:275
 msgid "Ribbon 2"
 msgstr "Nauha 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:262
+#: ../titles.rst:276
 msgid "Another ribbon design with text."
 msgstr "Toinen nauhamalli, jossa on tekstiä."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:263
+#: ../titles.rst:277
 msgid "Ribbon 3"
 msgstr "Nauha 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:264
+#: ../titles.rst:278
 msgid "A third variation of a ribbon design with text."
 msgstr "Kolmas nauhamallin variaatio, jossa on tekstiä."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:265
+#: ../titles.rst:279
 msgid "Smoke 1"
 msgstr "Savu 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:266
+#: ../titles.rst:280
 msgid "A title with smoke effects for a dramatic look."
 msgstr "Otsikko savuefekteillä dramaattista ilmettä varten."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:267
+#: ../titles.rst:281
 msgid "Smoke 2"
 msgstr "Savu 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:268
+#: ../titles.rst:282
 msgid "Another smoke design with a different style."
 msgstr "Toinen savumalli eri tyylillä."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:269
+#: ../titles.rst:283
 msgid "Smoke 3"
 msgstr "Savu 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:270
+#: ../titles.rst:284
 msgid "A third variation of smoke effects."
 msgstr "Kolmas savuefektien variaatio."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:271
+#: ../titles.rst:285
 msgid "Solid Color"
 msgstr "Yhtenäinen väri"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:272
+#: ../titles.rst:286
 msgid "A full-screen color background for various uses."
 msgstr "Koko näytön värillinen tausta erilaisiin käyttötarkoituksiin."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:273
+#: ../titles.rst:287
 msgid "Standard 1"
 msgstr "Vakio 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:274
+#: ../titles.rst:288
 msgid "A standard title design for general purposes (two lines centered)."
 msgstr "Vakiootsikkosuunnittelu yleiskäyttöön (kaksi keskitettyä riviä)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:275
+#: ../titles.rst:289
 msgid "Standard 2"
 msgstr "Vakio 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:276
+#: ../titles.rst:290
 msgid ""
 "Another standard title with a different style (one line of text plus "
 "reflection)."
 msgstr "Toinen vakiootsikko eri tyylillä (yksi tekstirivi ja heijastus)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:277
+#: ../titles.rst:291
 msgid "Standard 3"
 msgstr "Vakio 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:278
+#: ../titles.rst:292
 msgid "A third variation of a standard title (three lines of text)."
 msgstr "Kolmas vakiootsikon variaatio (kolme tekstiriviä)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:279
+#: ../titles.rst:293
 msgid "Standard 4"
 msgstr "Vakio 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:280
+#: ../titles.rst:294
 msgid "Yet another standard title design (four lines of text)."
 msgstr "Vielä yksi vakiootsikkosuunnittelu (neljä tekstiriviä)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:281
+#: ../titles.rst:295
 msgid "Sunset"
 msgstr "Auringonlasku"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:282
+#: ../titles.rst:296
 msgid "A title with sunset gradient for a warm, end-of-day theme."
 msgstr ""
 "Otsikko auringonlaskun liukuvärillä lämpimään, päivän päättymisen teemaan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:283
+#: ../titles.rst:297
 msgid "TV Rating"
 msgstr "TV-luokitus"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:284
+#: ../titles.rst:298
 msgid ""
 "Displays TV ratings badge such as \"G\" and \"PG\" (for the corner of the "
 "screen)."
 msgstr "Näyttää TV-luokituksen tunnuksen, kuten \"G\" ja \"PG\" (näytön kulmassa)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:288
+#: ../titles.rst:302
 msgid "Custom Title Templates"
 msgstr "Mukautetut otsikkopohjat"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:289
+#: ../titles.rst:303
 msgid ""
 "OpenShot can use any vector SVG image file as a custom title template in the"
 " :guilabel:`Title Editor` dialog. Just add an SVG image file to your "
@@ -1048,7 +1073,7 @@ msgstr ""
 " otsikko**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:293
+#: ../titles.rst:307
 msgid ""
 "Note: These SVG templates are only used by the :guilabel:`Title Editor` "
 "dialog, and not :guilabel:`Animated Title` dialog."
@@ -1057,12 +1082,12 @@ msgstr ""
 "-valintaikkuna, ei :guilabel:`Animated Title` -valintaikkuna."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:298
+#: ../titles.rst:312
 msgid "3D Animated Titles"
 msgstr "3D-animoidut otsikot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:299
+#: ../titles.rst:313
 msgid ""
 "Adding a 3D animated title is just as easy, using our **Animated Title** "
 "dialog. Use the Title menu (located in the main menu of OpenShot) to launch "
@@ -1077,32 +1102,32 @@ msgstr ""
 "ominaisuus toimii OpenShotissa. Katso :ref:`blender_install_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:308
+#: ../titles.rst:322
 msgid "Choose from any available 3D title templates"
 msgstr "Valitse mistä tahansa saatavilla olevista 3D-otsikkopohjista"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:310
+#: ../titles.rst:324
 msgid "Change the text, colors, and advanced properties"
 msgstr "Muuta tekstiä, värejä ja edistyneitä ominaisuuksia"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:311
+#: ../titles.rst:325
 msgid "Render"
 msgstr "Renderöi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:311
+#: ../titles.rst:325
 msgid "Render the 3D animation, and add it to your project"
 msgstr "Renderöi 3D-animaatio ja lisää se projektiisi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:315
+#: ../titles.rst:329
 msgid "3D Animated Templates"
 msgstr "3D-animoidut pohjat"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:317
+#: ../titles.rst:331
 msgid ""
 "OpenShot includes a variety of 3D animated templates that can be used to add"
 " dynamic and engaging elements to your video projects. Below is a table "
@@ -1113,27 +1138,27 @@ msgstr ""
 "taulukko, jossa on saatavilla olevat pohjat ja niiden kuvaukset:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:324
+#: ../titles.rst:338
 msgid "Template Name"
 msgstr "Pohjan nimi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:326
+#: ../titles.rst:340
 msgid "Blinds (Two Titles)"
 msgstr "Sälekaihtimet (kaksi otsikkoa)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:327
+#: ../titles.rst:341
 msgid "An animation featuring a blinds effect."
 msgstr "Animaatio, jossa on sälekaihtimien efekti."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:328
+#: ../titles.rst:342
 msgid "Blur"
 msgstr "Sumentuma"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:329
+#: ../titles.rst:343
 msgid ""
 "A template that blurs text in and out, providing a smooth transition effect."
 msgstr ""
@@ -1141,12 +1166,12 @@ msgstr ""
 "siirtymäefektin."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:330
+#: ../titles.rst:344
 msgid "Color Tiles"
 msgstr "Värilaatat"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:331
+#: ../titles.rst:345
 msgid ""
 "An animation with changing colors, suitable for vibrant and dynamic titles."
 msgstr ""
@@ -1154,12 +1179,12 @@ msgstr ""
 "otsikoille."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:332
+#: ../titles.rst:346
 msgid "Dissolving Text"
 msgstr "Hajoava teksti"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:333
+#: ../titles.rst:347
 msgid ""
 "A dissolve effect that turns any text into particles which get blown away by"
 " the wind."
@@ -1168,106 +1193,106 @@ msgstr ""
 "pois."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:334
+#: ../titles.rst:348
 msgid "World Map"
 msgstr "Maailmankartta"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:335
+#: ../titles.rst:349
 msgid "A template featuring a rotating Earth between 2 locations."
 msgstr "Pohja, jossa pyörii maapallo kahden sijainnin välillä."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:336
+#: ../titles.rst:350
 msgid "Exploding Text"
 msgstr "Räjähtävä teksti"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:337
+#: ../titles.rst:351
 msgid ""
 "An animation where the title explode into pieces, adding dramatic impact."
 msgstr ""
 "Animaatio, jossa otsikko räjähtää paloiksi, lisäten dramaattista vaikutusta."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:338
+#: ../titles.rst:352
 msgid "Fly Towards Camera"
 msgstr "Lennä kohti kameraa"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:339
+#: ../titles.rst:353
 msgid "A fly-by animation with a single title zooming past the screen."
 msgstr "Lennä ohi -animaatio, jossa yksittäinen otsikko zoomaa ruudun ohi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:340
+#: ../titles.rst:354
 msgid "Fly Towards Camera (Two Titles)"
 msgstr "Lennä kohti kameraa (kaksi otsikkoa)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:341
+#: ../titles.rst:355
 msgid "Similar to Fly By 1, but with two titles flying by."
 msgstr "Samankaltainen kuin Fly By 1, mutta kaksi otsikkoa lentää ohi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:342
+#: ../titles.rst:356
 msgid "Glare"
 msgstr "Heijastus"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:343
+#: ../titles.rst:357
 msgid "An animation with a glare effect, adding a bright, reflective look."
 msgstr ""
 "Animaatio, jossa on heijastusefekti, lisäten kirkkaan ja heijastavan ilmeen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:344
+#: ../titles.rst:358
 msgid "Glass Slider"
 msgstr "Lasiliukusäädin"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:345
+#: ../titles.rst:359
 msgid "A sliding glass effect, providing a modern and sleek transition."
 msgstr "Liukuva lasiefekti, joka tarjoaa modernin ja tyylikkään siirtymän."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:346
+#: ../titles.rst:360
 msgid "Lens Flare"
 msgstr "Linssihehku"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:347
+#: ../titles.rst:361
 msgid "An animation featuring a lens flare, adding a cinematic touch."
 msgstr "Animaatio, jossa on linssihehku, lisäten elokuvamaista tunnelmaa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:348
+#: ../titles.rst:362
 msgid "Magic Wand"
 msgstr "Taikasauva"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:349
+#: ../titles.rst:363
 msgid "A whimsical magic wand effect, ideal for magical or fantasy themes."
 msgstr ""
 "Leikkisä taikasauvaefekti, ihanteellinen maagisiin tai fantasia-aiheisiin."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:350
+#: ../titles.rst:364
 msgid "Neon Curves"
 msgstr "Neonkaaret"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:351
+#: ../titles.rst:365
 msgid "An animation with neon curves, creating a futuristic and vibrant look."
 msgstr "Animaatio neonkaarilla, luoden futuristisen ja elävän ilmeen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:352
+#: ../titles.rst:366
 msgid "Picture Frames (4 pictures)"
 msgstr "Kehykset (4 kuvaa)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:353
+#: ../titles.rst:367
 msgid ""
 "A template featuring four picture frames, suitable for showcasing images or "
 "video clips."
@@ -1276,32 +1301,32 @@ msgstr ""
 "esittelyyn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:354
+#: ../titles.rst:368
 msgid "Rotate 360"
 msgstr "Kierrä 360"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:355
+#: ../titles.rst:369
 msgid "A 360-degree rotation effect, providing a dynamic title animation."
 msgstr "360 asteen kiertoefekti, joka tarjoaa dynaamisen otsikkoanimaation."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:356
+#: ../titles.rst:370
 msgid "Slide Left to Right"
 msgstr "Liuku vasemmalta oikealle"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:357
+#: ../titles.rst:371
 msgid "A sliding effect where titles move from left to right."
 msgstr "Liukuva efekti, jossa otsikot liikkuvat vasemmalta oikealle."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:358
+#: ../titles.rst:372
 msgid "Snow"
 msgstr "Lumi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:359
+#: ../titles.rst:373
 msgid ""
 "An animation with falling snow particles, perfect for winter or holiday "
 "themes."
@@ -1309,35 +1334,35 @@ msgstr ""
 "Animaatio putoavista lumihiutaleista, täydellinen talvi- tai juhlateemoihin."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:360
+#: ../titles.rst:374
 msgid "Space Movie Intro"
 msgstr "Avaruuselokuvan intro"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:361
+#: ../titles.rst:375
 msgid "A cinematic space-themed intro, ideal for epic or sci-fi projects."
 msgstr ""
 "Elokuvamainen avaruusteemainen intro, ihanteellinen eeppisiin tai scifi-"
 "projekteihin."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:362
+#: ../titles.rst:376
 msgid "Wireframe Text"
 msgstr "Verkkokehysteksti"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:363
+#: ../titles.rst:377
 msgid "An animation with wireframe text, adding a technical or digital look."
 msgstr ""
 "Animaatio verkkokehystekstillä, lisäten teknisen tai digitaalisen ilmeen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:364
+#: ../titles.rst:378
 msgid "Zoom to Clapboard"
 msgstr "Zoomaa klappilautaan"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:365
+#: ../titles.rst:379
 msgid ""
 "A zoom title with a clapboard, perfect for film or video production themes."
 msgstr ""
@@ -1345,12 +1370,12 @@ msgstr ""
 "videotuotantoteemoihin."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:368
+#: ../titles.rst:382
 msgid "Importing Text"
 msgstr "Tekstin tuonti"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:370
+#: ../titles.rst:384
 msgid ""
 "You can generate text & titles in many different programs, such as Blender, "
 "Inkscape, Krita, Gimp, etc... Before you can import text into OpenShot, you "
@@ -1363,7 +1388,7 @@ msgstr ""
 "joka sisältää **läpinäkyvän taustan** ja **alfakanavan**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:374
+#: ../titles.rst:388
 msgid ""
 "The ``SVG`` format is a great choice for vector graphics (curves, shapes, "
 "text effects and paths), however it is **not** always 100% compatible with "
@@ -1382,7 +1407,7 @@ msgstr ""
 "kuvia."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:379
+#: ../titles.rst:393
 msgid ""
 "For information on importing animated sequences into OpenShot, please see "
 ":ref:`animation_image_seq_ref`."
@@ -1391,12 +1416,12 @@ msgstr ""
 ":ref:`animation_image_seq_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:382
+#: ../titles.rst:396
 msgid "Installing Inkscape"
 msgstr "Inkscapen asennus"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:384
+#: ../titles.rst:398
 msgid ""
 "The :guilabel:`Advanced Editor` feature in the :guilabel:`Title Editor` "
 "dialog requires the latest version of Inkscape "
@@ -1411,12 +1436,12 @@ msgstr ""
 "Asetuksista."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:391
+#: ../titles.rst:405
 msgid "Installing Blender"
 msgstr "Blenderin asennus"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:393
+#: ../titles.rst:407
 msgid ""
 "The :guilabel:`Animated Title` feature in OpenShot requires the latest "
 "version of Blender (https://www.blender.org/download/) be installed and the "
@@ -1433,7 +1458,7 @@ msgstr ""
 " yhteensopivia OpenShot Video Editorin kanssa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:399
+#: ../titles.rst:413
 msgid ""
 "For a detailed guide on how to install these dependencies, see `Blender & "
 "Inkscape Guide <https://github.com/OpenShot/openshot-qt/wiki/Blender-and-"
@@ -1442,6 +1467,63 @@ msgstr ""
 "Yksityiskohtaisen asennusoppaan näiden riippuvuuksien asentamiseen löydät "
 "osoitteesta `Blender & Inkscape Guide <https://github.com/OpenShot/openshot-"
 "qt/wiki/Blender-and-Inkscape-Guide>`_."
+
+#~ msgid ""
+#~ "Adding text overlays, lower thirds, and titles is an important aspect of "
+#~ "video editing, and OpenShot comes with an easy-to-use Title Editor. Use the "
+#~ "Title menu (located in the main menu of OpenShot) to launch the Title "
+#~ "Editor. You can also use the keyboard shortcut :kbd:`Ctrl+T`."
+#~ msgstr ""
+#~ "Tekstikerrosten, alaotsikoiden ja otsikoiden lisääminen on tärkeä osa "
+#~ "videoeditointia, ja OpenShot sisältää helppokäyttöisen otsikkotyökalun. "
+#~ "Käytä Otsikko-valikkoa (sijaitsee OpenShotin päävalikossa) käynnistääksesi "
+#~ "otsikkotyökalun. Voit myös käyttää pikanäppäintä :kbd:`Ctrl+T`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Titles are simply vector image files with transparent backgrounds "
+#~ "(``*.svg``). OpenShot comes with many easy-to-use templates, but you can "
+#~ "also create your own or import new templates into OpenShot. These templates "
+#~ "allow you to quickly change the text, font, size, color, and background "
+#~ "color. You can also launch an advanced, external SVG editor for further "
+#~ "customizations (if needed). Once the title is added to your project, drag "
+#~ "and drop the title on a Track above a video clip. The transparent background"
+#~ " will allow the video below to appear behind the text."
+#~ msgstr ""
+#~ "Otsikot ovat yksinkertaisesti vektorigrafiikkatiedostoja, joissa on "
+#~ "läpinäkyvä tausta (``*.svg``). OpenShot sisältää monia helppokäyttöisiä "
+#~ "malleja, mutta voit myös luoda omia tai tuoda uusia malleja OpenShotiin. "
+#~ "Näillä malleilla voit nopeasti muuttaa tekstiä, fonttia, kokoa, väriä ja "
+#~ "taustaväriä. Voit myös avata kehittyneen ulkoisen SVG-editorin "
+#~ "lisämuokkauksia varten. Kun otsikko on lisätty projektiisi, vedä ja pudota "
+#~ "se raidalle videoleikkeen yläpuolelle. Läpinäkyvä tausta sallii videon näkyä"
+#~ " tekstin takana."
+
+#~ msgid ""
+#~ "To edit an existing text, double-click it in the preview, select its clip "
+#~ "and press :kbd:`Enter`, or right-click the clip and choose **Text → Edit "
+#~ "Text**. All of its text is selected, so typing replaces it. Starting "
+#~ "playback or seeking ends editing without keeping unfinished changes, so "
+#~ "press :kbd:`Enter` first to keep them."
+#~ msgstr ""
+#~ "Muokataksesi olemassa olevaa tekstiä kaksoisnapsauta sitä esikatselussa, "
+#~ "valitse sen leike ja paina :kbd:`Enter`, tai napsauta leikkeen päällä hiiren"
+#~ " oikealla ja valitse **Text → Edit Text**. Kaikki teksti valitaan, joten "
+#~ "kirjoittaminen korvaa sen. Toiston aloittaminen tai siirtyminen lopettaa "
+#~ "muokkauksen tallentamatta keskeneräisiä muutoksia, joten paina ensin "
+#~ ":kbd:`Enter` tallentaaksesi ne."
+
+#~ msgid ""
+#~ "The **Title** editor (SVG templates and animated titles) and **Captions** "
+#~ "(timed subtitles) remain available for more elaborate designs."
+#~ msgstr ""
+#~ "**Otsikko**-editori (SVG-mallit ja animoidut otsikot) sekä **Tekstitykset** "
+#~ "(ajastetut tekstitykset) ovat edelleen käytettävissä monimutkaisempia "
+#~ "suunnitelmia varten."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Overview"
+#~ msgstr "Yleiskatsaus"
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

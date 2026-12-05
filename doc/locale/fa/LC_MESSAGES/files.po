@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:23
+#: ../files.rst:23
 msgid "Files"
 msgstr "فایل‌ها"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:25
+#: ../files.rst:25
 msgid ""
 "To create a video, we need to make media files available to our project by "
 "importing files into OpenShot. Most media file types are recognized, such as"
@@ -38,7 +38,7 @@ msgstr ""
 "**فایل‌های پروژه** مشاهده و مدیریت کرد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:29
+#: ../files.rst:29
 msgid ""
 "Note that imported files are not copied anywhere, they remain in the "
 "physical location they were before and are simply being made available to "
@@ -56,12 +56,12 @@ msgstr ""
 "نمای فایل‌ها را بین :guilabel:`جزئیات` و :guilabel:`تصاویر کوچک` تغییر دهید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:39
+#: ../files.rst:39
 msgid "Import Files"
 msgstr "وارد کردن فایل‌ها"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:40
+#: ../files.rst:40
 msgid ""
 "There are many different ways to import media files into an OpenShot "
 "project. When a file is imported successfully, it will be automatically "
@@ -75,23 +75,23 @@ msgstr ""
 "قابل مشاهده نباشد، OpenShot به‌طور خودکار آن را نمایش می‌دهد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:48
+#: ../files.rst:48
 msgid "Import File Method"
 msgstr "روش وارد کردن فایل"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:48 ../doc/files.rst:85 ../doc/files.rst:288
-#: ../doc/files.rst:362 ../doc/files.rst:386
+#: ../files.rst:48 ../files.rst:95 ../files.rst:298 ../files.rst:372
+#: ../files.rst:396
 msgid "Description"
 msgstr "توضیحات"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:50
+#: ../files.rst:50
 msgid "Drag and Drop"
 msgstr "کشیدن و رها کردن"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:50
+#: ../files.rst:50
 msgid ""
 "Drag and drop the files from your file manager (file explorer, finder, "
 "etc...)."
@@ -99,12 +99,12 @@ msgstr ""
 "فایل‌ها را از مدیریت فایل خود (کاوشگر فایل، فایندر و غیره) بکشید و رها کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:51
+#: ../files.rst:51
 msgid "Context menu (`File Menu`_)"
 msgstr "منوی زمینه (`File Menu`_)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:51
+#: ../files.rst:51
 msgid ""
 "Right click anywhere in the **Project Files** panel and choose "
 ":guilabel:`Import Files`."
@@ -113,42 +113,42 @@ msgstr ""
 " فایل‌ها` را انتخاب کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:52
+#: ../files.rst:52
 msgid "Main Menu"
 msgstr "منوی اصلی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:52
+#: ../files.rst:52
 msgid "In the main menu choose: :guilabel:`File\\→Import Files`."
 msgstr "در منوی اصلی گزینه :guilabel:`File\\→Import Files` را انتخاب کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:53
+#: ../files.rst:53
 msgid "Toolbar button"
 msgstr "دکمه نوار ابزار"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:53
+#: ../files.rst:53
 msgid "Click the :guilabel:`+` toolbar button in the main toolbar."
 msgstr "روی دکمه :guilabel:`+` در نوار ابزار اصلی کلیک کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:54
+#: ../files.rst:54
 msgid "Keyboard shortcut"
 msgstr "میانبر صفحه‌کلید"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:54
+#: ../files.rst:54
 msgid "Press :kbd:`Ctrl-F` (:kbd:`Cmd-F` on Mac)."
 msgstr "کلیدهای :kbd:`Ctrl-F` (:kbd:`Cmd-F` در مک) را فشار دهید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:55 ../doc/files.rst:63
+#: ../files.rst:55 ../files.rst:73
 msgid "Paste from Clipboard"
 msgstr "چسباندن از کلیپ‌بورد"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:55
+#: ../files.rst:55
 msgid ""
 "Press :kbd:`Ctrl-V` (:kbd:`Cmd-V` on Mac) to paste copied files from your "
 "clipboard. See :ref:`paste_from_clipboard_ref`."
@@ -157,8 +157,33 @@ msgstr ""
 "(:kbd:`Cmd-V` در مک) را فشار دهید. به :ref:`paste_from_clipboard_ref` مراجعه"
 " کنید."
 
+#: ../files.rst:61
+msgid "Common Media Formats"
+msgstr "فرمت‌های رایج رسانه"
+
+#: ../files.rst:63
+msgid ""
+"Common inputs include **MP4, MOV, MKV, AVI, and WebM** video; **WAV, MP3, "
+"AAC, FLAC, and Ogg** audio; and **PNG, JPEG, and SVG** images. Available "
+"support depends on the OpenShot build and the codec inside the file, not "
+"just its extension. Renaming a file does not convert its format."
+msgstr ""
+"ورودی‌های رایج شامل ویدیوهای **MP4، MOV، MKV، AVI، و WebM**؛ صداهای **WAV، "
+"MP3، AAC، FLAC، و Ogg**؛ و تصاویر **PNG، JPEG، و SVG** هستند. پشتیبانی موجود"
+" به نسخه OpenShot و کدک داخل فایل بستگی دارد، نه فقط پسوند آن. تغییر نام "
+"فایل فرمت آن را تبدیل نمی‌کند."
+
+#: ../files.rst:67
+msgid ""
+"For numbered images, see :ref:`animation_image_seq_ref`. For SRT or VTT "
+"subtitles, use the :ref:`Caption effect <caption_effect_ref>`."
+msgstr ""
+"برای تصاویر شماره‌گذاری شده، به :ref:`animation_image_seq_ref` مراجعه کنید. "
+"برای زیرنویس‌های SRT یا VTT، از :ref:`Caption effect <caption_effect_ref>` "
+"استفاده کنید."
+
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:64
+#: ../files.rst:74
 msgid ""
 "You can paste files and clipboard media straight into OpenShot. If you "
 "copied one or more files in your file manager, switch to OpenShot and press "
@@ -171,7 +196,7 @@ msgstr ""
 "مانند وارد کردن اضافه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:67
+#: ../files.rst:77
 msgid ""
 "If you copied media **data** (for example, **Copy Image** in a web browser, "
 "a pasted frame from another app, or other image/audio/video clipboard data),"
@@ -188,12 +213,12 @@ msgstr ""
 "شده و در **فایل‌های پروژه** نمایش داده می‌شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:74
+#: ../files.rst:84
 msgid "File Menu"
 msgstr "منوی فایل"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:75
+#: ../files.rst:85
 msgid ""
 "To view the file menu, right click on a file (in the **Project Files** "
 "panel). Here are the actions you can use from the file menu."
@@ -202,27 +227,27 @@ msgstr ""
 " در اینجا اقداماتی که می‌توانید از منوی فایل استفاده کنید آمده است."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:84
+#: ../files.rst:94
 msgid "File Context Option"
 msgstr "گزینه‌های منوی زمینه فایل"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:86
+#: ../files.rst:96
 msgid "Import Files..."
 msgstr "وارد کردن فایل‌ها..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:87
+#: ../files.rst:97
 msgid "Import files into your project"
 msgstr "وارد کردن فایل‌ها به پروژه شما"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:88
+#: ../files.rst:98
 msgid "Create with AI / Enhance with AI (Optional)"
 msgstr "ایجاد با هوش مصنوعی / بهبود با هوش مصنوعی (اختیاری)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:89
+#: ../files.rst:99
 msgid ""
 "AI menu actions for generating or enhancing media files. These options are "
 "shown only when AI is enabled and the selected file type supports the "
@@ -233,32 +258,32 @@ msgstr ""
 "از این روند پشتیبانی کند. به :ref:`ai_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:90
+#: ../files.rst:100
 msgid "Details View"
 msgstr "نمای جزئیات"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:91
+#: ../files.rst:101
 msgid "Switch the Project Files panel to details view"
 msgstr "تغییر پنل فایل‌های پروژه به نمای جزئیات"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:92 ../doc/files.rst:116
+#: ../files.rst:102 ../files.rst:126
 msgid "Preview File"
 msgstr "پیش‌نمایش فایل"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:93
+#: ../files.rst:103
 msgid "Preview a media file"
 msgstr "پیش‌نمایش یک فایل رسانه‌ای"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:94 ../doc/files.rst:316
+#: ../files.rst:104 ../files.rst:326
 msgid "Split File"
 msgstr "تقسیم فایل"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:95
+#: ../files.rst:105
 msgid ""
 "Split a file into many smaller files. The new trimmed files appear in the "
 "Project Files list."
@@ -267,22 +292,22 @@ msgstr ""
 "فایل‌های پروژه ظاهر می‌شوند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:96 ../doc/files.rst:339
+#: ../files.rst:106 ../files.rst:349
 msgid "Export Files"
 msgstr "صادرات فایل‌ها"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:97
+#: ../files.rst:107
 msgid "Export selected files (and split segments) to a destination folder"
 msgstr "صادرات فایل‌های انتخاب‌شده (و بخش‌های تقسیم‌شده) به پوشه مقصد"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:98 ../doc/files.rst:351
+#: ../files.rst:108 ../files.rst:361
 msgid "Add to Timeline"
 msgstr "افزودن به جدول زمانی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:99
+#: ../files.rst:109
 msgid ""
 "Add many files to the timeline in one step, including transitions or "
 "alternating tracks."
@@ -291,12 +316,12 @@ msgstr ""
 "ترک‌های متناوب."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:100
+#: ../files.rst:110
 msgid "Choose Profile"
 msgstr "انتخاب پروفایل"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:101
+#: ../files.rst:111
 msgid ""
 "Change the current project profile to match the selected file. If the file's"
 " profile does not match a known profile, it will give you the option to "
@@ -307,22 +332,22 @@ msgstr ""
 "پروفایل سفارشی به شما داده می‌شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:102 ../doc/files.rst:388
+#: ../files.rst:112 ../files.rst:398
 msgid "File Properties"
 msgstr "ویژگی‌های فایل"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:103
+#: ../files.rst:113
 msgid "View the properties of a file, such as frame rate, size, etc..."
 msgstr "مشاهده ویژگی‌های یک فایل، مانند نرخ فریم، اندازه و غیره..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:104 ../doc/files.rst:184
+#: ../files.rst:114 ../files.rst:194
 msgid "Optimize"
 msgstr "بهینه‌سازی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:105
+#: ../files.rst:115
 msgid ""
 "Create, link, unlink, or delete optimized preview files for the selected "
 "video files."
@@ -331,41 +356,42 @@ msgstr ""
 "فایل‌های ویدیویی انتخاب‌شده."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:106 ../doc/files.rst:396
+#: ../files.rst:116 ../files.rst:406
 msgid "Remove from Project"
 msgstr "حذف از پروژه"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:107
+#: ../files.rst:117
 msgid "Remove a file from the project"
 msgstr "حذف یک فایل از پروژه"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:108
+#: ../files.rst:118
 msgid "Edit Title"
 msgstr "ویرایش عنوان"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:109
+#: ../files.rst:119
 msgid "Edit an existing title SVG file (shown when an SVG title is selected)"
 msgstr ""
 "ویرایش فایل عنوان SVG موجود (زمانی که یک عنوان SVG انتخاب شده باشد نمایش "
 "داده می‌شود)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:110
+#: ../files.rst:120
 msgid "Duplicate Title"
 msgstr "تکثیر عنوان"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:111
-#, fuzzy
+#: ../files.rst:121
 msgid ""
 "Make a copy, and then edit the copied title SVG file (shown when an SVG "
 "title is selected)"
-msgstr "یک نسخه کپی کنید و سپس فایل عنوان SVG کپی شده را ویرایش کنید"
+msgstr ""
+"یک نسخه کپی بسازید، سپس فایل عنوان SVG کپی شده را ویرایش کنید (زمانی که یک "
+"عنوان SVG انتخاب شده باشد نمایش داده می‌شود)"
 
-#: ../doc/files.rst:117
+#: ../files.rst:127
 msgid ""
 "The :guilabel:`Preview File` action opens the Preview dialog for the "
 "selected file from :guilabel:`Project Files`. Double-click a file, or press "
@@ -383,23 +409,23 @@ msgstr ""
 ":guilabel:`Preview Clip` را انتخاب کنید. دوبار کلیک روی یک تقسیم‌بندی "
 "ذخیره‌شده، ویرایشگر بازه آن را به جای پیش‌نمایش فقط خواندنی باز می‌کند."
 
-#: ../doc/files.rst:124
+#: ../files.rst:134
 msgid "Playback starts automatically when you open a preview or Split File."
 msgstr ""
 "پخش به‌طور خودکار هنگام باز کردن پیش‌نمایش یا فایل تقسیم‌شده آغاز می‌شود."
 
-#: ../doc/files.rst:125
+#: ../files.rst:135
 msgid ""
 ":guilabel:`Loop` repeats playback and is enabled by default in Preview."
 msgstr ""
 ":guilabel:`Loop` پخش را تکرار می‌کند و به‌طور پیش‌فرض در پیش‌نمایش فعال است."
 
-#: ../doc/files.rst:126
+#: ../files.rst:136
 msgid "Click the speaker to mute preview audio without changing the project."
 msgstr ""
 "برای بی‌صدا کردن صدای پیش‌نمایش بدون تغییر پروژه روی بلندگو کلیک کنید."
 
-#: ../doc/files.rst:127
+#: ../files.rst:137
 msgid ""
 "Click or drag the volume slider to adjust preview audio without affecting "
 "your exported video. Save the project to remember this volume for all its "
@@ -409,7 +435,7 @@ msgstr ""
 " آن را بکشید. پروژه را ذخیره کنید تا این میزان صدا برای همه پیش‌نمایش‌ها حفظ"
 " شود."
 
-#: ../doc/files.rst:129
+#: ../files.rst:139
 msgid ""
 "Use Fit Window to size the video area to the source aspect ratio. Black bars"
 " already encoded in the source remain visible."
@@ -418,7 +444,7 @@ msgstr ""
 "کنید. نوارهای سیاه که قبلاً در منبع کدگذاری شده‌اند، قابل مشاهده باقی "
 "می‌مانند."
 
-#: ../doc/files.rst:131
+#: ../files.rst:141
 msgid ""
 "Seeking during playback keeps playback running. Dragging to resize, move, or"
 " draw a range pauses playback so its boundary frames can be inspected."
@@ -427,17 +453,17 @@ msgstr ""
 "رسم بازه، پخش را متوقف می‌کند تا فریم‌های مرزی قابل بررسی باشند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:133
+#: ../files.rst:143
 msgid "Press :kbd:`Space` to toggle play/pause."
 msgstr "برای تغییر پخش/توقف، کلید :kbd:`Space` را فشار دهید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:134
+#: ../files.rst:144
 msgid "Use the mouse scroll wheel to zoom in/out."
 msgstr "برای بزرگ‌نمایی/کوچک‌نمایی از چرخ اسکرول ماوس استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:135
+#: ../files.rst:145
 msgid ""
 "A :guilabel:`Reset Zoom` button appears when zoom is not 100%, and resets to"
 " 100%."
@@ -445,7 +471,7 @@ msgstr ""
 "وقتی بزرگ‌نمایی ۱۰۰٪ نباشد، دکمه :guilabel:`بازنشانی بزرگ‌نمایی` ظاهر می‌شود"
 " و بزرگ‌نمایی را به ۱۰۰٪ بازمی‌گرداند."
 
-#: ../doc/files.rst:137
+#: ../files.rst:147
 msgid ""
 "Resize or maximize the window to suit your workspace. Preview and Split File"
 " remember your window size when you save the project."
@@ -454,7 +480,7 @@ msgstr ""
 "پیش‌نمایش و فایل تقسیم‌شده اندازه پنجره شما را هنگام ذخیره پروژه به خاطر "
 "می‌سپارند."
 
-#: ../doc/files.rst:140
+#: ../files.rst:150
 msgid ""
 "The colored bar beneath the ruler shows sections already loaded for "
 "playback. If playback is choppy, try a smaller window or :ref:`optimize the "
@@ -464,7 +490,7 @@ msgstr ""
 "اگر پخش ناپیوسته است، پنجره کوچکتری امتحان کنید یا :ref:`فایل را بهینه کنید "
 "<optimize_ref>`."
 
-#: ../doc/files.rst:143
+#: ../files.rst:153
 msgid ""
 "Preview File shows playback and scrubbing controls only. Preview Clip and "
 "Split File add range editing below the shared preview. The source ruler and "
@@ -490,7 +516,7 @@ msgstr ""
 "مدت زمان حداقل یک فریم و حداکثر طول باقی‌مانده منبع است. دکمه‌های کنار پخش "
 "به شروع و پایان می‌روند."
 
-#: ../doc/files.rst:155
+#: ../files.rst:165
 msgid ""
 "When editing a timeline clip, :guilabel:`Update Clip` updates only that "
 "clip. Its position stays fixed and its duration changes; neighboring clips "
@@ -504,7 +530,7 @@ msgstr ""
 "پیش‌نمایش هستند، اما اعمال بازه غیرفعال است. :guilabel:`Reset` بازه "
 "ذخیره‌شده را دوباره بارگذاری می‌کند. هر به‌روزرسانی یک مرحله بازگشت است."
 
-#: ../doc/files.rst:160
+#: ../files.rst:170
 msgid ""
 "Split File provides Start, End, Duration, and an optional Name beside "
 ":guilabel:`Create`. Each click creates one Project Files entry and leaves "
@@ -531,7 +557,7 @@ msgstr ""
 "پیش‌نمایش کلیپ را ذخیره و می‌بندد. برای بستن بدون اعمال تغییرات از کنترل "
 "بستن پنجره یا :kbd:`Esc` استفاده کنید."
 
-#: ../doc/files.rst:173
+#: ../files.rst:183
 msgid ""
 "Drag a filmstrip handle to trim, drag inside the selection to move it, or "
 "drag outside it to draw a new range. Click to seek, or drag on the ruler to "
@@ -541,7 +567,7 @@ msgstr ""
 "برای رسم بازه جدید بیرون آن را بکشید. برای جستجو کلیک کنید، یا روی خط‌کش "
 "بکشید تا بدون تغییر بازه جستجو کنید."
 
-#: ../doc/files.rst:177
+#: ../files.rst:187
 msgid ""
 "If a modified range changes elsewhere in the project, discard its local "
 "changes and reload it before saving. The dialog remains attached to its "
@@ -553,7 +579,7 @@ msgstr ""
 "می‌ماند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:185
+#: ../files.rst:195
 msgid ""
 "Optimized preview files are lower-resolution copies of your source video "
 "files (sometimes referred to as proxy files), used to improve editing "
@@ -566,11 +592,11 @@ msgstr ""
 "پاسخگویی ویرایش بدون تغییر رسانه اصلی استفاده می‌شوند. این فایل‌ها به‌ویژه "
 "برای فرمت‌های بزرگ مانند 4K، نرخ فریم بالا یا بیت‌ریت بالا مفید هستند."
 
-#: ../doc/files.rst:190
+#: ../files.rst:200
 msgid "Automatic optimization"
 msgstr "بهینه‌سازی خودکار"
 
-#: ../doc/files.rst:191
+#: ../files.rst:201
 msgid ""
 "When OpenShot creates a video's first thumbnail, it records how long the "
 "first frame takes to produce. This uses work already needed to display the "
@@ -585,7 +611,7 @@ msgstr ""
 "Optimize Threshold` طول می‌کشد ممکن است از نسخه‌های پیش‌نمایش کوچکتر "
 "بهره‌مند شوند."
 
-#: ../doc/files.rst:196
+#: ../files.rst:206
 msgid ""
 "With the default :guilabel:`Ask` preference, a banner appears when OpenShot "
 "finds a qualifying video in a project that does not yet have a saved choice:"
@@ -593,7 +619,7 @@ msgstr ""
 "با تنظیم پیش‌فرض :guilabel:`Ask`\\ ، وقتی OpenShot ویدیوی واجد شرایطی را در "
 "پروژه‌ای پیدا می‌کند که هنوز انتخاب ذخیره‌شده‌ای ندارد، یک بنر ظاهر می‌شود:"
 
-#: ../doc/files.rst:199
+#: ../files.rst:209
 msgid ""
 "**Optimize videos for smoother playback?** Originals and export quality stay"
 " unchanged."
@@ -601,7 +627,7 @@ msgstr ""
 "**آیا ویدیوها را برای پخش روان‌تر بهینه کنیم؟** کیفیت اصلی و خروجی تغییر "
 "نمی‌کند."
 
-#: ../doc/files.rst:201
+#: ../files.rst:211
 msgid ""
 "Click :guilabel:`Optimize Automatically` to enable automatic optimization "
 "for the current project. The banner disappears immediately, and qualifying "
@@ -615,7 +641,7 @@ msgstr ""
 "شرایط بودن به صف می‌پیوندند، حتی اگر ویدیوی دیگری در حال بهینه‌سازی باشد. "
 "برای هر فایل دوباره از شما پرسیده نمی‌شود."
 
-#: ../doc/files.rst:206
+#: ../files.rst:216
 msgid ""
 "You can continue editing while optimization runs. There is no progress "
 "banner; progress appears on the files in Project Files instead."
@@ -623,7 +649,7 @@ msgstr ""
 "می‌توانید در حین اجرای بهینه‌سازی به ویرایش ادامه دهید. بنر پیشرفت وجود "
 "ندارد؛ پیشرفت روی فایل‌ها در Project Files نمایش داده می‌شود."
 
-#: ../doc/files.rst:209
+#: ../files.rst:219
 msgid ""
 "Click :guilabel:`Not Now` or close the banner to decline. OpenShot remembers"
 " your choice when you save the project, so reopening it or importing more "
@@ -644,7 +670,7 @@ msgstr ""
 " را می‌توان از طریق زیرمنوی :guilabel:`Optimize` فایل لغو کرد. نسخه‌های "
 "بهینه‌شده موجود همچنان در دسترس خواهند بود."
 
-#: ../doc/files.rst:217
+#: ../files.rst:227
 msgid ""
 "In :menuselection:`Edit --> Preferences`, open the :guilabel:`Optimize` tab "
 "(see :ref:`preferences_optimize_ref`):"
@@ -652,7 +678,7 @@ msgstr ""
 "در :menuselection:`Edit --> Preferences`\\ ، برگه :guilabel:`Optimize` را "
 "باز کنید (نگاه کنید به :ref:`preferences_optimize_ref`):"
 
-#: ../doc/files.rst:220
+#: ../files.rst:230
 msgid ""
 ":guilabel:`Auto-Optimize`: :guilabel:`Ask` shows the banner and is the "
 "default. :guilabel:`Always` optimizes qualifying videos without a banner. "
@@ -666,7 +692,7 @@ msgstr ""
 "پیش‌فرض‌ها برای پروژه‌هایی که انتخاب ذخیره‌شده ندارند اعمال می‌شود؛ تنظیمات "
 "خود پروژه اولویت دارد."
 
-#: ../doc/files.rst:224
+#: ../files.rst:234
 msgid ""
 ":guilabel:`Auto-Optimize Threshold`: defaults to **200 ms**. Lower values "
 "include more videos; higher values include fewer. This measures producing "
@@ -678,7 +704,7 @@ msgstr ""
 " شامل می‌شوند. این مقدار زمان تولید اولین فریم تصویر بندانگشتی را "
 "اندازه‌گیری می‌کند، نه باز کردن فایل، ذخیره تصویر بندانگشتی یا انتظار در صف."
 
-#: ../doc/files.rst:227
+#: ../files.rst:237
 msgid ""
 ":guilabel:`Optimized Preview Resolution` and :guilabel:`Concurrent Optimize "
 "Jobs` control the preview copies and how many videos can be processed at "
@@ -688,7 +714,7 @@ msgstr ""
 "Jobs` نسخه‌های پیش‌نمایش و تعداد ویدیوهایی که می‌توانند همزمان پردازش شوند "
 "را کنترل می‌کنند."
 
-#: ../doc/files.rst:230
+#: ../files.rst:240
 msgid ""
 "Thumbnail timing is saved with each file in the project. OpenShot reuses a "
 "valid timing when you reopen the project on the same computer. A changed "
@@ -715,7 +741,7 @@ msgstr ""
 "ذخیره کنید تا زمان‌بندی‌ها برای دفعه بعد حفظ شوند. شما همیشه می‌توانید "
 "ویدیوها را به صورت دستی بهینه کنید."
 
-#: ../doc/files.rst:240
+#: ../files.rst:250
 msgid ""
 "The threshold is a guide, not a guarantee of playback performance. Other "
 "applications can affect timing, and effects or overlapping clips can slow "
@@ -731,7 +757,7 @@ msgstr ""
 "تغییر باقی می‌مانند. کارهای خودکار لغو شده یا ناموفق در جلسه فعلی پروژه به "
 "طور خودکار دوباره اجرا نمی‌شوند."
 
-#: ../doc/files.rst:246
+#: ../files.rst:256
 msgid ""
 "Closing OpenShot cancels queued and running optimization jobs. Active jobs "
 "finish their current processing step before closing, and unfinished preview "
@@ -741,11 +767,11 @@ msgstr ""
 "فعال قبل از بسته شدن مرحله پردازش فعلی خود را به پایان می‌رسانند و فایل‌های "
 "پیش‌نمایش ناتمام حذف می‌شوند."
 
-#: ../doc/files.rst:250
+#: ../files.rst:260
 msgid "Optimization status"
 msgstr "وضعیت بهینه‌سازی"
 
-#: ../doc/files.rst:251
+#: ../files.rst:261
 msgid ""
 "Hover over a file in Project Files to see its filename followed by a brief "
 "status:"
@@ -753,51 +779,51 @@ msgstr ""
 "ماوس را روی یک فایل در فایل‌های پروژه ببرید تا نام فایل به همراه وضعیت مختصر"
 " آن نمایش داده شود:"
 
-#: ../doc/files.rst:257
+#: ../files.rst:267
 msgid "Tooltip status"
 msgstr "وضعیت راهنمای ابزار"
 
-#: ../doc/files.rst:258
+#: ../files.rst:268
 msgid "Meaning"
 msgstr "معنی"
 
-#: ../doc/files.rst:259
+#: ../files.rst:269
 msgid "Queued for optimization"
 msgstr "در صف بهینه‌سازی"
 
-#: ../doc/files.rst:260
+#: ../files.rst:270
 msgid "Waiting for an available optimization job slot."
 msgstr "در انتظار یک جایگاه شغلی بهینه‌سازی موجود."
 
-#: ../doc/files.rst:261
+#: ../files.rst:271
 msgid "Optimizing for smoother playback — 35%"
 msgstr "بهینه‌سازی برای پخش روان‌تر — ۳۵٪"
 
-#: ../doc/files.rst:262
+#: ../files.rst:272
 msgid "Creating a preview copy. The percentage shows progress."
 msgstr "در حال ایجاد نسخه پیش‌نمایش. درصد نشان‌دهنده پیشرفت است."
 
-#: ../doc/files.rst:263
+#: ../files.rst:273
 msgid "Optimized for smoother playback"
 msgstr "بهینه‌شده برای پخش روان‌تر"
 
-#: ../doc/files.rst:264
+#: ../files.rst:274
 msgid "The preview copy is ready to use."
 msgstr "نسخه پیش‌نمایش آماده استفاده است."
 
-#: ../doc/files.rst:265
+#: ../files.rst:275
 msgid "Canceling optimization"
 msgstr "لغو بهینه‌سازی"
 
-#: ../doc/files.rst:266
+#: ../files.rst:276
 msgid "Stopping the current job and cleaning up the unfinished copy."
 msgstr "توقف کار جاری و پاک‌سازی نسخه ناتمام."
 
-#: ../doc/files.rst:267
+#: ../files.rst:277
 msgid "Optimized preview missing"
 msgstr "پیش‌نمایش بهینه‌شده موجود نیست"
 
-#: ../doc/files.rst:268
+#: ../files.rst:278
 msgid ""
 "The linked preview copy cannot be found. Recreate it with Optimize Video or "
 "link an existing copy."
@@ -805,7 +831,7 @@ msgstr ""
 "نسخه پیش‌نمایش پیوند داده شده یافت نشد. آن را با استفاده از Optimize Video "
 "دوباره ایجاد کنید یا یک نسخه موجود را پیوند دهید."
 
-#: ../doc/files.rst:270
+#: ../files.rst:280
 msgid ""
 "To stop a queued or running job, right-click the file and choose "
 ":menuselection:`Optimize --> Cancel`. Canceling a job does not turn off "
@@ -815,12 +841,12 @@ msgstr ""
 ":menuselection:`Optimize --> Cancel` را انتخاب کنید. لغو یک کار باعث خاموش "
 "شدن :menuselection:`File --> Auto-Optimize` برای واردات بعدی نمی‌شود."
 
-#: ../doc/files.rst:275
+#: ../files.rst:285
 msgid "Manual optimization"
 msgstr "بهینه‌سازی دستی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:276
+#: ../files.rst:286
 msgid ""
 "For video files, the file context menu includes an :guilabel:`Optimize` "
 "submenu. This feature creates or links smaller preview copies of your source"
@@ -836,22 +862,22 @@ msgstr ""
 "زمانی بیشتر شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:281
+#: ../files.rst:291
 msgid "The :guilabel:`Optimize` submenu contains these actions:"
 msgstr "زیرمنوی :guilabel:`بهینه‌سازی` شامل این اقدامات است:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:287
+#: ../files.rst:297
 msgid "Action"
 msgstr "عملیات"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:289
+#: ../files.rst:299
 msgid "Optimize Video"
 msgstr "بهینه‌سازی ویدیو"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:290
+#: ../files.rst:300
 msgid ""
 "Create an optimized preview file for each selected video file. OpenShot "
 "stores these files in the project's ``optimized`` assets folder."
@@ -860,12 +886,12 @@ msgstr ""
 "OpenShot این فایل‌ها را در پوشه دارایی‌های ``optimized`` پروژه ذخیره می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:291
+#: ../files.rst:301
 msgid "Link to Existing..."
 msgstr "پیوند به فایل‌های موجود..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:292
+#: ../files.rst:302
 msgid ""
 "Choose a folder containing already-created optimized files and link the best"
 " matching files to the selected source clips. This supports common proxy "
@@ -878,12 +904,12 @@ msgstr ""
 "فایل و تغییرات پسوند پشتیبانی می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:293
+#: ../files.rst:303
 msgid "Unlink"
 msgstr "جدا کردن پیوند"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:294
+#: ../files.rst:304
 msgid ""
 "Remove the optimized preview link from the selected file without deleting "
 "the optimized file from disk."
@@ -892,12 +918,12 @@ msgstr ""
 "بهینه‌شده از دیسک حذف شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:295
+#: ../files.rst:305
 msgid "Delete & Unlink"
 msgstr "حذف و جدا کردن پیوند"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:296
+#: ../files.rst:306
 msgid ""
 "Delete the linked optimized file from disk, then remove the link from the "
 "selected file."
@@ -906,7 +932,7 @@ msgstr ""
 "انتخاب‌شده بردارید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:298
+#: ../files.rst:308
 msgid ""
 "When optimization is in progress, the submenu changes to a single "
 ":guilabel:`Cancel` action for the selected file(s). Optimized preview files "
@@ -919,7 +945,7 @@ msgstr ""
 "منبع اصلی استفاده می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:301
+#: ../files.rst:311
 msgid ""
 "When you use :guilabel:`Link to Existing...`, OpenShot tries to match each "
 "selected source clip to an existing optimized file in a safe order. It first"
@@ -942,7 +968,7 @@ msgstr ""
 " که فقط با شناسه فایل نام‌گذاری شده‌اند، مانند ``F1.mp4`` را نیز مطابقت دهد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:308
+#: ../files.rst:318
 msgid ""
 "Best practice when bringing your own optimized files is to keep the same "
 "base filename as the source clip and add a clear proxy-style suffix, for "
@@ -960,7 +986,7 @@ msgstr ""
 "``_reviewcopy`` خودداری کنید، زیرا OpenShot آن‌ها را به عنوان الگوهای "
 "نام‌گذاری ایمن پروکسی نمی‌شناسد."
 
-#: ../doc/files.rst:317
+#: ../files.rst:327
 msgid ""
 "Use **Split File** to choose the parts of a longer recording you want to "
 "work with. Right click a file in **Project Files** and choose "
@@ -974,7 +1000,7 @@ msgstr ""
 "نام اختیاری بدهید و روی :guilabel:`Create` کلیک کنید. نشانگرها را تنظیم کنید"
 " و برای آماده‌سازی تعداد دلخواه بخش‌ها این کار را تکرار کنید."
 
-#: ../doc/files.rst:322
+#: ../files.rst:332
 msgid ""
 "Each segment appears in Project Files and can be added to the timeline like "
 "any other file. The segments all use the original media on disk, so you can "
@@ -984,7 +1010,7 @@ msgstr ""
 "تایم‌لاین اضافه کرد. همه بخش‌ها از رسانه اصلی روی دیسک استفاده می‌کنند، "
 "بنابراین می‌توانید آن‌ها را بدون ساخت نسخه‌های اضافی از ضبط آماده کنید."
 
-#: ../doc/files.rst:325
+#: ../files.rst:335
 msgid ""
 "When you add a segment to the timeline, OpenShot gives its properties "
 "starting keyframes at the segment's beginning. For example, with "
@@ -997,7 +1023,7 @@ msgstr ""
 ":ref:`auto_keyframes_ref`\\ ، می‌توانید به انتها بروید و چرخش را تغییر دهید "
 "تا در طول آن بخش بچرخد. انیمیشن از بخشی که انتخاب کرده‌اید شروع می‌شود."
 
-#: ../doc/files.rst:329
+#: ../files.rst:339
 msgid ""
 "If you have already animated a timeline clip, slicing it preserves that "
 "animation through the cut. Split File is useful for choosing your segments "
@@ -1007,7 +1033,7 @@ msgstr ""
 "برش حفظ می‌کند. Split File برای انتخاب بخش‌های شما قبل از شروع آن کار مفید "
 "است."
 
-#: ../doc/files.rst:332
+#: ../files.rst:342
 msgid ""
 "Preview an existing split-file entry to adjust its saved IN/OUT range. The "
 "ruler includes the surrounding footage, allowing you to extend the range "
@@ -1018,7 +1044,7 @@ msgstr ""
 "وارد کردن مجدد منبع، محدوده را دوباره گسترش دهید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:336
+#: ../files.rst:346
 msgid ""
 "Please refer to the section :ref:`clips_cutting_slicing_ref` for more ways "
 "to cut and slice clips directly in the timeline."
@@ -1027,7 +1053,7 @@ msgstr ""
 ":ref:`clips_cutting_slicing_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:340
+#: ../files.rst:350
 msgid ""
 "If you want your split file segments available outside of your OpenShot "
 "project, or want to copy all your video assets to one place, you can do this"
@@ -1044,7 +1070,7 @@ msgstr ""
 "شده، پوشه مقصد را انتخاب کرده و روی :guilabel:`Export` کلیک کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:345
+#: ../files.rst:355
 msgid ""
 "NOTE: This will export each file or file segment using its **original video "
 "profile** (width, height, framerate, aspect ratio, etc...). It also supports"
@@ -1061,7 +1087,7 @@ msgstr ""
 " جداگانه صادر کنید (با استفاده از پروفایل ویدیویی فایل اصلی)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:352
+#: ../files.rst:362
 msgid ""
 "In certain cases, you might need to add many files to the timeline at the "
 "same time. For example, a photo slideshow, or a large number of short video "
@@ -1075,42 +1101,42 @@ msgstr ""
 "کنید و گزینه افزودن به تایم‌لاین را انتخاب کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:362 ../doc/files.rst:386
+#: ../files.rst:372 ../files.rst:396
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:362 ../doc/files.rst:386
+#: ../files.rst:372 ../files.rst:396
 msgid "Name"
 msgstr "نام"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:364 ../doc/files.rst:388
+#: ../files.rst:374 ../files.rst:398
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:364
+#: ../files.rst:374
 msgid "Selected Files"
 msgstr "فایل‌های انتخاب شده"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:364
+#: ../files.rst:374
 msgid "The list of selected files that need to be added to the timeline"
 msgstr "لیست فایل‌های انتخاب شده که باید به تایم‌لاین اضافه شوند"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:365 ../doc/files.rst:389
+#: ../files.rst:375 ../files.rst:399
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:365
+#: ../files.rst:375
 msgid "Order of Files"
 msgstr "ترتیب فایل‌ها"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:365
+#: ../files.rst:375
 msgid ""
 "Use these buttons to reorder the list of files (move up, move down, "
 "randomize, remove)"
@@ -1119,17 +1145,17 @@ msgstr ""
 "بردن، تصادفی کردن، حذف)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:366
+#: ../files.rst:376
 msgid "3"
 msgstr "۳"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:366
+#: ../files.rst:376
 msgid "Timeline Position"
 msgstr "موقعیت تایم‌لاین"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:366
+#: ../files.rst:376
 msgid ""
 "Choose the starting position and track where these files need to be inserted"
 " on the timeline"
@@ -1137,17 +1163,17 @@ msgstr ""
 "موقعیت شروع و ترک مورد نظر برای درج این فایل‌ها در تایم‌لاین را انتخاب کنید"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:367
+#: ../files.rst:377
 msgid "4"
 msgstr "۴"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:367
+#: ../files.rst:377
 msgid "Fade Options"
 msgstr "گزینه‌های محو شدن"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:367
+#: ../files.rst:377
 msgid ""
 "Fade in, fade out, both, or none (only affects the image, and not audio)"
 msgstr ""
@@ -1155,32 +1181,32 @@ msgstr ""
 "قرار می‌دهد، نه صدا)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:368
+#: ../files.rst:378
 msgid "5"
 msgstr "۵"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:368
+#: ../files.rst:378
 msgid "Zoom Options"
 msgstr "گزینه‌های بزرگنمایی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:368
+#: ../files.rst:378
 msgid "Zoom in, zoom out, or none"
 msgstr "بزرگنمایی، کوچک‌نمایی یا هیچ‌کدام"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:369
+#: ../files.rst:379
 msgid "6"
 msgstr "۶"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:369
+#: ../files.rst:379
 msgid "Transitions"
 msgstr "ترنزیشن‌ها"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:369
+#: ../files.rst:379
 msgid ""
 "Choose a specific transition to use between files, random, or none (only "
 "affects the image, and not the audio)"
@@ -1189,12 +1215,12 @@ msgstr ""
 " تصویر را تحت تأثیر قرار می‌دهد، نه صدا)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:375
+#: ../files.rst:385
 msgid "Properties"
 msgstr "ویژگی‌ها"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:376
+#: ../files.rst:386
 msgid ""
 "To view the properties of any imported file in your video project, right "
 "click on the file, and choose **File Properties**. This will launch the file"
@@ -1209,7 +1235,7 @@ msgstr ""
 "پنجره تنظیم کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:388
+#: ../files.rst:398
 msgid ""
 "Select an image sequence in the **Project Files** panel, right click and "
 "choose **File Properties**"
@@ -1218,24 +1244,24 @@ msgstr ""
 "گزینه **ویژگی‌های فایل** را انتخاب کنید"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:389
+#: ../files.rst:399
 msgid "Frame Rate"
 msgstr "نرخ فریم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:389
+#: ../files.rst:399
 msgid ""
 "For image sequences, you can also adjust the frame rate of the animation"
 msgstr "برای توالی تصاویر، می‌توانید نرخ فریم انیمیشن را نیز تنظیم کنید"
 
-#: ../doc/files.rst:398
+#: ../files.rst:408
 msgid ""
 "Removing an entry from **Project Files** does not delete the source media "
 "from disk."
 msgstr ""
 "حذف یک ورودی از **فایل‌های پروژه** باعث حذف رسانه منبع از دیسک نمی‌شود."
 
-#: ../doc/files.rst:400
+#: ../files.rst:410
 msgid ""
 "You can import the file again whenever you need it. For example, after "
 "preparing several :ref:`Split File segments <split_clip_ref>` and removing "
@@ -1252,12 +1278,12 @@ msgstr ""
 "کردن دوباره آن را انتخاب می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:408
+#: ../files.rst:418
 msgid "Project Assets Folder"
 msgstr "پوشه دارایی‌های پروژه"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:409
+#: ../files.rst:419
 msgid ""
 "OpenShot creates and uses a few **temporary working folders** while you "
 "edit. These live under ``.openshot_qt/`` in your user profile and hold "
@@ -1268,7 +1294,7 @@ msgstr ""
 "فایل‌های خاص پروژه که OpenShot برای شما تولید می‌کند را نگه می‌دارند:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:412
+#: ../files.rst:422
 msgid ""
 "``.openshot_qt/blender/`` - Blender animation renders created by the "
 "Animated Title dialog"
@@ -1277,14 +1303,14 @@ msgstr ""
 "متحرک ایجاد شده‌اند"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:413
+#: ../files.rst:423
 msgid "``.openshot_qt/title/`` - SVG title files created by the Title dialog"
 msgstr ""
 "``.openshot_qt/title/`` - فایل‌های عنوان SVG که توسط پنجره عنوان ایجاد "
 "شده‌اند"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:414
+#: ../files.rst:424
 msgid ""
 "``.openshot_qt/thumbnail/`` - Thumbnails generated for Project Files and "
 "Timeline"
@@ -1293,7 +1319,7 @@ msgstr ""
 " و تایم‌لاین"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:415
+#: ../files.rst:425
 msgid ""
 "``.openshot_qt/clipboard/`` - Media created from clipboard pastes (images, "
 "audio, or video that must be saved to disk first)"
@@ -1302,7 +1328,7 @@ msgstr ""
 "شده‌اند (تصاویر، صدا یا ویدیو که ابتدا باید روی دیسک ذخیره شوند)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:416
+#: ../files.rst:426
 msgid ""
 "``.openshot_qt/optimized/`` - Optimized preview files created for smoother "
 "editing"
@@ -1311,12 +1337,12 @@ msgstr ""
 "ویرایش روان‌تر"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:417
+#: ../files.rst:427
 msgid "``.openshot_qt/protobuf_data`` - Tracking and object detection data"
 msgstr "``.openshot_qt/protobuf_data`` - داده‌های ردیابی و تشخیص اشیاء"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:419
+#: ../files.rst:429
 msgid ""
 "When you choose **File→Save As**, OpenShot copies these folders into your "
 "project directory, inside a single folder named ``PROJECTNAME_Assets``. For "
@@ -1331,23 +1357,21 @@ msgstr ""
 "پیش‌نمایش بهینه‌شده مرتبط با پروژه خواهد بود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:423
-#, fuzzy
+#: ../files.rst:433
 msgid ""
 "As part of this process, all paths inside your ``*.osp`` project file are "
 "updated to be **relative** to your project folder."
 msgstr ""
-"به عنوان بخشی از این فرآیند، تمام مسیرهای داخل فایل پروژه ``*.osp`` شما به "
-"صورت **نسبی** به پوشه پروژه شما به‌روزرسانی می‌شوند. این کار همه چیز را "
-"خودکفا نگه می‌دارد و انتقال یا پشتیبان‌گیری به صورت یک پوشه را آسان می‌کند."
+"به عنوان بخشی از این فرایند، همه مسیرهای داخل فایل پروژه ``*.osp`` شما به "
+"صورت **نسبی** نسبت به پوشه پروژه شما به‌روزرسانی می‌شوند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:426
+#: ../files.rst:436
 msgid "Missing Files"
 msgstr "فایل‌های گمشده"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:428
+#: ../files.rst:438
 msgid ""
 "When you create and save a project in OpenShot, any files imported into the "
 "software (such as videos, audio, and images) must remain accessible "
@@ -1364,7 +1388,7 @@ msgstr ""
 "نرم‌افزارهای ویرایش ویدیو نیز صدق می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:433
+#: ../files.rst:443
 msgid ""
 "For example, users might move or delete folders, unplug their USB devices, "
 "or move or delete their project files. Any of these examples cause a "
@@ -1381,7 +1405,7 @@ msgstr ""
 "گمشده را پیدا کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:437
+#: ../files.rst:447
 msgid ""
 "When OpenShot saves a project, all file paths are converted to **relative** "
 "file paths. As long as you keep all assets organized in the same parent "
@@ -1396,7 +1420,7 @@ msgstr ""
 "به کامپیوتر دیگری منتقل کنید بدون هیچ مشکلی."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:441
+#: ../files.rst:451
 msgid ""
 "Everyone has their unique way of organizing files, and it's crucial to "
 "remember not to make changes to file paths, rename files, or delete files "

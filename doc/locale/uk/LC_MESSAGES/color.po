@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: 2026-08-30 16:50-0500\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: ../doc/color.rst:23
+#: ../color.rst:23
 msgid "Color"
 msgstr "Колір"
 
-#: ../doc/color.rst:25
+#: ../color.rst:25
 msgid ""
 "Have you ever noticed that thriller films look gritty and desaturated while "
 "romantic comedies feel vibrant and warm? That is not an accident — it is "
@@ -37,7 +37,7 @@ msgstr ""
 "використання, чи то для виправлення проблемного кадру, чи для створення "
 "кінематографічного вигляду з нуля."
 
-#: ../doc/color.rst:32
+#: ../color.rst:32
 msgid ""
 "*The OpenShot Color View: video preview in the center, Color Wheels dock on "
 "the right, and video scopes (Luma Waveform and Histogram) below.*"
@@ -46,7 +46,7 @@ msgstr ""
 "кольорових коліс праворуч і відео-скопи (люмінансна хвиля та гістограма) "
 "внизу.*"
 
-#: ../doc/color.rst:37
+#: ../color.rst:37
 msgid ""
 ":ref:`effects_color_grade` in :doc:`effects` — full property reference and "
 "keyframe details for the Color Grade effect."
@@ -54,11 +54,73 @@ msgstr ""
 ":ref:`effects_color_grade` у :doc:`effects` — повний опис властивостей та "
 "деталей ключових кадрів ефекту Color Grade."
 
-#: ../doc/color.rst:43
+#: ../color.rst:41
+msgid "Color Profiles and Conversion"
+msgstr "Колірні профілі та конвертація"
+
+#: ../color.rst:43
+msgid ""
+"A color profile describes how recorded color values should be interpreted. "
+"OpenShot uses the video's color metadata to interpret its colors and full or"
+" limited brightness range automatically. Missing or incorrect metadata can "
+"make footage look different from what you expect."
+msgstr ""
+"Колірний профіль описує, як слід інтерпретувати записані значення кольору. "
+"OpenShot автоматично використовує колірні метадані відео для інтерпретації "
+"його кольорів та повного або обмеженого діапазону яскравості. Відсутні або "
+"неправильні метадані можуть зробити відео відмінним від очікуваного."
+
+#: ../color.rst:47
+msgid ""
+"OpenShot edits video in **SDR Rec. 709**, the color space commonly used for "
+"HD video. CPU and Vulkan processing target the same SDR color space. A "
+"project profile such as :guilabel:`HD 720p 30 fps` sets the video format; it"
+" is not a camera color profile or a choice of color-grading workspace."
+msgstr ""
+"OpenShot редагує відео у просторі кольорів **SDR Rec. 709**, який зазвичай "
+"використовується для HD-відео. Обробка на CPU та Vulkan орієнтована на той "
+"самий SDR колірний простір. Профіль проєкту, наприклад :guilabel:`HD 720p 30"
+" fps`, встановлює формат відео; це не колірний профіль камери або вибір "
+"робочого простору кольорокорекції."
+
+#: ../color.rst:51
+msgid ""
+"Use the Color Grade effect to adjust the converted image. Scopes show these "
+"processed image values, while your display settings and calibration affect "
+"how the preview looks. Check a short export in your intended player before "
+"finishing a large project."
+msgstr ""
+"Використовуйте ефект Color Grade для налаштування конвертованого зображення."
+" Шкали показують ці оброблені значення зображення, тоді як ваші налаштування"
+" дисплея та калібрування впливають на вигляд попереднього перегляду. "
+"Перевірте короткий експорт у вашому призначеному програвачі перед "
+"завершенням великого проєкту."
+
+#: ../color.rst:56
+msgid "HDR Footage"
+msgstr "HDR Відеоматеріали"
+
+#: ../color.rst:58
+msgid ""
+"OpenShot converts HDR video, such as HDR phone recordings, to standard "
+"dynamic range (SDR) for editing. Bright highlights and wide colors are "
+"adjusted for SDR viewing; this is not an HDR-preserving editing or export "
+"workflow. A higher export resolution does not restore the source's HDR "
+"range. Judge the result in OpenShot and check a short export before "
+"processing a long project."
+msgstr ""
+"OpenShot конвертує HDR-відео, наприклад HDR-записи з телефону, у стандартний"
+" динамічний діапазон (SDR) для редагування. Яскраві відблиски та широкі "
+"кольори коригуються для перегляду в SDR; це не робочий процес редагування "
+"або експорту з збереженням HDR. Вища роздільна здатність експорту не "
+"відновлює HDR-діапазон джерела. Оцініть результат у OpenShot і перевірте "
+"короткий експорт перед обробкою великого проєкту."
+
+#: ../color.rst:66
 msgid "Understanding Color"
 msgstr "Розуміння кольору"
 
-#: ../doc/color.rst:45
+#: ../color.rst:68
 msgid ""
 "Every pixel in a digital video frame is made of three numbers: **Red**, "
 "**Green**, and **Blue** (each 0–255). White is all three at maximum; black "
@@ -72,11 +134,11 @@ msgstr ""
 "рівне поєднання. Поєднання основних кольорів створює вторинні (Червоний + "
 "Зелений = Жовтий, Червоний + Синій = Магента, Зелений + Синій = Ціан)."
 
-#: ../doc/color.rst:49
+#: ../color.rst:72
 msgid "Four properties you will adjust constantly:"
 msgstr "Чотири властивості, які ви будете постійно налаштовувати:"
 
-#: ../doc/color.rst:51
+#: ../color.rst:74
 msgid ""
 "**Exposure** — overall brightness. Overexposed footage has many pixels near "
 "255 (blown-out highlights); underexposed footage is crushed near 0."
@@ -85,7 +147,7 @@ msgstr ""
 " близько до 255 (пересвітлені ділянки); недосвітлене — стиснуте близько до "
 "0."
 
-#: ../doc/color.rst:53
+#: ../color.rst:76
 msgid ""
 "**Contrast** — the spread between brightest and darkest. High contrast is "
 "dramatic; low contrast looks flat or milky."
@@ -93,7 +155,7 @@ msgstr ""
 "**Контраст** — різниця між найяскравішими та найтемнішими ділянками. Високий"
 " контраст — драматичний; низький — виглядає плоским або молочним."
 
-#: ../doc/color.rst:55
+#: ../color.rst:78
 msgid ""
 "**Saturation** — how vivid the colors are. Zero saturation = grayscale. "
 "Cameras often record slightly less saturation than reality to give editors "
@@ -103,7 +165,7 @@ msgstr ""
 "сірого. Камери часто записують трохи меншу насиченість, ніж у реальності, "
 "щоб дати редакторам більше простору."
 
-#: ../doc/color.rst:57
+#: ../color.rst:80
 msgid ""
 "**Hue** — the actual color (red, yellow, green, blue…). Shifting hue rotates"
 " all colors around the color wheel and is mostly used for creative stylistic"
@@ -113,11 +175,11 @@ msgstr ""
 "відтінку обертає всі кольори навколо колірного кола і здебільшого "
 "використовується для творчих стилістичних ефектів."
 
-#: ../doc/color.rst:61
+#: ../color.rst:84
 msgid "Video Scopes — What They Are and Why They Matter"
 msgstr "Відео-скопи — що це і чому вони важливі"
 
-#: ../doc/color.rst:63
+#: ../color.rst:86
 msgid ""
 "Your monitor is not a reliable measuring tool — room lighting, screen "
 "brightness, and uncalibrated displays all affect what you see. **Video "
@@ -130,7 +192,7 @@ msgstr ""
 "у вигляді точних графіків. Вони ніколи не брешуть, навіть якщо ваш монітор "
 "це робить."
 
-#: ../doc/color.rst:67
+#: ../color.rst:90
 msgid ""
 "OpenShot includes three scopes, all accessible from :guilabel:`View → "
 "Scopes` or opened automatically by the clip menu options described in "
@@ -140,7 +202,7 @@ msgstr ""
 ":guilabel:`Вигляд → Скопи` або які відкриваються автоматично через опції "
 "меню кліпу, описані в :ref:`getting_started_ref`:"
 
-#: ../doc/color.rst:70
+#: ../color.rst:93
 msgid ""
 "**Luma Waveform** — shows brightness across the frame, column by column. "
 "Instantly reveals overexposure, underexposure, and contrast problems. See "
@@ -150,7 +212,7 @@ msgstr ""
 "Миттєво виявляє пересвітлення, недосвітлення та проблеми з контрастом. Див. "
 ":ref:`luma_waveform_ref`."
 
-#: ../doc/color.rst:72
+#: ../color.rst:95
 msgid ""
 "**Histogram** — shows how many pixels exist at each brightness level. Great "
 "for exposure and channel balance at a glance. See :ref:`histogram_ref`."
@@ -159,7 +221,7 @@ msgstr ""
 "яскравості. Чудово підходить для швидкої оцінки експозиції та балансу "
 "каналів. Див. :ref:`histogram_ref`."
 
-#: ../doc/color.rst:74
+#: ../color.rst:97
 msgid ""
 "**Vectorscope** — a circular chroma plot showing the hue and saturation of "
 "every pixel. Ideal for checking color casts, overall saturation, and — with "
@@ -170,7 +232,7 @@ msgstr ""
 "відтінків, загальної насиченості та — завдяки вбудованій лінії тону шкіри — "
 "оцінки облич. Див. :ref:`vectorscope_ref`."
 
-#: ../doc/color.rst:78
+#: ../color.rst:101
 msgid ""
 "Every scope also has a **Region** button in its toolbar. Click it and drag a"
 " box over any part of the video preview to restrict scope analysis to just "
@@ -182,11 +244,11 @@ msgstr ""
 "скопа лише цією областю — корисно для ізоляції обличчя, неба або будь-якої "
 "конкретної частини кадру."
 
-#: ../doc/color.rst:83
+#: ../color.rst:106
 msgid "Color Correction — Fixing What Is Wrong"
 msgstr "Корекція кольору — виправлення помилок"
 
-#: ../doc/color.rst:85
+#: ../color.rst:108
 msgid ""
 "**Color correction** is the process of fixing technical problems in footage "
 "so it looks the way reality appeared: wrong white balance, bad exposure, "
@@ -199,11 +261,11 @@ msgstr ""
 "нейтральне зображення, яке виглядає природно і добре відображається на будь-"
 "якому екрані. Див. :ref:`color_correction_ref`."
 
-#: ../doc/color.rst:90
+#: ../color.rst:113
 msgid "Color Grading — Building a Look"
 msgstr "Колірне градування — створення образу"
 
-#: ../doc/color.rst:92
+#: ../color.rst:115
 msgid ""
 "**Color grading** is the creative step: using the same tools to give "
 "corrected footage a deliberate visual mood or style. A warm golden "
@@ -217,11 +279,11 @@ msgstr ""
 "кінематографічний бірюзово-помаранчевий — градування перетворює відео з "
 "«виглядає правильно» на «виглядає навмисно». Див. :ref:`color_grading_ref`."
 
-#: ../doc/color.rst:99
+#: ../color.rst:122
 msgid "Getting Started"
 msgstr "Початок роботи"
 
-#: ../doc/color.rst:101
+#: ../color.rst:124
 msgid ""
 "OpenShot offers several ways to open its color tools, depending on what you "
 "need:"
@@ -229,11 +291,11 @@ msgstr ""
 "OpenShot пропонує кілька способів відкрити інструменти кольору, залежно від "
 "ваших потреб:"
 
-#: ../doc/color.rst:106
+#: ../color.rst:129
 msgid "**Right-click a clip → Look → Adjust Colors**"
 msgstr "**Клацніть правою кнопкою на кліпі → Вигляд → Налаштувати кольори**"
 
-#: ../doc/color.rst:104
+#: ../color.rst:127
 msgid ""
 "The quickest all-in-one setup. OpenShot adds the :guilabel:`Color Grade` "
 "effect to the clip, selects it, opens the :guilabel:`Properties` panel, and "
@@ -245,7 +307,7 @@ msgstr ""
 "показує панель :guilabel:`Колірні колеса` і всі три відео-скопи — готово до "
 "негайного градування."
 
-#: ../doc/color.rst:110
+#: ../color.rst:133
 msgid ""
 "**Right-click a clip → Look → Color → [preset]** *(Auto Contrast, Lift "
 "Shadows, Warm Up, Boost Color…)*"
@@ -253,7 +315,7 @@ msgstr ""
 "**Клацніть правою кнопкою на кліпі → Вигляд → Колір → [пресет]** "
 "*(Автоконтраст, Підняття тіней, Підігрів, Посилення кольору…)*"
 
-#: ../doc/color.rst:109
+#: ../color.rst:132
 msgid ""
 "Adds the Color Grade effect with a useful preset already applied. The Color "
 "Wheels and scopes are not opened automatically — open them any time from "
@@ -263,11 +325,11 @@ msgstr ""
 " та скопи не відкриваються автоматично — відкрийте їх у будь-який час через "
 ":guilabel:`Вигляд → Скопи`."
 
-#: ../doc/color.rst:115
+#: ../color.rst:138
 msgid "**Right-click a clip → Look → Analyze Colors**"
 msgstr "**Клацніть правою кнопкою на кліпі → Вигляд → Аналізувати кольори**"
 
-#: ../doc/color.rst:113
+#: ../color.rst:136
 msgid ""
 "Opens all three scopes (Luma Waveform, Histogram, and Vectorscope, tabbed "
 "together on the right) without adding any Color Grade effect. Use this to "
@@ -279,11 +341,11 @@ msgstr ""
 "відео перед прийняттям рішення про градування або просто для моніторингу "
 "рівнів під час відтворення."
 
-#: ../doc/color.rst:120
+#: ../color.rst:143
 msgid "**View → Color View** *(optional immersive mode)*"
 msgstr "**Вигляд → Вікно кольору** *(опційний режим занурення)*"
 
-#: ../doc/color.rst:118
+#: ../color.rst:141
 msgid ""
 "Switches the entire interface into a dedicated color grading layout: the "
 "video preview is maximized in the center, non-color docks are hidden, the "
@@ -295,22 +357,22 @@ msgstr ""
 "приховані, док Color Wheels з’являється праворуч, а шкали — унизу. Після "
 "завершення поверніться до звичайного макета з того ж меню."
 
-#: ../doc/color.rst:123
+#: ../color.rst:146
 msgid "**Effects tab → drag Color Grade onto a clip**"
 msgstr "**Вкладка Ефекти → перетягніть Color Grade на кліп**"
 
-#: ../doc/color.rst:123
+#: ../color.rst:146
 msgid ""
 "The fully manual approach. Add the effect without opening any docks "
 "automatically."
 msgstr ""
 "Повністю ручний підхід. Додайте ефект без автоматичного відкриття доків."
 
-#: ../doc/color.rst:128
+#: ../color.rst:151
 msgid "Video Scopes"
 msgstr "Відеошкали"
 
-#: ../doc/color.rst:130
+#: ../color.rst:153
 msgid ""
 "Each scope updates live as the playhead moves. Use the **Region** button in "
 "any scope's toolbar to analyze just a selected area of the preview rather "
@@ -320,11 +382,11 @@ msgstr ""
 "відтворення. Використовуйте кнопку **Region** на панелі інструментів будь-"
 "якої шкали, щоб аналізувати лише вибрану область прев’ю, а не весь кадр."
 
-#: ../doc/color.rst:136
+#: ../color.rst:159
 msgid "The Luma Waveform"
 msgstr "Хвильова форма яскравості (Luma)"
 
-#: ../doc/color.rst:138
+#: ../color.rst:161
 msgid ""
 "The Luma Waveform maps every pixel by horizontal position (X axis = left-to-"
 "right across the frame) and brightness (Y axis = 0% at bottom to 100% at "
@@ -336,7 +398,7 @@ msgstr ""
 "внизу до 100% вгорі). Там, де багато пікселів мають однакову яскравість на "
 "одній горизонтальній позиції, слід світиться яскравіше."
 
-#: ../doc/color.rst:144
+#: ../color.rst:167
 msgid ""
 "*The Luma Waveform in RGB Parade mode, showing red, green, and blue channels"
 " side by side.*"
@@ -344,17 +406,17 @@ msgstr ""
 "*Хвильова форма яскравості в режимі RGB Parade, що показує червоний, зелений"
 " і синій канали поруч.*"
 
-#: ../doc/color.rst:146 ../doc/color.rst:188 ../doc/color.rst:230
+#: ../color.rst:169 ../color.rst:211 ../color.rst:253
 msgid "**How to read it:**"
 msgstr "**Як читати:**"
 
-#: ../doc/color.rst:148
+#: ../color.rst:171
 msgid "Waveform clustered near the **bottom** → underexposed. Raise Exposure."
 msgstr ""
 "Хвильова форма скупчена біля **низу** → недоекспоновано. Підвищте "
 "експозицію."
 
-#: ../doc/color.rst:149
+#: ../color.rst:172
 msgid ""
 "Waveform packed against the **top** → overexposed. Lower Exposure or "
 "Highlights."
@@ -362,7 +424,7 @@ msgstr ""
 "Хвильова форма притиснута до **верху** → переекспоновано. Знизьте експозицію"
 " або світлі ділянки."
 
-#: ../doc/color.rst:150
+#: ../color.rst:173
 msgid ""
 "A **narrow horizontal band** in the middle → low contrast, image looks "
 "milky. Increase Contrast."
@@ -370,7 +432,7 @@ msgstr ""
 "У центрі **вузька горизонтальна смуга** → низький контраст, зображення "
 "виглядає мутним. Збільшіть контраст."
 
-#: ../doc/color.rst:151
+#: ../color.rst:174
 msgid ""
 "A **thick line at the very bottom** → blacks are crushed. Raise Shadows or "
 "lift the bottom-left point of Curve: All to restore shadow detail."
@@ -378,7 +440,7 @@ msgstr ""
 "На самому низу **товста лінія** → чорні ділянки «зім’яті». Підвищте тіні або"
 " підніміть нижню ліву точку кривої: All, щоб відновити деталі в тінях."
 
-#: ../doc/color.rst:154
+#: ../color.rst:177
 msgid ""
 "IRE reference lines appear at 10%, 50%, and 90% as faint dashed lines. A "
 "well-exposed image keeps highlights below 90% and shadows above 5%."
@@ -386,23 +448,23 @@ msgstr ""
 "Опорні лінії IRE з’являються на 10%, 50% і 90% як слабкі пунктирні лінії. "
 "Добре експоноване зображення тримає світлі ділянки нижче 90% і тіні вище 5%."
 
-#: ../doc/color.rst:158
+#: ../color.rst:181
 msgid "Waveform Modes"
 msgstr "Режими хвильової форми"
 
-#: ../doc/color.rst:164
+#: ../color.rst:187
 msgid "Mode"
 msgstr "Режим"
 
-#: ../doc/color.rst:164
+#: ../color.rst:187
 msgid "What It Shows"
 msgstr "Що показує"
 
-#: ../doc/color.rst:166
+#: ../color.rst:189
 msgid "Luma"
 msgstr "Яскравість (Luma)"
 
-#: ../doc/color.rst:166
+#: ../color.rst:189
 msgid ""
 "Brightness only (ignores color). Best for exposure and contrast work. Trace "
 "color can be changed to Green, White, or Orange."
@@ -410,11 +472,11 @@ msgstr ""
 "Тільки яскравість (ігнорує колір). Найкраще для роботи з експозицією та "
 "контрастом. Колір сліду можна змінити на зелений, білий або оранжевий."
 
-#: ../doc/color.rst:168
+#: ../color.rst:191
 msgid "RGB Overlay"
 msgstr "Накладання RGB"
 
-#: ../doc/color.rst:168
+#: ../color.rst:191
 msgid ""
 "Red, green, and blue channels drawn on top of each other in their natural "
 "colors. Quick visual check for overall channel balance."
@@ -422,11 +484,11 @@ msgstr ""
 "Канали червоного, зеленого та синього накладені один на одного у своїх "
 "природних кольорах. Швидка візуальна перевірка загального балансу каналів."
 
-#: ../doc/color.rst:170
+#: ../color.rst:193
 msgid "RGB Parade"
 msgstr "Парад RGB"
 
-#: ../doc/color.rst:170
+#: ../color.rst:193
 msgid ""
 "Three side-by-side panels (R, G, B). If one panel sits noticeably higher "
 "than the others in areas that should be neutral, white balance is off. Blue "
@@ -436,19 +498,19 @@ msgstr ""
 "нейтральних ділянках, баланс білого порушено. Синій вище за червоний у "
 "світлих ділянках → зображення занадто холодне."
 
-#: ../doc/color.rst:173
+#: ../color.rst:196
 msgid "Red / Green / Blue"
 msgstr "Червоний / Зелений / Синій"
 
-#: ../doc/color.rst:173
+#: ../color.rst:196
 msgid "Shows a single channel in isolation."
 msgstr "Показує окремий канал ізольовано."
 
-#: ../doc/color.rst:179
+#: ../color.rst:202
 msgid "The Histogram"
 msgstr "Гістограма"
 
-#: ../doc/color.rst:181
+#: ../color.rst:204
 msgid ""
 "The Histogram sorts all pixels by brightness (0 = black on the left, 255 = "
 "white on the right) and shows how many pixels exist at each level as a bar "
@@ -458,15 +520,15 @@ msgstr ""
 "справа) і показує кількість пікселів на кожному рівні у вигляді стовпчикової"
 " діаграми. Накладаються червоний, зелений, синій та яскравість (luma)."
 
-#: ../doc/color.rst:186
+#: ../color.rst:209
 msgid "*The Histogram in All Channels / Logarithmic mode.*"
 msgstr "*Гістограма у режимі Всі канали / Логарифмічний.*"
 
-#: ../doc/color.rst:190
+#: ../color.rst:213
 msgid "Bars **clustered left** → underexposed."
 msgstr "Стовпчики **зосереджені зліва** → недоекспоновано."
 
-#: ../doc/color.rst:191
+#: ../color.rst:214
 msgid ""
 "Bars **pushed against the right edge** → overexposed, possibly clipping. A "
 "sharp wall on the right means highlight detail is gone."
@@ -475,7 +537,7 @@ msgstr ""
 "обрізання. Різкий стінний край справа означає втрату деталей у світлих "
 "ділянках."
 
-#: ../doc/color.rst:193
+#: ../color.rst:216
 msgid ""
 "A **narrow hill in the middle** → low contrast. Increasing Contrast will "
 "spread the bars out."
@@ -483,11 +545,11 @@ msgstr ""
 "У центрі **вузький пагорб** → низький контраст. Збільшення контрасту "
 "розтягне стовпчики."
 
-#: ../doc/color.rst:195
+#: ../color.rst:218
 msgid "The Histogram dock has two dropdowns:"
 msgstr "Док гістограми має два випадаючі меню:"
 
-#: ../doc/color.rst:197
+#: ../color.rst:220
 msgid ""
 "**Channel** — *All Channels* shows R, G, B, and luma overlaid; individual "
 "options isolate one. If the Red histogram extends further right than Green "
@@ -497,7 +559,7 @@ msgstr ""
 "опції ізолюють один канал. Якщо гістограма червоного простягається далі "
 "вправо, ніж зелений і синій, зображення тепле."
 
-#: ../doc/color.rst:199
+#: ../color.rst:222
 msgid ""
 "**Scale** — *Logarithmic* (default) keeps rare tonal values visible. "
 "*Linear* shows raw counts, useful for comparing the relative weight of "
@@ -507,11 +569,11 @@ msgstr ""
 "рідкісних тональних значень. *Лінійний* показує сирі підрахунки, корисно для"
 " порівняння відносної ваги різних тонів."
 
-#: ../doc/color.rst:205
+#: ../color.rst:228
 msgid "The Vectorscope"
 msgstr "Вектороскоп"
 
-#: ../doc/color.rst:207
+#: ../color.rst:230
 msgid ""
 "The Vectorscope is a 2D chroma plot. Each pixel is placed on a circular "
 "graph by its **hue** (direction from center) and **saturation** (distance "
@@ -523,7 +585,7 @@ msgstr ""
 "(відстань від центру). Піксель у самому центрі безбарвний (сірий або "
 "чорний); на краю — повністю насичений."
 
-#: ../doc/color.rst:213
+#: ../color.rst:236
 msgid ""
 "*The Vectorscope in Colorized mode, with the skin tone cluster visible near "
 "the center.*"
@@ -531,7 +593,7 @@ msgstr ""
 "*Вектороскоп у кольоровому режимі, з видимим кластером тонів шкіри поблизу "
 "центру.*"
 
-#: ../doc/color.rst:215
+#: ../color.rst:238
 msgid ""
 "The outer ring shows broadcast hue labels — **R** (red), **Mg** (magenta), "
 "**B** (blue), **Cy** (cyan), **G** (green), **Yi** (yellow) — at their "
@@ -546,11 +608,11 @@ msgstr ""
 " шкіри, від найсвітліших до найтемніших, мають приблизно лежати вздовж цієї "
 "лінії в жовто-помаранчевій зоні між Yi і R."
 
-#: ../doc/color.rst:220
+#: ../color.rst:243
 msgid "**Display modes:**"
 msgstr "**Режими відображення:**"
 
-#: ../doc/color.rst:222
+#: ../color.rst:245
 msgid ""
 "**Colorized** (default) — each plotted pixel adopts the hue color of its "
 "position on the wheel. Makes it easy to see which colors are present and how"
@@ -560,7 +622,7 @@ msgstr ""
 "відтінку своєї позиції на колесі. Полегшує визначення наявних кольорів і їх "
 "насиченості."
 
-#: ../doc/color.rst:224
+#: ../color.rst:247
 msgid ""
 "**Density** — monochrome brightness. Brighter = more pixels sharing that "
 "hue/saturation. Good for focusing on shape and balance rather than color "
@@ -570,7 +632,7 @@ msgstr ""
 "відтінком/насиченістю. Добре для фокусування на формі та балансі, а не на "
 "кольоровій ідентичності."
 
-#: ../doc/color.rst:226
+#: ../color.rst:249
 msgid ""
 "**Intensity** — heatmap from blue (sparse) to red (dense). Quickly shows "
 "which colors dominate."
@@ -578,7 +640,7 @@ msgstr ""
 "**Інтенсивність** — тепловий мапа від синього (рідкісний) до червоного "
 "(густий). Швидко показує, які кольори домінують."
 
-#: ../doc/color.rst:228
+#: ../color.rst:251
 msgid ""
 "**Zoom:** 100%, 200%, or 400%. Use 200% for skin tone work — it magnifies "
 "subtle shifts near center."
@@ -586,7 +648,7 @@ msgstr ""
 "**Збільшення:** 100%, 200% або 400%. Використовуйте 200% для роботи з тоном "
 "шкіри — це збільшує тонкі зміни поблизу центру."
 
-#: ../doc/color.rst:232
+#: ../color.rst:255
 msgid ""
 "Plot concentrated near the **center** → image is desaturated. Increase "
 "Saturation or Vibrance."
@@ -594,7 +656,7 @@ msgstr ""
 "Графік зосереджений біля **центру** → зображення десатуроване. Збільшіть "
 "Насиченість або Яскравість."
 
-#: ../doc/color.rst:233
+#: ../color.rst:256
 msgid ""
 "Plot tilted toward one side → color cast. Use Temperature, Tint, or the "
 "Global color wheel to push the cluster back toward center."
@@ -602,7 +664,7 @@ msgstr ""
 "Графік нахилений в один бік → колірний відтінок. Використовуйте Температуру,"
 " Відтінок або Глобальне колірне колесо, щоб повернути кластер до центру."
 
-#: ../doc/color.rst:235
+#: ../color.rst:258
 msgid ""
 "For **skin tone evaluation**: use the Region selector to draw a box over a "
 "face in the preview. The cluster should fall along the dashed skin tone line"
@@ -612,11 +674,11 @@ msgstr ""
 "рамку над обличчям у прев’ю. Кластер повинен розташовуватися вздовж "
 "пунктирної лінії тону шкіри (див. :ref:`skin_tones_ref`)."
 
-#: ../doc/color.rst:241
+#: ../color.rst:264
 msgid "Color Correction"
 msgstr "Корекція кольору"
 
-#: ../doc/color.rst:243
+#: ../color.rst:266
 msgid ""
 "Color correction fixes technical problems — wrong white balance, bad "
 "exposure, flat contrast — so footage looks clean and natural. It is always "
@@ -626,11 +688,11 @@ msgstr ""
 "погана експозиція, плоский контраст — щоб відео виглядало чистим і "
 "природним. Це завжди перший крок перед будь-якою творчою роботою."
 
-#: ../doc/color.rst:249
+#: ../color.rst:272
 msgid "White Balance — Making Whites Look White"
 msgstr "Баланс білого — робимо білі кольори справжніми білими"
 
-#: ../doc/color.rst:251
+#: ../color.rst:274
 msgid ""
 "Different light sources cast different colors: incandescent bulbs are "
 "orange-warm, fluorescent lights are greenish, open shade is cool blue. When "
@@ -642,7 +704,7 @@ msgstr ""
 "Коли автоматичний баланс білого камери помиляється, відео має колірний "
 "відтінок. Виправлення цього — майже завжди ваш перший крок."
 
-#: ../doc/color.rst:255
+#: ../color.rst:278
 msgid ""
 "Use **Temperature** and **Tint** in the :guilabel:`Color Grade` effect "
 "properties:"
@@ -650,7 +712,7 @@ msgstr ""
 "Використовуйте **Температуру** та **Відтінок** у властивостях ефекту "
 ":guilabel:`Color Grade`:"
 
-#: ../doc/color.rst:257
+#: ../color.rst:280
 msgid ""
 "**Temperature** — shifts the image warmer (positive) or cooler (negative). "
 "Footage that looks too orange? Slide it negative."
@@ -659,7 +721,7 @@ msgstr ""
 "(негативне). Відео виглядає занадто оранжевим? Зсуньте повзунок у негативний"
 " бік."
 
-#: ../doc/color.rst:259
+#: ../color.rst:282
 msgid ""
 "**Tint** — fine-tunes green/magenta balance. Use this after Temperature to "
 "remove a lingering fluorescent tinge. Positive = magenta, negative = green."
@@ -668,7 +730,7 @@ msgstr ""
 "після Температури, щоб усунути залишковий люмінесцентний відтінок. Позитивне"
 " значення = пурпуровий, негативне = зелений."
 
-#: ../doc/color.rst:262
+#: ../color.rst:285
 msgid ""
 "A quick check: find something in the shot that should be neutral — a white "
 "wall, a gray shirt, the whites of someone's eyes. The **RGB Parade** "
@@ -680,11 +742,11 @@ msgstr ""
 "об’єктивним: усі три канали повинні бути на одному рівні в цих нейтральних "
 "зонах."
 
-#: ../doc/color.rst:269
+#: ../color.rst:292
 msgid "Skin Tones"
 msgstr "Тони шкіри"
 
-#: ../doc/color.rst:271
+#: ../color.rst:294
 msgid ""
 "Human faces are the most scrutinized subjects in video. Viewers sense when "
 "skin looks wrong instantly, even if they cannot say why. Good skin tones are"
@@ -695,7 +757,7 @@ msgstr ""
 "чому. Хороші тони шкіри теплі — вони схиляються до оранжевого, а не зеленого"
 " чи синього."
 
-#: ../doc/color.rst:274
+#: ../color.rst:297
 msgid ""
 "All human skin tones — regardless of race — fall roughly along the same "
 "diagonal line on a vectorscope: the **skin tone line**. They shift lighter "
@@ -708,7 +770,7 @@ msgstr ""
 "знаходяться в зоні від оранжевого до жовтого. Вектороскоп OpenShot дозволяє "
 "перевірити це безпосередньо:"
 
-#: ../doc/color.rst:278
+#: ../color.rst:301
 msgid ""
 "Right-click the clip → :guilabel:`Color → Analyze Colors` to open the "
 "scopes."
@@ -716,7 +778,7 @@ msgstr ""
 "Клацніть правою кнопкою на кліпі → :guilabel:`Color → Analyze Colors`, щоб "
 "відкрити шкали."
 
-#: ../doc/color.rst:279
+#: ../color.rst:302
 msgid ""
 "In the Vectorscope toolbar, click the **Region** button and drag a box over "
 "the skin in the preview."
@@ -724,7 +786,7 @@ msgstr ""
 "У панелі інструментів вектороскопа натисніть кнопку **Region** і накресліть "
 "рамку над шкірою у прев’ю."
 
-#: ../doc/color.rst:280
+#: ../color.rst:303
 msgid ""
 "The cluster should sit along the dashed skin tone line. If it drifts toward "
 "green or blue, use **Temperature** (warmer) or the **Global** color wheel to"
@@ -735,7 +797,7 @@ msgstr ""
 "(тепліше) або **Глобальне** колірне колесо, щоб повернути його до оранжево-"
 "жовтої зони."
 
-#: ../doc/color.rst:285
+#: ../color.rst:308
 msgid ""
 "*A face region selected in the video preview (left) with the vectorscope "
 "plotting only those pixels (right). The skin tone cluster aligns with the "
@@ -745,7 +807,7 @@ msgstr ""
 "відображає лише ці пікселі (справа). Кластер тону шкіри вирівняний з "
 "пунктирною лінією тону шкіри в жовто-оранжевій зоні.*"
 
-#: ../doc/color.rst:288
+#: ../color.rst:311
 msgid ""
 "Avoid pushing Saturation too high — over-saturated skin looks unnatural even"
 " when the hue is correct."
@@ -753,11 +815,11 @@ msgstr ""
 "Уникайте надмірного підвищення Насиченості — пересичена шкіра виглядає "
 "неприродно, навіть якщо відтінок правильний."
 
-#: ../doc/color.rst:291
+#: ../color.rst:314
 msgid "Primary Correction Controls"
 msgstr "Основні елементи керування корекцією"
 
-#: ../doc/color.rst:293
+#: ../color.rst:316
 msgid ""
 "These controls appear in the :guilabel:`Properties` panel when the Color "
 "Grade effect is selected:"
@@ -765,51 +827,51 @@ msgstr ""
 "Ці елементи керування з’являються в панелі :guilabel:`Properties`, коли "
 "вибрано ефект Color Grade:"
 
-#: ../doc/color.rst:299
+#: ../color.rst:322
 msgid "Property"
 msgstr "Властивість"
 
-#: ../doc/color.rst:299
+#: ../color.rst:322
 msgid "What It Does"
 msgstr "Що робить"
 
-#: ../doc/color.rst:301
+#: ../color.rst:324
 msgid "Temperature"
 msgstr "Температура"
 
-#: ../doc/color.rst:301
+#: ../color.rst:324
 msgid "Warms (positive) or cools (negative) the entire image."
 msgstr "Робить зображення теплішим (позитивне) або холоднішим (негативне)."
 
-#: ../doc/color.rst:302
+#: ../color.rst:325
 msgid "Tint"
 msgstr "Відтінок"
 
-#: ../doc/color.rst:302
+#: ../color.rst:325
 msgid "Fine-tunes green/magenta balance after Temperature."
 msgstr "Тонко налаштовує баланс зеленого/пурпурового після Температури."
 
-#: ../doc/color.rst:303
+#: ../color.rst:326
 msgid "Exposure"
 msgstr "Експозиція"
 
-#: ../doc/color.rst:303
+#: ../color.rst:326
 msgid "Makes the whole image brighter or darker."
 msgstr "Робить все зображення світлішим або темнішим."
 
-#: ../doc/color.rst:304
+#: ../color.rst:327
 msgid "Contrast"
 msgstr "Контраст"
 
-#: ../doc/color.rst:304
+#: ../color.rst:327
 msgid "Expands (positive) or compresses (negative) the tonal range."
 msgstr "Розширює (позитивне) або стискає (негативне) тональний діапазон."
 
-#: ../doc/color.rst:305 ../doc/color.rst:364
+#: ../color.rst:328 ../color.rst:387
 msgid "Highlights"
 msgstr "Світлі ділянки"
 
-#: ../doc/color.rst:305
+#: ../color.rst:328
 msgid ""
 "Brightens or darkens only the bright parts. Negative values recover "
 "overexposed highlights."
@@ -817,31 +879,31 @@ msgstr ""
 "Освітлює або затемнює лише світлі ділянки. Негативні значення відновлюють "
 "пересвітлені світлі ділянки."
 
-#: ../doc/color.rst:307 ../doc/color.rst:362
+#: ../color.rst:330 ../color.rst:385
 msgid "Shadows"
 msgstr "Тіні"
 
-#: ../doc/color.rst:307
+#: ../color.rst:330
 msgid ""
 "Lifts or lowers only the dark parts. Positive values open up shadow detail."
 msgstr ""
 "Піднімає або опускає лише темні ділянки. Позитивні значення відкривають "
 "деталі в тінях."
 
-#: ../doc/color.rst:309
+#: ../color.rst:332
 msgid "Saturation"
 msgstr "Насиченість"
 
-#: ../doc/color.rst:309
+#: ../color.rst:332
 msgid "Overall color intensity. 1.0 = unchanged, 0.0 = grayscale."
 msgstr ""
 "Загальна інтенсивність кольору. 1.0 = без змін, 0.0 = відтінки сірого."
 
-#: ../doc/color.rst:310
+#: ../color.rst:333
 msgid "Vibrance"
 msgstr "Яскравість"
 
-#: ../doc/color.rst:310
+#: ../color.rst:333
 msgid ""
 "Like Saturation, but preferentially boosts muted colors without "
 "oversaturating ones that are already vivid."
@@ -849,15 +911,15 @@ msgstr ""
 "Як Насиченість, але переважно підсилює приглушені кольори, не пересичуючи "
 "вже яскраві."
 
-#: ../doc/color.rst:315
+#: ../color.rst:338
 msgid "A Correction Workflow"
 msgstr "Послідовність корекції"
 
-#: ../doc/color.rst:317
+#: ../color.rst:340
 msgid "Work in this order for the best results:"
 msgstr "Працюйте в такому порядку для найкращих результатів:"
 
-#: ../doc/color.rst:319
+#: ../color.rst:342
 msgid ""
 "**Fix white balance first** — Temperature and Tint until neutrals look "
 "neutral."
@@ -865,19 +927,19 @@ msgstr ""
 "**Спочатку виправте баланс білого** — Температура і Відтінок, поки "
 "нейтральні кольори не стануть нейтральними."
 
-#: ../doc/color.rst:320
+#: ../color.rst:343
 msgid "**Set exposure** — Exposure until brightness feels correct."
 msgstr ""
 "**Встановіть експозицію** — Експозиція, поки яскравість не здасться "
 "правильною."
 
-#: ../doc/color.rst:321
+#: ../color.rst:344
 msgid "**Adjust contrast** — expand or compress the tonal range to add depth."
 msgstr ""
 "**Відрегулюйте контраст** — розширте або стисніть тональний діапазон, щоб "
 "додати глибини."
 
-#: ../doc/color.rst:322
+#: ../color.rst:345
 msgid ""
 "**Recover clipping** — Highlights and Shadows if bright areas are blown or "
 "shadows are crushed."
@@ -885,11 +947,11 @@ msgstr ""
 "**Відновіть обрізання** — Світлі ділянки та Тіні, якщо яскраві області "
 "пересвічені або тіні здавлені."
 
-#: ../doc/color.rst:323
+#: ../color.rst:346
 msgid "**Adjust saturation** — Saturation or Vibrance to taste."
 msgstr "**Відрегулюйте насиченість** — Насиченість або Яскравість за смаком."
 
-#: ../doc/color.rst:324
+#: ../color.rst:347
 msgid ""
 "**Check skin tones** — open the Vectorscope, use the Region selector on "
 "faces, and confirm the cluster aligns with the skin tone line."
@@ -898,7 +960,7 @@ msgstr ""
 "області на обличчях і підтвердіть, що кластер вирівняний з лінією тону "
 "шкіри."
 
-#: ../doc/color.rst:327
+#: ../color.rst:350
 msgid ""
 "Use the scopes at each step — they show you what is actually in the image, "
 "regardless of monitor calibration."
@@ -906,11 +968,11 @@ msgstr ""
 "Використовуйте осцилографи на кожному кроці — вони показують, що насправді є"
 " на зображенні, незалежно від калібрування монітора."
 
-#: ../doc/color.rst:333
+#: ../color.rst:356
 msgid "Color Grading"
 msgstr "Колірне коригування"
 
-#: ../doc/color.rst:335
+#: ../color.rst:358
 msgid ""
 "Color grading is the creative step: using the same tools to build a "
 "deliberate visual mood on top of corrected footage. A few classic grades to "
@@ -920,7 +982,7 @@ msgstr ""
 "для створення свідомого візуального настрою поверх відкоригованого відео. "
 "Ось кілька класичних стилів для натхнення:"
 
-#: ../doc/color.rst:338
+#: ../color.rst:361
 msgid ""
 "**Warm, golden nostalgic** — push Highlights toward orange-yellow, nudge "
 "Midtones slightly warm."
@@ -928,7 +990,7 @@ msgstr ""
 "**Теплий, золотистий ностальгічний** — змістіть світлі ділянки до оранжево-"
 "жовтого, трохи підігрійте середні тони."
 
-#: ../doc/color.rst:339
+#: ../color.rst:362
 msgid ""
 "**Cold, clinical** — cool the Shadows, desaturate slightly, keep Highlights "
 "neutral."
@@ -936,7 +998,7 @@ msgstr ""
 "**Холодний, клінічний** — охолодіть тіні, трохи десатуруйте, залиште світлі "
 "ділянки нейтральними."
 
-#: ../doc/color.rst:340
+#: ../color.rst:363
 msgid ""
 "**Teal and orange** — the blockbuster look: Shadows toward teal, Highlights "
 "toward orange."
@@ -944,7 +1006,7 @@ msgstr ""
 "**Бірюзовий і помаранчевий** — вигляд блокбастера: тіні в бік бірюзового, "
 "світлі ділянки в бік помаранчевого."
 
-#: ../doc/color.rst:341
+#: ../color.rst:364
 msgid ""
 "**Faded film** — lift the black point slightly (Curves) so shadows never "
 "reach full black."
@@ -952,11 +1014,11 @@ msgstr ""
 "**Вицвілі плівкові кадри** — трохи підніміть чорну точку (Криві), щоб тіні "
 "ніколи не ставали повністю чорними."
 
-#: ../doc/color.rst:346
+#: ../color.rst:369
 msgid "Color Wheels"
 msgstr "Колірні колеса"
 
-#: ../doc/color.rst:348
+#: ../color.rst:371
 msgid ""
 "Color wheels push color into specific **tonal ranges** without affecting the"
 " others. This is the tool professional colorists reach for most."
@@ -964,7 +1026,7 @@ msgstr ""
 "Колірні колеса додають колір у певні **тональні діапазони**, не впливаючи на"
 " інші. Це інструмент, до якого найчастіше звертаються професійні колористи."
 
-#: ../doc/color.rst:353
+#: ../color.rst:376
 msgid ""
 "*The Color Wheels dock, showing Global, Shadows, Midtones, and Highlights "
 "wheels.*"
@@ -972,40 +1034,40 @@ msgstr ""
 "*Панель Колірних коліс, що показує колеса Глобального, Тіней, Середніх тонів"
 " і Світлих ділянок.*"
 
-#: ../doc/color.rst:359
+#: ../color.rst:382
 msgid "Wheel"
 msgstr "Колесо"
 
-#: ../doc/color.rst:359
+#: ../color.rst:382
 msgid "What It Affects"
 msgstr "Що воно впливає"
 
-#: ../doc/color.rst:361
+#: ../color.rst:384
 msgid "Global"
 msgstr "Глобальний"
 
-#: ../doc/color.rst:361
+#: ../color.rst:384
 msgid "A color tint across the **entire image** at all brightness levels."
 msgstr "Колірний відтінок по всьому **зображенню** на всіх рівнях яскравості."
 
-#: ../doc/color.rst:362
+#: ../color.rst:385
 msgid "Color only in the **darkest parts**. Great for a cool teal tint."
 msgstr ""
 "Колір лише в **найтемніших ділянках**. Чудово підходить для холодного "
 "бірюзового відтінку."
 
-#: ../doc/color.rst:363
+#: ../color.rst:386
 msgid "Midtones"
 msgstr "Середні тони"
 
-#: ../doc/color.rst:363
+#: ../color.rst:386
 msgid ""
 "Color in the **middle tones** — where most skin tones live. Handle gently."
 msgstr ""
 "Колір у **середніх тонах** — там, де знаходиться більшість відтінків шкіри. "
 "Обробляйте обережно."
 
-#: ../doc/color.rst:364
+#: ../color.rst:387
 msgid ""
 "Color only in the **brightest parts**. Warming highlights while keeping "
 "shadows cool is the foundation of the teal-and-orange look."
@@ -1013,7 +1075,7 @@ msgstr ""
 "Колір лише в **найяскравіших ділянках**. Підігрів світлих ділянок при "
 "збереженні холодних тіней — основа вигляду бірюзового і помаранчевого."
 
-#: ../doc/color.rst:368
+#: ../color.rst:391
 msgid ""
 "Drag the **central dot** toward the desired color. Further from center = "
 "stronger effect."
@@ -1021,35 +1083,35 @@ msgstr ""
 "Перетягніть **центральну точку** у бік бажаного кольору. Чим далі від центру"
 " — тим сильніший ефект."
 
-#: ../doc/color.rst:369
+#: ../color.rst:392
 msgid ""
 "The **Amount** slider blends the tinted result back toward the original."
 msgstr "Повзунок **Інтенсивність** змішує відтінений результат із оригіналом."
 
-#: ../doc/color.rst:370
+#: ../color.rst:393
 msgid "The **Luma** slider adjusts the brightness of that tonal zone."
 msgstr "Повзунок **Яскравість** регулює яскравість цієї тональної зони."
 
-#: ../doc/color.rst:371
+#: ../color.rst:394
 msgid ""
 "Right-click any wheel in Properties → **Reset** to return it to neutral."
 msgstr ""
 "Клацніть правою кнопкою миші на будь-якому колесі в Властивостях → "
 "**Скинути**, щоб повернути його до нейтрального стану."
 
-#: ../doc/color.rst:373
+#: ../color.rst:396
 msgid "**To build the classic teal-and-orange look:**"
 msgstr "**Щоб створити класичний вигляд бірюзового і помаранчевого:**"
 
-#: ../doc/color.rst:375
+#: ../color.rst:398
 msgid "Drag **Shadows** toward teal (blue-green)."
 msgstr "Перетягніть **Тіні** у бік бірюзового (синьо-зеленого)."
 
-#: ../doc/color.rst:376
+#: ../color.rst:399
 msgid "Drag **Highlights** toward orange."
 msgstr "Перетягніть **Світлі ділянки** у бік помаранчевого."
 
-#: ../doc/color.rst:377
+#: ../color.rst:400
 msgid ""
 "Optionally nudge **Midtones** very slightly toward orange to warm skin "
 "tones."
@@ -1057,17 +1119,17 @@ msgstr ""
 "За бажанням трохи зсунути **Середні тони** у бік помаранчевого, щоб зігріти "
 "відтінки шкіри."
 
-#: ../doc/color.rst:378
+#: ../color.rst:401
 msgid ""
 "Lower the Amount sliders to 0.3–0.5 so the effect does not become overdone."
 msgstr ""
 "Зменшіть повзунки Інтенсивності до 0.3–0.5, щоб ефект не був надмірним."
 
-#: ../doc/color.rst:383
+#: ../color.rst:406
 msgid "Curves — Precise Tonal and Color Control"
 msgstr "Криві — точний контроль тону та кольору"
 
-#: ../doc/color.rst:385
+#: ../color.rst:408
 msgid ""
 "A curve is a graph where the horizontal axis is the input value and the "
 "vertical axis is the output value. A straight diagonal line means no change."
@@ -1079,7 +1141,7 @@ msgstr ""
 "ви зміните співвідношення між входом і виходом для цього тонального "
 "діапазону."
 
-#: ../doc/color.rst:391
+#: ../color.rst:414
 msgid ""
 "*The OpenShot Curve Editor. Click to add points, drag to reshape, right-"
 "click to change interpolation.*"
@@ -1087,11 +1149,11 @@ msgstr ""
 "*Редактор кривих OpenShot. Клацніть, щоб додати точки, перетягуйте для зміни"
 " форми, клацніть правою кнопкою для зміни інтерполяції.*"
 
-#: ../doc/color.rst:393
+#: ../color.rst:416
 msgid "**Common curve shapes:**"
 msgstr "**Поширені форми кривих:**"
 
-#: ../doc/color.rst:395
+#: ../color.rst:418
 msgid ""
 "**S-curve** — pull the upper-right quarter up, the lower-left quarter down. "
 "Adds contrast and pop without shifting mid-gray. The most common starting "
@@ -1101,7 +1163,7 @@ msgstr ""
 "лівий. Додає контраст і яскравість без зміщення середнього сірого. "
 "Найпоширеніший початковий прийом."
 
-#: ../doc/color.rst:397
+#: ../color.rst:420
 msgid ""
 "**Lifted blacks** — drag the bottom-left corner upward. Shadows never go "
 "fully to black — the faded-film look."
@@ -1109,7 +1171,7 @@ msgstr ""
 "**Підняті чорні** — підніміть нижній лівий кут вгору. Тіні ніколи не стають "
 "повністю чорними — вигляд вицвілої плівки."
 
-#: ../doc/color.rst:399
+#: ../color.rst:422
 msgid ""
 "**Lower highlights** — add a point in the upper-right and pull it down. "
 "Recovers bright areas without affecting the rest."
@@ -1117,18 +1179,18 @@ msgstr ""
 "**Опустити світлі ділянки** — додайте точку у верхньому правому куті і "
 "потягніть її вниз. Відновлює яскраві області без впливу на решту."
 
-#: ../doc/color.rst:402
+#: ../color.rst:425
 msgid "**The four channels:**"
 msgstr "**Чотири канали:**"
 
-#: ../doc/color.rst:404
+#: ../color.rst:427
 msgid ""
 "**Curve: All** — overall brightness across all channels. Used most often."
 msgstr ""
 "**Крива: Всі** — загальна яскравість усіх каналів. Використовується "
 "найчастіше."
 
-#: ../doc/color.rst:405
+#: ../color.rst:428
 msgid ""
 "**Curve: Red** — up adds red (warms), down adds cyan. Pull shadows down for "
 "a cool shadow tint."
@@ -1136,11 +1198,11 @@ msgstr ""
 "**Крива: Червоний** — вгору додає червоний (підігріває), вниз додає "
 "бірюзовий. Опустіть тіні для холодного відтінку тіней."
 
-#: ../doc/color.rst:406
+#: ../color.rst:429
 msgid "**Curve: Green** — up adds green, down adds magenta."
 msgstr "**Крива: Зелений** — вгору додає зелений, вниз додає мадженту."
 
-#: ../doc/color.rst:407
+#: ../color.rst:430
 msgid ""
 "**Curve: Blue** — up cools, down warms. Classic move: pull Blue Shadows up "
 "(cool teal shadows) and Blue Highlights down (warm orange highlights)."
@@ -1149,7 +1211,7 @@ msgstr ""
 "підніміть сині тіні (холодні бірюзові тіні) і опустіть сині світлі ділянки "
 "(теплі помаранчеві світлі ділянки)."
 
-#: ../doc/color.rst:410
+#: ../color.rst:433
 msgid ""
 "Curves beat sliders because you can apply *different* adjustments to "
 "*different* tonal ranges in a single operation — for example, warming "
@@ -1159,11 +1221,11 @@ msgstr ""
 " *різних* тональних діапазонів за одну операцію — наприклад, одночасно "
 "підігрівати світлі ділянки і охолоджувати тіні."
 
-#: ../doc/color.rst:416
+#: ../color.rst:439
 msgid "LUT Files — One-Click Color Looks"
 msgstr "Файли LUT — кольорові стилі в один клік"
 
-#: ../doc/color.rst:418
+#: ../color.rst:441
 msgid ""
 "A **LUT** (Lookup Table) is a pre-made color transformation: for every input"
 " color, output a specific different color. Professional colorists use LUTs "
@@ -1176,7 +1238,7 @@ msgstr ""
 "кінематографічних стилів одним кліком. OpenShot підтримує файли стандарту "
 "**.cube**."
 
-#: ../doc/color.rst:422
+#: ../color.rst:445
 msgid ""
 "OpenShot ships with a built-in LUT collection — see the :ref:`effects_ref` "
 "page for a visual gallery. Free **.cube** packs are widely available from "
@@ -1186,19 +1248,19 @@ msgstr ""
 ":ref:`effects_ref` для візуальної галереї. Безкоштовні пакети **.cube** "
 "широко доступні в онлайн-спільнотах фотографів."
 
-#: ../doc/color.rst:425
+#: ../color.rst:448
 msgid "**How to apply a LUT:**"
 msgstr "**Як застосувати LUT:**"
 
-#: ../doc/color.rst:427
+#: ../color.rst:450
 msgid "Select the :guilabel:`Color Grade` effect properties."
 msgstr "Виберіть властивості ефекту :guilabel:`Color Grade`."
 
-#: ../doc/color.rst:428
+#: ../color.rst:451
 msgid "Click :guilabel:`LUT File` and browse to a **.cube** file."
 msgstr "Натисніть :guilabel:`LUT File` і виберіть файл **.cube**."
 
-#: ../doc/color.rst:429
+#: ../color.rst:452
 msgid ""
 "Use :guilabel:`LUT Intensity` (0.0–1.0) to blend the LUT with your corrected"
 " image. Most professionals land between 0.4–0.7 for a natural feel."
@@ -1207,11 +1269,11 @@ msgstr ""
 "відкоригованим зображенням. Більшість професіоналів обирають значення між "
 "0.4–0.7 для природного вигляду."
 
-#: ../doc/color.rst:432
+#: ../color.rst:455
 msgid "**Tips:**"
 msgstr "**Поради:**"
 
-#: ../doc/color.rst:434
+#: ../color.rst:457
 msgid ""
 "Correct first, then grade. LUTs assume properly balanced footage — applied "
 "to a color-cast image, they will look wrong."
@@ -1220,7 +1282,7 @@ msgstr ""
 "відео — застосовані до зображення з кольоровим відтінком, вони виглядатимуть"
 " неправильно."
 
-#: ../doc/color.rst:436
+#: ../color.rst:459
 msgid ""
 "Most included LUTs target Rec. 709 footage (HD cameras, smartphones). If "
 "your camera records in a LOG profile, apply the appropriate LOG conversion "
@@ -1230,7 +1292,7 @@ msgstr ""
 "смартфони). Якщо ваша камера записує у профілі LOG, спочатку застосуйте "
 "відповідний LUT для конвертації LOG."
 
-#: ../doc/color.rst:438
+#: ../color.rst:461
 msgid ""
 "Stack Color Grade with separate Color Map / Lookup effects to layer multiple"
 " LUTs."
@@ -1238,11 +1300,11 @@ msgstr ""
 "Накладайте колірне коригування разом із окремими ефектами Color Map / "
 "Lookup, щоб наслаювати кілька LUT."
 
-#: ../doc/color.rst:443
+#: ../color.rst:466
 msgid "The Mix Control"
 msgstr "Керування змішуванням"
 
-#: ../doc/color.rst:445
+#: ../color.rst:468
 msgid ""
 "The **Mix** control (0.0–1.0) at the bottom of the Color Grade effect blends"
 " the graded result with the original image. At 1.0, the full grade applies. "
@@ -1252,7 +1314,7 @@ msgstr ""
 "результат з оригінальним зображенням. При 1.0 застосовується повне "
 "коригування. При 0.0 показується оригінал."
 
-#: ../doc/color.rst:448
+#: ../color.rst:471
 msgid ""
 "If your grade is correct but feels slightly heavy, dial Mix back to 0.7–0.9 "
 "to soften everything at once — no need to revisit every individual control."
@@ -1261,7 +1323,7 @@ msgstr ""
 "0.7–0.9, щоб пом’якшити все одразу — не потрібно повертатися до кожного "
 "окремого параметра."
 
-#: ../doc/color.rst:451
+#: ../color.rst:474
 msgid ""
 "Mix is keyframable: animate the grade fading in or out over time, for "
 "example opening a scene flat and letting it bloom into full color."
@@ -1270,11 +1332,11 @@ msgstr ""
 "проявляти або зникати коригування з часом, відкриваючи сцену плоскою і даючи"
 " їй розквітнути у повний колір."
 
-#: ../doc/color.rst:457
+#: ../color.rst:480
 msgid "Putting It All Together — A Complete Workflow"
 msgstr "Об’єднання всього — повний робочий процес"
 
-#: ../doc/color.rst:459
+#: ../color.rst:482
 msgid ""
 "Select your clip. Right-click → :guilabel:`Color → Adjust Colors` to add the"
 " effect and open the Color Wheels and scopes in one step. Or use "
@@ -1286,7 +1348,7 @@ msgstr ""
 "Або спочатку використайте :guilabel:`Color → Analyze Colors`, якщо хочете "
 "оцінити відео перед застосуванням коригування."
 
-#: ../doc/color.rst:462
+#: ../color.rst:485
 msgid ""
 "**Check the scopes before touching anything** — is the waveform too high or "
 "too low? A cast on the RGB Parade? The histogram clipping against the right "
@@ -1296,12 +1358,12 @@ msgstr ""
 "хвиля? Чи є відтінок на RGB Parade? Чи обрізається гістограма з правого "
 "краю?"
 
-#: ../doc/color.rst:464
+#: ../color.rst:487
 msgid "Fix **Temperature** and **Tint** to neutralize white balance."
 msgstr ""
 "Відкоригуйте **Temperature** і **Tint**, щоб нейтралізувати баланс білого."
 
-#: ../doc/color.rst:465
+#: ../color.rst:488
 msgid ""
 "Fix **Exposure**, then **Contrast**. Use **Highlights** and **Shadows** to "
 "recover clipping."
@@ -1309,11 +1371,11 @@ msgstr ""
 "Відкоригуйте **Exposure**, потім **Contrast**. Використовуйте **Highlights**"
 " і **Shadows** для відновлення обрізаних ділянок."
 
-#: ../doc/color.rst:466
+#: ../color.rst:489
 msgid "Gently adjust **Saturation** or **Vibrance**."
 msgstr "Обережно відрегулюйте **Saturation** або **Vibrance**."
 
-#: ../doc/color.rst:467
+#: ../color.rst:490
 msgid ""
 "Open the **Vectorscope**, click Region, and draw a box over any faces. "
 "Confirm the skin tone cluster aligns with the dashed line. If not, adjust "
@@ -1323,7 +1385,7 @@ msgstr ""
 " Переконайтеся, що кластер відтінків шкіри співпадає з пунктирною лінією. "
 "Якщо ні, відрегулюйте Temperature або глобальне колірне колесо."
 
-#: ../doc/color.rst:469
+#: ../color.rst:492
 msgid ""
 "Open the **Color Wheels** dock and build your creative grade — push Shadows "
 "one direction, Highlights the opposite, handle Midtones carefully."
@@ -1332,7 +1394,7 @@ msgstr ""
 "рухайте Shadows в один бік, Highlights в протилежний, обережно працюйте з "
 "Midtones."
 
-#: ../doc/color.rst:471
+#: ../color.rst:494
 msgid ""
 "Fine-tune with **Curves**: a gentle S-curve on Curve: All; Curve: Blue for a"
 " cinematic push (cool shadows up, warm highlights down)."
@@ -1341,19 +1403,19 @@ msgstr ""
 "All; Curve: Blue для кінематографічного ефекту (прохолодні тіні вгору, теплі"
 " світла вниз)."
 
-#: ../doc/color.rst:473
+#: ../color.rst:496
 msgid ""
 "Optionally browse to a **.cube** LUT and blend it in with **LUT Intensity**."
 msgstr ""
 "За бажанням виберіть **.cube** LUT і змішайте його за допомогою **LUT "
 "Intensity**."
 
-#: ../doc/color.rst:474
+#: ../color.rst:497
 msgid "If the overall grade feels heavy, lower **Mix** to 0.7–0.9."
 msgstr ""
 "Якщо загальне коригування здається надмірним, зменшіть **Mix** до 0.7–0.9."
 
-#: ../doc/color.rst:475
+#: ../color.rst:498
 msgid ""
 "To compare before/after, drag **Mix** to 0.0 to see the original, then back "
 "to 1.0."
@@ -1361,7 +1423,7 @@ msgstr ""
 "Щоб порівняти до/після, перетягніть **Mix** до 0.0, щоб побачити оригінал, "
 "потім поверніть до 1.0."
 
-#: ../doc/color.rst:476
+#: ../color.rst:499
 msgid ""
 "Happy with the result? Right-click the effect → **Copy**, select other "
 "clips, and **Paste Effects**. Or use the **Parent** property to link "
@@ -1372,7 +1434,7 @@ msgstr ""
 "властивість **Parent**, щоб пов’язати кілька кліпів з одним головним "
 "коригуванням (див. :ref:`effect_parent_ref`)."
 
-#: ../doc/color.rst:480
+#: ../color.rst:503
 msgid ""
 "For animating color properties over time, see :ref:`animation_ref`. For a "
 "complete list of all Color Grade properties, see :ref:`effects_ref`."

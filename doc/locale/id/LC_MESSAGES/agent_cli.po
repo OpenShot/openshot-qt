@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../doc/agent_cli.rst:6
+#: ../agent_cli.rst:6
 msgid "Command Line Interface"
 msgstr "Antarmuka Baris Perintah"
 
-#: ../doc/agent_cli.rst:8
+#: ../agent_cli.rst:8
 msgid ""
 "Bring OpenShot into your command-line workflow. Import footage, trim and "
 "arrange clips, apply effects, animate properties with keyframes, and export "
@@ -35,7 +35,7 @@ msgstr ""
 "mengotomatisasi pengeditan berulang, tulis skrip untuk proyek yang berulang,"
 " atau biarkan agen AI membantu merakit dan menyempurnakan video."
 
-#: ../doc/agent_cli.rst:13
+#: ../agent_cli.rst:13
 msgid ""
 "The command line works with the same projects as the editor. You can control"
 " an open editor and review changes as you go, or work in a **headless "
@@ -50,11 +50,11 @@ msgstr ""
 "batal, dan pekerjaan ekspor. Simpan sebagai proyek ``.osp`` kapan pun Anda "
 "ingin melanjutkan pengeditan nanti."
 
-#: ../doc/agent_cli.rst:20
+#: ../agent_cli.rst:20
 msgid "Getting started"
 msgstr "Memulai"
 
-#: ../doc/agent_cli.rst:22
+#: ../agent_cli.rst:22
 msgid ""
 "Use your installed OpenShot executable followed by ``--cli``. Start with "
 "``intro`` for a short guide to sessions, editing, animation, and saving, or "
@@ -68,15 +68,15 @@ msgstr ""
 "memerlukan sesi aktif. Contoh di bawah memerlukan build OpenShot yang "
 "menyertakan pengeditan baris perintah."
 
-#: ../doc/agent_cli.rst:30
+#: ../agent_cli.rst:30
 msgid "Linux AppImage"
 msgstr "Linux AppImage"
 
-#: ../doc/agent_cli.rst:32
+#: ../agent_cli.rst:32
 msgid "From the directory containing your downloaded AppImage::"
 msgstr "Dari direktori yang berisi AppImage yang Anda unduh::"
 
-#: ../doc/agent_cli.rst:37
+#: ../agent_cli.rst:37
 msgid ""
 "Replace ``OpenShot.AppImage`` with your downloaded filename. If "
 "**AppImageLauncher** shows desktop integration dialogs, set "
@@ -86,12 +86,12 @@ msgstr ""
 "**AppImageLauncher** menampilkan dialog integrasi desktop, atur "
 "``APPIMAGELAUNCHER_DISABLE=1`` sebelum menjalankan perintah::"
 
-#: ../doc/agent_cli.rst:43
+#: ../agent_cli.rst:43
 msgid "For scripts or repeated commands, set it once in your current shell::"
 msgstr ""
 "Untuk skrip atau perintah berulang, atur sekali di shell Anda saat ini::"
 
-#: ../doc/agent_cli.rst:48
+#: ../agent_cli.rst:48
 msgid ""
 "The variable must be set before launching the AppImage: AppImageLauncher can"
 " intercept it before OpenShot receives ``--cli``. Relative media paths and "
@@ -103,15 +103,15 @@ msgstr ""
 "file ``@batch.json`` diselesaikan dari direktori kerja Anda. Jaga file "
 "AppImage tetap tersedia saat sesi atau ekspornya berjalan."
 
-#: ../doc/agent_cli.rst:54
+#: ../agent_cli.rst:54
 msgid "Linux Snap"
 msgstr "Linux Snap"
 
-#: ../doc/agent_cli.rst:56
+#: ../agent_cli.rst:56
 msgid "For the `OpenShot Snap <https://snapcraft.io/openshot-qt>`_, use::"
 msgstr "Untuk `OpenShot Snap <https://snapcraft.io/openshot-qt>`_, gunakan::"
 
-#: ../doc/agent_cli.rst:62
+#: ../agent_cli.rst:62
 msgid ""
 "Snap's file permissions apply to command-line editing too. Keep media, "
 "projects, and exports in locations the Snap can access, such as your home "
@@ -123,11 +123,11 @@ msgstr ""
 "Anda. Untuk mengizinkan akses ke drive eksternal, sambungkan izin removable-"
 "media::"
 
-#: ../doc/agent_cli.rst:69
+#: ../agent_cli.rst:69
 msgid "Windows"
 msgstr "Windows"
 
-#: ../doc/agent_cli.rst:73
+#: ../agent_cli.rst:73
 msgid ""
 "**Use openshot-qt-cmd.exe for command-line editing on Windows.** This "
 "console executable displays command results, help, and errors in your "
@@ -141,11 +141,11 @@ msgstr ""
 "output standar di terminal interaktif, sehingga perintah tidak memiliki "
 "umpan balik yang terlihat dan membuat CLI sulit digunakan."
 
-#: ../doc/agent_cli.rst:79
+#: ../agent_cli.rst:79
 msgid "In PowerShell, from the OpenShot installation directory::"
 msgstr "Di PowerShell, dari direktori instalasi OpenShot::"
 
-#: ../doc/agent_cli.rst:85
+#: ../agent_cli.rst:85
 msgid ""
 "If you are in a different directory, use the full path to ``openshot-qt-"
 "cmd.exe``. Keep ``--cli`` after the executable name."
@@ -153,19 +153,19 @@ msgstr ""
 "Jika Anda berada di direktori berbeda, gunakan jalur lengkap ke ``openshot-"
 "qt-cmd.exe``. Pertahankan ``--cli`` setelah nama executable."
 
-#: ../doc/agent_cli.rst:89
+#: ../agent_cli.rst:89
 msgid "macOS"
 msgstr "macOS"
 
-#: ../doc/agent_cli.rst:91
+#: ../agent_cli.rst:91
 msgid "For an installation in Applications::"
 msgstr "Untuk instalasi di Applications::"
 
-#: ../doc/agent_cli.rst:97
+#: ../agent_cli.rst:97
 msgid "Finding commands"
 msgstr "Menemukan perintah"
 
-#: ../doc/agent_cli.rst:99
+#: ../agent_cli.rst:99
 msgid ""
 "Throughout this guide, ``openshot-cli`` is shorthand for your installation's"
 " command above, such as ``snap run openshot-qt --cli`` or "
@@ -179,7 +179,21 @@ msgstr ""
 "``openshot-cli`` secara langsung. Saat menjalankan dari sumber, gunakan "
 "``python3 src/launch.py --cli`` di lingkungan Python OpenShot."
 
-#: ../doc/agent_cli.rst:105
+#: ../agent_cli.rst:105
+msgid ""
+"Examples with inline JSON and ``\\`` line continuations use Bash syntax. In "
+"PowerShell, use the Windows executable shown above; for longer JSON values, "
+"save them in a file and pass ``--json \"@edits.json\"`` to avoid shell "
+"quoting differences. Replace example paths, object IDs, and layer numbers "
+"with your own."
+msgstr ""
+"Contoh dengan JSON inline dan kelanjutan baris ``\\`` menggunakan sintaks "
+"Bash. Di PowerShell, gunakan executable Windows yang ditampilkan di atas; "
+"untuk nilai JSON yang lebih panjang, simpan dalam file dan gunakan ``--json "
+"\"@edits.json\"`` untuk menghindari perbedaan pengutipan shell. Ganti jalur "
+"contoh, ID objek, dan nomor lapisan dengan milik Anda sendiri."
+
+#: ../agent_cli.rst:109
 msgid ""
 "Bare ``--cli``, ``--cli help``, and ``--cli --help`` show the same overview."
 " Help becomes more specific as you navigate commands::"
@@ -187,7 +201,7 @@ msgstr ""
 "``--cli`` saja, ``--cli help``, dan ``--cli --help`` menampilkan gambaran "
 "yang sama. Bantuan menjadi lebih spesifik saat Anda menavigasi perintah::"
 
-#: ../doc/agent_cli.rst:117
+#: ../agent_cli.rst:121
 msgid ""
 "Group help explains workflows with examples; operation help describes "
 "arguments and behavior. ``--help`` is equivalent to trailing ``help``. All "
@@ -197,7 +211,7 @@ msgstr ""
 "menjelaskan argumen dan perilaku. ``--help`` setara dengan ``help`` di "
 "akhir. Semua perintah bantuan bekerja tanpa sesi pengeditan."
 
-#: ../doc/agent_cli.rst:121
+#: ../agent_cli.rst:125
 msgid ""
 "``effects list`` shows the available effects with short descriptions. Effect"
 " help explains their properties, defaults, choices, and ranges. ``effects "
@@ -210,11 +224,11 @@ msgstr ""
 "dengan ID klip induk. Nama kelas, nama tampilan, dan alias garis bawah "
 "mengidentifikasi efek yang sama."
 
-#: ../doc/agent_cli.rst:127
+#: ../agent_cli.rst:131
 msgid "Working with scripts and AI agents"
 msgstr "Bekerja dengan skrip dan agen AI"
 
-#: ../doc/agent_cli.rst:129
+#: ../agent_cli.rst:133
 msgid ""
 "AI coding agents such as **Codex** and **Claude Code** can use the CLI to "
 "inspect and edit OpenShot projects through terminal commands. Give your "
@@ -231,7 +245,7 @@ msgstr ""
 "Perintah yang sama berfungsi saat Anda mengetiknya sendiri atau "
 "menjalankannya dari skrip."
 
-#: ../doc/agent_cli.rst:136
+#: ../agent_cli.rst:140
 msgid ""
 "Start with ``intro``, then use command-specific help as needed. A useful "
 "workflow is to select a session, inspect the project, make a small set of "
@@ -245,7 +259,7 @@ msgstr ""
 "mengembalikan JSON terstruktur sehingga skrip dan agen dapat menggunakan ID "
 "objek dan hasil secara langsung tanpa menginterpretasikan output layar."
 
-#: ../doc/agent_cli.rst:141
+#: ../agent_cli.rst:145
 msgid ""
 "**Inspect before editing.** Use returned IDs and property information "
 "instead of guessing names, track numbers, or timing. Select a session "
@@ -255,7 +269,7 @@ msgstr ""
 "properti daripada menebak nama, nomor trek, atau waktu. Pilih sesi secara "
 "eksplisit ketika lebih dari satu proyek terbuka."
 
-#: ../doc/agent_cli.rst:144
+#: ../agent_cli.rst:148
 msgid ""
 "**Group repeated edits.** Use ``edit apply`` for a sequence of changes or "
 "``edit bulk`` to apply a template to selected clips. Validate with ``--dry-"
@@ -265,7 +279,7 @@ msgstr ""
 "perubahan atau ``edit bulk`` untuk menerapkan template ke klip yang dipilih."
 " Validasi dengan ``--dry-run`` sebelum menerapkan batch."
 
-#: ../doc/agent_cli.rst:147
+#: ../agent_cli.rst:151
 msgid ""
 "**Check animation.** Choose a coordinate space, start with a few keyframes, "
 "and use easing presets for familiar motion. ``keyframe preview`` samples the"
@@ -278,7 +292,7 @@ msgstr ""
 "sebelum mengekspor. Tinjau juga gerakan yang dirender; lembar kontak saja "
 "tidak dapat menunjukkan bagaimana perasaan sebuah animasi."
 
-#: ../doc/agent_cli.rst:151
+#: ../agent_cli.rst:155
 msgid ""
 "**Save and follow exports.** Save the project explicitly and check the "
 "export job's status before treating an output as complete. If a request "
@@ -288,25 +302,25 @@ msgstr ""
 "status pekerjaan ekspor sebelum menganggap output selesai. Jika permintaan "
 "habis waktu, periksa statusnya sebelum mengulangi pengeditan."
 
-#: ../doc/agent_cli.rst:155
+#: ../agent_cli.rst:159
 msgid ""
 "The sections below explain these workflows and their timing conventions."
 msgstr ""
 "Bagian-bagian di bawah ini menjelaskan alur kerja ini dan konvensi waktunya."
 
-#: ../doc/agent_cli.rst:158
+#: ../agent_cli.rst:162
 msgid "Sessions and outputs"
 msgstr "Sesi dan output"
 
-#: ../doc/agent_cli.rst:161
+#: ../agent_cli.rst:165
 msgid "Starting or finding a session"
 msgstr "Memulai atau menemukan sesi"
 
-#: ../doc/agent_cli.rst:163
+#: ../agent_cli.rst:167
 msgid "Start one headless session (without an editor window)::"
 msgstr "Mulai satu sesi headless (tanpa jendela editor)::"
 
-#: ../doc/agent_cli.rst:167
+#: ../agent_cli.rst:171
 msgid ""
 "To open an existing project at startup, add ``--project "
 "\"/path/project.osp\"``. The successful JSON response contains "
@@ -318,7 +332,7 @@ msgstr ""
 "``result.session_id``. Salin nilai tersebut. Jika OpenShot sudah berjalan, "
 "atau Anda lupa ID-nya, cari sesi yang tersedia dengan::"
 
-#: ../doc/agent_cli.rst:174
+#: ../agent_cli.rst:178
 msgid ""
 "Choose the session for the project you intend to edit. You do not need to "
 "start a new session for each command."
@@ -326,11 +340,11 @@ msgstr ""
 "Pilih sesi untuk proyek yang ingin Anda edit. Anda tidak perlu memulai sesi "
 "baru untuk setiap perintah."
 
-#: ../doc/agent_cli.rst:180
+#: ../agent_cli.rst:184
 msgid "Selecting a session"
 msgstr "Memilih sesi"
 
-#: ../doc/agent_cli.rst:184
+#: ../agent_cli.rst:188
 msgid ""
 "**Set OPENSHOT_SESSION once, then run commands normally.** Your terminal "
 "remembers the selected session, so you do not need to pass ``--session`` "
@@ -341,7 +355,7 @@ msgstr ""
 " ``--session`` pada setiap perintah. Gunakan contoh PowerShell atau Bash di "
 "bawah ini."
 
-#: ../doc/agent_cli.rst:188
+#: ../agent_cli.rst:192
 msgid ""
 "Replace ``SESSION_ID`` below with the ``session_id`` returned by ``session "
 "start`` or ``session list``."
@@ -349,15 +363,15 @@ msgstr ""
 "Ganti ``SESSION_ID`` di bawah ini dengan ``session_id`` yang dikembalikan "
 "oleh ``session start`` atau ``session list``."
 
-#: ../doc/agent_cli.rst:191 ../doc/agent_cli.rst:422
+#: ../agent_cli.rst:195 ../agent_cli.rst:458
 msgid "Windows PowerShell::"
 msgstr "Windows PowerShell::"
 
-#: ../doc/agent_cli.rst:197
+#: ../agent_cli.rst:201
 msgid "Linux Bash::"
 msgstr "Linux Bash::"
 
-#: ../doc/agent_cli.rst:203
+#: ../agent_cli.rst:207
 msgid ""
 "On macOS, use the same ``export`` syntax. For macOS or Snap commands, "
 "substitute your installation's executable from Getting started. The "
@@ -370,7 +384,7 @@ msgstr ""
 "Tetapkan lagi di terminal baru, atau perbarui saat beralih ke sesi yang "
 "berbeda."
 
-#: ../doc/agent_cli.rst:208
+#: ../agent_cli.rst:212
 msgid ""
 "**The remaining editing and export examples assume OPENSHOT_SESSION is "
 "set.** The next subsection shows how to capture the ID automatically for "
@@ -380,7 +394,7 @@ msgstr ""
 "sudah ditetapkan.** Subbagian berikut menunjukkan cara menangkap ID secara "
 "otomatis untuk skrip."
 
-#: ../doc/agent_cli.rst:211
+#: ../agent_cli.rst:215
 msgid ""
 "To target a different session for just one command, use ``--session``. It "
 "overrides ``OPENSHOT_SESSION`` without changing your terminal's selection::"
@@ -389,7 +403,7 @@ msgstr ""
 "``--session``. Ini menggantikan ``OPENSHOT_SESSION`` tanpa mengubah pilihan "
 "terminal Anda::"
 
-#: ../doc/agent_cli.rst:216
+#: ../agent_cli.rst:220
 msgid ""
 "With a packaged executable, put this override after ``--cli`` and before the"
 " command group: ``--cli --session OTHER_SESSION_ID project get``."
@@ -397,7 +411,7 @@ msgstr ""
 "Dengan executable yang dikemas, letakkan penggantian ini setelah ``--cli`` "
 "dan sebelum grup perintah: ``--cli --session OTHER_SESSION_ID project get``."
 
-#: ../doc/agent_cli.rst:219
+#: ../agent_cli.rst:223
 msgid ""
 "Automatic selection only works when exactly one reachable session exists. If"
 " you see ``session_required``, run ``session list`` and explicitly select "
@@ -411,11 +425,11 @@ msgstr ""
 "terdaftar, mulai lagi dan gunakan ID baru. Bantuan, ``intro``, dan penemuan "
 "sesi tidak memerlukan sesi yang dipilih."
 
-#: ../doc/agent_cli.rst:225
+#: ../agent_cli.rst:229
 msgid "Capturing the session ID automatically"
 msgstr "Menangkap ID sesi secara otomatis"
 
-#: ../doc/agent_cli.rst:227
+#: ../agent_cli.rst:231
 msgid ""
 "Scripts can read ``result.session_id`` directly from the JSON returned by "
 "``session start`` and set ``OPENSHOT_SESSION`` for subsequent commands. "
@@ -428,15 +442,15 @@ msgstr ""
 "membaca file log. Periksa bahwa startup berhasil sebelum menggunakan ID yang"
 " dikembalikan."
 
-#: ../doc/agent_cli.rst:232
+#: ../agent_cli.rst:236
 msgid "Windows PowerShell (set the executable path for your installation)::"
 msgstr "Windows PowerShell (tetapkan jalur executable untuk instalasi Anda)::"
 
-#: ../doc/agent_cli.rst:244
+#: ../agent_cli.rst:248
 msgid "Linux Bash (requires ``jq`` to read JSON)::"
 msgstr "Linux Bash (memerlukan ``jq`` untuk membaca JSON)::"
 
-#: ../doc/agent_cli.rst:256
+#: ../agent_cli.rst:260
 msgid ""
 "The environment variable selects a session for commands launched from this "
 "terminal; it does not change a system-wide setting. Starting a session does "
@@ -450,15 +464,15 @@ msgstr ""
 "menghentikan sesi, hapus pilihan dengan ``Remove-Item Env:OPENSHOT_SESSION``"
 " di PowerShell atau ``unset OPENSHOT_SESSION`` di Bash."
 
-#: ../doc/agent_cli.rst:263
+#: ../agent_cli.rst:267
 msgid "Showing and stopping a session"
 msgstr "Menampilkan dan menghentikan sesi"
 
-#: ../doc/agent_cli.rst:265
+#: ../agent_cli.rst:269
 msgid "To show the selected session in the editor::"
 msgstr "Untuk menampilkan sesi yang dipilih di editor::"
 
-#: ../doc/agent_cli.rst:269
+#: ../agent_cli.rst:273
 msgid ""
 "On a desktop, ``session show`` creates the editor in the same process and "
 "keeps the live project, IDs, history, export jobs, and connection. Repeated "
@@ -466,17 +480,35 @@ msgid ""
 "immediately. Sessions started without a display, or with "
 "``QT_QPA_PLATFORM=offscreen``/``minimal``, cannot later show a desktop "
 "window. For those sessions, save and open the project in a new desktop "
-"session. Once shown, close the session through the editor window."
+"session. Close either kind of session gracefully with::"
 msgstr ""
 "Di desktop, ``session show`` membuat editor dalam proses yang sama dan "
 "mempertahankan proyek langsung, ID, riwayat, pekerjaan ekspor, dan koneksi. "
 "Panggilan berulang akan memunculkan jendela yang sudah ada. ``session start "
 "--show`` membukanya segera. Sesi yang dimulai tanpa tampilan, atau dengan "
 "``QT_QPA_PLATFORM=offscreen``/``minimal``, tidak dapat menampilkan jendela "
-"desktop kemudian. Untuk sesi tersebut, simpan dan buka proyek di sesi "
-"desktop baru. Setelah ditampilkan, tutup sesi melalui jendela editor."
+"desktop kemudian. Untuk sesi tersebut, simpan dan buka proyek dalam sesi "
+"desktop baru. Tutup kedua jenis sesi dengan cara yang baik dengan::"
 
-#: ../doc/agent_cli.rst:277
+#: ../agent_cli.rst:283
+msgid ""
+"Closing refuses unsaved edits and active exports. Save first, supply "
+"``--save``, or use ``--discard`` to intentionally discard edits. ``--save`` "
+"and ``--discard`` cannot be combined. Closing follows the application's "
+"normal cleanup, including window settings, playback resources, lock files, "
+"and session discovery records. The response acknowledges the scheduled "
+"close; the session disappears when Qt finishes shutting down. ``session "
+"stop`` remains available for headless sessions."
+msgstr ""
+"Penutupan menolak suntingan yang belum disimpan dan ekspor aktif. Simpan "
+"terlebih dahulu, gunakan ``--save``, atau gunakan ``--discard`` untuk "
+"sengaja membuang suntingan. ``--save`` dan ``--discard`` tidak dapat "
+"digabungkan. Penutupan mengikuti pembersihan normal aplikasi, termasuk "
+"pengaturan jendela, sumber daya pemutaran, file kunci, dan catatan penemuan "
+"sesi. Respons mengakui penutupan yang dijadwalkan; sesi hilang saat Qt "
+"selesai mematikan. ``session stop`` tetap tersedia untuk sesi tanpa kepala."
+
+#: ../agent_cli.rst:290
 msgid ""
 "Global options (``--session``, ``--timeout``) go before the command. "
 "``session serve`` stays in the foreground for supervisors; ``session start``"
@@ -490,11 +522,11 @@ msgstr ""
 "perubahan yang belum disimpan dan ekspor aktif. Gunakan ``--discard`` hanya "
 "untuk sengaja membuang pengeditan yang belum disimpan."
 
-#: ../doc/agent_cli.rst:283
+#: ../agent_cli.rst:296
 msgid "Command output"
 msgstr "Output perintah"
 
-#: ../doc/agent_cli.rst:285
+#: ../agent_cli.rst:298
 msgid ""
 "Results are JSON on stdout, except the default text timeline view. Errors "
 "are JSON on stderr with exit status 1; argument-parser errors exit 2. "
@@ -513,7 +545,7 @@ msgstr ""
 "``OPENSHOT_SESSION_DIR`` menggantikan direktori default "
 "``~/.openshot_qt/sessions``."
 
-#: ../doc/agent_cli.rst:292
+#: ../agent_cli.rst:305
 msgid ""
 "Sessions accept commands locally on your computer. Keep the session registry"
 " private, since it contains the credentials used to access your editing "
@@ -525,11 +557,11 @@ msgstr ""
 "pengeditan Anda. Ekspor bekerja dari snapshot, sehingga Anda dapat "
 "melanjutkan pengeditan saat pekerjaan berjalan."
 
-#: ../doc/agent_cli.rst:297
+#: ../agent_cli.rst:310
 msgid "Opening and saving projects"
 msgstr "Membuka dan menyimpan proyek"
 
-#: ../doc/agent_cli.rst:299
+#: ../agent_cli.rst:312
 msgid ""
 "An OpenShot project (``.osp``) stores your editable timeline. Exporting "
 "creates a finished video; saving the project lets you return to its clips, "
@@ -541,15 +573,15 @@ msgstr ""
 " klip, efek, dan keyframe-nya nanti. Simpan proyek Anda secara terpisah "
 "meskipun Anda juga mengekspor video."
 
-#: ../doc/agent_cli.rst:304
+#: ../agent_cli.rst:317
 msgid "Opening a project"
 msgstr "Membuka proyek"
 
-#: ../doc/agent_cli.rst:306
+#: ../agent_cli.rst:319
 msgid "Start a session with an existing project::"
 msgstr "Mulai sesi dengan proyek yang sudah ada::"
 
-#: ../doc/agent_cli.rst:310
+#: ../agent_cli.rst:323
 msgid ""
 "Add ``--show`` to open its editor window too. To use an editor that is "
 "already running, find it with ``session list``. Set ``OPENSHOT_SESSION`` to "
@@ -560,7 +592,7 @@ msgstr ""
 "Atur ``OPENSHOT_SESSION`` ke ID sesi yang dikembalikan, lalu buka atau "
 "periksa proyek::"
 
-#: ../doc/agent_cli.rst:317
+#: ../agent_cli.rst:330
 msgid ""
 "Replace the example path with your own, and quote paths containing spaces. "
 "``project open`` replaces the selected session's current project. It refuses"
@@ -577,7 +609,7 @@ msgstr ""
 "CLI tidak menampilkan dialog media hilang interaktif, jadi jaga media sumber"
 " proyek tetap tersedia."
 
-#: ../doc/agent_cli.rst:323
+#: ../agent_cli.rst:336
 msgid ""
 "For a new, empty project, use ``session start`` without ``--project``, then "
 "import media and add clips as described under Editing."
@@ -586,11 +618,11 @@ msgstr ""
 "``--project``, lalu impor media dan tambahkan klip seperti yang dijelaskan "
 "di bagian Pengeditan."
 
-#: ../doc/agent_cli.rst:327
+#: ../agent_cli.rst:340
 msgid "Saving a project or a copy"
 msgstr "Menyimpan proyek atau salinannya"
 
-#: ../doc/agent_cli.rst:329
+#: ../agent_cli.rst:342
 msgid ""
 "Save to a new file, or create a separate version before making more "
 "changes::"
@@ -598,27 +630,48 @@ msgstr ""
 "Simpan ke file baru, atau buat versi terpisah sebelum melakukan perubahan "
 "lebih lanjut::"
 
-#: ../doc/agent_cli.rst:333
+#: ../agent_cli.rst:346
 msgid "To update an existing file, explicitly allow replacement::"
 msgstr ""
 "Untuk memperbarui file yang sudah ada, izinkan penggantian secara "
 "eksplisit::"
 
-#: ../doc/agent_cli.rst:337
+#: ../agent_cli.rst:350
 msgid ""
 "Always supply the destination path. Saving an ``.osp`` does not package all "
 "your source footage into that file; keep the referenced media available when"
-" moving or reopening the project."
+" moving or reopening the project. To collect a portable copy into a new "
+"directory::"
 msgstr ""
 "Selalu berikan jalur tujuan. Menyimpan ``.osp`` tidak mengemas semua rekaman"
-" sumber Anda ke dalam file tersebut; jaga media yang direferensikan tetap "
-"tersedia saat memindahkan atau membuka kembali proyek."
+" sumber Anda ke dalam file itu; simpan media yang direferensikan agar "
+"tersedia saat memindahkan atau membuka kembali proyek. Untuk mengumpulkan "
+"salinan portabel ke direktori baru::"
 
-#: ../doc/agent_cli.rst:342
+#: ../agent_cli.rst:356
+msgid ""
+"The copy includes imported media, image sequences, and referenced effect "
+"assets, with relative paths and separate names for files from different "
+"source folders. Missing media fails before publishing the copy. Existing "
+"destination directories are never replaced. The live project and its unsaved"
+" edits remain unchanged; open the returned project path separately to "
+"continue there. Undo history is omitted from the copy so it cannot restore "
+"references to uncollected media."
+msgstr ""
+"Salinan mencakup media impor, urutan gambar, dan aset efek yang "
+"direferensikan, dengan jalur relatif dan nama terpisah untuk file dari "
+"folder sumber yang berbeda. Media yang hilang menyebabkan kegagalan sebelum "
+"menerbitkan salinan. Direktori tujuan yang ada tidak pernah diganti. Proyek "
+"langsung dan suntingan yang belum disimpan tetap tidak berubah; buka jalur "
+"proyek yang dikembalikan secara terpisah untuk melanjutkan di sana. Riwayat "
+"undo dihilangkan dari salinan sehingga tidak dapat mengembalikan referensi "
+"ke media yang tidak dikumpulkan."
+
+#: ../agent_cli.rst:364
 msgid "Exporting a video"
 msgstr "Mengekspor video"
 
-#: ../doc/agent_cli.rst:344
+#: ../agent_cli.rst:366
 msgid ""
 "Automate rendering and exporting from scripts or AI agents, using the "
 "project's settings or choosing a different output profile for each render. "
@@ -632,21 +685,51 @@ msgstr ""
 "sebelum skrip Anda melanjutkan. Untuk merender MP4 menggunakan resolusi dan "
 "frame rate proyek::"
 
-#: ../doc/agent_cli.rst:351
+#: ../agent_cli.rst:373
 msgid ""
-"By default, OpenShot uses H.264 video and AAC audio. Replace the example "
-"path with your destination, using an existing folder and a new filename. "
-"Existing outputs are never overwritten. Exporting does not save your "
-"editable ``.osp`` project; use ``project save`` separately to keep your "
-"editing work."
+"By default, OpenShot uses H.264 video and AAC audio. ``--encoder auto`` "
+"prefers a GPU H.264 encoder that opens with the actual export settings. An "
+"explicitly selected CPU backend keeps the software default. Choose "
+"explicitly with::"
 msgstr ""
-"Secara default, OpenShot menggunakan video H.264 dan audio AAC. Ganti jalur "
-"contoh dengan tujuan Anda, menggunakan folder yang sudah ada dan nama file "
-"baru. Output yang sudah ada tidak pernah ditimpa. Mengekspor tidak menyimpan"
-" proyek ``.osp`` yang dapat diedit; gunakan ``project save`` secara terpisah"
-" untuk menyimpan pekerjaan pengeditan Anda."
+"Secara default, OpenShot menggunakan video H.264 dan audio AAC. ``--encoder "
+"auto`` memilih encoder H.264 GPU yang terbuka dengan pengaturan ekspor "
+"sebenarnya. Backend CPU yang dipilih secara eksplisit mempertahankan default"
+" perangkat lunak. Pilih secara eksplisit dengan::"
 
-#: ../doc/agent_cli.rst:356
+#: ../agent_cli.rst:380
+msgid ""
+"``auto`` reports rejected GPU candidates and any software fallback in "
+"``encoder_selection``. ``gpu`` fails if no candidate works; it never "
+"silently switches to software. Explicit preset or JSON codec choices take "
+"precedence and retain their existing failure behavior. Validation opens the "
+"encoder and container in an isolated process without rendering frames or "
+"creating the output. This proves that the settings open, not that every "
+"rendered frame stays on the GPU; effects and platform interop may require "
+"CPU processing."
+msgstr ""
+"``auto`` melaporkan kandidat GPU yang ditolak dan fallback perangkat lunak "
+"dalam ``encoder_selection``. ``gpu`` gagal jika tidak ada kandidat yang "
+"berhasil; tidak pernah beralih diam-diam ke perangkat lunak. Pilihan preset "
+"eksplisit atau codec JSON memiliki prioritas dan mempertahankan perilaku "
+"kegagalan yang ada. Validasi membuka encoder dan kontainer dalam proses "
+"terisolasi tanpa merender frame atau membuat output. Ini membuktikan bahwa "
+"pengaturan terbuka, bukan bahwa setiap frame yang dirender tetap di GPU; "
+"efek dan interoperabilitas platform mungkin memerlukan pemrosesan CPU."
+
+#: ../agent_cli.rst:388
+msgid ""
+"Replace the example path with your destination, using an existing folder and"
+" a new filename. Existing outputs are never overwritten. Exporting does not "
+"save your editable ``.osp`` project; use ``project save`` separately to keep"
+" your editing work."
+msgstr ""
+"Ganti jalur contoh dengan tujuan Anda, menggunakan folder yang ada dan nama "
+"file baru. Output yang ada tidak pernah ditimpa. Mengekspor tidak menyimpan "
+"proyek ``.osp`` yang dapat diedit; gunakan ``project save`` secara terpisah "
+"untuk menyimpan pekerjaan pengeditan Anda."
+
+#: ../agent_cli.rst:392
 msgid ""
 "The ``--wait`` option keeps the command running until the export completes "
 "or reports a failure. Review the finished video before sharing it."
@@ -654,11 +737,11 @@ msgstr ""
 "Opsi ``--wait`` menjaga perintah tetap berjalan sampai ekspor selesai atau "
 "melaporkan kegagalan. Tinjau video yang selesai sebelum membagikannya."
 
-#: ../doc/agent_cli.rst:360
+#: ../agent_cli.rst:396
 msgid "Checking export progress"
 msgstr "Memeriksa kemajuan ekspor"
 
-#: ../doc/agent_cli.rst:362
+#: ../agent_cli.rst:398
 msgid ""
 "Leave off ``--wait`` to start an export in the background. The response "
 "includes a job ID you can use to check its progress::"
@@ -666,7 +749,7 @@ msgstr ""
 "Jangan gunakan ``--wait`` untuk memulai ekspor di latar belakang. Respons "
 "mencakup ID pekerjaan yang dapat Anda gunakan untuk memeriksa kemajuannya::"
 
-#: ../doc/agent_cli.rst:370
+#: ../agent_cli.rst:406
 msgid ""
 "Replace ``JOB_ID`` with the returned ID. If waiting times out, the export "
 "keeps running; check the same job instead of starting another export. To "
@@ -679,7 +762,7 @@ msgstr ""
 " pekerjaan menangkap timeline saat dimulai, jadi suntingan berikutnya tidak "
 "mengubah ekspor yang sedang berjalan."
 
-#: ../doc/agent_cli.rst:375
+#: ../agent_cli.rst:411
 msgid ""
 "Waiting defaults to 600 seconds; adjust this with ``--wait-timeout``. This "
 "is separate from the global per-request ``--timeout``. Export failures, "
@@ -690,11 +773,11 @@ msgstr ""
 "pembatalan, dan waktu tunggu keluar dengan status 1 dan menyertakan detail "
 "pekerjaan."
 
-#: ../doc/agent_cli.rst:380
+#: ../agent_cli.rst:416
 msgid "Exporting in multiple profiles"
 msgstr "Mengekspor dengan beberapa profil"
 
-#: ../doc/agent_cli.rst:382
+#: ../agent_cli.rst:418
 msgid ""
 "Export the same timeline at different resolutions or aspect ratios by "
 "choosing an export profile for each output. **An export profile applies only"
@@ -708,11 +791,11 @@ msgstr ""
 "mengatur dimensi, frame rate, dan rasio aspek; preset ekspor memilih "
 "pengaturan encoding seperti MP4/H.264."
 
-#: ../doc/agent_cli.rst:388
+#: ../agent_cli.rst:424
 msgid "Find the available profiles and inspect their settings::"
 msgstr "Temukan profil yang tersedia dan periksa pengaturannya::"
 
-#: ../doc/agent_cli.rst:394
+#: ../agent_cli.rst:430
 msgid ""
 "For example, export landscape versions at 720p and 1080p, then a square "
 "version at 1080 by 1080. These profiles all use 30 fps::"
@@ -720,7 +803,7 @@ msgstr ""
 "Misalnya, ekspor versi lanskap pada 720p dan 1080p, lalu versi persegi pada "
 "1080 x 1080. Semua profil ini menggunakan 30 fps::"
 
-#: ../doc/agent_cli.rst:401
+#: ../agent_cli.rst:437
 msgid ""
 "Use a different output filename for each version. Keep edits unchanged "
 "between jobs when you want matching versions. Changing aspect ratio can "
@@ -738,11 +821,11 @@ msgstr ""
 "sesuaikan klip sebelum mengekspor. Lihat Profil dan pengaturan ekspor di "
 "bawah untuk profil khusus dan opsi encoding."
 
-#: ../doc/agent_cli.rst:409
+#: ../agent_cli.rst:445
 msgid "Batch exporting multiple projects"
 msgstr "Ekspor batch beberapa proyek"
 
-#: ../doc/agent_cli.rst:411
+#: ../agent_cli.rst:447
 msgid ""
 "Reuse one headless session to render several saved projects in sequence. "
 "Open a project, export it with ``--wait``, then open the next project. The "
@@ -757,7 +840,7 @@ msgstr ""
 "Tambahkan ``--profile PROFILE_ID`` ke perintah ekspor untuk menggunakan satu"
 " profil keluaran untuk setiap proyek."
 
-#: ../doc/agent_cli.rst:417
+#: ../agent_cli.rst:453
 msgid ""
 "First run the matching automatic session-ID example above successfully, in "
 "the same terminal. It defines ``openshot`` and selects the new session. "
@@ -771,13 +854,13 @@ msgstr ""
 "Gunakan nama output yang berbeda yang belum ada; contoh memeriksa semua "
 "tujuan sebelum memulai batch."
 
-#: ../doc/agent_cli.rst:446
+#: ../agent_cli.rst:482
 msgid "Linux Bash (the parentheses keep error handling local to the batch)::"
 msgstr ""
 "Linux Bash (tanda kurung menjaga penanganan kesalahan tetap lokal pada "
 "batch)::"
 
-#: ../doc/agent_cli.rst:467
+#: ../agent_cli.rst:503
 msgid ""
 "Both recipes stop the batch on a command failure and leave the session "
 "available for inspection. The wait limit here is 24 hours per export. A wait"
@@ -795,15 +878,15 @@ msgstr ""
 "melanjutkan. Setelah menyelesaikan kegagalan, hentikan sesi dan bersihkan "
 "variabel lingkungan saat Anda selesai."
 
-#: ../doc/agent_cli.rst:475
+#: ../agent_cli.rst:511
 msgid "Choosing presets and encoding settings"
 msgstr "Memilih preset dan pengaturan encoding"
 
-#: ../doc/agent_cli.rst:477
+#: ../agent_cli.rst:513
 msgid "Discover the installed export presets and supported settings::"
 msgstr "Temukan preset ekspor yang terpasang dan pengaturan yang didukung::"
 
-#: ../doc/agent_cli.rst:484
+#: ../agent_cli.rst:520
 msgid ""
 "Export also accepts ``--from-file FILE_ID`` with optional ``--create-"
 "custom``. Settings resolve in this order: project defaults, preset, advanced"
@@ -817,19 +900,29 @@ msgstr ""
 "menampilkan codec video/audio dan bitrate, tata letak/audio/kanal, opsi "
 "codec asli, pengaturan perangkat keras, dan jumlah thread."
 
-#: ../doc/agent_cli.rst:490
+#: ../agent_cli.rst:526
 msgid "For example, select an encoder option through advanced JSON::"
 msgstr "Misalnya, pilih opsi encoder melalui JSON lanjutan::"
 
-#: ../doc/agent_cli.rst:495
+#: ../agent_cli.rst:530
+msgid ""
+"This example uses the software H.264 encoder's ``preset`` option. Codec "
+"options differ between encoders; do not assume an option for a CPU encoder "
+"also applies to Vulkan or another hardware encoder."
+msgstr ""
+"Contoh ini menggunakan opsi ``preset`` encoder H.264 perangkat lunak. Opsi "
+"codec berbeda antara encoder; jangan menganggap opsi untuk encoder CPU juga "
+"berlaku untuk Vulkan atau encoder perangkat keras lain."
+
+#: ../agent_cli.rst:534
 msgid "Validating export settings"
 msgstr "Memvalidasi pengaturan ekspor"
 
-#: ../doc/agent_cli.rst:497
+#: ../agent_cli.rst:536
 msgid "Check settings before starting a render::"
 msgstr "Periksa pengaturan sebelum memulai render::"
 
-#: ../doc/agent_cli.rst:501
+#: ../agent_cli.rst:540
 msgid ""
 "Capabilities report compiled codec availability, not physical GPU "
 "availability. Validation goes further: it opens the encoders (including "
@@ -845,15 +938,15 @@ msgstr ""
 "``incompatible_export``, penjelasan FFmpeg sendiri, dan pengaturan yang "
 "harus diubah (``details.cause.path``)::"
 
-#: ../doc/agent_cli.rst:509
+#: ../agent_cli.rst:548
 msgid "The export worker runs the same check before rendering."
 msgstr "Pekerja ekspor menjalankan pemeriksaan yang sama sebelum merender."
 
-#: ../doc/agent_cli.rst:512
+#: ../agent_cli.rst:551
 msgid "Rendering a frame range"
 msgstr "Merender rentang frame"
 
-#: ../doc/agent_cli.rst:514
+#: ../agent_cli.rst:553
 msgid ""
 "Use ``--start-frame`` and ``--end-frame`` to render part of the timeline. "
 "Ranges are inclusive and one-based at the **export profile's FPS**. For "
@@ -863,15 +956,15 @@ msgstr ""
 "timeline. Rentang inklusif dan berbasis satu pada **FPS profil ekspor**. "
 "Misalnya, render 90 frame pertama pada 30 fps (tiga detik)::"
 
-#: ../doc/agent_cli.rst:521
+#: ../agent_cli.rst:560
 msgid "Audio-only exports and image sequences"
 msgstr "Ekspor hanya audio dan urutan gambar"
 
-#: ../doc/agent_cli.rst:523
+#: ../agent_cli.rst:562
 msgid "Choose an output mode with advanced JSON::"
 msgstr "Pilih mode output dengan JSON lanjutan::"
 
-#: ../doc/agent_cli.rst:528
+#: ../agent_cli.rst:567
 msgid ""
 "Image sequences require a new output directory. Existing outputs are never "
 "overwritten."
@@ -879,15 +972,15 @@ msgstr ""
 "Urutan gambar memerlukan direktori output baru. Output yang ada tidak pernah"
 " ditimpa."
 
-#: ../doc/agent_cli.rst:532
+#: ../agent_cli.rst:571
 msgid "Editing"
 msgstr "Mengedit"
 
-#: ../doc/agent_cli.rst:535
+#: ../agent_cli.rst:574
 msgid "Adding clips and effects"
 msgstr "Menambahkan klip dan efek"
 
-#: ../doc/agent_cli.rst:537
+#: ../agent_cli.rst:576
 msgid ""
 "Use the IDs returned by import/add/list, and discover layer numbers with "
 "``project get``::"
@@ -895,7 +988,7 @@ msgstr ""
 "Gunakan ID yang dikembalikan oleh import/add/list, dan temukan nomor lapisan"
 " dengan ``project get``::"
 
-#: ../doc/agent_cli.rst:549
+#: ../agent_cli.rst:588
 msgid ""
 "Choose the project profile early when possible; populated projects also "
 "support profile changes through the existing FPS conversion and undo system."
@@ -911,11 +1004,36 @@ msgstr ""
 "Visualisasi Audio, aktifkan video dan audio-nya, dan ikuti bantuan efek "
 "untuk overlay transparan dan penempatan lapisan."
 
-#: ../doc/agent_cli.rst:556
+#: ../agent_cli.rst:595
+msgid "Inspecting and removing objects"
+msgstr "Memeriksa dan menghapus objek"
+
+#: ../agent_cli.rst:597
+msgid ""
+"List objects to find their IDs, inspect them before editing, and use "
+"``properties`` to discover editable values::"
+msgstr ""
+"Daftar objek untuk menemukan ID mereka, periksa sebelum mengedit, dan "
+"gunakan ``properties`` untuk menemukan nilai yang dapat diedit::"
+
+#: ../agent_cli.rst:606
+msgid "To remove an effect, clip, or unused source from the project::"
+msgstr ""
+"Untuk menghapus efek, klip, atau sumber yang tidak digunakan dari proyek::"
+
+#: ../agent_cli.rst:612
+msgid ""
+"Removing a source does not delete the media from disk. A file cannot be "
+"removed while clips still reference it."
+msgstr ""
+"Menghapus sumber tidak menghapus media dari disk. File tidak dapat dihapus "
+"selama klip masih mereferensikannya."
+
+#: ../agent_cli.rst:615
 msgid "Understanding clip timing"
 msgstr "Memahami waktu klip"
 
-#: ../doc/agent_cli.rst:558
+#: ../agent_cli.rst:617
 msgid ""
 "The example keyframes assume a 30fps project and a clip trimmed at source "
 "10s. Position is in timeline seconds; start/end are source seconds, with end"
@@ -931,11 +1049,11 @@ msgstr ""
 "koordinat sumber pada FPS proyek, jadi memangkas klip tidak memindahkan "
 "keyframe terlihat pertama ke frame 1."
 
-#: ../doc/agent_cli.rst:565
+#: ../agent_cli.rst:624
 msgid "Changing properties"
 msgstr "Mengubah properti"
 
-#: ../doc/agent_cli.rst:567
+#: ../agent_cli.rst:626
 msgid ""
 "``set`` merges top-level properties. Scalars turn keyframed properties into "
 "constants. A supplied nested curve replaces that curve; use ``keyframe set``"
@@ -955,11 +1073,41 @@ msgstr ""
 "nilai yang diterima, dan koreksi jika memungkinkan. Rentang slider GUI "
 "bersifat saran jika mesin mendukung nilai di luar itu."
 
-#: ../doc/agent_cli.rst:576
+#: ../agent_cli.rst:635
+msgid "Clip labels and result IDs"
+msgstr "Label klip dan ID hasil"
+
+#: ../agent_cli.rst:637
+msgid ""
+"New clips use their source filename as the timeline label. Rename a clip "
+"with::"
+msgstr ""
+"Klip baru menggunakan nama file sumbernya sebagai label timeline. Ganti nama"
+" klip dengan::"
+
+#: ../agent_cli.rst:641
+msgid ""
+"This changes only the clip label, not the source filename or shared text "
+"content. ``text.add`` returns its clip ID as ``id``, matching ``clip.add`` "
+"and making ``{\"$ref\":\"caption.id\"}`` usable in batches. The existing "
+"``clip.id`` field remains available for scripts using that form."
+msgstr ""
+"Ini hanya mengubah label klip, bukan nama file sumber atau konten teks "
+"bersama. ``text.add`` mengembalikan ID klip sebagai ``id``, sesuai dengan "
+"``clip.add`` dan membuat ``{\"$ref\":\"caption.id\"}`` dapat digunakan dalam"
+" batch. Field ``clip.id`` yang ada tetap tersedia untuk skrip yang "
+"menggunakan bentuk itu."
+
+#: ../agent_cli.rst:647
 msgid "Adding fades"
 msgstr "Menambahkan fade"
 
-#: ../doc/agent_cli.rst:578
+#: ../agent_cli.rst:649
+msgid "Fade video or audio over the first and last half-second of a clip::"
+msgstr ""
+"Lunturkan video atau audio selama setengah detik pertama dan terakhir klip::"
+
+#: ../agent_cli.rst:654
 msgid ""
 "``clip fade ID --in 0.5 --out 0.5`` calculates source-trim keyframe "
 "coordinates automatically. It replaces the alpha curve; ``--property volume "
@@ -973,11 +1121,15 @@ msgstr ""
 "harus sesuai antara frame terlihat pertama dan terakhir; fade-out mencapai "
 "nol pada frame terakhir."
 
-#: ../doc/agent_cli.rst:584
+#: ../agent_cli.rst:660
 msgid "Splitting clips"
 msgstr "Memisahkan klip"
 
-#: ../doc/agent_cli.rst:586
+#: ../agent_cli.rst:662
+msgid "Split at a timeline position, using a time inside the clip::"
+msgstr "Pisahkan pada posisi timeline, menggunakan waktu di dalam klip::"
+
+#: ../agent_cli.rst:666
 msgid ""
 "``clip split ID --at 6.5`` uses timeline seconds, snaps to the nearest "
 "project frame, and keeps both halves. It retains source-coordinate curves "
@@ -996,11 +1148,11 @@ msgstr ""
 "menolak titik akhir dan trek terkunci. Undo mengembalikan klip asli dalam "
 "satu transaksi."
 
-#: ../doc/agent_cli.rst:595
+#: ../agent_cli.rst:675
 msgid "Clip menu presets"
 msgstr "Preset menu klip"
 
-#: ../doc/agent_cli.rst:597
+#: ../agent_cli.rst:677
 msgid ""
 "The editor's clip menu presets use the same code from the command line. Each"
 " command lists its presets in its help, and each one is a single undo step:"
@@ -1009,7 +1161,7 @@ msgstr ""
 "Setiap perintah mencantumkan presetnya dalam bantuan, dan masing-masing "
 "adalah satu langkah batal ulang:"
 
-#: ../doc/agent_cli.rst:611
+#: ../agent_cli.rst:691
 msgid ""
 "Motion presets are relative to the clip's current transform. Look presets "
 "add or replace one effect, and ``none`` removes it. Speed and repeat retime "
@@ -1026,11 +1178,40 @@ msgstr ""
 "potong dengan ``effects add Crop``. Perintah juga berfungsi di ``edit "
 "apply`` dan ``edit bulk``."
 
-#: ../doc/agent_cli.rst:621
+#: ../agent_cli.rst:699
+msgid "Adding transitions"
+msgstr "Menambahkan transisi"
+
+#: ../agent_cli.rst:701
+msgid ""
+"For a simple fade, use ``clip fade`` above. For a wipe, supply a local "
+"grayscale mask image or SVG. Place the transition on the same layer as the "
+"clip you want to reveal, during that clip's visible range::"
+msgstr ""
+"Untuk luntur sederhana, gunakan ``clip fade`` di atas. Untuk wipe, sediakan "
+"gambar masker skala abu-abu lokal atau SVG. Tempatkan transisi pada lapisan "
+"yang sama dengan klip yang ingin Anda tampilkan, selama rentang terlihat "
+"klip tersebut::"
+
+#: ../agent_cli.rst:709
+msgid ""
+"The default transition reveals the clip; add ``--reverse`` when creating it "
+"to hide the clip instead. To dissolve between two videos, overlap them on "
+"separate layers and fade the upper clip. Transitions also support the "
+"keyframe commands described below. See :ref:`transitions_ref` for choosing "
+"masks."
+msgstr ""
+"Transisi default menampilkan klip; tambahkan ``--reverse`` saat membuatnya "
+"untuk menyembunyikan klip sebagai gantinya. Untuk melarutkan antara dua "
+"video, tumpuk mereka pada lapisan terpisah dan lunturkan klip atas. Transisi"
+" juga mendukung perintah keyframe yang dijelaskan di bawah. Lihat "
+":ref:`transitions_ref` untuk memilih masker."
+
+#: ../agent_cli.rst:716
 msgid "Adding and styling text"
 msgstr "Menambahkan dan menata teks"
 
-#: ../doc/agent_cli.rst:623
+#: ../agent_cli.rst:718
 msgid ""
 "``text add`` creates a text and places it as a clip, using the same text as "
 "the editor's **Text** tool. Options you leave out use the editor's default "
@@ -1040,7 +1221,7 @@ msgstr ""
 "yang sama dengan alat **Text** editor. Opsi yang tidak Anda isi menggunakan "
 "gaya default editor:"
 
-#: ../doc/agent_cli.rst:637
+#: ../agent_cli.rst:732
 msgid ""
 "The words, font, size, alignment, box width and default colors belong to the"
 " text in Project Files and are shared by every clip that uses it, just like "
@@ -1066,7 +1247,7 @@ msgstr ""
 "normal antar baris (1 adalah normal), dan ``--background-corner`` "
 "membulatkan sudut latar belakang dan batas sebanyak piksel tersebut."
 
-#: ../doc/agent_cli.rst:647
+#: ../agent_cli.rst:742
 msgid ""
 "A text clip is an ordinary clip. Position, scale, rotation, opacity, timing,"
 " fades, motion presets and effects all use the normal ``clip`` commands. "
@@ -1084,7 +1265,7 @@ msgstr ""
 " menganimasikan warna teksnya sendiri serta garis tepi dan lebar batas "
 "dengan perintah keyframe yang sama seperti properti lain:"
 
-#: ../doc/agent_cli.rst:659
+#: ../agent_cli.rst:754
 msgid ""
 "The animated properties are ``text_color``, ``text_background``, "
 "``text_stroke`` and ``text_border`` (colors, with ``.red``, ``.green``, "
@@ -1106,22 +1287,33 @@ msgstr ""
 "menghapus animasi klip sendiri. Untuk menata banyak teks sekaligus, pilih "
 "dengan ``{\"text\":true}``:"
 
-#: ../doc/agent_cli.rst:672
+#: ../agent_cli.rst:767
 msgid "Applying a batch of edits"
 msgstr "Menerapkan sekumpulan suntingan"
 
-#: ../doc/agent_cli.rst:674
+#: ../agent_cli.rst:769
 msgid ""
-"``edit apply --json @edits.json --expect-revision 12`` accepts up to 256 "
-"ordered mutation commands, using dotted command names such as ``clip.set`` "
-"and ``effects.add`` (the older ``effect.add`` spelling also works)::"
+"Save the following array as ``edits.json``, replacing the media path and "
+"layer number for your project. A batch accepts up to 256 ordered mutation "
+"commands, using dotted command names such as ``clip.set`` and "
+"``effects.add`` (the older ``effect.add`` spelling also works)::"
 msgstr ""
-"``edit apply --json @edits.json --expect-revision 12`` menerima hingga 256 "
-"perintah mutasi berurutan, menggunakan nama perintah bertitik seperti "
-"``clip.set`` dan ``effects.add`` (ejaan lama ``effect.add`` juga "
-"berfungsi)::"
+"Simpan array berikut sebagai ``edits.json``, menggantikan jalur media dan "
+"nomor lapisan untuk proyek Anda. Sebuah batch menerima hingga 256 perintah "
+"mutasi berurutan, menggunakan nama perintah bertitik seperti ``clip.set`` "
+"dan ``effects.add`` (ejaan lama ``effect.add`` juga berfungsi)::"
 
-#: ../doc/agent_cli.rst:685
+#: ../agent_cli.rst:780
+msgid ""
+"Validate first, then apply. Replace ``12`` with the current revision from "
+"``project get``; use media at least 15 seconds long for this example's trim "
+"range::"
+msgstr ""
+"Validasi terlebih dahulu, lalu terapkan. Ganti ``12`` dengan revisi saat ini"
+" dari ``project get``; gunakan media dengan durasi minimal 15 detik untuk "
+"rentang pemotongan contoh ini::"
+
+#: ../agent_cli.rst:787
 msgid ""
 "The optional ``as`` binds a result for later commands in the same batch. A "
 "``{\"$ref\":\"shot.id\"}`` object substitutes that result's field. "
@@ -1145,11 +1337,30 @@ msgstr ""
 "Bantuan setiap perintah mencantumkan nama parameter JSON-nya, termasuk ejaan"
 " garis bawah dari flag shell (misalnya, ``--fps-num`` menjadi ``fps_num``)."
 
-#: ../doc/agent_cli.rst:696
+#: ../agent_cli.rst:798
+msgid "Undoing and redoing edits"
+msgstr "Membatalkan dan mengulangi suntingan"
+
+#: ../agent_cli.rst:800
+msgid "CLI edits share the selected session's undo history with the editor::"
+msgstr ""
+"Suntingan CLI berbagi riwayat batal dengan editor pada sesi yang dipilih::"
+
+#: ../agent_cli.rst:805
+msgid ""
+"Each command reverses or reapplies the most recent transaction. A successful"
+" ``edit apply`` or ``edit bulk`` batch is one transaction, so one undo "
+"reverses the whole batch."
+msgstr ""
+"Setiap perintah membalikkan atau menerapkan kembali transaksi terbaru. Batch"
+" ``edit apply`` atau ``edit bulk`` yang berhasil adalah satu transaksi, jadi"
+" satu batal membalikkan seluruh batch."
+
+#: ../agent_cli.rst:809
 msgid "Validating batches and handling errors"
 msgstr "Memvalidasi batch dan menangani kesalahan"
 
-#: ../doc/agent_cli.rst:698
+#: ../agent_cli.rst:811
 msgid ""
 "All commands in edit batches preflight against a detached project before any"
 " live updates. Invalid input leaves the live project and revision unchanged."
@@ -1164,11 +1375,11 @@ msgstr ""
 "parsial; kesalahan melaporkan operasi yang selesai. Waktu habis tidak "
 "berarti pembatalan, jadi periksa status sebelum mencoba ulang mutasi."
 
-#: ../doc/agent_cli.rst:705
+#: ../agent_cli.rst:818
 msgid "Precise keyframe editing"
 msgstr "Pengeditan keyframe yang tepat"
 
-#: ../doc/agent_cli.rst:707
+#: ../agent_cli.rst:820
 msgid ""
 "``clip``, ``transition``, and ``effects`` support ``keyframe list``, "
 "``set``, ``remove``, ``clear``, ``transform``, ``copy``, and ``paste``. "
@@ -1192,7 +1403,7 @@ msgstr ""
 "Kesalahan mengidentifikasi bidang tidak valid, menyarankan nama properti "
 "yang mirip, dan menjelaskan koreksi koordinat."
 
-#: ../doc/agent_cli.rst:717
+#: ../agent_cli.rst:830
 msgid ""
 "Choose coordinates explicitly with ``--space native|clip|timeline`` and "
 "``--unit frames|seconds``. All frames use project FPS and are 1-based; "
@@ -1212,7 +1423,7 @@ msgstr ""
 "ini mengacu pada waktu animasi, bukan frame media yang dipilih oleh kurva "
 "pemetaan ulang waktu."
 
-#: ../doc/agent_cli.rst:725
+#: ../agent_cli.rst:838
 msgid ""
 "For a clip positioned at 5 seconds, trimmed at 2 seconds, in a 30 fps "
 "project, clip frame 1, timeline frame 151, and native frame 61 address the "
@@ -1229,15 +1440,15 @@ msgstr ""
 "warisan masih berarti frame native dan tidak dapat digabungkan dengan "
 "``--at``."
 
-#: ../doc/agent_cli.rst:731
+#: ../agent_cli.rst:844
 msgid "Examples::"
 msgstr "Contoh::"
 
-#: ../doc/agent_cli.rst:743
+#: ../agent_cli.rst:856
 msgid "Interpolation, easing, and preview"
 msgstr "Interpolasi, easing, dan pratinjau"
 
-#: ../doc/agent_cli.rst:745
+#: ../agent_cli.rst:858
 msgid ""
 "Interpolation describes the segment **into the destination point**. Linear "
 "gives a steady rate between points. Constant holds the preceding value until"
@@ -1254,7 +1465,7 @@ msgstr ""
 "akhir. Biasanya biarkan pegangan apa adanya dan pilih preset bernama untuk "
 "gaya tertentu."
 
-#: ../doc/agent_cli.rst:752
+#: ../agent_cli.rst:865
 msgid ""
 "Discover the same easing presets used by the editor's menus, without a "
 "session::"
@@ -1262,11 +1473,11 @@ msgstr ""
 "Temukan preset easing yang sama yang digunakan oleh menu editor, tanpa "
 "sesi::"
 
-#: ../doc/agent_cli.rst:756
+#: ../agent_cli.rst:869
 msgid "Apply a preset to the incoming segment by setting its destination::"
 msgstr "Terapkan preset ke segmen masuk dengan mengatur tujuannya::"
 
-#: ../doc/agent_cli.rst:761
+#: ../agent_cli.rst:874
 msgid ""
 "The easing option implies Bezier. It sets the previous point's outgoing "
 "handle and the destination's incoming handle together, preserving other "
@@ -1284,13 +1495,13 @@ msgstr ""
 "pegangan native yang digunakan oleh interpolasi Bezier biasa. Preset back "
 "dapat melewati nilai titik akhir."
 
-#: ../doc/agent_cli.rst:768
+#: ../agent_cli.rst:881
 msgid ""
 "Inspect motion **before rendering**, using the native curve evaluator::"
 msgstr ""
 "Periksa gerakan **sebelum rendering**, menggunakan evaluator kurva native::"
 
-#: ../doc/agent_cli.rst:773
+#: ../agent_cli.rst:886
 msgid ""
 "Preview is read-only and works identically for effects and transitions. It "
 "returns values and signed incoming_rate / outgoing_rate in property units "
@@ -1309,7 +1520,7 @@ msgstr ""
 " berbeda menunjukkan perubahan kecepatan. Interpolasi konstan menunjukkan "
 "loncatan di tujuan."
 
-#: ../doc/agent_cli.rst:781
+#: ../agent_cli.rst:894
 msgid ""
 "Without a range, preview spans the curve's first and last points. Ranges are"
 " inclusive, with 17 evenly spaced samples by default (--count: 2–256). "
@@ -1328,7 +1539,7 @@ msgstr ""
 "melaporkan koordinat ruang yang diminta dan frame native aktual; detik "
 "disesuaikan ke frame proyek seperti saat pengeditan."
 
-#: ../doc/agent_cli.rst:789
+#: ../agent_cli.rst:902
 msgid ""
 "For advanced custom handles, both X and Y are normalized to the segment: X "
 "is a fraction of its frame span; Y is a fraction of its value change. The "
@@ -1346,7 +1557,7 @@ msgstr ""
 "ulang tangen kontinu melalui titik sekitar. Pegangan yang ada dipertahankan "
 "saat memindahkan titik."
 
-#: ../doc/agent_cli.rst:797
+#: ../agent_cli.rst:910
 msgid ""
 "Keyframe ranges are **inclusive**, unlike clip-selection time ranges. List "
 "emits ``points`` whose ``co.X`` values use the requested coordinate "
@@ -1367,7 +1578,7 @@ msgstr ""
 " sumber pertama yang dipilih pada ``--at`` di target. Kurva dan objek sumber"
 " lain tetap tidak berubah."
 
-#: ../doc/agent_cli.rst:805
+#: ../agent_cli.rst:918
 msgid ""
 "``transform`` applies a positive time scale around the first selected point,"
 " or ``--pivot``, followed by a signed ``--offset`` in the chosen unit. Frame"
@@ -1387,7 +1598,7 @@ msgstr ""
 "absolut. ``set --handles`` hanya mengubah pegangan yang disediakan. "
 "Interpolasi milik titik tujuan."
 
-#: ../doc/agent_cli.rst:813
+#: ../agent_cli.rst:926
 msgid ""
 "``clear`` retains a constant base point at native frame 1: specify "
 "``--value`` or sample the existing curve with ``--at`` (default native frame"
@@ -1399,11 +1610,11 @@ msgstr ""
 "native 1). Menghapus titik terakhir juga mempertahankan dasar konstan, "
 "sehingga penambahan keyframe berikutnya tetap valid."
 
-#: ../doc/agent_cli.rst:818
+#: ../agent_cli.rst:931
 msgid "Selecting and editing many clips"
 msgstr "Memilih dan mengedit banyak klip"
 
-#: ../doc/agent_cli.rst:820
+#: ../agent_cli.rst:933
 msgid ""
 "Use ``edit apply --dry-run`` to validate a batch without changing the "
 "project. Use ``edit bulk`` to repeat a small command template for each "
@@ -1414,11 +1625,11 @@ msgstr ""
 " setiap klip yang dipilih, dengan semua perubahan digabungkan menjadi satu "
 "langkah undo."
 
-#: ../doc/agent_cli.rst:824
+#: ../agent_cli.rst:937
 msgid "First preview a selection::"
 msgstr "Pertama pratinjau sebuah pilihan::"
 
-#: ../doc/agent_cli.rst:828
+#: ../agent_cli.rst:941
 msgid ""
 "Selectors support ``ids`` (unique clip ID array), ``layer``, "
 "``start``/``end`` (timeline seconds), ``file_id``, ``effect`` (class name or"
@@ -1440,16 +1651,16 @@ msgstr ""
 "``{\"all\":true}`` secara eksplisit untuk setiap klip. Seleksi dibatasi "
 "hingga 256 klip dan tidak pernah dipotong secara diam-diam."
 
-#: ../doc/agent_cli.rst:837
+#: ../agent_cli.rst:950
 msgid "For example, save this array as ``templates.json``::"
 msgstr "Sebagai contoh, simpan array ini sebagai ``templates.json``::"
 
-#: ../doc/agent_cli.rst:846
+#: ../agent_cli.rst:959
 msgid "Validate it, then apply against the revision returned by selection::"
 msgstr ""
 "Validasi, lalu terapkan terhadap revisi yang dikembalikan oleh seleksi::"
 
-#: ../doc/agent_cli.rst:851
+#: ../agent_cli.rst:964
 msgid ""
 "Existing-clip commands inherit ``id``; ``effects.add`` inherits ``clip_id``."
 " Omit these target parameters in templates. Effect edits must reference an "
@@ -1467,7 +1678,7 @@ msgstr ""
 "menggunakan ``edit apply``. Set ID yang dipilih tetap sebelum ekspansi; "
 "perubahan posisi atau efek tidak mengubah target yang tersisa."
 
-#: ../doc/agent_cli.rst:858
+#: ../agent_cli.rst:971
 msgid ""
 "``clip set`` applies absolute properties; ``clip adjust`` applies "
 "``multiply`` then ``add`` to a numeric property or every value in a curve, "
@@ -1481,7 +1692,7 @@ msgstr ""
 " Ini memvalidasi nilai hasil, termasuk posisi dan volume yang tidak negatif."
 " Bidang struktural tetap terlindungi."
 
-#: ../doc/agent_cli.rst:863
+#: ../agent_cli.rst:976
 msgid ""
 "Bulk operations reject empty selections, locked target tracks, and more than"
 " 256 expanded commands. Every expanded operation passes detached preflight "
@@ -1502,15 +1713,15 @@ msgstr ""
 "melaporkan operasi yang selesai dan undo membatalkan grup tersebut, seperti "
 "pada ``edit apply``."
 
-#: ../doc/agent_cli.rst:872
+#: ../agent_cli.rst:985
 msgid "Profiles"
 msgstr "Profil"
 
-#: ../doc/agent_cli.rst:874
+#: ../agent_cli.rst:987
 msgid "Discover profiles and match imported video without guessing IDs::"
 msgstr "Temukan profil dan cocokkan video impor tanpa menebak ID::"
 
-#: ../doc/agent_cli.rst:884
+#: ../agent_cli.rst:997
 msgid ""
 "Catalog entries include stable IDs, descriptions, dimensions, rational FPS, "
 "aspect ratios, and scan settings. List/search is paginated. Source matching "
@@ -1528,7 +1739,7 @@ msgstr ""
 "diam-diam. Gambar diam dan sumber hanya audio tidak dapat mendefinisikan "
 "profil video. Pencocokan menggunakan FPS sumber yang dideklarasikan."
 
-#: ../doc/agent_cli.rst:891
+#: ../agent_cli.rst:1004
 msgid ""
 "Custom settings are embedded in the saved project, including rational rates,"
 " so reopening does not require installing a separate profile file. Project "
@@ -1544,7 +1755,7 @@ msgstr ""
 "termasuk posisi sensitif pembulatan. Ekspor dapat memilih profil secara "
 "mandiri tanpa mengubah proyek."
 
-#: ../doc/agent_cli.rst:897
+#: ../agent_cli.rst:1010
 msgid ""
 "Saved undo history follows the editor's history-limit preference. The limit "
 "is a soft action budget: all records belonging to retained transactions are "
@@ -1558,23 +1769,31 @@ msgstr ""
 " besar menjadi aksi undo parsial. Nol menonaktifkan riwayat yang disimpan. "
 "Batas permintaan batch 256 perintah terpisah masih berlaku."
 
-#: ../doc/agent_cli.rst:903
+#: ../agent_cli.rst:1016
 msgid "Inspecting media and timelines"
 msgstr "Memeriksa media dan timeline"
 
-#: ../doc/agent_cli.rst:905
+#: ../agent_cli.rst:1018
 msgid ""
-"Inspect clip timing and track layout as text or JSON, or render images to "
-"review composition and framing before exporting."
+"Choose the review tool that fits the change. Text/JSON views report exact "
+"timing; contact sheets review composition and titles; zoomed timeline images"
+" expose clip boundaries and audio envelopes. Short or full exports are "
+"equally useful when you need to hear the mix, judge motion, or review the "
+"complete result. Images alone cannot establish whether a sound feels "
+"synchronized."
 msgstr ""
-"Periksa waktu klip dan tata letak trek sebagai teks atau JSON, atau render "
-"gambar untuk meninjau komposisi dan framing sebelum mengekspor."
+"Pilih alat tinjau yang sesuai dengan perubahan. Tampilan Teks/JSON "
+"melaporkan waktu tepat; lembar kontak meninjau komposisi dan judul; gambar "
+"timeline yang diperbesar memperlihatkan batas klip dan amplop audio. Ekspor "
+"singkat atau penuh sama bergunanya saat Anda perlu mendengar campuran, "
+"menilai gerakan, atau meninjau hasil lengkap. Gambar saja tidak dapat "
+"menentukan apakah suara terasa sinkron."
 
-#: ../doc/agent_cli.rst:909
+#: ../agent_cli.rst:1025
 msgid "Timeline summaries"
 msgstr "Ringkasan timeline"
 
-#: ../doc/agent_cli.rst:911
+#: ../agent_cli.rst:1027
 msgid ""
 "Use a text view for a quick overview, or structured JSON for scripts and "
 "agents::"
@@ -1582,7 +1801,7 @@ msgstr ""
 "Gunakan tampilan teks untuk gambaran cepat, atau JSON terstruktur untuk "
 "skrip dan agen::"
 
-#: ../doc/agent_cli.rst:917
+#: ../agent_cli.rst:1033
 msgid ""
 "``timeline view`` defaults to compact text with used tracks, object IDs, "
 "timeline/source intervals, stream state, gain, and gaps/overlaps. Use "
@@ -1596,7 +1815,7 @@ msgstr ""
 "``--format json`` untuk konteks terstruktur, dan ``--start/--end``, "
 "``--layer``, serta paginasi untuk memfokuskan hasil."
 
-#: ../doc/agent_cli.rst:922
+#: ../agent_cli.rst:1038
 msgid ""
 "``timeline overview`` supplies compact structured context without image "
 "bytes: ordered IDs, sequence per track, timeline/source intervals, visible "
@@ -1619,11 +1838,11 @@ msgstr ""
 "menahan pemetaan sumber yang disimpulkan. Gunakan revisi yang dikembalikan "
 "dengan ``edit apply --expect-revision``."
 
-#: ../doc/agent_cli.rst:932
+#: ../agent_cli.rst:1048
 msgid "Frame previews and contact sheets"
 msgstr "Pratinjau frame dan lembar kontak"
 
-#: ../doc/agent_cli.rst:934
+#: ../agent_cli.rst:1050
 msgid ""
 "Render a single frame with ``thumbnail`` or sample a range with ``strip``. "
 "Use ``file`` to inspect source media and ``timeline`` to inspect the "
@@ -1633,7 +1852,7 @@ msgstr ""
 "``strip``. Gunakan ``file`` untuk memeriksa media sumber dan ``timeline`` "
 "untuk memeriksa video yang disusun, termasuk efek dan klip berlapis::"
 
-#: ../doc/agent_cli.rst:943
+#: ../agent_cli.rst:1059
 msgid ""
 "Frame images default to 320x180 pixels; contact sheets default to 160x90 per"
 " tile, plus timecode labels. Use ``--width`` and ``--height`` to choose "
@@ -1648,11 +1867,11 @@ msgstr ""
 "pratinjau keyframe dan video yang dirender untuk menilai gerakan antar "
 "sampel tersebut."
 
-#: ../doc/agent_cli.rst:950
+#: ../agent_cli.rst:1066
 msgid "Timeline images"
 msgstr "Gambar garis waktu"
 
-#: ../doc/agent_cli.rst:952
+#: ../agent_cli.rst:1068
 msgid ""
 "Capture the editor's track layout, including its ruler, thumbnails, effects,"
 " transitions, and waveforms::"
@@ -1660,7 +1879,7 @@ msgstr ""
 "Tangkap tata letak trek editor, termasuk penggaris, thumbnail, efek, "
 "transisi, dan gelombang suara::"
 
-#: ../doc/agent_cli.rst:957
+#: ../agent_cli.rst:1073
 msgid ""
 "Specifying ``--output`` selects image format; ``--format image`` also "
 "selects it explicitly. The capture does not change the editor's viewport or "
@@ -1670,7 +1889,7 @@ msgstr ""
 "memilihnya secara eksplisit. Tangkap tidak mengubah tampilan editor atau "
 "proyek. Respons mencakup ID klip dan waktu bersama batas piksel."
 
-#: ../doc/agent_cli.rst:961
+#: ../agent_cli.rst:1077
 msgid ""
 "Images default to 1280 pixels wide, with height fitted to used tracks. Use "
 "``--width``, ``--height``, or ``--all-tracks`` to adjust the layout, and "
@@ -1685,29 +1904,45 @@ msgstr ""
 "menentukan zoom; ``--pixels-per-second`` justru menentukan lebar dari "
 "rentang waktu."
 
-#: ../doc/agent_cli.rst:968
+#: ../agent_cli.rst:1084
 msgid "Audio waveform views"
 msgstr "Tampilan gelombang suara audio"
 
-#: ../doc/agent_cli.rst:970
+#: ../agent_cli.rst:1086
 msgid ""
 "Choose ``--mode waveforms`` to inspect audio envelopes on the timeline::"
 msgstr ""
 "Pilih ``--mode waveforms`` untuk memeriksa amplop audio pada garis waktu::"
 
-#: ../doc/agent_cli.rst:974
+#: ../agent_cli.rst:1090
 msgid ""
 "``--mode auto`` uses the existing cached waveform display; ``--mode "
 "thumbnails`` shows thumbnails instead. Waveforms represent source peak/RMS "
 "levels with clip volume and timing adjustments, before audio effects or "
-"mixing."
+"mixing. For close synchronization, narrow the range and increase the "
+"timeline scale::"
 msgstr ""
 "``--mode auto`` menggunakan tampilan gelombang yang sudah di-cache; ``--mode"
-" thumbnails`` menampilkan thumbnail sebagai gantinya. Gelombang suara "
-"mewakili level puncak/RMS sumber dengan penyesuaian volume klip dan waktu, "
-"sebelum efek audio atau pencampuran."
+" thumbnails`` menampilkan thumbnail sebagai gantinya. Gelombang mewakili "
+"level puncak/RMS sumber dengan penyesuaian volume dan waktu klip, sebelum "
+"efek audio atau pencampuran. Untuk sinkronisasi dekat, persempit rentang dan"
+" tingkatkan skala timeline::"
 
-#: ../doc/agent_cli.rst:978
+#: ../agent_cli.rst:1098
+msgid ""
+"The overview reports source and project frame boundaries; the image helps "
+"align waveform onsets with clip edges. Use ``timeline thumbnail --frame N`` "
+"for an exact composed frame. Check the rendered sound with a short or full "
+"export as needed; ``--start-frame`` and ``--end-frame`` use the export FPS, "
+"with both ends inclusive."
+msgstr ""
+"Ikhtisar melaporkan batas frame sumber dan proyek; gambar membantu "
+"menyelaraskan awal gelombang dengan tepi klip. Gunakan ``timeline thumbnail "
+"--frame N`` untuk frame komposisi yang tepat. Periksa suara yang dirender "
+"dengan ekspor singkat atau penuh sesuai kebutuhan; ``--start-frame`` dan "
+"``--end-frame`` menggunakan FPS ekspor, dengan kedua ujung termasuk."
+
+#: ../agent_cli.rst:1103
 msgid ""
 "Uncached waveform extraction decodes whole sources, limited to 600 seconds "
 "per source and 1200 source-seconds per request. Narrowing the visible range "
@@ -1722,11 +1957,11 @@ msgstr ""
 "terlebih dahulu atau gunakan mode thumbnail. Permintaan berikutnya dapat "
 "menggunakan kembali gelombang suara yang di-cache."
 
-#: ../doc/agent_cli.rst:984
+#: ../agent_cli.rst:1109
 msgid "Image output and limits"
 msgstr "Output gambar dan batasannya"
 
-#: ../doc/agent_cli.rst:986
+#: ../agent_cli.rst:1111
 msgid ""
 "Image paths must be new PNG files in existing directories. Images are "
 "limited to 4096 pixels per axis, 8,388,608 total pixels, and 64 contact-"
@@ -1737,7 +1972,7 @@ msgstr ""
 " lembar kontak. Permintaan yang melebihi batas ini gagal sebelum proses "
 "rendering."
 
-#: ../doc/agent_cli.rst:990
+#: ../agent_cli.rst:1115
 msgid ""
 "Images are written to files; JSON responses include their paths and "
 "``image_bytes`` sizes. Inspection waits for the image to finish, and large "
@@ -1747,11 +1982,11 @@ msgstr ""
 "``image_bytes``. Pemeriksaan menunggu gambar selesai, dan permintaan besar "
 "dapat sementara menggunakan editor."
 
-#: ../doc/agent_cli.rst:995
+#: ../agent_cli.rst:1120
 msgid "Handling command timeouts"
 msgstr "Menangani batas waktu perintah"
 
-#: ../doc/agent_cli.rst:997
+#: ../agent_cli.rst:1122
 msgid ""
 "A request timeout does not mean a mutation failed. Use the operation ID in "
 "the error with ``operation get ID`` before retrying. ``operation list`` "
@@ -1772,3 +2007,70 @@ msgstr ""
 "selama sesi berjalan. Mereka tidak memulihkan proyek setelah crash atau "
 "mencegah perintah berulang menerapkan edit yang sama lagi. Pekerjaan ekspor "
 "memiliki perintah status/daftar sendiri."
+
+#~ msgid ""
+#~ "On a desktop, ``session show`` creates the editor in the same process and "
+#~ "keeps the live project, IDs, history, export jobs, and connection. Repeated "
+#~ "calls raise the existing window. ``session start --show`` opens it "
+#~ "immediately. Sessions started without a display, or with "
+#~ "``QT_QPA_PLATFORM=offscreen``/``minimal``, cannot later show a desktop "
+#~ "window. For those sessions, save and open the project in a new desktop "
+#~ "session. Once shown, close the session through the editor window."
+#~ msgstr ""
+#~ "Di desktop, ``session show`` membuat editor dalam proses yang sama dan "
+#~ "mempertahankan proyek langsung, ID, riwayat, pekerjaan ekspor, dan koneksi. "
+#~ "Panggilan berulang akan memunculkan jendela yang sudah ada. ``session start "
+#~ "--show`` membukanya segera. Sesi yang dimulai tanpa tampilan, atau dengan "
+#~ "``QT_QPA_PLATFORM=offscreen``/``minimal``, tidak dapat menampilkan jendela "
+#~ "desktop kemudian. Untuk sesi tersebut, simpan dan buka proyek di sesi "
+#~ "desktop baru. Setelah ditampilkan, tutup sesi melalui jendela editor."
+
+#~ msgid ""
+#~ "Always supply the destination path. Saving an ``.osp`` does not package all "
+#~ "your source footage into that file; keep the referenced media available when"
+#~ " moving or reopening the project."
+#~ msgstr ""
+#~ "Selalu berikan jalur tujuan. Menyimpan ``.osp`` tidak mengemas semua rekaman"
+#~ " sumber Anda ke dalam file tersebut; jaga media yang direferensikan tetap "
+#~ "tersedia saat memindahkan atau membuka kembali proyek."
+
+#~ msgid ""
+#~ "By default, OpenShot uses H.264 video and AAC audio. Replace the example "
+#~ "path with your destination, using an existing folder and a new filename. "
+#~ "Existing outputs are never overwritten. Exporting does not save your "
+#~ "editable ``.osp`` project; use ``project save`` separately to keep your "
+#~ "editing work."
+#~ msgstr ""
+#~ "Secara default, OpenShot menggunakan video H.264 dan audio AAC. Ganti jalur "
+#~ "contoh dengan tujuan Anda, menggunakan folder yang sudah ada dan nama file "
+#~ "baru. Output yang sudah ada tidak pernah ditimpa. Mengekspor tidak menyimpan"
+#~ " proyek ``.osp`` yang dapat diedit; gunakan ``project save`` secara terpisah"
+#~ " untuk menyimpan pekerjaan pengeditan Anda."
+
+#~ msgid ""
+#~ "``edit apply --json @edits.json --expect-revision 12`` accepts up to 256 "
+#~ "ordered mutation commands, using dotted command names such as ``clip.set`` "
+#~ "and ``effects.add`` (the older ``effect.add`` spelling also works)::"
+#~ msgstr ""
+#~ "``edit apply --json @edits.json --expect-revision 12`` menerima hingga 256 "
+#~ "perintah mutasi berurutan, menggunakan nama perintah bertitik seperti "
+#~ "``clip.set`` dan ``effects.add`` (ejaan lama ``effect.add`` juga "
+#~ "berfungsi)::"
+
+#~ msgid ""
+#~ "Inspect clip timing and track layout as text or JSON, or render images to "
+#~ "review composition and framing before exporting."
+#~ msgstr ""
+#~ "Periksa waktu klip dan tata letak trek sebagai teks atau JSON, atau render "
+#~ "gambar untuk meninjau komposisi dan framing sebelum mengekspor."
+
+#~ msgid ""
+#~ "``--mode auto`` uses the existing cached waveform display; ``--mode "
+#~ "thumbnails`` shows thumbnails instead. Waveforms represent source peak/RMS "
+#~ "levels with clip volume and timing adjustments, before audio effects or "
+#~ "mixing."
+#~ msgstr ""
+#~ "``--mode auto`` menggunakan tampilan gelombang yang sudah di-cache; ``--mode"
+#~ " thumbnails`` menampilkan thumbnail sebagai gantinya. Gelombang suara "
+#~ "mewakili level puncak/RMS sumber dengan penyesuaian volume klip dan waktu, "
+#~ "sebelum efek audio atau pencampuran."

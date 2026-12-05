@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:23
+#: ../animation.rst:23
 msgid "Animation"
 msgstr "動畫"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:25
+#: ../animation.rst:25
 msgid ""
 "OpenShot has been designed specifically with animation in mind. The powerful"
 " curve-based animation framework can handle most jobs with ease, and is "
@@ -37,91 +37,91 @@ msgstr ""
 "則負責插值中間的數值。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:30
+#: ../animation.rst:30
 msgid "Overview"
 msgstr "概覽"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:206
 msgid "#"
 msgstr "＃"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:206
 msgid "Name"
 msgstr "名稱"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:71 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:71 ../animation.rst:206
 msgid "Description"
 msgstr "描述"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40 ../doc/animation.rst:41 ../doc/animation.rst:189
+#: ../animation.rst:40 ../animation.rst:41 ../animation.rst:208
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40
+#: ../animation.rst:40
 msgid "Green Property"
 msgstr "綠色屬性"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40
+#: ../animation.rst:40
 msgid "When the play-head is on a key frame, the property appears green"
 msgstr "當播放頭位於關鍵影格時，該屬性顯示為綠色"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:41
+#: ../animation.rst:41
 msgid "Blue Property"
 msgstr "藍色屬性"
 
-#: ../doc/animation.rst:41
+#: ../animation.rst:41
 msgid "When the play-head is between key frames, the property appears blue"
 msgstr "當播放頭位於關鍵影格之間時，屬性會顯示為藍色"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:42 ../doc/animation.rst:190
+#: ../animation.rst:42 ../animation.rst:209
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:42
+#: ../animation.rst:42
 msgid "Value Slider"
 msgstr "數值滑桿"
 
-#: ../doc/animation.rst:42
+#: ../animation.rst:42
 msgid ""
 "Drag to adjust a property. With Auto Keyframes on, this also records the "
 "value at the playhead."
 msgstr "拖曳以調整屬性。啟用自動關鍵影格時，這也會記錄播放頭處的數值。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "Play-head"
 msgstr "播放頭"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "Position the play-head over a clip where you need a key frame"
 msgstr "將播放頭定位於需要關鍵影格的剪輯位置"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid "Key frame Markers"
 msgstr "關鍵影格標記"
 
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid ""
 "Colorful icons line the bottom of the clip for every keyframe "
 "(`circle=Bézier`, `diamond=linear`, `square=constant`). Each icon matches "
@@ -135,15 +135,15 @@ msgid ""
 "dragging."
 msgstr ""
 "每個關鍵影格在剪輯底部都有彩色圖示（`circle=Bézier`、`diamond=linear`、`square=constant`）。每個圖示的顏色與其剪輯、效果或轉場相符。所選項目的關鍵影格圖示會顯示得更亮。篩選屬性列表也會篩選這些圖示。點擊任何圖示可跳轉播放頭並選擇其剪輯、效果或轉場，無需開啟屬性面板。雙擊圖示，或右鍵點擊並選擇"
-" :guilabel:`Properties`\\ "
+" :guilabel:`Properties` \\ "
 "，即可開啟面板。拖曳圖示向左或向右可移動關鍵影格，微調動畫時間。完成拖曳後，播放頭會移動到關鍵影格的新位置。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:48
+#: ../animation.rst:48
 msgid "Key Frames"
 msgstr "關鍵影格"
 
-#: ../doc/animation.rst:49
+#: ../animation.rst:49
 msgid ""
 "A keyframe remembers a property's value at a particular moment. For example,"
 " to make a clip gradually grow larger, you can set its scale at the "
@@ -153,17 +153,17 @@ msgstr ""
 "關鍵影格會記錄屬性在特定時刻的數值。例如，若要讓剪輯逐漸放大，可以在開始時設定其縮放比例，並在接近結尾時設定較大的縮放比例。OpenShot "
 "會在播放時計算這兩個關鍵影格之間的變化。"
 
-#: ../doc/animation.rst:53
+#: ../animation.rst:53
 msgid ""
 "With :ref:`auto_keyframes_ref` on (the default), move the playhead to the "
 "moment you want to change and adjust a property in the Properties dock. "
 "OpenShot adds a keyframe there, or updates it if one already exists. Move to"
 " another moment and adjust the value again to build your animation."
 msgstr ""
-"啟用 :ref:`auto_keyframes_ref`\\ （預設）時，將播放頭移動到想要更改的時刻，並在屬性面板調整屬性。OpenShot "
+"啟用 :ref:`auto_keyframes_ref` \\ （預設）時，將播放頭移動到想要更改的時刻，並在屬性面板調整屬性。OpenShot "
 "會在該處新增關鍵影格，或更新已存在的關鍵影格。移動到另一個時刻，再次調整數值以建立動畫。"
 
-#: ../doc/animation.rst:57
+#: ../animation.rst:57
 msgid ""
 "A property turns green when the playhead is on one of its keyframes. Small "
 "markers along the bottom of the clip show where its keyframes are. Their "
@@ -171,10 +171,10 @@ msgid ""
 "diamond=linear, square=constant``."
 msgstr ""
 "當播放頭位於屬性的某個關鍵影格時，該屬性會變成綠色。剪輯底部有小標記顯示關鍵影格的位置。標記的形狀表示數值變化方式：\\ "
-"``circle=Bézier, diamond=linear, square=constant``\\ 。"
+"``circle=Bézier, diamond=linear, square=constant`` \\ 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:61
+#: ../animation.rst:61
 msgid ""
 "Use the :guilabel:`Next Marker` and :guilabel:`Previous Marker` toolbar "
 "buttons to step through the selected item's keyframes. They follow whichever"
@@ -185,76 +185,75 @@ msgstr ""
 "按鈕，逐步瀏覽所選項目的關鍵影格。它們會跟隨所選的剪輯、效果或轉場。選擇效果時，導航也會停在其父剪輯的開始和結束。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:65
+#: ../animation.rst:65
 msgid ""
 "To adjust the **interpolation mode**, right click on the small graph icon "
 "next to a property value."
 msgstr "要調整\\ **插值模式** ，請在屬性值旁的小圖表圖示上點擊右鍵。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:71
+#: ../animation.rst:71
 msgid "Key-frame Interpolation"
 msgstr "關鍵影格插值"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:73
+#: ../animation.rst:73
 msgid "Bézier"
 msgstr "貝茲曲線"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:73
+#: ../animation.rst:73
 msgid ""
 "Interpolated values use a quadratic curve, and ease-in and ease-out. Icon: "
 ":guilabel:`Circle`."
 msgstr "插值數值使用二次曲線，並具有緩入緩出效果。圖示：\\ :guilabel:`圓形` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:74
+#: ../animation.rst:74
 msgid "Linear"
 msgstr "線性"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:74
+#: ../animation.rst:74
 msgid ""
 "Interpolated values are calculated linear (each step value is equal). Icon: "
 ":guilabel:`Diamond`."
 msgstr "插值數值以線性計算（每步數值相等）。圖示：\\ :guilabel:`菱形` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:75
+#: ../animation.rst:75
 msgid "Constant"
 msgstr "常數"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:75
+#: ../animation.rst:75
 msgid ""
 "Interpolated values stay the same until the next key frame, and jump to the "
 "new value. Icon: :guilabel:`Square`."
 msgstr "插值數值保持不變直到下一個關鍵影格，然後跳至新數值。圖示：\\ :guilabel:`方形` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:78
-#, fuzzy
+#: ../animation.rst:78
 msgid ""
 "For more info on creating key frames for location, rotation, scale, shear, "
 "and origin, see :ref:`clip_transform_ref`."
-msgstr "有關建立位置、旋轉、縮放、剪切和位置關鍵影格的更多資訊，請參閱 :ref:`clip_transform_ref` 。"
+msgstr "欲了解更多關於建立位置、旋轉、縮放、剪切與原點的關鍵影格資訊，請參閱 :ref:`clip_transform_ref`。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:79
+#: ../animation.rst:79
 msgid "For more info on preset animations, see :ref:`clip_presets_ref`."
 msgstr "有關預設動畫的更多資訊，請參閱 :ref:`clip_presets_ref` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:80
+#: ../animation.rst:80
 msgid "For a full list of key frames, see :ref:`clip_properties_ref`."
 msgstr "完整的關鍵影格列表，請參閱 :ref:`clip_properties_ref` 。"
 
-#: ../doc/animation.rst:85
+#: ../animation.rst:85
 msgid "Auto Keyframes"
 msgstr "自動關鍵影格"
 
-#: ../doc/animation.rst:86
+#: ../animation.rst:86
 msgid ""
 "Auto Keyframes helps you animate as you edit. Leave it on to record changes "
 "at the playhead as you move, resize, or adjust a clip. You can turn it on or"
@@ -264,17 +263,17 @@ msgid ""
 msgstr ""
 "自動關鍵影格可在編輯時協助你製作動畫。保持開啟狀態，當你移動、調整大小或修改剪輯時，會在播放頭處記錄變更。你可以透過時間軸工具列上的鑽石按鈕開啟或關閉此功能。此設定同樣適用於屬性面板的編輯及預覽中的變形控制點。"
 
-#: ../doc/animation.rst:90
+#: ../animation.rst:90
 msgid ""
 "Auto Keyframes starts enabled. If you prefer to place keyframes yourself, "
 "turn off **Auto Keyframes on Startup** in **Preferences → Timeline**. "
 "OpenShot will start with it off next time, and you can still switch it on "
 "whenever you need it."
 msgstr ""
-"自動關鍵影格預設為啟用。如果你偏好自行放置關鍵影格，可在 **偏好設定 → 時間軸** 中關閉 **啟動時自動關鍵影格**\\ 。下次啟動 "
+"自動關鍵影格預設為啟用。如果你偏好自行放置關鍵影格，可在 **偏好設定 → 時間軸** 中關閉 **啟動時自動關鍵影格** \\ 。下次啟動 "
 "OpenShot 時將會關閉此功能，但你仍可隨時開啟。"
 
-#: ../doc/animation.rst:94
+#: ../animation.rst:94
 msgid ""
 "Turn Auto Keyframes off when you want to adjust existing values without "
 "adding more keyframes. For example, if you have not animated a clip's size, "
@@ -283,7 +282,7 @@ msgid ""
 msgstr ""
 "當你想調整現有數值而不新增更多關鍵影格時，請關閉自動關鍵影格。例如，若你尚未為剪輯的大小製作動畫，可以在觀看剪輯任一部分時調整大小，並在播放期間保持該大小。"
 
-#: ../doc/animation.rst:98
+#: ../animation.rst:98
 msgid ""
 "If a property is already animated, your edit changes its keyframe at the "
 "playhead, or the nearest one to the left. Suppose a clip grows from small to"
@@ -294,7 +293,7 @@ msgid ""
 msgstr ""
 "如果屬性已經有動畫，你的編輯會更改播放頭處或左側最近的關鍵影格。假設剪輯從小變大：在自動關鍵影格關閉時於中途編輯縮放，會改變起始縮放比例而保持結尾縮放不變。若要更改特定關鍵影格，請先將播放頭移至該影格再進行編輯。關閉自動關鍵影格不會移除你的動畫。"
 
-#: ../doc/animation.rst:103
+#: ../animation.rst:103
 msgid ""
 "Auto Keyframes only records on clips under the playhead. When the playhead "
 "is before or after a clip, editing it changes its nearest keyframe instead, "
@@ -305,7 +304,7 @@ msgid ""
 msgstr ""
 "自動關鍵影格僅會在播放頭下方的剪輯上記錄。當播放頭位於剪輯之前或之後時，編輯該剪輯會改變其最近的關鍵影格，因此整個剪輯會改變但不會產生動畫。當你同時編輯多個選取的剪輯時，每個剪輯會各自遵循此規則：播放頭下方的剪輯會在播放頭處新增關鍵影格，其他剪輯則不產生動畫地改變。"
 
-#: ../doc/animation.rst:108
+#: ../animation.rst:108
 msgid ""
 "While editing between keyframes, the preview shows the animation at the "
 "playhead. The Properties dock may show the earlier keyframe you are "
@@ -314,58 +313,97 @@ msgid ""
 msgstr ""
 "在關鍵影格之間編輯時，預覽會顯示播放頭處的動畫。屬性面板可能會顯示你正在更改的較早關鍵影格，因此其數值可能與預覽中看到的不同。將滑鼠懸停在數值上可檢查你正在編輯的影格。"
 
-#: ../doc/animation.rst:112
+#: ../animation.rst:112
 msgid ""
 "You can also build an animation by placing keyframes yourself, with Auto "
 "Keyframes off:"
 msgstr "你也可以關閉自動關鍵影格，手動放置關鍵影格來建立動畫："
 
-#: ../doc/animation.rst:114
+#: ../animation.rst:114
 msgid "Move the playhead to where you want the animation to begin."
 msgstr "將播放頭移動到你想讓動畫開始的位置。"
 
-#: ../doc/animation.rst:115
+#: ../animation.rst:115
 msgid ""
 "Insert a keyframe using the keyframe panel or the Properties context menu. "
 "This remembers the current value."
 msgstr "使用關鍵影格面板或屬性右鍵選單插入關鍵影格。這會記錄當前數值。"
 
-#: ../doc/animation.rst:116
+#: ../animation.rst:116
 msgid "Move to another moment and insert another keyframe."
 msgstr "移動到另一個時刻並插入另一個關鍵影格。"
 
-#: ../doc/animation.rst:117
+#: ../animation.rst:117
 msgid "Adjust its value. OpenShot animates between the two keyframes."
 msgstr "調整其數值。OpenShot 會在兩個關鍵影格之間製作動畫。"
 
-#: ../doc/animation.rst:119
+#: ../animation.rst:119
 msgid ""
 "Repeat these steps to add more changes to the animation. See "
 ":ref:`split_clip_ref` for preparing shorter segments with their own starting"
 " keyframes."
 msgstr "重複這些步驟以新增更多動畫變化。請參閱 :ref:`split_clip_ref` 了解如何準備具有自己起始關鍵影格的較短片段。"
 
+#: ../animation.rst:123
+msgid "Animating in the preview"
+msgstr "在預覽中製作動畫"
+
+#: ../animation.rst:124
+msgid ""
+"With Auto Keyframes on, you can record movements during playback. Select a "
+"clip and use its Transform handles, or select a :ref:`Distort effect "
+"<distort_ref>` and drag its grid points. Start playback, then drag to record"
+" your changes at the moving playhead. Keyframe icons appear on the clip as "
+"you work."
+msgstr ""
+"啟用自動關鍵影格後，您可以在播放時錄製動作。選取剪輯並使用其變形控制點，或選擇 :ref:`Distort effect <distort_ref>` "
+"並拖曳其網格點。開始播放，然後拖曳以在移動的播放頭處記錄變更。工作時，關鍵影格圖示會出現在剪輯上。"
+
+#: ../animation.rst:129
+msgid ""
+"Stop playback to review the result and adjust its timing. With Distort, you "
+"can select several grid points with a rectangle, or hold :kbd:`Ctrl` or "
+":kbd:`Shift` and click points to change the selection, then animate them "
+"together. To return points to their normal positions, right-click the "
+"preview and choose :guilabel:`Reset Selected Points`, or clear the selection"
+" and choose :guilabel:`Reset All Points`."
+msgstr ""
+"停止播放以檢視結果並調整時間。使用 Distort 時，您可以用矩形選取多個網格點，或按住 :kbd:`Ctrl` 或 :kbd:`Shift` "
+"點擊點以變更選取，然後一起製作動畫。要將點回復到正常位置，請右鍵點擊預覽並選擇 :guilabel:`Reset Selected "
+"Points`，或清除選取後選擇 :guilabel:`Reset All Points`。"
+
+#: ../animation.rst:136
+msgid ""
+"For a quick starting point, the clip's :guilabel:`Motion` menu includes "
+":guilabel:`Lens Resolve`, :guilabel:`Ribbon`, and :guilabel:`Wave` entrance "
+"and exit animations, plus :guilabel:`Emphasis → Wave Pass` for a brief "
+"ripple at the playhead. See :ref:`clip_presets_ref`."
+msgstr ""
+"快速起步時，剪輯的 :guilabel:`Motion` 選單包含 :guilabel:`Lens Resolve`、 "
+":guilabel:`Ribbon` 和 :guilabel:`Wave` 的進入與退出動畫，以及 :guilabel:`Emphasis → Wave"
+" Pass`，可在播放頭處產生短暫波紋。詳見 :ref:`clip_presets_ref`。"
+
 # Main-window terminology review, 2026-09-26.
-#: ../doc/animation.rst:123
+#: ../animation.rst:142
 msgid "Timing"
 msgstr "變速"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/animation.rst:124
+#: ../animation.rst:143
 msgid ""
 "Changing how fast a clip plays is done with the :guilabel:`Time` property "
 "and the :guilabel:`Timing` tool."
 msgstr "調整剪輯播放速度可使用 :guilabel:`時間` 屬性和 :guilabel:`變速` 工具。"
 
-#: ../doc/animation.rst:126
+#: ../animation.rst:145
 msgid ""
 "The :guilabel:`Speed` menu offers presets such as normal, fast, slow, "
 "freeze, reverse, and repeat. See details in :ref:`clip_time_ref`."
 msgstr ""
-":guilabel:`Speed` 選單提供預設值，如正常、快速、慢速、凍結、反向和重複。詳情請參閱 :ref:`clip_time_ref`\\ 。"
+":guilabel:`Speed` 選單提供預設值，如正常、快速、慢速、凍結、反向和重複。詳情請參閱 :ref:`clip_time_ref` \\ 。"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/animation.rst:127
+#: ../animation.rst:146
 msgid ""
 "The :guilabel:`Timing` tool lets you drag a clip’s edges to speed it up or "
 "slow it down. OpenShot adds the needed Time keyframes and **scales your "
@@ -376,35 +414,35 @@ msgstr ""
 "，確保動畫保持同步。較短的剪輯播放較快，較長的剪輯播放較慢。詳情請參閱 :ref:`clip_time_ref` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:132
+#: ../animation.rst:151
 msgid "Repeating"
 msgstr "重複播放"
 
-#: ../doc/animation.rst:133
+#: ../animation.rst:152
 msgid ""
 "To play a clip multiple times, use :guilabel:`Right-Click → Speed → Repeat`."
-msgstr "要多次播放剪輯，請使用 :guilabel:`右鍵點擊 → Speed → Repeat`\\ 。"
+msgstr "要多次播放剪輯，請使用 :guilabel:`右鍵點擊 → Speed → Repeat` \\ 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:135
+#: ../animation.rst:154
 msgid ":guilabel:`Loop` repeats in one direction (forward or reverse)."
 msgstr ":guilabel:`循環` 以單一方向重複（正向或反向）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:136
+#: ../animation.rst:155
 msgid ""
 ":guilabel:`Ping-Pong` alternates direction (forward then backward, etc.)."
 msgstr ":guilabel:`乒乓` 交替方向（先正向再反向，依此類推）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:137
+#: ../animation.rst:156
 msgid ""
 ":guilabel:`Custom` can add a short pause between passes, speed up or slow "
 "down each pass, including keyframes."
 msgstr ":guilabel:`自訂` 可在每次播放間加入短暫暫停，並調整每次播放的速度，包括關鍵影格。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:139
+#: ../animation.rst:158
 msgid ""
 "OpenShot writes the :guilabel:`Time` curve for you, and you can edit those "
 "keyframes just like any other. See more: :ref:`clip_time_repeat_ref`."
@@ -413,12 +451,12 @@ msgstr ""
 ":ref:`clip_time_repeat_ref` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:143
+#: ../animation.rst:162
 msgid "Bézier Presets"
 msgstr "貝茲曲線預設"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:144
+#: ../animation.rst:163
 msgid ""
 "When using a Bézier curve for animation, OpenShot includes more than 20 "
 "curve presets (which affect the shape of the curve). For example, **Ease-"
@@ -432,17 +470,17 @@ msgstr ""
 "則在開始和結束時都較緩，但實際上會超過預期值再回彈（產生彈跳效果）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:149
+#: ../animation.rst:168
 msgid ""
 "To choose a curve preset, right click on the small graph icon next to a key "
 "frame."
 msgstr "要選擇曲線預設，請在關鍵影格旁的小圖表圖示上點擊右鍵。"
 
-#: ../doc/animation.rst:156
+#: ../animation.rst:175
 msgid "Ken Burns Effect"
 msgstr "Ken Burns 效果"
 
-#: ../doc/animation.rst:157
+#: ../animation.rst:176
 msgid ""
 "The **Ken Burns effect** is a pan-and-zoom animation technique — named after"
 " documentary filmmaker Ken Burns — that brings still images or video clips "
@@ -456,15 +494,15 @@ msgstr ""
 "Burns，透過緩慢且刻意的鏡頭移動，讓靜態圖片或影片剪輯栩栩如生。在 OpenShot 中，使用 :guilabel:`右鍵點擊 → Motion →"
 " Camera` 預設值即可一鍵製作 Ken Burns 動畫（放大、縮小、平移、自動方向的縮放與平移），或手動在 "
 ":guilabel:`Location X/Y` 和 :guilabel:`Scale X/Y` 設定關鍵影格以完全控制。詳情請參閱 "
-":ref:`clip_presets_ref`\\ 。"
+":ref:`clip_presets_ref` \\ 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:166
+#: ../animation.rst:185
 msgid "Image Sequences"
 msgstr "影像序列"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:167
+#: ../animation.rst:186
 msgid ""
 "If you have a sequence of similarly named images (such as, cat001.png, "
 "cat002.png, cat003.png, etc...), you can simply drag and drop one of them "
@@ -477,7 +515,7 @@ msgstr ""
 "OpenShot，系統會提示您匯入整個序列。OpenShot 將快速播放這些連續影像，就像影片中的影格一樣。這些影像的播放速率取決於其影格率。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:172
+#: ../animation.rst:191
 msgid ""
 "**NOTE:** Be sure your image sequence starts at 0 or 1, or you will likely "
 "receive an error when importing it into OpenShot. For example, if your "
@@ -489,7 +527,7 @@ msgstr ""
 "開始，或序列中有缺失的影像，OpenShot 會難以辨識序列。簡單的解決方法是重新編號影像，使其從 1 開始。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:178
+#: ../animation.rst:197
 msgid ""
 "To adjust the frame rate of the animation, right click and choose **File "
 "Properties** in the **Project Files** panel, and adjust the frame rate. Once"
@@ -498,24 +536,24 @@ msgstr ""
 "要調整動畫的影格率，請在 **專案檔案** 面板中點擊右鍵，選擇 **檔案屬性** ，然後調整影格率。設定正確的影格率後，將動畫拖放到時間軸上。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:189
+#: ../animation.rst:208
 msgid "File Properties"
 msgstr "檔案屬性"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:189
+#: ../animation.rst:208
 msgid ""
 "Select an image sequence in the **Project Files** panel, right click and "
 "choose **File Properties**"
 msgstr "在 **專案檔案** 面板中選擇影像序列，點擊右鍵並選擇 **檔案屬性**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:190
+#: ../animation.rst:209
 msgid "Frame Rate"
 msgstr "影格率"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:190
+#: ../animation.rst:209
 msgid ""
 "Adjust the frame rate of the animation. Typically, hand-drawn animations use"
 " 12 frames per second."

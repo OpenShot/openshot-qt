@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:21
+#: ../introduction.rst:21
 msgid "Introduction"
 msgstr "Wprowadzenie"
 
-#: ../doc/introduction.rst:23
+#: ../introduction.rst:23
 msgid ""
 "OpenShot Video Editor is an award-winning, open-source video editor, "
 "available on Linux, macOS, Chrome OS, and Windows. OpenShot can create "
@@ -36,34 +36,38 @@ msgstr ""
 " filmy, animacje i wideo dzięki łatwemu w użyciu interfejsowi i bogatemu "
 "zestawowi funkcji."
 
+#: ../introduction.rst:-1
+msgid "About OpenShot"
+msgstr "O programie OpenShot"
+
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:30
+#: ../introduction.rst:31
 msgid "Features"
 msgstr "Funkcje"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:31
+#: ../introduction.rst:32
 msgid "**Free & open-source** (licensed under GPLv3)"
 msgstr "**Darmowy i otwartoźródłowy** (licencja GPLv3)"
 
-#: ../doc/introduction.rst:32
+#: ../introduction.rst:33
 msgid "**Cross-platform** (Linux, macOS, Chrome OS, and Windows)"
 msgstr "**Wieloplatformowy** (Linux, macOS, Chrome OS i Windows)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:33
+#: ../introduction.rst:34
 msgid "**Easy-to-use UI** (beginner-friendly, built-in tutorial)"
 msgstr ""
 "**Łatwy w użyciu interfejs** (przyjazny dla początkujących, wbudowany "
 "samouczek)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:34
+#: ../introduction.rst:35
 msgid "**Supports most formats** (video, audio, images - FFmpeg-based)"
 msgstr ""
 "**Obsługuje większość formatów** (wideo, audio, obrazy - oparty na FFmpeg)"
 
-#: ../doc/introduction.rst:35
+#: ../introduction.rst:36
 msgid ""
 "**70+ export targets & profiles** (YouTube, TikTok, Reels, Shorts, and more)"
 msgstr ""
@@ -71,34 +75,34 @@ msgstr ""
 "inne)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:36
+#: ../introduction.rst:37
 msgid "**Advanced timeline** (drag-drop, scroll, zoom, snap)"
 msgstr ""
 "**Zaawansowana oś czasu** (przeciągnij i upuść, przewijanie, powiększanie, "
 "przyciąganie)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:37
+#: ../introduction.rst:38
 msgid "**Advanced clips** (trim, alpha, scale, rotate, shear, transform)"
 msgstr ""
 "**Zaawansowane klipy** (przycinanie, alfa, skalowanie, obracanie, ścinanie, "
 "transformacja)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:38
+#: ../introduction.rst:39
 msgid "**Real-time preview** (multi-threaded, performance-optimized)"
 msgstr ""
 "**Podgląd w czasie rzeczywistym** (wielowątkowy, zoptymalizowany pod kątem "
 "wydajności)"
 
-#: ../doc/introduction.rst:39
+#: ../introduction.rst:40
 msgid ""
 "**Multiple workspace modes** (Simple and Color views, plus save your own)"
 msgstr ""
 "**Wiele trybów przestrzeni roboczej** (prosty i kolorowy widok, a także "
 "możliwość zapisu własnego)"
 
-#: ../doc/introduction.rst:40
+#: ../introduction.rst:41
 msgid ""
 "**Keyframe animations & panel** (`linear`, `bézier`, `constant` "
 "interpolation, visual keyframe panel)"
@@ -106,29 +110,29 @@ msgstr ""
 "**Animacje kluczowe i panel** (`linear`, `bézier`, `constant` interpolacja, "
 "wizualny panel klatek kluczowych)"
 
-#: ../doc/introduction.rst:41
+#: ../introduction.rst:42
 msgid "**One-click presets** (motion, fade, look, camera, color, and more)"
 msgstr ""
 "**Presety jednym kliknięciem** (ruch, zanikanie, wygląd, kamera, kolor i "
 "inne)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:42
+#: ../introduction.rst:43
 msgid "**Compositing, overlays, watermarks, transparency**"
 msgstr "**Kompozycja, nakładki, znaki wodne, przezroczystość**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:43
+#: ../introduction.rst:44
 msgid "**Unlimited tracks / layers** (for complex projects)"
 msgstr "**Nieograniczona liczba ścieżek / warstw** (dla złożonych projektów)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:44
+#: ../introduction.rst:45
 msgid "**Transitions, masks, wipes** (grayscale images, animated masks)"
 msgstr ""
 "**Przejścia, maski, wycierania** (obrazy w skali szarości, animowane maski)"
 
-#: ../doc/introduction.rst:45
+#: ../introduction.rst:46
 msgid ""
 "**Video effects** (chroma key, blur, brightness & contrast, film grain, "
 "stabilizer, and more)"
@@ -136,12 +140,12 @@ msgstr ""
 "**Efekty wideo** (chroma key, rozmycie, jasność i kontrast, ziarnistość "
 "filmu, stabilizator i inne)"
 
-#: ../doc/introduction.rst:46
+#: ../introduction.rst:47
 msgid ""
 "**Audio effects** (compressor, expander, noise removal, echo, and more)"
 msgstr "**Efekty audio** (kompresor, ekspander, usuwanie szumów, echo i inne)"
 
-#: ../doc/introduction.rst:47
+#: ../introduction.rst:48
 msgid ""
 "**Color grading** (color wheels, RGB curves, LUT support, video scopes & "
 "analysis)"
@@ -150,16 +154,16 @@ msgstr ""
 "analiza wideo)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:48
+#: ../introduction.rst:49
 msgid "**Image sequences & 2D animations**"
 msgstr "**Sekwencje obrazów i animacje 2D**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:49
+#: ../introduction.rst:50
 msgid "**Blender 3D integration** (animated 3D title templates)"
 msgstr "**Integracja z Blender 3D** (animowane szablony tytułów 3D)"
 
-#: ../doc/introduction.rst:50
+#: ../introduction.rst:51
 msgid ""
 "**Vector file support & editing** (SVG for titles, lower thirds, text "
 "overlays)"
@@ -168,21 +172,21 @@ msgstr ""
 "nakładek tekstowych)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:51
+#: ../introduction.rst:52
 msgid "**Audio mixing, waveform, editing**"
 msgstr "**Miksowanie audio, forma fali, edycja**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:52
+#: ../introduction.rst:53
 msgid "**Emojis** (open-source stickers & artwork)"
 msgstr "**Emotikony** (otwartoźródłowe naklejki i grafiki)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:53
+#: ../introduction.rst:54
 msgid "**Frame accuracy** (per-frame navigation)"
 msgstr "**Dokładność klatek** (nawigacja po klatkach)"
 
-#: ../doc/introduction.rst:54
+#: ../introduction.rst:55
 msgid ""
 "**Time re-mapping & speed changes** (slow motion, repeat, loop, ping-pong, "
 "forward/backward)"
@@ -191,20 +195,19 @@ msgstr ""
 "pong, do przodu/do tyłu)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:55
-#, fuzzy
+#: ../introduction.rst:56
 msgid "**Built-in AI** (motion tracking, object detection, stabilization)"
 msgstr ""
-"**Zaawansowana sztuczna inteligencja** (śledzenie ruchu, wykrywanie "
-"obiektów, stabilizacja)"
+"**Wbudowana sztuczna inteligencja** (śledzenie ruchu, wykrywanie obiektów, "
+"stabilizacja)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:56
+#: ../introduction.rst:57
 msgid "**Advanced AI** (see :ref:`ai_ref`)"
 msgstr "**Zaawansowana AI** (zobacz :ref:`ai_ref`)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:58
+#: ../introduction.rst:59
 msgid ""
 "**Tracking & masks** (object tracking, animated mask generation, auto-blur, "
 "auto-highlight)"
@@ -213,7 +216,7 @@ msgstr ""
 "automatyczne rozmycie, automatyczne podświetlenie)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:59
+#: ../introduction.rst:60
 msgid ""
 "**Image & video generation** (text-to-image, image style transfer, "
 "text/image-to-video)"
@@ -222,7 +225,7 @@ msgstr ""
 "tekst/obraz na wideo)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:60
+#: ../introduction.rst:61
 msgid ""
 "**Quality enhancement** (upscaling, frame interpolation/increase frame rate)"
 msgstr ""
@@ -230,7 +233,7 @@ msgstr ""
 "klatek na sekundę)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:61
+#: ../introduction.rst:62
 msgid ""
 "**Analysis & automation** (auto scene splitting, speech "
 "transcription/captions)"
@@ -239,39 +242,39 @@ msgstr ""
 "mowy/napisy)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:62
+#: ../introduction.rst:63
 msgid "**Audio generation** (sound and music generation)"
 msgstr "**Generowanie dźwięku** (generowanie dźwięku i muzyki)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:63
+#: ../introduction.rst:64
 msgid "*Additional workflows can be added with custom ComfyUI templates*"
 msgstr ""
 "*Dodatkowe przepływy pracy można dodać za pomocą niestandardowych szablonów "
 "ComfyUI*"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/introduction.rst:64
+#: ../introduction.rst:65
 msgid "**Credits & captions** (scrolling, animated)"
 msgstr "**Napisy końcowe i napisy** (przewijane, animowane)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:65
+#: ../introduction.rst:66
 msgid "**Hardware acceleration** (NVIDIA, AMD, Intel, etc.)"
 msgstr "**Przyspieszenie sprzętowe** (NVIDIA, AMD, Intel itd.)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:66
+#: ../introduction.rst:67
 msgid "**Import & export** (EDL, Final Cut Pro)"
 msgstr "**Import i eksport** (EDL, Final Cut Pro)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:67
+#: ../introduction.rst:68
 msgid "**Desktop integration** (drag-drop from file managers)"
 msgstr "**Integracja z pulpitem** (przeciągnij i upuść z menedżerów plików)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:68
+#: ../introduction.rst:69
 msgid ""
 "**JSON project format** (`OpenShot Cloud API "
 "<https://www.openshot.org/cloud-api/>`_ compatible)"
@@ -280,22 +283,22 @@ msgstr ""
 "<https://www.openshot.org/cloud-api/>`_)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:69
+#: ../introduction.rst:70
 msgid "**Customizable shortcuts**"
 msgstr "**Konfigurowalne skróty**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:70
+#: ../introduction.rst:71
 msgid "**Translations** (100+ languages)"
 msgstr "**Tłumaczenia** (ponad 100 języków)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:71
+#: ../introduction.rst:72
 msgid "**High DPI** monitor support"
 msgstr "**Obsługa monitorów o wysokim DPI**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:72
+#: ../introduction.rst:73
 msgid ""
 "**Community support** (`Visit our forum <https://openshot.org/forum/>`_)"
 msgstr ""
@@ -303,17 +306,17 @@ msgstr ""
 "<https://openshot.org/forum/>`_)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:75
+#: ../introduction.rst:76
 msgid "Screenshot"
 msgstr "Zrzut ekranu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:81
+#: ../introduction.rst:82
 msgid "System Requirements"
 msgstr "Wymagania systemowe"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:82
+#: ../introduction.rst:83
 msgid ""
 "Video editing benefits from modern, multi-core CPUs with **fast clock "
 "speeds** (GHz), large amounts of memory, and fast hard disk drives. "
@@ -326,52 +329,52 @@ msgstr ""
 "jaki Cię stać, do edycji wideo. Oto **minimalne wymagania systemowe**:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:87
+#: ../introduction.rst:88
 msgid "TL;DR"
 msgstr "W skrócie"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:88
+#: ../introduction.rst:89
 msgid "Most computers manufactured after 2017 will run OpenShot"
 msgstr "Większość komputerów wyprodukowanych po 2017 roku uruchomi OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:91
+#: ../introduction.rst:92
 msgid "Minimum Specifications"
 msgstr "Minimalne specyfikacje"
 
-#: ../doc/introduction.rst:92
+#: ../introduction.rst:93
 msgid "64-bit Operating System (*Linux, macOS, Chrome OS, Windows 7/8/10/11*)"
 msgstr ""
 "System operacyjny 64-bitowy (*Linux, macOS, Chrome OS, Windows 7/8/10/11*)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:95
+#: ../introduction.rst:96
 msgid "Multi-core processor with 64-bit support"
 msgstr "Wielordzeniowy procesor z obsługą 64-bit"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:94
+#: ../introduction.rst:95
 msgid "Minimum cores: 2 (*recommended: 6+ cores*)"
 msgstr "Minimalna liczba rdzeni: 2 (*zalecane: 6+ rdzeni*)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:95
+#: ../introduction.rst:96
 msgid "Minimum threads: 4 (*recommended: 6+ threads*)"
 msgstr "Minimalna liczba wątków: 4 (*zalecane: 6+ wątków*)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:96
+#: ../introduction.rst:97
 msgid "Minimum turbo clock speed: 2.7 Ghz (*recommended: 3.4+ Ghz*)"
 msgstr "Minimalna prędkość taktowania turbo: 2,7 GHz (*zalecane: 3,4+ GHz*)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:97
+#: ../introduction.rst:98
 msgid "4GB of RAM (*16+ GB recommended*)"
 msgstr "4 GB RAM (*zalecane 16+ GB*)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:98
+#: ../introduction.rst:99
 msgid ""
 "1 GB of hard-disk space for installation & usage (*recommended: 50+ GB "
 "available hard-disk space for media, videos, images, and storage*)"
@@ -380,7 +383,7 @@ msgstr ""
 " dostępnego miejsca na media, filmy, obrazy i przechowywanie*)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:99
+#: ../introduction.rst:100
 msgid ""
 "Optional: Solid-state drive (SSD), if utilizing disk-caching add an "
 "additional 10GB of hard-disk space"
@@ -389,19 +392,35 @@ msgstr ""
 "GB miejsca na dysku"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:100
+#: ../introduction.rst:101
 msgid "For factors related to real-time previews, see :ref:`playback_ref`."
 msgstr ""
 "W kwestii czynników związanych z podglądem w czasie rzeczywistym zobacz "
 ":ref:`playback_ref`."
 
+#: ../introduction.rst:103
+msgid ""
+"Vulkan acceleration needs compatible graphics hardware and drivers. CPU "
+"compatibility mode is available when GPU processing is unsupported. OpenShot"
+" automatically selects a usable device and can mix GPU and CPU work when a "
+"codec or driver needs a fallback. See :ref:`gpu_automatic_selection_ref` for"
+" selection behavior and :ref:`gpu_intel_compatibility_ref` for Intel "
+"decoding safeguards."
+msgstr ""
+"Przyspieszenie Vulkan wymaga kompatybilnego sprzętu graficznego i "
+"sterowników. Tryb zgodności CPU jest dostępny, gdy przetwarzanie GPU nie "
+"jest obsługiwane. OpenShot automatycznie wybiera używalne urządzenie i może "
+"mieszać pracę GPU i CPU, gdy kodek lub sterownik wymaga trybu awaryjnego. "
+"Zobacz :ref:`gpu_automatic_selection_ref` dla zachowania wyboru oraz "
+":ref:`gpu_intel_compatibility_ref` dla zabezpieczeń dekodowania Intel."
+
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:103
+#: ../introduction.rst:109
 msgid "License"
 msgstr "Licencja"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:104
+#: ../introduction.rst:110
 msgid ""
 "OpenShot Video Editor is free software: you can redistribute it and/or "
 "modify it under the terms of the GNU General Public License as published by "
@@ -414,7 +433,7 @@ msgstr ""
 "dowolnej późniejszej wersji."
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:109
+#: ../introduction.rst:115
 msgid ""
 "OpenShot Video Editor is distributed in the hope that it will be useful, but"
 " WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY "

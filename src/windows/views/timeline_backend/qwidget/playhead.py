@@ -48,12 +48,15 @@ class PlayheadMixin:
         self.win.LoadFileSignal.emit("")
         self.win.SeekSignal.emit(seek_state[0], seek_state[1])
 
-    def centerOnPlayhead(self, emit=True):
-        # Center requests can arrive through signals as well as position updates.
-        # The active slider gesture owns the viewport through every entry point.
+    def _manual_viewport_gesture_active(self):
         slider = getattr(getattr(self, "win", None), "sliderZoomWidget", None)
-        if slider and (getattr(slider, "mouse_pressed", False)
-                       or getattr(slider, "mouse_dragging", False)):
+        return any(getattr(self, flag, False) for flag in (
+            "_middle_panning", "scroll_bar_dragging", "v_scroll_bar_dragging")) or bool(
+            getattr(slider, "mouse_pressed", False) or getattr(slider, "mouse_dragging", False))
+
+    def centerOnPlayhead(self, emit=True):
+        # Manual scrolling owns the viewport, including signal-driven centering.
+        if PlayheadMixin._manual_viewport_gesture_active(self):
             return
         anchor_seconds = 0.0
         if self.fps_float:
@@ -105,13 +108,11 @@ class PlayheadMixin:
             self._keyboard_playhead_cycle = None
         self.current_frame = currentFrame
 
-        # Keep the zoom slider in control of the viewport while it is held.
-        slider = getattr(getattr(self, "win", None), "sliderZoomWidget", None)
-        slider_pressed = (getattr(slider, "mouse_pressed", False)
-                          or getattr(slider, "mouse_dragging", False))
+        # Keep manual pan, scrollbar and zoom gestures in control of the viewport.
+        viewport_dragging = PlayheadMixin._manual_viewport_gesture_active(self)
         view_width = self.scrollbar_position[3]
         if (self.fps_float and view_width > 0 and not self.mouse_dragging
-                and not slider_pressed and self._is_playing()):
+                and not viewport_dragging and self._is_playing()):
             x = (currentFrame - 1) / self.fps_float * self.pixels_per_second - self.h_scroll_offset
             if 0 <= x < view_width:
                 self._playhead_follow_held = False
@@ -121,7 +122,7 @@ class PlayheadMixin:
         self.update()
 
     def hold_playhead_follow_until_visible(self):
-        """Let a slider-selected viewport stay in place if playback is outside it."""
+        """Keep a manually selected viewport in place if playback is outside it."""
         if self._is_playing():
             self._playhead_follow_held = True
 
@@ -171,25 +172,19 @@ class PlayheadMixin:
         )
         if timeline_width <= 0.0:
             return QRectF()
-        max_handle_height = min(float(self.ruler_height), icon_rect.height())
-        if max_handle_height <= 0.0:
+        ruler_height = float(self.ruler_height)
+        if ruler_height <= 0.0:
             return QRectF()
-        handle_height = icon_rect.height() * 0.12
-        handle_height = max(12.0, handle_height)
-        handle_height = min(handle_height, max_handle_height)
-        handle_area = QRectF(
-            icon_rect.x(),
-            icon_rect.y(),
-            icon_rect.width(),
-            handle_height,
-        )
+        # The handle is the part of the icon inside the ruler. Themes draw the
+        # icon below the top of the ruler, so clip against the whole ruler band
+        # rather than a band as tall as the icon.
         visible_band = QRectF(
             self.track_name_width,
             0.0,
             timeline_width,
-            max_handle_height,
+            ruler_height,
         )
-        handle_area = handle_area.intersected(visible_band)
+        handle_area = icon_rect.intersected(visible_band)
         return handle_area if not handle_area.isNull() else QRectF()
 
     def _playhead_hit(self, pos):

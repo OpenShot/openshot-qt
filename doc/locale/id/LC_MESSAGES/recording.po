@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: 2026-08-30 16:50-0500\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/recording.rst:23
+#: ../recording.rst:23
 msgid "Recording"
 msgstr "Perekaman"
 
-#: ../doc/recording.rst:25
+#: ../recording.rst:25
 msgid ""
 "OpenShot can record a microphone, the desktop, and a webcam directly into "
 "the current project. You can enable one source or combine several in a "
@@ -36,7 +36,7 @@ msgstr ""
 "mikrofon, memotong webcam, atau mengedit tangkapan layar secara terpisah."
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/recording.rst:29
+#: ../recording.rst:29
 msgid ""
 "Open the dedicated layout with :guilabel:`View → Recording View`, or show "
 "only the dock with :guilabel:`View → Docks → Recording`."
@@ -44,25 +44,25 @@ msgstr ""
 "Buka tata letak khusus dengan :guilabel:`View → Recording View`, atau "
 "tampilkan hanya dock dengan :guilabel:`View → Docks → Perekaman`."
 
-#: ../doc/recording.rst:-1
+#: ../recording.rst:-1
 msgid "OpenShot Recording View with the microphone source selected by default"
 msgstr ""
 "Tampilan Perekaman OpenShot dengan sumber mikrofon dipilih secara default"
 
-#: ../doc/recording.rst:36
+#: ../recording.rst:36
 msgid "Quick Start"
 msgstr "Mulai Cepat"
 
-#: ../doc/recording.rst:38
+#: ../recording.rst:38
 msgid ""
 "Move the timeline playhead to the point where the recording should begin."
 msgstr "Pindahkan playhead timeline ke titik di mana perekaman harus dimulai."
 
-#: ../doc/recording.rst:39
+#: ../recording.rst:39
 msgid "Open :guilabel:`View → Recording View`."
 msgstr "Buka :guilabel:`View → Recording View`."
 
-#: ../doc/recording.rst:40
+#: ../recording.rst:40
 msgid ""
 "Enable :guilabel:`Mic`, :guilabel:`Screen`, :guilabel:`Webcam`, or any "
 "combination of them."
@@ -70,7 +70,7 @@ msgstr ""
 "Aktifkan :guilabel:`Mic`, :guilabel:`Screen`, :guilabel:`Webcam`, atau "
 "kombinasi dari semuanya."
 
-#: ../doc/recording.rst:41
+#: ../recording.rst:41
 msgid ""
 "Select the destination :guilabel:`Track`. Multiple sources use adjacent "
 "tracks automatically. Select :guilabel:`No Track` to add completed "
@@ -84,7 +84,7 @@ msgstr ""
 "langsung atau klip di timeline. Pilih apakah :guilabel:`Preview` timeline "
 "harus diputar selama perekaman Mic atau Webcam."
 
-#: ../doc/recording.rst:44
+#: ../recording.rst:44
 msgid ""
 "Open each source's :guilabel:`Advanced` section and verify its device and "
 "quality options."
@@ -92,7 +92,7 @@ msgstr ""
 "Buka bagian :guilabel:`Advanced` dari setiap sumber dan periksa opsi "
 "perangkat dan kualitasnya."
 
-#: ../doc/recording.rst:45
+#: ../recording.rst:45
 msgid ""
 "Click :guilabel:`Start Recording`. Perform the narration or action you want "
 "to capture."
@@ -100,7 +100,7 @@ msgstr ""
 "Klik :guilabel:`Start Recording`. Lakukan narasi atau aksi yang ingin Anda "
 "rekam."
 
-#: ../doc/recording.rst:46
+#: ../recording.rst:46
 msgid ""
 "Click :guilabel:`Stop Recording`, either in the dock or from the recording "
 "status control."
@@ -108,7 +108,7 @@ msgstr ""
 "Klik :guilabel:`Stop Recording`, baik di dock atau dari kontrol status "
 "perekaman."
 
-#: ../doc/recording.rst:47
+#: ../recording.rst:47
 msgid ""
 "Wait briefly while OpenShot finishes the files. They are imported into "
 ":guilabel:`Project Files` and, unless :guilabel:`No Track` is selected, "
@@ -118,11 +118,11 @@ msgstr ""
 " ke :guilabel:`Project Files` dan, kecuali :guilabel:`No Track` dipilih, "
 "ditempatkan di timeline."
 
-#: ../doc/recording.rst:51
+#: ../recording.rst:51
 msgid "Quick Audio Commentary"
 msgstr "Komentar Audio Cepat"
 
-#: ../doc/recording.rst:53
+#: ../recording.rst:53
 msgid ""
 "To begin commentary at an existing clip, right-click the clip and choose "
 ":guilabel:`Audio → Record`. OpenShot moves the playhead to the clip's first "
@@ -140,11 +140,11 @@ msgstr ""
 "View` tetap menjadi pintu masuk umum untuk sesi perekaman layar, webcam, "
 "mikrofon, dan gabungan."
 
-#: ../doc/recording.rst:60
+#: ../recording.rst:60
 msgid "Recording Sources"
 msgstr "Sumber Perekaman"
 
-#: ../doc/recording.rst:62
+#: ../recording.rst:62
 msgid ""
 "The source cards at the top of the dock can be enabled independently. An "
 "unavailable card indicates that the required device, operating-system "
@@ -154,76 +154,76 @@ msgstr ""
 "yang tidak tersedia menunjukkan bahwa perangkat yang diperlukan, layanan "
 "tangkapan sistem operasi, atau fitur libopenshot tidak terdeteksi."
 
-#: ../doc/recording.rst:65
+#: ../recording.rst:65
 msgid "Recorded sources and outputs"
 msgstr "Sumber dan keluaran yang direkam"
 
-#: ../doc/recording.rst:69 ../doc/recording.rst:107
+#: ../recording.rst:69 ../recording.rst:107
 msgid "Source"
 msgstr "Sumber"
 
-#: ../doc/recording.rst:70
+#: ../recording.rst:70
 msgid "Recorded File"
 msgstr "File Rekaman"
 
-#: ../doc/recording.rst:71
+#: ../recording.rst:71
 msgid "Audio"
 msgstr "Audio"
 
-#: ../doc/recording.rst:72
+#: ../recording.rst:72
 msgid "Typical Use"
 msgstr "Penggunaan Umum"
 
-#: ../doc/recording.rst:73 ../doc/recording.rst:111 ../doc/recording.rst:272
+#: ../recording.rst:73 ../recording.rst:111 ../recording.rst:272
 msgid "Mic"
 msgstr "Mikrofon"
 
-#: ../doc/recording.rst:74
+#: ../recording.rst:74
 msgid "``Mic-<timestamp>``"
 msgstr "``Mic-<timestamp>``"
 
-#: ../doc/recording.rst:75
+#: ../recording.rst:75
 msgid "Microphone only"
 msgstr "Hanya mikrofon"
 
-#: ../doc/recording.rst:76
+#: ../recording.rst:76
 msgid "Narration, voice-over, commentary, or interviews."
 msgstr "Narasi, sulih suara, komentar, atau wawancara."
 
-#: ../doc/recording.rst:77 ../doc/recording.rst:110 ../doc/recording.rst:194
-#: ../doc/recording.rst:275
+#: ../recording.rst:77 ../recording.rst:110 ../recording.rst:194
+#: ../recording.rst:275
 msgid "Screen"
 msgstr "Layar"
 
-#: ../doc/recording.rst:78
+#: ../recording.rst:78
 msgid "``Screen-<timestamp>.mp4``"
 msgstr "``Screen-<timestamp>.mp4``"
 
-#: ../doc/recording.rst:79
+#: ../recording.rst:79
 msgid "Optional system audio"
 msgstr "Audio sistem opsional"
 
-#: ../doc/recording.rst:80
+#: ../recording.rst:80
 msgid "Tutorials, demonstrations, presentations, or games."
 msgstr "Tutorial, demonstrasi, presentasi, atau permainan."
 
-#: ../doc/recording.rst:81 ../doc/recording.rst:109
+#: ../recording.rst:81 ../recording.rst:109
 msgid "Webcam"
 msgstr "Webcam"
 
-#: ../doc/recording.rst:82
+#: ../recording.rst:82
 msgid "``Webcam-<timestamp>.mp4``"
 msgstr "``Webcam-<timestamp>.mp4``"
 
-#: ../doc/recording.rst:83
+#: ../recording.rst:83
 msgid "No audio"
 msgstr "Tanpa audio"
 
-#: ../doc/recording.rst:84
+#: ../recording.rst:84
 msgid "Presenter video or a picture-in-picture camera."
 msgstr "Video presenter atau kamera picture-in-picture."
 
-#: ../doc/recording.rst:86
+#: ../recording.rst:86
 msgid ""
 "When Mic and Screen are enabled together, microphone audio is kept in its "
 "own file while system audio is embedded in the screen video. This separation"
@@ -238,11 +238,11 @@ msgstr ""
 "Video webcam tidak memiliki audio, menghindari duplikasi trek mikrofon dan "
 "gema."
 
-#: ../doc/recording.rst:91
+#: ../recording.rst:91
 msgid "Live Feedback and Timeline Placement"
 msgstr "Umpan Balik Langsung dan Penempatan Timeline"
 
-#: ../doc/recording.rst:93
+#: ../recording.rst:93
 msgid ""
 "The microphone meter responds before and during recording, which helps "
 "confirm that the selected input is working. During recording, OpenShot draws"
@@ -254,7 +254,7 @@ msgstr ""
 "menggambar klip sementara dan gelombang mikrofon langsung di timeline. File "
 "yang selesai menggantikan pratinjau ini setelah perekaman berhenti."
 
-#: ../doc/recording.rst:97
+#: ../recording.rst:97
 msgid ""
 "Select :guilabel:`No Track` in the Track list when you want to capture media"
 " without adding live objects or completed clips to the timeline. The "
@@ -268,7 +268,7 @@ msgstr ""
 "dipratinjau, diatur, atau ditambahkan ke timeline nanti. Ini berguna saat "
 "merekam beberapa pengambilan sebelum memilih yang akan diedit."
 
-#: ../doc/recording.rst:101
+#: ../recording.rst:101
 msgid ""
 "All enabled sources start at the same timeline position. OpenShot stacks "
 "them in a useful compositing order:"
@@ -276,28 +276,28 @@ msgstr ""
 "Semua sumber yang diaktifkan mulai pada posisi timeline yang sama. OpenShot "
 "menumpuknya dalam urutan komposit yang berguna:"
 
-#: ../doc/recording.rst:103
+#: ../recording.rst:103
 msgid "Default source stack"
 msgstr "Tumpukan sumber default"
 
-#: ../doc/recording.rst:107
+#: ../recording.rst:107
 msgid "Placement"
 msgstr "Penempatan"
 
-#: ../doc/recording.rst:109
+#: ../recording.rst:109
 msgid "Highest assigned track, so a corner camera appears on top."
 msgstr ""
 "Track tertinggi yang ditugaskan, sehingga kamera sudut muncul di atas."
 
-#: ../doc/recording.rst:110
+#: ../recording.rst:110
 msgid "Below the webcam and above microphone audio."
 msgstr "Di bawah webcam dan di atas audio mikrofon."
 
-#: ../doc/recording.rst:111
+#: ../recording.rst:111
 msgid "Lowest assigned track because it contains audio only."
 msgstr "Track terendah yang ditugaskan karena hanya berisi audio."
 
-#: ../doc/recording.rst:114
+#: ../recording.rst:114
 msgid ""
 "If there are not enough tracks below the selected track, OpenShot creates or"
 " selects additional tracks as needed. Recordings are also added to "
@@ -309,11 +309,11 @@ msgstr ""
 ":guilabel:`Project Files`, sehingga dapat digunakan kembali meskipun Anda "
 "menghapus klip timeline pertama mereka."
 
-#: ../doc/recording.rst:119
+#: ../recording.rst:119
 msgid "Timeline Preview During Recording"
 msgstr "Pratinjau Timeline Saat Merekam"
 
-#: ../doc/recording.rst:121
+#: ../recording.rst:121
 msgid ""
 "The :guilabel:`Preview` control beside :guilabel:`Track` can play the "
 "project from the current playhead while a Mic, Webcam, or combined Mic + "
@@ -327,50 +327,50 @@ msgstr ""
 "reaksi. Menghentikan rekaman juga menghentikan pemutaran timeline saat "
 "perekam memulainya."
 
-#: ../doc/recording.rst:125
+#: ../recording.rst:125
 msgid "Preview options"
 msgstr "Opsi pratinjau"
 
-#: ../doc/recording.rst:129 ../doc/recording.rst:152 ../doc/recording.rst:192
-#: ../doc/recording.rst:242
+#: ../recording.rst:129 ../recording.rst:152 ../recording.rst:192
+#: ../recording.rst:242
 msgid "Option"
 msgstr "Opsi"
 
-#: ../doc/recording.rst:129
+#: ../recording.rst:129
 msgid "Behavior"
 msgstr "Perilaku"
 
-#: ../doc/recording.rst:131
+#: ../recording.rst:131
 msgid "Off"
 msgstr "Mati"
 
-#: ../doc/recording.rst:131
+#: ../recording.rst:131
 msgid "Records without starting timeline playback."
 msgstr "Merekam tanpa memulai pemutaran timeline."
 
-#: ../doc/recording.rst:132
+#: ../recording.rst:132
 msgid "Full"
 msgstr "Penuh"
 
-#: ../doc/recording.rst:132
+#: ../recording.rst:132
 msgid "Plays the timeline using the normal preview resolution."
 msgstr "Memutar timeline menggunakan resolusi pratinjau normal."
 
-#: ../doc/recording.rst:133
+#: ../recording.rst:133
 msgid "Half"
 msgstr "Setengah"
 
-#: ../doc/recording.rst:133
+#: ../recording.rst:133
 msgid "Reduces preview rendering resolution to improve recording performance."
 msgstr ""
 "Mengurangi resolusi rendering pratinjau untuk meningkatkan performa "
 "perekaman."
 
-#: ../doc/recording.rst:134
+#: ../recording.rst:134
 msgid "Quarter"
 msgstr "Seperempat"
 
-#: ../doc/recording.rst:134
+#: ../recording.rst:134
 msgid ""
 "Uses the lowest preview resolution for demanding projects or slower "
 "computers."
@@ -378,7 +378,7 @@ msgstr ""
 "Menggunakan resolusi pratinjau terendah untuk proyek yang berat atau "
 "komputer yang lebih lambat."
 
-#: ../doc/recording.rst:137
+#: ../recording.rst:137
 msgid ""
 "Preview resolution changes only the temporary OpenShot preview. It does not "
 "reduce the resolution or quality of the recorded Mic or Webcam files. Use "
@@ -394,11 +394,11 @@ msgstr ""
 "menjadi :guilabel:`Off` dan dinonaktifkan; membatalkan pilihan Screen "
 "mengembalikan pilihan sebelumnya."
 
-#: ../doc/recording.rst:143
+#: ../recording.rst:143
 msgid "Microphone Recording"
 msgstr "Perekaman Mikrofon"
 
-#: ../doc/recording.rst:145
+#: ../recording.rst:145
 msgid ""
 "Enable :guilabel:`Mic` to record narration as a separate audio file. Use the"
 " Mono/Stereo control beside the level meter for the common channel choice, "
@@ -408,70 +408,70 @@ msgstr ""
 "Gunakan kontrol Mono/Stereo di samping meter level untuk pilihan saluran "
 "umum, dan buka :guilabel:`Advanced` untuk semua pengaturan."
 
-#: ../doc/recording.rst:148
+#: ../recording.rst:148
 msgid "Microphone options"
 msgstr "Opsi mikrofon"
 
-#: ../doc/recording.rst:152
+#: ../recording.rst:152
 msgid "Typical Default"
 msgstr "Default Umum"
 
-#: ../doc/recording.rst:152 ../doc/recording.rst:175 ../doc/recording.rst:192
-#: ../doc/recording.rst:242
+#: ../recording.rst:152 ../recording.rst:175 ../recording.rst:192
+#: ../recording.rst:242
 msgid "Description"
 msgstr "Deskripsi"
 
-#: ../doc/recording.rst:154 ../doc/recording.rst:244
+#: ../recording.rst:154 ../recording.rst:244
 msgid "Input"
 msgstr "Input"
 
-#: ../doc/recording.rst:154
+#: ../recording.rst:154
 msgid "System input"
 msgstr "Input sistem"
 
-#: ../doc/recording.rst:154
+#: ../recording.rst:154
 msgid "Selects the microphone or audio-input device."
 msgstr "Memilih mikrofon atau perangkat input audio."
 
-#: ../doc/recording.rst:155
+#: ../recording.rst:155
 msgid "Format"
 msgstr "Format"
 
-#: ../doc/recording.rst:155
+#: ../recording.rst:155
 msgid "FLAC"
 msgstr "FLAC"
 
-#: ../doc/recording.rst:155
+#: ../recording.rst:155
 msgid ""
 "Chooses WAV, FLAC, or MP3. FLAC is lossless with smaller files than WAV."
 msgstr ""
 "Memilih WAV, FLAC, atau MP3. FLAC adalah lossless dengan ukuran file lebih "
 "kecil daripada WAV."
 
-#: ../doc/recording.rst:156
+#: ../recording.rst:156
 msgid "Sample Rate"
 msgstr "Laju Sampel"
 
-#: ../doc/recording.rst:156
+#: ../recording.rst:156
 msgid "48000 Hz"
 msgstr "48000 Hz"
 
-#: ../doc/recording.rst:156
+#: ../recording.rst:156
 msgid ""
 "Sets the recording sample rate. Match the device and project when possible."
 msgstr ""
 "Mengatur laju sampel perekaman. Sesuaikan dengan perangkat dan proyek jika "
 "memungkinkan."
 
-#: ../doc/recording.rst:157
+#: ../recording.rst:157
 msgid "Channels"
 msgstr "Saluran"
 
-#: ../doc/recording.rst:157
+#: ../recording.rst:157
 msgid "Mono"
 msgstr "Mono"
 
-#: ../doc/recording.rst:157
+#: ../recording.rst:157
 msgid ""
 "Records one or two input channels. Mono is usually best for one microphone."
 msgstr ""
@@ -479,7 +479,7 @@ msgstr ""
 "mikrofon."
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/recording.rst:160
+#: ../recording.rst:160
 msgid ""
 "Aim for a healthy meter response without clipping. A quiet waveform should "
 "remain visually quiet; OpenShot no longer normalizes every newly generated "
@@ -497,35 +497,35 @@ msgstr ""
 "Samples (per second)`. Lihat :ref:`clip_presets_ref` untuk tampilan "
 "gelombang dan kontrol volume audio setelah perekaman."
 
-#: ../doc/recording.rst:167
+#: ../recording.rst:167
 msgid "Screen Recording"
 msgstr "Perekaman Layar"
 
-#: ../doc/recording.rst:169
+#: ../recording.rst:169
 msgid "Enable :guilabel:`Screen`, then choose a capture mode:"
 msgstr "Aktifkan :guilabel:`Screen`, lalu pilih mode tangkapan:"
 
-#: ../doc/recording.rst:171
+#: ../recording.rst:171
 msgid "Screen capture modes"
 msgstr "Mode tangkapan layar"
 
-#: ../doc/recording.rst:175
+#: ../recording.rst:175
 msgid "Mode"
 msgstr "Mode"
 
-#: ../doc/recording.rst:177
+#: ../recording.rst:177
 msgid "Full Screen"
 msgstr "Layar Penuh"
 
-#: ../doc/recording.rst:177
+#: ../recording.rst:177
 msgid "Captures the selected display or combined desktop area."
 msgstr "Menangkap tampilan yang dipilih atau area desktop gabungan."
 
-#: ../doc/recording.rst:178
+#: ../recording.rst:178
 msgid "Window"
 msgstr "Jendela"
 
-#: ../doc/recording.rst:178
+#: ../recording.rst:178
 msgid ""
 "Click a window to capture its bounds. Availability and exact behavior depend"
 " on the platform."
@@ -533,11 +533,11 @@ msgstr ""
 "Klik sebuah jendela untuk menangkap batasnya. Ketersediaan dan perilaku "
 "tepat tergantung pada platform."
 
-#: ../doc/recording.rst:179
+#: ../recording.rst:179
 msgid "Region"
 msgstr "Wilayah"
 
-#: ../doc/recording.rst:179
+#: ../recording.rst:179
 msgid ""
 "Drag or select a rectangular desktop area. Availability depends on the "
 "platform."
@@ -545,7 +545,7 @@ msgstr ""
 "Seret atau pilih area desktop berbentuk persegi panjang. Ketersediaan "
 "tergantung pada platform."
 
-#: ../doc/recording.rst:182
+#: ../recording.rst:182
 msgid ""
 "On Wayland desktops, the operating system's sharing portal asks which screen"
 " or window to share when recording starts. The numeric window and region "
@@ -556,98 +556,98 @@ msgstr ""
 " wilayah numerik disembunyikan karena pemilihan menjadi milik portal "
 "tersebut."
 
-#: ../doc/recording.rst:186
+#: ../recording.rst:186
 msgid "Screen Advanced Options"
 msgstr "Opsi Lanjutan Layar"
 
-#: ../doc/recording.rst:188
+#: ../recording.rst:188
 msgid "Screen options"
 msgstr "Opsi layar"
 
-#: ../doc/recording.rst:192
+#: ../recording.rst:192
 msgid "Default"
 msgstr "Default"
 
-#: ../doc/recording.rst:194
+#: ../recording.rst:194
 msgid "Primary display"
 msgstr "Tampilan utama"
 
-#: ../doc/recording.rst:194
+#: ../recording.rst:194
 msgid "Selects a display or the complete desktop when supported."
 msgstr "Memilih tampilan atau desktop lengkap jika didukung."
 
-#: ../doc/recording.rst:195
+#: ../recording.rst:195
 msgid "Offset"
 msgstr "Offset"
 
-#: ../doc/recording.rst:195 ../doc/recording.rst:196
+#: ../recording.rst:195 ../recording.rst:196
 msgid "Selected bounds"
 msgstr "Batas terpilih"
 
-#: ../doc/recording.rst:195
+#: ../recording.rst:195
 msgid "Sets the capture area's X and Y desktop coordinates."
 msgstr "Mengatur koordinat X dan Y area tangkapan di desktop."
 
-#: ../doc/recording.rst:196 ../doc/recording.rst:248
+#: ../recording.rst:196 ../recording.rst:248
 msgid "Size"
 msgstr "Ukuran"
 
-#: ../doc/recording.rst:196
+#: ../recording.rst:196
 msgid ""
 "Sets capture width and height. OpenShot uses encoder-safe even dimensions."
 msgstr ""
 "Mengatur lebar dan tinggi tangkapan. OpenShot menggunakan dimensi genap yang"
 " aman untuk encoder."
 
-#: ../doc/recording.rst:197
+#: ../recording.rst:197
 msgid "FPS"
 msgstr "FPS"
 
-#: ../doc/recording.rst:197
+#: ../recording.rst:197
 msgid "30"
 msgstr "30"
 
-#: ../doc/recording.rst:197
+#: ../recording.rst:197
 msgid "Sets the screen recording frame rate: 15, 24, 30, or 60 FPS."
 msgstr "Mengatur laju bingkai perekaman layar: 15, 24, 30, atau 60 FPS."
 
-#: ../doc/recording.rst:198 ../doc/recording.rst:211
+#: ../recording.rst:198 ../recording.rst:211
 msgid "System Audio"
 msgstr "Audio Sistem"
 
-#: ../doc/recording.rst:198 ../doc/recording.rst:199
+#: ../recording.rst:198 ../recording.rst:199
 msgid "On"
 msgstr "Aktif"
 
-#: ../doc/recording.rst:198
+#: ../recording.rst:198
 msgid "Embeds computer playback audio in the screen MP4 when supported."
 msgstr ""
 "Menyematkan audio pemutaran komputer ke dalam MP4 layar saat didukung."
 
-#: ../doc/recording.rst:199
+#: ../recording.rst:199
 msgid "Cursor"
 msgstr "Kursor"
 
-#: ../doc/recording.rst:199
+#: ../recording.rst:199
 msgid "Includes the mouse pointer in the screen recording."
 msgstr "Menyertakan penunjuk mouse dalam rekaman layar."
 
-#: ../doc/recording.rst:200
+#: ../recording.rst:200
 msgid "Hide OpenShot"
 msgstr "Sembunyikan OpenShot"
 
-#: ../doc/recording.rst:200
+#: ../recording.rst:200
 msgid "No"
 msgstr "Tidak"
 
-#: ../doc/recording.rst:200
+#: ../recording.rst:200
 msgid ""
 "Temporarily hides OpenShot during selection and recording when enabled."
 msgstr ""
 "Sementara menyembunyikan OpenShot selama pemilihan dan perekaman saat "
 "diaktifkan."
 
-#: ../doc/recording.rst:205
+#: ../recording.rst:205
 msgid ""
 "On some Windows systems using high-DPI display scaling, the mouse pointer "
 "may be displaced or missing from screen recordings made on a scaled display."
@@ -666,7 +666,7 @@ msgstr ""
 ":guilabel:`Cursor` ke :guilabel:`Off` menghindari overlay penunjuk yang "
 "terpengaruh."
 
-#: ../doc/recording.rst:213
+#: ../recording.rst:213
 msgid ""
 ":guilabel:`System Audio` is enabled by default on supported capture "
 "backends. It records sound playing through the computer—such as a game, "
@@ -680,7 +680,7 @@ msgstr ""
 "menggantikan sumber Mic. Aktifkan kedua sumber saat Anda menginginkan audio "
 "sistem dan komentar pada klip yang dapat diedit secara terpisah."
 
-#: ../doc/recording.rst:217
+#: ../recording.rst:217
 msgid ""
 "If the control is disabled, the active platform or libopenshot build does "
 "not provide system-audio capture. OpenShot forces the option Off rather than"
@@ -692,7 +692,7 @@ msgstr ""
 "menghasilkan trek audio senyap yang menyesatkan. Pengaturan privasi sistem "
 "operasi dan konfigurasi pengalihan audio juga dapat memengaruhi tangkapan."
 
-#: ../doc/recording.rst:223
+#: ../recording.rst:223
 msgid ""
 "System Audio recording is not currently available on macOS. Screen video, "
 "microphone, and webcam recording remain available, but the :guilabel:`System"
@@ -702,7 +702,7 @@ msgstr ""
 "mikrofon, dan perekaman webcam tetap tersedia, tetapi opsi :guilabel:`Audio "
 "Sistem` dinonaktifkan dan dipaksa ke :guilabel:`Mati`."
 
-#: ../doc/recording.rst:228
+#: ../recording.rst:228
 msgid ""
 "Avoid playing captured system audio through speakers while also recording a "
 "microphone unless that sound is intentional. Headphones reduce echo and "
@@ -712,11 +712,11 @@ msgstr ""
 "merekam mikrofon kecuali suara tersebut disengaja. Headphone mengurangi gema"
 " dan mencegah mikrofon merekam speaker untuk kedua kalinya."
 
-#: ../doc/recording.rst:232
+#: ../recording.rst:232
 msgid "Webcam Recording"
 msgstr "Perekaman Webcam"
 
-#: ../doc/recording.rst:234
+#: ../recording.rst:234
 msgid ""
 "Enable :guilabel:`Webcam` to record a camera as a silent video clip. A live "
 "preview helps verify framing before you start. When Screen is also enabled, "
@@ -728,54 +728,54 @@ msgstr ""
 " Saat Layar juga diaktifkan, tata letak default adalah kamera bulat 30% di "
 "sudut kanan bawah. Saat webcam direkam sendiri, ukurannya default penuh."
 
-#: ../doc/recording.rst:238
+#: ../recording.rst:238
 msgid "Webcam options"
 msgstr "Opsi Webcam"
 
-#: ../doc/recording.rst:244
+#: ../recording.rst:244
 msgid "Selects an available webcam or video-capture device."
 msgstr "Memilih webcam atau perangkat tangkap video yang tersedia."
 
-#: ../doc/recording.rst:245
+#: ../recording.rst:245
 msgid "Resolution"
 msgstr "Resolusi"
 
-#: ../doc/recording.rst:245
+#: ../recording.rst:245
 msgid "Selects a resolution reported by the camera."
 msgstr "Memilih resolusi yang dilaporkan oleh kamera."
 
-#: ../doc/recording.rst:246
+#: ../recording.rst:246
 msgid "Record FPS"
 msgstr "Rekam FPS"
 
-#: ../doc/recording.rst:246
+#: ../recording.rst:246
 msgid "Selects a frame rate supported at the chosen resolution."
 msgstr "Memilih kecepatan bingkai yang didukung pada resolusi yang dipilih."
 
-#: ../doc/recording.rst:247
+#: ../recording.rst:247
 msgid "Layout"
 msgstr "Tata Letak"
 
-#: ../doc/recording.rst:247
+#: ../recording.rst:247
 msgid ""
 "Chooses Bottom/Top Left/Right, Left, Right, Center, or Full Size placement."
 msgstr ""
 "Memilih penempatan Bawah/Atas Kiri/Kanan, Kiri, Kanan, Tengah, atau Ukuran "
 "Penuh."
 
-#: ../doc/recording.rst:248
+#: ../recording.rst:248
 msgid "Sets a corner camera to 20%, 30%, or 40% of the project frame."
 msgstr "Mengatur kamera sudut ke 20%, 30%, atau 40% dari bingkai proyek."
 
-#: ../doc/recording.rst:249
+#: ../recording.rst:249
 msgid "Corners"
 msgstr "Sudut"
 
-#: ../doc/recording.rst:249
+#: ../recording.rst:249
 msgid "Uses Rectangle, Rounded, or Oval camera corners."
 msgstr "Menggunakan sudut kamera Persegi Panjang, Bulat, atau Oval."
 
-#: ../doc/recording.rst:252
+#: ../recording.rst:252
 msgid ""
 "Layout choices are applied as ordinary clip properties. After recording, use"
 " :guilabel:`Gravity`, :guilabel:`Scale X`, :guilabel:`Scale Y`, "
@@ -787,11 +787,11 @@ msgstr ""
 ":guilabel:`Margin`, dan :guilabel:`Corner Radius` untuk menyempurnakan "
 "hasil. Lihat :ref:`clip_properties_ref`."
 
-#: ../doc/recording.rst:257
+#: ../recording.rst:257
 msgid "Combining Sources"
 msgstr "Menggabungkan Sumber"
 
-#: ../doc/recording.rst:259
+#: ../recording.rst:259
 msgid ""
 "The Recording View keeps all enabled source controls together while leaving "
 "the preview and timeline visible."
@@ -799,86 +799,86 @@ msgstr ""
 "Tampilan Perekaman menjaga semua kontrol sumber yang diaktifkan bersama-sama"
 " sambil membiarkan pratinjau dan garis waktu tetap terlihat."
 
-#: ../doc/recording.rst:-1
+#: ../recording.rst:-1
 msgid ""
 "OpenShot Recording View with microphone, screen, and webcam sources selected"
 msgstr ""
 "Tampilan Perekaman OpenShot dengan sumber mikrofon, layar, dan webcam "
 "dipilih"
 
-#: ../doc/recording.rst:264
+#: ../recording.rst:264
 msgid "Useful recording combinations"
 msgstr "Kombinasi perekaman yang berguna"
 
-#: ../doc/recording.rst:268
+#: ../recording.rst:268
 msgid "Workflow"
 msgstr "Alur Kerja"
 
-#: ../doc/recording.rst:269
+#: ../recording.rst:269
 msgid "Enable"
 msgstr "Aktifkan"
 
-#: ../doc/recording.rst:270
+#: ../recording.rst:270
 msgid "Result"
 msgstr "Hasil"
 
-#: ../doc/recording.rst:271
+#: ../recording.rst:271
 msgid "Voice-over"
 msgstr "Sulih Suara"
 
-#: ../doc/recording.rst:273
+#: ../recording.rst:273
 msgid "One editable narration file."
 msgstr "Satu file narasi yang dapat diedit."
 
-#: ../doc/recording.rst:274
+#: ../recording.rst:274
 msgid "Silent tutorial"
 msgstr "Tutorial tanpa suara"
 
-#: ../doc/recording.rst:276
+#: ../recording.rst:276
 msgid "Screen MP4; turn System Audio Off if silence is desired."
 msgstr "MP4 Layar; matikan Audio Sistem jika menginginkan keheningan."
 
-#: ../doc/recording.rst:277
+#: ../recording.rst:277
 msgid "Game commentary"
 msgstr "Komentar permainan"
 
-#: ../doc/recording.rst:278
+#: ../recording.rst:278
 msgid "Mic + Screen"
 msgstr "Mic + Layar"
 
-#: ../doc/recording.rst:279
+#: ../recording.rst:279
 msgid "Separate mic clip plus screen video with game audio."
 msgstr "Klip mic terpisah plus video layar dengan audio permainan."
 
-#: ../doc/recording.rst:280
+#: ../recording.rst:280
 msgid "Presenter camera"
 msgstr "Kamera presenter"
 
-#: ../doc/recording.rst:281
+#: ../recording.rst:281
 msgid "Mic + Webcam"
 msgstr "Mic + Webcam"
 
-#: ../doc/recording.rst:282
+#: ../recording.rst:282
 msgid "Separate voice and silent camera video."
 msgstr "Suara terpisah dan video kamera tanpa suara."
 
-#: ../doc/recording.rst:283
+#: ../recording.rst:283
 msgid "Tutorial with camera"
 msgstr "Tutorial dengan kamera"
 
-#: ../doc/recording.rst:284
+#: ../recording.rst:284
 msgid "Mic + Screen + Webcam"
 msgstr "Mic + Layar + Webcam"
 
-#: ../doc/recording.rst:285
+#: ../recording.rst:285
 msgid "Three synchronized clips with webcam above the screen."
 msgstr "Tiga klip sinkron dengan webcam di atas layar."
 
-#: ../doc/recording.rst:288
+#: ../recording.rst:288
 msgid "Where Recordings Are Saved"
 msgstr "Tempat Rekaman Disimpan"
 
-#: ../doc/recording.rst:290
+#: ../recording.rst:290
 msgid ""
 "Recordings are saved in the project's assets folder under ``recordings``. If"
 " the project has not been saved yet, OpenShot uses its user-data location. "
@@ -890,7 +890,7 @@ msgstr ""
 "nama sumber dan cap waktu; sufiks numerik lain menghindari penimpaan file "
 "yang dibuat pada detik yang sama."
 
-#: ../doc/recording.rst:294
+#: ../recording.rst:294
 msgid ""
 "Save the project before a long or important session so its recording "
 "destination is predictable. Do not move or rename recorded files outside "
@@ -900,11 +900,11 @@ msgstr ""
 " diprediksi. Jangan pindahkan atau ganti nama file rekaman di luar OpenShot "
 "saat proyek sedang menggunakannya."
 
-#: ../doc/recording.rst:298
+#: ../recording.rst:298
 msgid "Permissions and Platform Behavior"
 msgstr "Izin dan Perilaku Platform"
 
-#: ../doc/recording.rst:300
+#: ../recording.rst:300
 msgid ""
 "Screen and camera capture depend on operating-system services, hardware, and"
 " build support. The controls in the dock adapt to the available backend."
@@ -913,7 +913,7 @@ msgstr ""
 "perangkat keras, dan dukungan build. Kontrol di dock menyesuaikan dengan "
 "backend yang tersedia."
 
-#: ../doc/recording.rst:303
+#: ../recording.rst:303
 msgid ""
 "**Linux/X11:** Full-screen, window, and numeric region capture are available"
 " when the X11 capture backend is built."
@@ -921,7 +921,7 @@ msgstr ""
 "**Linux/X11:** Pengambilan layar penuh, jendela, dan wilayah numerik "
 "tersedia saat backend pengambilan X11 dibangun."
 
-#: ../doc/recording.rst:304
+#: ../recording.rst:304
 msgid ""
 "**Linux/Wayland:** The desktop sharing portal chooses the capture source "
 "after recording starts."
@@ -929,7 +929,7 @@ msgstr ""
 "**Linux/Wayland:** Portal berbagi desktop memilih sumber pengambilan setelah"
 " perekaman dimulai."
 
-#: ../doc/recording.rst:305
+#: ../recording.rst:305
 msgid ""
 "**Windows:** Desktop capture uses the available Windows screen backend; "
 "camera devices use Windows capture services."
@@ -937,7 +937,7 @@ msgstr ""
 "**Windows:** Pengambilan desktop menggunakan backend layar Windows yang "
 "tersedia; perangkat kamera menggunakan layanan pengambilan Windows."
 
-#: ../doc/recording.rst:306
+#: ../recording.rst:306
 msgid ""
 "**macOS:** Screen capture uses the supported macOS backend, with window and "
 "region choices represented as cropped screen bounds when required. System "
@@ -949,7 +949,7 @@ msgstr ""
 " dipotong jika diperlukan. Perekaman Audio Sistem saat ini tidak didukung; "
 "perekaman mikrofon tetap tersedia sebagai sumber audio terpisah."
 
-#: ../doc/recording.rst:310
+#: ../recording.rst:310
 msgid ""
 "The first recording may trigger Screen Recording, Microphone, Camera, or "
 "desktop-sharing permission prompts. Approve the requested source, then "
@@ -963,27 +963,67 @@ msgstr ""
 "dinonaktifkan lebih baik daripada perekaman yang diam-diam menghilangkan "
 "sumber yang tidak didukung."
 
-#: ../doc/recording.rst:315
+#: ../recording.rst:315
+msgid "Recording Performance and GPU Acceleration"
+msgstr "Performa Perekaman dan Akselerasi GPU"
+
+#: ../recording.rst:317
+msgid ""
+"Screen and webcam recording automatically use a supported H.264 hardware "
+"encoder when available, including Vulkan or other GPU encoders. Otherwise, "
+"OpenShot uses CPU encoding. Availability depends on your OpenShot build, "
+"graphics hardware, and driver. The Export window's encoder setting does not "
+"select the recording encoder."
+msgstr ""
+"Perekaman layar dan webcam secara otomatis menggunakan encoder perangkat "
+"keras H.264 yang didukung jika tersedia, termasuk Vulkan atau encoder GPU "
+"lainnya. Jika tidak, OpenShot menggunakan encoding CPU. Ketersediaan "
+"tergantung pada build OpenShot Anda, perangkat keras grafis, dan driver. "
+"Pengaturan encoder di jendela Ekspor tidak memilih encoder perekaman."
+
+#: ../recording.rst:321
+msgid ""
+"Intel's decoding safeguards for imported videos do not prevent supported GPU"
+" recording. See :ref:`gpu_intel_compatibility_ref`."
+msgstr ""
+"Perlindungan decoding Intel untuk video yang diimpor tidak mencegah "
+"perekaman GPU yang didukung. Lihat :ref:`gpu_intel_compatibility_ref`."
+
+#: ../recording.rst:324
+msgid ""
+"Timeline preview during recording uses your :ref:`GPU processing preference "
+"<preferences_performance_ref>`. If recording is choppy, try "
+":guilabel:`Half`, :guilabel:`Quarter`, or :guilabel:`Off` for the timeline "
+"Preview, or reduce the capture resolution or FPS. GPU video acceleration "
+"does not accelerate microphone audio processing."
+msgstr ""
+"Pratinjau timeline selama perekaman menggunakan :ref:`preferensi pemrosesan "
+"GPU Anda <preferences_performance_ref>`. Jika perekaman tersendat, coba "
+":guilabel:`Half`, :guilabel:`Quarter`, atau :guilabel:`Off` untuk Pratinjau "
+"timeline, atau kurangi resolusi tangkapan atau FPS. Akselerasi video GPU "
+"tidak mempercepat pemrosesan audio mikrofon."
+
+#: ../recording.rst:329
 msgid "Troubleshooting Recording"
 msgstr "Pemecahan Masalah Perekaman"
 
-#: ../doc/recording.rst:317
+#: ../recording.rst:331
 msgid "Common recording problems"
 msgstr "Masalah perekaman umum"
 
-#: ../doc/recording.rst:321
+#: ../recording.rst:335
 msgid "Problem"
 msgstr "Masalah"
 
-#: ../doc/recording.rst:321
+#: ../recording.rst:335
 msgid "What to Check"
 msgstr "Yang Perlu Diperiksa"
 
-#: ../doc/recording.rst:323
+#: ../recording.rst:337
 msgid "Mic meter does not move"
 msgstr "Meter mikrofon tidak bergerak"
 
-#: ../doc/recording.rst:323
+#: ../recording.rst:337
 msgid ""
 "Select the correct Input, verify OS microphone permission, and check "
 "mute/gain."
@@ -991,20 +1031,20 @@ msgstr ""
 "Pilih Input yang benar, verifikasi izin mikrofon OS, dan periksa "
 "mute/peningkatan."
 
-#: ../doc/recording.rst:324
+#: ../recording.rst:338
 msgid "Mic clips or distorts"
 msgstr "Mikrofon terpotong atau terdistorsi"
 
-#: ../doc/recording.rst:324
+#: ../recording.rst:338
 msgid "Lower hardware/input gain and keep peaks below full scale."
 msgstr ""
 "Turunkan gain perangkat keras/input dan jaga puncak di bawah skala penuh."
 
-#: ../doc/recording.rst:325
+#: ../recording.rst:339
 msgid "Mic is very quiet"
 msgstr "Mikrofon sangat pelan"
 
-#: ../doc/recording.rst:325
+#: ../recording.rst:339
 msgid ""
 "Raise input gain near the device; timeline waveform height does not change "
 "audio."
@@ -1012,11 +1052,11 @@ msgstr ""
 "Tingkatkan gain input dekat perangkat; tinggi gelombang waktu tidak mengubah"
 " audio."
 
-#: ../doc/recording.rst:326
+#: ../recording.rst:340
 msgid "System Audio is disabled"
 msgstr "Audio Sistem dinonaktifkan"
 
-#: ../doc/recording.rst:326
+#: ../recording.rst:340
 msgid ""
 "The active screen backend/build does not support it; check platform audio "
 "routing."
@@ -1024,11 +1064,11 @@ msgstr ""
 "Backend/build layar aktif tidak mendukungnya; periksa pengaturan rute audio "
 "platform."
 
-#: ../doc/recording.rst:327
+#: ../recording.rst:341
 msgid "System Audio is silent"
 msgstr "Audio Sistem tidak bersuara"
 
-#: ../doc/recording.rst:327
+#: ../recording.rst:341
 msgid ""
 "Play audio before testing, verify the output device, and inspect OS "
 "privacy/routing."
@@ -1036,29 +1076,29 @@ msgstr ""
 "Putar audio sebelum pengujian, verifikasi perangkat keluaran, dan periksa "
 "privasi/rute OS."
 
-#: ../doc/recording.rst:328
+#: ../recording.rst:342
 msgid "Voice contains game echo"
 msgstr "Suara mengandung gema permainan"
 
-#: ../doc/recording.rst:328
+#: ../recording.rst:342
 msgid "Use headphones so the mic does not capture speaker playback."
 msgstr "Gunakan headphone agar mikrofon tidak menangkap suara speaker."
 
-#: ../doc/recording.rst:329
+#: ../recording.rst:343
 msgid "Screen source is incorrect"
 msgstr "Sumber layar salah"
 
-#: ../doc/recording.rst:329
+#: ../recording.rst:343
 msgid ""
 "Re-select Full Screen/Window/Region; on Wayland, choose again in the portal."
 msgstr ""
 "Pilih ulang Layar Penuh/Jendela/Wilayah; di Wayland, pilih lagi di portal."
 
-#: ../doc/recording.rst:330
+#: ../recording.rst:344
 msgid "Cursor missing on Windows"
 msgstr "Kursor hilang di Windows"
 
-#: ../doc/recording.rst:330
+#: ../recording.rst:344
 msgid ""
 "High-DPI scaling can affect the pointer overlay; try the target display at "
 "100%."
@@ -1066,44 +1106,44 @@ msgstr ""
 "Skala DPI tinggi dapat memengaruhi overlay penunjuk; coba tampilan target "
 "pada 100%."
 
-#: ../doc/recording.rst:331
+#: ../recording.rst:345
 msgid "Webcam is unavailable"
 msgstr "Webcam tidak tersedia"
 
-#: ../doc/recording.rst:331
+#: ../recording.rst:345
 msgid ""
 "Check camera permission, close other camera apps, and reconnect the device."
 msgstr ""
 "Periksa izin kamera, tutup aplikasi kamera lain, dan sambungkan kembali "
 "perangkat."
 
-#: ../doc/recording.rst:332
+#: ../recording.rst:346
 msgid "Recording is choppy"
 msgstr "Perekaman tersendat-sendat"
 
-#: ../doc/recording.rst:332
+#: ../recording.rst:346
 msgid ""
 "Lower screen/camera FPS or resolution and close CPU-intensive applications."
 msgstr ""
 "Turunkan FPS atau resolusi layar/kamera dan tutup aplikasi yang membebani "
 "CPU."
 
-#: ../doc/recording.rst:333
+#: ../recording.rst:347
 msgid "Clips appear on wrong track"
 msgstr "Klip muncul di trek yang salah"
 
-#: ../doc/recording.rst:333
+#: ../recording.rst:347
 msgid ""
 "Choose the top destination Track before recording, then move clips if "
 "needed."
 msgstr ""
 "Pilih Trek tujuan teratas sebelum merekam, lalu pindahkan klip jika perlu."
 
-#: ../doc/recording.rst:337
+#: ../recording.rst:351
 msgid "After Recording"
 msgstr "Setelah Perekaman"
 
-#: ../doc/recording.rst:339
+#: ../recording.rst:353
 msgid ""
 "Recorded clips behave like imported media. You can trim, slice, move, mute, "
 "fade, add effects, and adjust volume or layout with the standard editing "
@@ -1114,23 +1154,23 @@ msgstr ""
 "menyesuaikan volume atau tata letak dengan alat pengeditan standar. Topik "
 "berikut yang berguna adalah:"
 
-#: ../doc/recording.rst:342
+#: ../recording.rst:356
 msgid ":ref:`clips_cutting_slicing_ref` for trimming and slicing."
 msgstr ":ref:`clips_cutting_slicing_ref` untuk memotong dan membelah."
 
-#: ../doc/recording.rst:343
+#: ../recording.rst:357
 msgid ""
 ":ref:`clip_presets_ref` for waveform, volume, fade, and other clip actions."
 msgstr ""
 ":ref:`clip_presets_ref` untuk gelombang suara, volume, memudar, dan tindakan"
 " klip lainnya."
 
-#: ../doc/recording.rst:344
+#: ../recording.rst:358
 msgid ""
 ":ref:`clip_properties_ref` for webcam placement and detailed adjustments."
 msgstr ""
 ":ref:`clip_properties_ref` untuk penempatan webcam dan penyesuaian rinci."
 
-#: ../doc/recording.rst:345
+#: ../recording.rst:359
 msgid ":ref:`playback_ref` for playback and audio troubleshooting."
 msgstr ":ref:`playback_ref` untuk pemutaran dan pemecahan masalah audio."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: 2026-08-30 16:50-0500\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../doc/color.rst:23
+#: ../color.rst:23
 msgid "Color"
 msgstr "Color"
 
-#: ../doc/color.rst:25
+#: ../color.rst:25
 msgid ""
 "Have you ever noticed that thriller films look gritty and desaturated while "
 "romantic comedies feel vibrant and warm? That is not an accident — it is "
@@ -38,7 +38,7 @@ msgstr ""
 "corrigiendo una toma problemática o creando un aspecto cinematográfico desde"
 " cero."
 
-#: ../doc/color.rst:32
+#: ../color.rst:32
 msgid ""
 "*The OpenShot Color View: video preview in the center, Color Wheels dock on "
 "the right, and video scopes (Luma Waveform and Histogram) below.*"
@@ -47,7 +47,7 @@ msgstr ""
 " Ruedas de Color a la derecha y osciloscopios de video (Forma de Onda de "
 "Luma e Histograma) abajo.*"
 
-#: ../doc/color.rst:37
+#: ../color.rst:37
 msgid ""
 ":ref:`effects_color_grade` in :doc:`effects` — full property reference and "
 "keyframe details for the Color Grade effect."
@@ -56,11 +56,75 @@ msgstr ""
 "propiedades y detalles de fotogramas clave para el efecto de Gradación de "
 "Color."
 
-#: ../doc/color.rst:43
+#: ../color.rst:41
+msgid "Color Profiles and Conversion"
+msgstr "Perfiles de color y conversión"
+
+#: ../color.rst:43
+msgid ""
+"A color profile describes how recorded color values should be interpreted. "
+"OpenShot uses the video's color metadata to interpret its colors and full or"
+" limited brightness range automatically. Missing or incorrect metadata can "
+"make footage look different from what you expect."
+msgstr ""
+"Un perfil de color describe cómo deben interpretarse los valores de color "
+"grabados. OpenShot usa los metadatos de color del video para interpretar sus"
+" colores y el rango de brillo completo o limitado automáticamente. Los "
+"metadatos faltantes o incorrectos pueden hacer que el material se vea "
+"diferente de lo esperado."
+
+#: ../color.rst:47
+msgid ""
+"OpenShot edits video in **SDR Rec. 709**, the color space commonly used for "
+"HD video. CPU and Vulkan processing target the same SDR color space. A "
+"project profile such as :guilabel:`HD 720p 30 fps` sets the video format; it"
+" is not a camera color profile or a choice of color-grading workspace."
+msgstr ""
+"OpenShot edita video en **SDR Rec. 709**, el espacio de color comúnmente "
+"usado para video HD. El procesamiento por CPU y Vulkan apunta al mismo "
+"espacio de color SDR. Un perfil de proyecto como :guilabel:`HD 720p 30 fps` "
+"establece el formato de video; no es un perfil de color de cámara ni una "
+"elección de espacio de trabajo para corrección de color."
+
+#: ../color.rst:51
+msgid ""
+"Use the Color Grade effect to adjust the converted image. Scopes show these "
+"processed image values, while your display settings and calibration affect "
+"how the preview looks. Check a short export in your intended player before "
+"finishing a large project."
+msgstr ""
+"Utilice el efecto de Corrección de Color para ajustar la imagen convertida. "
+"Los medidores muestran estos valores de imagen procesados, mientras que la "
+"configuración y calibración de su pantalla afectan cómo se ve la vista "
+"previa. Verifique una exportación corta en el reproductor previsto antes de "
+"finalizar un proyecto grande."
+
+#: ../color.rst:56
+msgid "HDR Footage"
+msgstr "Metraje HDR"
+
+#: ../color.rst:58
+msgid ""
+"OpenShot converts HDR video, such as HDR phone recordings, to standard "
+"dynamic range (SDR) for editing. Bright highlights and wide colors are "
+"adjusted for SDR viewing; this is not an HDR-preserving editing or export "
+"workflow. A higher export resolution does not restore the source's HDR "
+"range. Judge the result in OpenShot and check a short export before "
+"processing a long project."
+msgstr ""
+"OpenShot convierte video HDR, como grabaciones HDR de teléfonos, a rango "
+"dinámico estándar (SDR) para la edición. Los reflejos brillantes y los "
+"colores amplios se ajustan para la visualización SDR; este no es un flujo de"
+" trabajo de edición o exportación que preserve HDR. Una resolución de "
+"exportación más alta no restaura el rango HDR de la fuente. Evalúe el "
+"resultado en OpenShot y verifique una exportación corta antes de procesar un"
+" proyecto largo."
+
+#: ../color.rst:66
 msgid "Understanding Color"
 msgstr "Entendiendo el Color"
 
-#: ../doc/color.rst:45
+#: ../color.rst:68
 msgid ""
 "Every pixel in a digital video frame is made of three numbers: **Red**, "
 "**Green**, and **Blue** (each 0–255). White is all three at maximum; black "
@@ -74,11 +138,11 @@ msgstr ""
 "Combinar colores primarios crea colores secundarios (Rojo + Verde = "
 "Amarillo, Rojo + Azul = Magenta, Verde + Azul = Cian)."
 
-#: ../doc/color.rst:49
+#: ../color.rst:72
 msgid "Four properties you will adjust constantly:"
 msgstr "Cuatro propiedades que ajustarás constantemente:"
 
-#: ../doc/color.rst:51
+#: ../color.rst:74
 msgid ""
 "**Exposure** — overall brightness. Overexposed footage has many pixels near "
 "255 (blown-out highlights); underexposed footage is crushed near 0."
@@ -87,7 +151,7 @@ msgstr ""
 "píxeles cerca de 255 (luces quemadas); el metraje subexpuesto está aplastado"
 " cerca de 0."
 
-#: ../doc/color.rst:53
+#: ../color.rst:76
 msgid ""
 "**Contrast** — the spread between brightest and darkest. High contrast is "
 "dramatic; low contrast looks flat or milky."
@@ -95,7 +159,7 @@ msgstr ""
 "**Contraste** — la diferencia entre lo más brillante y lo más oscuro. El "
 "alto contraste es dramático; el bajo contraste se ve plano o lechoso."
 
-#: ../doc/color.rst:55
+#: ../color.rst:78
 msgid ""
 "**Saturation** — how vivid the colors are. Zero saturation = grayscale. "
 "Cameras often record slightly less saturation than reality to give editors "
@@ -105,7 +169,7 @@ msgstr ""
 "grises. Las cámaras a menudo registran una saturación ligeramente menor que "
 "la realidad para dar más margen a los editores."
 
-#: ../doc/color.rst:57
+#: ../color.rst:80
 msgid ""
 "**Hue** — the actual color (red, yellow, green, blue…). Shifting hue rotates"
 " all colors around the color wheel and is mostly used for creative stylistic"
@@ -115,11 +179,11 @@ msgstr ""
 "rota todos los colores alrededor de la rueda de color y se usa "
 "principalmente para efectos creativos y estilísticos."
 
-#: ../doc/color.rst:61
+#: ../color.rst:84
 msgid "Video Scopes — What They Are and Why They Matter"
 msgstr "Osciloscopios de Video — Qué Son y Por Qué Importan"
 
-#: ../doc/color.rst:63
+#: ../color.rst:86
 msgid ""
 "Your monitor is not a reliable measuring tool — room lighting, screen "
 "brightness, and uncalibrated displays all affect what you see. **Video "
@@ -132,7 +196,7 @@ msgstr ""
 "reales de los píxeles en tu imagen como gráficos precisos. Nunca mienten, "
 "incluso si tu monitor lo hace."
 
-#: ../doc/color.rst:67
+#: ../color.rst:90
 msgid ""
 "OpenShot includes three scopes, all accessible from :guilabel:`View → "
 "Scopes` or opened automatically by the clip menu options described in "
@@ -142,7 +206,7 @@ msgstr ""
 " Osciloscopios` o abiertos automáticamente por las opciones del menú de clip"
 " descritas en :ref:`getting_started_ref`:"
 
-#: ../doc/color.rst:70
+#: ../color.rst:93
 msgid ""
 "**Luma Waveform** — shows brightness across the frame, column by column. "
 "Instantly reveals overexposure, underexposure, and contrast problems. See "
@@ -152,7 +216,7 @@ msgstr ""
 " por columna. Revela instantáneamente problemas de sobreexposición, "
 "subexposición y contraste. Ver :ref:`luma_waveform_ref`."
 
-#: ../doc/color.rst:72
+#: ../color.rst:95
 msgid ""
 "**Histogram** — shows how many pixels exist at each brightness level. Great "
 "for exposure and channel balance at a glance. See :ref:`histogram_ref`."
@@ -161,7 +225,7 @@ msgstr ""
 "Ideal para exposición y balance de canales de un vistazo. Ver "
 ":ref:`histogram_ref`."
 
-#: ../doc/color.rst:74
+#: ../color.rst:97
 msgid ""
 "**Vectorscope** — a circular chroma plot showing the hue and saturation of "
 "every pixel. Ideal for checking color casts, overall saturation, and — with "
@@ -172,7 +236,7 @@ msgstr ""
 "saturación general y — con su línea incorporada de tono de piel — evaluar "
 "rostros. Ver :ref:`vectorscope_ref`."
 
-#: ../doc/color.rst:78
+#: ../color.rst:101
 msgid ""
 "Every scope also has a **Region** button in its toolbar. Click it and drag a"
 " box over any part of the video preview to restrict scope analysis to just "
@@ -185,11 +249,11 @@ msgstr ""
 "esa región — útil para aislar un rostro, el cielo o cualquier área "
 "específica del cuadro."
 
-#: ../doc/color.rst:83
+#: ../color.rst:106
 msgid "Color Correction — Fixing What Is Wrong"
 msgstr "Corrección de Color — Arreglando lo que Está Mal"
 
-#: ../doc/color.rst:85
+#: ../color.rst:108
 msgid ""
 "**Color correction** is the process of fixing technical problems in footage "
 "so it looks the way reality appeared: wrong white balance, bad exposure, "
@@ -202,11 +266,11 @@ msgstr ""
 "objetivo es una imagen limpia, neutral que se vea natural y funcione en "
 "cualquier pantalla. Ver :ref:`color_correction_ref`."
 
-#: ../doc/color.rst:90
+#: ../color.rst:113
 msgid "Color Grading — Building a Look"
 msgstr "Gradación de Color — Creando un Estilo"
 
-#: ../doc/color.rst:92
+#: ../color.rst:115
 msgid ""
 "**Color grading** is the creative step: using the same tools to give "
 "corrected footage a deliberate visual mood or style. A warm golden "
@@ -221,11 +285,11 @@ msgstr ""
 "metraje pasa de \"parece correcto\" a \"parece intencional\". Ver "
 ":ref:`color_grading_ref`."
 
-#: ../doc/color.rst:99
+#: ../color.rst:122
 msgid "Getting Started"
 msgstr "Comenzando"
 
-#: ../doc/color.rst:101
+#: ../color.rst:124
 msgid ""
 "OpenShot offers several ways to open its color tools, depending on what you "
 "need:"
@@ -233,11 +297,11 @@ msgstr ""
 "OpenShot ofrece varias formas de abrir sus herramientas de color, según lo "
 "que necesites:"
 
-#: ../doc/color.rst:106
+#: ../color.rst:129
 msgid "**Right-click a clip → Look → Adjust Colors**"
 msgstr "**Clic derecho en un clip → Apariencia → Ajustar colores**"
 
-#: ../doc/color.rst:104
+#: ../color.rst:127
 msgid ""
 "The quickest all-in-one setup. OpenShot adds the :guilabel:`Color Grade` "
 "effect to the clip, selects it, opens the :guilabel:`Properties` panel, and "
@@ -249,7 +313,7 @@ msgstr ""
 ":guilabel:`Propiedades` y muestra el panel :guilabel:`Ruedas de Color` y los"
 " tres osciloscopios de video — listo para graduar inmediatamente."
 
-#: ../doc/color.rst:110
+#: ../color.rst:133
 msgid ""
 "**Right-click a clip → Look → Color → [preset]** *(Auto Contrast, Lift "
 "Shadows, Warm Up, Boost Color…)*"
@@ -257,7 +321,7 @@ msgstr ""
 "**Clic derecho en un clip → Apariencia → Color → [preajuste]** *(Contraste "
 "automático, Levantar sombras, Calentar, Potenciar color…)*"
 
-#: ../doc/color.rst:109
+#: ../color.rst:132
 msgid ""
 "Adds the Color Grade effect with a useful preset already applied. The Color "
 "Wheels and scopes are not opened automatically — open them any time from "
@@ -267,11 +331,11 @@ msgstr ""
 " Ruedas de Color y los osciloscopios no se abren automáticamente — ábrelos "
 "en cualquier momento desde :guilabel:`Ver → Osciloscopios`."
 
-#: ../doc/color.rst:115
+#: ../color.rst:138
 msgid "**Right-click a clip → Look → Analyze Colors**"
 msgstr "**Clic derecho en un clip → Apariencia → Analizar colores**"
 
-#: ../doc/color.rst:113
+#: ../color.rst:136
 msgid ""
 "Opens all three scopes (Luma Waveform, Histogram, and Vectorscope, tabbed "
 "together on the right) without adding any Color Grade effect. Use this to "
@@ -284,11 +348,11 @@ msgstr ""
 "necesita gradación, o simplemente para monitorear niveles durante la "
 "reproducción."
 
-#: ../doc/color.rst:120
+#: ../color.rst:143
 msgid "**View → Color View** *(optional immersive mode)*"
 msgstr "**Ver → Vista de Color** *(modo inmersivo opcional)*"
 
-#: ../doc/color.rst:118
+#: ../color.rst:141
 msgid ""
 "Switches the entire interface into a dedicated color grading layout: the "
 "video preview is maximized in the center, non-color docks are hidden, the "
@@ -301,11 +365,11 @@ msgstr ""
 "medidores aparecen abajo. Vuelve a tu diseño normal desde el mismo menú "
 "cuando termines."
 
-#: ../doc/color.rst:123
+#: ../color.rst:146
 msgid "**Effects tab → drag Color Grade onto a clip**"
 msgstr "**Pestaña Efectos → arrastra Corrección de Color a un clip**"
 
-#: ../doc/color.rst:123
+#: ../color.rst:146
 msgid ""
 "The fully manual approach. Add the effect without opening any docks "
 "automatically."
@@ -313,11 +377,11 @@ msgstr ""
 "El enfoque completamente manual. Añade el efecto sin abrir automáticamente "
 "ningún panel."
 
-#: ../doc/color.rst:128
+#: ../color.rst:151
 msgid "Video Scopes"
 msgstr "Medidores de Video"
 
-#: ../doc/color.rst:130
+#: ../color.rst:153
 msgid ""
 "Each scope updates live as the playhead moves. Use the **Region** button in "
 "any scope's toolbar to analyze just a selected area of the preview rather "
@@ -328,11 +392,11 @@ msgstr ""
 "cualquier medidor para analizar solo un área seleccionada de la vista previa"
 " en lugar de todo el cuadro."
 
-#: ../doc/color.rst:136
+#: ../color.rst:159
 msgid "The Luma Waveform"
 msgstr "La Forma de Onda de Luma"
 
-#: ../doc/color.rst:138
+#: ../color.rst:161
 msgid ""
 "The Luma Waveform maps every pixel by horizontal position (X axis = left-to-"
 "right across the frame) and brightness (Y axis = 0% at bottom to 100% at "
@@ -344,7 +408,7 @@ msgstr ""
 "parte inferior a 100% en la parte superior). Donde muchos píxeles comparten "
 "el mismo brillo en la misma posición horizontal, la traza brilla más."
 
-#: ../doc/color.rst:144
+#: ../color.rst:167
 msgid ""
 "*The Luma Waveform in RGB Parade mode, showing red, green, and blue channels"
 " side by side.*"
@@ -352,17 +416,17 @@ msgstr ""
 "*La Forma de Onda de Luma en modo Desfile RGB, mostrando los canales rojo, "
 "verde y azul uno al lado del otro.*"
 
-#: ../doc/color.rst:146 ../doc/color.rst:188 ../doc/color.rst:230
+#: ../color.rst:169 ../color.rst:211 ../color.rst:253
 msgid "**How to read it:**"
 msgstr "**Cómo leerlo:**"
 
-#: ../doc/color.rst:148
+#: ../color.rst:171
 msgid "Waveform clustered near the **bottom** → underexposed. Raise Exposure."
 msgstr ""
 "Forma de onda agrupada cerca de la **parte inferior** → subexpuesta. Aumenta"
 " la Exposición."
 
-#: ../doc/color.rst:149
+#: ../color.rst:172
 msgid ""
 "Waveform packed against the **top** → overexposed. Lower Exposure or "
 "Highlights."
@@ -370,7 +434,7 @@ msgstr ""
 "Forma de onda pegada a la **parte superior** → sobreexpuesta. Disminuye la "
 "Exposición o las Luces."
 
-#: ../doc/color.rst:150
+#: ../color.rst:173
 msgid ""
 "A **narrow horizontal band** in the middle → low contrast, image looks "
 "milky. Increase Contrast."
@@ -378,7 +442,7 @@ msgstr ""
 "Una **banda horizontal estrecha** en el medio → bajo contraste, la imagen se"
 " ve lechosa. Aumenta el Contraste."
 
-#: ../doc/color.rst:151
+#: ../color.rst:174
 msgid ""
 "A **thick line at the very bottom** → blacks are crushed. Raise Shadows or "
 "lift the bottom-left point of Curve: All to restore shadow detail."
@@ -387,7 +451,7 @@ msgstr ""
 "Aumenta las Sombras o eleva el punto inferior izquierdo de Curva: Todo para "
 "restaurar el detalle en las sombras."
 
-#: ../doc/color.rst:154
+#: ../color.rst:177
 msgid ""
 "IRE reference lines appear at 10%, 50%, and 90% as faint dashed lines. A "
 "well-exposed image keeps highlights below 90% and shadows above 5%."
@@ -396,23 +460,23 @@ msgstr ""
 "discontinuas tenues. Una imagen bien expuesta mantiene las luces por debajo "
 "del 90% y las sombras por encima del 5%."
 
-#: ../doc/color.rst:158
+#: ../color.rst:181
 msgid "Waveform Modes"
 msgstr "Modos de Forma de Onda"
 
-#: ../doc/color.rst:164
+#: ../color.rst:187
 msgid "Mode"
 msgstr "Modo"
 
-#: ../doc/color.rst:164
+#: ../color.rst:187
 msgid "What It Shows"
 msgstr "Qué Muestra"
 
-#: ../doc/color.rst:166
+#: ../color.rst:189
 msgid "Luma"
 msgstr "Luma"
 
-#: ../doc/color.rst:166
+#: ../color.rst:189
 msgid ""
 "Brightness only (ignores color). Best for exposure and contrast work. Trace "
 "color can be changed to Green, White, or Orange."
@@ -420,11 +484,11 @@ msgstr ""
 "Solo brillo (ignora el color). Mejor para trabajo de exposición y contraste."
 " El color de la traza puede cambiarse a Verde, Blanco o Naranja."
 
-#: ../doc/color.rst:168
+#: ../color.rst:191
 msgid "RGB Overlay"
 msgstr "Superposición RGB"
 
-#: ../doc/color.rst:168
+#: ../color.rst:191
 msgid ""
 "Red, green, and blue channels drawn on top of each other in their natural "
 "colors. Quick visual check for overall channel balance."
@@ -432,11 +496,11 @@ msgstr ""
 "Canales rojo, verde y azul dibujados uno sobre otro en sus colores "
 "naturales. Revisión visual rápida del balance general de canales."
 
-#: ../doc/color.rst:170
+#: ../color.rst:193
 msgid "RGB Parade"
 msgstr "Desfile RGB"
 
-#: ../doc/color.rst:170
+#: ../color.rst:193
 msgid ""
 "Three side-by-side panels (R, G, B). If one panel sits noticeably higher "
 "than the others in areas that should be neutral, white balance is off. Blue "
@@ -447,19 +511,19 @@ msgstr ""
 "blancos está desajustado. Azul más alto que rojo en las luces → la imagen es"
 " demasiado fría."
 
-#: ../doc/color.rst:173
+#: ../color.rst:196
 msgid "Red / Green / Blue"
 msgstr "Rojo / Verde / Azul"
 
-#: ../doc/color.rst:173
+#: ../color.rst:196
 msgid "Shows a single channel in isolation."
 msgstr "Muestra un solo canal en aislamiento."
 
-#: ../doc/color.rst:179
+#: ../color.rst:202
 msgid "The Histogram"
 msgstr "El Histograma"
 
-#: ../doc/color.rst:181
+#: ../color.rst:204
 msgid ""
 "The Histogram sorts all pixels by brightness (0 = black on the left, 255 = "
 "white on the right) and shows how many pixels exist at each level as a bar "
@@ -469,15 +533,15 @@ msgstr ""
 " 255 = blanco a la derecha) y muestra cuántos píxeles existen en cada nivel "
 "como un gráfico de barras. Rojo, verde, azul y luma se superponen."
 
-#: ../doc/color.rst:186
+#: ../color.rst:209
 msgid "*The Histogram in All Channels / Logarithmic mode.*"
 msgstr "*El Histograma en modo Todos los Canales / Logarítmico.*"
 
-#: ../doc/color.rst:190
+#: ../color.rst:213
 msgid "Bars **clustered left** → underexposed."
 msgstr "Barras **agrupadas a la izquierda** → subexpuesta."
 
-#: ../doc/color.rst:191
+#: ../color.rst:214
 msgid ""
 "Bars **pushed against the right edge** → overexposed, possibly clipping. A "
 "sharp wall on the right means highlight detail is gone."
@@ -486,7 +550,7 @@ msgstr ""
 "recortada. Una pared nítida a la derecha significa que el detalle en las "
 "luces se ha perdido."
 
-#: ../doc/color.rst:193
+#: ../color.rst:216
 msgid ""
 "A **narrow hill in the middle** → low contrast. Increasing Contrast will "
 "spread the bars out."
@@ -494,11 +558,11 @@ msgstr ""
 "Una **colina estrecha en el medio** → bajo contraste. Aumentar el Contraste "
 "dispersará las barras."
 
-#: ../doc/color.rst:195
+#: ../color.rst:218
 msgid "The Histogram dock has two dropdowns:"
 msgstr "El panel del Histograma tiene dos menús desplegables:"
 
-#: ../doc/color.rst:197
+#: ../color.rst:220
 msgid ""
 "**Channel** — *All Channels* shows R, G, B, and luma overlaid; individual "
 "options isolate one. If the Red histogram extends further right than Green "
@@ -508,7 +572,7 @@ msgstr ""
 "opciones individuales aíslan uno. Si el histograma Rojo se extiende más a la"
 " derecha que el Verde y Azul, la imagen es cálida."
 
-#: ../doc/color.rst:199
+#: ../color.rst:222
 msgid ""
 "**Scale** — *Logarithmic* (default) keeps rare tonal values visible. "
 "*Linear* shows raw counts, useful for comparing the relative weight of "
@@ -518,11 +582,11 @@ msgstr ""
 "tonales raros. *Lineal* muestra conteos brutos, útil para comparar el peso "
 "relativo de diferentes tonos."
 
-#: ../doc/color.rst:205
+#: ../color.rst:228
 msgid "The Vectorscope"
 msgstr "El Vectorescopio"
 
-#: ../doc/color.rst:207
+#: ../color.rst:230
 msgid ""
 "The Vectorscope is a 2D chroma plot. Each pixel is placed on a circular "
 "graph by its **hue** (direction from center) and **saturation** (distance "
@@ -534,7 +598,7 @@ msgstr ""
 "**saturación** (distancia desde el centro). Un píxel en el centro exacto no "
 "tiene color (gris o negro); uno en el borde está completamente saturado."
 
-#: ../doc/color.rst:213
+#: ../color.rst:236
 msgid ""
 "*The Vectorscope in Colorized mode, with the skin tone cluster visible near "
 "the center.*"
@@ -542,7 +606,7 @@ msgstr ""
 "*El Vectorescopio en modo Colorizado, con el grupo de tonos de piel visible "
 "cerca del centro.*"
 
-#: ../doc/color.rst:215
+#: ../color.rst:238
 msgid ""
 "The outer ring shows broadcast hue labels — **R** (red), **Mg** (magenta), "
 "**B** (blue), **Cy** (cyan), **G** (green), **Yi** (yellow) — at their "
@@ -557,11 +621,11 @@ msgstr ""
 "piel humana, desde el más claro al más oscuro, deberían caer aproximadamente"
 " a lo largo de esta línea en la zona amarillo-naranja entre Yi y R."
 
-#: ../doc/color.rst:220
+#: ../color.rst:243
 msgid "**Display modes:**"
 msgstr "**Modos de visualización:**"
 
-#: ../doc/color.rst:222
+#: ../color.rst:245
 msgid ""
 "**Colorized** (default) — each plotted pixel adopts the hue color of its "
 "position on the wheel. Makes it easy to see which colors are present and how"
@@ -571,7 +635,7 @@ msgstr ""
 "tono de su posición en la rueda. Facilita ver qué colores están presentes y "
 "cuán saturados están."
 
-#: ../doc/color.rst:224
+#: ../color.rst:247
 msgid ""
 "**Density** — monochrome brightness. Brighter = more pixels sharing that "
 "hue/saturation. Good for focusing on shape and balance rather than color "
@@ -581,7 +645,7 @@ msgstr ""
 "ese tono/saturación. Bueno para enfocarse en la forma y el balance en lugar "
 "de la identidad del color."
 
-#: ../doc/color.rst:226
+#: ../color.rst:249
 msgid ""
 "**Intensity** — heatmap from blue (sparse) to red (dense). Quickly shows "
 "which colors dominate."
@@ -589,7 +653,7 @@ msgstr ""
 "**Intensidad** — mapa de calor de azul (escaso) a rojo (denso). Muestra "
 "rápidamente qué colores dominan."
 
-#: ../doc/color.rst:228
+#: ../color.rst:251
 msgid ""
 "**Zoom:** 100%, 200%, or 400%. Use 200% for skin tone work — it magnifies "
 "subtle shifts near center."
@@ -597,7 +661,7 @@ msgstr ""
 "**Zoom:** 100%, 200% o 400%. Usa 200% para trabajo con tonos de piel — "
 "magnifica cambios sutiles cerca del centro."
 
-#: ../doc/color.rst:232
+#: ../color.rst:255
 msgid ""
 "Plot concentrated near the **center** → image is desaturated. Increase "
 "Saturation or Vibrance."
@@ -605,7 +669,7 @@ msgstr ""
 "Gráfico concentrado cerca del **centro** → la imagen está desaturada. "
 "Aumenta la Saturación o la Vibrancia."
 
-#: ../doc/color.rst:233
+#: ../color.rst:256
 msgid ""
 "Plot tilted toward one side → color cast. Use Temperature, Tint, or the "
 "Global color wheel to push the cluster back toward center."
@@ -613,7 +677,7 @@ msgstr ""
 "Gráfico inclinado hacia un lado → dominante de color. Usa Temperatura, Tinte"
 " o la rueda de color Global para empujar el grupo de vuelta hacia el centro."
 
-#: ../doc/color.rst:235
+#: ../color.rst:258
 msgid ""
 "For **skin tone evaluation**: use the Region selector to draw a box over a "
 "face in the preview. The cluster should fall along the dashed skin tone line"
@@ -624,11 +688,11 @@ msgstr ""
 " a lo largo de la línea discontinua del tono de piel (ver "
 ":ref:`skin_tones_ref`)."
 
-#: ../doc/color.rst:241
+#: ../color.rst:264
 msgid "Color Correction"
 msgstr "Corrección de color"
 
-#: ../doc/color.rst:243
+#: ../color.rst:266
 msgid ""
 "Color correction fixes technical problems — wrong white balance, bad "
 "exposure, flat contrast — so footage looks clean and natural. It is always "
@@ -639,11 +703,11 @@ msgstr ""
 "limpio y natural. Siempre es el primer paso, antes de cualquier trabajo "
 "creativo."
 
-#: ../doc/color.rst:249
+#: ../color.rst:272
 msgid "White Balance — Making Whites Look White"
 msgstr "Balance de blancos — hacer que los blancos se vean blancos"
 
-#: ../doc/color.rst:251
+#: ../color.rst:274
 msgid ""
 "Different light sources cast different colors: incandescent bulbs are "
 "orange-warm, fluorescent lights are greenish, open shade is cool blue. When "
@@ -656,7 +720,7 @@ msgstr ""
 "cámara falla, el metraje tiene dominante de color. Corregir esto es casi "
 "siempre tu primer paso."
 
-#: ../doc/color.rst:255
+#: ../color.rst:278
 msgid ""
 "Use **Temperature** and **Tint** in the :guilabel:`Color Grade` effect "
 "properties:"
@@ -664,7 +728,7 @@ msgstr ""
 "Usa **Temperatura** y **Tinte** en las propiedades del efecto "
 ":guilabel:`Color Grade`:"
 
-#: ../doc/color.rst:257
+#: ../color.rst:280
 msgid ""
 "**Temperature** — shifts the image warmer (positive) or cooler (negative). "
 "Footage that looks too orange? Slide it negative."
@@ -673,7 +737,7 @@ msgstr ""
 "más fríos (negativo). ¿El metraje se ve demasiado naranja? Muévelo hacia "
 "negativo."
 
-#: ../doc/color.rst:259
+#: ../color.rst:282
 msgid ""
 "**Tint** — fine-tunes green/magenta balance. Use this after Temperature to "
 "remove a lingering fluorescent tinge. Positive = magenta, negative = green."
@@ -682,7 +746,7 @@ msgstr ""
 "Temperatura para eliminar un tinte fluorescente persistente. Positivo = "
 "magenta, negativo = verde."
 
-#: ../doc/color.rst:262
+#: ../color.rst:285
 msgid ""
 "A quick check: find something in the shot that should be neutral — a white "
 "wall, a gray shirt, the whites of someone's eyes. The **RGB Parade** "
@@ -694,11 +758,11 @@ msgstr ""
 " forma de onda **RGB Parade** hace esto objetivo: los tres canales deben "
 "estar a la misma altura en esas áreas neutrales."
 
-#: ../doc/color.rst:269
+#: ../color.rst:292
 msgid "Skin Tones"
 msgstr "Tonos de piel"
 
-#: ../doc/color.rst:271
+#: ../color.rst:294
 msgid ""
 "Human faces are the most scrutinized subjects in video. Viewers sense when "
 "skin looks wrong instantly, even if they cannot say why. Good skin tones are"
@@ -709,7 +773,7 @@ msgstr ""
 "puedan decir por qué. Los buenos tonos de piel son cálidos — tienden al "
 "naranja, no al verde o azul."
 
-#: ../doc/color.rst:274
+#: ../color.rst:297
 msgid ""
 "All human skin tones — regardless of race — fall roughly along the same "
 "diagonal line on a vectorscope: the **skin tone line**. They shift lighter "
@@ -722,7 +786,7 @@ msgstr ""
 "menos saturación, pero siempre se ubican en la zona naranja a amarilla. El "
 "Vectorscopio de OpenShot te permite verificar esto directamente:"
 
-#: ../doc/color.rst:278
+#: ../color.rst:301
 msgid ""
 "Right-click the clip → :guilabel:`Color → Analyze Colors` to open the "
 "scopes."
@@ -730,7 +794,7 @@ msgstr ""
 "Haz clic derecho en el clip → :guilabel:`Color → Analizar colores` para "
 "abrir los scopes."
 
-#: ../doc/color.rst:279
+#: ../color.rst:302
 msgid ""
 "In the Vectorscope toolbar, click the **Region** button and drag a box over "
 "the skin in the preview."
@@ -738,7 +802,7 @@ msgstr ""
 "En la barra de herramientas del Vectorscopio, haz clic en el botón "
 "**Región** y arrastra un cuadro sobre la piel en la vista previa."
 
-#: ../doc/color.rst:280
+#: ../color.rst:303
 msgid ""
 "The cluster should sit along the dashed skin tone line. If it drifts toward "
 "green or blue, use **Temperature** (warmer) or the **Global** color wheel to"
@@ -749,7 +813,7 @@ msgstr ""
 "rueda de color **Global** para empujarlo de vuelta hacia el naranja-"
 "amarillo."
 
-#: ../doc/color.rst:285
+#: ../color.rst:308
 msgid ""
 "*A face region selected in the video preview (left) with the vectorscope "
 "plotting only those pixels (right). The skin tone cluster aligns with the "
@@ -760,7 +824,7 @@ msgstr ""
 "de piel se alinea con la línea discontinua del tono de piel en la zona "
 "amarillo-naranja.*"
 
-#: ../doc/color.rst:288
+#: ../color.rst:311
 msgid ""
 "Avoid pushing Saturation too high — over-saturated skin looks unnatural even"
 " when the hue is correct."
@@ -768,11 +832,11 @@ msgstr ""
 "Evita aumentar demasiado la Saturación — la piel sobresaturada se ve "
 "antinatural incluso cuando el tono es correcto."
 
-#: ../doc/color.rst:291
+#: ../color.rst:314
 msgid "Primary Correction Controls"
 msgstr "Controles principales de corrección"
 
-#: ../doc/color.rst:293
+#: ../color.rst:316
 msgid ""
 "These controls appear in the :guilabel:`Properties` panel when the Color "
 "Grade effect is selected:"
@@ -780,51 +844,51 @@ msgstr ""
 "Estos controles aparecen en el panel :guilabel:`Propiedades` cuando se "
 "selecciona el efecto Color Grade:"
 
-#: ../doc/color.rst:299
+#: ../color.rst:322
 msgid "Property"
 msgstr "Propiedad"
 
-#: ../doc/color.rst:299
+#: ../color.rst:322
 msgid "What It Does"
 msgstr "Qué hace"
 
-#: ../doc/color.rst:301
+#: ../color.rst:324
 msgid "Temperature"
 msgstr "Temperatura"
 
-#: ../doc/color.rst:301
+#: ../color.rst:324
 msgid "Warms (positive) or cools (negative) the entire image."
 msgstr "Calienta (positivo) o enfría (negativo) toda la imagen."
 
-#: ../doc/color.rst:302
+#: ../color.rst:325
 msgid "Tint"
 msgstr "Tinte"
 
-#: ../doc/color.rst:302
+#: ../color.rst:325
 msgid "Fine-tunes green/magenta balance after Temperature."
 msgstr "Ajusta finamente el balance verde/magenta después de Temperatura."
 
-#: ../doc/color.rst:303
+#: ../color.rst:326
 msgid "Exposure"
 msgstr "Exposición"
 
-#: ../doc/color.rst:303
+#: ../color.rst:326
 msgid "Makes the whole image brighter or darker."
 msgstr "Hace que toda la imagen sea más clara o más oscura."
 
-#: ../doc/color.rst:304
+#: ../color.rst:327
 msgid "Contrast"
 msgstr "Contraste"
 
-#: ../doc/color.rst:304
+#: ../color.rst:327
 msgid "Expands (positive) or compresses (negative) the tonal range."
 msgstr "Expande (positivo) o comprime (negativo) el rango tonal."
 
-#: ../doc/color.rst:305 ../doc/color.rst:364
+#: ../color.rst:328 ../color.rst:387
 msgid "Highlights"
 msgstr "Iluminaciones"
 
-#: ../doc/color.rst:305
+#: ../color.rst:328
 msgid ""
 "Brightens or darkens only the bright parts. Negative values recover "
 "overexposed highlights."
@@ -832,31 +896,31 @@ msgstr ""
 "Aclara u oscurece solo las partes brillantes. Valores negativos recuperan "
 "iluminaciones sobreexpuestas."
 
-#: ../doc/color.rst:307 ../doc/color.rst:362
+#: ../color.rst:330 ../color.rst:385
 msgid "Shadows"
 msgstr "Sombras"
 
-#: ../doc/color.rst:307
+#: ../color.rst:330
 msgid ""
 "Lifts or lowers only the dark parts. Positive values open up shadow detail."
 msgstr ""
 "Aclara o oscurece solo las partes oscuras. Valores positivos revelan "
 "detalles en las sombras."
 
-#: ../doc/color.rst:309
+#: ../color.rst:332
 msgid "Saturation"
 msgstr "Saturación"
 
-#: ../doc/color.rst:309
+#: ../color.rst:332
 msgid "Overall color intensity. 1.0 = unchanged, 0.0 = grayscale."
 msgstr ""
 "Intensidad general del color. 1.0 = sin cambios, 0.0 = escala de grises."
 
-#: ../doc/color.rst:310
+#: ../color.rst:333
 msgid "Vibrance"
 msgstr "Vibrancia"
 
-#: ../doc/color.rst:310
+#: ../color.rst:333
 msgid ""
 "Like Saturation, but preferentially boosts muted colors without "
 "oversaturating ones that are already vivid."
@@ -864,15 +928,15 @@ msgstr ""
 "Como la Saturación, pero aumenta preferentemente los colores apagados sin "
 "sobresaturar los que ya son vivos."
 
-#: ../doc/color.rst:315
+#: ../color.rst:338
 msgid "A Correction Workflow"
 msgstr "Un flujo de trabajo de corrección"
 
-#: ../doc/color.rst:317
+#: ../color.rst:340
 msgid "Work in this order for the best results:"
 msgstr "Trabaja en este orden para obtener los mejores resultados:"
 
-#: ../doc/color.rst:319
+#: ../color.rst:342
 msgid ""
 "**Fix white balance first** — Temperature and Tint until neutrals look "
 "neutral."
@@ -880,18 +944,18 @@ msgstr ""
 "**Corrige primero el balance de blancos** — Temperatura y Tinte hasta que "
 "los neutros se vean neutrales."
 
-#: ../doc/color.rst:320
+#: ../color.rst:343
 msgid "**Set exposure** — Exposure until brightness feels correct."
 msgstr ""
 "**Ajusta la exposición** — Exposición hasta que el brillo sea correcto."
 
-#: ../doc/color.rst:321
+#: ../color.rst:344
 msgid "**Adjust contrast** — expand or compress the tonal range to add depth."
 msgstr ""
 "**Ajusta el contraste** — expande o comprime el rango tonal para añadir "
 "profundidad."
 
-#: ../doc/color.rst:322
+#: ../color.rst:345
 msgid ""
 "**Recover clipping** — Highlights and Shadows if bright areas are blown or "
 "shadows are crushed."
@@ -899,11 +963,11 @@ msgstr ""
 "**Recupera el recorte** — Iluminaciones y Sombras si las áreas brillantes "
 "están quemadas o las sombras aplastadas."
 
-#: ../doc/color.rst:323
+#: ../color.rst:346
 msgid "**Adjust saturation** — Saturation or Vibrance to taste."
 msgstr "**Ajusta la saturación** — Saturación o Vibrancia al gusto."
 
-#: ../doc/color.rst:324
+#: ../color.rst:347
 msgid ""
 "**Check skin tones** — open the Vectorscope, use the Region selector on "
 "faces, and confirm the cluster aligns with the skin tone line."
@@ -912,7 +976,7 @@ msgstr ""
 "Región en los rostros y confirma que el grupo se alinee con la línea del "
 "tono de piel."
 
-#: ../doc/color.rst:327
+#: ../color.rst:350
 msgid ""
 "Use the scopes at each step — they show you what is actually in the image, "
 "regardless of monitor calibration."
@@ -920,11 +984,11 @@ msgstr ""
 "Utilice los medidores en cada paso: muestran lo que realmente hay en la "
 "imagen, independientemente de la calibración del monitor."
 
-#: ../doc/color.rst:333
+#: ../color.rst:356
 msgid "Color Grading"
 msgstr "Corrección de color"
 
-#: ../doc/color.rst:335
+#: ../color.rst:358
 msgid ""
 "Color grading is the creative step: using the same tools to build a "
 "deliberate visual mood on top of corrected footage. A few classic grades to "
@@ -934,7 +998,7 @@ msgstr ""
 "para crear un ambiente visual deliberado sobre el metraje corregido. Algunos"
 " grados clásicos para inspirarte:"
 
-#: ../doc/color.rst:338
+#: ../color.rst:361
 msgid ""
 "**Warm, golden nostalgic** — push Highlights toward orange-yellow, nudge "
 "Midtones slightly warm."
@@ -942,7 +1006,7 @@ msgstr ""
 "**Cálido, dorado y nostálgico** — empuja los Destacados hacia el naranja-"
 "amarillo, ajusta ligeramente los Tonos medios hacia cálido."
 
-#: ../doc/color.rst:339
+#: ../color.rst:362
 msgid ""
 "**Cold, clinical** — cool the Shadows, desaturate slightly, keep Highlights "
 "neutral."
@@ -950,7 +1014,7 @@ msgstr ""
 "**Frío, clínico** — enfría las Sombras, desatura ligeramente, mantiene los "
 "Destacados neutrales."
 
-#: ../doc/color.rst:340
+#: ../color.rst:363
 msgid ""
 "**Teal and orange** — the blockbuster look: Shadows toward teal, Highlights "
 "toward orange."
@@ -958,7 +1022,7 @@ msgstr ""
 "**Verde azulado y naranja** — el aspecto de éxito de taquilla: Sombras hacia"
 " verde azulado, Destacados hacia naranja."
 
-#: ../doc/color.rst:341
+#: ../color.rst:364
 msgid ""
 "**Faded film** — lift the black point slightly (Curves) so shadows never "
 "reach full black."
@@ -966,11 +1030,11 @@ msgstr ""
 "**Película desvanecida** — eleva ligeramente el punto negro (Curvas) para "
 "que las sombras nunca lleguen a negro total."
 
-#: ../doc/color.rst:346
+#: ../color.rst:369
 msgid "Color Wheels"
 msgstr "Ruedas de color"
 
-#: ../doc/color.rst:348
+#: ../color.rst:371
 msgid ""
 "Color wheels push color into specific **tonal ranges** without affecting the"
 " others. This is the tool professional colorists reach for most."
@@ -979,7 +1043,7 @@ msgstr ""
 "sin afectar a los demás. Esta es la herramienta que los coloristas "
 "profesionales usan más."
 
-#: ../doc/color.rst:353
+#: ../color.rst:376
 msgid ""
 "*The Color Wheels dock, showing Global, Shadows, Midtones, and Highlights "
 "wheels.*"
@@ -987,42 +1051,42 @@ msgstr ""
 "*El panel de Ruedas de Color, mostrando las ruedas Global, Sombras, Tonos "
 "medios y Destacados.*"
 
-#: ../doc/color.rst:359
+#: ../color.rst:382
 msgid "Wheel"
 msgstr "Rueda"
 
-#: ../doc/color.rst:359
+#: ../color.rst:382
 msgid "What It Affects"
 msgstr "Lo que afecta"
 
-#: ../doc/color.rst:361
+#: ../color.rst:384
 msgid "Global"
 msgstr "Global"
 
-#: ../doc/color.rst:361
+#: ../color.rst:384
 msgid "A color tint across the **entire image** at all brightness levels."
 msgstr ""
 "Una tonalidad de color en toda la **imagen completa** en todos los niveles "
 "de brillo."
 
-#: ../doc/color.rst:362
+#: ../color.rst:385
 msgid "Color only in the **darkest parts**. Great for a cool teal tint."
 msgstr ""
 "Color solo en las **partes más oscuras**. Ideal para un tinte verde azulado "
 "frío."
 
-#: ../doc/color.rst:363
+#: ../color.rst:386
 msgid "Midtones"
 msgstr "Tonos medios"
 
-#: ../doc/color.rst:363
+#: ../color.rst:386
 msgid ""
 "Color in the **middle tones** — where most skin tones live. Handle gently."
 msgstr ""
 "Color en los **tonos medios** — donde se encuentran la mayoría de los tonos "
 "de piel. Manejar con cuidado."
 
-#: ../doc/color.rst:364
+#: ../color.rst:387
 msgid ""
 "Color only in the **brightest parts**. Warming highlights while keeping "
 "shadows cool is the foundation of the teal-and-orange look."
@@ -1031,7 +1095,7 @@ msgstr ""
 "mientras se mantienen las sombras frías es la base del aspecto verde azulado"
 " y naranja."
 
-#: ../doc/color.rst:368
+#: ../color.rst:391
 msgid ""
 "Drag the **central dot** toward the desired color. Further from center = "
 "stronger effect."
@@ -1039,37 +1103,37 @@ msgstr ""
 "Arrastra el **punto central** hacia el color deseado. Más lejos del centro ="
 " efecto más fuerte."
 
-#: ../doc/color.rst:369
+#: ../color.rst:392
 msgid ""
 "The **Amount** slider blends the tinted result back toward the original."
 msgstr ""
 "El control deslizante de **Cantidad** mezcla el resultado teñido con el "
 "original."
 
-#: ../doc/color.rst:370
+#: ../color.rst:393
 msgid "The **Luma** slider adjusts the brightness of that tonal zone."
 msgstr "El control deslizante de **Luma** ajusta el brillo de esa zona tonal."
 
-#: ../doc/color.rst:371
+#: ../color.rst:394
 msgid ""
 "Right-click any wheel in Properties → **Reset** to return it to neutral."
 msgstr ""
 "Haz clic derecho en cualquier rueda en Propiedades → **Restablecer** para "
 "devolverla a neutral."
 
-#: ../doc/color.rst:373
+#: ../color.rst:396
 msgid "**To build the classic teal-and-orange look:**"
 msgstr "**Para crear el clásico aspecto verde azulado y naranja:**"
 
-#: ../doc/color.rst:375
+#: ../color.rst:398
 msgid "Drag **Shadows** toward teal (blue-green)."
 msgstr "Arrastra las **Sombras** hacia verde azulado (azul-verde)."
 
-#: ../doc/color.rst:376
+#: ../color.rst:399
 msgid "Drag **Highlights** toward orange."
 msgstr "Arrastra los **Destacados** hacia naranja."
 
-#: ../doc/color.rst:377
+#: ../color.rst:400
 msgid ""
 "Optionally nudge **Midtones** very slightly toward orange to warm skin "
 "tones."
@@ -1077,18 +1141,18 @@ msgstr ""
 "Opcionalmente, empuja los **Tonos medios** muy ligeramente hacia naranja "
 "para calentar los tonos de piel."
 
-#: ../doc/color.rst:378
+#: ../color.rst:401
 msgid ""
 "Lower the Amount sliders to 0.3–0.5 so the effect does not become overdone."
 msgstr ""
 "Reduce los controles deslizantes de Cantidad a 0.3–0.5 para que el efecto no"
 " sea exagerado."
 
-#: ../doc/color.rst:383
+#: ../color.rst:406
 msgid "Curves — Precise Tonal and Color Control"
 msgstr "Curvas — Control preciso tonal y de color"
 
-#: ../doc/color.rst:385
+#: ../color.rst:408
 msgid ""
 "A curve is a graph where the horizontal axis is the input value and the "
 "vertical axis is the output value. A straight diagonal line means no change."
@@ -1100,7 +1164,7 @@ msgstr ""
 "cambio. Dobla la curva y cambias la relación entre entrada y salida para ese"
 " rango tonal."
 
-#: ../doc/color.rst:391
+#: ../color.rst:414
 msgid ""
 "*The OpenShot Curve Editor. Click to add points, drag to reshape, right-"
 "click to change interpolation.*"
@@ -1108,11 +1172,11 @@ msgstr ""
 "*El editor de curvas de OpenShot. Haz clic para añadir puntos, arrastra para"
 " remodelar, clic derecho para cambiar la interpolación.*"
 
-#: ../doc/color.rst:393
+#: ../color.rst:416
 msgid "**Common curve shapes:**"
 msgstr "**Formas comunes de curvas:**"
 
-#: ../doc/color.rst:395
+#: ../color.rst:418
 msgid ""
 "**S-curve** — pull the upper-right quarter up, the lower-left quarter down. "
 "Adds contrast and pop without shifting mid-gray. The most common starting "
@@ -1122,7 +1186,7 @@ msgstr ""
 "izquierdo. Añade contraste y viveza sin cambiar el gris medio. El movimiento"
 " inicial más común."
 
-#: ../doc/color.rst:397
+#: ../color.rst:420
 msgid ""
 "**Lifted blacks** — drag the bottom-left corner upward. Shadows never go "
 "fully to black — the faded-film look."
@@ -1130,7 +1194,7 @@ msgstr ""
 "**Negros elevados** — arrastra la esquina inferior izquierda hacia arriba. "
 "Las sombras nunca llegan a negro total — el aspecto de película desvanecida."
 
-#: ../doc/color.rst:399
+#: ../color.rst:422
 msgid ""
 "**Lower highlights** — add a point in the upper-right and pull it down. "
 "Recovers bright areas without affecting the rest."
@@ -1138,18 +1202,18 @@ msgstr ""
 "**Bajar los destacados** — añade un punto en la esquina superior derecha y "
 "arrástralo hacia abajo. Recupera las áreas brillantes sin afectar el resto."
 
-#: ../doc/color.rst:402
+#: ../color.rst:425
 msgid "**The four channels:**"
 msgstr "**Los cuatro canales:**"
 
-#: ../doc/color.rst:404
+#: ../color.rst:427
 msgid ""
 "**Curve: All** — overall brightness across all channels. Used most often."
 msgstr ""
 "**Curva: Todos** — brillo general en todos los canales. Usado con más "
 "frecuencia."
 
-#: ../doc/color.rst:405
+#: ../color.rst:428
 msgid ""
 "**Curve: Red** — up adds red (warms), down adds cyan. Pull shadows down for "
 "a cool shadow tint."
@@ -1157,11 +1221,11 @@ msgstr ""
 "**Curva: Rojo** — subir añade rojo (calienta), bajar añade cian. Baja las "
 "sombras para un tinte frío en las sombras."
 
-#: ../doc/color.rst:406
+#: ../color.rst:429
 msgid "**Curve: Green** — up adds green, down adds magenta."
 msgstr "**Curva: Verde** — subir añade verde, bajar añade magenta."
 
-#: ../doc/color.rst:407
+#: ../color.rst:430
 msgid ""
 "**Curve: Blue** — up cools, down warms. Classic move: pull Blue Shadows up "
 "(cool teal shadows) and Blue Highlights down (warm orange highlights)."
@@ -1170,7 +1234,7 @@ msgstr ""
 " Sombras Azules (sombras verde azulado frías) y baja los Destacados Azules "
 "(destacados naranja cálidos)."
 
-#: ../doc/color.rst:410
+#: ../color.rst:433
 msgid ""
 "Curves beat sliders because you can apply *different* adjustments to "
 "*different* tonal ranges in a single operation — for example, warming "
@@ -1181,11 +1245,11 @@ msgstr ""
 "ejemplo, calentar los destacados mientras enfrías las sombras "
 "simultáneamente."
 
-#: ../doc/color.rst:416
+#: ../color.rst:439
 msgid "LUT Files — One-Click Color Looks"
 msgstr "Archivos LUT — Apariencias de color con un clic"
 
-#: ../doc/color.rst:418
+#: ../color.rst:441
 msgid ""
 "A **LUT** (Lookup Table) is a pre-made color transformation: for every input"
 " color, output a specific different color. Professional colorists use LUTs "
@@ -1198,7 +1262,7 @@ msgstr ""
 " o estilos cinematográficos con un solo clic. OpenShot soporta archivos "
 "estándar de la industria **.cube**."
 
-#: ../doc/color.rst:422
+#: ../color.rst:445
 msgid ""
 "OpenShot ships with a built-in LUT collection — see the :ref:`effects_ref` "
 "page for a visual gallery. Free **.cube** packs are widely available from "
@@ -1208,19 +1272,19 @@ msgstr ""
 ":ref:`effects_ref` para una galería visual. Paquetes gratuitos de **.cube** "
 "están ampliamente disponibles en comunidades de fotografía en línea."
 
-#: ../doc/color.rst:425
+#: ../color.rst:448
 msgid "**How to apply a LUT:**"
 msgstr "**Cómo aplicar una LUT:**"
 
-#: ../doc/color.rst:427
+#: ../color.rst:450
 msgid "Select the :guilabel:`Color Grade` effect properties."
 msgstr "Selecciona las propiedades del efecto :guilabel:`Color Grade`."
 
-#: ../doc/color.rst:428
+#: ../color.rst:451
 msgid "Click :guilabel:`LUT File` and browse to a **.cube** file."
 msgstr "Haz clic en :guilabel:`LUT File` y busca un archivo **.cube**."
 
-#: ../doc/color.rst:429
+#: ../color.rst:452
 msgid ""
 "Use :guilabel:`LUT Intensity` (0.0–1.0) to blend the LUT with your corrected"
 " image. Most professionals land between 0.4–0.7 for a natural feel."
@@ -1229,11 +1293,11 @@ msgstr ""
 "corregida. La mayoría de los profesionales usan entre 0.4 y 0.7 para un "
 "efecto natural."
 
-#: ../doc/color.rst:432
+#: ../color.rst:455
 msgid "**Tips:**"
 msgstr "**Consejos:**"
 
-#: ../doc/color.rst:434
+#: ../color.rst:457
 msgid ""
 "Correct first, then grade. LUTs assume properly balanced footage — applied "
 "to a color-cast image, they will look wrong."
@@ -1242,7 +1306,7 @@ msgstr ""
 "correctamente balanceado; aplicados a una imagen con dominante de color, se "
 "verán incorrectos."
 
-#: ../doc/color.rst:436
+#: ../color.rst:459
 msgid ""
 "Most included LUTs target Rec. 709 footage (HD cameras, smartphones). If "
 "your camera records in a LOG profile, apply the appropriate LOG conversion "
@@ -1252,7 +1316,7 @@ msgstr ""
 " HD, smartphones). Si su cámara graba en un perfil LOG, aplique primero el "
 "LUT de conversión LOG adecuado."
 
-#: ../doc/color.rst:438
+#: ../color.rst:461
 msgid ""
 "Stack Color Grade with separate Color Map / Lookup effects to layer multiple"
 " LUTs."
@@ -1260,11 +1324,11 @@ msgstr ""
 "Apile la gradación de color con efectos separados de Mapa de Color / "
 "Búsqueda para superponer múltiples LUTs."
 
-#: ../doc/color.rst:443
+#: ../color.rst:466
 msgid "The Mix Control"
 msgstr "El control de mezcla"
 
-#: ../doc/color.rst:445
+#: ../color.rst:468
 msgid ""
 "The **Mix** control (0.0–1.0) at the bottom of the Color Grade effect blends"
 " the graded result with the original image. At 1.0, the full grade applies. "
@@ -1274,7 +1338,7 @@ msgstr ""
 " de Color mezcla el resultado gradado con la imagen original. En 1.0, se "
 "aplica la gradación completa. En 0.0, se muestra la original."
 
-#: ../doc/color.rst:448
+#: ../color.rst:471
 msgid ""
 "If your grade is correct but feels slightly heavy, dial Mix back to 0.7–0.9 "
 "to soften everything at once — no need to revisit every individual control."
@@ -1283,7 +1347,7 @@ msgstr ""
 " a 0.7–0.9 para suavizar todo de una vez — no es necesario revisar cada "
 "control individual."
 
-#: ../doc/color.rst:451
+#: ../color.rst:474
 msgid ""
 "Mix is keyframable: animate the grade fading in or out over time, for "
 "example opening a scene flat and letting it bloom into full color."
@@ -1292,11 +1356,11 @@ msgstr ""
 "desvaneciéndose o apareciendo con el tiempo, por ejemplo, abriendo una "
 "escena plana y dejando que florezca en color completo."
 
-#: ../doc/color.rst:457
+#: ../color.rst:480
 msgid "Putting It All Together — A Complete Workflow"
 msgstr "Uniendo todo — Un flujo de trabajo completo"
 
-#: ../doc/color.rst:459
+#: ../color.rst:482
 msgid ""
 "Select your clip. Right-click → :guilabel:`Color → Adjust Colors` to add the"
 " effect and open the Color Wheels and scopes in one step. Or use "
@@ -1308,7 +1372,7 @@ msgstr ""
 "paso. O use primero :guilabel:`Color → Analizar colores` si desea evaluar el"
 " metraje antes de aplicar una gradación."
 
-#: ../doc/color.rst:462
+#: ../color.rst:485
 msgid ""
 "**Check the scopes before touching anything** — is the waveform too high or "
 "too low? A cast on the RGB Parade? The histogram clipping against the right "
@@ -1318,13 +1382,13 @@ msgstr ""
 " alta o baja? ¿Hay una dominante en el desfile RGB? ¿El histograma se "
 "recorta contra el borde derecho?"
 
-#: ../doc/color.rst:464
+#: ../color.rst:487
 msgid "Fix **Temperature** and **Tint** to neutralize white balance."
 msgstr ""
 "Corrija la **Temperatura** y el **Matiz** para neutralizar el balance de "
 "blancos."
 
-#: ../doc/color.rst:465
+#: ../color.rst:488
 msgid ""
 "Fix **Exposure**, then **Contrast**. Use **Highlights** and **Shadows** to "
 "recover clipping."
@@ -1332,11 +1396,11 @@ msgstr ""
 "Corrija la **Exposición**, luego el **Contraste**. Use **Iluminaciones** y "
 "**Sombras** para recuperar el recorte."
 
-#: ../doc/color.rst:466
+#: ../color.rst:489
 msgid "Gently adjust **Saturation** or **Vibrance**."
 msgstr "Ajuste suavemente la **Saturación** o la **Vibrancia**."
 
-#: ../doc/color.rst:467
+#: ../color.rst:490
 msgid ""
 "Open the **Vectorscope**, click Region, and draw a box over any faces. "
 "Confirm the skin tone cluster aligns with the dashed line. If not, adjust "
@@ -1346,7 +1410,7 @@ msgstr ""
 "cualquier rostro. Confirme que el grupo de tonos de piel se alinea con la "
 "línea discontinua. Si no, ajuste la Temperatura o la rueda de color global."
 
-#: ../doc/color.rst:469
+#: ../color.rst:492
 msgid ""
 "Open the **Color Wheels** dock and build your creative grade — push Shadows "
 "one direction, Highlights the opposite, handle Midtones carefully."
@@ -1355,7 +1419,7 @@ msgstr ""
 "empuje las Sombras en una dirección, las Iluminaciones en la opuesta, maneje"
 " los Tonos medios con cuidado."
 
-#: ../doc/color.rst:471
+#: ../color.rst:494
 msgid ""
 "Fine-tune with **Curves**: a gentle S-curve on Curve: All; Curve: Blue for a"
 " cinematic push (cool shadows up, warm highlights down)."
@@ -1364,19 +1428,19 @@ msgstr ""
 " para un impulso cinematográfico (sombras frías hacia arriba, iluminaciones "
 "cálidas hacia abajo)."
 
-#: ../doc/color.rst:473
+#: ../color.rst:496
 msgid ""
 "Optionally browse to a **.cube** LUT and blend it in with **LUT Intensity**."
 msgstr ""
 "Opcionalmente, busque un LUT **.cube** y mézclelo con la **Intensidad del "
 "LUT**."
 
-#: ../doc/color.rst:474
+#: ../color.rst:497
 msgid "If the overall grade feels heavy, lower **Mix** to 0.7–0.9."
 msgstr ""
 "Si la gradación general se siente pesada, baje la **Mezcla** a 0.7–0.9."
 
-#: ../doc/color.rst:475
+#: ../color.rst:498
 msgid ""
 "To compare before/after, drag **Mix** to 0.0 to see the original, then back "
 "to 1.0."
@@ -1384,7 +1448,7 @@ msgstr ""
 "Para comparar antes/después, arrastre la **Mezcla** a 0.0 para ver el "
 "original, luego regrese a 1.0."
 
-#: ../doc/color.rst:476
+#: ../color.rst:499
 msgid ""
 "Happy with the result? Right-click the effect → **Copy**, select other "
 "clips, and **Paste Effects**. Or use the **Parent** property to link "
@@ -1395,7 +1459,7 @@ msgstr ""
 "para vincular varios clips a una gradación maestra única (ver "
 ":ref:`effect_parent_ref`)."
 
-#: ../doc/color.rst:480
+#: ../color.rst:503
 msgid ""
 "For animating color properties over time, see :ref:`animation_ref`. For a "
 "complete list of all Color Grade properties, see :ref:`effects_ref`."
