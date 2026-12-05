@@ -116,6 +116,38 @@ class TimelineClipboardTests(unittest.TestCase):
         self.app.updates.undo()
         self.assertEqual(self.store.get('clips'), before)
 
+    def test_copy_all_keyframes_pastes_origin_and_media_enables(self):
+        import openshot
+
+        source, target = self.store._data['clips']
+        defaults = json.loads(openshot.Clip().Json())
+        source = self.store._data['clips'][0] = {**defaults, **source}
+        values = {'origin_x': 0.1, 'origin_y': 0.2, 'has_video': 1.0, 'has_audio': 0.0}
+        for key, value in values.items():
+            source[key] = {'Points': [{'co': {'X': 1, 'Y': value}}]}
+            target[key] = defaults[key]
+
+        self.copy_items(self.timeline.MenuCopy.KEYFRAMES_ALL, clips=['C1'])
+        self.paste(clips=['C2'])
+        pasted = self.store.get('clips')[1]
+        for key in values:
+            with self.subTest(key=key):
+                self.assertEqual(pasted[key], source[key])
+
+    def test_copy_all_keyframes_keeps_target_fields_missing_from_source(self):
+        import openshot
+
+        source, target = self.store._data['clips']
+        defaults = json.loads(openshot.Clip().Json())
+        source = self.store._data['clips'][0] = {**defaults, **source}
+        source.pop('origin_y')
+        target_origin = {'Points': [{'co': {'X': 1, 'Y': 0.2}}]}
+        target['origin_y'] = target_origin
+
+        self.copy_items(self.timeline.MenuCopy.KEYFRAMES_ALL, clips=['C1'])
+        self.paste(clips=['C2'])
+        self.assertEqual(self.store.get('clips')[1]['origin_y'], target_origin)
+
     def test_transition_properties_paste_preserves_target_timing(self):
         before = copy.deepcopy(self.store._data['effects'])
         self.copy_items(self.timeline.MenuCopy.KEYFRAMES_BRIGHTNESS, transitions=['T1'])
