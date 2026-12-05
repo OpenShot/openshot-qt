@@ -318,6 +318,9 @@ Screen and webcam recording automatically use a supported H.264 hardware encoder
 Vulkan or other GPU encoders. Otherwise, OpenShot uses CPU encoding. Availability depends on your OpenShot build,
 graphics hardware, and driver. The Export window's encoder setting does not select the recording encoder.
 
+Intel's decoding safeguards for imported videos do not prevent supported GPU recording.
+See :ref:`gpu_intel_compatibility_ref`.
+
 Timeline preview during recording uses your :ref:`GPU processing preference <preferences_performance_ref>`.
 If recording is choppy, try :guilabel:`Half`, :guilabel:`Quarter`, or :guilabel:`Off` for the timeline Preview,
 or reduce the capture resolution or FPS. GPU video acceleration does not accelerate microphone audio processing.

@@ -101,7 +101,9 @@ Minimum Specifications
 - For factors related to real-time previews, see :ref:`playback_ref`.
 
 Vulkan acceleration needs compatible graphics hardware and drivers. CPU compatibility mode is available when
-GPU processing is unsupported. See :ref:`preferences_performance_ref` for these settings.
+GPU processing is unsupported. OpenShot automatically selects a usable device and can mix GPU and CPU work
+when a codec or driver needs a fallback. See :ref:`gpu_automatic_selection_ref` for selection behavior and
+:ref:`gpu_intel_compatibility_ref` for Intel decoding safeguards.
 
 License
 -------

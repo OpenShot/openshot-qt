@@ -184,6 +184,21 @@ Running this path also requires a compatible GPU and driver. Hardware decoding a
 build as well. Check :ref:`gpu_inspector_ref` for actual activity; compiling Vulkan support alone does not mean
 every processing stage uses the GPU.
 
+GPU Compatibility Testing
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+See :ref:`gpu_automatic_selection_ref` and :ref:`gpu_intel_compatibility_ref` for user-facing behavior.
+
+- ``ENABLE_INTEL_VULKAN_WORKAROUNDS`` defaults to ``ON`` in libopenshot. For controlled driver tests,
+  ``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` disables the safeguards; ``=1`` enables them regardless of the build
+  default. Rules apply to Intel Vulkan decoding outside macOS, based on codec and stream parameters rather
+  than driver version. Disabling them can cause incorrect pictures or crashes; remove the override afterward.
+- ``OPENSHOT_RENDER_BACKEND`` and ``OPENSHOT_VULKAN_DEVICE`` override saved preferences. Set them before launch
+  and restart between comparisons.
+- Collect :guilabel:`Copy Version Info`, driver and FFmpeg versions, a media sample, and Inspector results.
+  Compare default settings with CPU mode. Run libopenshot's reader recovery tests, which also work without
+  a physical GPU, alongside GPU-enabled tests.
+
 Language Bindings
 -----------------
 The ``libopenshot`` API is available in several languages through SWIG bindings.  Python is used by the
