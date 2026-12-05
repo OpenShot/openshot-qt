@@ -47,7 +47,7 @@ if PATH not in sys.path:
 
 from qt_api import QByteArray, QCoreApplication, QEvent, QKeySequence, Qt
 from qt_api import QContextMenuEvent, QMouseEvent, QPoint, QPointF, QRect, QTabBar
-from qt_api import QApplication, QDialog, QDockWidget, QMainWindow, QMenu, QStandardItem, QStandardItemModel
+from qt_api import QApplication, QDialog, QDockWidget, QMainWindow, QMenu, QStandardItem, QStandardItemModel, QUrl
 from qt_api import QObject, pyqtSignal, pyqtSlot
 
 from classes import qt_types
@@ -78,6 +78,9 @@ class DummySettings:
 
     def set(self, key, value):
         self.values[key] = value
+
+    def getDefaultPath(self, action):
+        return self.default_paths.get(action, "")
 
     def setDefaultPath(self, action, path):
         self.default_paths[action] = path
@@ -1527,6 +1530,62 @@ class MainWindowTests(unittest.TestCase):
 
     def test_open_project_success_loads_project_and_refreshes_ui(self):
         self._check_open_project_success()
+
+    def test_open_project_menu_confirms_discard_once(self):
+        module = self.main_window_module
+
+        for autosave_pending in (False, True):
+            with self.subTest(autosave_pending=autosave_pending):
+                project = types.SimpleNamespace(
+                    needs_save=lambda: True, read_project_candidate=Mock(return_value={}), load=Mock())
+                window = MagicMock(_autosave_job=object() if autosave_pending else None)
+                window.open_project.side_effect = lambda *args, **kwargs: module.MainWindow.open_project(
+                    window, *args, **kwargs)
+                window.OpenProjectSignal.emit.side_effect = window.open_project
+
+                with tempfile.TemporaryDirectory() as directory:
+                    path = os.path.join(directory, "selected.osp")
+                    with open(path, "w", encoding="utf-8") as stream:
+                        stream.write("{}")
+
+                    def select_project(_window, _caption, _directory, _filter, on_complete, **_kwargs):
+                        on_complete([QUrl.fromLocalFile(path)])
+
+                    with patch.object(self.app, "project", project), \
+                            patch.object(self.app, "updates", Mock()), \
+                            patch.object(module, "show_open_file_dialog", side_effect=select_project), \
+                            patch.object(module.QMessageBox, "question", return_value=module.QMessageBox.No) as question, \
+                            patch.object(module.QTimer, "singleShot") as timer:
+                        module.MainWindow.actionOpen_trigger(window)
+                        if autosave_pending:
+                            project.load.assert_not_called()
+                            delay, resume = timer.call_args.args
+                            self.assertEqual(delay, 50)
+                            window._autosave_job = None
+                            resume()
+
+                self.assertEqual(question.call_count, 1)
+                project.load.assert_called_once_with(
+                    QUrl.fromLocalFile(path).toLocalFile(), True, interactive=True, candidate={})
+                window.actionSave_trigger.assert_not_called()
+
+
+    def test_direct_open_project_still_confirms_unsaved_changes(self):
+        module = self.main_window_module
+        project = types.SimpleNamespace(
+            needs_save=lambda: True, read_project_candidate=Mock(return_value={}), load=Mock())
+        window = MagicMock(_autosave_job=None)
+        with tempfile.TemporaryDirectory() as directory:
+            path = os.path.join(directory, "selected.osp")
+            with open(path, "w", encoding="utf-8") as stream:
+                stream.write("{}")
+            with patch.object(self.app, "project", project), \
+                    patch.object(module.QMessageBox, "question", return_value=module.QMessageBox.Cancel) as question:
+                self.assertFalse(module.MainWindow.open_project(window, path))
+
+        question.assert_called_once()
+        project.load.assert_not_called()
+
 
     def test_open_project_accepts_uppercase_extension(self):
         self._check_open_project_success("existing.OSP")
