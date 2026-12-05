@@ -120,7 +120,9 @@ Help becomes more specific as you navigate commands::
    openshot-cli effects audiovisualization help --property background
 
 Group help explains workflows with examples; operation help describes arguments
-and behavior. ``--help`` is equivalent to trailing ``help``. All help commands
+and behavior. A standalone trailing ``help`` is equivalent to ``--help``.
+An option that takes a value, such as ``--text help``, keeps the literal word.
+Use ``--`` before a positional argument whose value is ``help``. All help commands
 work without an editing session.
 
 ``effects list`` shows the available effects with short descriptions.
