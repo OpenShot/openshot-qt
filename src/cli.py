@@ -761,6 +761,13 @@ def main(argv=None):
                 for key in ('path', 'mask', 'output'):
                     if key in params:
                         params[key] = str(Path(params[key]).expanduser().resolve())
+                for key in ('directory', 'save'):
+                    # Leave empty paths for the session's argument validation.
+                    if params.get(key):
+                        try:
+                            params[key] = str(Path(params[key]).expanduser().resolve())
+                        except RuntimeError as exc:
+                            raise CommandError('client_error', str(exc)) from exc
                 wait = params.pop('wait', False)
                 wait_timeout = params.pop('wait_timeout', 600)
                 record = select(args.session)

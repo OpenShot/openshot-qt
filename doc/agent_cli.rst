@@ -347,6 +347,9 @@ To update an existing file, explicitly allow replacement::
 
    openshot-cli project save "/home/me/Videos/My Project v2.osp" --overwrite
 
+Relative destinations for ``project save``, ``session close --save``, and
+``project collect`` are resolved from the CLI caller's working directory.
+
 Always supply the destination path. Saving an ``.osp`` does not package all your
 source footage into that file; keep the referenced media available when moving
 or reopening the project. To collect a portable copy into a new directory::
