@@ -278,8 +278,8 @@ see :ref:`cli_ref`. Start with ``openshot-qt --cli intro`` (or
 by the editing command and its options.
 
 The CLI supports shared GUI/headless sessions, graceful ``session close``,
-portable copies with ``project collect``, and runtime-checked export encoder
-selection. For review, choose timeline summaries, zoomed waveform views,
+portable copies with ``project collect``, preview preparation with
+``file optimize FILE_ID --wait``, and runtime-checked export encoder selection. For review, choose timeline summaries, zoomed waveform views,
 contact sheets, exact frame previews, or rendered video as appropriate; the
 CLI guide covers timing conventions and examples.
 

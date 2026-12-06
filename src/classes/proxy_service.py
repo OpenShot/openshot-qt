@@ -29,6 +29,10 @@ import copy
 import json
 import os
 import re
+import shutil
+import subprocess
+import tempfile
+from pathlib import Path
 import threading
 import uuid
 from concurrent.futures import ThreadPoolExecutor
@@ -710,6 +714,122 @@ class ProxyService(QObject):
                  pass
 
      def _build_proxy_reader(self, file_id, file_data):
+         """Keep native failures outside the editor and retry hardware jobs on CPU."""
+         from classes.agent.protocol import cli_command, cli_environment
+         from classes.thumbnail import GetThumbDeviceScale
+
+         self._raise_if_canceled(file_id)
+         source_path = absolute_media_path(file_data.get("path"))
+         if not source_path or not os.path.isfile(source_path):
+             raise RuntimeError("source file not found")
+         if str(file_data.get("media_type", "")).lower() != "video":
+             raise RuntimeError("only video files are supported in V1")
+         self._mark_running(file_id)
+         output_path = self._reserved_or_computed_proxy_output_path(file_id, file_data)
+         environment = cli_environment()
+         attempts = (False,) if environment.get("OPENSHOT_RENDER_BACKEND") == "cpu" else (True, False)
+         with tempfile.TemporaryDirectory(prefix="openshot-optimize-") as directory:
+             directory = Path(directory)
+             # Keep partial media on the destination filesystem for atomic publication.
+             partial = Path(output_path).with_name(".{}.{}.partial.mp4".format(
+                 Path(output_path).stem, uuid.uuid4().hex))
+             spec = {
+                 "file_id": file_id,
+                 "file_data": dict(file_data, path=source_path),
+                 "output_path": str(partial),
+                 "bounds": self._max_optimize_bounds(),
+                 "thumbnail_rate": self._thumbnail_prewarm_rate(),
+                 "thumbnail_directory": os.path.dirname(ThumbnailPathForFrame(file_id, 1)),
+                 "thumbnail_scale": GetThumbDeviceScale(),
+             }
+             try:
+                 for hardware in attempts:
+                     self._raise_if_canceled(file_id)
+                     spec["hardware"] = hardware
+                     (directory / "spec.json").write_text(json.dumps(spec), encoding="utf-8")
+                     status_path = directory / "status.json"
+                     if status_path.exists():
+                         status_path.unlink()
+                     env = dict(environment, QT_QPA_PLATFORM="offscreen")
+                     if not hardware:
+                         env["OPENSHOT_RENDER_BACKEND"] = "cpu"
+                     process = None
+                     try:
+                         with (directory / "worker.log").open("w", encoding="utf-8") as output:
+                             options = {"creationflags": subprocess.CREATE_NO_WINDOW} if os.name == "nt" else {}
+                             process = subprocess.Popen(  # nosec B603 - Known OpenShot entry point; no shell.
+                                 cli_command("--_optimize-worker", str(directory)),
+                                 stdin=subprocess.DEVNULL, stdout=output, stderr=output,
+                                 env=env, **options)
+                             while True:
+                                 self._raise_if_canceled(file_id)
+                                 try:
+                                     process.wait(timeout=0.1)
+                                     break
+                                 except subprocess.TimeoutExpired:
+                                     try:
+                                         status = json.loads(status_path.read_text(encoding="utf-8"))
+                                         self._update_progress(file_id, min(99, int(status.get("progress", 0))))
+                                     except (OSError, ValueError):
+                                         pass
+                         self._raise_if_canceled(file_id)
+                         status = json.loads(status_path.read_text(encoding="utf-8")) if status_path.exists() else {}
+                         if process.returncode != 0 or "result" not in status:
+                             detail = status.get("error") or "worker exited with code {}".format(process.returncode)
+                             raise RuntimeError(detail)
+                         result = status["result"]
+                         if not partial.is_file() or partial.stat().st_size == 0:
+                             raise RuntimeError("Optimize produced no video")
+                         # Publish only thumbnails from a successful attempt. A
+                         # terminated native worker may leave an incomplete PNG.
+                         for thumbnail in (directory / "thumbnails").glob("*.png"):
+                             self._raise_if_canceled(file_id)
+                             target = Path(spec["thumbnail_directory"]) / thumbnail.name
+                             temporary = target.with_name(".{}.{}.tmp".format(target.name, uuid.uuid4().hex))
+                             try:
+                                 target.parent.mkdir(parents=True, exist_ok=True)
+                                 shutil.copyfile(str(thumbnail), str(temporary))
+                                 os.replace(str(temporary), str(target))
+                             except OSError:
+                                 log.debug("Optimize Preview thumbnail publication failed", exc_info=1)
+                             finally:
+                                 if temporary.exists():
+                                     temporary.unlink()
+                         self._raise_if_canceled(file_id)
+                         os.replace(str(partial), output_path)
+                         result["path"] = output_path
+                         log.info("Optimize Preview completed file=%s encoder=%s", file_id, status.get("encoder"))
+                         self._update_progress(file_id, 100)
+                         return result
+                     except _ProxyJobCanceled:
+                         raise
+                     except Exception as exc:
+                         worker_log = directory / "worker.log"
+                         if worker_log.exists():
+                             log.debug("Optimize Preview worker file=%s: %s", file_id,
+                                       worker_log.read_text(encoding="utf-8", errors="replace")[-4000:])
+                         if not hardware:
+                             raise
+                         log.warning("Optimize Preview hardware attempt failed file=%s (%s); retrying on CPU", file_id, exc)
+                         self._update_progress(file_id, 0)
+                     finally:
+                         # Cancellation/shutdown must not wait for an unresponsive driver.
+                         if process is not None and process.poll() is None:
+                             process.terminate()
+                             try:
+                                 process.wait(timeout=3)
+                             except subprocess.TimeoutExpired:
+                                 process.kill()
+                                 process.wait()
+                         if partial.exists():
+                             partial.unlink()
+                         shutil.rmtree(str(directory / "thumbnails"), ignore_errors=True)
+             finally:
+                 if partial.exists():
+                     partial.unlink()
+
+     def _encode_proxy_reader(self, file_id, file_data, codec="libx264", output_path=None):
+         """Encode one attempt; called only inside the isolated worker."""
          self._raise_if_canceled(file_id)
          source_path = absolute_media_path(file_data.get("path"))
          if not source_path or not os.path.exists(source_path):
@@ -718,7 +838,7 @@ class ProxyService(QObject):
              raise RuntimeError("only video files are supported in V1")
 
          self._mark_running(file_id)
-         output_path = self._reserved_or_computed_proxy_output_path(file_id, file_data)
+         output_path = output_path or self._reserved_or_computed_proxy_output_path(file_id, file_data)
          try:
              self._raise_if_canceled(file_id)
              max_width, max_height = self._max_optimize_bounds()
@@ -740,17 +860,20 @@ class ProxyService(QObject):
                  target_width, target_height = self._scaled_dimensions(width, height, max_width, max_height)
                  fps = source_reader.get("fps", {"num": 30, "den": 1})
                  pixel_ratio = source_reader.get("pixel_ratio", {"num": 1, "den": 1})
+                 # Hardware rate control needs a real bitrate; CRF is x264-specific.
+                 fps_value = float(fps.get("num", 30)) / max(1, int(fps.get("den", 1)))
+                 bitrate = max(2000000, min(40000000, int(target_width * target_height * fps_value * 0.15)))
                  writer = openshot.FFmpegWriter(output_path)
                  writer.SetVideoOptions(
                      True,
-                     "libx264",
+                     codec,
                      openshot.Fraction(int(fps.get("num", 30)), int(fps.get("den", 1))),
                      target_width,
                      target_height,
                      openshot.Fraction(int(pixel_ratio.get("num", 1)), int(pixel_ratio.get("den", 1))),
                      False,
                      False,
-                     23,
+                     23 if codec == "libx264" else bitrate,
                  )
                  writer.PrepareStreams()
 
@@ -767,9 +890,11 @@ class ProxyService(QObject):
                      writer.PrepareStreams()
 
                  # Set CRF explicitly: SetVideoOptions alone leaves x264's default in use.
-                 writer.SetOption(openshot.VIDEO_STREAM, "crf", "23")
-                 writer.Open()
+                 if codec == "libx264":
+                     writer.SetOption(openshot.VIDEO_STREAM, "crf", "23")
+                 writer.SetOption(openshot.VIDEO_STREAM, "g", "12")
                  try:
+                     writer.Open()
                      max_frame = int(source_reader.get("video_length", 0) or 0)
                      if max_frame <= 0:
                          raise RuntimeError("invalid source frame count")
@@ -1159,8 +1284,11 @@ class ProxyService(QObject):
              frames.insert(0, 1)
          return sorted(set(frames))
 
+     def _thumbnail_path_for_frame(self, file_id, frame_number):
+         return ThumbnailPathForFrame(file_id, frame_number)
+
      def _save_prewarmed_thumbnail(self, frame, file_id, frame_number, rotate):
-         thumb_path = ThumbnailPathForFrame(file_id, frame_number)
+         thumb_path = self._thumbnail_path_for_frame(file_id, frame_number)
          if os.path.exists(thumb_path):
              return
          try:
