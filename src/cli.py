@@ -64,8 +64,8 @@ Inspect before editing
   Choose the project profile before building animations.
 
 Prepare slow footage for smoother editing
-  file optimize FILE_ID --wait creates an H.264 preview and pre-generates
-  thumbnails. Save afterward; final exports still use the originals.
+  file optimize FILE_ID --wait creates an H.264 preview and
+  pre-generates thumbnails. Save afterward; exports use originals.
 
 Keep the two clocks straight
   Position is timeline time; start/end trim the source footage.
