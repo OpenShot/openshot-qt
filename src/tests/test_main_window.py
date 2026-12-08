@@ -1802,12 +1802,12 @@ class MainWindowTests(unittest.TestCase):
         self.assertNotIn(fake_window.dockProperties, fake_window.tabifiedDockWidgets(fake_window.dockFiles))
         self.assertFalse(fake_window.dockProperties.isHidden())
 
-    def test_gpu_inspector_redocks_after_simple_and_color_view_changes(self):
+    def test_gpu_inspector_and_new_docks_reopen_in_all_builtin_views(self):
         from unittest.mock import Mock
         from windows.views.gpu_metrics import GpuPreviewSegments
         window = QMainWindow()
         for name in ('Files', 'Transitions', 'Effects', 'Emojis', 'Properties', 'Video',
-                     'Timeline', 'LumaWaveform', 'Histogram', 'Vectorscope'):
+                     'Timeline', 'LumaWaveform', 'Histogram', 'Vectorscope', 'AudioRecording'):
             dock = QDockWidget(name, window)
             dock.setObjectName('dock' + name)
             setattr(window, 'dock' + name, dock)
@@ -1816,6 +1816,12 @@ class MainWindowTests(unittest.TestCase):
         window._set_active_custom_view_id = Mock()
         window._set_active_builtin_view = Mock()
         window.style_dock_widgets = Mock()
+        window._ensure_audio_recording_dock_content = Mock()
+        window._apply_simple_view_layout = types.MethodType(
+            self.main_window_module.MainWindow._apply_simple_view_layout, window)
+        optional = QDockWidget('New optional panel', window)
+        optional.setObjectName('dockNewOptionalPanel')
+        window.addDockWidget(Qt.RightDockWidgetArea, optional)
         measurements = Mock()
         measurements.snapshot.return_value = {}
         badge = GpuPreviewSegments(measurements, lambda text: text, window, window)
@@ -1827,9 +1833,15 @@ class MainWindowTests(unittest.TestCase):
             badge.mouseReleaseEvent(event)
             dock = window.gpuMetricsDock
             window.style_dock_widgets.assert_called()
+            badge.mouseReleaseEvent(event)
+            self.assertTrue(dock.isHidden())
+            badge.mouseReleaseEvent(event)
+            self.assertFalse(dock.isHidden())
             for layout in (self.main_window_module.MainWindow._apply_simple_view_layout,
-                           self.main_window_module.MainWindow.actionColor_Grade_View_trigger):
+                           self.main_window_module.MainWindow.actionColor_Grade_View_trigger,
+                           self.main_window_module.MainWindow.actionAudio_Recording_View_trigger):
                 for reopen in (lambda: badge.mouseReleaseEvent(event), dock.toggleViewAction().trigger):
+                    optional.setFloating(True)
                     layout(window)
                     self.assertTrue(dock.isHidden())
                     reopen()
@@ -1837,6 +1849,10 @@ class MainWindowTests(unittest.TestCase):
                     self.assertEqual(window.dockWidgetArea(dock), Qt.RightDockWidgetArea)
                     self.assertFalse(dock.isFloating())
                     self.assertFalse(dock.isHidden())
+                    self.assertTrue(optional.isHidden())
+                    optional.toggleViewAction().trigger()
+                    self.assertFalse(optional.isHidden())
+                    self.assertNotEqual(window.dockWidgetArea(optional), Qt.NoDockWidgetArea)
             dock.setFloating(True)
             dock.hide()
             badge.mouseReleaseEvent(event)

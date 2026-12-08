@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:23
+#: ../preferences.rst:23
 msgid "Preferences"
 msgstr "偏好設定"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:25
+#: ../preferences.rst:25
 msgid ""
 "The Preferences window contains many important settings and configuration "
 "options for OpenShot. They can be found in the top menu under "
@@ -36,7 +36,7 @@ msgstr ""
 " 才會生效。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:29
+#: ../preferences.rst:29
 msgid ""
 "NOTE: Some features such as `Animated Titles` and `external SVG editing` "
 "require setting the paths for **Blender** and **Inkscape** under the General"
@@ -47,149 +47,138 @@ msgstr ""
 "的路徑。如果您發現音訊播放問題，例如音訊漂移，可能需要在「預覽」標籤中調整音訊設定。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:36
+#: ../preferences.rst:36
 msgid "General"
 msgstr "一般"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:40
+#: ../preferences.rst:40
 msgid ""
 "The General tab of the Preferences window allows you to modify the settings "
 "that apply to OpenShot as a whole."
 msgstr "偏好設定視窗中的「一般」標籤允許您修改適用於整個 OpenShot 的設定。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:46 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:191
-#: ../doc/preferences.rst:248 ../doc/preferences.rst:295
-#: ../doc/preferences.rst:325 ../doc/preferences.rst:381
-#: ../doc/preferences.rst:420
+#: ../preferences.rst:46 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:195 ../preferences.rst:252 ../preferences.rst:335
+#: ../preferences.rst:370 ../preferences.rst:464 ../preferences.rst:503
 msgid "Setting"
 msgstr "設定"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:47 ../doc/preferences.rst:50
-#: ../doc/preferences.rst:109 ../doc/preferences.rst:111
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:172
-#: ../doc/preferences.rst:192 ../doc/preferences.rst:248
-#: ../doc/preferences.rst:421
+#: ../preferences.rst:47 ../preferences.rst:50 ../preferences.rst:109
+#: ../preferences.rst:112 ../preferences.rst:171 ../preferences.rst:173
+#: ../preferences.rst:196 ../preferences.rst:252 ../preferences.rst:504
 msgid "Default"
 msgstr "預設"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:48 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:193
-#: ../doc/preferences.rst:295 ../doc/preferences.rst:326
-#: ../doc/preferences.rst:381 ../doc/preferences.rst:401
-#: ../doc/preferences.rst:422
+#: ../preferences.rst:48 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:197 ../preferences.rst:335 ../preferences.rst:371
+#: ../preferences.rst:464 ../preferences.rst:484 ../preferences.rst:505
 msgid "Description"
 msgstr "描述"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:49
+#: ../preferences.rst:49
 msgid "Language"
 msgstr "語言"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:51
+#: ../preferences.rst:51
 msgid "Choose your preferred language for OpenShot menus and windows"
 msgstr "選擇您偏好的 OpenShot 選單和視窗語言"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:52
+#: ../preferences.rst:52
 msgid "Default Theme"
 msgstr "預設主題"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:53
+#: ../preferences.rst:53
 msgid "Cosmic Dusk"
 msgstr "宇宙暮光"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:54
-#, fuzzy
+#: ../preferences.rst:54
 msgid "Choose your theme for OpenShot"
-msgstr "選擇 OpenShot 的主題，Light、Dark 或無"
+msgstr "選擇 OpenShot 主題"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:55
+#: ../preferences.rst:55
 msgid "User Interface Scale"
 msgstr "使用者介面縮放比例"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:56
+#: ../preferences.rst:56
 msgid "100%"
 msgstr "100%"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:57
+#: ../preferences.rst:57
 msgid ""
 "Choose a preset UI scaling factor for larger or smaller interface elements"
 msgstr "選擇預設的介面縮放比例，以調整介面元素的大小"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:58
-#, fuzzy
+#: ../preferences.rst:58
 msgid "Default Profile"
-msgstr "預設影片設定檔"
+msgstr "預設設定檔"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:59
-#, fuzzy
+#: ../preferences.rst:59
 msgid "HD 720p 30 fps"
-msgstr "HD 720P 30 fps"
+msgstr "HD 720p 30 fps"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:60
-#, fuzzy
+#: ../preferences.rst:60
 msgid "Select the default profile for new projects and exports"
-msgstr "選擇預覽和匯出預設的設定檔"
+msgstr "選擇新專案與匯出的預設設定檔"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:61
+#: ../preferences.rst:61
 msgid "Blender Command (path)"
 msgstr "Blender 指令（路徑）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:62
+#: ../preferences.rst:62
 msgid "blender"
 msgstr "blender"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:63
+#: ../preferences.rst:63
 msgid "The path to the binary for Blender (version 5.0+)"
 msgstr "Blender 執行檔的路徑（版本 5.0 以上）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:64
+#: ../preferences.rst:64
 msgid "Advanced Title Editor (path)"
 msgstr "進階標題編輯器（路徑）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:65
+#: ../preferences.rst:65
 msgid "inkscape"
 msgstr "inkscape"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:66
+#: ../preferences.rst:66
 msgid "The path to the binary for Inkscape"
 msgstr "Inkscape 執行檔的路徑"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:69
+#: ../preferences.rst:69
 msgid "Themes"
 msgstr "主題"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:70
+#: ../preferences.rst:70
 msgid ""
 "OpenShot comes with 3 standard themes, which change the look and feel of the"
 " program."
 msgstr "OpenShot 內建三種標準主題，可改變程式的外觀與風格。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:72
-#, fuzzy
+#: ../preferences.rst:72
 msgid ""
 "**Cosmic Dusk:** [Default Theme] A bluish theme with a more modern UI "
 "design, enhancing the visual aesthetics of the editor. This theme features "
@@ -197,11 +186,11 @@ msgid ""
 "feel. It combines modern aesthetics with functionality, offering a fresh and"
 " visually appealing workspace for video editing."
 msgstr ""
-"**Cosmic Dusk：** "
-"一款帶有藍色色調的現代化介面主題，提升編輯器的視覺美感。此主題融合藍色與紫色調，賦予介面當代且充滿活力的感覺，結合現代美學與功能性，提供新穎且吸引人的影片編輯工作空間。"
+"**Cosmic Dusk：** [預設主題] 一款帶有藍色色調且更現代化 UI "
+"設計的主題，提升編輯器的視覺美感。此主題融合藍色與紫色調，賦予介面當代且充滿活力的感覺。結合現代美學與功能性，提供新穎且視覺吸引的影片編輯工作區。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:73
+#: ../preferences.rst:73
 msgid ""
 "**Humanity Dark:** A dark theme with dark gray tones, providing a modern and"
 " sleek look. This theme is designed for users who prefer working in low-"
@@ -213,7 +202,7 @@ msgstr ""
 "一款帶有深灰色調的深色主題，提供現代且流暢的外觀。此主題專為喜歡在低光環境下工作或偏好較為內斂且專業外觀的使用者設計。深灰色背景可減少眩光與眼睛疲勞，適合長時間編輯使用。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:74
+#: ../preferences.rst:74
 msgid ""
 "**Retro:** A light theme that offers a classic and clean appearance. This "
 "theme uses light gray and white tones, making it ideal for users who prefer "
@@ -223,12 +212,12 @@ msgstr ""
 "**Retro：** 一款明亮主題，呈現經典且乾淨的外觀。此主題使用淺灰與白色調，適合喜歡明亮且高對比介面的使用者，尤其在光線充足的環境中，視覺舒適。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:79
+#: ../preferences.rst:79
 msgid "Restoring Defaults"
 msgstr "還原預設值"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:80
+#: ../preferences.rst:80
 msgid ""
 "In OpenShot, each preferences category (or tab) in the Preferences window "
 "has a **Restore Defaults** button that allows you to easily reset the values"
@@ -240,7 +229,7 @@ msgstr ""
 "按鈕，讓您輕鬆重設該類別的設定。此功能特別適合只想重設部分偏好設定（如鍵盤快速鍵），而不影響其他自訂設定時使用。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:84
+#: ../preferences.rst:84
 msgid ""
 "**Where to Find the Restore Defaults Button:** Each category or tab in the "
 "Preferences window has a **Restore Defaults** button located in the bottom "
@@ -252,7 +241,7 @@ msgstr ""
 "按鈕。按鈕名稱會根據您所在的類別更新。例如，在「鍵盤」標籤時，按鈕會顯示 **還原預設值：鍵盤** 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:89
+#: ../preferences.rst:89
 msgid ""
 "**How It Works:** Only the settings in the currently selected category will "
 "be restored to their default values. This selective restoration makes it "
@@ -260,7 +249,7 @@ msgid ""
 msgstr "**運作方式：** 只有目前選取類別的設定會被還原為預設值。此選擇性還原讓您輕鬆重設特定偏好設定，而不影響其他設定。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:93
+#: ../preferences.rst:93
 msgid ""
 "**Tip for Beginners:** - If you're not sure about a change you've made in a "
 "particular category, don’t hesitate to use the **Restore Defaults** button. "
@@ -270,102 +259,112 @@ msgstr ""
 "**新手提示：** 如果不確定某個類別的變更，請放心使用 **還原預設值** 按鈕。這是撤銷變更並回復該類別預設設定的簡單方法，不會影響整體設定。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:99
+#: ../preferences.rst:99
 msgid "Timeline"
 msgstr "時間軸"
 
-#: ../doc/preferences.rst:103
+#: ../preferences.rst:103
 msgid ""
 "The Timeline tab controls default timeline behavior and clip/transition "
 "insertion defaults."
 msgstr "時間軸標籤控制預設的時間軸行為及剪輯/轉場插入預設值。"
 
-#: ../doc/preferences.rst:111 ../doc/preferences.rst:128
+#: ../preferences.rst:111
+msgid "Default Number of Tracks"
+msgstr "預設軌道數量"
+
+#: ../preferences.rst:111
+msgid "5"
+msgstr "5"
+
+#: ../preferences.rst:111
+msgid "Number of tracks in a new project"
+msgstr "新專案中的軌道數量"
+
+#: ../preferences.rst:112 ../preferences.rst:129
 msgid "Track Size"
 msgstr "軌道大小"
 
-#: ../doc/preferences.rst:111
+#: ../preferences.rst:112
 msgid "Theme-specific track sizing: Minimal, Compact, Default, or Relaxed"
 msgstr "主題特定的軌道大小：最小、緊湊、預設或寬鬆"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail Style"
 msgstr "縮圖樣式"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Entire Clip"
 msgstr "整個剪輯"
 
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail density for the timeline"
 msgstr "時間軸縮圖密度"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Image Length (seconds)"
 msgstr "圖片長度（秒）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113 ../doc/preferences.rst:114
+#: ../preferences.rst:114 ../preferences.rst:115
 msgid "10.00"
 msgstr "10.00"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Default duration for still images added to the timeline"
 msgstr "加入時間軸的靜態圖片預設持續時間"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
-#, fuzzy
+#: ../preferences.rst:115
 msgid "Transition Length (seconds)"
-msgstr "圖片長度（秒）"
+msgstr "轉場長度（秒）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
+#: ../preferences.rst:115
 msgid "Default duration for newly added transitions"
 msgstr "新加入轉場的預設持續時間"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Waveform Samples (per second)"
 msgstr "波形取樣（每秒）"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "200"
 msgstr "200"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Detail stored for new peak/RMS timeline waveforms (20–400)"
 msgstr "新峰值/RMS時間軸波形儲存的細節（20–400）"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Auto Keyframes on Startup"
 msgstr "啟動時自動關鍵影格"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:116 ../doc/preferences.rst:117
-#: ../doc/preferences.rst:250 ../doc/preferences.rst:433
-#: ../doc/preferences.rst:439
+#: ../preferences.rst:117 ../preferences.rst:118 ../preferences.rst:254
+#: ../preferences.rst:516 ../preferences.rst:522
 msgid "Enabled"
 msgstr "已啟用"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Start OpenShot with automatic keyframing enabled"
 msgstr "啟動 OpenShot 時啟用自動關鍵影格"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Auto-Transition (overlap clips)"
 msgstr "自動轉場（剪輯重疊）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Automatically create transitions when clips overlap"
 msgstr "當剪輯重疊時自動建立轉場"
 
-#: ../doc/preferences.rst:120
+#: ../preferences.rst:121
 msgid ""
 "**Auto Keyframes on Startup** chooses whether your edits automatically "
 "create keyframes when OpenShot opens. Turn it off if you prefer to place "
@@ -376,37 +375,37 @@ msgstr ""
 "**啟動時自動關鍵影格** 選擇在 OpenShot 開啟時是否自動為您的編輯建立關鍵影格。如果您偏好自行放置關鍵影格，請將其關閉。此變更將於下次開啟 "
 "OpenShot 時生效。您仍可使用時間軸上的自動關鍵影格按鈕，在編輯時切換模式，而不改變啟動時的偏好設定。"
 
-#: ../doc/preferences.rst:130
+#: ../preferences.rst:131
 msgid ""
 "Choose **Preferences → Timeline → Track Size** to control how many tracks "
 "fit vertically in the timeline:"
 msgstr "選擇 **偏好設定 → 時間軸 → 軌道大小** 以控制時間軸中垂直可容納的軌道數量："
 
-#: ../doc/preferences.rst:133
+#: ../preferences.rst:134
 msgid ""
 "**Minimal:** Fit the most tracks on screen, useful for large projects with "
 "many video, audio, and overlay layers."
 msgstr "**最小：** 在畫面上容納最多軌道，適用於包含許多影片、音訊及覆疊層的大型專案。"
 
-#: ../doc/preferences.rst:135
+#: ../preferences.rst:136
 msgid ""
 "**Compact:** Show more tracks while leaving a little more room for clip "
 "content and track controls than Minimal."
 msgstr "**緊湊：** 顯示更多軌道，同時比最小模式留出更多剪輯內容和軌道控制的空間。"
 
-#: ../doc/preferences.rst:137
+#: ../preferences.rst:138
 msgid ""
 "**Default:** Use the theme's original track height, matching the layout "
 "before changing this preference."
 msgstr "**預設：** 使用主題原始的軌道高度，與更改此偏好設定前的佈局相符。"
 
-#: ../doc/preferences.rst:139
+#: ../preferences.rst:140
 msgid ""
 "**Relaxed:** Give clips, thumbnails, and controls more vertical room when "
 "working with fewer tracks."
 msgstr "**寬鬆：** 在軌道較少時，為剪輯、縮圖和控制項提供更多垂直空間。"
 
-#: ../doc/preferences.rst:142
+#: ../preferences.rst:143
 msgid ""
 "Sizes are theme-specific; Cosmic Dusk offers the shortest Minimal tracks. "
 "Track gaps, clip and transition heights, and keyframe panel rows adapt with "
@@ -416,7 +415,7 @@ msgstr ""
 "大小依主題而異；Cosmic Dusk "
 "提供最短的最小軌道。軌道間距、剪輯與轉場高度，以及關鍵影格面板列數會隨所選大小調整。最小與緊湊模式將軌道控制項置於軌道名稱旁。"
 
-#: ../doc/preferences.rst:146
+#: ../preferences.rst:147
 msgid ""
 "Changes take effect immediately without restarting OpenShot. This is an "
 "application preference: it changes the timeline display, not your project's "
@@ -426,7 +425,7 @@ msgstr ""
 "變更會立即生效，無需重新啟動 OpenShot。這是應用程式偏好設定：它改變時間軸顯示，而非您的專案剪輯或匯出影片。隨時選擇 **預設** "
 "以還原目前主題的原始大小。"
 
-#: ../doc/preferences.rst:151
+#: ../preferences.rst:152
 msgid ""
 "Try Minimal or Compact to compare layers with less vertical scrolling. Use "
 "Relaxed when you want larger thumbnails. Track Size changes vertical space; "
@@ -437,11 +436,11 @@ msgstr ""
 "**縮圖樣式** 則獨立控制縮圖在每個剪輯上的分布。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:159
+#: ../preferences.rst:160
 msgid "Preview"
 msgstr "預覽"
 
-#: ../doc/preferences.rst:163
+#: ../preferences.rst:164
 msgid ""
 "The Preview tab of the Preferences window controls real-time preview audio "
 "behavior, including device selection, sample rate, channels, buffering, and "
@@ -449,183 +448,185 @@ msgid ""
 msgstr "偏好設定視窗的預覽分頁控制即時預覽音訊行為，包括裝置選擇、取樣率、聲道、緩衝和播放音量。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Playback Audio Device"
 msgstr "播放音訊裝置"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Audio output device used during preview playback"
 msgstr "預覽播放時使用的音訊輸出裝置"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
+#: ../preferences.rst:174
 msgid "Default Audio Sample Rate"
 msgstr "預設音訊取樣率"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "48000"
-msgstr "44100"
+msgstr "48000"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "Default preview sample rate"
-msgstr "預設音訊取樣率"
+msgstr "預設預覽取樣率"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default Audio Channels"
 msgstr "預設音訊聲道"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Stereo (2 Channel)"
 msgstr "立體聲（2 聲道）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default preview channel layout"
 msgstr "預設預覽聲道配置"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Playback Audio Buffer Size"
 msgstr "播放音訊緩衝區大小"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "512"
 msgstr "512"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Audio samples buffered before playback begins (128 to 4096)"
 msgstr "播放開始前緩衝的音訊樣本數（128 至 4096）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Volume"
 msgstr "音量"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "75"
 msgstr "75"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Preview playback volume percentage"
 msgstr "預覽播放音量百分比"
 
-#: ../doc/preferences.rst:182
+#: ../preferences.rst:183
 msgid "Optimize"
 msgstr "優化"
 
-#: ../doc/preferences.rst:184
+#: ../preferences.rst:-1
+msgid "Optimize preferences for creating smaller preview copies"
+msgstr "優化偏好設定以建立較小的預覽副本"
+
+#: ../preferences.rst:188
 msgid ""
 "The Optimize tab controls automatic suggestions and the smaller preview "
 "copies used for smoother editing. Original files and export quality stay "
 "unchanged."
 msgstr "優化分頁控制自動建議及用於更流暢編輯的較小預覽副本。原始檔案與匯出品質保持不變。"
 
-#: ../doc/preferences.rst:194
+#: ../preferences.rst:198
 msgid "Auto-Optimize"
 msgstr "自動優化"
 
-#: ../doc/preferences.rst:195
+#: ../preferences.rst:199
 msgid "Ask"
 msgstr "詢問"
 
-#: ../doc/preferences.rst:196
+#: ../preferences.rst:200
 msgid ""
 "Choose Ask, Always, or Never as the default for projects without a saved "
 "Auto-Optimize choice."
 msgstr "為未保存自動優化選擇的專案設定預設值：詢問、總是或從不。"
 
-#: ../doc/preferences.rst:197
+#: ../preferences.rst:201
 msgid "Auto-Optimize Threshold"
 msgstr "自動優化門檻"
 
-#: ../doc/preferences.rst:198
+#: ../preferences.rst:202
 msgid "200 ms"
 msgstr "200 毫秒"
 
-#: ../doc/preferences.rst:199
+#: ../preferences.rst:203
 msgid ""
 "Videos qualify when their first thumbnail frame takes longer than this to "
 "generate. Lower values include more videos; higher values include fewer."
 msgstr "當影片第一個縮圖影格生成時間超過此值時即符合資格。較低值包含更多影片；較高值包含較少。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:200
+#: ../preferences.rst:204
 msgid "Concurrent Optimize Jobs"
 msgstr "同時優化工作數"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:201
+#: ../preferences.rst:205
 msgid "2"
 msgstr "2"
 
-#: ../doc/preferences.rst:202
+#: ../preferences.rst:206
 msgid "Number of videos OpenShot can optimize at the same time."
 msgstr "OpenShot 可同時優化的影片數量。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:203
+#: ../preferences.rst:207
 msgid "Optimized Preview Resolution"
 msgstr "優化預覽解析度"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:204
+#: ../preferences.rst:208
 msgid "1280x720"
 msgstr "1280x720"
 
-#: ../doc/preferences.rst:205
+#: ../preferences.rst:209
 msgid "Maximum resolution used for optimized preview copies."
 msgstr "用於優化預覽副本的最大解析度。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:206
+#: ../preferences.rst:210
 msgid "Thumbnail Preload Rate / second"
 msgstr "縮圖預載速率／秒"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:207
+#: ../preferences.rst:211
 msgid "4"
 msgstr "4"
 
-#: ../doc/preferences.rst:208
+#: ../preferences.rst:212
 msgid ""
 "Number of thumbnail preview frames per second pre-generated while optimizing"
 " a video."
 msgstr "優化影片時預先產生的每秒縮圖預覽影格數。"
 
-#: ../doc/preferences.rst:210
+#: ../preferences.rst:214
 msgid "The :guilabel:`Auto-Optimize` choices work as follows:"
 msgstr ":guilabel:`自動優化` 選項的運作方式如下："
 
-#: ../doc/preferences.rst:212
+#: ../preferences.rst:216
 msgid ""
 ":guilabel:`Ask`: show a banner when qualifying videos are found. Accepting "
 "enables automatic optimization for that project; dismissing remembers your "
 "decision."
-msgstr ":guilabel:`詢問`\\ ：當找到符合資格的影片時顯示橫幅。接受則啟用該專案的自動優化；關閉則記住您的決定。"
+msgstr ":guilabel:`詢問` \\ ：當找到符合資格的影片時顯示橫幅。接受則啟用該專案的自動優化；關閉則記住您的決定。"
 
-#: ../doc/preferences.rst:214
+#: ../preferences.rst:218
 msgid ""
 ":guilabel:`Always`: automatically optimize qualifying videos without a "
 "banner."
-msgstr ":guilabel:`總是`\\ ：自動優化符合資格的影片，且不顯示橫幅。"
+msgstr ":guilabel:`總是` \\ ：自動優化符合資格的影片，且不顯示橫幅。"
 
-#: ../doc/preferences.rst:215
+#: ../preferences.rst:219
 msgid ""
 ":guilabel:`Never`: do not show the banner or start automatic optimization."
-msgstr ":guilabel:`從不`\\ ：不顯示橫幅，也不啟動自動優化。"
+msgstr ":guilabel:`從不` \\ ：不顯示橫幅，也不啟動自動優化。"
 
-#: ../doc/preferences.rst:217
+#: ../preferences.rst:221
 msgid ""
 "These are defaults, not overrides of saved project choices. For example, "
 "selecting :guilabel:`Never` here does not turn off a project where you "
@@ -634,9 +635,9 @@ msgid ""
 "available with every preference."
 msgstr ""
 "這些是預設值，並非覆寫已保存的專案選擇。例如，此處選擇 :guilabel:`從不` 不會關閉您已在專案中啟用的 :menuselection:`檔案 "
-"--> 自動優化`\\ 。請使用該選單項目更改目前專案設定。每個偏好設定仍可使用手動優化。"
+"--> 自動優化` \\ 。請使用該選單項目更改目前專案設定。每個偏好設定仍可使用手動優化。"
 
-#: ../doc/preferences.rst:222
+#: ../preferences.rst:226
 msgid ""
 "The threshold is measured in milliseconds (**ms**). With the default **200 "
 "ms**, a video with a recorded time of 350 ms qualifies, while one with a "
@@ -644,10 +645,10 @@ msgid ""
 " without decoding videos again; it does not cancel jobs already queued or "
 "running."
 msgstr ""
-"門檻以毫秒（\\ **ms**\\ ）為單位。預設 **200 ms** 時，錄製時間為 350 ms 的影片符合資格，而 50 ms "
+"門檻以毫秒（\\ **ms** \\ ）為單位。預設 **200 ms** 時，錄製時間為 350 ms 的影片符合資格，而 50 ms "
 "的則不符合。更改門檻會重新評估現有時間，而無需重新解碼影片；不會取消已排隊或正在執行的工作。"
 
-#: ../doc/preferences.rst:227
+#: ../preferences.rst:231
 msgid ""
 "The timing comes from normal thumbnail generation. Older projects without "
 "saved timings are checked in the background, one small thumbnail at a time, "
@@ -661,12 +662,12 @@ msgstr ""
 " :ref:`optimize_ref` 了解橫幅、狀態指示器及手動優化選項。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:236
+#: ../preferences.rst:240
 msgid "Autosave"
 msgstr "自動儲存"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:240
+#: ../preferences.rst:244
 msgid ""
 "Autosave is a feature in OpenShot which automatically saves the current "
 "changes to your project after a specific number of minutes, helping to "
@@ -676,47 +677,47 @@ msgstr ""
 "自動儲存是 OpenShot 的一項功能，會在特定分鐘數後自動儲存您專案的當前變更，有助於降低因當機、凍結或使用者錯誤而導致資料遺失的風險或影響。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:250
+#: ../preferences.rst:254
 msgid "Enable Autosave"
 msgstr "啟用自動儲存"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "Autosave Interval (minutes)"
 msgstr "自動儲存間隔（分鐘）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "History Limit (# of undo/redo)"
 msgstr "歷史紀錄限制（復原/重做次數）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "15"
 msgstr "15"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "Recovery Limit (# of project copies)"
 msgstr "復原限制（專案備份數量）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "30"
 msgstr "30"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:257
+#: ../preferences.rst:261
 msgid "Recovery"
 msgstr "復原"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:259
+#: ../preferences.rst:263
 msgid ""
 "**Before each save**, a compressed ``*.zip`` copy of the current project is "
 "saved in the recovery folder, to further reduce the risk of data loss. The "
@@ -727,27 +728,89 @@ msgstr ""
 "``~/.openshot_qt/recovery/`` 或 "
 "``C:\\Users\\USERNAME\\.openshot_qt\\recovery`` 。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:263
+#: ../preferences.rst:267
 msgid ""
-"To recover a corrupt or broken ``*.osp`` project file, use the "
-":guilabel:`File->Recovery` menu on the main window after opening your "
-"project. If available, a list of matching project versions from the recovery"
-" folder are listed in chronological order (most recent one at the top). This"
-" will automatically rename your current project file to ``{project-"
-"name}-{time}-backup.osp``, and replace it with the recovery project file. "
-"You can repeat this process until you find the correct recovery project. "
-"NOTE: If for some unexpected reason the recovery process fails, you can "
-"always rename the \"-backup.osp\" file to the original project file name to "
-"restore it."
+"When a project cannot open, choose :guilabel:`Repair Project` or select a "
+"dated backup and choose :guilabel:`Restore Backup`. Both actions operate "
+"from the same dialog. If there are no matching backups, the list says "
+":guilabel:`No backups available` and Restore Backup is disabled."
 msgstr ""
-"若要復原損壞的 ``*.osp`` 專案檔，請在開啟專案後使用主視窗的 :guilabel:` 檔案->復原` "
-"功能。若有可用的復原版本，會依時間順序（最新在上方）列出復原資料夾中的匹配專案版本。此操作會自動將您目前的專案檔重新命名為 ``{project-"
-"name}-{time}-backup.osp`` "
-"，並以復原專案檔取代。您可以重複此程序直到找到正確的復原專案。注意：若復原過程意外失敗，您也可以將「-backup.osp」檔案重新命名為原專案檔名以還原。"
+"當專案無法開啟時，請選擇 :guilabel:`修復專案` 或選擇有日期的備份並選擇 "
+":guilabel:`還原備份`。兩者皆在同一對話框操作。若無符合的備份，列表會顯示 :guilabel:`無可用備份`，且還原備份功能會被停用。"
+
+#: ../preferences.rst:272
+msgid ""
+"A failed attempt displays its error in this dialog. Repair is disabled after"
+" a failed repair; a failed backup is disabled while other backups remain "
+"selectable. Write failures keep the options available for retry. Cancel "
+"closes the dialog."
+msgstr ""
+"失敗的嘗試會在此對話框顯示錯誤訊息。修復失敗後修復功能會被停用；備份失敗時，其他備份仍可選擇，失敗的備份則被停用。寫入失敗時，選項仍可重試。取消會關閉對話框。"
+
+#: ../preferences.rst:276
+msgid ""
+"A successful attempt creates a **separate project** with an automatically "
+"chosen, unused filename beside the original and attempts to open it. There "
+"is no filename picker or success confirmation. Repairs show a modeless "
+"report of their changes, including omitted incomplete clips, while the user "
+"can continue editing. The report is resizable and scrolls vertically through"
+" long lists; Close stays outside the scrolling area."
+msgstr ""
+"成功的嘗試會建立一個 "
+"**獨立專案**，使用自動選擇且未使用的檔名，並嘗試開啟它。沒有檔名選擇器或成功確認。修復會顯示非模態的變更報告，包括省略的不完整剪輯，使用者可繼續編輯。報告可調整大小並垂直滾動長列表；關閉按鈕固定在滾動區域外。"
+
+#: ../preferences.rst:283
+msgid ""
+"Repairs can remove a UTF-8 byte-order mark, trailing commas outside strings,"
+" or incomplete clip records, and quote damaged keys in OpenShot 2.6.0 "
+"projects. They can also discard invalid waveform caches, which can be "
+"regenerated, and repair filename quote escaping when exactly one corrected "
+"path identifies an existing file. Missing or ambiguous files prevent "
+"filename repair."
+msgstr ""
+"修復可移除 UTF-8 位元組順序標記、字串外的尾隨逗號或不完整的剪輯紀錄，並為 OpenShot 2.6.0 "
+"專案中損壞的鍵加上引號。也能丟棄無效的波形快取（可重新生成），並在只有一個修正路徑對應現有檔案時修復檔名引號轉義。缺失或模糊的檔案會阻止檔名修復。"
+
+#: ../preferences.rst:289
+msgid ""
+"For damaged undo/redo entries, repair retains the reachable recent actions "
+"in each stack, truncating at the damaged transaction without splitting "
+"transactions. If the history JSON is unreadable but the preceding current "
+"project fields are complete, repair discards history and the unreadable "
+"remainder of the file. The report explains this loss; current clips are not "
+"reconstructed from history."
+msgstr ""
+"對於損壞的復原/重做紀錄，修復會保留每個堆疊中可達的近期動作，並在損壞的交易處截斷，且不拆分交易。若歷史 JSON "
+"無法讀取，但前面的當前專案欄位完整，修復會捨棄歷史及檔案中無法讀取的部分。報告會說明此損失；目前剪輯不會從歷史重建。"
+
+#: ../preferences.rst:295
+msgid ""
+"This does not establish that omitted clips are unrecoverable by other means,"
+" or that all remaining edits and media will work. Check the timeline, relink"
+" missing media, and test playback and export. A project backup cannot "
+"restore deleted media. Recovery copies may also be incomplete, damaged, or "
+"missing recent changes."
+msgstr ""
+"這並不表示被省略的剪輯無法透過其他方式恢復，或所有剩餘的編輯和媒體都能正常運作。請檢查時間軸、重新連結遺失的媒體，並測試播放與匯出。專案備份無法還原已刪除的媒體。恢復副本也可能不完整、損壞或缺少最近的變更。"
+
+#: ../preferences.rst:300
+msgid ""
+"The :guilabel:`File->Recovery` menu uses the same backup matching and dates,"
+" and also chooses a separate filename automatically. Older archives identify"
+" projects by filename rather than their original folder; check the contents "
+"if different projects shared the same filename."
+msgstr ""
+":guilabel:`檔案->恢復` "
+"選單使用相同的備份匹配和日期，並且會自動選擇不同的檔名。舊的存檔是以檔名而非原始資料夾來識別專案；如果不同專案共用相同檔名，請檢查內容。"
+
+#: ../preferences.rst:305
+msgid ""
+"OpenShot 1.x pickle projects are no longer opened because that format can "
+"execute code. Modern JSON ``*.osp`` projects remain supported."
+msgstr "OpenShot 1.x 的 pickle 專案格式因可能執行程式碼，已不再支援開啟。現代的 JSON ``*.osp`` 專案仍然支援。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:271
+#: ../preferences.rst:308
 msgid ""
 "To **manually** recover a corrupt or broken ``*.osp`` project file, please "
 "find the most recent copy in the recovery folder, and copy/paste the file "
@@ -764,67 +827,77 @@ msgstr ""
 "。您也可以利用檔案的\\ **修改日期** 來選擇想復原的版本。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:281
+#: ../preferences.rst:318
 msgid "Cache"
 msgstr "快取"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:285
+#: ../preferences.rst:322
 msgid ""
-"Cache settings can be adjusted to make real-time playback faster or less CPU"
-" intensive. The cache is used to store image and audio data for each frame "
-"of video requested. The more frames that are cached, the smoother the real-"
-"time playback will be. However, the more that needs to be cached requires "
-"more CPU to generate the cache. There is a balance, and the default settings"
-" provide a generally sane set of cache values, which should allow most "
-"computers to playback video and audio smoothly. See :ref:`playback_ref`."
+"The playback cache stores prepared video frames and audio so they can be "
+"reused. A larger cache can help absorb short slowdowns, but cannot make a "
+"demanding effect render faster. Start with the defaults and reduce the "
+"preview size or use optimized videos if playback cannot keep up. See "
+":ref:`playback_ref`."
 msgstr ""
-"快取設定可調整以加快即時播放速度或降低 CPU 負擔。快取用於儲存每個影片影格的影像和音訊資料。快取的影格越多，即時播放越流暢，但產生快取所需的 CPU"
-" 也越多。兩者需取得平衡，預設設定提供合理的快取值，應能讓大多數電腦順暢播放影片和音訊。詳見 :ref:`playback_ref` 。"
+"播放快取會儲存已準備好的影片影格和音訊，以便重複使用。較大的快取可以幫助吸收短暫的延遲，但無法加速耗資效能的特效渲染。若播放無法跟上，請從預設值開始，減少預覽大小或使用優化過的影片。詳見"
+" :ref:`playback_ref`。"
+
+#: ../preferences.rst:326
+msgid ""
+"With Vulkan processing, cached video frames can stay in graphics memory "
+"(**VRAM**). CPU-rendered frames and audio use system **RAM**; integrated "
+"GPUs usually share system memory. :guilabel:`Cache Limit (MB)` is a budget "
+"for the playback cache, not a limit on OpenShot's total RAM or VRAM use. "
+"Decoding and effects also need working memory. Leave room for those "
+"operations and other applications, especially with 4K video or several "
+"layers."
+msgstr ""
+"使用 Vulkan 處理時，快取的影片影格可以保留在顯示卡記憶體（**VRAM**）中。CPU 渲染的影格和音訊則使用系統 **RAM**；整合型 "
+"GPU 通常共用系統記憶體。 :guilabel:`快取限制 (MB)` 是播放快取的預算，並非 OpenShot 總 RAM 或 VRAM "
+"使用的限制。解碼和特效也需要工作記憶體。請為這些作業及其他應用程式留出空間，尤其是處理 4K 影片或多層時。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid "Cache Mode"
 msgstr "快取模式"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid ""
-"Choose between Memory or Disk caching (memory caching is preferred). Disk "
-"caching writes image data to the hard disk for later retrieving, and works "
-"best with an SSD."
-msgstr "選擇記憶體或磁碟快取（建議使用記憶體快取）。磁碟快取會將影像資料寫入硬碟以供後續讀取，使用 SSD 效果最佳。"
+"Memory keeps frames in RAM or GPU memory and is recommended for Vulkan. Disk"
+" saves frames to storage, requiring extra image transfers when using Vulkan;"
+" an SSD is preferable."
+msgstr ""
+"記憶體模式將影格保存在 RAM 或 GPU 記憶體中，建議 Vulkan 使用此模式。磁碟模式將影格儲存到儲存裝置，使用 Vulkan "
+"時需要額外的影像傳輸；建議使用 SSD。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid "Cache Limit (MB)"
 msgstr "快取限制（MB）"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid ""
-"How many MB are set aside for cache related data. Larger numbers are not "
-"always better, since it takes more CPU to generate more frames to fill the "
-"cache."
-msgstr "為快取資料保留多少 MB。數值越大不一定越好，因為產生更多影格以填滿快取需要更多 CPU。"
+"Memory or disk-space budget for cached playback frames. This is not memory "
+"reserved in advance. Higher values do not always improve playback."
+msgstr "快取播放影格的記憶體或磁碟空間預算。這並非預先保留的記憶體。較高的數值不一定能改善播放。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image Format (Disk Only)"
 msgstr "影像格式（僅限磁碟）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image format to store disk cache image data"
 msgstr "用於儲存磁碟快取影像資料的影像格式"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid "Scale Factor (Disk Only)"
 msgstr "縮放比例（僅限磁碟）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid ""
 "Percentage (0.1 to 1.0) to reduce the size of disk based image files stored "
 "in the disk cache. Smaller numbers make writing and reading cached image "
@@ -832,206 +905,249 @@ msgid ""
 msgstr "用於縮小磁碟快取中影像檔案大小的百分比（0.1 到 1.0）。數值越小，寫入和讀取快取影像檔案越快。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid "Image Quality (Disk Only)"
 msgstr "影像品質（僅限磁碟）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid ""
 "Quality of the image files used in disk cache. The higher compression can "
 "cause more slowness, but results in smaller file sizes."
 msgstr "磁碟快取中影像檔案的品質。壓縮率越高可能導致速度變慢，但檔案大小較小。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid "Cache Pre-roll: Min Frames:"
 msgstr "快取預載：最小影格數："
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid ""
-"Minimum # of frames that must be cached before playback begins. The larger "
-"the #, the larger the wait before playback begins."
-msgstr "播放開始前必須快取的最小影格數。數值越大，播放開始前等待時間越長。"
+"Starting buffer target before playback. OpenShot adjusts buffering to "
+"playback conditions and available cache space."
+msgstr "播放前的起始緩衝目標。OpenShot 會根據播放狀況和可用快取空間調整緩衝。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid "Cache Pre-roll: Max Frames:"
 msgstr "快取預載：最大影格數："
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid ""
-"Maximum # of frames that can be cached during playback (in front of the "
-"playhead). The larger the #, the more CPU is required to cache ahead - vs "
-"display the already cached frames."
-msgstr "播放時可快取的最大影格數（在播放頭前方）。數字越大，快取所需的 CPU 越多，與顯示已快取的影格相比。"
+"Upper limit for the pre-roll target, not the total number of frames cached "
+"ahead. Larger buffers can mean a longer wait before playback."
+msgstr "預捲目標的上限，而非快取的總預先影格數。較大的緩衝可能導致播放前等待時間較長。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid "Cache Ahead (Percent):"
 msgstr "快取前方（百分比）："
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid ""
-"Between 0.0 and 1.0. This represents how much % we cache ahead of the "
-"playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
-"playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
-msgstr ""
-"介於 0.0 和 1.0 之間。表示我們快取播放頭前方的百分比。例如，0.5 表示快取播放頭後方 50% 和前方 50%；0.8 表示快取播放頭後方 "
-"20% 和前方 80%。"
+"Fraction of cache capacity used to prepare frames in the playback direction."
+" For example, 0.7 requests up to 70% ahead; it does not guarantee that the "
+"remaining 30% stays cached behind."
+msgstr "用於準備播放方向影格的快取容量比例。例如，0.7 表示最多準備 70% 的前方影格；不保證剩餘 30% 的後方影格仍保留在快取中。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
+#: ../preferences.rst:345
 msgid "Cache Max Frames:"
 msgstr "快取最大影格數："
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
-#, fuzzy
+#: ../preferences.rst:345
 msgid ""
-"This is an override on the total allowed frames that can be cached by our "
-"caching thread. It defaults to 900 frames, but even if you give a huge "
-"amount of RAM to OpenShot's cache size, this will override the max # of "
-"frames cached. The reason is... sometimes when the preview window is very "
-"small, and the cache size is set very high, OpenShot might calculate that we"
-" can cache 30,000 frames, or something silly which will take a huge amount "
-"of CPU, lagging the system. This setting is designed to clamp the upper "
-"limit of the cache to something reasonable... even on systems that give "
-"OpenShot huge amounts of RAM to work with."
+"Maximum number of frames the playback caching thread prepares, even when the"
+" memory budget could hold more."
+msgstr "播放快取執行緒準備的最大影格數，即使記憶體預算可容納更多。"
+
+#: ../preferences.rst:348
+msgid ""
+"The default memory budget is **768 MB**, with **900** max frames. The memory"
+" budget, frame-count limit, preview size, and remaining video all affect how"
+" far ahead OpenShot can cache. Increasing only the memory budget may not "
+"lengthen the cached region. Larger previews need more memory per frame in "
+"both CPU and Vulkan modes."
 msgstr ""
-"這是對快取執行緒可快取的總影格數的覆寫。預設為 600 影格，但即使您給予 OpenShot "
-"大量的快取記憶體，此設定仍會覆蓋最大快取影格數。原因是... 有時候當預覽視窗非常小且快取大小設定很高時，OpenShot 可能會計算出可快取 "
-"30,000 影格或其他不合理的數字，導致大量 CPU 使用並使系統延遲。此設定用於將快取上限限制在合理範圍內，即使在提供 OpenShot "
-"大量記憶體的系統上也是如此。"
+"預設記憶體預算為 **768 MB**，最大影格數為 **900**。記憶體預算、影格數限制、預覽大小和剩餘影片長度都會影響 OpenShot "
+"可快取的前置範圍。僅增加記憶體預算不一定能延長快取區域。較大的預覽在 CPU 和 Vulkan 模式下每影格需要更多記憶體。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:308
-msgid ""
-"OpenShot's default cache settings now target a balanced preview experience: "
-"roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
-" and **900** max frames. In practice, this improves scrubbing and seek "
-"behavior while reducing stale preview frames on slower systems."
-msgstr ""
-"OpenShot 預設的快取設定現在針對平衡的預覽體驗：播放頭前後約 **50% / 50%**\\ ，\\ **768 MB** 快取記憶體，以及最大"
-" **900** 幀。實際上，這改善了拖曳和尋找行為，同時減少較慢系統上的過時預覽幀。"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:314
+#: ../preferences.rst:355
 msgid "Performance"
 msgstr "效能"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:317
+#: ../preferences.rst:358
 msgid ""
-"Please keep in mind that GPU hardware acceleration is experimental at the "
-"moment. OpenShot supports both decoding and encoding acceleration. For more "
-"information take a look at our `Github HW-ACCEL Doc "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"NOTE: On systems with older graphics cards, hardware acceleration may not "
-"always be faster than CPU encoding."
+"Use :guilabel:`Automatic (Vulkan)` for supported GPU video processing, or "
+"choose :guilabel:`CPU compatibility mode` for CPU video processing. "
+"Availability depends on your graphics hardware, driver, and OpenShot build. "
+"Restart OpenShot after changing either :guilabel:`GPU processing` or "
+":guilabel:`Preferred GPU`."
 msgstr ""
-"請注意，GPU 硬體加速目前仍屬實驗性質。OpenShot 支援解碼與編碼加速。更多資訊請參考我們的 `Github HW-ACCEL 文件 "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_ "
-"。注意：在使用較舊顯示卡的系統上，硬體加速不一定比 CPU 編碼更快。 `Github HW-ACCEL Doc "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_"
+"使用 :guilabel:`自動 (Vulkan)` 以啟用支援的 GPU 影片處理，或選擇 :guilabel:`CPU 相容模式` 以使用 CPU "
+"影片處理。可用性取決於您的顯示硬體、驅動程式和 OpenShot 版本。更改 :guilabel:`GPU 處理` 或 :guilabel:`偏好 "
+"GPU` 後，請重新啟動 OpenShot。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:327
-msgid "Hardware Decoder Mode"
-msgstr "硬體解碼器模式"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:328
+#: ../preferences.rst:363
 msgid ""
-"Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
-"the selected decoder mode."
-msgstr "選擇要使用的硬體解碼後端。使用 :guilabel:`測試` 以驗證所選的解碼器模式。"
+"Reading video, applying effects, and encoding an export are separate steps. "
+"Accelerating one does not guarantee that the others use the GPU. Export "
+"encoding is selected separately; see :ref:`export_hardware_accel_ref`."
+msgstr ""
+"讀取影片、套用特效和匯出編碼是獨立的步驟。加速其中一項不保證其他步驟也使用 GPU。匯出編碼另行選擇；詳見 "
+":ref:`export_hardware_accel_ref`。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:329
-msgid "Hardware Decoder Graphics Card"
-msgstr "硬體解碼顯示卡"
+#: ../preferences.rst:372
+msgid "GPU processing"
+msgstr "GPU 處理"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:330
-msgid "Choose which GPU device is used for hardware decoding."
-msgstr "選擇用於硬體解碼的 GPU 裝置。"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:331
-msgid "Hardware Encoder Graphics Card"
-msgstr "硬體編碼顯示卡"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:332
-msgid "Choose which GPU device is used for hardware encoding."
-msgstr "選擇用於硬體編碼的 GPU 裝置。"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:333
-msgid "OMP Threads"
-msgstr "OMP 執行緒"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:334
+#: ../preferences.rst:373
 msgid ""
-"Number of OpenMP worker threads used by performance-sensitive processing."
-msgstr "用於效能敏感處理的 OpenMP 工作執行緒數量。"
+"Automatic (Vulkan) enables supported GPU video processing. CPU compatibility"
+" mode uses CPU video processing. Restart after changing this setting."
+msgstr "自動 (Vulkan) 啟用支援的 GPU 影片處理。CPU 相容模式使用 CPU 影片處理。更改此設定後請重新啟動。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:335
-msgid "FFmpeg Threads"
-msgstr "FFmpeg 執行緒"
+#: ../preferences.rst:374
+msgid "Preferred GPU"
+msgstr "偏好 GPU"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:336
-msgid "Number of FFmpeg threads used for decoding/encoding."
-msgstr "用於解碼/編碼的 FFmpeg 執行緒數量。"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:337
-msgid "Hardware Decoder Max Width (0 = Default)"
-msgstr "硬體解碼最大寬度（0 = 預設）"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:338
+#: ../preferences.rst:375
 msgid ""
-"Optional maximum width for hardware decoding. Use ``0`` for no explicit "
-"limit."
-msgstr "硬體解碼的可選最大寬度。使用 ``0`` 表示無明確限制。"
+"Leave Automatic (recommended) selected to try available GPUs, or select a "
+"specific GPU for Vulkan video processing. Restart after changing this "
+"setting."
+msgstr "保持選擇自動（建議）以嘗試可用的 GPU，或選擇特定 GPU 進行 Vulkan 影片處理。更改此設定後請重新啟動。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:339
-msgid "Hardware Decoder Max Height (0 = Default)"
-msgstr "硬體解碼最大高度（0 = 預設）"
+#: ../preferences.rst:376
+msgid "CPU Processing Threads"
+msgstr "CPU 處理執行緒數"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:340
+#: ../preferences.rst:377
 msgid ""
-"Optional maximum height for hardware decoding. Use ``0`` for no explicit "
-"limit."
-msgstr "硬體解碼的可選最大高度。使用 ``0`` 表示無明確限制。"
+"Number of CPU workers used for effects and other processing. More threads "
+"are not always faster."
+msgstr "用於特效和其他處理的 CPU 工作執行緒數。更多執行緒不一定更快。"
+
+#: ../preferences.rst:378
+msgid "CPU Video Codec Threads"
+msgstr "CPU 影片編解碼執行緒數"
+
+#: ../preferences.rst:379
+msgid "Number of CPU workers used by video codecs for decoding and encoding."
+msgstr "影片編解碼器用於解碼和編碼的 CPU 工作執行緒數。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:341
+#: ../preferences.rst:380
 msgid "Use Blender GPU rendering for Animated Titles"
 msgstr "使用 Blender GPU 渲染動畫標題"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:342
+#: ../preferences.rst:381
 msgid "Enable GPU rendering for Blender-based animated titles."
 msgstr "啟用基於 Blender 的動畫標題 GPU 渲染。"
 
+#: ../preferences.rst:386
+msgid "Choosing a GPU"
+msgstr "選擇 GPU"
+
+#: ../preferences.rst:388
+msgid ""
+"**Recommended:** leave :guilabel:`GPU processing` on :guilabel:`Automatic "
+"(Vulkan)` and :guilabel:`Preferred GPU` on :guilabel:`Automatic "
+"(recommended)`."
+msgstr ""
+"**建議：** 保持 :guilabel:`GPU 處理` 為 :guilabel:`自動 (Vulkan)`，並將 :guilabel:`偏好 "
+"GPU` 設為 :guilabel:`自動 (建議)`。"
+
+#: ../preferences.rst:391
+msgid ""
+"OpenShot tries discrete GPUs before integrated GPUs and uses the first one "
+"that works."
+msgstr "OpenShot 會優先嘗試獨立 GPU，再嘗試整合 GPU，並使用第一個可用的。"
+
+#: ../preferences.rst:392
+msgid "If no compatible GPU is available, OpenShot uses the CPU."
+msgstr "若無相容的 GPU 可用，OpenShot 將使用 CPU。"
+
+#: ../preferences.rst:393
+msgid ""
+"To use a particular GPU, select its name under :guilabel:`Preferred GPU`. If"
+" it cannot be used, OpenShot uses the CPU instead."
+msgstr "若要使用特定 GPU，請在 :guilabel:`偏好 GPU` 中選擇其名稱。若無法使用，OpenShot 將改用 CPU。"
+
+#: ../preferences.rst:395
+msgid "**Restart OpenShot after changing either setting.**"
+msgstr "**更改任一設定後請重新啟動 OpenShot。**"
+
+#: ../preferences.rst:397
+msgid ""
+"Open :ref:`gpu_inspector_ref` to see the selected GPU and its activity. "
+"OpenShot uses one GPU for video processing; it does not combine GPUs. For "
+"laptops with more than one GPU, see :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"開啟 :ref:`gpu_inspector_ref` 以查看所選 GPU 及其活動。OpenShot 僅使用一個 GPU 進行影片處理；不會合併多個 "
+"GPU。對於擁有多個 GPU 的筆記型電腦，請參閱 :ref:`gpu_hybrid_graphics_ref`。"
+
+#: ../preferences.rst:403
+msgid "When the CPU Is Used"
+msgstr "使用 CPU 的情況"
+
+#: ../preferences.rst:405
+msgid ""
+"OpenShot can use the GPU for some tasks and the CPU for others. For example,"
+" a video may need CPU decoding while its effects still run on the GPU. **An "
+"amber indicator does not mean GPU acceleration is off.**"
+msgstr ""
+"OpenShot 可同時使用 GPU 處理部分任務，CPU 處理其他任務。例如，影片可能需要 CPU 解碼，但特效仍在 GPU 上執行。 "
+"**琥珀色指示燈不代表 GPU 加速已關閉。**"
+
+#: ../preferences.rst:408
+msgid ""
+"OpenShot falls back to CPU processing when a format or driver needs it. If "
+"playback becomes unstable, try :guilabel:`CPU compatibility mode` and "
+"restart. After a graphics-driver reset, restart OpenShot before trying GPU "
+"processing again. See :ref:`gpu_playback_problems_ref`."
+msgstr ""
+"當格式或驅動程式需要時，OpenShot 會退回使用 CPU 處理。若播放不穩定，請嘗試 :guilabel:`CPU 相容模式` "
+"並重新啟動。圖形驅動重置後，請先重新啟動 OpenShot，再嘗試 GPU 處理。詳見 "
+":ref:`gpu_playback_problems_ref`。"
+
+#: ../preferences.rst:415
+msgid "Intel GPUs"
+msgstr "Intel GPU"
+
+#: ../preferences.rst:417
+msgid ""
+"Intel graphics can still accelerate supported effects, preview, and exports."
+" To avoid known decoding problems, OpenShot reads these videos using the "
+"CPU:"
+msgstr "Intel 顯示晶片仍可加速支援的特效、預覽和匯出。為避免已知的解碼問題，OpenShot 會使用 CPU 讀取以下影片："
+
+#: ../preferences.rst:420
+msgid "**AV1 videos** on Intel GPUs."
+msgstr "**Intel GPU 上的 AV1 影片。**"
+
+#: ../preferences.rst:421
+msgid "**Certain H.264 videos**, including some GoPro recordings."
+msgstr "**某些 H.264 影片**，包括部分 GoPro 錄影。**"
+
+#: ../preferences.rst:423
+msgid ""
+"These safeguards are enabled by default on Windows and Linux. Leave them "
+"enabled for normal editing; updating your driver does not turn them off. If "
+"you see green or corrupted video, follow :ref:`gpu_intel_windows_ref`."
+msgstr ""
+"這些防護措施在 Windows 和 Linux 上預設啟用。正常編輯時請保持啟用；更新驅動程式不會關閉它們。如果您看到綠色或損壞的影片，請參考 "
+":ref:`gpu_intel_windows_ref`。"
+
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:347
+#: ../preferences.rst:430
 msgid "Keyboard"
 msgstr "鍵盤"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:350
+#: ../preferences.rst:433
 msgid ""
 "This section allows you to view and customize hotkeys for various actions in"
 " the application. Here, you can assign and manage multiple shortcuts for the"
@@ -1039,7 +1155,7 @@ msgid ""
 msgstr "此區段允許您檢視並自訂應用程式中各種操作的快速鍵。您可以為同一操作指派多個快捷鍵，並在需要時還原預設快捷鍵。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:353
+#: ../preferences.rst:436
 msgid ""
 "**Assign Multiple Shortcuts**: You can assign multiple keyboard shortcuts to"
 " the same action by separating them with a pipe (``|``) delimiter. This "
@@ -1049,7 +1165,7 @@ msgstr ""
 "**指派多個快捷鍵** ：您可以使用管道符號（\\ ``|`` ）分隔，為同一操作指派多個鍵盤快捷鍵。此彈性讓您能為每個操作配置所需數量的快捷鍵。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:356
+#: ../preferences.rst:439
 msgid ""
 "**Immediate Application**: No restart is required after adjusting keyboard "
 "shortcuts. Changes are applied immediately, so you can start using your "
@@ -1057,7 +1173,7 @@ msgid ""
 msgstr "**立即生效** ：調整鍵盤快捷鍵後無需重新啟動。變更會立即套用，您可以立刻使用更新後的快捷鍵。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:359
+#: ../preferences.rst:442
 msgid ""
 "**Restore Default Shortcuts**: If needed, you can reset all keyboard "
 "shortcuts to their default settings by clicking on the :guilabel:`Restore "
@@ -1067,7 +1183,7 @@ msgstr ""
 "**還原預設快捷鍵** ：如有需要，您可以點擊偏好設定畫面左下角的 :guilabel:`還原預設：鍵盤` 按鈕，將所有鍵盤快捷鍵重設為預設值。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:362
+#: ../preferences.rst:445
 msgid ""
 "**Unique Shortcuts**: Each keyboard shortcut must be unique. If there are "
 "any duplicate shortcuts, they will be highlighted in **red** and will not "
@@ -1075,19 +1191,19 @@ msgid ""
 msgstr "**快捷鍵唯一性** ：每個鍵盤快捷鍵必須唯一。若有重複快捷鍵，將以\\ **紅色** 標示，且在衝突解決前無法使用。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:366
+#: ../preferences.rst:449
 msgid ""
 "For more detailed information on how to use and customize keyboard "
 "shortcuts, see :ref:`keyboard_shortcut_ref`."
 msgstr "欲了解如何使用及自訂鍵盤快捷鍵的詳細資訊，請參閱 :ref:`keyboard_shortcut_ref` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:369
+#: ../preferences.rst:452
 msgid "Location"
 msgstr "位置"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:373
+#: ../preferences.rst:456
 msgid ""
 "Default file path locations for saving/opening projects, importing files, "
 "and exporting videos can be configured here. This can save you time by "
@@ -1097,44 +1213,44 @@ msgstr ""
 "可在此設定預設的檔案路徑位置，用於儲存/開啟專案、匯入檔案及匯出影片。這能節省您時間，讓開啟/儲存檔案對話框預設至最適合的起始資料夾（下方有相關選項說明）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "File Import"
 msgstr "檔案匯入"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "Default folder to choose when importing a file"
 msgstr "匯入檔案時預設選擇的資料夾"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Save or Open Project"
 msgstr "儲存或開啟專案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Default folder to choose when saving or opening a project file"
 msgstr "儲存或開啟專案檔案時預設選擇的資料夾"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Video Export"
 msgstr "影片匯出"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Default folder to choose when exporting a video"
 msgstr "匯出影片時預設選擇的資料夾"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Unsaved Project Assets Folder"
 msgstr "未儲存專案資產資料夾"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Folder for assets created before a project is saved (restart required)"
 msgstr "專案儲存前建立資產的資料夾（需重新啟動）"
 
-#: ../doc/preferences.rst:389
+#: ../preferences.rst:472
 msgid ""
 "On Linux, the unsaved assets folder defaults to ``~/Videos/.openshot-tmp`` "
 "when ``~/Videos`` exists and the hidden child folder is writable. Otherwise,"
@@ -1145,146 +1261,144 @@ msgid ""
 "media needed by an unsaved project or crash recovery, so do not delete the "
 "folder as ordinary disposable cache data."
 msgstr ""
-"在 Linux 上，當 ``~/Videos`` 存在且隱藏子資料夾可寫時，未儲存資產資料夾預設為 ``~/Videos/.openshot-"
-"tmp``\\ 。否則，OpenShot 使用 ``~/.openshot_qt``\\ "
+"在 Linux 上，當 ``~/Videos`` 存在且隱藏子資料夾可寫時，未儲存資產資料夾預設為 ``~/Videos/.openshot-tmp``"
+" \\ 。否則，OpenShot 使用 ``~/.openshot_qt`` \\ "
 "，這也是其他平台的預設。您可以在偏好設定中選擇不同的資料夾。儲存專案會將其資產移至專案的 ``<project>_assets`` "
 "資料夾；後續的標題和動畫會使用該資料夾。這些資產可能包含未儲存專案或崩潰復原所需的媒體，因此請勿將該資料夾當作一般可丟棄的快取資料刪除。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:401
+#: ../preferences.rst:484
 msgid "Values"
 msgstr "值"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid "**Recent Folder**"
 msgstr "**最近使用的資料夾**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid ""
 "The last folder used for this same operation. Project folders, Import "
 "folders, and Export folders are tracked separately."
 msgstr "此操作最後使用的資料夾。專案資料夾、匯入資料夾及匯出資料夾分別追蹤。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid "**Project Folder**"
 msgstr "**專案資料夾**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid ""
 "The current project folder (or the user's home folder, if the project is not"
 " yet saved)"
 msgstr "目前的專案資料夾（若專案尚未儲存，則為使用者的主目錄）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:410
+#: ../preferences.rst:493
 msgid "Advanced"
 msgstr "進階"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:414
+#: ../preferences.rst:497
 msgid "The Advanced tab includes ComfyUI integration and debugging options."
 msgstr "進階分頁包含 ComfyUI 整合與除錯選項。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:423
+#: ../preferences.rst:506
 msgid "Comfy UI URL"
 msgstr "Comfy UI 網址"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:424
+#: ../preferences.rst:507
 msgid "``http://127.0.0.1:8188``"
 msgstr "``http://127.0.0.1:8188``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:425
+#: ../preferences.rst:508
 msgid "URL of your local or remote ComfyUI server"
 msgstr "本地或遠端 ComfyUI 伺服器的網址"
 
-#: ../doc/preferences.rst:426
+#: ../preferences.rst:509
 msgid "User Interface Debug Logging"
 msgstr "使用者介面除錯記錄"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:427 ../doc/preferences.rst:430
-#: ../doc/preferences.rst:436
-#, fuzzy
+#: ../preferences.rst:510 ../preferences.rst:513 ../preferences.rst:519
 msgid "Disabled"
-msgstr "已啟用"
+msgstr "已停用"
 
-#: ../doc/preferences.rst:428
+#: ../preferences.rst:511
 msgid ""
 "Record interface and project details in ``openshot-qt.log``. The matching "
 "``--debug-ui`` (or ``--debug``) argument enables these details for one "
 "launch, including terminal output. See :ref:`logging_ref`."
 msgstr ""
-"將介面和專案詳細資訊記錄在 ``openshot-qt.log``\\ 。相對應的 ``--debug-ui``\\ （或 ``--debug``\\ "
-"）參數可在啟動時啟用這些詳細資訊，包括終端機輸出。請參閱 :ref:`logging_ref`\\ 。"
+"將介面和專案詳細資訊記錄在 ``openshot-qt.log`` \\ 。相對應的 ``--debug-ui`` \\ （或 ``--debug`` "
+"\\ ）參數可在啟動時啟用這些詳細資訊，包括終端機輸出。請參閱 :ref:`logging_ref` \\ 。"
 
-#: ../doc/preferences.rst:429
+#: ../preferences.rst:512
 msgid "Video & Audio Engine Debug Logging"
 msgstr "視訊與音訊引擎除錯記錄"
 
-#: ../doc/preferences.rst:431
+#: ../preferences.rst:514
 msgid ""
 "Record video and audio processing details in ``libopenshot.log``. The "
 "matching ``--debug-engine`` argument enables these details for one launch, "
 "including terminal output. Logs can grow quickly; turn off when finished. "
 "See :ref:`logging_ref`."
 msgstr ""
-"將視訊和音訊處理詳細資訊記錄在 ``libopenshot.log``\\ 。相對應的 ``--debug-engine`` "
-"參數可在啟動時啟用這些詳細資訊，包括終端機輸出。日誌可能快速增長；完成後請關閉。請參閱 :ref:`logging_ref`\\ 。"
+"將視訊和音訊處理詳細資訊記錄在 ``libopenshot.log`` \\ 。相對應的 ``--debug-engine`` "
+"參數可在啟動時啟用這些詳細資訊，包括終端機輸出。日誌可能快速增長；完成後請關閉。請參閱 :ref:`logging_ref` \\ 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:432
+#: ../preferences.rst:515
 msgid "Send Anonymous Metrics and Errors"
 msgstr "傳送匿名統計與錯誤"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:434
+#: ../preferences.rst:517
 msgid "Send anonymous telemetry and error reports"
 msgstr "傳送匿名遙測與錯誤報告"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:435
+#: ../preferences.rst:518
 msgid "Show Playback Performance (FPS)"
 msgstr "顯示播放效能（FPS）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:437
+#: ../preferences.rst:520
 msgid "Display live FPS in preview playback"
 msgstr "在預覽播放中顯示即時 FPS"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:438
+#: ../preferences.rst:521
 msgid "Show Export Dialog when Finished"
 msgstr "完成後顯示匯出對話框"
 
-#: ../doc/preferences.rst:440
+#: ../preferences.rst:523
 msgid ""
 "Display the Export Video window when export completes, with a summary of the"
 " result. See :ref:`export_complete_ref`."
-msgstr "匯出完成時顯示匯出影片視窗，並附上結果摘要。請參閱 :ref:`export_complete_ref`\\ 。"
+msgstr "匯出完成時顯示匯出影片視窗，並附上結果摘要。請參閱 :ref:`export_complete_ref` \\ 。"
 
-#: ../doc/preferences.rst:441
+#: ../preferences.rst:524
 msgid "Celebrate Exports"
 msgstr "慶祝匯出"
 
-#: ../doc/preferences.rst:442
+#: ../preferences.rst:525
 msgid "First Export"
 msgstr "首次匯出"
 
-#: ../doc/preferences.rst:443
+#: ../preferences.rst:526
 msgid ""
 "Show a burst of confetti when an export succeeds: on the ``First Export`` "
 "only, on ``Every Export``, or ``Never``"
-msgstr "匯出成功時顯示彩帶爆炸效果：僅在 ``首次匯出``\\ 、每次匯出時，或從不顯示"
+msgstr "匯出成功時顯示彩帶爆炸效果：僅在 ``首次匯出`` \\ 、每次匯出時，或從不顯示"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:445
+#: ../preferences.rst:528
 msgid ""
 "The ComfyUI **Check** button updates an inline status icon: green checkmark "
 "for success, red icon for failure. If OpenShot cannot reach this server, AI "
@@ -1295,12 +1409,12 @@ msgstr ""
 "右鍵選單選項將被隱藏。詳情請參閱 :ref:`ai_ref` 以了解設定細節、需求與工作流程選項。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:452
+#: ../preferences.rst:535
 msgid "Reset (Default Values)"
 msgstr "重設（預設值）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:454
+#: ../preferences.rst:537
 msgid ""
 "To reset **all** preferences to their default values, please delete the "
 "``openshot.settings`` file and re-launch OpenShot. The settings file can be "
@@ -1315,7 +1429,7 @@ msgstr ""
 "將會建立缺失的 ``openshot.settings`` 檔案並使用預設值。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:459
+#: ../preferences.rst:542
 msgid ""
 "Optionally, you can delete the entire ``.openshot_qt/`` folder and re-launch"
 " OpenShot. However, please make a **backup** of any customized folders: "
@@ -1328,7 +1442,7 @@ msgstr ""
 "。例如，您的 ``/recovery/`` 子資料夾包含所有現有專案（\\ ``*.osp`` 檔案）的備份副本。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:464
+#: ../preferences.rst:547
 msgid ""
 "Deleting the ``.openshot_qt/`` folder is the quickest method to restore "
 "OpenShot preferences and settings to their Default values (i.e. also called "
@@ -1343,6 +1457,178 @@ msgstr ""
 "OpenShot>`_ 以了解更多關於 OpenShot **乾淨安裝** 的資訊。 `step-by-step guide "
 "<https://github.com/OpenShot/openshot-qt/wiki/Clean-Installation-of-"
 "OpenShot>`_"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "To recover a corrupt or broken ``*.osp`` project file, use the "
+#~ ":guilabel:`File->Recovery` menu on the main window after opening your "
+#~ "project. If available, a list of matching project versions from the recovery"
+#~ " folder are listed in chronological order (most recent one at the top). This"
+#~ " will automatically rename your current project file to ``{project-"
+#~ "name}-{time}-backup.osp``, and replace it with the recovery project file. "
+#~ "You can repeat this process until you find the correct recovery project. "
+#~ "NOTE: If for some unexpected reason the recovery process fails, you can "
+#~ "always rename the \"-backup.osp\" file to the original project file name to "
+#~ "restore it."
+#~ msgstr ""
+#~ "若要復原損壞的 ``*.osp`` 專案檔，請在開啟專案後使用主視窗的 :guilabel:` 檔案->復原` "
+#~ "功能。若有可用的復原版本，會依時間順序（最新在上方）列出復原資料夾中的匹配專案版本。此操作會自動將您目前的專案檔重新命名為 ``{project-"
+#~ "name}-{time}-backup.osp`` "
+#~ "，並以復原專案檔取代。您可以重複此程序直到找到正確的復原專案。注意：若復原過程意外失敗，您也可以將「-backup.osp」檔案重新命名為原專案檔名以還原。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Cache settings can be adjusted to make real-time playback faster or less CPU"
+#~ " intensive. The cache is used to store image and audio data for each frame "
+#~ "of video requested. The more frames that are cached, the smoother the real-"
+#~ "time playback will be. However, the more that needs to be cached requires "
+#~ "more CPU to generate the cache. There is a balance, and the default settings"
+#~ " provide a generally sane set of cache values, which should allow most "
+#~ "computers to playback video and audio smoothly. See :ref:`playback_ref`."
+#~ msgstr ""
+#~ "快取設定可調整以加快即時播放速度或降低 CPU 負擔。快取用於儲存每個影片影格的影像和音訊資料。快取的影格越多，即時播放越流暢，但產生快取所需的 CPU"
+#~ " 也越多。兩者需取得平衡，預設設定提供合理的快取值，應能讓大多數電腦順暢播放影片和音訊。詳見 :ref:`playback_ref` 。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Choose between Memory or Disk caching (memory caching is preferred). Disk "
+#~ "caching writes image data to the hard disk for later retrieving, and works "
+#~ "best with an SSD."
+#~ msgstr "選擇記憶體或磁碟快取（建議使用記憶體快取）。磁碟快取會將影像資料寫入硬碟以供後續讀取，使用 SSD 效果最佳。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "How many MB are set aside for cache related data. Larger numbers are not "
+#~ "always better, since it takes more CPU to generate more frames to fill the "
+#~ "cache."
+#~ msgstr "為快取資料保留多少 MB。數值越大不一定越好，因為產生更多影格以填滿快取需要更多 CPU。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Minimum # of frames that must be cached before playback begins. The larger "
+#~ "the #, the larger the wait before playback begins."
+#~ msgstr "播放開始前必須快取的最小影格數。數值越大，播放開始前等待時間越長。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Maximum # of frames that can be cached during playback (in front of the "
+#~ "playhead). The larger the #, the more CPU is required to cache ahead - vs "
+#~ "display the already cached frames."
+#~ msgstr "播放時可快取的最大影格數（在播放頭前方）。數字越大，快取所需的 CPU 越多，與顯示已快取的影格相比。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Between 0.0 and 1.0. This represents how much % we cache ahead of the "
+#~ "playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
+#~ "playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+#~ msgstr ""
+#~ "介於 0.0 和 1.0 之間。表示我們快取播放頭前方的百分比。例如，0.5 表示快取播放頭後方 50% 和前方 50%；0.8 表示快取播放頭後方 "
+#~ "20% 和前方 80%。"
+
+# Translated with gpt-4.1-mini
+#, fuzzy
+#~ msgid ""
+#~ "This is an override on the total allowed frames that can be cached by our "
+#~ "caching thread. It defaults to 900 frames, but even if you give a huge "
+#~ "amount of RAM to OpenShot's cache size, this will override the max # of "
+#~ "frames cached. The reason is... sometimes when the preview window is very "
+#~ "small, and the cache size is set very high, OpenShot might calculate that we"
+#~ " can cache 30,000 frames, or something silly which will take a huge amount "
+#~ "of CPU, lagging the system. This setting is designed to clamp the upper "
+#~ "limit of the cache to something reasonable... even on systems that give "
+#~ "OpenShot huge amounts of RAM to work with."
+#~ msgstr ""
+#~ "這是對快取執行緒可快取的總影格數的覆寫。預設為 600 影格，但即使您給予 OpenShot "
+#~ "大量的快取記憶體，此設定仍會覆蓋最大快取影格數。原因是... 有時候當預覽視窗非常小且快取大小設定很高時，OpenShot 可能會計算出可快取 "
+#~ "30,000 影格或其他不合理的數字，導致大量 CPU 使用並使系統延遲。此設定用於將快取上限限制在合理範圍內，即使在提供 OpenShot "
+#~ "大量記憶體的系統上也是如此。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot's default cache settings now target a balanced preview experience: "
+#~ "roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
+#~ " and **900** max frames. In practice, this improves scrubbing and seek "
+#~ "behavior while reducing stale preview frames on slower systems."
+#~ msgstr ""
+#~ "OpenShot 預設的快取設定現在針對平衡的預覽體驗：播放頭前後約 **50% / 50%**\\ ，\\ **768 MB** 快取記憶體，以及最大"
+#~ " **900** 幀。實際上，這改善了拖曳和尋找行為，同時減少較慢系統上的過時預覽幀。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please keep in mind that GPU hardware acceleration is experimental at the "
+#~ "moment. OpenShot supports both decoding and encoding acceleration. For more "
+#~ "information take a look at our `Github HW-ACCEL Doc "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "NOTE: On systems with older graphics cards, hardware acceleration may not "
+#~ "always be faster than CPU encoding."
+#~ msgstr ""
+#~ "請注意，GPU 硬體加速目前仍屬實驗性質。OpenShot 支援解碼與編碼加速。更多資訊請參考我們的 `Github HW-ACCEL 文件 "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_ "
+#~ "。注意：在使用較舊顯示卡的系統上，硬體加速不一定比 CPU 編碼更快。 `Github HW-ACCEL Doc "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Mode"
+#~ msgstr "硬體解碼器模式"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
+#~ "the selected decoder mode."
+#~ msgstr "選擇要使用的硬體解碼後端。使用 :guilabel:`測試` 以驗證所選的解碼器模式。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Graphics Card"
+#~ msgstr "硬體解碼顯示卡"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware decoding."
+#~ msgstr "選擇用於硬體解碼的 GPU 裝置。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Encoder Graphics Card"
+#~ msgstr "硬體編碼顯示卡"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware encoding."
+#~ msgstr "選擇用於硬體編碼的 GPU 裝置。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "OMP Threads"
+#~ msgstr "OMP 執行緒"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Number of OpenMP worker threads used by performance-sensitive processing."
+#~ msgstr "用於效能敏感處理的 OpenMP 工作執行緒數量。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "FFmpeg Threads"
+#~ msgstr "FFmpeg 執行緒"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Number of FFmpeg threads used for decoding/encoding."
+#~ msgstr "用於解碼/編碼的 FFmpeg 執行緒數量。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Width (0 = Default)"
+#~ msgstr "硬體解碼最大寬度（0 = 預設）"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum width for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr "硬體解碼的可選最大寬度。使用 ``0`` 表示無明確限制。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Height (0 = Default)"
+#~ msgstr "硬體解碼最大高度（0 = 預設）"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum height for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr "硬體解碼的可選最大高度。使用 ``0`` 表示無明確限制。"
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

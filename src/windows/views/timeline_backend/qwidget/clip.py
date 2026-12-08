@@ -1717,7 +1717,16 @@ class ClipInteractionMixin:
         self._resize_allow_left_overflow = False
         self._resize_clip_is_single_image = False
 
+    def _box_select_allowed(self):
+        event = self._last_event
+        pos = event.position() if hasattr(event, "position") else QPointF(event.pos())
+        return pos.x() >= getattr(self, "track_name_width", 0)
+
     def _startBoxSelect(self):
+        self._box_select_blocked = not self._box_select_allowed()
+        if self._box_select_blocked:
+            self.selection_rect = QRectF()
+            return
         e = self._last_event
         ctrl_down = bool(e.modifiers() & Qt.ControlModifier)
         self.box_start = e.position() if hasattr(e, "position") else QPointF(e.pos())
@@ -1745,7 +1754,7 @@ class ClipInteractionMixin:
             self._panel_box_track = None
             self._panel_box_bounds = QRectF()
             # Keep selected owners visible while choosing their keyframes.
-            # Clip selection is cleared only if this box hits no keyframes.
+            # Decide between owners and keyframes once the box has a shape.
             self._box_keyframe_candidates = self._complete_keyframe_markers()
             if not ctrl_down:
                 self._selected_keyframe_keys = set()
@@ -1754,7 +1763,25 @@ class ClipInteractionMixin:
                 self._clear_panel_selection(None)
         self.selection_rect = QRectF()
 
+    def _box_selects_multiple_bodies(self):
+        """Broad owner selections take priority over incidental edge icons."""
+        if self._panel_box_track is not None:
+            return False
+        self.geometry.ensure()
+        count = 0
+        for rect, _item, _selected, _type in self.geometry.iter_items():
+            body = QRectF(rect)
+            # Match the top of the icons straddling the item's bottom edge.
+            body.setBottom(rect.bottom() - 0.5 - max(2, self.keyframe_painter.size) / 2)
+            if body.height() > 0 and body.intersects(self.selection_rect):
+                count += 1
+                if count >= 2:
+                    return True
+        return False
+
     def _boxMove(self):
+        if getattr(self, "_box_select_blocked", False):
+            return
         rect = QRectF(
             self.box_start,
             self._last_event.position() if hasattr(self._last_event, "position") else QPointF(self._last_event.pos())
@@ -1765,14 +1792,24 @@ class ClipInteractionMixin:
                 rect = rect.intersected(bounds)
             else:
                 rect = QRectF()
+        header = getattr(self, "track_name_width", 0)
+        if rect.right() <= header:
+            rect = QRectF()
+        else:
+            rect.setLeft(max(rect.left(), header))
         self.selection_rect = rect
         hits = {marker["key"] for marker in getattr(self, "_box_keyframe_candidates", [])
                 if marker.get("key") and marker.get("rect", QRectF()).intersects(rect)}
+        if hits and self._box_selects_multiple_bodies():
+            hits = set()
         self._selected_keyframe_keys = set(getattr(self, "_box_existing_keyframes", set())) | hits
         self.update()
 
     def _finishBoxSelect(self):
         """Finalize box-select: add items intersecting the selection rectangle."""
+        if getattr(self, "_box_select_blocked", False):
+            self._box_select_blocked = False
+            return
         self.geometry.ensure()
         if self._panel_box_track is not None:
             hits = {marker["key"] for marker in getattr(self, "_box_keyframe_candidates", [])
@@ -1841,6 +1878,8 @@ class ClipInteractionMixin:
 
         hits = {marker["key"] for marker in getattr(self, "_box_keyframe_candidates", [])
                 if marker.get("key") and marker.get("rect", QRectF()).intersects(self.selection_rect)}
+        if hits and self._box_selects_multiple_bodies():
+            hits = set()
         existing = set(getattr(self, "_box_existing_keyframes", set()))
         self._selected_keyframe_keys = existing | hits
         self._box_keyframe_candidates = []

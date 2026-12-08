@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:21
+#: ../introduction.rst:21
 msgid "Introduction"
 msgstr "Введение"
 
-#: ../doc/introduction.rst:23
+#: ../introduction.rst:23
 msgid ""
 "OpenShot Video Editor is an award-winning, open-source video editor, "
 "available on Linux, macOS, Chrome OS, and Windows. OpenShot can create "
@@ -36,35 +36,39 @@ msgstr ""
 "позволяет создавать потрясающие видео, фильмы и анимации с помощью удобного "
 "интерфейса и богатого набора функций."
 
+#: ../introduction.rst:-1
+msgid "About OpenShot"
+msgstr "О программе OpenShot"
+
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:30
+#: ../introduction.rst:31
 msgid "Features"
 msgstr "Особенности"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:31
+#: ../introduction.rst:32
 msgid "**Free & open-source** (licensed under GPLv3)"
 msgstr "**Бесплатный и с открытым исходным кодом** (лицензия GPLv3)"
 
-#: ../doc/introduction.rst:32
+#: ../introduction.rst:33
 msgid "**Cross-platform** (Linux, macOS, Chrome OS, and Windows)"
 msgstr "**Кроссплатформенный** (Linux, macOS, Chrome OS и Windows)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:33
+#: ../introduction.rst:34
 msgid "**Easy-to-use UI** (beginner-friendly, built-in tutorial)"
 msgstr ""
 "**Простой в использовании интерфейс** (подходит для новичков, встроенное "
 "руководство)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:34
+#: ../introduction.rst:35
 msgid "**Supports most formats** (video, audio, images - FFmpeg-based)"
 msgstr ""
 "**Поддержка большинства форматов** (видео, аудио, изображения — на базе "
 "FFmpeg)"
 
-#: ../doc/introduction.rst:35
+#: ../introduction.rst:36
 msgid ""
 "**70+ export targets & profiles** (YouTube, TikTok, Reels, Shorts, and more)"
 msgstr ""
@@ -72,34 +76,34 @@ msgstr ""
 "другие)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:36
+#: ../introduction.rst:37
 msgid "**Advanced timeline** (drag-drop, scroll, zoom, snap)"
 msgstr ""
 "**Расширенная временная шкала** (перетаскивание, прокрутка, масштабирование,"
 " привязка)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:37
+#: ../introduction.rst:38
 msgid "**Advanced clips** (trim, alpha, scale, rotate, shear, transform)"
 msgstr ""
 "**Расширенные клипы** (обрезка, альфа-канал, масштаб, поворот, сдвиг, "
 "трансформация)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:38
+#: ../introduction.rst:39
 msgid "**Real-time preview** (multi-threaded, performance-optimized)"
 msgstr ""
 "**Предпросмотр в реальном времени** (многопоточный, оптимизированный по "
 "производительности)"
 
-#: ../doc/introduction.rst:39
+#: ../introduction.rst:40
 msgid ""
 "**Multiple workspace modes** (Simple and Color views, plus save your own)"
 msgstr ""
 "**Несколько режимов рабочего пространства** (Простые и цветовые виды, а "
 "также возможность сохранять свои собственные)"
 
-#: ../doc/introduction.rst:40
+#: ../introduction.rst:41
 msgid ""
 "**Keyframe animations & panel** (`linear`, `bézier`, `constant` "
 "interpolation, visual keyframe panel)"
@@ -107,28 +111,28 @@ msgstr ""
 "**Анимация ключевых кадров и панель** (`linear`, `bézier`, `constant` "
 "интерполяция, визуальная панель ключевых кадров)"
 
-#: ../doc/introduction.rst:41
+#: ../introduction.rst:42
 msgid "**One-click presets** (motion, fade, look, camera, color, and more)"
 msgstr ""
 "**Пресеты в один клик** (движение, затухание, внешний вид, камера, цвет и "
 "другое)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:42
+#: ../introduction.rst:43
 msgid "**Compositing, overlays, watermarks, transparency**"
 msgstr "**Композиция, наложения, водяные знаки, прозрачность**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:43
+#: ../introduction.rst:44
 msgid "**Unlimited tracks / layers** (for complex projects)"
 msgstr "**Неограниченное количество дорожек / слоев** (для сложных проектов)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:44
+#: ../introduction.rst:45
 msgid "**Transitions, masks, wipes** (grayscale images, animated masks)"
 msgstr "**Переходы, маски, стирания** (оттенки серого, анимированные маски)"
 
-#: ../doc/introduction.rst:45
+#: ../introduction.rst:46
 msgid ""
 "**Video effects** (chroma key, blur, brightness & contrast, film grain, "
 "stabilizer, and more)"
@@ -136,12 +140,12 @@ msgstr ""
 "**Видеоэффекты** (хромакей, размытие, яркость и контраст, зернистость "
 "пленки, стабилизатор и другое)"
 
-#: ../doc/introduction.rst:46
+#: ../introduction.rst:47
 msgid ""
 "**Audio effects** (compressor, expander, noise removal, echo, and more)"
 msgstr "**Аудиоэффекты** (компрессор, экспандер, удаление шума, эхо и другое)"
 
-#: ../doc/introduction.rst:47
+#: ../introduction.rst:48
 msgid ""
 "**Color grading** (color wheels, RGB curves, LUT support, video scopes & "
 "analysis)"
@@ -150,16 +154,16 @@ msgstr ""
 " анализ)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:48
+#: ../introduction.rst:49
 msgid "**Image sequences & 2D animations**"
 msgstr "**Последовательности изображений и 2D-анимации**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:49
+#: ../introduction.rst:50
 msgid "**Blender 3D integration** (animated 3D title templates)"
 msgstr "**Интеграция с Blender 3D** (анимированные 3D-шаблоны заголовков)"
 
-#: ../doc/introduction.rst:50
+#: ../introduction.rst:51
 msgid ""
 "**Vector file support & editing** (SVG for titles, lower thirds, text "
 "overlays)"
@@ -168,21 +172,21 @@ msgstr ""
 "третей, текстовых наложений)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:51
+#: ../introduction.rst:52
 msgid "**Audio mixing, waveform, editing**"
 msgstr "**Сведение аудио, форма волны, редактирование**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:52
+#: ../introduction.rst:53
 msgid "**Emojis** (open-source stickers & artwork)"
 msgstr "**Эмодзи** (открытые стикеры и графика)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:53
+#: ../introduction.rst:54
 msgid "**Frame accuracy** (per-frame navigation)"
 msgstr "**Точность по кадрам** (навигация по кадрам)"
 
-#: ../doc/introduction.rst:54
+#: ../introduction.rst:55
 msgid ""
 "**Time re-mapping & speed changes** (slow motion, repeat, loop, ping-pong, "
 "forward/backward)"
@@ -191,19 +195,19 @@ msgstr ""
 "зацикливание, пинг-понг, вперед/назад)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:55
-#, fuzzy
+#: ../introduction.rst:56
 msgid "**Built-in AI** (motion tracking, object detection, stabilization)"
 msgstr ""
-"**Продвинутый ИИ** (треккинг движения, обнаружение объектов, стабилизация)"
+"**Встроенный ИИ** (отслеживание движения, обнаружение объектов, "
+"стабилизация)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:56
+#: ../introduction.rst:57
 msgid "**Advanced AI** (see :ref:`ai_ref`)"
 msgstr "**Продвинутый ИИ** (см. :ref:`ai_ref`)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:58
+#: ../introduction.rst:59
 msgid ""
 "**Tracking & masks** (object tracking, animated mask generation, auto-blur, "
 "auto-highlight)"
@@ -212,7 +216,7 @@ msgstr ""
 "масок, авторазмытие, автовыделение)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:59
+#: ../introduction.rst:60
 msgid ""
 "**Image & video generation** (text-to-image, image style transfer, "
 "text/image-to-video)"
@@ -221,7 +225,7 @@ msgstr ""
 "изображения, текст/изображение в видео)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:60
+#: ../introduction.rst:61
 msgid ""
 "**Quality enhancement** (upscaling, frame interpolation/increase frame rate)"
 msgstr ""
@@ -229,7 +233,7 @@ msgstr ""
 "кадров/увеличение частоты кадров)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:61
+#: ../introduction.rst:62
 msgid ""
 "**Analysis & automation** (auto scene splitting, speech "
 "transcription/captions)"
@@ -238,40 +242,40 @@ msgstr ""
 "речи/субтитры)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:62
+#: ../introduction.rst:63
 msgid "**Audio generation** (sound and music generation)"
 msgstr "**Генерация аудио** (создание звуков и музыки)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:63
+#: ../introduction.rst:64
 msgid "*Additional workflows can be added with custom ComfyUI templates*"
 msgstr ""
 "*Дополнительные рабочие процессы можно добавить с помощью пользовательских "
 "шаблонов ComfyUI*"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:64
+#: ../introduction.rst:65
 msgid "**Credits & captions** (scrolling, animated)"
 msgstr "**Титры и субтитры** (прокручивающиеся, анимированные)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:65
+#: ../introduction.rst:66
 msgid "**Hardware acceleration** (NVIDIA, AMD, Intel, etc.)"
 msgstr "**Аппаратное ускорение** (NVIDIA, AMD, Intel и др.)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:66
+#: ../introduction.rst:67
 msgid "**Import & export** (EDL, Final Cut Pro)"
 msgstr "**Импорт и экспорт** (EDL, Final Cut Pro)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:67
+#: ../introduction.rst:68
 msgid "**Desktop integration** (drag-drop from file managers)"
 msgstr ""
 "**Интеграция с рабочим столом** (перетаскивание из файловых менеджеров)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:68
+#: ../introduction.rst:69
 msgid ""
 "**JSON project format** (`OpenShot Cloud API "
 "<https://www.openshot.org/cloud-api/>`_ compatible)"
@@ -280,22 +284,22 @@ msgstr ""
 "<https://www.openshot.org/cloud-api/>`_)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:69
+#: ../introduction.rst:70
 msgid "**Customizable shortcuts**"
 msgstr "**Настраиваемые горячие клавиши**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:70
+#: ../introduction.rst:71
 msgid "**Translations** (100+ languages)"
 msgstr "**Переводы** (более 100 языков)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:71
+#: ../introduction.rst:72
 msgid "**High DPI** monitor support"
 msgstr "**Поддержка мониторов с высоким DPI**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:72
+#: ../introduction.rst:73
 msgid ""
 "**Community support** (`Visit our forum <https://openshot.org/forum/>`_)"
 msgstr ""
@@ -303,17 +307,17 @@ msgstr ""
 "<https://openshot.org/forum/>`_)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:75
+#: ../introduction.rst:76
 msgid "Screenshot"
 msgstr "Скриншот"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:81
+#: ../introduction.rst:82
 msgid "System Requirements"
 msgstr "Системные требования"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:82
+#: ../introduction.rst:83
 msgid ""
 "Video editing benefits from modern, multi-core CPUs with **fast clock "
 "speeds** (GHz), large amounts of memory, and fast hard disk drives. "
@@ -326,55 +330,55 @@ msgstr ""
 "позволить. Вот **минимальные системные требования**:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:87
+#: ../introduction.rst:88
 msgid "TL;DR"
 msgstr "Кратко"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:88
+#: ../introduction.rst:89
 msgid "Most computers manufactured after 2017 will run OpenShot"
 msgstr ""
 "Большинство компьютеров, выпущенных после 2017 года, смогут запускать "
 "OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:91
+#: ../introduction.rst:92
 msgid "Minimum Specifications"
 msgstr "Минимальные характеристики"
 
-#: ../doc/introduction.rst:92
+#: ../introduction.rst:93
 msgid "64-bit Operating System (*Linux, macOS, Chrome OS, Windows 7/8/10/11*)"
 msgstr ""
 "64-битная операционная система (*Linux, macOS, Chrome OS, Windows "
 "7/8/10/11*)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:95
+#: ../introduction.rst:96
 msgid "Multi-core processor with 64-bit support"
 msgstr "Многоядерный процессор с поддержкой 64-бит"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:94
+#: ../introduction.rst:95
 msgid "Minimum cores: 2 (*recommended: 6+ cores*)"
 msgstr "Минимум ядер: 2 (*рекомендуется: 6 и более ядер*)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:95
+#: ../introduction.rst:96
 msgid "Minimum threads: 4 (*recommended: 6+ threads*)"
 msgstr "Минимум потоков: 4 (*рекомендуется: 6 и более потоков*)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:96
+#: ../introduction.rst:97
 msgid "Minimum turbo clock speed: 2.7 Ghz (*recommended: 3.4+ Ghz*)"
 msgstr "Минимальная турбо-частота: 2,7 ГГц (*рекомендуется: 3,4 ГГц и выше*)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:97
+#: ../introduction.rst:98
 msgid "4GB of RAM (*16+ GB recommended*)"
 msgstr "4 ГБ ОЗУ (*рекомендуется 16 ГБ и более*)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:98
+#: ../introduction.rst:99
 msgid ""
 "1 GB of hard-disk space for installation & usage (*recommended: 50+ GB "
 "available hard-disk space for media, videos, images, and storage*)"
@@ -383,7 +387,7 @@ msgstr ""
 "(*рекомендуется 50 ГБ и более для медиа, видео, изображений и хранения*)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:99
+#: ../introduction.rst:100
 msgid ""
 "Optional: Solid-state drive (SSD), if utilizing disk-caching add an "
 "additional 10GB of hard-disk space"
@@ -392,19 +396,35 @@ msgstr ""
 "на диске добавьте дополнительно 10 ГБ свободного места"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:100
+#: ../introduction.rst:101
 msgid "For factors related to real-time previews, see :ref:`playback_ref`."
 msgstr ""
 "По вопросам, связанным с предпросмотром в реальном времени, смотрите "
 ":ref:`playback_ref`."
 
+#: ../introduction.rst:103
+msgid ""
+"Vulkan acceleration needs compatible graphics hardware and drivers. CPU "
+"compatibility mode is available when GPU processing is unsupported. OpenShot"
+" automatically selects a usable device and can mix GPU and CPU work when a "
+"codec or driver needs a fallback. See :ref:`gpu_automatic_selection_ref` for"
+" selection behavior and :ref:`gpu_intel_compatibility_ref` for Intel "
+"decoding safeguards."
+msgstr ""
+"Аппаратное ускорение Vulkan требует совместимого графического оборудования и"
+" драйверов. Режим совместимости с CPU доступен, если GPU-обработка не "
+"поддерживается. OpenShot автоматически выбирает доступное устройство и может"
+" комбинировать работу GPU и CPU, если кодек или драйвер требуют резервного "
+"варианта. См. :ref:`gpu_automatic_selection_ref` для поведения выбора и "
+":ref:`gpu_intel_compatibility_ref` для защиты Intel-декодирования."
+
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:103
+#: ../introduction.rst:109
 msgid "License"
 msgstr "Лицензия"
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:104
+#: ../introduction.rst:110
 msgid ""
 "OpenShot Video Editor is free software: you can redistribute it and/or "
 "modify it under the terms of the GNU General Public License as published by "
@@ -417,7 +437,7 @@ msgstr ""
 "или (по вашему выбору) любой более поздней версии."
 
 # Translated with gpt-4.1-mini
-#: ../doc/introduction.rst:109
+#: ../introduction.rst:115
 msgid ""
 "OpenShot Video Editor is distributed in the hope that it will be useful, but"
 " WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY "

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:23
+#: ../timeline.rst:23
 msgid "Timeline"
 msgstr "タイムライン"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:25
+#: ../timeline.rst:25
 msgid ""
 "The timeline is where your video comes together. You arrange clips, trim "
 "them, layer visuals, and make timing decisions here. If you are new to "
@@ -34,7 +34,7 @@ msgid ""
 msgstr ""
 "タイムラインは動画が組み合わさる場所です。クリップを配置し、トリミングし、映像を重ね、タイミングを決めます。編集が初めての方は、タイムラインを左から右へ進むシンプルな物語と考えてください。左が早い時間、右が遅い時間です。"
 
-#: ../doc/timeline.rst:32
+#: ../timeline.rst:32
 msgid ""
 "If you are just getting started, read :ref:`quick_tutorial_ref` first, then "
 "come back here for more detail. For a labeled breakdown of toolbar controls,"
@@ -51,96 +51,96 @@ msgstr ""
 "を押すと選択したファイルをターゲットトラックのプレイヘッドに配置できます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:40
+#: ../timeline.rst:40
 msgid "Timeline Basics"
 msgstr "タイムラインの基本"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:42
+#: ../timeline.rst:42
 msgid "These terms are used often in this guide:"
 msgstr "このガイドでよく使われる用語："
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:48
+#: ../timeline.rst:48
 msgid "Term"
 msgstr "用語"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:48
+#: ../timeline.rst:48
 msgid "Meaning"
 msgstr "意味"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:50
+#: ../timeline.rst:50
 msgid "Playhead"
 msgstr "プレイヘッド"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:50
+#: ../timeline.rst:50
 msgid "The red line that shows your current time position."
 msgstr "現在の時間位置を示す赤い線。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:51
+#: ../timeline.rst:51
 msgid "Track"
 msgstr "トラック"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:51
+#: ../timeline.rst:51
 msgid ""
 "A horizontal layer that holds clips (top tracks appear above lower tracks)."
 msgstr "クリップを保持する水平レイヤー（上のトラックは下のトラックの上に表示されます）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:52
+#: ../timeline.rst:52
 msgid "Clip"
 msgstr "クリップ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:52
+#: ../timeline.rst:52
 msgid "A video, audio, or image item placed on a track."
 msgstr "トラックに配置されたビデオ、オーディオ、または画像のアイテム。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:53
+#: ../timeline.rst:53
 msgid "Transition"
 msgstr "トランジション"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:53
+#: ../timeline.rst:53
 msgid "A blend between two overlapping clips."
 msgstr "重なった2つのクリップ間のブレンド。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:54
+#: ../timeline.rst:54
 msgid "Marker"
 msgstr "マーカー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:54
+#: ../timeline.rst:54
 msgid "A saved point in time you can jump back to quickly."
 msgstr "すばやく戻れる保存された時間のポイント。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:55
+#: ../timeline.rst:55
 msgid "Keyframe"
 msgstr "キーフレーム"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:55
+#: ../timeline.rst:55
 msgid "A saved value at a point in time (used for animation)."
 msgstr "時間の特定の点で保存された値（アニメーションに使用）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:58
+#: ../timeline.rst:58
 msgid "For a full glossary, see :ref:`glossary_ref`."
 msgstr "完全な用語集は :ref:`glossary_ref` を参照してください。"
 
-#: ../doc/timeline.rst:61
+#: ../timeline.rst:61
 msgid "Current Timecode"
 msgstr "現在のタイムコード"
 
-#: ../doc/timeline.rst:63
+#: ../timeline.rst:63
 msgid ""
 "The current timecode appears at the left side of the timeline ruler and "
 "shows the playhead's exact position. Click the timecode, enter a new value, "
@@ -149,7 +149,7 @@ msgstr ""
 "現在のタイムコードはタイムラインルーラーの左側に表示され、プレイヘッドの正確な位置を示します。タイムコードをクリックし、新しい値を入力して "
 ":kbd:`Enter` を押すと、プレイヘッドがそのフレームに移動します。"
 
-#: ../doc/timeline.rst:67
+#: ../timeline.rst:67
 msgid ""
 "Clear the field or enter ``0`` to jump to the start of the timeline. Press "
 ":kbd:`Up` or :kbd:`Down` to step the selected timecode segment; hold "
@@ -162,117 +162,118 @@ msgstr ""
 "を押しながら操作すると1秒ずつ進みます。キャンセルするには :kbd:`Esc` を押してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:73
+#: ../timeline.rst:73
 msgid "Common Timeline Tasks"
 msgstr "一般的なタイムラインの作業"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:75
+#: ../timeline.rst:75
 msgid "Most editing sessions follow a similar flow:"
 msgstr "ほとんどの編集作業は次のような流れに従います："
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:77
+#: ../timeline.rst:77
 msgid "Add media to the project using :ref:`import_files_ref`."
 msgstr ":ref:`import_files_ref` を使ってメディアをプロジェクトに追加します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:78
+#: ../timeline.rst:78
 msgid "Drag files from the project panel onto timeline tracks."
 msgstr "プロジェクトパネルからファイルをタイムライントラックにドラッグします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:79
+#: ../timeline.rst:79
 msgid "Trim clip edges to remove extra content."
 msgstr "クリップの端をトリミングして余分な内容を削除します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:80
+#: ../timeline.rst:80
 msgid "Move clips into order and stack tracks to build your scene."
 msgstr "クリップを順序に並べ、トラックを重ねてシーンを作ります。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:81
+#: ../timeline.rst:81
 msgid ""
 "Add transitions and effects where needed (:ref:`transitions_ref`, "
 ":ref:`effects_ref`)."
 msgstr ""
-"必要に応じてトランジションやエフェクトを追加します（\\ :ref:`transitions_ref`, :ref:`effects_ref`\\ ）。"
+"必要に応じてトランジションやエフェクトを追加します（\\ :ref:`transitions_ref`, :ref:`effects_ref` \\ "
+"）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:82
+#: ../timeline.rst:82
 msgid "Preview and adjust timing (:ref:`playback_ref`)."
-msgstr "プレビューしてタイミングを調整します（\\ :ref:`playback_ref`\\ ）。"
+msgstr "プレビューしてタイミングを調整します（\\ :ref:`playback_ref` \\ ）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:84
+#: ../timeline.rst:84
 msgid ""
 "Clip trimming, slicing, and clip context menu actions are covered in detail "
 "in :ref:`clips_ref`."
 msgstr "クリップのトリミング、スライス、コンテキストメニューの操作は :ref:`clips_ref` で詳しく説明されています。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:87
+#: ../timeline.rst:87
 msgid "Selecting Clips and Transitions"
 msgstr "クリップとトランジションの選択"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:89
+#: ../timeline.rst:89
 msgid "Selection is one of the most important timeline skills:"
 msgstr "選択はタイムラインで最も重要なスキルの一つです："
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:91
+#: ../timeline.rst:91
 msgid "Click an item to select it."
 msgstr "アイテムをクリックして選択します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:92
+#: ../timeline.rst:92
 msgid ":kbd:`Ctrl+Click` adds or removes items from selection."
 msgstr ":kbd:`Ctrl+クリック` で選択にアイテムを追加または削除します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:93
+#: ../timeline.rst:93
 msgid ""
 ":kbd:`Shift+Click` selects a range between your anchor item and the clicked "
 "item."
 msgstr ":kbd:`Shift+クリック` でアンカーアイテムとクリックしたアイテムの間の範囲を選択します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:94
+#: ../timeline.rst:94
 msgid ":kbd:`Ctrl+Shift+Click` adds that range to your current selection."
 msgstr ":kbd:`Ctrl+Shift+クリック` でその範囲を現在の選択に追加します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:95
+#: ../timeline.rst:95
 msgid ""
 ":kbd:`Alt+Click` ripple-selects from the clicked item to the end of the "
 "track."
 msgstr ":kbd:`Alt+クリック` でクリックしたアイテムからトラックの終わりまでリップル選択します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:96
+#: ../timeline.rst:96
 msgid "Drag an empty-area selection box to select multiple items."
 msgstr "空白部分をドラッグして複数のアイテムを選択します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:98
+#: ../timeline.rst:98
 msgid "See :ref:`clips_ref` for the full list and examples."
 msgstr "完全なリストと例は :ref:`clips_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:101
+#: ../timeline.rst:101
 msgid "Timeline Toolbar and Zoom"
 msgstr "タイムラインツールバーとズーム"
 
-#: ../doc/timeline.rst:103
+#: ../timeline.rst:103
 msgid ""
 "The timeline toolbar helps with common navigation and editing actions "
 "(snapping, auto keyframes, retime, razor, markers, centering, and zoom)."
 msgstr ""
 "タイムラインツールバーは、一般的なナビゲーションや編集操作（スナップ、オートキーフレーム、リタイム、レイザー、マーカー、センタリング、ズーム）を支援します。"
 
-#: ../doc/timeline.rst:106
+#: ../timeline.rst:106
 msgid ""
 "Use the diamond button to turn :ref:`auto_keyframes_ref` on or off. Leave it"
 " on to build animations as you edit, or turn it off to adjust existing "
@@ -281,7 +282,7 @@ msgstr ""
 "ダイヤモンドボタンを使って :ref:`auto_keyframes_ref` "
 "をオンまたはオフに切り替えます。編集しながらアニメーションを作成するにはオンのままにし、キーフレームを追加せずに既存の値を調整するにはオフにしてください。"
 
-#: ../doc/timeline.rst:109
+#: ../timeline.rst:109
 msgid ""
 "The :ref:`razor_tool_ref` shows a cut guide and timecode over the target "
 "clip. While paused, hovering also previews the cut frame without moving the "
@@ -295,14 +296,14 @@ msgstr ""
 "トグルを尊重し、他のタイムライン編集と同じスナップターゲットと許容範囲を使用します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:115
+#: ../timeline.rst:115
 msgid ""
 "Tip: If timeline editing feels crowded, zoom in with the timeline slider to "
 "make small clip adjustments easier."
 msgstr "ヒント：タイムライン編集が窮屈に感じたら、タイムラインスライダーでズームインして小さなクリップ調整をしやすくしましょう。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:118
+#: ../timeline.rst:118
 msgid ""
 "You can also zoom the timeline with :kbd:`Ctrl+Scroll Wheel`. On the QWidget"
 " timeline, hold :kbd:`Ctrl` and drag with the middle mouse button for smooth"
@@ -312,39 +313,39 @@ msgstr ""
 "を押しながら中ボタンをドラッグするとスムーズにズームできます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:123
+#: ../timeline.rst:123
 msgid "Tracks, Locking, and Inserting"
 msgstr "トラック、ロック、挿入"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:125
+#: ../timeline.rst:125
 msgid "Tracks help organize your edit. A common setup is:"
 msgstr "トラックは編集の整理に役立ちます。一般的な設定は："
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:127
+#: ../timeline.rst:127
 msgid "Top tracks: titles, overlays, logos, picture-in-picture"
 msgstr "上部トラック：タイトル、オーバーレイ、ロゴ、ピクチャーインピクチャー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:128
+#: ../timeline.rst:128
 msgid "Middle tracks: main video content"
 msgstr "中間トラック：メインのビデオコンテンツ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:129
+#: ../timeline.rst:129
 msgid "Lower tracks: music and sound effects"
 msgstr "下部トラック：音楽と効果音"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:131
+#: ../timeline.rst:131
 msgid ""
 "You can lock tracks to protect them from accidental edits and use "
 "insert/ripple editing when you need later clips to move automatically."
 msgstr "トラックをロックして誤編集から保護したり、後のクリップを自動的に移動させたいときに挿入／リップル編集を使えます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:134
+#: ../timeline.rst:134
 msgid ""
 "For track layout basics, see :ref:`tracks_ref`. For detailed clip editing "
 "behavior, see :ref:`clips_cutting_slicing_ref`."
@@ -352,7 +353,7 @@ msgstr ""
 "トラックレイアウトの基本は :ref:`tracks_ref` を、詳細なクリップ編集の動作は "
 ":ref:`clips_cutting_slicing_ref` を参照してください。"
 
-#: ../doc/timeline.rst:138
+#: ../timeline.rst:138
 msgid ""
 "For projects with many layers, choose **Minimal** or **Compact** under "
 "**Preferences → Timeline → Track Size** to see more tracks with less "
@@ -366,45 +367,45 @@ msgstr ""
 ":ref:`preferences_track_size_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:145
+#: ../timeline.rst:145
 msgid "Keyframes in the Timeline"
 msgstr "タイムラインのキーフレーム"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:147
+#: ../timeline.rst:147
 msgid ""
 "Keyframes let you change values over time, such as position, scale, "
 "rotation, opacity, and effect settings."
 msgstr "キーフレームは位置、スケール、回転、不透明度、エフェクト設定などの値を時間経過で変化させることができます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:150
+#: ../timeline.rst:150
 msgid ""
 "In the timeline keyframe panel, each row represents one animated property. "
 "You can:"
 msgstr "タイムラインのキーフレームパネルでは、各行が1つのアニメーションプロパティを表します。以下が可能です："
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:152
+#: ../timeline.rst:152
 msgid "Add a keyframe row for a property"
 msgstr "プロパティのキーフレーム行を追加する"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:153
+#: ../timeline.rst:153
 msgid "Insert new keyframes along the row"
 msgstr "行に沿って新しいキーフレームを挿入する"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:154
+#: ../timeline.rst:154
 msgid "Move keyframes to change timing"
 msgstr "キーフレームを移動してタイミングを変更する"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:155
+#: ../timeline.rst:155
 msgid "Change interpolation to control motion style"
 msgstr "補間を変更して動きのスタイルを制御する"
 
-#: ../doc/timeline.rst:157
+#: ../timeline.rst:157
 msgid ""
 "Single-click a keyframe on a clip or in the keyframe panel to select it and "
 "move the playhead to its frame. This leaves the Properties dock open or "
@@ -414,41 +415,61 @@ msgstr ""
 "クリップ上またはキーフレームパネル内のキーフレームをシングルクリックすると選択され、そのフレームにプレイヘッドが移動します。プロパティドックは現在の開閉状態のまま維持されます。キーフレームをダブルクリックするか、右クリックして"
 " :guilabel:`プロパティ` を選択するとドックが開きます。"
 
+#: ../timeline.rst:162
+msgid ""
+"To select several keyframes on selected clips, drag a rectangle from empty "
+"space across the keyframe icons along the clip bottoms. Selected icons have "
+"an outline. Hold :kbd:`Ctrl` to add to the selection. Press :kbd:`Delete` to"
+" remove the selected keyframes while keeping the clips. Selection includes "
+"keys whose icons are hidden at the current zoom level. With a keyframe panel"
+" open, you can drag its selection rectangle upward through the clip-edge "
+"icons to select both levels together. Selecting an icon on the clip also "
+"selects the keyframes at that moment across all rows in the panel. The "
+"highlighted icons show which keyframes will be affected. Drag a selected "
+"clip-edge icon to move the selection together, or press :kbd:`Delete` to "
+"remove it. If your rectangle contains no keyframes, it selects clips and "
+"transitions instead."
+msgstr ""
+"選択したクリップ上の複数のキーフレームを選択するには、クリップ下部のキーフレームアイコンに沿って空白部分から矩形をドラッグします。選択されたアイコンはアウトラインが表示されます。選択に追加するには"
+" :kbd:`Ctrl` を押しながら操作してください。選択したキーフレームを削除してクリップは保持するには :kbd:`Delete` "
+"を押します。選択には現在のズームレベルでアイコンが隠れているキーも含まれます。キーフレームパネルが開いている場合は、その選択矩形をクリップ端のアイコンまで上方向にドラッグして両方のレベルを同時に選択できます。クリップ上のアイコンを選択すると、パネル内のすべての行のその時点のキーフレームも選択されます。ハイライトされたアイコンは影響を受けるキーフレームを示します。選択したクリップ端のアイコンをドラッグすると選択を一緒に移動でき、または"
+" :kbd:`Delete` で削除できます。矩形にキーフレームが含まれていない場合は、代わりにクリップとトランジションが選択されます。"
+
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:162
+#: ../timeline.rst:174
 msgid ""
 "For keyframe concepts and animation examples, see :ref:`animation_ref`."
 msgstr "キーフレームの概念とアニメーション例は :ref:`animation_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:165
+#: ../timeline.rst:177
 msgid "Next Steps"
 msgstr "次のステップ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:167
+#: ../timeline.rst:179
 msgid ""
 "After you are comfortable with timeline basics, these sections are the best "
 "next reads:"
 msgstr "タイムラインの基本に慣れたら、次に読むべきセクションは以下です："
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:169
+#: ../timeline.rst:181
 msgid ":ref:`clips_ref` for trimming, slicing, and clip properties"
 msgstr "トリミング、スライス、クリップのプロパティについては :ref:`clips_ref`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:170
+#: ../timeline.rst:182
 msgid ":ref:`effects_ref` for video/audio effects"
 msgstr "ビデオ／オーディオエフェクトについては :ref:`effects_ref`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:171
+#: ../timeline.rst:183
 msgid ":ref:`animation_ref` for keyframe animation workflows"
 msgstr "キーフレームアニメーションのワークフローについては :ref:`animation_ref`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:172
+#: ../timeline.rst:184
 msgid ":doc:`export` for creating your final video file"
 msgstr "最終ビデオファイルを作成するための :doc:`export`"
 

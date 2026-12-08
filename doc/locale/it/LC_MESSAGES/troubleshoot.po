@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:23
+#: ../troubleshoot.rst:23
 msgid "Troubleshooting"
 msgstr "Risoluzione dei problemi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:25
+#: ../troubleshoot.rst:25
 msgid ""
 "If you are experiencing an issue with OpenShot, such as a freeze, crash, or "
 "error message, there are many different techniques which can be useful for "
@@ -35,11 +35,147 @@ msgstr ""
 "un messaggio di errore, esistono diverse tecniche utili per risolvere il "
 "problema."
 
-#: ../doc/troubleshoot.rst:31
+#: ../troubleshoot.rst:31
+msgid "GPU Playback Problems"
+msgstr "Problemi di Riproduzione GPU"
+
+#: ../troubleshoot.rst:33
+msgid ""
+"If playback shows corrupted images or becomes unstable, try :guilabel:`Edit "
+"→ Preferences → Performance → GPU processing → CPU compatibility mode`, then"
+" restart OpenShot. Compare the same clip and effect. You can return to "
+":guilabel:`Automatic (Vulkan)` after updating your graphics driver. On "
+"computers with multiple GPUs, also check :guilabel:`Preferred GPU`. See "
+":ref:`preferences_performance_ref`."
+msgstr ""
+"Se la riproduzione mostra immagini corrotte o diventa instabile, prova "
+":guilabel:`Modifica → Preferenze → Prestazioni → Elaborazione GPU → Modalità"
+" compatibilità CPU`, quindi riavvia OpenShot. Confronta la stessa clip e "
+"effetto. Puoi tornare a :guilabel:`Automatico (Vulkan)` dopo aver aggiornato"
+" il driver grafico. Su computer con più GPU, controlla anche :guilabel:`GPU "
+"preferita`. Vedi :ref:`preferences_performance_ref`."
+
+#: ../troubleshoot.rst:38
+msgid ""
+"If memory use is high, reduce the preview size or :guilabel:`Cache Limit "
+"(MB)` and close other GPU-heavy applications. Both system RAM and GPU memory"
+" matter; see :ref:`preferences_cache_ref`. When reporting a problem, include"
+" the processing mode, GPU and driver, and the report from :guilabel:`Help → "
+"About OpenShot → Copy Version Info`."
+msgstr ""
+"Se l'uso della memoria è elevato, riduci la dimensione dell'anteprima o il "
+":guilabel:`Limite Cache (MB)` e chiudi altre applicazioni pesanti per la "
+"GPU. Contano sia la RAM di sistema che la memoria GPU; vedi "
+":ref:`preferences_cache_ref`. Quando segnali un problema, includi la "
+"modalità di elaborazione, GPU e driver, e il rapporto da :guilabel:`Aiuto → "
+"Informazioni su OpenShot → Copia Info Versione`."
+
+#: ../troubleshoot.rst:45
+msgid "Intel Graphics on Windows"
+msgstr "Grafica Intel su Windows"
+
+#: ../troubleshoot.rst:47
+msgid ""
+"Some videos use CPU decoding for compatibility; GPU effects and other "
+"supported tasks can still work. See :ref:`gpu_intel_compatibility_ref`."
+msgstr ""
+"Alcuni video usano la decodifica CPU per compatibilità; gli effetti GPU e "
+"altri compiti supportati possono comunque funzionare. Vedi "
+":ref:`gpu_intel_compatibility_ref`."
+
+#: ../troubleshoot.rst:50
+msgid "For green, corrupted, or missing video, or playback crashes:"
+msgstr "Per video verdi, corrotti o mancanti, o crash di riproduzione:"
+
+#: ../troubleshoot.rst:52
+msgid ""
+"Update your graphics driver through your computer manufacturer or `Intel's "
+"driver installer "
+"<https://www.intel.com/content/www/us/en/support/articles/000005629/graphics.html>`_."
+msgstr ""
+"Aggiorna il driver grafico tramite il produttore del tuo computer o tramite "
+"`l'installatore driver Intel "
+"<https://www.intel.com/content/www/us/en/support/articles/000005629/graphics.html>`_."
+
+#: ../troubleshoot.rst:54
+msgid ""
+"Leave :guilabel:`Preferred GPU` on :guilabel:`Automatic (recommended)` and "
+"restart OpenShot."
+msgstr ""
+"Lascia :guilabel:`GPU preferita` su :guilabel:`Automatico (consigliato)` e "
+"riavvia OpenShot."
+
+#: ../troubleshoot.rst:55
+msgid ""
+"If the problem continues, select :guilabel:`CPU compatibility mode`, "
+"restart, and try the same video."
+msgstr ""
+"Se il problema persiste, seleziona :guilabel:`Modalità compatibilità CPU`, "
+"riavvia e prova lo stesso video."
+
+#: ../troubleshoot.rst:56
+msgid ""
+"When asking for help, include :guilabel:`Help → About OpenShot → Copy "
+"Version Info`, your driver version, and whether CPU mode helps. See "
+":ref:`logging_ref`."
+msgstr ""
+"Quando chiedi aiuto, includi :guilabel:`Aiuto → Informazioni su OpenShot → "
+"Copia Info Versione`, la versione del driver e se la modalità CPU aiuta. "
+"Vedi :ref:`logging_ref`."
+
+#: ../troubleshoot.rst:62
+msgid "Laptops and Multiple GPUs"
+msgstr "Portatili e GPU Multiple"
+
+#: ../troubleshoot.rst:64
+msgid ""
+"On some laptops, Windows uses a different GPU to display OpenShot's window "
+"than OpenShot uses to process video. This can make **Display** use the CPU "
+"even while effects use the GPU."
+msgstr ""
+"Su alcuni portatili, Windows utilizza una GPU diversa per visualizzare la "
+"finestra di OpenShot rispetto a quella che OpenShot usa per elaborare il "
+"video. Questo può far sì che la **Visualizzazione** utilizzi la CPU anche "
+"mentre gli effetti usano la GPU."
+
+#: ../troubleshoot.rst:67
+msgid "To try using the same GPU for both:"
+msgstr "Per provare a usare la stessa GPU per entrambi:"
+
+#: ../troubleshoot.rst:69
+msgid ""
+"Open Windows :menuselection:`Settings --> System --> Display --> Graphics` "
+"and select OpenShot."
+msgstr ""
+"Apri Windows :menuselection:`Impostazioni --> Sistema --> Schermo --> "
+"Grafica` e seleziona OpenShot."
+
+#: ../troubleshoot.rst:70
+msgid ""
+"Choose the GPU you want to use, then select the same device in OpenShot's "
+":guilabel:`Preferred GPU` setting."
+msgstr ""
+"Scegli la GPU che vuoi usare, quindi seleziona lo stesso dispositivo nelle "
+"impostazioni :guilabel:`GPU preferita` di OpenShot."
+
+#: ../troubleshoot.rst:71
+msgid "Restart OpenShot and check :ref:`gpu_inspector_ref`."
+msgstr "Riavvia OpenShot e controlla :ref:`gpu_inspector_ref`."
+
+#: ../troubleshoot.rst:73
+msgid ""
+"Direct GPU display also depends on driver support, so CPU display may still "
+"be needed."
+msgstr ""
+"La visualizzazione diretta tramite GPU dipende anche dal supporto del "
+"driver, quindi potrebbe essere ancora necessario utilizzare la "
+"visualizzazione tramite CPU."
+
+#: ../troubleshoot.rst:78
 msgid "Large or Slow Project Files with Audio Waveforms"
 msgstr "File di progetto grandi o lenti con forme d'onda audio"
 
-#: ../doc/troubleshoot.rst:33
+#: ../troubleshoot.rst:80
 msgid ""
 "Older projects with many audio waveforms can have unusually large ``.osp`` "
 "files and take longer to open or save. Older builds stored the waveform "
@@ -52,7 +188,7 @@ msgstr ""
 "all'interno del file di progetto, a volte ripetendole per clip e cronologia "
 "annulla."
 
-#: ../doc/troubleshoot.rst:37
+#: ../troubleshoot.rst:84
 msgid ""
 "The latest build stores these measurements in **separate compressed waveform"
 " files** instead. The project keeps small references to those files, "
@@ -67,11 +203,11 @@ msgstr ""
 "non copie dell'audio stesso; i tuoi media e il suono esportato rimangono "
 "invariati."
 
-#: ../doc/troubleshoot.rst:43
+#: ../troubleshoot.rst:90
 msgid "To update an older project:"
 msgstr "Per aggiornare un progetto più vecchio:"
 
-#: ../doc/troubleshoot.rst:45
+#: ../troubleshoot.rst:92
 msgid ""
 "Open it in the latest build. OpenShot automatically moves embedded waveform "
 "data into its waveform cache, preserving the existing waveform appearance."
@@ -80,7 +216,7 @@ msgstr ""
 "forma d'onda incorporati nella cache delle forme d'onda, preservando "
 "l'aspetto esistente della forma d'onda."
 
-#: ../doc/troubleshoot.rst:47
+#: ../troubleshoot.rst:94
 msgid ""
 "Choose :guilabel:`File → Save Project As` to keep the original project as a "
 "backup, or save normally to update the existing file."
@@ -89,7 +225,7 @@ msgstr ""
 "originale come backup, oppure salva normalmente per aggiornare il file "
 "esistente."
 
-#: ../doc/troubleshoot.rst:49
+#: ../troubleshoot.rst:96
 msgid ""
 "Keep the saved project's ``_assets`` folder alongside its ``.osp`` file when"
 " copying or backing up the project."
@@ -97,7 +233,7 @@ msgstr ""
 "Mantieni la cartella ``_assets`` del progetto salvato accanto al file "
 "``.osp`` quando copi o fai il backup del progetto."
 
-#: ../doc/troubleshoot.rst:52
+#: ../troubleshoot.rst:99
 msgid ""
 "For example, ``MyProject.osp`` stores its compressed ``.wfc`` waveform files"
 " in ``MyProject_assets/waveforms/``. Each file contains compact numeric "
@@ -112,7 +248,7 @@ msgstr ""
 "utilizza anche una cache locale mentre lavori, anche prima del primo "
 "salvataggio."
 
-#: ../doc/troubleshoot.rst:57
+#: ../troubleshoot.rst:104
 msgid ""
 "The first opening still needs to read the old embedded data, so it can take "
 "time. The smaller project file is written when you save. Generating a "
@@ -129,11 +265,11 @@ msgstr ""
 "originale. Vedi :ref:`timeline_waveform_display_ref` per opzioni di "
 "visualizzazione e rigenerazione della forma d'onda."
 
-#: ../doc/troubleshoot.rst:66
+#: ../troubleshoot.rst:113
 msgid "Using Logs to Troubleshoot a Problem"
 msgstr "Utilizzo dei log per risolvere un problema"
 
-#: ../doc/troubleshoot.rst:68
+#: ../troubleshoot.rst:115
 msgid ""
 "A log is a text file that records what OpenShot is doing, along with "
 "warnings and errors. These files can help the support team understand a "
@@ -144,7 +280,7 @@ msgstr ""
 "comprendere un problema, anche quando non vedi un messaggio di errore sullo "
 "schermo."
 
-#: ../doc/troubleshoot.rst:72
+#: ../troubleshoot.rst:119
 msgid ""
 "OpenShot keeps two log files in the ``.openshot_qt`` folder inside your home"
 " folder. On Linux and macOS, this location is written as "
@@ -155,23 +291,23 @@ msgstr ""
 "indicata come ``~/.openshot_qt/``. La cartella potrebbe essere nascosta nel "
 "tuo gestore di file."
 
-#: ../doc/troubleshoot.rst:76
+#: ../troubleshoot.rst:123
 msgid "The two log files"
 msgstr "I due file di log"
 
-#: ../doc/troubleshoot.rst:80
+#: ../troubleshoot.rst:127
 msgid "File"
 msgstr "File"
 
-#: ../doc/troubleshoot.rst:81
+#: ../troubleshoot.rst:128
 msgid "What it records"
 msgstr "Cosa registra"
 
-#: ../doc/troubleshoot.rst:82 ../doc/troubleshoot.rst:109
+#: ../troubleshoot.rst:129 ../troubleshoot.rst:156
 msgid "``openshot-qt.log``"
 msgstr "``openshot-qt.log``"
 
-#: ../doc/troubleshoot.rst:83
+#: ../troubleshoot.rst:130
 msgid ""
 "Activity in the editor: starting OpenShot, loading projects, changing "
 "settings, and using the interface. This is usually the best place to start "
@@ -181,11 +317,11 @@ msgstr ""
 "delle impostazioni e utilizzo dell'interfaccia. Questo è solitamente il "
 "punto migliore da cui iniziare quando si indaga su un problema."
 
-#: ../doc/troubleshoot.rst:86 ../doc/troubleshoot.rst:112
+#: ../troubleshoot.rst:133 ../troubleshoot.rst:159
 msgid "``libopenshot.log``"
 msgstr "``libopenshot.log``"
 
-#: ../doc/troubleshoot.rst:87
+#: ../troubleshoot.rst:134
 msgid ""
 "Activity in OpenShot's video and audio engine, the part that reads media and"
 " builds the pictures and sound used in previews and exported videos. "
@@ -196,7 +332,7 @@ msgstr ""
 "esportati. Un logging dettagliato del motore può aiutare a investigare "
 "problemi di riproduzione ed esportazione."
 
-#: ../doc/troubleshoot.rst:91
+#: ../troubleshoot.rst:138
 msgid ""
 "These files record different parts of the same application. When reporting a"
 " problem, include both files if available. You do not need to understand "
@@ -206,49 +342,49 @@ msgstr ""
 "segnali un problema, includi entrambi i file se disponibili. Non è "
 "necessario comprendere ogni riga personalmente."
 
-#: ../doc/troubleshoot.rst:96
+#: ../troubleshoot.rst:143
 msgid "Choose which part of OpenShot to log"
 msgstr "Scegli quale parte di OpenShot registrare"
 
-#: ../doc/troubleshoot.rst:98
+#: ../troubleshoot.rst:145
 msgid "Open **Edit → Preferences → Advanced** to find these two settings:"
 msgstr ""
 "Apri **Modifica → Preferenze → Avanzate** per trovare queste due "
 "impostazioni:"
 
-#: ../doc/troubleshoot.rst:100
+#: ../troubleshoot.rst:147
 msgid "Preferences and matching terminal options"
 msgstr "Preferenze e opzioni corrispondenti del terminale"
 
-#: ../doc/troubleshoot.rst:104
+#: ../troubleshoot.rst:151
 msgid "Preference"
 msgstr "Preferenza"
 
-#: ../doc/troubleshoot.rst:105
+#: ../troubleshoot.rst:152
 msgid "Matching argument"
 msgstr "Argomento corrispondente"
 
-#: ../doc/troubleshoot.rst:106
+#: ../troubleshoot.rst:153
 msgid "Log file"
 msgstr "File di log"
 
-#: ../doc/troubleshoot.rst:107
+#: ../troubleshoot.rst:154
 msgid "User Interface Debug Logging"
 msgstr "Registrazione debug dell'interfaccia utente"
 
-#: ../doc/troubleshoot.rst:108
+#: ../troubleshoot.rst:155
 msgid "``--debug-ui``"
 msgstr "``--debug-ui``"
 
-#: ../doc/troubleshoot.rst:110
+#: ../troubleshoot.rst:157
 msgid "Video & Audio Engine Debug Logging"
 msgstr "Registrazione debug del motore video e audio"
 
-#: ../doc/troubleshoot.rst:111 ../doc/troubleshoot.rst:179
+#: ../troubleshoot.rst:158 ../troubleshoot.rst:226
 msgid "``--debug-engine``"
 msgstr "``--debug-engine``"
 
-#: ../doc/troubleshoot.rst:114
+#: ../troubleshoot.rst:161
 msgid ""
 "Both preferences are off by default, which keeps the normal summary "
 "messages. Turning one on adds detail to its log file immediately. It does "
@@ -261,7 +397,7 @@ msgstr ""
 " aggiunge messaggi al terminale. Le preferenze rimangono attive tra un avvio"
 " e l'altro finché non le disattivi."
 
-#: ../doc/troubleshoot.rst:119
+#: ../troubleshoot.rst:166
 msgid ""
 "**User Interface Debug Logging** is a good starting point for problems with "
 "startup, project loading, settings, or the interface. **Video & Audio Engine"
@@ -279,7 +415,7 @@ msgstr ""
 "questa impostazione poco prima di ripetere il problema, quindi disattivala "
 "dopo."
 
-#: ../doc/troubleshoot.rst:126
+#: ../troubleshoot.rst:173
 msgid ""
 "The engine preference was previously called **Debug Mode (Verbose)**. Its "
 "saved on/off setting carries over to the new name."
@@ -288,11 +424,11 @@ msgstr ""
 "(Verboso)**. La sua impostazione salvata on/off viene mantenuta con il nuovo"
 " nome."
 
-#: ../doc/troubleshoot.rst:130
+#: ../troubleshoot.rst:177
 msgid "Use a terminal for one launch"
 msgstr "Usa un terminale per un avvio"
 
-#: ../doc/troubleshoot.rst:132
+#: ../troubleshoot.rst:179
 msgid ""
 "A terminal is a window where you type commands. The matching arguments "
 "enable the same extra detail as the preferences, and also display it in the "
@@ -302,7 +438,7 @@ msgstr ""
 "corrispondenti abilitano gli stessi dettagli extra delle preferenze e li "
 "mostrano anche nel terminale:"
 
-#: ../doc/troubleshoot.rst:139
+#: ../troubleshoot.rst:186
 msgid ""
 "This records interface details for one launch. The familiar ``--debug`` and "
 "shorter ``-d`` options mean exactly the same thing as ``--debug-ui``. For "
@@ -312,11 +448,11 @@ msgstr ""
 "familiari ``--debug`` e la più breve ``-d`` significano esattamente la "
 "stessa cosa di ``--debug-ui``. Per i dettagli del motore video e audio, usa:"
 
-#: ../doc/troubleshoot.rst:147
+#: ../troubleshoot.rst:194
 msgid "To collect both types of detail together:"
 msgstr "Per raccogliere entrambi i tipi di dettaglio insieme:"
 
-#: ../doc/troubleshoot.rst:153
+#: ../troubleshoot.rst:200
 msgid ""
 "Repeat the steps that cause the problem, then close OpenShot and collect the"
 " logs. These arguments do not change your saved preferences. Starting "
@@ -326,7 +462,7 @@ msgstr ""
 "log. Questi argomenti non modificano le preferenze salvate. Avviando "
 "OpenShot normalmente si torna alle impostazioni di logging abituali."
 
-#: ../doc/troubleshoot.rst:157
+#: ../troubleshoot.rst:204
 msgid ""
 "``openshot-qt.log`` starts a new file when it reaches about 25 MB and keeps "
 "three older copies. ``libopenshot.log`` keeps growing as messages are added."
@@ -338,11 +474,11 @@ msgstr ""
 "mano che vengono aggiunti messaggi. Dopo aver salvato i log necessari, puoi "
 "rimuovere i vecchi file di log mentre OpenShot è chiuso."
 
-#: ../doc/troubleshoot.rst:163
+#: ../troubleshoot.rst:210
 msgid "Other logging options"
 msgstr "Altre opzioni di registrazione"
 
-#: ../doc/troubleshoot.rst:165
+#: ../troubleshoot.rst:212
 msgid ""
 "Most users only need the two controls above. The following options let you "
 "choose how much detail goes into the files or appears in the terminal. Here,"
@@ -357,81 +493,81 @@ msgstr ""
 "dell'applicazione, vedi :ref:`launch_options_ref`. Per modificare progetti o"
 " automatizzare esportazioni dal terminale, vedi :ref:`cli_ref`."
 
-#: ../doc/troubleshoot.rst:171
+#: ../troubleshoot.rst:218
 msgid "Logging options"
 msgstr "Opzioni di logging"
 
-#: ../doc/troubleshoot.rst:175
+#: ../troubleshoot.rst:222
 msgid "Option"
 msgstr "Opzione"
 
-#: ../doc/troubleshoot.rst:176
+#: ../troubleshoot.rst:223
 msgid "What it does"
 msgstr "Cosa fa"
 
-#: ../doc/troubleshoot.rst:177
+#: ../troubleshoot.rst:224
 msgid "``--debug-ui``, ``--debug``, or ``-d``"
 msgstr "``--debug-ui``, ``--debug`` o ``-d``"
 
-#: ../doc/troubleshoot.rst:178
+#: ../troubleshoot.rst:225
 msgid "Enables User Interface Debug Logging in its file and the terminal."
 msgstr ""
 "Abilita la registrazione debug dell'interfaccia utente nel suo file e nel "
 "terminale."
 
-#: ../doc/troubleshoot.rst:180
+#: ../troubleshoot.rst:227
 msgid ""
 "Enables Video & Audio Engine Debug Logging in its file and the terminal."
 msgstr ""
 "Abilita la registrazione debug del motore video e audio nel suo file e nel "
 "terminale."
 
-#: ../doc/troubleshoot.rst:181
+#: ../troubleshoot.rst:228
 msgid "``--debug-file``"
 msgstr "``--debug-file``"
 
-#: ../doc/troubleshoot.rst:182
+#: ../troubleshoot.rst:229
 msgid ""
 "Adds editor details to ``openshot-qt.log`` without adding terminal detail."
 msgstr ""
 "Aggiunge dettagli dell'editor a ``openshot-qt.log`` senza aggiungere "
 "dettagli nel terminale."
 
-#: ../doc/troubleshoot.rst:183
+#: ../troubleshoot.rst:230
 msgid "``--debug-console``"
 msgstr "``--debug-console``"
 
-#: ../doc/troubleshoot.rst:184
+#: ../troubleshoot.rst:231
 msgid "Adds editor details in the terminal without adding file detail."
 msgstr ""
 "Aggiunge dettagli dell'editor nel terminale senza aggiungere dettagli nei "
 "file."
 
-#: ../doc/troubleshoot.rst:185
+#: ../troubleshoot.rst:232
 msgid "``--log-level LEVEL``"
 msgstr "``--log-level LEVEL``"
 
-#: ../doc/troubleshoot.rst:186
+#: ../troubleshoot.rst:233
 msgid "Sets the detail for both logs and their terminal output."
 msgstr ""
 "Imposta il livello di dettaglio per entrambi i log e il loro output nel "
 "terminale."
 
-#: ../doc/troubleshoot.rst:187
+#: ../troubleshoot.rst:234
 msgid "``--log-file-level LEVEL``"
 msgstr "``--log-file-level LEVEL``"
 
-#: ../doc/troubleshoot.rst:188
+#: ../troubleshoot.rst:235
 msgid "Sets the detail for both log files, leaving terminal settings alone."
 msgstr ""
 "Imposta il livello di dettaglio per entrambi i file di log, lasciando "
 "inalterate le impostazioni del terminale."
 
-#: ../doc/troubleshoot.rst:189
+#: ../troubleshoot.rst:236
 msgid "``--log-console-level LEVEL``"
 msgstr "``--log-console-level LEVEL``"
 
-#: ../doc/troubleshoot.rst:190
+#: ../troubleshoot.rst:237
 msgid ""
 "Sets the detail in the terminal for both the editor and engine, leaving file"
 " settings alone."
@@ -439,7 +575,7 @@ msgstr ""
 "Imposta il livello di dettaglio nel terminale sia per l'editor che per il "
 "motore, senza modificare le impostazioni dei file."
 
-#: ../doc/troubleshoot.rst:193
+#: ../troubleshoot.rst:240
 msgid ""
 "Replace ``LEVEL`` with ``debug`` for detailed messages or ``info`` for the "
 "normal summary. ``warning`` shows warnings and errors; ``error`` shows "
@@ -454,7 +590,7 @@ msgstr ""
 " possono ancora essere scritte. Funzionano anche nomi in maiuscolo come "
 "``DEBUG``."
 
-#: ../doc/troubleshoot.rst:199
+#: ../troubleshoot.rst:246
 msgid ""
 "For example, to collect detailed messages in **both files** while keeping "
 "the terminal at its usual level:"
@@ -462,7 +598,7 @@ msgstr ""
 "Ad esempio, per raccogliere messaggi dettagliati in **entrambi i file** "
 "mantenendo il terminale al suo livello abituale:"
 
-#: ../doc/troubleshoot.rst:206
+#: ../troubleshoot.rst:253
 msgid ""
 "This also enables the large engine log, so use it briefly. The older "
 "``--debug-file`` and ``--debug-console`` options still work even though they"
@@ -472,11 +608,11 @@ msgstr ""
 "Le vecchie opzioni ``--debug-file`` e ``--debug-console`` funzionano ancora "
 "anche se non sono elencate in ``--help``."
 
-#: ../doc/troubleshoot.rst:211
+#: ../troubleshoot.rst:258
 msgid "Environment variables"
 msgstr "Variabili d'ambiente"
 
-#: ../doc/troubleshoot.rst:213
+#: ../troubleshoot.rst:260
 msgid ""
 "An environment variable is a named setting passed to a program when it "
 "starts. These are useful when starting OpenShot from a script or when a "
@@ -488,67 +624,67 @@ msgstr ""
 "tecnico di supporto ti chiede di provare una particolare impostazione. Non è"
 " necessario impostarle per l'uso normale."
 
-#: ../doc/troubleshoot.rst:217
+#: ../troubleshoot.rst:264
 msgid "Optional environment settings"
 msgstr "Impostazioni opzionali dell'ambiente"
 
-#: ../doc/troubleshoot.rst:221
+#: ../troubleshoot.rst:268
 msgid "Variable"
 msgstr "Variabile"
 
-#: ../doc/troubleshoot.rst:222
+#: ../troubleshoot.rst:269
 msgid "What it controls"
 msgstr "Cosa controlla"
 
-#: ../doc/troubleshoot.rst:223
+#: ../troubleshoot.rst:270
 msgid "``OPENSHOT_LOG_LEVEL``"
 msgstr "``OPENSHOT_LOG_LEVEL``"
 
-#: ../doc/troubleshoot.rst:224
+#: ../troubleshoot.rst:271
 msgid "Detail in both files and the terminal."
 msgstr "Dettaglio in entrambi i file e nel terminale."
 
-#: ../doc/troubleshoot.rst:225
+#: ../troubleshoot.rst:272
 msgid "``OPENSHOT_LOG_FILE_LEVEL``"
 msgstr "``OPENSHOT_LOG_FILE_LEVEL``"
 
-#: ../doc/troubleshoot.rst:226
+#: ../troubleshoot.rst:273
 msgid "Detail in both files only."
 msgstr "Dettaglio solo in entrambi i file."
 
-#: ../doc/troubleshoot.rst:227
+#: ../troubleshoot.rst:274
 msgid "``OPENSHOT_LOG_CONSOLE_LEVEL``"
 msgstr "``OPENSHOT_LOG_CONSOLE_LEVEL``"
 
-#: ../doc/troubleshoot.rst:228
+#: ../troubleshoot.rst:275
 msgid "Detail in the terminal only, for both parts of OpenShot."
 msgstr "Dettaglio solo nel terminale, per entrambe le parti di OpenShot."
 
-#: ../doc/troubleshoot.rst:229
+#: ../troubleshoot.rst:276
 msgid "``LIBOPENSHOT_LOG_LEVEL``"
 msgstr "``LIBOPENSHOT_LOG_LEVEL``"
 
-#: ../doc/troubleshoot.rst:230
+#: ../troubleshoot.rst:277
 msgid "Detail for the video and audio engine, in its file and the terminal."
 msgstr "Dettaglio per il motore video e audio, nel suo file e nel terminale."
 
-#: ../doc/troubleshoot.rst:231
+#: ../troubleshoot.rst:278
 msgid "``LIBOPENSHOT_LOG_FILE_LEVEL``"
 msgstr "``LIBOPENSHOT_LOG_FILE_LEVEL``"
 
-#: ../doc/troubleshoot.rst:232
+#: ../troubleshoot.rst:279
 msgid "Detail in ``libopenshot.log`` only."
 msgstr "Dettaglio solo in ``libopenshot.log``."
 
-#: ../doc/troubleshoot.rst:233
+#: ../troubleshoot.rst:280
 msgid "``LIBOPENSHOT_LOG_CONSOLE_LEVEL``"
 msgstr "``LIBOPENSHOT_LOG_CONSOLE_LEVEL``"
 
-#: ../doc/troubleshoot.rst:234
+#: ../troubleshoot.rst:281
 msgid "Engine detail in the terminal only."
 msgstr "Dettaglio del motore solo nel terminale."
 
-#: ../doc/troubleshoot.rst:236
+#: ../troubleshoot.rst:283
 msgid ""
 "For example, this Linux/macOS terminal command requests detailed engine "
 "logging in its file for one launch:"
@@ -556,7 +692,7 @@ msgstr ""
 "Ad esempio, questo comando da terminale Linux/macOS richiede il log "
 "dettagliato del motore nel suo file per un avvio:"
 
-#: ../doc/troubleshoot.rst:243
+#: ../troubleshoot.rst:290
 msgid ""
 "If settings overlap, command-line options take priority, followed by "
 "environment variables, then Preferences, then the normal defaults. Each "
@@ -573,7 +709,7 @@ msgstr ""
 "mouse su una qualsiasi casella di controllo per vedere se un'altra "
 "impostazione sta controllando quel file di log."
 
-#: ../doc/troubleshoot.rst:249
+#: ../troubleshoot.rst:296
 msgid ""
 "Within the environment settings, ``LIBOPENSHOT_`` values take priority over "
 "``OPENSHOT_`` values for the engine. Within either group, a file-only or "
@@ -589,7 +725,7 @@ msgstr ""
 "da linea di comando in conflitto per lo stesso output vengono rifiutati; "
 "livelli d'ambiente non validi vengono segnalati e ignorati."
 
-#: ../doc/troubleshoot.rst:255
+#: ../troubleshoot.rst:302
 msgid ""
 "For older scripts, ``LIBOPENSHOT_DEBUG`` still enables detailed engine "
 "messages in the terminal whenever it is present, even if its value is ``0``."
@@ -607,12 +743,12 @@ msgstr ""
 "segnalazione errori."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:262
+#: ../troubleshoot.rst:309
 msgid "Windows 11 Unresponsive"
 msgstr "Windows 11 non risponde"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:264
+#: ../troubleshoot.rst:311
 msgid ""
 "If you experience a freeze on Windows 11, this is a known issue with PyQt5 "
 "and Windows 11, related to the accessibility features in Qt. This is "
@@ -630,7 +766,7 @@ msgstr ""
 "l'utente terminerà il processo)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:269
+#: ../troubleshoot.rst:316
 msgid ""
 "A simple work-around is to avoid :kbd:`Ctrl+C` on Windows 11, and instead "
 "use the right-click Copy/Paste menus. Another work-around is to remap your "
@@ -645,12 +781,12 @@ msgstr ""
 "di OpenShot. Vedi :ref:`preferences_keyboard_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:274
+#: ../troubleshoot.rst:321
 msgid "Windows Debugging with GDB"
 msgstr "Debug di Windows con GDB"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:276
+#: ../troubleshoot.rst:323
 msgid ""
 "If you are experiencing a crash or freeze with OpenShot in Windows 10/11, "
 "the following step by step instructions will help you determine the cause of"
@@ -668,12 +804,12 @@ msgstr ""
 " rapida)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:282
+#: ../troubleshoot.rst:329
 msgid "Install the Latest Daily Build"
 msgstr "Installa l'ultima versione Daily Build"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:284
+#: ../troubleshoot.rst:331
 msgid ""
 "Before attaching a debugger, please download the **latest version** of "
 "OpenShot: https://www.openshot.org/download#daily. Install this version of "
@@ -690,12 +826,12 @@ msgstr ""
 "Debugging-with-GDB>`_."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:289
+#: ../troubleshoot.rst:336
 msgid "Install MSYS2"
 msgstr "Installa MSYS2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:291
+#: ../troubleshoot.rst:338
 msgid ""
 "The Windows version of OpenShot is compiled using an environment called "
 "MSYS2. In order to attach the GDB debugger to our executable, ``openshot-"
@@ -707,12 +843,12 @@ msgstr ""
 " volta."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:294
+#: ../troubleshoot.rst:341
 msgid "Download & Install MSYS2: `<http://www.msys2.org/>`_"
 msgstr "Scarica e installa MSYS2: `<http://www.msys2.org/>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:295 ../doc/troubleshoot.rst:311
+#: ../troubleshoot.rst:342 ../troubleshoot.rst:358
 msgid ""
 "Run ``MSYS2 MinGW x64`` command prompt (for example: "
 "``C:\\msys64\\msys2_shell.cmd -mingw64``)"
@@ -721,44 +857,44 @@ msgstr ""
 "``C:\\msys64\\msys2_shell.cmd -mingw64``)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:296
+#: ../troubleshoot.rst:343
 msgid "Update all packages (*Copy/Paste the following command*):"
 msgstr "Aggiorna tutti i pacchetti (*Copia/Incolla il seguente comando*):"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:302
+#: ../troubleshoot.rst:349
 msgid "Install GDB debugger (*Copy/Paste the following command*):"
 msgstr "Installa il debugger GDB (*Copia/Incolla il seguente comando*):"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:309
+#: ../troubleshoot.rst:356
 msgid "Launch OpenShot with GDB Debugger"
 msgstr "Avvia OpenShot con il debugger GDB"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:313
+#: ../troubleshoot.rst:360
 msgid "Update the PATH (*Copy/Paste the following commands*):"
 msgstr "Aggiorna il PATH (*Copia/Incolla i seguenti comandi*):"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:320
+#: ../troubleshoot.rst:367
 msgid ""
 "Load OpenShot into the GDB debugger (*Copy/Paste the following commands*):"
 msgstr ""
 "Carica OpenShot nel debugger GDB (*Copia/Incolla i seguenti comandi*):"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:327
+#: ../troubleshoot.rst:374
 msgid "Launch OpenShot from GDB prompt (*Copy/Paste the following command*):"
 msgstr "Avvia OpenShot dal prompt GDB (*Copia/Incolla il seguente comando*):"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:334
+#: ../troubleshoot.rst:381
 msgid "Print Debugging Info"
 msgstr "Stampa informazioni di debug"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:336
+#: ../troubleshoot.rst:383
 msgid ""
 "Once OpenShot has launched successfully with GDB attached, all you need to "
 "do is trigger a crash or freeze in OpenShot. When a crash occurs, switch "
@@ -773,12 +909,12 @@ msgstr ""
 "``bt``, che sta per ``backtrace``. Altri comandi sono elencati di seguito."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:350
+#: ../troubleshoot.rst:397
 msgid "High DPI / 4K Monitors"
 msgstr "Monitor ad alta DPI / 4K"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:352
+#: ../troubleshoot.rst:399
 msgid ""
 "OpenShot Video Editor provides robust support for High DPI (Dots Per Inch) "
 "monitors, ensuring that the interface looks sharp and is easily readable on "
@@ -791,12 +927,12 @@ msgstr ""
 "particolarmente utile su monitor 4K e altri display ad alta risoluzione."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:358
+#: ../troubleshoot.rst:405
 msgid "Per Monitor DPI Awareness"
 msgstr "Consapevolezza DPI per monitor"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:360
+#: ../troubleshoot.rst:407
 msgid ""
 "OpenShot is DPI aware on a per-monitor basis, meaning it can adjust its "
 "scaling dynamically depending on the DPI settings of each connected monitor."
@@ -808,12 +944,12 @@ msgstr ""
 "schermi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:365
+#: ../troubleshoot.rst:412
 msgid "DPI Scaling on Windows"
 msgstr "Scala DPI su Windows"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:367
+#: ../troubleshoot.rst:414
 msgid ""
 "On Windows, OpenShot rounds the scaling factor to the nearest whole value to"
 " maintain visual integrity. This helps avoid visual artifacts in the UI and "
@@ -828,22 +964,22 @@ msgstr ""
 "previsto."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:372
+#: ../troubleshoot.rst:419
 msgid "**125% scaling** rounds to **100%**"
 msgstr "**La scala al 125%** viene arrotondata a **100%**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:373
+#: ../troubleshoot.rst:420
 msgid "**150% scaling** rounds to **200%**"
 msgstr "**La scala al 150%** viene arrotondata a **200%**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:376
+#: ../troubleshoot.rst:423
 msgid "Workarounds for Fine-Grained Adjustment"
 msgstr "Soluzioni alternative per regolazioni più precise"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:378
+#: ../troubleshoot.rst:425
 msgid ""
 "While rounding helps maintain a clean interface, there are workarounds for "
 "users who require more precise control over scaling. These methods are **not"
@@ -855,12 +991,12 @@ msgstr ""
 "potenziali artefatti visivi:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:382
+#: ../troubleshoot.rst:429
 msgid "**QT_SCALE_FACTOR_ROUNDING_POLICY=PassThrough**"
 msgstr "**QT_SCALE_FACTOR_ROUNDING_POLICY=PassThrough**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:384
+#: ../troubleshoot.rst:431
 msgid ""
 "Setting this environment variable can disable rounding and allow more "
 "precise scaling."
@@ -869,7 +1005,7 @@ msgstr ""
 "consentire una scala più precisa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:385
+#: ../troubleshoot.rst:432
 msgid ""
 "**Note:** This may cause visual artifacts, particularly in the timeline, and"
 " is not recommended."
@@ -878,12 +1014,12 @@ msgstr ""
 "timeline, e non è raccomandato."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:387
+#: ../troubleshoot.rst:434
 msgid "**QT_SCALE_FACTOR=1.25** (or similar value)"
 msgstr "**QT_SCALE_FACTOR=1.25** (o valore simile)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:389
+#: ../troubleshoot.rst:436
 msgid ""
 "Manually setting the scale factor can provide finer adjustments to the font "
 "and UI scaling."
@@ -892,7 +1028,7 @@ msgstr ""
 "precise per la scala dei caratteri e dell'interfaccia."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:390
+#: ../troubleshoot.rst:437
 msgid ""
 "This can also be set via Preferences (User Interface Scale), but expect "
 "border/line issues on Windows with fractional scales."
@@ -902,7 +1038,7 @@ msgstr ""
 "frazionarie."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:391
+#: ../troubleshoot.rst:438
 msgid ""
 "**Note:** This method can also lead to visual artifacts and make OpenShot "
 "harder to use."
@@ -911,7 +1047,7 @@ msgstr ""
 "OpenShot più difficile da usare."
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:393
+#: ../troubleshoot.rst:440
 msgid ""
 "For more info on adjusting these environment variables, please visit "
 "https://github.com/OpenShot/openshot-qt/wiki/OpenShot-UI-too-large."

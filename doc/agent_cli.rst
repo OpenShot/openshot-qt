@@ -597,6 +597,31 @@ suppresses video, including embedded cover art in music files. To use that clip
 for Audio Visualization instead, enable its video and audio, and follow the
 effect's help for transparent overlays and layer placement.
 
+Optimizing slow footage for editing
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+For smoother playback and seeking, optimization creates an H.264 preview copy
+and pre-generates thumbnails. It takes time and extra disk space; final exports
+still use the originals.
+CLI imports do not optimize automatically.
+
+After importing, use the returned file ID in your selected session::
+
+   openshot-cli file optimize FILE_ID --wait
+   openshot-cli project save /absolute/path/edit.osp --overwrite
+
+Hardware encoding is tried when Vulkan is enabled, with CPU fallback. Valid
+existing previews are reused. Save after completion to retain the preview link.
+
+Without ``--wait``, work continues in the session. Check progress, resume waiting
+after a timeout, or cancel::
+
+   openshot-cli file optimize-status FILE_ID --wait
+   openshot-cli file optimize-cancel FILE_ID
+
+Success returns ``state: completed`` and ``proxy_reader``. Failure or cancellation
+makes ``--wait`` exit with an error. A wait timeout leaves the job running.
+
 Inspecting and removing objects
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../doc/agent_cli.rst:6
+#: ../agent_cli.rst:6
 msgid "Command Line Interface"
 msgstr "Sučelje naredbenog retka"
 
-#: ../doc/agent_cli.rst:8
+#: ../agent_cli.rst:8
 msgid ""
 "Bring OpenShot into your command-line workflow. Import footage, trim and "
 "arrange clips, apply effects, animate properties with keyframes, and export "
@@ -36,7 +36,7 @@ msgstr ""
 "skriptu za ponavljajući projekt ili dopustite AI agentu da pomogne sastaviti"
 " i doraditi video."
 
-#: ../doc/agent_cli.rst:13
+#: ../agent_cli.rst:13
 msgid ""
 "The command line works with the same projects as the editor. You can control"
 " an open editor and review changes as you go, or work in a **headless "
@@ -51,11 +51,11 @@ msgstr ""
 "izvoza. Spremite ga kao ``.osp`` projekt kad god želite nastaviti uređivanje"
 " kasnije."
 
-#: ../doc/agent_cli.rst:20
+#: ../agent_cli.rst:20
 msgid "Getting started"
 msgstr "Početak rada"
 
-#: ../doc/agent_cli.rst:22
+#: ../agent_cli.rst:22
 msgid ""
 "Use your installed OpenShot executable followed by ``--cli``. Start with "
 "``intro`` for a short guide to sessions, editing, animation, and saving, or "
@@ -69,15 +69,15 @@ msgstr ""
 "Primjeri u nastavku zahtijevaju OpenShot verziju koja uključuje uređivanje "
 "putem naredbenog retka."
 
-#: ../doc/agent_cli.rst:30
+#: ../agent_cli.rst:30
 msgid "Linux AppImage"
 msgstr "Linux AppImage"
 
-#: ../doc/agent_cli.rst:32
+#: ../agent_cli.rst:32
 msgid "From the directory containing your downloaded AppImage::"
 msgstr "Iz direktorija koji sadrži preuzeti AppImage::"
 
-#: ../doc/agent_cli.rst:37
+#: ../agent_cli.rst:37
 msgid ""
 "Replace ``OpenShot.AppImage`` with your downloaded filename. If "
 "**AppImageLauncher** shows desktop integration dialogs, set "
@@ -87,13 +87,13 @@ msgstr ""
 "**AppImageLauncher** prikazuje dijaloge za integraciju na radnu površinu, "
 "postavite ``APPIMAGELAUNCHER_DISABLE=1`` prije pokretanja naredbe::"
 
-#: ../doc/agent_cli.rst:43
+#: ../agent_cli.rst:43
 msgid "For scripts or repeated commands, set it once in your current shell::"
 msgstr ""
 "Za skripte ili ponovljene naredbe, postavite ga jednom u vašem trenutnom "
 "shellu::"
 
-#: ../doc/agent_cli.rst:48
+#: ../agent_cli.rst:48
 msgid ""
 "The variable must be set before launching the AppImage: AppImageLauncher can"
 " intercept it before OpenShot receives ``--cli``. Relative media paths and "
@@ -106,15 +106,15 @@ msgstr ""
 "direktorija. Držite AppImage datoteku dostupnom dok su sesije ili izvozi u "
 "tijeku."
 
-#: ../doc/agent_cli.rst:54
+#: ../agent_cli.rst:54
 msgid "Linux Snap"
 msgstr "Linux Snap"
 
-#: ../doc/agent_cli.rst:56
+#: ../agent_cli.rst:56
 msgid "For the `OpenShot Snap <https://snapcraft.io/openshot-qt>`_, use::"
 msgstr "Za `OpenShot Snap <https://snapcraft.io/openshot-qt>`_, koristite::"
 
-#: ../doc/agent_cli.rst:62
+#: ../agent_cli.rst:62
 msgid ""
 "Snap's file permissions apply to command-line editing too. Keep media, "
 "projects, and exports in locations the Snap can access, such as your home "
@@ -126,11 +126,11 @@ msgstr ""
 "poput vaše korisničke mape. Za dopuštanje pristupa vanjskim diskovima, "
 "povežite dozvolu removable-media::"
 
-#: ../doc/agent_cli.rst:69
+#: ../agent_cli.rst:69
 msgid "Windows"
 msgstr "Windows"
 
-#: ../doc/agent_cli.rst:73
+#: ../agent_cli.rst:73
 msgid ""
 "**Use openshot-qt-cmd.exe for command-line editing on Windows.** This "
 "console executable displays command results, help, and errors in your "
@@ -145,11 +145,11 @@ msgstr ""
 "ostavljajući naredbe bez vidljive povratne informacije i otežavajući "
 "korištenje CLI-ja."
 
-#: ../doc/agent_cli.rst:79
+#: ../agent_cli.rst:79
 msgid "In PowerShell, from the OpenShot installation directory::"
 msgstr "U PowerShellu, iz direktorija instalacije OpenShot-a::"
 
-#: ../doc/agent_cli.rst:85
+#: ../agent_cli.rst:85
 msgid ""
 "If you are in a different directory, use the full path to ``openshot-qt-"
 "cmd.exe``. Keep ``--cli`` after the executable name."
@@ -157,19 +157,19 @@ msgstr ""
 "Ako ste u drugom direktoriju, koristite puni put do ``openshot-qt-cmd.exe``."
 " Zadržite ``--cli`` nakon imena izvršne datoteke."
 
-#: ../doc/agent_cli.rst:89
+#: ../agent_cli.rst:89
 msgid "macOS"
 msgstr "macOS"
 
-#: ../doc/agent_cli.rst:91
+#: ../agent_cli.rst:91
 msgid "For an installation in Applications::"
 msgstr "Za instalaciju u Applications::"
 
-#: ../doc/agent_cli.rst:97
+#: ../agent_cli.rst:97
 msgid "Finding commands"
 msgstr "Pronalaženje naredbi"
 
-#: ../doc/agent_cli.rst:99
+#: ../agent_cli.rst:99
 msgid ""
 "Throughout this guide, ``openshot-cli`` is shorthand for your installation's"
 " command above, such as ``snap run openshot-qt --cli`` or "
@@ -183,7 +183,22 @@ msgstr ""
 "Pri pokretanju iz izvornog koda, koristite ``python3 src/launch.py --cli`` u"
 " OpenShot Python okruženju."
 
-#: ../doc/agent_cli.rst:105
+#: ../agent_cli.rst:105
+msgid ""
+"Examples with inline JSON and ``\\`` line continuations use Bash syntax. In "
+"PowerShell, use the Windows executable shown above; for longer JSON values, "
+"save them in a file and pass ``--json \"@edits.json\"`` to avoid shell "
+"quoting differences. Replace example paths, object IDs, and layer numbers "
+"with your own."
+msgstr ""
+"Primjeri s ugrađenim JSON-om i nastavcima linija ``\\`` koriste Bash "
+"sintaksu. U PowerShellu koristite gore prikazanu Windows izvršnu datoteku; "
+"za duže JSON vrijednosti spremite ih u datoteku i proslijedite ``--json "
+"\"@edits.json\"`` kako biste izbjegli razlike u navodnicima ljuske. "
+"Zamijenite primjere putanja, ID-ova objekata i brojeva slojeva vlastitim "
+"vrijednostima."
+
+#: ../agent_cli.rst:109
 msgid ""
 "Bare ``--cli``, ``--cli help``, and ``--cli --help`` show the same overview."
 " Help becomes more specific as you navigate commands::"
@@ -191,7 +206,7 @@ msgstr ""
 "Sami ``--cli``, ``--cli help`` i ``--cli --help`` prikazuju isti pregled. "
 "Pomoć postaje specifičnija kako prelazite kroz naredbe::"
 
-#: ../doc/agent_cli.rst:117
+#: ../agent_cli.rst:121
 msgid ""
 "Group help explains workflows with examples; operation help describes "
 "arguments and behavior. ``--help`` is equivalent to trailing ``help``. All "
@@ -201,7 +216,7 @@ msgstr ""
 "opisuje argumente i ponašanje. ``--help`` je ekvivalentno završnom ``help``."
 " Sve naredbe pomoći rade bez uređivačke sesije."
 
-#: ../doc/agent_cli.rst:121
+#: ../agent_cli.rst:125
 msgid ""
 "``effects list`` shows the available effects with short descriptions. Effect"
 " help explains their properties, defaults, choices, and ranges. ``effects "
@@ -214,11 +229,11 @@ msgstr ""
 "roditeljskih isječaka. Imena klasa, prikazna imena i aliasi s donjom crtom "
 "identificiraju isti efekt."
 
-#: ../doc/agent_cli.rst:127
+#: ../agent_cli.rst:131
 msgid "Working with scripts and AI agents"
 msgstr "Rad sa skriptama i AI agentima"
 
-#: ../doc/agent_cli.rst:129
+#: ../agent_cli.rst:133
 msgid ""
 "AI coding agents such as **Codex** and **Claude Code** can use the CLI to "
 "inspect and edit OpenShot projects through terminal commands. Give your "
@@ -234,7 +249,7 @@ msgstr ""
 "Zamolite ga da pročita ``--cli intro`` prije početka. Iste naredbe rade kada"
 " ih sami upisujete ili pokrećete iz skripte."
 
-#: ../doc/agent_cli.rst:136
+#: ../agent_cli.rst:140
 msgid ""
 "Start with ``intro``, then use command-specific help as needed. A useful "
 "workflow is to select a session, inspect the project, make a small set of "
@@ -248,7 +263,7 @@ msgstr ""
 "vraćaju strukturirani JSON tako da skripte i agenti mogu koristiti ID-jeve "
 "objekata i rezultate izravno umjesto tumačenja izlaza na zaslonu."
 
-#: ../doc/agent_cli.rst:141
+#: ../agent_cli.rst:145
 msgid ""
 "**Inspect before editing.** Use returned IDs and property information "
 "instead of guessing names, track numbers, or timing. Select a session "
@@ -258,7 +273,7 @@ msgstr ""
 "svojstvima umjesto nagađanja imena, brojeva traka ili vremena. Izričito "
 "odaberite sesiju kada je otvoreno više projekata."
 
-#: ../doc/agent_cli.rst:144
+#: ../agent_cli.rst:148
 msgid ""
 "**Group repeated edits.** Use ``edit apply`` for a sequence of changes or "
 "``edit bulk`` to apply a template to selected clips. Validate with ``--dry-"
@@ -268,7 +283,7 @@ msgstr ""
 "promjena ili ``edit bulk`` za primjenu predloška na odabrane isječke. "
 "Provjerite s ``--dry-run`` prije primjene grupe."
 
-#: ../doc/agent_cli.rst:147
+#: ../agent_cli.rst:151
 msgid ""
 "**Check animation.** Choose a coordinate space, start with a few keyframes, "
 "and use easing presets for familiar motion. ``keyframe preview`` samples the"
@@ -282,7 +297,7 @@ msgstr ""
 "renderirani pokret; sam kontaktni list ne može pokazati kako animacija "
 "izgleda."
 
-#: ../doc/agent_cli.rst:151
+#: ../agent_cli.rst:155
 msgid ""
 "**Save and follow exports.** Save the project explicitly and check the "
 "export job's status before treating an output as complete. If a request "
@@ -292,25 +307,25 @@ msgstr ""
 " zadatka izvoza prije nego što smatrate izlaz dovršenim. Ako zahtjev "
 "istekne, provjerite njegov status prije ponovnog uređivanja."
 
-#: ../doc/agent_cli.rst:155
+#: ../agent_cli.rst:159
 msgid ""
 "The sections below explain these workflows and their timing conventions."
 msgstr ""
 "Donji odjeljci objašnjavaju ove radne tokove i njihove vremenske konvencije."
 
-#: ../doc/agent_cli.rst:158
+#: ../agent_cli.rst:162
 msgid "Sessions and outputs"
 msgstr "Sesije i izlazi"
 
-#: ../doc/agent_cli.rst:161
+#: ../agent_cli.rst:165
 msgid "Starting or finding a session"
 msgstr "Pokretanje ili pronalaženje sesije"
 
-#: ../doc/agent_cli.rst:163
+#: ../agent_cli.rst:167
 msgid "Start one headless session (without an editor window)::"
 msgstr "Pokrenite jednu sesiju bez sučelja (bez prozora uređivača)::"
 
-#: ../doc/agent_cli.rst:167
+#: ../agent_cli.rst:171
 msgid ""
 "To open an existing project at startup, add ``--project "
 "\"/path/project.osp\"``. The successful JSON response contains "
@@ -322,7 +337,7 @@ msgstr ""
 " Kopirajte tu vrijednost. Ako je OpenShot već pokrenut ili ste zaboravili "
 "ID, pronađite dostupne sesije pomoću::"
 
-#: ../doc/agent_cli.rst:174
+#: ../agent_cli.rst:178
 msgid ""
 "Choose the session for the project you intend to edit. You do not need to "
 "start a new session for each command."
@@ -330,11 +345,11 @@ msgstr ""
 "Odaberite sesiju za projekt koji namjeravate uređivati. Ne morate pokretati "
 "novu sesiju za svaku naredbu."
 
-#: ../doc/agent_cli.rst:180
+#: ../agent_cli.rst:184
 msgid "Selecting a session"
 msgstr "Odabir sesije"
 
-#: ../doc/agent_cli.rst:184
+#: ../agent_cli.rst:188
 msgid ""
 "**Set OPENSHOT_SESSION once, then run commands normally.** Your terminal "
 "remembers the selected session, so you do not need to pass ``--session`` "
@@ -344,7 +359,7 @@ msgstr ""
 " terminal pamti odabranu sesiju, tako da ne morate svaki put koristiti "
 "``--session``. Koristite primjer za PowerShell ili Bash u nastavku."
 
-#: ../doc/agent_cli.rst:188
+#: ../agent_cli.rst:192
 msgid ""
 "Replace ``SESSION_ID`` below with the ``session_id`` returned by ``session "
 "start`` or ``session list``."
@@ -352,15 +367,15 @@ msgstr ""
 "Zamijenite ``SESSION_ID`` u nastavku s ``session_id`` koji vraća ``session "
 "start`` ili ``session list``."
 
-#: ../doc/agent_cli.rst:191 ../doc/agent_cli.rst:422
+#: ../agent_cli.rst:195 ../agent_cli.rst:458
 msgid "Windows PowerShell::"
 msgstr "Windows PowerShell::"
 
-#: ../doc/agent_cli.rst:197
+#: ../agent_cli.rst:201
 msgid "Linux Bash::"
 msgstr "Linux Bash::"
 
-#: ../doc/agent_cli.rst:203
+#: ../agent_cli.rst:207
 msgid ""
 "On macOS, use the same ``export`` syntax. For macOS or Snap commands, "
 "substitute your installation's executable from Getting started. The "
@@ -372,7 +387,7 @@ msgstr ""
 "vrijedi za ovaj terminal i naredbe pokrenute iz njega. Postavite ga ponovno "
 "u novom terminalu ili ažurirajte pri prelasku na drugu sesiju."
 
-#: ../doc/agent_cli.rst:208
+#: ../agent_cli.rst:212
 msgid ""
 "**The remaining editing and export examples assume OPENSHOT_SESSION is "
 "set.** The next subsection shows how to capture the ID automatically for "
@@ -382,7 +397,7 @@ msgstr ""
 "OPENSHOT_SESSION postavljen.** Sljedeći pododjeljak pokazuje kako automatski"
 " dohvatiti ID za skripte."
 
-#: ../doc/agent_cli.rst:211
+#: ../agent_cli.rst:215
 msgid ""
 "To target a different session for just one command, use ``--session``. It "
 "overrides ``OPENSHOT_SESSION`` without changing your terminal's selection::"
@@ -390,7 +405,7 @@ msgstr ""
 "Za ciljanje druge sesije samo za jednu naredbu, koristite ``--session``. To "
 "nadjačava ``OPENSHOT_SESSION`` bez promjene odabira u vašem terminalu::"
 
-#: ../doc/agent_cli.rst:216
+#: ../agent_cli.rst:220
 msgid ""
 "With a packaged executable, put this override after ``--cli`` and before the"
 " command group: ``--cli --session OTHER_SESSION_ID project get``."
@@ -398,7 +413,7 @@ msgstr ""
 "Kod pakiranog izvršnog programa, stavite ovu zamjenu nakon ``--cli`` i prije"
 " grupe naredbi: ``--cli --session OTHER_SESSION_ID project get``."
 
-#: ../doc/agent_cli.rst:219
+#: ../agent_cli.rst:223
 msgid ""
 "Automatic selection only works when exactly one reachable session exists. If"
 " you see ``session_required``, run ``session list`` and explicitly select "
@@ -412,11 +427,11 @@ msgstr ""
 "koristite novi ID. Pomoć, ``intro`` i otkrivanje sesija ne zahtijevaju "
 "odabranu sesiju."
 
-#: ../doc/agent_cli.rst:225
+#: ../agent_cli.rst:229
 msgid "Capturing the session ID automatically"
 msgstr "Automatsko dohvaćanje ID-a sesije"
 
-#: ../doc/agent_cli.rst:227
+#: ../agent_cli.rst:231
 msgid ""
 "Scripts can read ``result.session_id`` directly from the JSON returned by "
 "``session start`` and set ``OPENSHOT_SESSION`` for subsequent commands. "
@@ -428,17 +443,17 @@ msgstr ""
 "Nema potrebe ručno kopirati ID ili čitati datoteku dnevnika. Provjerite je "
 "li pokretanje uspjelo prije korištenja vraćenog ID-a."
 
-#: ../doc/agent_cli.rst:232
+#: ../agent_cli.rst:236
 msgid "Windows PowerShell (set the executable path for your installation)::"
 msgstr ""
 "Windows PowerShell (postavite putanju izvršne datoteke za vašu "
 "instalaciju)::"
 
-#: ../doc/agent_cli.rst:244
+#: ../agent_cli.rst:248
 msgid "Linux Bash (requires ``jq`` to read JSON)::"
 msgstr "Linux Bash (za čitanje JSON-a zahtijeva ``jq``)::"
 
-#: ../doc/agent_cli.rst:256
+#: ../agent_cli.rst:260
 msgid ""
 "The environment variable selects a session for commands launched from this "
 "terminal; it does not change a system-wide setting. Starting a session does "
@@ -451,15 +466,15 @@ msgstr ""
 "automatski. Nakon zaustavljanja sesije, očistite odabir s ``Remove-Item "
 "Env:OPENSHOT_SESSION`` u PowerShellu ili ``unset OPENSHOT_SESSION`` u Bashu."
 
-#: ../doc/agent_cli.rst:263
+#: ../agent_cli.rst:267
 msgid "Showing and stopping a session"
 msgstr "Prikazivanje i zaustavljanje sesije"
 
-#: ../doc/agent_cli.rst:265
+#: ../agent_cli.rst:269
 msgid "To show the selected session in the editor::"
 msgstr "Za prikaz odabrane sesije u uređivaču::"
 
-#: ../doc/agent_cli.rst:269
+#: ../agent_cli.rst:273
 msgid ""
 "On a desktop, ``session show`` creates the editor in the same process and "
 "keeps the live project, IDs, history, export jobs, and connection. Repeated "
@@ -467,17 +482,35 @@ msgid ""
 "immediately. Sessions started without a display, or with "
 "``QT_QPA_PLATFORM=offscreen``/``minimal``, cannot later show a desktop "
 "window. For those sessions, save and open the project in a new desktop "
-"session. Once shown, close the session through the editor window."
+"session. Close either kind of session gracefully with::"
 msgstr ""
 "Na radnoj površini, ``session show`` stvara uređivač u istom procesu i "
-"održava aktivni projekt, ID-ove, povijest, zadatke izvoza i vezu. Ponavljani"
+"održava aktivan projekt, ID-ove, povijest, zadatke izvoza i vezu. Ponavljani"
 " pozivi podižu postojeći prozor. ``session start --show`` otvara ga odmah. "
-"Sesije pokrenute bez prikaza ili s ``QT_QPA_PLATFORM=offscreen``/``minimal``"
+"Sesije pokrenute bez zaslona ili s ``QT_QPA_PLATFORM=offscreen``/``minimal``"
 " ne mogu kasnije prikazati prozor radne površine. Za te sesije spremite i "
-"otvorite projekt u novoj sesiji radne površine. Nakon prikaza, zatvorite "
-"sesiju kroz prozor uređivača."
+"otvorite projekt u novoj sesiji radne površine. Zatvorite bilo koju vrstu "
+"sesije uredno pomoću::"
 
-#: ../doc/agent_cli.rst:277
+#: ../agent_cli.rst:283
+msgid ""
+"Closing refuses unsaved edits and active exports. Save first, supply "
+"``--save``, or use ``--discard`` to intentionally discard edits. ``--save`` "
+"and ``--discard`` cannot be combined. Closing follows the application's "
+"normal cleanup, including window settings, playback resources, lock files, "
+"and session discovery records. The response acknowledges the scheduled "
+"close; the session disappears when Qt finishes shutting down. ``session "
+"stop`` remains available for headless sessions."
+msgstr ""
+"Zatvaranje odbija nespremljene izmjene i aktivne izvoze. Prvo spremite, "
+"upotrijebite ``--save`` ili koristite ``--discard`` za namjerno odbacivanje "
+"izmjena. ``--save`` i ``--discard`` se ne mogu kombinirati. Zatvaranje "
+"slijedi uobičajeno čišćenje aplikacije, uključujući postavke prozora, "
+"resurse reprodukcije, zaključavajuće datoteke i zapise otkrivanja sesije. "
+"Odgovor potvrđuje zakazano zatvaranje; sesija nestaje kada Qt završi "
+"gašenje. ``session stop`` ostaje dostupan za sesije bez sučelja."
+
+#: ../agent_cli.rst:290
 msgid ""
 "Global options (``--session``, ``--timeout``) go before the command. "
 "``session serve`` stays in the foreground for supervisors; ``session start``"
@@ -491,11 +524,11 @@ msgstr ""
 "promjene i aktivne izvoze. Koristite ``--discard`` samo za namjerno "
 "odbacivanje nespremljenih izmjena."
 
-#: ../doc/agent_cli.rst:283
+#: ../agent_cli.rst:296
 msgid "Command output"
 msgstr "Izlaz naredbe"
 
-#: ../doc/agent_cli.rst:285
+#: ../agent_cli.rst:298
 msgid ""
 "Results are JSON on stdout, except the default text timeline view. Errors "
 "are JSON on stderr with exit status 1; argument-parser errors exit 2. "
@@ -514,7 +547,7 @@ msgstr ""
 "``OPENSHOT_SESSION_DIR`` nadjačava zadani direktorij "
 "``~/.openshot_qt/sessions``."
 
-#: ../doc/agent_cli.rst:292
+#: ../agent_cli.rst:305
 msgid ""
 "Sessions accept commands locally on your computer. Keep the session registry"
 " private, since it contains the credentials used to access your editing "
@@ -525,11 +558,11 @@ msgstr ""
 "privatnim, jer sadrži vjerodajnice za pristup vašim uređivačkim sesijama. "
 "Izvozi rade iz snimke, tako da možete nastaviti uređivati dok posao traje."
 
-#: ../doc/agent_cli.rst:297
+#: ../agent_cli.rst:310
 msgid "Opening and saving projects"
 msgstr "Otvaranje i spremanje projekata"
 
-#: ../doc/agent_cli.rst:299
+#: ../agent_cli.rst:312
 msgid ""
 "An OpenShot project (``.osp``) stores your editable timeline. Exporting "
 "creates a finished video; saving the project lets you return to its clips, "
@@ -541,15 +574,15 @@ msgstr ""
 "isječke, efekte i ključne okvire kasnije. Spremite svoj projekt zasebno čak "
 "i kada izvozite video."
 
-#: ../doc/agent_cli.rst:304
+#: ../agent_cli.rst:317
 msgid "Opening a project"
 msgstr "Otvaranje projekta"
 
-#: ../doc/agent_cli.rst:306
+#: ../agent_cli.rst:319
 msgid "Start a session with an existing project::"
 msgstr "Pokrenite sesiju s postojećim projektom::"
 
-#: ../doc/agent_cli.rst:310
+#: ../agent_cli.rst:323
 msgid ""
 "Add ``--show`` to open its editor window too. To use an editor that is "
 "already running, find it with ``session list``. Set ``OPENSHOT_SESSION`` to "
@@ -560,7 +593,7 @@ msgstr ""
 "Postavite ``OPENSHOT_SESSION`` na vraćeni ID sesije, zatim otvorite ili "
 "pregledajte projekt::"
 
-#: ../doc/agent_cli.rst:317
+#: ../agent_cli.rst:330
 msgid ""
 "Replace the example path with your own, and quote paths containing spaces. "
 "``project open`` replaces the selected session's current project. It refuses"
@@ -576,7 +609,7 @@ msgstr ""
 "putem CLI ne prikazuje interaktivne dijaloge za nedostajući medij, stoga "
 "držite izvorni medij projekta dostupan."
 
-#: ../doc/agent_cli.rst:323
+#: ../agent_cli.rst:336
 msgid ""
 "For a new, empty project, use ``session start`` without ``--project``, then "
 "import media and add clips as described under Editing."
@@ -585,11 +618,11 @@ msgstr ""
 "zatim uvezite medije i dodajte isječke kao što je opisano u odjeljku "
 "Uređivanje."
 
-#: ../doc/agent_cli.rst:327
+#: ../agent_cli.rst:340
 msgid "Saving a project or a copy"
 msgstr "Spremanje projekta ili kopije"
 
-#: ../doc/agent_cli.rst:329
+#: ../agent_cli.rst:342
 msgid ""
 "Save to a new file, or create a separate version before making more "
 "changes::"
@@ -597,25 +630,45 @@ msgstr ""
 "Spremite u novu datoteku ili napravite zasebnu verziju prije daljnjih "
 "promjena::"
 
-#: ../doc/agent_cli.rst:333
+#: ../agent_cli.rst:346
 msgid "To update an existing file, explicitly allow replacement::"
 msgstr "Za ažuriranje postojeće datoteke, eksplicitno dopustite zamjenu::"
 
-#: ../doc/agent_cli.rst:337
+#: ../agent_cli.rst:350
 msgid ""
 "Always supply the destination path. Saving an ``.osp`` does not package all "
 "your source footage into that file; keep the referenced media available when"
-" moving or reopening the project."
+" moving or reopening the project. To collect a portable copy into a new "
+"directory::"
 msgstr ""
-"Uvijek navedite odredišnu putanju. Spremanje ``.osp`` ne uključuje sav "
-"izvorni materijal u tu datoteku; držite referencirani medij dostupan "
-"prilikom premještanja ili ponovnog otvaranja projekta."
+"Uvijek navedite odredišnu putanju. Spremanje ``.osp`` datoteke ne uključuje "
+"sav izvorni materijal u tu datoteku; zadržite referencirane medije "
+"dostupnima prilikom premještanja ili ponovnog otvaranja projekta. Za "
+"prikupljanje prijenosne kopije u novi direktorij::"
 
-#: ../doc/agent_cli.rst:342
+#: ../agent_cli.rst:356
+msgid ""
+"The copy includes imported media, image sequences, and referenced effect "
+"assets, with relative paths and separate names for files from different "
+"source folders. Missing media fails before publishing the copy. Existing "
+"destination directories are never replaced. The live project and its unsaved"
+" edits remain unchanged; open the returned project path separately to "
+"continue there. Undo history is omitted from the copy so it cannot restore "
+"references to uncollected media."
+msgstr ""
+"Kopija uključuje uvezene medije, sekvence slika i referencirane efekte, s "
+"relativnim putanjama i posebnim imenima za datoteke iz različitih izvora. "
+"Nedostajući mediji uzrokuju neuspjeh prije objavljivanja kopije. Postojeći "
+"odredišni direktoriji se nikada ne zamjenjuju. Aktivni projekt i njegove "
+"nespremljene izmjene ostaju nepromijenjeni; otvorite vraćenu putanju "
+"projekta zasebno za nastavak rada. Povijest poništavanja nije uključena u "
+"kopiju pa ne može vratiti reference na neokupljene medije."
+
+#: ../agent_cli.rst:364
 msgid "Exporting a video"
 msgstr "Izvoz videa"
 
-#: ../doc/agent_cli.rst:344
+#: ../agent_cli.rst:366
 msgid ""
 "Automate rendering and exporting from scripts or AI agents, using the "
 "project's settings or choosing a different output profile for each render. "
@@ -629,21 +682,51 @@ msgstr ""
 "nastavka vaše skripte. Za renderiranje MP4 koristeći rezoluciju i broj "
 "sličica projekta::"
 
-#: ../doc/agent_cli.rst:351
+#: ../agent_cli.rst:373
 msgid ""
-"By default, OpenShot uses H.264 video and AAC audio. Replace the example "
-"path with your destination, using an existing folder and a new filename. "
-"Existing outputs are never overwritten. Exporting does not save your "
-"editable ``.osp`` project; use ``project save`` separately to keep your "
-"editing work."
+"By default, OpenShot uses H.264 video and AAC audio. ``--encoder auto`` "
+"prefers a GPU H.264 encoder that opens with the actual export settings. An "
+"explicitly selected CPU backend keeps the software default. Choose "
+"explicitly with::"
 msgstr ""
-"Po zadanim postavkama, OpenShot koristi H.264 video i AAC audio. Zamijenite "
-"primjer puta s vašom odredišnom putanjom, koristeći postojeću mapu i novo "
-"ime datoteke. Postojeći izlazi se nikada ne prepisuju. Izvoz ne sprema vaš "
-"uređivi ``.osp`` projekt; koristite ``project save`` zasebno za čuvanje "
-"vašeg uređivačkog rada."
+"Po zadanim postavkama, OpenShot koristi H.264 video i AAC audio. ``--encoder"
+" auto`` preferira GPU H.264 enkoder koji se otvara s aktualnim postavkama "
+"izvoza. Izričito odabrani CPU backend zadržava zadanu softversku postavku. "
+"Izričito odaberite pomoću::"
 
-#: ../doc/agent_cli.rst:356
+#: ../agent_cli.rst:380
+msgid ""
+"``auto`` reports rejected GPU candidates and any software fallback in "
+"``encoder_selection``. ``gpu`` fails if no candidate works; it never "
+"silently switches to software. Explicit preset or JSON codec choices take "
+"precedence and retain their existing failure behavior. Validation opens the "
+"encoder and container in an isolated process without rendering frames or "
+"creating the output. This proves that the settings open, not that every "
+"rendered frame stays on the GPU; effects and platform interop may require "
+"CPU processing."
+msgstr ""
+"``auto`` prijavljuje odbijene GPU kandidate i bilo koji softverski fallback "
+"u ``encoder_selection``. ``gpu`` ne uspijeva ako nijedan kandidat ne radi; "
+"nikada tiho ne prelazi na softver. Izričito odabrani preset ili JSON kodek "
+"imaju prednost i zadržavaju postojeće ponašanje u slučaju neuspjeha. "
+"Validacija otvara enkoder i spremnik u izoliranom procesu bez renderiranja "
+"okvira ili stvaranja izlaza. To dokazuje da se postavke otvaraju, ali ne i "
+"da svaki renderirani okvir ostaje na GPU-u; efekti i interoperabilnost "
+"platforme mogu zahtijevati CPU obradu."
+
+#: ../agent_cli.rst:388
+msgid ""
+"Replace the example path with your destination, using an existing folder and"
+" a new filename. Existing outputs are never overwritten. Exporting does not "
+"save your editable ``.osp`` project; use ``project save`` separately to keep"
+" your editing work."
+msgstr ""
+"Zamijenite primjer putanje svojom odredišnom, koristeći postojeću mapu i "
+"novo ime datoteke. Postojeći izlazi se nikada ne prepisuju. Izvoz ne sprema "
+"vaš uređivi ``.osp`` projekt; koristite ``project save`` zasebno za "
+"spremanje vašeg uređivačkog rada."
+
+#: ../agent_cli.rst:392
 msgid ""
 "The ``--wait`` option keeps the command running until the export completes "
 "or reports a failure. Review the finished video before sharing it."
@@ -651,11 +734,11 @@ msgstr ""
 "Opcija ``--wait`` drži naredbu aktivnom dok izvoz ne završi ili ne prijavi "
 "neuspjeh. Pregledajte gotov video prije dijeljenja."
 
-#: ../doc/agent_cli.rst:360
+#: ../agent_cli.rst:396
 msgid "Checking export progress"
 msgstr "Provjera napretka izvoza"
 
-#: ../doc/agent_cli.rst:362
+#: ../agent_cli.rst:398
 msgid ""
 "Leave off ``--wait`` to start an export in the background. The response "
 "includes a job ID you can use to check its progress::"
@@ -663,7 +746,7 @@ msgstr ""
 "Nemojte koristiti ``--wait`` za pokretanje izvoza u pozadini. Odgovor "
 "uključuje ID posla koji možete koristiti za provjeru napretka::"
 
-#: ../doc/agent_cli.rst:370
+#: ../agent_cli.rst:406
 msgid ""
 "Replace ``JOB_ID`` with the returned ID. If waiting times out, the export "
 "keeps running; check the same job instead of starting another export. To "
@@ -676,7 +759,7 @@ msgstr ""
 "vremensku liniju pri pokretanju, tako da kasnije izmjene ne mijenjaju izvoz "
 "koji je već u tijeku."
 
-#: ../doc/agent_cli.rst:375
+#: ../agent_cli.rst:411
 msgid ""
 "Waiting defaults to 600 seconds; adjust this with ``--wait-timeout``. This "
 "is separate from the global per-request ``--timeout``. Export failures, "
@@ -687,11 +770,11 @@ msgstr ""
 "otkazivanje i isteci čekanja završavaju s statusom 1 i uključuju detalje "
 "posla."
 
-#: ../doc/agent_cli.rst:380
+#: ../agent_cli.rst:416
 msgid "Exporting in multiple profiles"
 msgstr "Izvoz u više profila"
 
-#: ../doc/agent_cli.rst:382
+#: ../agent_cli.rst:418
 msgid ""
 "Export the same timeline at different resolutions or aspect ratios by "
 "choosing an export profile for each output. **An export profile applies only"
@@ -705,11 +788,11 @@ msgstr ""
 "postavlja dimenzije, broj sličica i omjer stranica; izvozni preset odabire "
 "postavke kodiranja poput MP4/H.264."
 
-#: ../doc/agent_cli.rst:388
+#: ../agent_cli.rst:424
 msgid "Find the available profiles and inspect their settings::"
 msgstr "Pronađite dostupne profile i pregledajte njihove postavke::"
 
-#: ../doc/agent_cli.rst:394
+#: ../agent_cli.rst:430
 msgid ""
 "For example, export landscape versions at 720p and 1080p, then a square "
 "version at 1080 by 1080. These profiles all use 30 fps::"
@@ -717,7 +800,7 @@ msgstr ""
 "Na primjer, izvezite verzije u pejzažnom formatu na 720p i 1080p, zatim "
 "kvadratnu verziju 1080 x 1080. Svi ovi profili koriste 30 fps::"
 
-#: ../doc/agent_cli.rst:401
+#: ../agent_cli.rst:437
 msgid ""
 "Use a different output filename for each version. Keep edits unchanged "
 "between jobs when you want matching versions. Changing aspect ratio can "
@@ -735,11 +818,11 @@ msgstr ""
 "prilagodite isječke prije izvoza. Pogledajte Profile i postavke izvoza u "
 "nastavku za prilagođene profile i opcije kodiranja."
 
-#: ../doc/agent_cli.rst:409
+#: ../agent_cli.rst:445
 msgid "Batch exporting multiple projects"
 msgstr "Serijski izvoz više projekata"
 
-#: ../doc/agent_cli.rst:411
+#: ../agent_cli.rst:447
 msgid ""
 "Reuse one headless session to render several saved projects in sequence. "
 "Open a project, export it with ``--wait``, then open the next project. The "
@@ -754,7 +837,7 @@ msgstr ""
 "``.osp`` datoteka. Dodajte ``--profile PROFILE_ID`` u naredbu izvoza za "
 "korištenje jednog izlaznog profila za svaki projekt."
 
-#: ../doc/agent_cli.rst:417
+#: ../agent_cli.rst:453
 msgid ""
 "First run the matching automatic session-ID example above successfully, in "
 "the same terminal. It defines ``openshot`` and selects the new session. "
@@ -768,12 +851,12 @@ msgstr ""
 " izlaza koja već ne postoje; primjeri provjeravaju sve destinacije prije "
 "pokretanja serije."
 
-#: ../doc/agent_cli.rst:446
+#: ../agent_cli.rst:482
 msgid "Linux Bash (the parentheses keep error handling local to the batch)::"
 msgstr ""
 "Linux Bash (zagrade održavaju lokalno rukovanje pogreškama unutar serije)::"
 
-#: ../doc/agent_cli.rst:467
+#: ../agent_cli.rst:503
 msgid ""
 "Both recipes stop the batch on a command failure and leave the session "
 "available for inspection. The wait limit here is 24 hours per export. A wait"
@@ -791,15 +874,15 @@ msgstr ""
 "nastavka. Nakon rješavanja pogreške, zaustavite sesiju i očistite njezinu "
 "varijablu okoline kad završite."
 
-#: ../doc/agent_cli.rst:475
+#: ../agent_cli.rst:511
 msgid "Choosing presets and encoding settings"
 msgstr "Odabir predložaka i postavki kodiranja"
 
-#: ../doc/agent_cli.rst:477
+#: ../agent_cli.rst:513
 msgid "Discover the installed export presets and supported settings::"
 msgstr "Otkrijte instalirane predloške izvoza i podržane postavke::"
 
-#: ../doc/agent_cli.rst:484
+#: ../agent_cli.rst:520
 msgid ""
 "Export also accepts ``--from-file FILE_ID`` with optional ``--create-"
 "custom``. Settings resolve in this order: project defaults, preset, advanced"
@@ -813,19 +896,29 @@ msgstr ""
 "Napredni JSON otkriva video/audio kodeke i bitrate, raspored/stopu/kanale "
 "zvuka, izvorne opcije kodeka, postavke hardverskih uređaja i broj niti."
 
-#: ../doc/agent_cli.rst:490
+#: ../agent_cli.rst:526
 msgid "For example, select an encoder option through advanced JSON::"
 msgstr "Na primjer, odaberite opciju enkodera putem naprednog JSON-a::"
 
-#: ../doc/agent_cli.rst:495
+#: ../agent_cli.rst:530
+msgid ""
+"This example uses the software H.264 encoder's ``preset`` option. Codec "
+"options differ between encoders; do not assume an option for a CPU encoder "
+"also applies to Vulkan or another hardware encoder."
+msgstr ""
+"Ovaj primjer koristi softverski H.264 enkoder s opcijom ``preset``. Opcije "
+"kodeka razlikuju se između enkodera; nemojte pretpostavljati da opcija za "
+"CPU enkoder vrijedi i za Vulkan ili neki drugi hardverski enkoder."
+
+#: ../agent_cli.rst:534
 msgid "Validating export settings"
 msgstr "Provjera valjanosti postavki izvoza"
 
-#: ../doc/agent_cli.rst:497
+#: ../agent_cli.rst:536
 msgid "Check settings before starting a render::"
 msgstr "Provjerite postavke prije početka renderiranja::"
 
-#: ../doc/agent_cli.rst:501
+#: ../agent_cli.rst:540
 msgid ""
 "Capabilities report compiled codec availability, not physical GPU "
 "availability. Validation goes further: it opens the encoders (including "
@@ -841,15 +934,15 @@ msgstr ""
 " s ``incompatible_export``, FFmpegovim vlastitim objašnjenjem i postavkom za"
 " promjenu (``details.cause.path``)::"
 
-#: ../doc/agent_cli.rst:509
+#: ../agent_cli.rst:548
 msgid "The export worker runs the same check before rendering."
 msgstr "Radnik za izvoz izvodi istu provjeru prije renderiranja."
 
-#: ../doc/agent_cli.rst:512
+#: ../agent_cli.rst:551
 msgid "Rendering a frame range"
 msgstr "Renderiranje raspona okvira"
 
-#: ../doc/agent_cli.rst:514
+#: ../agent_cli.rst:553
 msgid ""
 "Use ``--start-frame`` and ``--end-frame`` to render part of the timeline. "
 "Ranges are inclusive and one-based at the **export profile's FPS**. For "
@@ -860,15 +953,15 @@ msgstr ""
 "profila izvoza**. Na primjer, renderirajte prvih 90 okvira pri 30 fps (tri "
 "sekunde)::"
 
-#: ../doc/agent_cli.rst:521
+#: ../agent_cli.rst:560
 msgid "Audio-only exports and image sequences"
 msgstr "Izvozi samo zvuka i nizovi slika"
 
-#: ../doc/agent_cli.rst:523
+#: ../agent_cli.rst:562
 msgid "Choose an output mode with advanced JSON::"
 msgstr "Odaberite način izlaza pomoću naprednog JSON-a::"
 
-#: ../doc/agent_cli.rst:528
+#: ../agent_cli.rst:567
 msgid ""
 "Image sequences require a new output directory. Existing outputs are never "
 "overwritten."
@@ -876,15 +969,15 @@ msgstr ""
 "Nizovi slika zahtijevaju novi direktorij izlaza. Postojeći izlazi se nikada "
 "ne prepisuju."
 
-#: ../doc/agent_cli.rst:532
+#: ../agent_cli.rst:571
 msgid "Editing"
 msgstr "Uređivanje"
 
-#: ../doc/agent_cli.rst:535
+#: ../agent_cli.rst:574
 msgid "Adding clips and effects"
 msgstr "Dodavanje isječaka i efekata"
 
-#: ../doc/agent_cli.rst:537
+#: ../agent_cli.rst:576
 msgid ""
 "Use the IDs returned by import/add/list, and discover layer numbers with "
 "``project get``::"
@@ -892,7 +985,7 @@ msgstr ""
 "Koristite ID-jeve vraćene naredbama import/add/list i otkrijte brojeve "
 "slojeva pomoću ``project get``::"
 
-#: ../doc/agent_cli.rst:549
+#: ../agent_cli.rst:588
 msgid ""
 "Choose the project profile early when possible; populated projects also "
 "support profile changes through the existing FPS conversion and undo system."
@@ -908,11 +1001,36 @@ msgstr ""
 "isječka za Audio Vizualizaciju, omogućite njegov video i audio te slijedite "
 "upute efekta za prozirne slojeve i postavljanje slojeva."
 
-#: ../doc/agent_cli.rst:556
+#: ../agent_cli.rst:595
+msgid "Inspecting and removing objects"
+msgstr "Pregled i uklanjanje objekata"
+
+#: ../agent_cli.rst:597
+msgid ""
+"List objects to find their IDs, inspect them before editing, and use "
+"``properties`` to discover editable values::"
+msgstr ""
+"Navedite objekte da pronađete njihove ID-ove, pregledajte ih prije "
+"uređivanja i koristite ``properties`` za otkrivanje vrijednosti koje se mogu"
+" uređivati::"
+
+#: ../agent_cli.rst:606
+msgid "To remove an effect, clip, or unused source from the project::"
+msgstr "Za uklanjanje efekta, isječka ili neiskorištenog izvora iz projekta::"
+
+#: ../agent_cli.rst:612
+msgid ""
+"Removing a source does not delete the media from disk. A file cannot be "
+"removed while clips still reference it."
+msgstr ""
+"Uklanjanje izvora ne briše medij s diska. Datoteka se ne može ukloniti dok "
+"je isječci još uvijek referenciraju."
+
+#: ../agent_cli.rst:615
 msgid "Understanding clip timing"
 msgstr "Razumijevanje vremenskog rasporeda isječka"
 
-#: ../doc/agent_cli.rst:558
+#: ../agent_cli.rst:617
 msgid ""
 "The example keyframes assume a 30fps project and a clip trimmed at source "
 "10s. Position is in timeline seconds; start/end are source seconds, with end"
@@ -929,11 +1047,11 @@ msgstr ""
 "projekta, tako da skraćivanje isječka ne pomiče njegov prvi vidljivi ključni"
 " okvir na okvir 1."
 
-#: ../doc/agent_cli.rst:565
+#: ../agent_cli.rst:624
 msgid "Changing properties"
 msgstr "Promjena svojstava"
 
-#: ../doc/agent_cli.rst:567
+#: ../agent_cli.rst:626
 msgid ""
 "``set`` merges top-level properties. Scalars turn keyframed properties into "
 "constants. A supplied nested curve replaces that curve; use ``keyframe set``"
@@ -954,11 +1072,42 @@ msgstr ""
 " Rasponi klizača GUI-ja su savjetodavni tamo gdje motor podržava vrijednosti"
 " izvan njih."
 
-#: ../doc/agent_cli.rst:576
+#: ../agent_cli.rst:635
+msgid "Clip labels and result IDs"
+msgstr "Oznake isječaka i rezultirajući ID-ovi"
+
+#: ../agent_cli.rst:637
+msgid ""
+"New clips use their source filename as the timeline label. Rename a clip "
+"with::"
+msgstr ""
+"Novi isječci koriste ime izvora kao oznaku na vremenskoj liniji. Preimenujte"
+" isječak pomoću::"
+
+#: ../agent_cli.rst:641
+msgid ""
+"This changes only the clip label, not the source filename or shared text "
+"content. ``text.add`` returns its clip ID as ``id``, matching ``clip.add`` "
+"and making ``{\"$ref\":\"caption.id\"}`` usable in batches. The existing "
+"``clip.id`` field remains available for scripts using that form."
+msgstr ""
+"Ovo mijenja samo oznaku isječka, ne ime izvora ili zajednički tekstualni "
+"sadržaj. ``text.add`` vraća svoj ID isječka kao ``id``, što odgovara "
+"``clip.add`` i omogućuje korištenje ``{\"$ref\":\"caption.id\"}`` u "
+"skupinama. Postojeće polje ``clip.id`` ostaje dostupno za skripte koje "
+"koriste taj oblik."
+
+#: ../agent_cli.rst:647
 msgid "Adding fades"
 msgstr "Dodavanje prijelaza"
 
-#: ../doc/agent_cli.rst:578
+#: ../agent_cli.rst:649
+msgid "Fade video or audio over the first and last half-second of a clip::"
+msgstr ""
+"Postepeno pojavljivanje ili nestajanje videa ili zvuka tijekom prve i zadnje"
+" polusekunde isječka::"
+
+#: ../agent_cli.rst:654
 msgid ""
 "``clip fade ID --in 0.5 --out 0.5`` calculates source-trim keyframe "
 "coordinates automatically. It replaces the alpha curve; ``--property volume "
@@ -972,11 +1121,16 @@ msgstr ""
 "vršnim pojačanjem od 0.25. Trajanja moraju stati između prvog i zadnjeg "
 "vidljivog okvira; izblijedjenje doseže nulu na zadnjem okviru."
 
-#: ../doc/agent_cli.rst:584
+#: ../agent_cli.rst:660
 msgid "Splitting clips"
 msgstr "Razdvajanje isječaka"
 
-#: ../doc/agent_cli.rst:586
+#: ../agent_cli.rst:662
+msgid "Split at a timeline position, using a time inside the clip::"
+msgstr ""
+"Podijeli na poziciji vremenske linije, koristeći vrijeme unutar isječka::"
+
+#: ../agent_cli.rst:666
 msgid ""
 "``clip split ID --at 6.5`` uses timeline seconds, snaps to the nearest "
 "project frame, and keeps both halves. It retains source-coordinate curves "
@@ -995,11 +1149,11 @@ msgstr ""
 "odbacuju krajnje točke i zaključane tragove. Poništi vraća izvorni isječak u"
 " jednoj transakciji."
 
-#: ../doc/agent_cli.rst:595
+#: ../agent_cli.rst:675
 msgid "Clip menu presets"
 msgstr "Predlošci izbornika isječaka"
 
-#: ../doc/agent_cli.rst:597
+#: ../agent_cli.rst:677
 msgid ""
 "The editor's clip menu presets use the same code from the command line. Each"
 " command lists its presets in its help, and each one is a single undo step:"
@@ -1008,7 +1162,7 @@ msgstr ""
 "redak. Svaka naredba navodi svoje predloške u pomoći, a svaki je jedan korak"
 " poništavanja:"
 
-#: ../doc/agent_cli.rst:611
+#: ../agent_cli.rst:691
 msgid ""
 "Motion presets are relative to the clip's current transform. Look presets "
 "add or replace one effect, and ``none`` removes it. Speed and repeat retime "
@@ -1025,11 +1179,40 @@ msgstr ""
 " s ``effects add Crop``. Naredbe također rade u ``edit apply`` i ``edit "
 "bulk``."
 
-#: ../doc/agent_cli.rst:621
+#: ../agent_cli.rst:699
+msgid "Adding transitions"
+msgstr "Dodavanje prijelaza"
+
+#: ../agent_cli.rst:701
+msgid ""
+"For a simple fade, use ``clip fade`` above. For a wipe, supply a local "
+"grayscale mask image or SVG. Place the transition on the same layer as the "
+"clip you want to reveal, during that clip's visible range::"
+msgstr ""
+"Za jednostavno pojavljivanje/nestajanje koristite gore navedeni ``clip "
+"fade``. Za brisanje (wipe) koristite lokalnu masku u sivim tonovima ili SVG."
+" Postavite prijelaz na isti sloj kao isječak koji želite otkriti, tijekom "
+"vidljivog raspona tog isječka::"
+
+#: ../agent_cli.rst:709
+msgid ""
+"The default transition reveals the clip; add ``--reverse`` when creating it "
+"to hide the clip instead. To dissolve between two videos, overlap them on "
+"separate layers and fade the upper clip. Transitions also support the "
+"keyframe commands described below. See :ref:`transitions_ref` for choosing "
+"masks."
+msgstr ""
+"Zadani prijelaz otkriva isječak; dodajte ``--reverse`` prilikom stvaranja da"
+" biste umjesto toga sakrili isječak. Za otapanje između dva videa, "
+"preklopite ih na zasebnim slojevima i postupno nestajte gornji isječak. "
+"Prijelazi također podržavaju naredbe ključnih okvira opisane u nastavku. "
+"Pogledajte :ref:`transitions_ref` za odabir maski."
+
+#: ../agent_cli.rst:716
 msgid "Adding and styling text"
 msgstr "Dodavanje i oblikovanje teksta"
 
-#: ../doc/agent_cli.rst:623
+#: ../agent_cli.rst:718
 msgid ""
 "``text add`` creates a text and places it as a clip, using the same text as "
 "the editor's **Text** tool. Options you leave out use the editor's default "
@@ -1039,7 +1222,7 @@ msgstr ""
 "kao i alat **Text** u uređivaču. Opcije koje izostavite koriste zadani stil "
 "uređivača:"
 
-#: ../doc/agent_cli.rst:637
+#: ../agent_cli.rst:732
 msgid ""
 "The words, font, size, alignment, box width and default colors belong to the"
 " text in Project Files and are shared by every clip that uses it, just like "
@@ -1065,7 +1248,7 @@ msgstr ""
 "redaka (1 je normalno), a ``--background-corner`` zaokružuje kutove pozadine"
 " i obruba za toliko piksela."
 
-#: ../doc/agent_cli.rst:647
+#: ../agent_cli.rst:742
 msgid ""
 "A text clip is an ordinary clip. Position, scale, rotation, opacity, timing,"
 " fades, motion presets and effects all use the normal ``clip`` commands. "
@@ -1084,7 +1267,7 @@ msgstr ""
 "boje teksta, obrub i širine obruba koristeći iste naredbe za ključne okvire "
 "kao i za bilo koje drugo svojstvo:"
 
-#: ../doc/agent_cli.rst:659
+#: ../agent_cli.rst:754
 msgid ""
 "The animated properties are ``text_color``, ``text_background``, "
 "``text_stroke`` and ``text_border`` (colors, with ``.red``, ``.green``, "
@@ -1105,21 +1288,33 @@ msgstr ""
 "Style**; ``--keyframes-only`` uklanja samo vlastitu animaciju isječka. Za "
 "oblikovanje više tekstova odjednom, odaberite ih s ``{\"text\":true}``:"
 
-#: ../doc/agent_cli.rst:672
+#: ../agent_cli.rst:767
 msgid "Applying a batch of edits"
 msgstr "Primjena serije izmjena"
 
-#: ../doc/agent_cli.rst:674
+#: ../agent_cli.rst:769
 msgid ""
-"``edit apply --json @edits.json --expect-revision 12`` accepts up to 256 "
-"ordered mutation commands, using dotted command names such as ``clip.set`` "
-"and ``effects.add`` (the older ``effect.add`` spelling also works)::"
+"Save the following array as ``edits.json``, replacing the media path and "
+"layer number for your project. A batch accepts up to 256 ordered mutation "
+"commands, using dotted command names such as ``clip.set`` and "
+"``effects.add`` (the older ``effect.add`` spelling also works)::"
 msgstr ""
-"``edit apply --json @edits.json --expect-revision 12`` prihvaća do 256 "
-"naredbi mutacije u redoslijedu, koristeći nazive naredbi s točkama poput "
-"``clip.set`` i ``effects.add`` (stariji oblik ``effect.add`` također radi)::"
+"Spremite sljedeći niz kao ``edits.json``, zamjenjujući put do medija i broj "
+"sloja za vaš projekt. Paket prihvaća do 256 naredbi za mutaciju u određenom "
+"redoslijedu, koristeći nazive naredbi s točkama poput ``clip.set`` i "
+"``effects.add`` (stariji oblik ``effect.add`` također radi)::"
 
-#: ../doc/agent_cli.rst:685
+#: ../agent_cli.rst:780
+msgid ""
+"Validate first, then apply. Replace ``12`` with the current revision from "
+"``project get``; use media at least 15 seconds long for this example's trim "
+"range::"
+msgstr ""
+"Prvo provjerite, zatim primijenite. Zamijenite ``12`` trenutnom revizijom iz"
+" ``project get``; za ovaj primjer koristite medij dug najmanje 15 sekundi za"
+" raspon rezanja::"
+
+#: ../agent_cli.rst:787
 msgid ""
 "The optional ``as`` binds a result for later commands in the same batch. A "
 "``{\"$ref\":\"shot.id\"}`` object substitutes that result's field. "
@@ -1144,11 +1339,30 @@ msgstr ""
 "donjom crtom za zastavice ljuske (na primjer, ``--fps-num`` postaje "
 "``fps_num``)."
 
-#: ../doc/agent_cli.rst:696
+#: ../agent_cli.rst:798
+msgid "Undoing and redoing edits"
+msgstr "Poništavanje i ponavljanje uređivanja"
+
+#: ../agent_cli.rst:800
+msgid "CLI edits share the selected session's undo history with the editor::"
+msgstr ""
+"CLI uređivanja dijele povijest poništavanja odabrane sesije s uređivačem::"
+
+#: ../agent_cli.rst:805
+msgid ""
+"Each command reverses or reapplies the most recent transaction. A successful"
+" ``edit apply`` or ``edit bulk`` batch is one transaction, so one undo "
+"reverses the whole batch."
+msgstr ""
+"Svaka naredba poništava ili ponovno primjenjuje najnoviju transakciju. "
+"Uspješan paket ``edit apply`` ili ``edit bulk`` predstavlja jednu "
+"transakciju, pa jedno poništavanje poništava cijeli paket."
+
+#: ../agent_cli.rst:809
 msgid "Validating batches and handling errors"
 msgstr "Provjera serija i rukovanje pogreškama"
 
-#: ../doc/agent_cli.rst:698
+#: ../agent_cli.rst:811
 msgid ""
 "All commands in edit batches preflight against a detached project before any"
 " live updates. Invalid input leaves the live project and revision unchanged."
@@ -1164,11 +1378,11 @@ msgstr ""
 "vremena ne znači otkazivanje, stoga provjerite stanje prije ponovnog "
 "pokušaja izmjena."
 
-#: ../doc/agent_cli.rst:705
+#: ../agent_cli.rst:818
 msgid "Precise keyframe editing"
 msgstr "Precizno uređivanje ključnih okvira"
 
-#: ../doc/agent_cli.rst:707
+#: ../agent_cli.rst:820
 msgid ""
 "``clip``, ``transition``, and ``effects`` support ``keyframe list``, "
 "``set``, ``remove``, ``clear``, ``transform``, ``copy``, and ``paste``. "
@@ -1192,7 +1406,7 @@ msgstr ""
 "i metapodatke svojstava. Pogreške identificiraju nevažeća polja, predlažu "
 "slična imena svojstava i objašnjavaju korekcije koordinata."
 
-#: ../doc/agent_cli.rst:717
+#: ../agent_cli.rst:830
 msgid ""
 "Choose coordinates explicitly with ``--space native|clip|timeline`` and "
 "``--unit frames|seconds``. All frames use project FPS and are 1-based; "
@@ -1213,7 +1427,7 @@ msgstr ""
 "vrijeme animacije, a ne na medijske okvire odabrane krivuljom vremenskog "
 "preslikavanja."
 
-#: ../doc/agent_cli.rst:725
+#: ../agent_cli.rst:838
 msgid ""
 "For a clip positioned at 5 seconds, trimmed at 2 seconds, in a 30 fps "
 "project, clip frame 1, timeline frame 151, and native frame 61 address the "
@@ -1229,15 +1443,15 @@ msgstr ""
 " s nepozitivnim koordinatama isječka/vremenske crte. Naslijeđeni ``--frame``"
 " i dalje znači izvorni okvir i ne može se kombinirati s ``--at``."
 
-#: ../doc/agent_cli.rst:731
+#: ../agent_cli.rst:844
 msgid "Examples::"
 msgstr "Primjeri::"
 
-#: ../doc/agent_cli.rst:743
+#: ../agent_cli.rst:856
 msgid "Interpolation, easing, and preview"
 msgstr "Interpolacija, ublažavanje i pregled"
 
-#: ../doc/agent_cli.rst:745
+#: ../agent_cli.rst:858
 msgid ""
 "Interpolation describes the segment **into the destination point**. Linear "
 "gives a steady rate between points. Constant holds the preceding value until"
@@ -1253,7 +1467,7 @@ msgstr ""
 "za jedan ublaženi pokret, započnite s dvije krajnje točke. Obično ostavite "
 "upravljače netaknutima i odaberite imenovani predložak za određeni stil."
 
-#: ../doc/agent_cli.rst:752
+#: ../agent_cli.rst:865
 msgid ""
 "Discover the same easing presets used by the editor's menus, without a "
 "session::"
@@ -1261,13 +1475,13 @@ msgstr ""
 "Otkrijte iste predloške ublažavanja koje koriste izbornici uređivača, bez "
 "sesije::"
 
-#: ../doc/agent_cli.rst:756
+#: ../agent_cli.rst:869
 msgid "Apply a preset to the incoming segment by setting its destination::"
 msgstr ""
 "Primijenite predložak na dolazni segment postavljanjem njegove odredišne "
 "točke::"
 
-#: ../doc/agent_cli.rst:761
+#: ../agent_cli.rst:874
 msgid ""
 "The easing option implies Bezier. It sets the previous point's outgoing "
 "handle and the destination's incoming handle together, preserving other "
@@ -1286,14 +1500,14 @@ msgstr ""
 "obična Bezier interpolacija. Povratni predlošci mogu premašiti vrijednosti "
 "krajnjih točaka."
 
-#: ../doc/agent_cli.rst:768
+#: ../agent_cli.rst:881
 msgid ""
 "Inspect motion **before rendering**, using the native curve evaluator::"
 msgstr ""
 "Pregledajte pokret **prije renderiranja**, koristeći izvorni evaluator "
 "krivulje::"
 
-#: ../doc/agent_cli.rst:773
+#: ../agent_cli.rst:886
 msgid ""
 "Preview is read-only and works identically for effects and transitions. It "
 "returns values and signed incoming_rate / outgoing_rate in property units "
@@ -1311,7 +1525,7 @@ msgstr ""
 " blizu nule oko unutarnje točke otkrivaju pauzu; različite stope otkrivaju "
 "promjenu brzine. Konstantna interpolacija otkriva skok na odredištu."
 
-#: ../doc/agent_cli.rst:781
+#: ../agent_cli.rst:894
 msgid ""
 "Without a range, preview spans the curve's first and last points. Ranges are"
 " inclusive, with 17 evenly spaced samples by default (--count: 2–256). "
@@ -1330,7 +1544,7 @@ msgstr ""
 "prostoru i stvarne izvorne okvire; sekunde se poravnavaju s okvirima "
 "projekta kao i kod uređivanja."
 
-#: ../doc/agent_cli.rst:789
+#: ../agent_cli.rst:902
 msgid ""
 "For advanced custom handles, both X and Y are normalized to the segment: X "
 "is a fraction of its frame span; Y is a fraction of its value change. The "
@@ -1348,7 +1562,7 @@ msgstr ""
 "preračunava kontinuirani tangens kroz okolne točke. Postojeći upravljači se "
 "čuvaju pri pomicanju točke."
 
-#: ../doc/agent_cli.rst:797
+#: ../agent_cli.rst:910
 msgid ""
 "Keyframe ranges are **inclusive**, unlike clip-selection time ranges. List "
 "emits ``points`` whose ``co.X`` values use the requested coordinate "
@@ -1369,7 +1583,7 @@ msgstr ""
 "``--at`` na odredištu. Ostale krivulje i izvorni objekti ostaju "
 "nepromijenjeni."
 
-#: ../doc/agent_cli.rst:805
+#: ../agent_cli.rst:918
 msgid ""
 "``transform`` applies a positive time scale around the first selected point,"
 " or ``--pivot``, followed by a signed ``--offset`` in the chosen unit. Frame"
@@ -1389,7 +1603,7 @@ msgstr ""
 "--handles`` mijenja samo dane upravljače. Interpolacija pripada odredišnoj "
 "točki."
 
-#: ../doc/agent_cli.rst:813
+#: ../agent_cli.rst:926
 msgid ""
 "``clear`` retains a constant base point at native frame 1: specify "
 "``--value`` or sample the existing curve with ``--at`` (default native frame"
@@ -1401,11 +1615,11 @@ msgstr ""
 "okvir 1). Uklanjanje posljednje točke također zadržava konstantnu bazu, tako"
 " da naknadna dodavanja ključnih okvira ostaju valjana."
 
-#: ../doc/agent_cli.rst:818
+#: ../agent_cli.rst:931
 msgid "Selecting and editing many clips"
 msgstr "Odabir i uređivanje mnogih isječaka"
 
-#: ../doc/agent_cli.rst:820
+#: ../agent_cli.rst:933
 msgid ""
 "Use ``edit apply --dry-run`` to validate a batch without changing the "
 "project. Use ``edit bulk`` to repeat a small command template for each "
@@ -1416,11 +1630,11 @@ msgstr ""
 "svaki odabrani isječak, sa svim promjenama grupiranim u jedan korak "
 "poništavanja."
 
-#: ../doc/agent_cli.rst:824
+#: ../agent_cli.rst:937
 msgid "First preview a selection::"
 msgstr "Prvo pregledajte odabir::"
 
-#: ../doc/agent_cli.rst:828
+#: ../agent_cli.rst:941
 msgid ""
 "Selectors support ``ids`` (unique clip ID array), ``layer``, "
 "``start``/``end`` (timeline seconds), ``file_id``, ``effect`` (class name or"
@@ -1442,15 +1656,15 @@ msgstr ""
 "selektor se odbacuje; koristite ``{\"all\":true}`` eksplicitno za svaki "
 "isječak. Odabiri su ograničeni na 256 isječaka i nikada se ne skraćuju tiho."
 
-#: ../doc/agent_cli.rst:837
+#: ../agent_cli.rst:950
 msgid "For example, save this array as ``templates.json``::"
 msgstr "Na primjer, spremite ovaj niz kao ``templates.json``::"
 
-#: ../doc/agent_cli.rst:846
+#: ../agent_cli.rst:959
 msgid "Validate it, then apply against the revision returned by selection::"
 msgstr "Potvrdite ga, zatim primijenite na reviziju vraćenu odabirom::"
 
-#: ../doc/agent_cli.rst:851
+#: ../agent_cli.rst:964
 msgid ""
 "Existing-clip commands inherit ``id``; ``effects.add`` inherits ``clip_id``."
 " Omit these target parameters in templates. Effect edits must reference an "
@@ -1468,7 +1682,7 @@ msgstr ""
 "nastavite koristiti ``edit apply``. Odabrani skup ID-ova je fiksiran prije "
 "proširenja; promjene položaja ili efekata ne mijenjaju preostale ciljeve."
 
-#: ../doc/agent_cli.rst:858
+#: ../agent_cli.rst:971
 msgid ""
 "``clip set`` applies absolute properties; ``clip adjust`` applies "
 "``multiply`` then ``add`` to a numeric property or every value in a curve, "
@@ -1482,7 +1696,7 @@ msgstr ""
 "ručke. Provjerava dobivene vrijednosti, uključujući nenegativne položaje i "
 "glasnoću. Strukturna polja ostaju zaštićena."
 
-#: ../doc/agent_cli.rst:863
+#: ../agent_cli.rst:976
 msgid ""
 "Bulk operations reject empty selections, locked target tracks, and more than"
 " 256 expanded commands. Every expanded operation passes detached preflight "
@@ -1503,16 +1717,16 @@ msgstr ""
 " transakciju; pogreška prijavljuje dovršene operacije, a poništavanje vraća "
 "tu grupu, kao kod ``edit apply``."
 
-#: ../doc/agent_cli.rst:872
+#: ../agent_cli.rst:985
 msgid "Profiles"
 msgstr "Profili"
 
-#: ../doc/agent_cli.rst:874
+#: ../agent_cli.rst:987
 msgid "Discover profiles and match imported video without guessing IDs::"
 msgstr ""
 "Otkrivanje profila i usklađivanje uvezenog videa bez nagađanja ID-ova::"
 
-#: ../doc/agent_cli.rst:884
+#: ../agent_cli.rst:997
 msgid ""
 "Catalog entries include stable IDs, descriptions, dimensions, rational FPS, "
 "aspect ratios, and scan settings. List/search is paginated. Source matching "
@@ -1530,7 +1744,7 @@ msgstr ""
 "bira bliski profil. Statične slike i izvori samo za zvuk ne mogu definirati "
 "video profil. Usklađivanje koristi deklarirani FPS izvora."
 
-#: ../doc/agent_cli.rst:891
+#: ../agent_cli.rst:1004
 msgid ""
 "Custom settings are embedded in the saved project, including rational rates,"
 " so reopening does not require installing a separate profile file. Project "
@@ -1547,7 +1761,7 @@ msgstr ""
 "osjetljive na zaokruživanje. Izvoz može neovisno odabrati profil bez "
 "mijenjanja projekta."
 
-#: ../doc/agent_cli.rst:897
+#: ../agent_cli.rst:1010
 msgid ""
 "Saved undo history follows the editor's history-limit preference. The limit "
 "is a soft action budget: all records belonging to retained transactions are "
@@ -1562,24 +1776,31 @@ msgstr ""
 "povijest. I dalje vrijedi zasebno ograničenje zahtjeva za seriju od 256 "
 "naredbi."
 
-#: ../doc/agent_cli.rst:903
+#: ../agent_cli.rst:1016
 msgid "Inspecting media and timelines"
 msgstr "Pregled medija i vremenskih linija"
 
-#: ../doc/agent_cli.rst:905
+#: ../agent_cli.rst:1018
 msgid ""
-"Inspect clip timing and track layout as text or JSON, or render images to "
-"review composition and framing before exporting."
+"Choose the review tool that fits the change. Text/JSON views report exact "
+"timing; contact sheets review composition and titles; zoomed timeline images"
+" expose clip boundaries and audio envelopes. Short or full exports are "
+"equally useful when you need to hear the mix, judge motion, or review the "
+"complete result. Images alone cannot establish whether a sound feels "
+"synchronized."
 msgstr ""
-"Pregledajte vremenski raspored isječaka i raspored tragova kao tekst ili "
-"JSON, ili renderirajte slike za pregled kompozicije i kadriranja prije "
-"izvoza."
+"Odaberite alat za pregled koji odgovara promjeni. Tekstualni/JSON prikazi "
+"prikazuju točno vrijeme; kontaktni listovi pregledavaju kompoziciju i "
+"naslove; zumirane slike vremenske linije otkrivaju granice isječaka i audio "
+"omotnice. Kratki ili puni izvozi jednako su korisni kada trebate čuti miks, "
+"procijeniti pokret ili pregledati cjelokupni rezultat. Same slike ne mogu "
+"utvrditi je li zvuk sinkroniziran."
 
-#: ../doc/agent_cli.rst:909
+#: ../agent_cli.rst:1025
 msgid "Timeline summaries"
 msgstr "Sažeci vremenske linije"
 
-#: ../doc/agent_cli.rst:911
+#: ../agent_cli.rst:1027
 msgid ""
 "Use a text view for a quick overview, or structured JSON for scripts and "
 "agents::"
@@ -1587,7 +1808,7 @@ msgstr ""
 "Koristite tekstualni prikaz za brz pregled ili strukturirani JSON za skripte"
 " i agente::"
 
-#: ../doc/agent_cli.rst:917
+#: ../agent_cli.rst:1033
 msgid ""
 "``timeline view`` defaults to compact text with used tracks, object IDs, "
 "timeline/source intervals, stream state, gain, and gaps/overlaps. Use "
@@ -1602,7 +1823,7 @@ msgstr ""
 "json`` za strukturirani kontekst, te ``--start/--end``, ``--layer`` i "
 "paginaciju za fokusiranje rezultata."
 
-#: ../doc/agent_cli.rst:922
+#: ../agent_cli.rst:1038
 msgid ""
 "``timeline overview`` supplies compact structured context without image "
 "bytes: ordered IDs, sequence per track, timeline/source intervals, visible "
@@ -1625,11 +1846,11 @@ msgstr ""
 "Isječci s vremenskim preslikavanjem eksplicitno zadržavaju zaključane "
 "izvore. Koristite vraćenu reviziju s ``edit apply --expect-revision``."
 
-#: ../doc/agent_cli.rst:932
+#: ../agent_cli.rst:1048
 msgid "Frame previews and contact sheets"
 msgstr "Pregledi okvira i kontaktne ploče"
 
-#: ../doc/agent_cli.rst:934
+#: ../agent_cli.rst:1050
 msgid ""
 "Render a single frame with ``thumbnail`` or sample a range with ``strip``. "
 "Use ``file`` to inspect source media and ``timeline`` to inspect the "
@@ -1639,7 +1860,7 @@ msgstr ""
 "Koristite ``file`` za pregled izvornog medija i ``timeline`` za pregled "
 "složenog videa, uključujući efekte i slojevite isječke::"
 
-#: ../doc/agent_cli.rst:943
+#: ../agent_cli.rst:1059
 msgid ""
 "Frame images default to 320x180 pixels; contact sheets default to 160x90 per"
 " tile, plus timecode labels. Use ``--width`` and ``--height`` to choose "
@@ -1654,11 +1875,11 @@ msgstr ""
 " kompozicije kroz sekvencu; koristite preglede ključnih okvira i renderirani"
 " video za procjenu pokreta između tih uzoraka."
 
-#: ../doc/agent_cli.rst:950
+#: ../agent_cli.rst:1066
 msgid "Timeline images"
 msgstr "Slike vremenske crte"
 
-#: ../doc/agent_cli.rst:952
+#: ../agent_cli.rst:1068
 msgid ""
 "Capture the editor's track layout, including its ruler, thumbnails, effects,"
 " transitions, and waveforms::"
@@ -1666,7 +1887,7 @@ msgstr ""
 "Zabilježite raspored traka uređivača, uključujući njegovu ravnalo, sličice, "
 "efekte, prijelaze i valne oblike::"
 
-#: ../doc/agent_cli.rst:957
+#: ../agent_cli.rst:1073
 msgid ""
 "Specifying ``--output`` selects image format; ``--format image`` also "
 "selects it explicitly. The capture does not change the editor's viewport or "
@@ -1676,7 +1897,7 @@ msgstr ""
 "ga eksplicitno odabire. Snimka ne mijenja prikaz uređivača ili projekt. "
 "Odgovori uključuju ID-ove isječaka i vremenske oznake uz granice piksela."
 
-#: ../doc/agent_cli.rst:961
+#: ../agent_cli.rst:1077
 msgid ""
 "Images default to 1280 pixels wide, with height fitted to used tracks. Use "
 "``--width``, ``--height``, or ``--all-tracks`` to adjust the layout, and "
@@ -1690,30 +1911,46 @@ msgstr ""
 "prilagodbu traka i oznaka. Početni/krajnji raspon određuje zum; ``--pixels-"
 "per-second`` umjesto toga izračunava širinu iz vremenskog raspona."
 
-#: ../doc/agent_cli.rst:968
+#: ../agent_cli.rst:1084
 msgid "Audio waveform views"
 msgstr "Prikazi valnih oblika zvuka"
 
-#: ../doc/agent_cli.rst:970
+#: ../agent_cli.rst:1086
 msgid ""
 "Choose ``--mode waveforms`` to inspect audio envelopes on the timeline::"
 msgstr ""
 "Odaberite ``--mode waveforms`` za pregled audio omotnica na vremenskoj "
 "crti::"
 
-#: ../doc/agent_cli.rst:974
+#: ../agent_cli.rst:1090
 msgid ""
 "``--mode auto`` uses the existing cached waveform display; ``--mode "
 "thumbnails`` shows thumbnails instead. Waveforms represent source peak/RMS "
 "levels with clip volume and timing adjustments, before audio effects or "
-"mixing."
+"mixing. For close synchronization, narrow the range and increase the "
+"timeline scale::"
 msgstr ""
 "``--mode auto`` koristi postojeći predmemorirani prikaz valnog oblika; "
 "``--mode thumbnails`` prikazuje umjesto toga sličice. Valni oblici "
-"predstavljaju vršne/RMS razine izvora s prilagodbama glasnoće isječka i "
-"vremena, prije audio efekata ili miksanja."
+"predstavljaju vršne/RMS razine izvora s prilagodbama glasnoće i vremena "
+"isječka, prije audio efekata ili miksanja. Za blisku sinkronizaciju, suzite "
+"raspon i povećajte mjerilo vremenske linije::"
 
-#: ../doc/agent_cli.rst:978
+#: ../agent_cli.rst:1098
+msgid ""
+"The overview reports source and project frame boundaries; the image helps "
+"align waveform onsets with clip edges. Use ``timeline thumbnail --frame N`` "
+"for an exact composed frame. Check the rendered sound with a short or full "
+"export as needed; ``--start-frame`` and ``--end-frame`` use the export FPS, "
+"with both ends inclusive."
+msgstr ""
+"Pregled prikazuje granice izvornog i projektnog okvira; slika pomaže "
+"uskladiti početke valnog oblika s rubovima isječka. Koristite ``timeline "
+"thumbnail --frame N`` za točan složeni okvir. Provjerite renderirani zvuk "
+"kratkim ili punim izvozom prema potrebi; ``--start-frame`` i ``--end-frame``"
+" koriste FPS izvoza, s oba kraja uključena."
+
+#: ../agent_cli.rst:1103
 msgid ""
 "Uncached waveform extraction decodes whole sources, limited to 600 seconds "
 "per source and 1200 source-seconds per request. Narrowing the visible range "
@@ -1728,11 +1965,11 @@ msgstr ""
 "sličica. Naknadni zahtjevi mogu ponovno koristiti predmemorirane valne "
 "oblike."
 
-#: ../doc/agent_cli.rst:984
+#: ../agent_cli.rst:1109
 msgid "Image output and limits"
 msgstr "Izlaz slike i ograničenja"
 
-#: ../doc/agent_cli.rst:986
+#: ../agent_cli.rst:1111
 msgid ""
 "Image paths must be new PNG files in existing directories. Images are "
 "limited to 4096 pixels per axis, 8,388,608 total pixels, and 64 contact-"
@@ -1743,7 +1980,7 @@ msgstr ""
 "uzorka kontakt lista. Zahtjevi izvan ovih ograničenja ne uspijevaju prije "
 "renderiranja."
 
-#: ../doc/agent_cli.rst:990
+#: ../agent_cli.rst:1115
 msgid ""
 "Images are written to files; JSON responses include their paths and "
 "``image_bytes`` sizes. Inspection waits for the image to finish, and large "
@@ -1753,11 +1990,11 @@ msgstr ""
 "veličine ``image_bytes``. Inspekcija čeka da se slika završi, a veliki "
 "zahtjevi mogu nakratko zauzeti uređivač."
 
-#: ../doc/agent_cli.rst:995
+#: ../agent_cli.rst:1120
 msgid "Handling command timeouts"
 msgstr "Rukovanje istekom vremena naredbi"
 
-#: ../doc/agent_cli.rst:997
+#: ../agent_cli.rst:1122
 msgid ""
 "A request timeout does not mean a mutation failed. Use the operation ID in "
 "the error with ``operation get ID`` before retrying. ``operation list`` "
@@ -1778,3 +2015,70 @@ msgstr ""
 "zapisi traju samo tijekom aktivne sesije. Ne obnavljaju projekte nakon pada "
 "niti sprječavaju ponovljenu naredbu da ponovno primijeni istu izmjenu. "
 "Izvozne zadatke imaju vlastite naredbe statusa/liste."
+
+#~ msgid ""
+#~ "On a desktop, ``session show`` creates the editor in the same process and "
+#~ "keeps the live project, IDs, history, export jobs, and connection. Repeated "
+#~ "calls raise the existing window. ``session start --show`` opens it "
+#~ "immediately. Sessions started without a display, or with "
+#~ "``QT_QPA_PLATFORM=offscreen``/``minimal``, cannot later show a desktop "
+#~ "window. For those sessions, save and open the project in a new desktop "
+#~ "session. Once shown, close the session through the editor window."
+#~ msgstr ""
+#~ "Na radnoj površini, ``session show`` stvara uređivač u istom procesu i "
+#~ "održava aktivni projekt, ID-ove, povijest, zadatke izvoza i vezu. Ponavljani"
+#~ " pozivi podižu postojeći prozor. ``session start --show`` otvara ga odmah. "
+#~ "Sesije pokrenute bez prikaza ili s ``QT_QPA_PLATFORM=offscreen``/``minimal``"
+#~ " ne mogu kasnije prikazati prozor radne površine. Za te sesije spremite i "
+#~ "otvorite projekt u novoj sesiji radne površine. Nakon prikaza, zatvorite "
+#~ "sesiju kroz prozor uređivača."
+
+#~ msgid ""
+#~ "Always supply the destination path. Saving an ``.osp`` does not package all "
+#~ "your source footage into that file; keep the referenced media available when"
+#~ " moving or reopening the project."
+#~ msgstr ""
+#~ "Uvijek navedite odredišnu putanju. Spremanje ``.osp`` ne uključuje sav "
+#~ "izvorni materijal u tu datoteku; držite referencirani medij dostupan "
+#~ "prilikom premještanja ili ponovnog otvaranja projekta."
+
+#~ msgid ""
+#~ "By default, OpenShot uses H.264 video and AAC audio. Replace the example "
+#~ "path with your destination, using an existing folder and a new filename. "
+#~ "Existing outputs are never overwritten. Exporting does not save your "
+#~ "editable ``.osp`` project; use ``project save`` separately to keep your "
+#~ "editing work."
+#~ msgstr ""
+#~ "Po zadanim postavkama, OpenShot koristi H.264 video i AAC audio. Zamijenite "
+#~ "primjer puta s vašom odredišnom putanjom, koristeći postojeću mapu i novo "
+#~ "ime datoteke. Postojeći izlazi se nikada ne prepisuju. Izvoz ne sprema vaš "
+#~ "uređivi ``.osp`` projekt; koristite ``project save`` zasebno za čuvanje "
+#~ "vašeg uređivačkog rada."
+
+#~ msgid ""
+#~ "``edit apply --json @edits.json --expect-revision 12`` accepts up to 256 "
+#~ "ordered mutation commands, using dotted command names such as ``clip.set`` "
+#~ "and ``effects.add`` (the older ``effect.add`` spelling also works)::"
+#~ msgstr ""
+#~ "``edit apply --json @edits.json --expect-revision 12`` prihvaća do 256 "
+#~ "naredbi mutacije u redoslijedu, koristeći nazive naredbi s točkama poput "
+#~ "``clip.set`` i ``effects.add`` (stariji oblik ``effect.add`` također radi)::"
+
+#~ msgid ""
+#~ "Inspect clip timing and track layout as text or JSON, or render images to "
+#~ "review composition and framing before exporting."
+#~ msgstr ""
+#~ "Pregledajte vremenski raspored isječaka i raspored tragova kao tekst ili "
+#~ "JSON, ili renderirajte slike za pregled kompozicije i kadriranja prije "
+#~ "izvoza."
+
+#~ msgid ""
+#~ "``--mode auto`` uses the existing cached waveform display; ``--mode "
+#~ "thumbnails`` shows thumbnails instead. Waveforms represent source peak/RMS "
+#~ "levels with clip volume and timing adjustments, before audio effects or "
+#~ "mixing."
+#~ msgstr ""
+#~ "``--mode auto`` koristi postojeći predmemorirani prikaz valnog oblika; "
+#~ "``--mode thumbnails`` prikazuje umjesto toga sličice. Valni oblici "
+#~ "predstavljaju vršne/RMS razine izvora s prilagodbama glasnoće isječka i "
+#~ "vremena, prije audio efekata ili miksanja."

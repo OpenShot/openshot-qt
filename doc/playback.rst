@@ -82,8 +82,8 @@ and GPU support. The important factors are listed below.
 GPU Inspector
 -------------
 
-Click the four GPU indicators below the video preview to open :guilabel:`GPU Inspector`. Play a few seconds to
-collect measurements. :guilabel:`Reset` clears the measurements so you can check a different clip or effect.
+Click the GPU indicator below the preview to open :guilabel:`GPU Inspector`. It shows the selected GPU and
+which tasks use it. Play a few seconds to collect results. :guilabel:`Reset` clears the measurements.
 
 .. image:: images/gpu-inspector-detail.png
    :alt: GPU Inspector's processing stages and transfer counters
@@ -96,6 +96,10 @@ Green indicates mostly GPU work, amber indicates CPU involvement, and gray means
 measurements are unavailable. These percentages describe observed work, not GPU load or a speed increase.
 :guilabel:`Readbacks` copy images from GPU to CPU; :guilabel:`Uploads` copy images in the other direction.
 Software-decoded video, images, and changing text can need uploads, so CPU involvement is not automatically a problem.
+
+**CPU decoding can be normal**, including for some videos on Intel GPUs. Effects may still use the GPU.
+See :ref:`gpu_intel_compatibility_ref`. For a CPU-backed **Display** stage on a multi-GPU laptop, see
+:ref:`gpu_hybrid_graphics_ref`.
 
 GPU video processing does not move audio processing or initial tracking and object analysis onto Vulkan.
 Those tasks can still use the CPU or their own processing-device settings.

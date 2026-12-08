@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:22
+#: ../installation.rst:22
 msgid "Installation"
 msgstr "설치"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:24
+#: ../installation.rst:24
 msgid ""
 "The latest official **stable** version of OpenShot Video Editor for Linux, "
 "Mac, Chrome OS, and Windows can be downloaded from the official download "
@@ -39,66 +39,120 @@ msgstr ""
 "자주 업데이트되며, 안정 빌드에 아직 포함되지 않은 많은 개선 사항이 포함되어 있습니다)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:32
+#: ../installation.rst:32
 msgid "Clean Install"
 msgstr "새로 설치"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:34
+#: ../installation.rst:34
 msgid ""
-"If you are upgrading from a previous version of OpenShot or are experiencing"
-" a crash or error message after launching OpenShot, please see "
-":ref:`preferences_reset_ref` for instructions on clearing the previous "
-"``openshot.settings`` file (for a clean install with **default "
-"preferences**)."
+"Upgrading normally preserves your preferences. If OpenShot fails to launch "
+"or you want to start with **default preferences**, see "
+":ref:`preferences_reset_ref`. A reset is not required for a normal upgrade."
 msgstr ""
-"이전 버전의 OpenShot에서 업그레이드하거나 OpenShot 실행 후 충돌 또는 오류 메시지가 발생하는 경우, 이전 "
-"``openshot.settings`` 파일을 삭제하는 방법은 :ref:`preferences_reset_ref` 를 참조하세요 (기본 "
-"설정으로 새로 설치할 때 필요합니다)."
+"업그레이드는 일반적으로 사용자의 환경 설정을 유지합니다. OpenShot이 실행되지 않거나 **기본 환경 설정** 으로 시작하려면 "
+":ref:`preferences_reset_ref` 를 참조하세요. 정상적인 업그레이드에는 초기화가 필요하지 않습니다."
+
+#: ../installation.rst:38
+msgid "Windows (Microsoft Store)"
+msgstr "Windows (Microsoft Store)"
+
+#: ../installation.rst:40
+msgid ""
+"On Windows 10 or 11, open the official `OpenShot Microsoft Store listing "
+"<https://apps.microsoft.com/detail/9P6R2PMH4C04>`_, complete the purchase, "
+"and install OpenShot. Launch it from the Start menu. The Store handles "
+"updates automatically."
+msgstr ""
+"Windows 10 또는 11에서 공식 `OpenShot Microsoft Store 목록 "
+"<https://apps.microsoft.com/detail/9P6R2PMH4C04>`_ 을 열고 구매를 완료한 후 OpenShot을 "
+"설치하세요. 시작 메뉴에서 실행할 수 있습니다. 스토어가 자동으로 업데이트를 처리합니다."
+
+#: ../installation.rst:44
+msgid ""
+"The Store purchase supports OpenShot development. The free installer below "
+"provides the same editing features."
+msgstr "스토어 구매는 OpenShot 개발을 지원합니다. 아래 무료 설치 프로그램은 동일한 편집 기능을 제공합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:39
+#: ../installation.rst:47
 msgid "Windows (Installer)"
 msgstr "윈도우 (설치 프로그램)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:41
+#: ../installation.rst:49
 msgid ""
 "Download the Windows installer from the `official download page "
 "<https://www.openshot.org/download/>`_ (the download page contains both "
 "64-bit and 32-bit versions), double click it, and follow the directions on "
 "screen. Once completed, OpenShot will be installed and available in your "
-"Start menu."
+"Start menu. To update, download and run a newer installer."
 msgstr ""
-"윈도우 설치 프로그램은 ` 공식 다운로드 페이지 <https://www.openshot.org/download/>`_ 에서 다운로드할 수"
-" 있습니다(다운로드 페이지에는 64비트 및 32비트 버전이 모두 포함되어 있습니다). 다운로드한 파일을 더블 클릭하고 화면 지시에 따라 "
-"설치하세요. 설치가 완료되면 OpenShot이 시작 메뉴에서 실행 가능합니다."
+"`공식 다운로드 페이지 <https://www.openshot.org/download/>`_ 에서 Windows 설치 프로그램을 "
+"다운로드하세요(다운로드 페이지에는 64비트 및 32비트 버전이 모두 포함되어 있습니다). 설치 파일을 더블 클릭하고 화면 지시에 따라 "
+"진행하세요. 완료되면 OpenShot이 설치되어 시작 메뉴에서 사용할 수 있습니다. 업데이트하려면 최신 설치 프로그램을 다운로드하여 "
+"실행하세요."
+
+#: ../installation.rst:54
+msgid ""
+"GPU acceleration also requires compatible graphics drivers. Start with the "
+"recommended :ref:`automatic GPU settings <gpu_automatic_selection_ref>`. "
+"Intel users should review :ref:`gpu_intel_compatibility_ref`; multi-GPU "
+"laptops may also need the checks in :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"GPU 가속은 호환되는 그래픽 드라이버도 필요합니다. 권장하는 :ref:`자동 GPU 설정 "
+"<gpu_automatic_selection_ref>` 부터 시작하세요. Intel 사용자는 "
+":ref:`gpu_intel_compatibility_ref` 를 검토해야 하며, 다중 GPU 노트북은 "
+":ref:`gpu_hybrid_graphics_ref` 의 확인도 필요할 수 있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:50
+#: ../installation.rst:62
 msgid "Windows (Portable)"
 msgstr "윈도우 (포터블)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:52
+#: ../installation.rst:64
 msgid ""
 "If you need to install OpenShot on Windows without Administrator "
 "permissions, we also support a portable installation process. Download the "
 "Windows installer from the `official download page "
 "<https://www.openshot.org/download/>`_, open the command prompt, and type "
-"the following commands:"
+"the following commands. Replace ``OpenShot-installer.exe`` with the name of "
+"the downloaded file:"
 msgstr ""
-"관리자 권한 없이 윈도우에 OpenShot을 설치해야 하는 경우, 포터블 설치 방식을 지원합니다. ` 공식 다운로드 페이지 "
-"<https://www.openshot.org/download/>`_ 에서 윈도우 설치 프로그램을 다운로드한 후 명령 프롬프트를 열고 "
-"다음 명령어를 입력하세요:"
+"관리자 권한 없이 Windows에 OpenShot을 설치해야 하는 경우 휴대용 설치 프로세스도 지원합니다. `공식 다운로드 페이지 "
+"<https://www.openshot.org/download/>`_ 에서 Windows 설치 프로그램을 다운로드하고 명령 프롬프트를 "
+"열어 다음 명령을 입력하세요. ``OpenShot-installer.exe`` 를 다운로드한 파일 이름으로 바꾸십시오:"
+
+#: ../installation.rst:74
+msgid ""
+"Choose any writable destination folder, including a USB drive. The installer"
+" creates an empty ``portable`` file beside ``openshot-qt.exe``. On Windows, "
+"OpenShot uses this file to keep settings, recovery files, caches, and other "
+"user data in a ``.openshot_qt`` folder within that installation. Each "
+"portable copy has its own user data, and updating it preserves this folder. "
+"You can also create the empty ``portable`` file manually before launching "
+"OpenShot."
+msgstr ""
+"USB 드라이브를 포함하여 쓰기 가능한 원하는 대상 폴더를 선택하세요. 설치 프로그램은 ``openshot-qt.exe`` 옆에 빈 "
+"``portable`` 파일을 생성합니다. Windows에서 OpenShot은 이 파일을 사용하여 설정, 복구 파일, 캐시 및 기타 "
+"사용자 데이터를 해당 설치 내의 ``.openshot_qt`` 폴더에 저장합니다. 각 휴대용 복사본은 자체 사용자 데이터를 가지며, "
+"업데이트 시 이 폴더가 유지됩니다. OpenShot 실행 전에 빈 ``portable`` 파일을 수동으로 생성할 수도 있습니다."
+
+#: ../installation.rst:81
+msgid ""
+"Existing settings in your home folder are not copied automatically. Project "
+"media and optional external tools still need to be available on the computer"
+" where you run OpenShot. Other platforms retain their normal user-data "
+"locations."
+msgstr ""
+"홈 폴더에 있는 기존 설정은 자동으로 복사되지 않습니다. 프로젝트 미디어와 선택적 외부 도구는 OpenShot을 실행하는 컴퓨터에 여전히"
+" 있어야 합니다. 다른 플랫폼은 정상적인 사용자 데이터 위치를 유지합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:67 ../doc/installation.rst:189
+#: ../installation.rst:88 ../installation.rst:231
 msgid "Mac"
 msgstr "맥"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:69
+#: ../installation.rst:90
 msgid ""
 "Download the DMG file from the `official download page "
 "<https://www.openshot.org/download/>`_, double click it, and then drag the "
@@ -110,37 +164,67 @@ msgstr ""
 "클릭하고, OpenShot 애플리케이션 아이콘을 ** 응용 프로그램** 바로 가기로 드래그하세요. 대부분의 Mac 애플리케이션 설치 "
 "방식과 매우 유사합니다. 이제 ` 런치패드` 또는 Finder의 ` 응용 프로그램` 에서 OpenShot을 실행하세요."
 
-#: ../doc/installation.rst:74
+#: ../installation.rst:95
 msgid ""
 "The current Mac download is built for Intel Macs. On an Apple Silicon Mac, "
 "you can run this Intel version using Rosetta. A native Apple Silicon version"
-" is not currently available."
+" is planned for a future release."
 msgstr ""
-"현재 Mac 다운로드는 Intel Mac용으로 제작되었습니다. Apple Silicon Mac에서는 Rosetta를 사용하여 이 "
-"Intel 버전을 실행할 수 있습니다. 현재 네이티브 Apple Silicon 버전은 제공되지 않습니다."
+"현재 Mac 다운로드는 Intel Mac용으로 빌드되었습니다. Apple Silicon Mac에서는 Rosetta를 사용하여 이 "
+"Intel 버전을 실행할 수 있습니다. 네이티브 Apple Silicon 버전은 향후 릴리스에 계획되어 있습니다."
+
+#: ../installation.rst:102
+msgid "Linux (Snap)"
+msgstr "리눅스 (Snap)"
+
+#: ../installation.rst:104
+msgid ""
+"Install the official ``openshot-qt`` package from the `Snap Store "
+"<https://snapcraft.io/openshot-qt>`_, or run the command below. If your "
+"distribution does not include Snap support, first follow the `snapd setup "
+"instructions <https://snapcraft.io/docs/installing-snapd/>`_."
+msgstr ""
+"`Snap Store <https://snapcraft.io/openshot-qt>`_ 에서 공식 ``openshot-qt`` 패키지를 "
+"설치하거나 아래 명령을 실행하세요. 배포판에 Snap 지원이 포함되어 있지 않으면 먼저 `snapd 설치 지침 "
+"<https://snapcraft.io/docs/installing-snapd/>`_ 을 따르세요."
+
+#: ../installation.rst:112
+msgid ""
+"Launch OpenShot from your applications menu. Snap handles updates "
+"automatically."
+msgstr "응용 프로그램 메뉴에서 OpenShot을 실행하세요. Snap이 자동으로 업데이트를 처리합니다."
+
+#: ../installation.rst:114
+msgid ""
+"If external drives, microphone recording, or webcam capture are unavailable,"
+" enable the corresponding permissions in your software manager. You can also"
+" grant the permissions you need in a terminal:"
+msgstr ""
+"외장 드라이브, 마이크 녹음 또는 웹캠 캡처가 사용 불가능한 경우 소프트웨어 관리자에서 해당 권한을 활성화하세요. 터미널에서 필요한 "
+"권한을 부여할 수도 있습니다:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:81
+#: ../installation.rst:124
 msgid "Linux (AppImage)"
 msgstr "리눅스 (AppImage)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:83
+#: ../installation.rst:126
 msgid ""
 "Most Linux distributions have a version of OpenShot in their software "
 "repositories, which can be installed using your package manager / software "
-"store. However, these packaged versions are often very outdated (be sure to "
-"check the version number: :guilabel:`Help→About OpenShot`). For this reason,"
-" we recommend installing an AppImage from the `official download page "
-"<https://www.openshot.org/download/>`_."
+"store. These versions can differ from the current OpenShot release; check "
+":guilabel:`Help→About OpenShot`. For a portable version you can run without "
+"installing, download an AppImage from the `official download page "
+"<https://www.openshot.org/download/>`_. To update, download a newer "
+"AppImage."
 msgstr ""
-"대부분의 리눅스 배포판은 소프트웨어 저장소에 OpenShot 버전을 포함하고 있어 패키지 관리자나 소프트웨어 스토어를 통해 설치할 수 "
-"있습니다. 하지만 이 패키지 버전들은 종종 매우 오래된 경우가 많으니 버전 번호를 꼭 "
-"확인하세요(:guilabel:`도움말→OpenShot 정보`). 따라서 ` 공식 다운로드 페이지 "
-"<https://www.openshot.org/download/>`_ 에서 AppImage를 설치하는 것을 권장합니다."
+"대부분의 리눅스 배포판은 소프트웨어 저장소에 OpenShot 버전을 포함하고 있으며, 패키지 관리자/소프트웨어 스토어를 통해 설치할 수 "
+"있습니다. 이 버전들은 현재 OpenShot 릴리스와 다를 수 있으니 :guilabel:`도움말→OpenShot 정보` 를 확인하세요. "
+"설치 없이 실행할 수 있는 휴대용 버전은 `공식 다운로드 페이지 <https://www.openshot.org/download/>`_ "
+"에서 AppImage를 다운로드하세요. 업데이트하려면 최신 AppImage를 다운로드하세요."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:89
+#: ../installation.rst:132
 msgid ""
 "Once downloaded, right click on the AppImage, choose Properties, and mark "
 "the file as **Executable**. Finally, double click the AppImage to launch "
@@ -157,40 +241,45 @@ msgstr ""
 " 참조하세요."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:98
+#: ../installation.rst:141
 msgid "Unable to Launch AppImage?"
 msgstr "AppImage 실행 불가?"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:99
+#: ../installation.rst:142
 msgid ""
-"Please verify that the ``libfuse2`` library is installed, which is required "
-"to mount and read an AppImage. On newer versions of Ubuntu (i.e. 22.04+), "
-"``libfuse2`` is not installed by default. You can install it with the "
-"following command:"
+"If an AppImage reports a missing FUSE library, install the FUSE 2 "
+"compatibility library. On Ubuntu 24.04 and newer:"
 msgstr ""
-"AppImage를 마운트하고 읽기 위해 필요한 ``libfuse2`` 라이브러리가 설치되어 있는지 확인하세요. 최신 우분투 버전(예: "
-"22.04 이상)에서는 기본적으로 ``libfuse2`` 가 설치되어 있지 않습니다. 다음 명령어로 설치할 수 있습니다:"
+"AppImage가 FUSE 라이브러리 누락을 보고하면 FUSE 2 호환 라이브러리를 설치하세요. Ubuntu 24.04 이상에서는:"
+
+#: ../installation.rst:149
+msgid ""
+"On Ubuntu 22.04, use ``sudo apt install libfuse2``. For other distributions,"
+" see the `AppImage FUSE instructions <https://docs.appimage.org/user-"
+"guide/troubleshooting/fuse.html>`_."
+msgstr ""
+"Ubuntu 22.04에서는 ``sudo apt install libfuse2`` 를 사용하세요. 다른 배포판은 `AppImage "
+"FUSE 지침 <https://docs.appimage.org/user-guide/troubleshooting/fuse.html>`_ 을"
+" 참조하세요."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:108
+#: ../installation.rst:153
 msgid "Install AppImage Launcher"
 msgstr "AppImage 실행기 설치"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:109
+#: ../installation.rst:154
 msgid ""
 "If you plan on using OpenShot often, you will probably want an integrated "
-"launcher for our AppImage. We recommend using AppImageLauncher, which is the"
-" officially supported way to launch (and manage) AppImage files on your "
-"Linux desktop. If you are on a Debian-based distro (Ubuntu, Mint, etc...), "
-"there is an official AppImageLauncher PPA:"
+"launcher for our AppImage. `AppImageLauncher "
+"<https://github.com/TheAssassin/AppImageLauncher>`_ is an optional tool for "
+"adding AppImages to your applications menu. Follow its installation "
+"instructions for your distribution."
 msgstr ""
-"OpenShot을 자주 사용할 계획이라면 AppImage용 통합 실행기를 사용하는 것이 좋습니다. AppImageLauncher는 리눅스"
-" 데스크톱에서 AppImage 파일을 실행(및 관리)하는 공식 지원 방법입니다. Debian 계열 배포판(Ubuntu, Mint 등)을 "
-"사용 중이라면 공식 AppImageLauncher PPA가 있습니다:"
+"OpenShot을 자주 사용할 계획이라면 AppImage용 통합 실행기를 원할 것입니다. `AppImageLauncher "
+"<https://github.com/TheAssassin/AppImageLauncher>`_ 는 AppImage를 응용 프로그램 메뉴에 "
+"추가하는 선택적 도구입니다. 배포판에 맞는 설치 지침을 따르세요."
 
-#: ../doc/installation.rst:120
+#: ../installation.rst:158
 msgid ""
 "For command-line editing and automation, see :ref:`cli_ref`. If "
 "AppImageLauncher shows integration dialogs when using ``--cli``, follow the "
@@ -200,38 +289,42 @@ msgstr ""
 " 통합 대화상자를 표시하면, :ref:`cli_appimage_ref` 에 있는 환경 변수 지침을 따르세요."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:125
+#: ../installation.rst:163
 msgid "Linux (PPA)"
 msgstr "리눅스 (PPA)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:127
+#: ../installation.rst:165
 msgid ""
-"For Debian-based Linux distributions (Ubuntu, Mint, etc...), we also have a "
-"PPA (Personal Package Archive), which adds our official OpenShot software "
-"repository to your package manager, making it possible to install our latest"
-" version, without relying on our AppImages."
+"For supported Ubuntu versions and compatible derivatives such as Linux Mint,"
+" we also have a PPA (Personal Package Archive), which adds our official "
+"OpenShot software repository to your package manager. Check the `PPA's "
+"available packages "
+"<https://launchpad.net/~openshot.developers/+archive/ubuntu/ppa>`_ for your "
+"Ubuntu version; package versions may differ from the AppImage and Snap "
+"releases."
 msgstr ""
-"Debian 계열 리눅스 배포판(Ubuntu, Mint 등)을 위해 공식 OpenShot 소프트웨어 저장소를 패키지 관리자에 추가하는 "
-"PPA(개인 패키지 아카이브)를 제공합니다. 이를 통해 AppImage에 의존하지 않고 최신 버전을 설치할 수 있습니다."
+"지원되는 Ubuntu 버전 및 Linux Mint와 같은 호환 파생판을 위해 공식 OpenShot 소프트웨어 저장소를 패키지 관리자에 "
+"추가하는 PPA(개인 패키지 아카이브)도 제공합니다. Ubuntu 버전에 맞는 `PPA의 사용 가능한 패키지 "
+"<https://launchpad.net/~openshot.developers/+archive/ubuntu/ppa>`_ 를 확인하세요. "
+"패키지 버전은 AppImage 및 Snap 릴리스와 다를 수 있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:132
+#: ../installation.rst:171
 msgid "Stable PPA (Contains only official releases)"
 msgstr "안정 PPA (공식 릴리스만 포함)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:141
+#: ../installation.rst:180
 msgid "Daily PPA (Highly experimental and unstable, for testers)"
 msgstr "일일 PPA (매우 실험적이고 불안정하며, 테스터용)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:150
+#: ../installation.rst:189
 msgid "Chrome OS (Chromebook)"
 msgstr "크롬 OS (크롬북)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:152
+#: ../installation.rst:191
 msgid ""
 "Chrome OS supports Linux apps, but this feature is off by default. You can "
 "turn it on in *Settings*. Once Linux is enabled, you can install and run "
@@ -244,36 +337,26 @@ msgstr ""
 "다운로드하고 OpenShot 실행에 필요한 시스템 구성을 자동으로 수행합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:157
+#: ../installation.rst:196
 msgid "Navigate to *chrome://os-settings/crostini* (Copy/Paste)"
 msgstr "*chrome://os-settings/crostini* 로 이동 (복사/붙여넣기)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:158
-msgid "Under \"Linux (Beta)\" select \"Turn On\". Default values are fine."
-msgstr "\"Linux (Beta)\"에서 \"켜기\"를 선택하세요. 기본값을 사용해도 됩니다."
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:160
+#: ../installation.rst:197
 msgid ""
-"When the Terminal appears (i.e. black window), Copy/Paste the following "
-"command:"
-msgstr "터미널 창(검은색 창)이 나타나면 다음 명령어를 복사/붙여넣기 하세요:"
+"Under :guilabel:`Linux development environment`, select :guilabel:`Set up`."
+msgstr ":guilabel:`Linux 개발 환경` 에서 :guilabel:`설정` 을 선택하세요."
+
+#: ../installation.rst:198
+msgid "When the Terminal appears, run:"
+msgstr "터미널이 나타나면 다음을 실행하세요:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:160
-msgid ""
-"``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
-msgstr ""
-"``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:163
+#: ../installation.rst:205
 msgid "Previous Versions"
 msgstr "이전 버전"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:165
+#: ../installation.rst:207
 msgid ""
 "To download old versions of OpenShot Video Editor, you can visit "
 "https://github.com/OpenShot/openshot-qt/tags. Click on the version number "
@@ -286,7 +369,7 @@ msgstr ""
 "컴퓨터에 맞는 버전을 다운로드하고 위의 설치 지침을 따르세요."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:170
+#: ../installation.rst:212
 msgid ""
 "NOTE: Projects (\\*.osp) made with newer versions of OpenShot Video Editor "
 "might not support older versions."
@@ -294,83 +377,238 @@ msgstr ""
 "참고: 최신 버전의 OpenShot Video Editor로 만든 프로젝트(\\*.osp)는 이전 버전에서 지원되지 않을 수 있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:173
+#: ../installation.rst:215
 msgid "Uninstall"
 msgstr "제거"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:175
+#: ../installation.rst:217
 msgid ""
-"To fully uninstall OpenShot from your system, you must **manually delete** "
-"the ``.openshot_qt`` folder: ``~/.openshot_qt/`` or "
-"``C:\\Users\\USERNAME\\.openshot_qt\\``, which contains all settings and "
-"files used by OpenShot. Be sure to **backup** any recovery files of your "
-"existing projects first (\\*.osp files). Please see "
-":ref:`preferences_reset_ref` for instructions on clearing the previous "
-"``openshot.settings`` file (for a clean install with **default "
-"preferences**)."
+"Remove OpenShot using the method you used to install it. You do not need to "
+"delete your projects or media. Preferences and recovery files may remain "
+"after uninstalling. If you also want to remove those, first back up any "
+"recovery files you need, then see :ref:`preferences_reset_ref` for the "
+"settings folder location."
 msgstr ""
-"시스템에서 OpenShot을 완전히 제거하려면 OpenShot에서 사용하는 모든 설정과 파일이 포함된 ``.openshot_qt`` "
-"폴더(``~/.openshot_qt/`` 또는 ``C:\\Users\\USERNAME\\.openshot_qt\\``)를 ** 수동으로 "
-"삭제** 해야 합니다. 기존 프로젝트(\\*.osp 파일)의 복구 파일을 먼저 ** 백업** 하세요. 이전 "
-"``openshot.settings`` 파일을 삭제하는 방법은 :ref:`preferences_reset_ref` 를 참조하십시오(기본 "
-"설정으로 ** 깨끗한 설치** 를 위해)."
+"OpenShot을 설치할 때 사용한 방법으로 제거하세요. 프로젝트나 미디어를 삭제할 필요는 없습니다. 환경 설정 및 복구 파일은 제거 "
+"후에도 남아 있을 수 있습니다. 이들도 제거하려면 필요한 복구 파일을 먼저 백업한 후, 설정 폴더 위치는 "
+":ref:`preferences_reset_ref` 를 참조하세요."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:182
+#: ../installation.rst:222
 msgid "Windows"
 msgstr "윈도우"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:184
-msgid "Open **Control Panel** from the Start menu"
-msgstr "시작 메뉴에서 ** 제어판** 을 엽니다"
+#: ../installation.rst:224
+msgid "Open **Settings** from the Start menu"
+msgstr "시작 메뉴에서 **설정** 을 엽니다"
+
+#: ../installation.rst:225
+msgid "Go to **Apps** and find OpenShot Video Editor"
+msgstr "**앱** 으로 이동하여 OpenShot Video Editor를 찾으세요"
+
+#: ../installation.rst:226
+msgid ""
+"Choose **Uninstall** (works for both the Store version and the regular "
+"installer)"
+msgstr "**제거** 를 선택하세요 (스토어 버전과 일반 설치 프로그램 모두에 적용됩니다)"
+
+#: ../installation.rst:228
+msgid ""
+"For a portable installation, delete the folder where you installed OpenShot."
+msgstr "휴대용 설치의 경우 OpenShot을 설치한 폴더를 삭제하세요."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:185
-msgid "Click on **Programs and Features**"
-msgstr "** 프로그램 및 기능** 을 클릭합니다"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:186
-msgid "Select OpenShot Video Editor, then click **Uninstall**"
-msgstr "OpenShot Video Editor를 선택한 후 ** 제거** 를 클릭합니다"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:191
+#: ../installation.rst:233
 msgid "Open **Finder** and go to **Applications**"
 msgstr "**Finder** 를 열고 ** 응용 프로그램** 으로 이동합니다"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:192
+#: ../installation.rst:234
 msgid "Drag the OpenShot Video Editor icon to the **Trash** in the Dock"
 msgstr "Dock의 ** 휴지통** 으로 OpenShot Video Editor 아이콘을 끌어다 놓습니다"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:193
+#: ../installation.rst:235
 msgid "Right-click **Trash** and choose **Empty Trash**"
 msgstr "** 휴지통** 을 마우스 오른쪽 버튼으로 클릭하고 ** 휴지통 비우기** 를 선택합니다"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:196
-msgid "Ubuntu (Linux)"
-msgstr "우분투 (리눅스)"
+#: ../installation.rst:238
+msgid "Linux"
+msgstr "Linux"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:198
-msgid "Open up **Files**"
-msgstr "** 파일** 을 엽니다"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:199
-msgid "Locate the ``*.AppImage`` and delete the file"
-msgstr "``*.AppImage`` 파일을 찾아 삭제합니다"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:200
+#: ../installation.rst:240
 msgid ""
-"OR click Activities, Right-click on OpenShot Video Editor icon, and choose "
-"**Remove AppImage from System**"
+"**Snap:** remove it in your software manager, or run ``sudo snap remove "
+"openshot-qt``."
+msgstr "**Snap:** 소프트웨어 관리자에서 제거하거나 ``sudo snap remove openshot-qt`` 를 실행하세요."
+
+#: ../installation.rst:241
+msgid ""
+"**AppImage:** delete the ``*.AppImage`` file. If you used AppImageLauncher, "
+"choose **Remove AppImage from System**."
 msgstr ""
-"또는 Activities를 클릭하고 OpenShot Video Editor 아이콘을 마우스 오른쪽 버튼으로 클릭한 후 ** 시스템에서 "
-"AppImage 제거** 를 선택합니다"
+"**AppImage:** ``*.AppImage`` 파일을 삭제하세요. AppImageLauncher를 사용했다면 **시스템에서 "
+"AppImage 제거** 를 선택하세요."
+
+#: ../installation.rst:242
+msgid ""
+"**PPA or distribution package:** remove OpenShot in your package manager, or"
+" run ``sudo apt remove openshot-qt`` on Ubuntu."
+msgstr ""
+"**PPA 또는 배포판 패키지:** 패키지 관리자에서 OpenShot을 제거하거나 Ubuntu에서는 ``sudo apt remove "
+"openshot-qt`` 를 실행하세요."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you are upgrading from a previous version of OpenShot or are experiencing"
+#~ " a crash or error message after launching OpenShot, please see "
+#~ ":ref:`preferences_reset_ref` for instructions on clearing the previous "
+#~ "``openshot.settings`` file (for a clean install with **default "
+#~ "preferences**)."
+#~ msgstr ""
+#~ "이전 버전의 OpenShot에서 업그레이드하거나 OpenShot 실행 후 충돌 또는 오류 메시지가 발생하는 경우, 이전 "
+#~ "``openshot.settings`` 파일을 삭제하는 방법은 :ref:`preferences_reset_ref` 를 참조하세요 (기본 "
+#~ "설정으로 새로 설치할 때 필요합니다)."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Download the Windows installer from the `official download page "
+#~ "<https://www.openshot.org/download/>`_ (the download page contains both "
+#~ "64-bit and 32-bit versions), double click it, and follow the directions on "
+#~ "screen. Once completed, OpenShot will be installed and available in your "
+#~ "Start menu."
+#~ msgstr ""
+#~ "윈도우 설치 프로그램은 ` 공식 다운로드 페이지 <https://www.openshot.org/download/>`_ 에서 다운로드할 수"
+#~ " 있습니다(다운로드 페이지에는 64비트 및 32비트 버전이 모두 포함되어 있습니다). 다운로드한 파일을 더블 클릭하고 화면 지시에 따라 "
+#~ "설치하세요. 설치가 완료되면 OpenShot이 시작 메뉴에서 실행 가능합니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you need to install OpenShot on Windows without Administrator "
+#~ "permissions, we also support a portable installation process. Download the "
+#~ "Windows installer from the `official download page "
+#~ "<https://www.openshot.org/download/>`_, open the command prompt, and type "
+#~ "the following commands:"
+#~ msgstr ""
+#~ "관리자 권한 없이 윈도우에 OpenShot을 설치해야 하는 경우, 포터블 설치 방식을 지원합니다. ` 공식 다운로드 페이지 "
+#~ "<https://www.openshot.org/download/>`_ 에서 윈도우 설치 프로그램을 다운로드한 후 명령 프롬프트를 열고 "
+#~ "다음 명령어를 입력하세요:"
+
+#~ msgid ""
+#~ "The current Mac download is built for Intel Macs. On an Apple Silicon Mac, "
+#~ "you can run this Intel version using Rosetta. A native Apple Silicon version"
+#~ " is not currently available."
+#~ msgstr ""
+#~ "현재 Mac 다운로드는 Intel Mac용으로 제작되었습니다. Apple Silicon Mac에서는 Rosetta를 사용하여 이 "
+#~ "Intel 버전을 실행할 수 있습니다. 현재 네이티브 Apple Silicon 버전은 제공되지 않습니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Most Linux distributions have a version of OpenShot in their software "
+#~ "repositories, which can be installed using your package manager / software "
+#~ "store. However, these packaged versions are often very outdated (be sure to "
+#~ "check the version number: :guilabel:`Help→About OpenShot`). For this reason,"
+#~ " we recommend installing an AppImage from the `official download page "
+#~ "<https://www.openshot.org/download/>`_."
+#~ msgstr ""
+#~ "대부분의 리눅스 배포판은 소프트웨어 저장소에 OpenShot 버전을 포함하고 있어 패키지 관리자나 소프트웨어 스토어를 통해 설치할 수 "
+#~ "있습니다. 하지만 이 패키지 버전들은 종종 매우 오래된 경우가 많으니 버전 번호를 꼭 "
+#~ "확인하세요(:guilabel:`도움말→OpenShot 정보`). 따라서 ` 공식 다운로드 페이지 "
+#~ "<https://www.openshot.org/download/>`_ 에서 AppImage를 설치하는 것을 권장합니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please verify that the ``libfuse2`` library is installed, which is required "
+#~ "to mount and read an AppImage. On newer versions of Ubuntu (i.e. 22.04+), "
+#~ "``libfuse2`` is not installed by default. You can install it with the "
+#~ "following command:"
+#~ msgstr ""
+#~ "AppImage를 마운트하고 읽기 위해 필요한 ``libfuse2`` 라이브러리가 설치되어 있는지 확인하세요. 최신 우분투 버전(예: "
+#~ "22.04 이상)에서는 기본적으로 ``libfuse2`` 가 설치되어 있지 않습니다. 다음 명령어로 설치할 수 있습니다:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you plan on using OpenShot often, you will probably want an integrated "
+#~ "launcher for our AppImage. We recommend using AppImageLauncher, which is the"
+#~ " officially supported way to launch (and manage) AppImage files on your "
+#~ "Linux desktop. If you are on a Debian-based distro (Ubuntu, Mint, etc...), "
+#~ "there is an official AppImageLauncher PPA:"
+#~ msgstr ""
+#~ "OpenShot을 자주 사용할 계획이라면 AppImage용 통합 실행기를 사용하는 것이 좋습니다. AppImageLauncher는 리눅스"
+#~ " 데스크톱에서 AppImage 파일을 실행(및 관리)하는 공식 지원 방법입니다. Debian 계열 배포판(Ubuntu, Mint 등)을 "
+#~ "사용 중이라면 공식 AppImageLauncher PPA가 있습니다:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "For Debian-based Linux distributions (Ubuntu, Mint, etc...), we also have a "
+#~ "PPA (Personal Package Archive), which adds our official OpenShot software "
+#~ "repository to your package manager, making it possible to install our latest"
+#~ " version, without relying on our AppImages."
+#~ msgstr ""
+#~ "Debian 계열 리눅스 배포판(Ubuntu, Mint 등)을 위해 공식 OpenShot 소프트웨어 저장소를 패키지 관리자에 추가하는 "
+#~ "PPA(개인 패키지 아카이브)를 제공합니다. 이를 통해 AppImage에 의존하지 않고 최신 버전을 설치할 수 있습니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Under \"Linux (Beta)\" select \"Turn On\". Default values are fine."
+#~ msgstr "\"Linux (Beta)\"에서 \"켜기\"를 선택하세요. 기본값을 사용해도 됩니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "When the Terminal appears (i.e. black window), Copy/Paste the following "
+#~ "command:"
+#~ msgstr "터미널 창(검은색 창)이 나타나면 다음 명령어를 복사/붙여넣기 하세요:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
+#~ msgstr ""
+#~ "``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "To fully uninstall OpenShot from your system, you must **manually delete** "
+#~ "the ``.openshot_qt`` folder: ``~/.openshot_qt/`` or "
+#~ "``C:\\Users\\USERNAME\\.openshot_qt\\``, which contains all settings and "
+#~ "files used by OpenShot. Be sure to **backup** any recovery files of your "
+#~ "existing projects first (\\*.osp files). Please see "
+#~ ":ref:`preferences_reset_ref` for instructions on clearing the previous "
+#~ "``openshot.settings`` file (for a clean install with **default "
+#~ "preferences**)."
+#~ msgstr ""
+#~ "시스템에서 OpenShot을 완전히 제거하려면 OpenShot에서 사용하는 모든 설정과 파일이 포함된 ``.openshot_qt`` "
+#~ "폴더(``~/.openshot_qt/`` 또는 ``C:\\Users\\USERNAME\\.openshot_qt\\``)를 ** 수동으로 "
+#~ "삭제** 해야 합니다. 기존 프로젝트(\\*.osp 파일)의 복구 파일을 먼저 ** 백업** 하세요. 이전 "
+#~ "``openshot.settings`` 파일을 삭제하는 방법은 :ref:`preferences_reset_ref` 를 참조하십시오(기본 "
+#~ "설정으로 ** 깨끗한 설치** 를 위해)."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Open **Control Panel** from the Start menu"
+#~ msgstr "시작 메뉴에서 ** 제어판** 을 엽니다"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Click on **Programs and Features**"
+#~ msgstr "** 프로그램 및 기능** 을 클릭합니다"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Select OpenShot Video Editor, then click **Uninstall**"
+#~ msgstr "OpenShot Video Editor를 선택한 후 ** 제거** 를 클릭합니다"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Ubuntu (Linux)"
+#~ msgstr "우분투 (리눅스)"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Open up **Files**"
+#~ msgstr "** 파일** 을 엽니다"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Locate the ``*.AppImage`` and delete the file"
+#~ msgstr "``*.AppImage`` 파일을 찾아 삭제합니다"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OR click Activities, Right-click on OpenShot Video Editor icon, and choose "
+#~ "**Remove AppImage from System**"
+#~ msgstr ""
+#~ "또는 Activities를 클릭하고 OpenShot Video Editor 아이콘을 마우스 오른쪽 버튼으로 클릭한 후 ** 시스템에서 "
+#~ "AppImage 제거** 를 선택합니다"

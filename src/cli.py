@@ -63,6 +63,10 @@ Inspect before editing
   placing a clip adds an instance of it to the timeline.
   Choose the project profile before building animations.
 
+Prepare slow footage for smoother editing
+  file optimize FILE_ID --wait creates an H.264 preview and
+  pre-generates thumbnails. Save afterward; exports use originals.
+
 Keep the two clocks straight
   Position is timeline time; start/end trim the source footage.
   Times are seconds and end is exclusive. Keyframe frames are
@@ -113,7 +117,7 @@ COMMAND_SUMMARIES = {
     'profile': 'Find video profiles or match source footage',
     'operation': 'Inspect recent edit results and errors',
     'history': 'Undo or redo edits, including batches',
-    'file': 'Import media and inspect source files',
+    'file': 'Import, inspect, and optimize source media',
     'clip': 'Add, trim, split, and animate timeline clips',
     'transition': 'Create and animate transitions between clips',
     'effects': 'Discover, apply, and animate audio/video effects',
@@ -124,6 +128,13 @@ COMMAND_SUMMARIES = {
 }
 
 GROUP_HELP = {
+    'file': """Import with file import PATH; use the returned file ID.
+For smoother editing, file optimize FILE_ID --wait creates an H.264 preview
+and pre-generates thumbnails. Save afterward. Uses extra disk space; exports
+use originals. Hardware encoding
+is tried when Vulkan is enabled, with CPU fallback. Import does not optimize.
+Check/resume: file optimize-status FILE_ID --wait
+Cancel: file optimize-cancel FILE_ID. A wait timeout leaves the job running.""",
     'session': """Start with session list to discover running editors, or session start
 --project /path/edit.osp to open a persistent headless session.
 Use --session ID before commands when multiple sessions exist.
@@ -366,13 +377,22 @@ def build_parser():
     s = group('history', 'Use the same undo/redo history as the editor.')
     for op in ('undo', 'redo'):
         command(s, op, op.title() + ' the latest transaction, including a CLI batch.', 'history.' + op)
-    for kind, description in [('file', 'Import and inspect source media.'), ('clip', 'Place and edit timeline clips.'), ('transition', 'Create and edit timeline mask transitions.'), ('effect', 'Browse with effects list; learn with effects TYPE help; inspect attached effects with instances/get.')]:
+    for kind, description in [('file', 'Import and inspect source media, or prepare optimized previews for smoother editing.'), ('clip', 'Place and edit timeline clips.'), ('transition', 'Create and edit timeline mask transitions.'), ('effect', 'Browse with effects list; learn with effects TYPE help; inspect attached effects with instances/get.')]:
         s = group('effects' if kind == 'effect' else kind, description)
         command(s, 'instances' if kind == 'effect' else 'list', 'List project objects with stable IDs and summary fields.', kind + '.list')
         p = command(s, 'get', 'Return the full native JSON for one object.', kind + '.get')
         p.add_argument('id', help='Object ID returned by list or add/import.')
         p = command(s, 'remove', ('Remove an imported file; rejected while any clip uses it. Undoable.' if kind == 'file' else 'Remove this project object. Undoable.'), kind + '.remove')
         p.add_argument('id', help='Object ID.')
+        if kind == 'file':
+            for name, method, description in (
+                ('optimize', 'file.optimize', 'Create an H.264 preview and pre-generate thumbnails for smoother editing. Hardware encoding with CPU fallback. Uses extra disk space; exports use originals. Save afterward.'),
+                ('optimize-status', 'file.optimize.status', 'Show state, progress, and completed proxy_reader. Use --wait to follow or resume waiting.'),
+                ('optimize-cancel', 'file.optimize.cancel', 'Cancel optimization and remove partial output; keep completed previews.')):
+                p = command(s, name, description, method)
+                p.add_argument('id', help='Imported video ID from file import or file list.')
+                if name != 'optimize-cancel':
+                    add_wait(p)
         if kind != 'file':
             p = command(s, 'set', ('Merge clip properties: title renames the timeline label, volume:0 mutes, has_video:0 hides album art. Scalars set constants; Points replace curves. See properties.' if kind == 'clip' else 'Merge editable properties from get/properties. Scalars set constant keyframes; Points replace the whole curve.'), kind + '.set')
             p.add_argument('id', help='Object ID.')
@@ -641,8 +661,8 @@ def add_profile_selection(parser, positional=False):
 
 
 def add_wait(parser):
-    parser.add_argument('--wait', action='store_true', help='Wait client-side for completed/failed/cancelled state. Export failures exit 1; the editor remains responsive.')
-    parser.add_argument('--wait-timeout', type=number, default=600, help='Maximum wait in seconds; timeout exits 1 with job ID, leaving the export running. Separate from global per-request --timeout.')
+    parser.add_argument('--wait', action='store_true', help='Wait client-side for completed/failed/cancelled state. Job failures exit 1; the editor remains responsive.')
+    parser.add_argument('--wait-timeout', type=number, default=600, help='Maximum wait in seconds; timeout exits 1 with job ID, leaving the job running. Separate from global per-request --timeout.')
 
 
 def add_images(subs, kind, command):
@@ -740,6 +760,9 @@ def main(argv=None):
     # The dedicated console alias also accepts the common executable prefix.
     if argv[:1] == ['--cli']:
         argv.pop(0)
+    if len(argv) == 2 and argv[0] == '--_optimize-worker':
+        from classes.proxy_worker import main as optimize_worker
+        return optimize_worker(argv[1])
     if len(argv) == 2 and argv[0] == '--_export-worker':
         from classes.agent.export_worker import main as export_worker
         return export_worker(argv[1])
@@ -812,7 +835,8 @@ def main(argv=None):
                 result = request(record, args.method, params, args.timeout)
                 if wait:
                     from classes.agent.waiting import wait_for_export
-                    result = wait_for_export(record, result, request, args.timeout, wait_timeout)
+                    result = wait_for_export(record, result, request, args.timeout, wait_timeout,
+                                             kind="optimize" if args.method.startswith("file.optimize") else "export")
         if isinstance(result, dict) and isinstance(result.get('data'), dict) and result['data'].get('format') == 'text':
             print(result['data']['text'])
         else:

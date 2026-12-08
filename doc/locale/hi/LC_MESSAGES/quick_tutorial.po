@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:23
+#: ../quick_tutorial.rst:23
 msgid "Quick Tutorial"
 msgstr "त्वरित ट्यूटोरियल"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:25
+#: ../quick_tutorial.rst:25
 msgid ""
 "Using OpenShot is very easy, and this tutorial will take you through the "
 "basics in **under 5 minutes**. After this tutorial, you will be able to make"
@@ -34,12 +34,12 @@ msgstr ""
 "फोटो स्लाइड-शो बना पाएंगे।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:30
+#: ../quick_tutorial.rst:30
 msgid "Basic Terminology"
 msgstr "मूल शब्दावली"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:31
+#: ../quick_tutorial.rst:31
 msgid ""
 "To help understand the steps below, here are some definitions of a few basic"
 " terms used in this tutorial."
@@ -48,22 +48,22 @@ msgstr ""
 "कुछ मूल शब्दों की परिभाषाएँ यहाँ दी गई हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:38
+#: ../quick_tutorial.rst:38
 msgid "Term"
 msgstr "शब्द"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:38
+#: ../quick_tutorial.rst:38
 msgid "Description"
 msgstr "विवरण"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:40
+#: ../quick_tutorial.rst:40
 msgid "Project"
 msgstr "प्रोजेक्ट"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:40
+#: ../quick_tutorial.rst:40
 msgid ""
 "A **project** includes references to all the video files and edits "
 "(animations, titles, etc...), saved in a single file."
@@ -72,12 +72,12 @@ msgstr ""
 "शामिल होते हैं, जो एक ही फ़ाइल में सहेजे जाते हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:41
+#: ../quick_tutorial.rst:41
 msgid "Timeline"
 msgstr "टाइमलाइन"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:41
+#: ../quick_tutorial.rst:41
 msgid ""
 "The **timeline** is an editing user interface that represents edits and "
 "clips on a horizontal ruler. Time progresses from left to right."
@@ -86,12 +86,12 @@ msgstr ""
 " क्लिप्स को दर्शाता है। समय बाएं से दाएं बढ़ता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:42
+#: ../quick_tutorial.rst:42
 msgid "Track"
 msgstr "ट्रैक"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:42
+#: ../quick_tutorial.rst:42
 msgid ""
 "A separate **layer** on the timeline, which can hold clips. A timeline is "
 "made up of many tracks, stacked vertically."
@@ -100,12 +100,12 @@ msgstr ""
 " बनी होती है, जो ऊर्ध्वाधर रूप से स्टैक होती हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:43
+#: ../quick_tutorial.rst:43
 msgid "Clip"
 msgstr "क्लिप"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:43
+#: ../quick_tutorial.rst:43
 msgid ""
 "A **trimmed** portion of video, audio, or both positioned on a track, and at"
 " a specific position in time. When files are dropped on the timeline, they "
@@ -116,12 +116,12 @@ msgstr ""
 "जाती हैं, तो उन्हें एक क्लिप के रूप में दर्शाया जाता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:44
+#: ../quick_tutorial.rst:44
 msgid "Transition"
 msgstr "ट्रांज़िशन"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:44
+#: ../quick_tutorial.rst:44
 msgid ""
 "A method to **blend** two images. Transitions can take many forms, including"
 " cuts, dissolves, and wipes."
@@ -130,12 +130,12 @@ msgstr ""
 "कट, घुलना, और वाइप शामिल हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:48
+#: ../quick_tutorial.rst:48
 msgid "Video Tutorials"
 msgstr "वीडियो ट्यूटोरियल"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:50
+#: ../quick_tutorial.rst:50
 msgid ""
 "If you prefer to learn by **watching videos** instead of reading, we have "
 "many official video tutorials that cover a wide range of beginner and "
@@ -148,52 +148,52 @@ msgstr ""
 "करने के लिए आपका अगला बेहतरीन कदम हैं!"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:54
+#: ../quick_tutorial.rst:54
 msgid "`Video: Getting Started <https://youtu.be/1k-ISfd-YBE>`_"
 msgstr "`वीडियो: शुरुआत <https://youtu.be/1k-ISfd-YBE>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:55
+#: ../quick_tutorial.rst:55
 msgid "`Video: The Basics (Part 1) <https://youtu.be/VE6awGSr22Q>`_"
 msgstr "`वीडियो: मूल बातें (भाग 1) <https://youtu.be/VE6awGSr22Q>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:56
+#: ../quick_tutorial.rst:56
 msgid "`Video: The Basics (Part 2) <https://youtu.be/6PA98QL9tkw>`_"
 msgstr "`वीडियो: मूल बातें (भाग 2) <https://youtu.be/6PA98QL9tkw>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:57
+#: ../quick_tutorial.rst:57
 msgid "`Video: Basic Animation <https://youtu.be/P3zIprwr1rk>`_"
 msgstr "`वीडियो: बुनियादी एनीमेशन <https://youtu.be/P3zIprwr1rk>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:58
+#: ../quick_tutorial.rst:58
 msgid "`Video: Trim, Slice, and Split <https://youtu.be/BQS2tmgD_Rk>`_"
 msgstr "`वीडियो: ट्रिम, स्लाइस, और स्प्लिट <https://youtu.be/BQS2tmgD_Rk>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:59
+#: ../quick_tutorial.rst:59
 msgid "`Video: Chroma Key <https://youtu.be/2sushecqMs4>`_"
 msgstr "`वीडियो: क्रोमा की <https://youtu.be/2sushecqMs4>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:60
+#: ../quick_tutorial.rst:60
 msgid "`Video: Masks & Transitions <https://youtu.be/Hd9k3x0diOo>`_"
 msgstr "`वीडियो: मास्क और ट्रांज़िशन <https://youtu.be/Hd9k3x0diOo>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:61
+#: ../quick_tutorial.rst:61
 msgid "`Video: Backup & Recovery <https://youtu.be/5XaWBTBTpTo>`_"
 msgstr "`वीडियो: बैकअप और रिकवरी <https://youtu.be/5XaWBTBTpTo>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:64
+#: ../quick_tutorial.rst:64
 msgid "Step 1 – Import Photos & Music"
 msgstr "चरण 1 – फोटो और संगीत आयात करें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:66
+#: ../quick_tutorial.rst:66
 msgid ""
 "Before we can begin making a video, we need to import media files into "
 "OpenShot. Most video, image and music file formats will work. Drag and drop "
@@ -207,7 +207,7 @@ msgstr ""
 "तीर इशारा कर रहा है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:73
+#: ../quick_tutorial.rst:73
 msgid ""
 "Alternative methods to add files to your projects are described in the "
 "section :ref:`import_files_ref`. The \"Show All\", \"Video\", \"Audio\", "
@@ -220,12 +220,12 @@ msgstr ""
 "को देखने की अनुमति देते हैं जिनमें आपकी रुचि है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:78
+#: ../quick_tutorial.rst:78
 msgid "Step 2 – Add Photos to Timeline"
 msgstr "चरण 2 – फोटो टाइमलाइन में जोड़ें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:80
+#: ../quick_tutorial.rst:80
 msgid ""
 "Next, drag each video or photo onto a track in the timeline (as seen in the "
 "illustration). The timeline represents your final video, so arrange your "
@@ -245,7 +245,7 @@ msgstr ""
 " ड्रैग और ड्रॉप करके पुनः व्यवस्थित कर सकते हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:87
+#: ../quick_tutorial.rst:87
 msgid ""
 "You can also shorten or lengthen each clip, by clicking the left or right "
 "edge and dragging your mouse. For example, if you want a photo to last "
@@ -260,12 +260,12 @@ msgstr ""
 " बढ़ाने के लिए)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:95
+#: ../quick_tutorial.rst:95
 msgid "Step 3 – Add Music to Timeline"
 msgstr "चरण 3 – संगीत टाइमलाइन में जोड़ें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:97
+#: ../quick_tutorial.rst:97
 msgid ""
 "To make our creation more interesting, we need to add some music. Click on "
 "the music file that you imported in step 1, and drag it onto the timeline. "
@@ -280,12 +280,12 @@ msgstr ""
 " छोटा है, तो आप उसी फ़ाइल को कई बार भी जोड़ सकते हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:105
+#: ../quick_tutorial.rst:105
 msgid "Step 4 – Preview your Project"
 msgstr "चरण 4 – अपने प्रोजेक्ट का पूर्वावलोकन करें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:107
+#: ../quick_tutorial.rst:107
 msgid ""
 "To preview what our video looks & sounds like, click the :guilabel:`Play` "
 "button under the preview window. You can also pause, rewind, and fast-"
@@ -296,12 +296,12 @@ msgstr ""
 " वीडियो प्रोजेक्ट को पॉज़, रिवाइंड, और फास्ट-फॉरवर्ड भी कर सकते हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:114
+#: ../quick_tutorial.rst:114
 msgid "Step 5 – Export your Video"
 msgstr "चरण 5 – अपना वीडियो निर्यात करें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:115
+#: ../quick_tutorial.rst:115
 msgid ""
 "Once you have edited your photo slide-show video, the last step is to export"
 " the project. Exporting converts your OpenShot project into a single video "
@@ -314,25 +314,29 @@ msgstr ""
 " करके, वीडियो अधिकांश मीडिया प्लेयर (जैसे VLC) या वेबसाइटों (जैसे YouTube, "
 "Vimeo, आदि) पर काम करता है।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:120
+#: ../quick_tutorial.rst:120
 msgid ""
-"Click on the Export Video icon at the top of the screen (or use the "
-":guilabel:`File→Export Video` menu). The default values will work fine, so "
-"just click the :guilabel:`Export Video` button to render your new video."
+"Click on the Export Video icon at the top of the screen (or use "
+":guilabel:`File → Export Project → Export Video`). The default values will "
+"work fine, so just click the :guilabel:`Export Video` button to render your "
+"new video."
 msgstr ""
-"स्क्रीन के शीर्ष पर Export Video आइकन पर क्लिक करें (या "
-":guilabel:`File→Export Video` मेनू का उपयोग करें)। डिफ़ॉल्ट मान ठीक काम "
-"करेंगे, इसलिए बस :guilabel:`Export Video` बटन पर क्लिक करें ताकि आपका नया "
-"वीडियो रेंडर हो सके।"
+"स्क्रीन के शीर्ष पर Export Video आइकन पर क्लिक करें (या :guilabel:`File → "
+"Export Project → Export Video` का उपयोग करें)। डिफ़ॉल्ट मान ठीक काम करेंगे, "
+"इसलिए बस :guilabel:`Export Video` बटन पर क्लिक करें ताकि आपका नया वीडियो "
+"रेंडर हो सके।"
+
+#: ../quick_tutorial.rst:-1
+msgid "Export Video window with the Simple tab selected"
+msgstr "Export Video विंडो जिसमें Simple टैब चयनित है"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:127
+#: ../quick_tutorial.rst:128
 msgid "Conclusion"
 msgstr "निष्कर्ष"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:128
+#: ../quick_tutorial.rst:129
 msgid ""
 "You should now have a basic understanding of how OpenShot works. Importing, "
 "Arranging, Previewing, and Exporting. Hopefully this tutorial took less than"
@@ -346,7 +350,7 @@ msgstr ""
 "हिस्से को पढ़ें।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/quick_tutorial.rst:133
+#: ../quick_tutorial.rst:134
 msgid ""
 "If you have any questions after reading this User Guide, please consider "
 "joining our `Reddit User Community <https://openshot.org/forum>`_ to discuss"
@@ -356,3 +360,14 @@ msgstr ""
 "`Reddit User Community <https://openshot.org/forum>`_ में शामिल होने पर "
 "विचार करें, जहाँ आप विषयों पर चर्चा कर सकते हैं, प्रश्न पूछ सकते हैं, और "
 "अन्य OpenShot उपयोगकर्ताओं से मिल सकते हैं।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Click on the Export Video icon at the top of the screen (or use the "
+#~ ":guilabel:`File→Export Video` menu). The default values will work fine, so "
+#~ "just click the :guilabel:`Export Video` button to render your new video."
+#~ msgstr ""
+#~ "स्क्रीन के शीर्ष पर Export Video आइकन पर क्लिक करें (या "
+#~ ":guilabel:`File→Export Video` मेनू का उपयोग करें)। डिफ़ॉल्ट मान ठीक काम "
+#~ "करेंगे, इसलिए बस :guilabel:`Export Video` बटन पर क्लिक करें ताकि आपका नया "
+#~ "वीडियो रेंडर हो सके।"

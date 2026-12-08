@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: OpenShot Video Editor 4.1\n"
+"Project-Id-Version: OpenShot Video Editor 4.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,1398 +16,1398 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../doc/glossary.rst:23
+#: ../glossary.rst:23
 msgid "Glossary"
 msgstr ""
 
-#: ../doc/glossary.rst:25
+#: ../glossary.rst:25
 msgid "There is much technical terminology in today's fast-moving media-centric world. If you find yourself wondering what a video production term or an acronym means, you are certainly not alone. Like most industries, video production has a language all its own. Here is a list of terms commonly found in video editing. Becoming familiar with these terms only makes your job easier."
 msgstr ""
 
-#: ../doc/glossary.rst:34
+#: ../glossary.rst:34
 msgid "Definitions"
 msgstr ""
 
-#: ../doc/glossary.rst:36
+#: ../glossary.rst:36
 msgid "These definitions are a work-in-progress. Please let us know if you need a term defined by contacting support@openshot.org."
 msgstr ""
 
-#: ../doc/glossary.rst:39
+#: ../glossary.rst:39
 msgid ":ref:`letter_A_ref` :ref:`letter_B_ref` :ref:`letter_C_ref` :ref:`letter_D_ref` :ref:`letter_E_ref` :ref:`letter_F_ref` :ref:`letter_G_ref` :ref:`letter_H_ref` :ref:`letter_I_ref` :ref:`letter_J_ref` :ref:`letter_K_ref` :ref:`letter_L_ref` :ref:`letter_M_ref` :ref:`letter_N_ref` :ref:`letter_O_ref` :ref:`letter_P_ref` -Q- :ref:`letter_R_ref` :ref:`letter_S_ref` :ref:`letter_T_ref` -U- :ref:`letter_V_ref` :ref:`letter_W_ref` -X- -Y- :ref:`letter_Z_ref`"
 msgstr ""
 
-#: ../doc/glossary.rst:69
+#: ../glossary.rst:69
 msgid "-A-"
 msgstr ""
 
-#: ../doc/glossary.rst:70
+#: ../glossary.rst:70
 msgid "A-Roll:"
 msgstr ""
 
-#: ../doc/glossary.rst:71
+#: ../glossary.rst:71
 msgid "The Principal video that is usually someone speaking."
 msgstr ""
 
-#: ../doc/glossary.rst:72
+#: ../glossary.rst:72
 msgid "Aliasing:"
 msgstr ""
 
-#: ../doc/glossary.rst:73
+#: ../glossary.rst:73
 msgid "The undesirable jagged or stair-stepped appearance of angled lines in an image, graphic, or text."
 msgstr ""
 
-#: ../doc/glossary.rst:74
+#: ../glossary.rst:74
 msgid "Alpha:"
 msgstr ""
 
-#: ../doc/glossary.rst:75
+#: ../glossary.rst:75
 msgid "Alpha blending is a convex combination of two colors allowing for transparency effects in computer graphics.  The value of alpha in the color code ranges from 0.0 to 1.0, where 0.0 represents a fully transparent color, and 1.0 represents a fully opaque color."
 msgstr ""
 
-#: ../doc/glossary.rst:76
+#: ../glossary.rst:76
 msgid "Alpha Channel:"
 msgstr ""
 
-#: ../doc/glossary.rst:77
+#: ../glossary.rst:77
 msgid "An alpha channel is a channel in an image or movie clip that controls the opacity region."
 msgstr ""
 
-#: ../doc/glossary.rst:78
+#: ../glossary.rst:78
 msgid "Ambient Noise:"
 msgstr ""
 
-#: ../doc/glossary.rst:79
+#: ../glossary.rst:79
 msgid "Ambient noise is background noise specific to the shooting location."
 msgstr ""
 
-#: ../doc/glossary.rst:80
+#: ../glossary.rst:80
 msgid "Animation:"
 msgstr ""
 
-#: ../doc/glossary.rst:81
+#: ../glossary.rst:81
 msgid "The technique of making inanimate objects or drawings appear to move in motion pictures or computer graphics."
 msgstr ""
 
-#: ../doc/glossary.rst:82
+#: ../glossary.rst:82
 msgid "Anti-Aliasing:"
 msgstr ""
 
-#: ../doc/glossary.rst:83
+#: ../glossary.rst:83
 msgid "Anti-aliasing is a process for smoothing jagged lines in an image.  Anti-aliasing can also mean a method of filtering out erroneous frequencies in an audio signal."
 msgstr ""
 
-#: ../doc/glossary.rst:84
+#: ../glossary.rst:84
 msgid "Artifact:"
 msgstr ""
 
-#: ../doc/glossary.rst:85
+#: ../glossary.rst:85
 msgid "An artifact is undesired data in an image because of digital processing."
 msgstr ""
 
-#: ../doc/glossary.rst:86
+#: ../glossary.rst:86
 msgid "Aspect Ratio:"
 msgstr ""
 
-#: ../doc/glossary.rst:87
+#: ../glossary.rst:87
 msgid "The ratio of width to height in a flat surface or 2-dimensional abstract construction, such as an image, video, character, or pixel.  The standard ratios for NTSC SD videos are 4:3 (or 1.33:1) and HD 16:9 (or 1.77:1).  The most common aspect ratios for motion pictures are 1.85:1 and 2.35:1."
 msgstr ""
 
-#: ../doc/glossary.rst:88
+#: ../glossary.rst:88
 msgid "ATSC:"
 msgstr ""
 
-#: ../doc/glossary.rst:89
+#: ../glossary.rst:89
 msgid "ATSC is a digital broadcast standard that replaced the older analog NTSC standard.  The standard covers both standard and high-definition formats."
 msgstr ""
 
-#: ../doc/glossary.rst:91
+#: ../glossary.rst:91
 msgid "Audio Sample Rate:"
 msgstr ""
 
-#: ../doc/glossary.rst:91
+#: ../glossary.rst:91
 msgid "The number of samples taken per second to reproduce audio digitally.  The higher the sample rate, the higher the quality of the digital audio.  A rate of 44,100 samples per second produces CD-quality audio and captures the range of human hearing."
 msgstr ""
 
-#: ../doc/glossary.rst:96
+#: ../glossary.rst:96
 msgid "-B-"
 msgstr ""
 
-#: ../doc/glossary.rst:97
+#: ../glossary.rst:97
 msgid "B-roll:"
 msgstr ""
 
-#: ../doc/glossary.rst:98
+#: ../glossary.rst:98
 msgid "B-roll is supplemental footage that provides supporting details and greater flexibility when editing video.  Common examples include the footage used to cut away from an interview or news report to help tell the story."
 msgstr ""
 
-#: ../doc/glossary.rst:99
+#: ../glossary.rst:99
 msgid "Bit:"
 msgstr ""
 
-#: ../doc/glossary.rst:100
+#: ../glossary.rst:100
 msgid "The elementary unit for digital storage.  A BIT can be either a 1 (one) or a 0 (zero)."
 msgstr ""
 
-#: ../doc/glossary.rst:101
+#: ../glossary.rst:101
 msgid "Bit Depth:"
 msgstr ""
 
-#: ../doc/glossary.rst:102
+#: ../glossary.rst:102
 msgid "In digital graphics and video, bit depth indicates the number of colors an image can display.  A high-contrast (no gray tones) black and white image is 1bit, meaning it can be off or on, black or white.  As bit depth increases, more colors become available.  24-bit color allows for displays of millions of colors.  Similarly, in digital audio, bit depth indicates the number of bits per sample.  The higher the number, the better the sound quality."
 msgstr ""
 
-#: ../doc/glossary.rst:103
+#: ../glossary.rst:103
 msgid "Bitrate:"
 msgstr ""
 
-#: ../doc/glossary.rst:104
+#: ../glossary.rst:104
 msgid "The frequency at which bits (binary digits) pass a given physical or metaphorical point, measured in bps (bits per second).  For every second in the video, the Bit Rate, or Data Rate, is the amount of data used each second.  The bitrate, in Kilobits per second, can be variable or constant."
 msgstr ""
 
-#: ../doc/glossary.rst:105
+#: ../glossary.rst:105
 msgid "Blue Screen:"
 msgstr ""
 
-#: ../doc/glossary.rst:106
+#: ../glossary.rst:106
 msgid "A blue screen is a blue background that the subject stands in front of that the computer later replaces with another background in post-production.  See also blue screen compositing and green screen."
 msgstr ""
 
-#: ../doc/glossary.rst:108
+#: ../glossary.rst:108
 msgid "Blue Screen Compositing:"
 msgstr ""
 
-#: ../doc/glossary.rst:108
+#: ../glossary.rst:108
 msgid "The process of making all blue elements in an image transparent and placing a different background underneath."
 msgstr ""
 
-#: ../doc/glossary.rst:113
+#: ../glossary.rst:113
 msgid "-C-"
 msgstr ""
 
-#: ../doc/glossary.rst:114
+#: ../glossary.rst:114
 msgid "Capture:"
 msgstr ""
 
-#: ../doc/glossary.rst:115
+#: ../glossary.rst:115
 msgid "The process of transferring source video from a camcorder or tape deck to a computer.  If the source video is analog, the capture process converts the video to digital."
 msgstr ""
 
-#: ../doc/glossary.rst:116
+#: ../glossary.rst:116
 msgid "Channel:"
 msgstr ""
 
-#: ../doc/glossary.rst:117
+#: ../glossary.rst:117
 msgid "A channel is one of several grayscale components used to make up a color image.  Red, green, and blue channels make up RGB images, with an optional alpha channel for transparency."
 msgstr ""
 
-#: ../doc/glossary.rst:118
+#: ../glossary.rst:118
 msgid "Chromakey:"
 msgstr ""
 
-#: ../doc/glossary.rst:119
+#: ../glossary.rst:119
 msgid "Chromakey is a method of creating transparency in a video source by selecting a specific \"key color\" to create an alpha matte.  It is frequently used on news programs to display weather graphics behind talent and for visual effects compositing."
 msgstr ""
 
-#: ../doc/glossary.rst:120
+#: ../glossary.rst:120
 msgid "Clip:"
 msgstr ""
 
-#: ../doc/glossary.rst:121
+#: ../glossary.rst:121
 msgid "A digitized or captured portion of video, audio, or both.  Clips are media files added to the Timeline, usually part of a more extensive recording."
 msgstr ""
 
-#: ../doc/glossary.rst:122
+#: ../glossary.rst:122
 msgid "Codec:"
 msgstr ""
 
-#: ../doc/glossary.rst:123
+#: ../glossary.rst:123
 msgid "Codec is a video compression technology used to compress data in a video file.  Codec stands for \"Compression Decompression.\" An example of a popular codec is H.264."
 msgstr ""
 
-#: ../doc/glossary.rst:124
+#: ../glossary.rst:124
 msgid "Color Correction:"
 msgstr ""
 
-#: ../doc/glossary.rst:125
+#: ../glossary.rst:125
 msgid "The process of altering the color of a video, especially one shot under less than ideal conditions, such as low light."
 msgstr ""
 
-#: ../doc/glossary.rst:126
+#: ../glossary.rst:126
 msgid "Color Grade / Color Grading:"
 msgstr ""
 
-#: ../doc/glossary.rst:127
+#: ../glossary.rst:127
 msgid "The process of stylizing or enhancing the look and mood of a video beyond technical correction. Color grading adjusts tonal balance, hue, saturation, and contrast to achieve a deliberate visual style (for example, a warm cinematic look or a cold, desaturated tone). See also Color Correction."
 msgstr ""
 
-#: ../doc/glossary.rst:128
+#: ../glossary.rst:128
 msgid "Compositing:"
 msgstr ""
 
-#: ../doc/glossary.rst:129
+#: ../glossary.rst:129
 msgid "Construction of a composite image by combining multiple images and other elements."
 msgstr ""
 
-#: ../doc/glossary.rst:130
+#: ../glossary.rst:130
 msgid "Coverage:"
 msgstr ""
 
-#: ../doc/glossary.rst:131
+#: ../glossary.rst:131
 msgid "Coverage is the process of shooting additional footage and camera angles to cover the action in the scene.  Coverage is so that the editor has a more excellent range of choices when the film reaches the post-production stage."
 msgstr ""
 
-#: ../doc/glossary.rst:132
+#: ../glossary.rst:132
 msgid "Compression:"
 msgstr ""
 
-#: ../doc/glossary.rst:133
+#: ../glossary.rst:133
 msgid "The process of reducing data, such as in an audio or video file, into a form that requires less space."
 msgstr ""
 
-#: ../doc/glossary.rst:134
+#: ../glossary.rst:134
 msgid "Crop Factor:"
 msgstr ""
 
-#: ../doc/glossary.rst:135
+#: ../glossary.rst:135
 msgid "Crop factor is a number (typically from 1.3-2.0) that represents the ratio of a sensor's imaging area to that of a full-frame sensor.  Try multiplying the focal length of your lens by your camera sensor's crop factor.  It gives you the focal length for the lens/sensor combination."
 msgstr ""
 
-#: ../doc/glossary.rst:136
+#: ../glossary.rst:136
 msgid "Crawl:"
 msgstr ""
 
-#: ../doc/glossary.rst:137
+#: ../glossary.rst:137
 msgid "Crawl is a text effect where the text moves right-to-left (in the English-speaking world)."
 msgstr ""
 
-#: ../doc/glossary.rst:138
+#: ../glossary.rst:138
 msgid "Cross-fade:"
 msgstr ""
 
-#: ../doc/glossary.rst:139
+#: ../glossary.rst:139
 msgid "A cross-fade is a simultaneous fade-in of one audio or video source as another fades out so that they overlap temporarily.  Also called a dissolve."
 msgstr ""
 
-#: ../doc/glossary.rst:140
+#: ../glossary.rst:140
 msgid "Cut:"
 msgstr ""
 
-#: ../doc/glossary.rst:141
+#: ../glossary.rst:141
 msgid "A cut is an instantaneous change from one shot to another."
 msgstr ""
 
-#: ../doc/glossary.rst:142
+#: ../glossary.rst:142
 msgid "Cut-in (Insert Shot):"
 msgstr ""
 
-#: ../doc/glossary.rst:143
+#: ../glossary.rst:143
 msgid "It is a type of shot that most often shows the objects the subject is in contact with or manipulating.  Cut-in shots are correspondingly helpful to b-roll because they stray from the subject for a short time."
 msgstr ""
 
-#: ../doc/glossary.rst:145
+#: ../glossary.rst:145
 msgid "Cutting on Action:"
 msgstr ""
 
-#: ../doc/glossary.rst:145
+#: ../glossary.rst:145
 msgid "Cutting on action is a technique used to create a more interesting scene. The concept is simple… when you cut in the middle of an action, it will appear less jarring and more visual interesting."
 msgstr ""
 
-#: ../doc/glossary.rst:150
+#: ../glossary.rst:150
 msgid "-D-"
 msgstr ""
 
-#: ../doc/glossary.rst:151
+#: ../glossary.rst:151
 msgid "Data Rate:"
 msgstr ""
 
-#: ../doc/glossary.rst:152
+#: ../glossary.rst:152
 msgid "The amount of data moved over time (for example, 10 MB per second).  Often used to describe a hard drive's ability to retrieve and deliver information."
 msgstr ""
 
-#: ../doc/glossary.rst:153
+#: ../glossary.rst:153
 msgid "Denominator:"
 msgstr ""
 
-#: ../doc/glossary.rst:154
+#: ../glossary.rst:154
 msgid "The number or expression below the line in a fraction (such as 2 in ½)."
 msgstr ""
 
-#: ../doc/glossary.rst:155
+#: ../glossary.rst:155
 msgid "Digital Video:"
 msgstr ""
 
-#: ../doc/glossary.rst:156
+#: ../glossary.rst:156
 msgid "Digital video is an electronic representation of moving visual images (video) in the form of encoded digital data.  In contrast, analog video represents moving visual images with analog signals.  Digital video comprises a series of digital images displayed in rapid succession."
 msgstr ""
 
-#: ../doc/glossary.rst:157
+#: ../glossary.rst:157
 msgid "Digitize:"
 msgstr ""
 
-#: ../doc/glossary.rst:158
+#: ../glossary.rst:158
 msgid "To convert analog video or audio to digital form."
 msgstr ""
 
-#: ../doc/glossary.rst:160
+#: ../glossary.rst:160
 msgid "Dissolve:"
 msgstr ""
 
-#: ../doc/glossary.rst:160
+#: ../glossary.rst:160
 msgid "Dissolve is an image transition effect where one picture gradually disappears as another appears.  Also called a cross-fade."
 msgstr ""
 
-#: ../doc/glossary.rst:165
+#: ../glossary.rst:165
 msgid "-E-"
 msgstr ""
 
-#: ../doc/glossary.rst:166
+#: ../glossary.rst:166
 msgid "Editing:"
 msgstr ""
 
-#: ../doc/glossary.rst:167
+#: ../glossary.rst:167
 msgid "Editing is the process or result of selectively sequencing video and audio clips into a new video file.  Typically involves reviewing raw footage and transferring desired segments from source footage into a new predetermined sequence."
 msgstr ""
 
-#: ../doc/glossary.rst:168
+#: ../glossary.rst:168
 msgid "Effect:"
 msgstr ""
 
-#: ../doc/glossary.rst:169
+#: ../glossary.rst:169
 msgid "Synthetic sounds and animations created in the digital domain applied to a clip to change a specific parameter of video or audio.  Examples: the color of a visual element or the reverb on an audio track."
 msgstr ""
 
-#: ../doc/glossary.rst:170
+#: ../glossary.rst:170
 msgid "Encode:"
 msgstr ""
 
-#: ../doc/glossary.rst:171
+#: ../glossary.rst:171
 msgid "To merge the individual video signals (for example, red, green, and blue) into a combined signal, or to convert a video file to a different format using a codec."
 msgstr ""
 
-#: ../doc/glossary.rst:173
+#: ../glossary.rst:173
 msgid "Export:"
 msgstr ""
 
-#: ../doc/glossary.rst:173
+#: ../glossary.rst:173
 msgid "Export refers to the process of assembling your edited video project into a single file that then plays back on its own, shared, or uploaded."
 msgstr ""
 
-#: ../doc/glossary.rst:178
+#: ../glossary.rst:178
 msgid "-F-"
 msgstr ""
 
-#: ../doc/glossary.rst:179
+#: ../glossary.rst:179
 msgid "Fade:"
 msgstr ""
 
-#: ../doc/glossary.rst:180
+#: ../glossary.rst:180
 msgid "A fade is the gradual diminishing or heightening of visual or audio intensity.  Usage: fade-out, fade to black, fade-in, or fade up from black."
 msgstr ""
 
-#: ../doc/glossary.rst:181
+#: ../glossary.rst:181
 msgid "Fade-in:"
 msgstr ""
 
-#: ../doc/glossary.rst:182
+#: ../glossary.rst:182
 msgid "1.(n.) a shot that begins in total darkness and gradually lightens to full brightness.  2. (v.) To gradually bring sound from inaudibility to the required volume."
 msgstr ""
 
-#: ../doc/glossary.rst:183
+#: ../glossary.rst:183
 msgid "Fade-out:"
 msgstr ""
 
-#: ../doc/glossary.rst:184
+#: ../glossary.rst:184
 msgid "1.(n.) a shot that begins in full brightness and gradually dims to total darkness.  2. (v.) To gradually bring sound from the required volume to inaudibility."
 msgstr ""
 
-#: ../doc/glossary.rst:185
+#: ../glossary.rst:185
 msgid "Filter:"
 msgstr ""
 
-#: ../doc/glossary.rst:186
+#: ../glossary.rst:186
 msgid "A video filter is a software component that performs some operation on a multimedia stream.  Multiple filters used in a chain, known as a filter graph, are the process in which each filter receives input from its upstream filter.  The filter graph processes the input and outputs the processed video to its downstream filter."
 msgstr ""
 
-#: ../doc/glossary.rst:187
+#: ../glossary.rst:187
 msgid "Final Cut:"
 msgstr ""
 
-#: ../doc/glossary.rst:188
+#: ../glossary.rst:188
 msgid "The final video production, assembled from high-quality clips, and ready for export to the selected delivery media."
 msgstr ""
 
-#: ../doc/glossary.rst:189
+#: ../glossary.rst:189
 msgid "Finishing:"
 msgstr ""
 
-#: ../doc/glossary.rst:190
+#: ../glossary.rst:190
 msgid "The stage that brings together all assets of a piece.  Your output from this stage is your master/sub-master."
 msgstr ""
 
-#: ../doc/glossary.rst:191
+#: ../glossary.rst:191
 msgid "Footage:"
 msgstr ""
 
-#: ../doc/glossary.rst:192
+#: ../glossary.rst:192
 msgid "Derived from having feet of film, this is almost synonymous with video clips."
 msgstr ""
 
-#: ../doc/glossary.rst:193
+#: ../glossary.rst:193
 msgid "Frame:"
 msgstr ""
 
-#: ../doc/glossary.rst:194
+#: ../glossary.rst:194
 msgid "In filmmaking, video production, animation, and related fields, a frame is one of the many still images which compose the complete moving picture."
 msgstr ""
 
-#: ../doc/glossary.rst:195
+#: ../glossary.rst:195
 msgid "Frames Per Second (fps):"
 msgstr ""
 
-#: ../doc/glossary.rst:196
+#: ../glossary.rst:196
 msgid "The number of frames played every second.  At 15 fps and lower, the human eye can detect individual frames, causing the video to appear jerky."
 msgstr ""
 
-#: ../doc/glossary.rst:197
+#: ../glossary.rst:197
 msgid "Frame Rate:"
 msgstr ""
 
-#: ../doc/glossary.rst:198
+#: ../glossary.rst:198
 msgid "Frame rate (expressed in frames per second or FPS) is the frequency (rate expressed in Hz) at which consecutive images called frames appear on display.  The term applies equally to film and video cameras, computer graphics, and motion capture systems.  Common Frame Rate Examples: 24, 25, 29.97, 30, 50, 60."
 msgstr ""
 
-#: ../doc/glossary.rst:200
+#: ../glossary.rst:200
 msgid "Frequency:"
 msgstr ""
 
-#: ../doc/glossary.rst:200
+#: ../glossary.rst:200
 msgid "The number of audio cycles per second, expressed in hertz (Hz).  Frequency determines the pitch of a sound."
 msgstr ""
 
-#: ../doc/glossary.rst:205
+#: ../glossary.rst:205
 msgid "-G-"
 msgstr ""
 
-#: ../doc/glossary.rst:206
+#: ../glossary.rst:206
 msgid "Gamma:"
 msgstr ""
 
-#: ../doc/glossary.rst:207
+#: ../glossary.rst:207
 msgid "A measurement of the intensity of mid-tones in an image.  Adjusting the gamma adjusts the level of the mid-tones while leaving the blacks and whites untouched."
 msgstr ""
 
-#: ../doc/glossary.rst:208
+#: ../glossary.rst:208
 msgid "GPU:"
 msgstr ""
 
-#: ../doc/glossary.rst:209
+#: ../glossary.rst:209
 msgid "Graphics processing unit.  A microprocessor with built-in capabilities for handling 3D graphics more efficiently than a CPU (central processing unit)."
 msgstr ""
 
-#: ../doc/glossary.rst:210
+#: ../glossary.rst:210
 msgid "Gravity:"
 msgstr ""
 
-#: ../doc/glossary.rst:211
+#: ../glossary.rst:211
 msgid "Gravity in OpenShot is a property of each clip that sets the clip's initial position on the screen."
 msgstr ""
 
-#: ../doc/glossary.rst:212
+#: ../glossary.rst:212
 msgid "Green screen"
 msgstr ""
 
-#: ../doc/glossary.rst:213
+#: ../glossary.rst:213
 msgid "A green background that the subject stands in front of that is another background in post-production."
 msgstr ""
 
-#: ../doc/glossary.rst:215
+#: ../glossary.rst:215
 msgid "Green Screen Compositing"
 msgstr ""
 
-#: ../doc/glossary.rst:215
+#: ../glossary.rst:215
 msgid "The process of making all green elements in an image transparent and placing a different background underneath, so it appears that the subject is in a different location."
 msgstr ""
 
-#: ../doc/glossary.rst:220
+#: ../glossary.rst:220
 msgid "-H-"
 msgstr ""
 
-#: ../doc/glossary.rst:221
+#: ../glossary.rst:221
 msgid "High Definition (HD):"
 msgstr ""
 
-#: ../doc/glossary.rst:222
+#: ../glossary.rst:222
 msgid "A general term for a video signal with a significantly higher resolution than standard definition."
 msgstr ""
 
-#: ../doc/glossary.rst:223
+#: ../glossary.rst:223
 msgid "HDMI:"
 msgstr ""
 
-#: ../doc/glossary.rst:224
+#: ../glossary.rst:224
 msgid "High Definition Multimedia Interface.  Interface for transmitting high definition digital audio and video data."
 msgstr ""
 
-#: ../doc/glossary.rst:225
+#: ../glossary.rst:226
 msgid "HDR:"
 msgstr ""
 
-#: ../doc/glossary.rst:226
-msgid "HDR (high dynamic range) is the compositing of two images, one that correctly exposes the highlights, and another that properly exposes the dark areas.  When composited together, you get a properly exposed image."
+#: ../glossary.rst:226
+msgid "High dynamic range. Video that can represent a wider range of brightness than standard dynamic range (SDR), retaining detail in bright highlights and dark areas. HDR viewing requires a compatible display and playback workflow."
 msgstr ""
 
-#: ../doc/glossary.rst:227
+#: ../glossary.rst:228
 msgid "HDTV:"
 msgstr ""
 
-#: ../doc/glossary.rst:228
+#: ../glossary.rst:229
 msgid "High Definition TV.  A broadcast format that allows for a higher resolution signal than the traditional formats, NTSC, PAL, and SECAM."
 msgstr ""
 
-#: ../doc/glossary.rst:229
+#: ../glossary.rst:230
 msgid "HDV:"
 msgstr ""
 
-#: ../doc/glossary.rst:230
+#: ../glossary.rst:231
 msgid "High Definition Video.  The format used to record HDTV-quality data with video camcorders."
 msgstr ""
 
-#: ../doc/glossary.rst:231
+#: ../glossary.rst:232
 msgid "Headroom:"
 msgstr ""
 
-#: ../doc/glossary.rst:232
+#: ../glossary.rst:233
 msgid "The space between the top of a character's head and the top of the frame."
 msgstr ""
 
-#: ../doc/glossary.rst:233
+#: ../glossary.rst:234
 msgid "Hiss:"
 msgstr ""
 
-#: ../doc/glossary.rst:234
+#: ../glossary.rst:235
 msgid "Noise caused by imperfections in the recording medium."
 msgstr ""
 
-#: ../doc/glossary.rst:236
+#: ../glossary.rst:237
 msgid "Hue:"
 msgstr ""
 
-#: ../doc/glossary.rst:236
+#: ../glossary.rst:237
 msgid "The shade of a color.  This is the general color category into which the color falls.  For example, pink, crimson, and plum are different colors, but they all fall under the hue of red.  White, black, and gray tones are not hues."
 msgstr ""
 
-#: ../doc/glossary.rst:241
+#: ../glossary.rst:242
 msgid "-I-"
 msgstr ""
 
-#: ../doc/glossary.rst:242
+#: ../glossary.rst:243
 msgid "Image Stabilizer:"
 msgstr ""
 
-#: ../doc/glossary.rst:243
+#: ../glossary.rst:244
 msgid "Also referred to as an electronic image stabilizer.  A technique used to remove the movement caused by camera shake."
 msgstr ""
 
-#: ../doc/glossary.rst:244
+#: ../glossary.rst:245
 msgid "Importing:"
 msgstr ""
 
-#: ../doc/glossary.rst:245
+#: ../glossary.rst:246
 msgid "Importing is the process of transferring videos from your camera onto your computer or into a piece of editing software."
 msgstr ""
 
-#: ../doc/glossary.rst:246
+#: ../glossary.rst:247
 msgid "Interframe Compression:"
 msgstr ""
 
-#: ../doc/glossary.rst:247
+#: ../glossary.rst:248
 msgid "A compression scheme, such as MPEG that reduces the amount of video information by storing only the differences between a frame and those preceding it."
 msgstr ""
 
-#: ../doc/glossary.rst:248
+#: ../glossary.rst:249
 msgid "Interpolation:"
 msgstr ""
 
-#: ../doc/glossary.rst:249
+#: ../glossary.rst:250
 msgid "Used in animation to calculate the motion in between two user-generated keyframes so that the editor does not need to animate each frame manually.  This speeds up the process and makes the resulting animation smoother."
 msgstr ""
 
-#: ../doc/glossary.rst:251
+#: ../glossary.rst:252
 msgid "Intertitles:"
 msgstr ""
 
-#: ../doc/glossary.rst:251
+#: ../glossary.rst:252
 msgid "Titles that appear on their own between footage.  Commonly seen in silent movies to substitute dialogue, also used as chapter headings."
 msgstr ""
 
-#: ../doc/glossary.rst:256
+#: ../glossary.rst:257
 msgid "-J-"
 msgstr ""
 
-#: ../doc/glossary.rst:257
+#: ../glossary.rst:258
 msgid "J-Cut:"
 msgstr ""
 
-#: ../doc/glossary.rst:258
+#: ../glossary.rst:259
 msgid "An edit in which the audio starts before the video, giving the video a dramatic introduction.  Also known as an audio lead."
 msgstr ""
 
-#: ../doc/glossary.rst:259
+#: ../glossary.rst:260
 msgid "Jog"
 msgstr ""
 
-#: ../doc/glossary.rst:260
+#: ../glossary.rst:261
 msgid "To move forward or backward through video by playing it one field or frame at a time."
 msgstr ""
 
-#: ../doc/glossary.rst:262
+#: ../glossary.rst:263
 msgid "Jump Cut:"
 msgstr ""
 
-#: ../doc/glossary.rst:262
+#: ../glossary.rst:263
 msgid "A jump cut is an unnatural, abrupt switch between shots identical in the subject but slightly different in screen location, so the subject appears to jump from one screen location to another."
 msgstr ""
 
-#: ../doc/glossary.rst:267
+#: ../glossary.rst:268
 msgid "-K-"
 msgstr ""
 
-#: ../doc/glossary.rst:268
+#: ../glossary.rst:269
 msgid "Ken Burns Effect:"
 msgstr ""
 
-#: ../doc/glossary.rst:269
+#: ../glossary.rst:270
 msgid "A pan-and-zoom animation technique applied to still images or video clips to create the illusion of camera movement. Named after documentary filmmaker Ken Burns, who popularized the approach. In OpenShot, use :guilabel:`Right-Click → Motion → Camera` presets for one-click Ken Burns animations."
 msgstr ""
 
-#: ../doc/glossary.rst:270
+#: ../glossary.rst:271
 msgid "Key:"
 msgstr ""
 
-#: ../doc/glossary.rst:271
+#: ../glossary.rst:272
 msgid "A method for creating transparency, such as a bluescreen key or a chroma key."
 msgstr ""
 
-#: ../doc/glossary.rst:273
+#: ../glossary.rst:274
 msgid "Keyframe:"
 msgstr ""
 
-#: ../doc/glossary.rst:273
+#: ../glossary.rst:274
 msgid "A keyframe is a frame that contains a record of specific settings (e.g., scale, rotation, brightness).  Start and endpoints for animated effects.  By setting multiple keyframes, you can adjust these parameters as the video plays to animate certain aspects."
 msgstr ""
 
-#: ../doc/glossary.rst:278
+#: ../glossary.rst:279
 msgid "-L-"
 msgstr ""
 
-#: ../doc/glossary.rst:279
+#: ../glossary.rst:280
 msgid "L-Cut:"
 msgstr ""
 
-#: ../doc/glossary.rst:280
+#: ../glossary.rst:281
 msgid "An L-cut is an edit in which the video ends before the audio.  L-cuts act as a subtle transition from one scene to the next."
 msgstr ""
 
-#: ../doc/glossary.rst:281
+#: ../glossary.rst:282
 msgid "Letterbox:"
 msgstr ""
 
-#: ../doc/glossary.rst:282
+#: ../glossary.rst:283
 msgid "A technique used to preserve the original aspect ratio of a motion picture when played on a TV.  Letterboxing adds black bars to the top and bottom of the screen."
 msgstr ""
 
-#: ../doc/glossary.rst:283
+#: ../glossary.rst:284
 msgid "Linear Editing:"
 msgstr ""
 
-#: ../doc/glossary.rst:284
+#: ../glossary.rst:285
 msgid "A form of video editing which lays out cuts sequentially, one by one, to produce the final scene. This contrasts with non-linear editing which allows cutting in any order."
 msgstr ""
 
-#: ../doc/glossary.rst:285
+#: ../glossary.rst:286
 msgid "Log:"
 msgstr ""
 
-#: ../doc/glossary.rst:286
+#: ../glossary.rst:287
 msgid "A record of start and end timecode, reel numbers, scene descriptions, and other information for a specified clip."
 msgstr ""
 
-#: ../doc/glossary.rst:287
+#: ../glossary.rst:288
 msgid "Lossless:"
 msgstr ""
 
-#: ../doc/glossary.rst:288
+#: ../glossary.rst:289
 msgid "A compression scheme that results in no loss of data from decompressing the file.  Lossless files are generally quite large (but still smaller than uncompressed versions) and sometimes require considerable processing power to decode the data."
 msgstr ""
 
-#: ../doc/glossary.rst:289
+#: ../glossary.rst:290
 msgid "Lossy:"
 msgstr ""
 
-#: ../doc/glossary.rst:290
+#: ../glossary.rst:291
 msgid "Lossy compression is a compression scheme that degrades quality.  Lossy algorithms compress digital data by eliminating the data least sensitive to the human eye and offer the highest compression rates available."
 msgstr ""
 
-#: ../doc/glossary.rst:291
+#: ../glossary.rst:292
 msgid "Lower Third:"
 msgstr ""
 
-#: ../doc/glossary.rst:292
+#: ../glossary.rst:293
 msgid "A text or graphic overlay positioned in the lower third of the screen, commonly used to display a speaker's name, title, or other identifying information. Lower thirds are a staple of news, documentaries, and corporate video. In OpenShot, create them using the Title Editor and place the title clip on a track above your video."
 msgstr ""
 
-#: ../doc/glossary.rst:294
+#: ../glossary.rst:295
 msgid "LUT (Look-Up Table):"
 msgstr ""
 
-#: ../doc/glossary.rst:294
+#: ../glossary.rst:295
 msgid "A file that maps one set of colors to another, used to apply a specific color grade or look to a video clip in one step. LUTs can replicate film stock emulations, broadcast standards, or custom styles. OpenShot's Color Grade effect supports LUT files directly."
 msgstr ""
 
-#: ../doc/glossary.rst:299
+#: ../glossary.rst:300
 msgid "-M-"
 msgstr ""
 
-#: ../doc/glossary.rst:300
+#: ../glossary.rst:301
 msgid "Mark In:"
 msgstr ""
 
-#: ../doc/glossary.rst:301
+#: ../glossary.rst:302
 msgid "Placing a marker at the beginning of where you want your clip to start."
 msgstr ""
 
-#: ../doc/glossary.rst:302
+#: ../glossary.rst:303
 msgid "Mark Out:"
 msgstr ""
 
-#: ../doc/glossary.rst:303
+#: ../glossary.rst:304
 msgid "Placing a marker at the beginning of where you want your clip to end."
 msgstr ""
 
-#: ../doc/glossary.rst:304
+#: ../glossary.rst:305
 msgid "Match Action:"
 msgstr ""
 
-#: ../doc/glossary.rst:305
+#: ../glossary.rst:306
 msgid "Match action (or match cut) is a technique where an editor will cut from one visually similar scene to another."
 msgstr ""
 
-#: ../doc/glossary.rst:306
+#: ../glossary.rst:307
 msgid "Memory Bank:"
 msgstr ""
 
-#: ../doc/glossary.rst:307
+#: ../glossary.rst:308
 msgid "A Memory Bank is a video that documents specific periods or events in someone's life.  It can be set to music, make use of natural sound, record vacations, or just capture moments in everyday life."
 msgstr ""
 
-#: ../doc/glossary.rst:308
+#: ../glossary.rst:309
 msgid "Marker:"
 msgstr ""
 
-#: ../doc/glossary.rst:309
+#: ../glossary.rst:310
 msgid "An object used to mark a location.  Clip markers signify essential points within a clip.  Timeline markers indicate scenes, locations for titles, or other significant points within an entire movie.  Use clip markers and timeline markers for positioning and trimming clips."
 msgstr ""
 
-#: ../doc/glossary.rst:310
+#: ../glossary.rst:311
 msgid "Mask:"
 msgstr ""
 
-#: ../doc/glossary.rst:311
+#: ../glossary.rst:312
 msgid "The transparent area of an image, typically defined by a graphic shape or a bluescreen background.  Also called a matte."
 msgstr ""
 
-#: ../doc/glossary.rst:312
+#: ../glossary.rst:313
 msgid "Matte:"
 msgstr ""
 
-#: ../doc/glossary.rst:313
+#: ../glossary.rst:314
 msgid "Matte is an image mask used in visual effects to control applying an effect to certain parts of the image."
 msgstr ""
 
-#: ../doc/glossary.rst:314
+#: ../glossary.rst:315
 msgid "Montage:"
 msgstr ""
 
-#: ../doc/glossary.rst:315
+#: ../glossary.rst:316
 msgid "A montage is a self-contained sequence of shots assembled in juxtaposition to each other to communicate an idea or mood.  The implied relationship between seemingly unrelated material creates a new message."
 msgstr ""
 
-#: ../doc/glossary.rst:317
+#: ../glossary.rst:318
 msgid "Motion Artifact:"
 msgstr ""
 
-#: ../doc/glossary.rst:317
+#: ../glossary.rst:318
 msgid "Visual interference caused by the difference between the frame rate of the camera and the motion of the object.  The most common display of this is when filming a computer or television screen.  The screen flickers or a line scans down it, which is the difference in frame rates and a lack of synchronization between the camera and television."
 msgstr ""
 
-#: ../doc/glossary.rst:322
+#: ../glossary.rst:323
 msgid "-N-"
 msgstr ""
 
-#: ../doc/glossary.rst:323
+#: ../glossary.rst:324
 msgid "Noise:"
 msgstr ""
 
-#: ../doc/glossary.rst:324
+#: ../glossary.rst:325
 msgid "Undesired data in a video or audio signal.  See also artifact."
 msgstr ""
 
-#: ../doc/glossary.rst:325
+#: ../glossary.rst:326
 msgid "Non-linear Editing:"
 msgstr ""
 
-#: ../doc/glossary.rst:326
+#: ../glossary.rst:327
 msgid "An editing system that performs edits at any time, in any order.  Access is random, which means that the system can jump to specific pieces of data without having to look through the whole footage to find it."
 msgstr ""
 
-#: ../doc/glossary.rst:327
+#: ../glossary.rst:328
 msgid "Numerator:"
 msgstr ""
 
-#: ../doc/glossary.rst:328
+#: ../glossary.rst:329
 msgid "The number or expression above the line in a fraction (such as 1 in ½)."
 msgstr ""
 
-#: ../doc/glossary.rst:330
+#: ../glossary.rst:331
 msgid "NTSC:"
 msgstr ""
 
-#: ../doc/glossary.rst:330
+#: ../glossary.rst:331
 msgid "NTSC is an abbreviation for National Television Standards Committee.  NTSC is the group that initially developed the black & white and subsequently color television system.  The United States, Japan, and many other countries use NTSC.  Five-hundred twenty-five interlaced lines make up NTSC that display at a rate of 29.97 frames per second.  ATSC Has now superseded by NTSC."
 msgstr ""
 
-#: ../doc/glossary.rst:335
+#: ../glossary.rst:336
 msgid "-O-"
 msgstr ""
 
-#: ../doc/glossary.rst:336
+#: ../glossary.rst:337
 msgid "Offline Editing:"
 msgstr ""
 
-#: ../doc/glossary.rst:337
+#: ../glossary.rst:338
 msgid "Editing a rough cut using low-quality clips, and then producing the final cut with high-quality clips, usually on a more sophisticated editing system than that used for developing the rough."
 msgstr ""
 
-#: ../doc/glossary.rst:338
+#: ../glossary.rst:339
 msgid "Online Editing:"
 msgstr ""
 
-#: ../doc/glossary.rst:339
+#: ../glossary.rst:340
 msgid "Doing all editing (including the rough cut) on the same clips that produce the final cut."
 msgstr ""
 
-#: ../doc/glossary.rst:341
+#: ../glossary.rst:342
 msgid "Opacity:"
 msgstr ""
 
-#: ../doc/glossary.rst:341
+#: ../glossary.rst:342
 msgid "An inverse measure of the level of transparency in an image, which is of importance when compositing.  An image's alpha channel stores its opacity information."
 msgstr ""
 
-#: ../doc/glossary.rst:346
+#: ../glossary.rst:347
 msgid "-P-"
 msgstr ""
 
-#: ../doc/glossary.rst:347
+#: ../glossary.rst:348
 msgid "PAL:"
 msgstr ""
 
-#: ../doc/glossary.rst:348
+#: ../glossary.rst:349
 msgid "PAL is an abbreviation for Phase Alternate Line.  This is the video format standard used in many European countries.  Six-hundred twenty-five lines make up a PAL picture that displays at a rate of 25 frames per second."
 msgstr ""
 
-#: ../doc/glossary.rst:349
+#: ../glossary.rst:350
 msgid "Pan:"
 msgstr ""
 
-#: ../doc/glossary.rst:350
+#: ../glossary.rst:351
 msgid "A horizontal movement of the camera on a fixed axis."
 msgstr ""
 
-#: ../doc/glossary.rst:351
+#: ../glossary.rst:352
 msgid "Pan and Scan:"
 msgstr ""
 
-#: ../doc/glossary.rst:352
+#: ../glossary.rst:353
 msgid "A method of converting widescreen images to a 4:3 aspect ratio.  Cropping the video so that it fills the entire screen and panning it into position shows the essential parts of the scene."
 msgstr ""
 
-#: ../doc/glossary.rst:353
+#: ../glossary.rst:354
 msgid "Picture in Picture (PIP):"
 msgstr ""
 
-#: ../doc/glossary.rst:354
+#: ../glossary.rst:355
 msgid "An effect of superimposing a small window of footage over a larger window and the two play at the same time."
 msgstr ""
 
-#: ../doc/glossary.rst:355
+#: ../glossary.rst:356
 msgid "Pixel:"
 msgstr ""
 
-#: ../doc/glossary.rst:356
+#: ../glossary.rst:357
 msgid "One of the tiny dots that make up the representation of an image in a computer's memory.  The smallest unit of a digital image."
 msgstr ""
 
-#: ../doc/glossary.rst:357
+#: ../glossary.rst:358
 msgid "Pixel Aspect Ratio:"
 msgstr ""
 
-#: ../doc/glossary.rst:358
+#: ../glossary.rst:359
 msgid "Aspect ratio is the ratio between the width and height of your video; the Pixel Aspect Ratio is the ratio between the width and height of the pixels.  A standard Pixel Aspect Ratio is 1:1."
 msgstr ""
 
-#: ../doc/glossary.rst:359
+#: ../glossary.rst:360
 msgid "Pixelation:"
 msgstr ""
 
-#: ../doc/glossary.rst:360
+#: ../glossary.rst:361
 msgid "The display of large, blocky pixels in an image caused by over-enlarging it."
 msgstr ""
 
-#: ../doc/glossary.rst:361
+#: ../glossary.rst:362
 msgid "Playhead:"
 msgstr ""
 
-#: ../doc/glossary.rst:362
+#: ../glossary.rst:363
 msgid "When editing audio or video in a current computer, the Playhead is a graphic line in the Timeline that represents the current accessed position, or frame, of the material."
 msgstr ""
 
-#: ../doc/glossary.rst:363
+#: ../glossary.rst:364
 msgid "Post-production (Post):"
 msgstr ""
 
-#: ../doc/glossary.rst:364
+#: ../glossary.rst:365
 msgid "Post-production (post) is any video production activity following the initial recording.  Typically, post involves editing, the addition of background music, voice-over, sound effects, titles, and various visual effects resulting in completed production."
 msgstr ""
 
-#: ../doc/glossary.rst:365
+#: ../glossary.rst:366
 msgid "Poster Frame:"
 msgstr ""
 
-#: ../doc/glossary.rst:366
+#: ../glossary.rst:367
 msgid "A single frame of a clip, selected as a thumbnail to indicate the clip's contents."
 msgstr ""
 
-#: ../doc/glossary.rst:368
+#: ../glossary.rst:369
 msgid "Project:"
 msgstr ""
 
-#: ../doc/glossary.rst:368
+#: ../glossary.rst:369
 msgid "A project is all the files, transitions, effects, and animations that you make or use within OpenShot."
 msgstr ""
 
-#: ../doc/glossary.rst:373
+#: ../glossary.rst:374
 msgid "-R-"
 msgstr ""
 
-#: ../doc/glossary.rst:374
+#: ../glossary.rst:375
 msgid "Raw Footage:"
 msgstr ""
 
-#: ../doc/glossary.rst:375
+#: ../glossary.rst:376
 msgid "Raw footage is pre-edited footage, usually direct from the camera."
 msgstr ""
 
-#: ../doc/glossary.rst:376
+#: ../glossary.rst:377
 msgid "Real-time:"
 msgstr ""
 
-#: ../doc/glossary.rst:377
+#: ../glossary.rst:378
 msgid "Real-time occurs immediately, without delay for rendering.  If a transition occurs in real-time, there is no waiting, the computer creates the effect or transition on-the-fly, showing it the results immediately."
 msgstr ""
 
-#: ../doc/glossary.rst:378
+#: ../glossary.rst:379
 msgid "Rendering:"
 msgstr ""
 
-#: ../doc/glossary.rst:379
+#: ../glossary.rst:380
 msgid "The process by which the video editing software and hardware convert the raw video, effects, transitions, and filters into a new continuous video file."
 msgstr ""
 
-#: ../doc/glossary.rst:380
+#: ../glossary.rst:381
 msgid "Render Time:"
 msgstr ""
 
-#: ../doc/glossary.rst:381
+#: ../glossary.rst:382
 msgid "The render time is the time it takes an editing computer to composite source elements and commands into a single video file.  Rendering allows the sequence, including titles and transition effects, to play in full motion."
 msgstr ""
 
-#: ../doc/glossary.rst:382
+#: ../glossary.rst:383
 msgid "Resolution:"
 msgstr ""
 
-#: ../doc/glossary.rst:383
+#: ../glossary.rst:384
 msgid "Resolution refers to the actual number of horizontal and vertical pixels your video contains.  Common resolution Examples: (SD) 640×480, (HD) 854x480, (HD) 1280×720, (FHD) 1920×1080, (QHD) 2560x1440, (UHD) 3840x2160, and (FUHD) 7680x4320.  Often the numbers that appear vertically refer to the resolution.  The examples listed would appear as SD, 480p, 720p, 1080p, 1440p, 4K and 8K, respectively."
 msgstr ""
 
-#: ../doc/glossary.rst:384
+#: ../glossary.rst:385
 msgid "RGB:"
 msgstr ""
 
-#: ../doc/glossary.rst:385
+#: ../glossary.rst:386
 msgid "Monitors, cameras, and digital projectors use the primary colors of light (Red, Green, and Blue) to make images."
 msgstr ""
 
-#: ../doc/glossary.rst:386
+#: ../glossary.rst:387
 msgid "RGBA:"
 msgstr ""
 
-#: ../doc/glossary.rst:387
+#: ../glossary.rst:388
 msgid "A file containing an RGB image plus an alpha channel for transparency information."
 msgstr ""
 
-#: ../doc/glossary.rst:388
+#: ../glossary.rst:389
 msgid "Ripple Edit:"
 msgstr ""
 
-#: ../doc/glossary.rst:389
+#: ../glossary.rst:390
 msgid "An edit where trimming a clip automatically shifts all subsequent clips on the timeline forward or backward by the same amount, closing or opening a gap. This preserves sync between clips that follow the edit point. Also called a ripple trim."
 msgstr ""
 
-#: ../doc/glossary.rst:390
+#: ../glossary.rst:391
 msgid "Roll:"
 msgstr ""
 
-#: ../doc/glossary.rst:391
+#: ../glossary.rst:392
 msgid "Roll is a text effect commonly seen in end credits, where text typically moves from the bottom to the top of the screen."
 msgstr ""
 
-#: ../doc/glossary.rst:393
+#: ../glossary.rst:394
 msgid "Rough cut:"
 msgstr ""
 
-#: ../doc/glossary.rst:393
+#: ../glossary.rst:394
 msgid "A rough cut is a preliminary edit of footage in the approximate sequence, length, and content of a finished program."
 msgstr ""
 
-#: ../doc/glossary.rst:398
+#: ../glossary.rst:399
 msgid "-S-"
 msgstr ""
 
-#: ../doc/glossary.rst:399
+#: ../glossary.rst:400
 msgid "Sample Rate:"
 msgstr ""
 
-#: ../doc/glossary.rst:400
+#: ../glossary.rst:401
 msgid "In digital audio, the number of samples per second.  The higher the number, the better the sound quality."
 msgstr ""
 
-#: ../doc/glossary.rst:401
+#: ../glossary.rst:402
 msgid "Scene:"
 msgstr ""
 
-#: ../doc/glossary.rst:402
+#: ../glossary.rst:403
 msgid "Action that occurs in one location at one time."
 msgstr ""
 
-#: ../doc/glossary.rst:403
+#: ../glossary.rst:404
 msgid "Scrub:"
 msgstr ""
 
-#: ../doc/glossary.rst:404
+#: ../glossary.rst:405
 msgid "Scrubbing is an act of moving the cursor or playhead across the Timeline manually.  Once specific to audio tracks, the term now also refers to video tracks."
 msgstr ""
 
-#: ../doc/glossary.rst:405
+#: ../glossary.rst:406
 msgid "Shot:"
 msgstr ""
 
-#: ../doc/glossary.rst:406
+#: ../glossary.rst:407
 msgid "A recording of a single take."
 msgstr ""
 
-#: ../doc/glossary.rst:407
+#: ../glossary.rst:408
 msgid "Side Data:"
 msgstr ""
 
-#: ../doc/glossary.rst:408
+#: ../glossary.rst:409
 msgid "Auxiliary per-stream metadata (e.g. rotation, stereo3D, spherical) attached to packets or streams in containers like MP4."
 msgstr ""
 
-#: ../doc/glossary.rst:409
+#: ../glossary.rst:410
 msgid "Slow-motion:"
 msgstr ""
 
-#: ../doc/glossary.rst:410
+#: ../glossary.rst:411
 msgid "A shot in which action takes place at a slower than average speed.  The camera achieves slow-motion by speeding up the frame rate during recording and then playing back the frames at a slower speed."
 msgstr ""
 
-#: ../doc/glossary.rst:411
+#: ../glossary.rst:412
 msgid "Snap:"
 msgstr ""
 
-#: ../doc/glossary.rst:412
+#: ../glossary.rst:413
 msgid "Snapping quickly positions an object in alignment with grid lines, guidelines, or another object.  Snapping causes the object to automatically jump to an exact position when the user drags it to the proximity of the desired location."
 msgstr ""
 
-#: ../doc/glossary.rst:413
+#: ../glossary.rst:414
 msgid "Spherical Video:"
 msgstr ""
 
-#: ../doc/glossary.rst:414
+#: ../glossary.rst:415
 msgid "A full-sphere (360×180°) video format that requires special metadata (SV3D) so players know to render it as an interactive panorama."
 msgstr ""
 
-#: ../doc/glossary.rst:415
+#: ../glossary.rst:416
 msgid "Splice:"
 msgstr ""
 
-#: ../doc/glossary.rst:416
+#: ../glossary.rst:417
 msgid "The process of physically attaching two pieces of film using tape or cement."
 msgstr ""
 
-#: ../doc/glossary.rst:417
+#: ../glossary.rst:418
 msgid "Split cut (L-cut or J-cut):"
 msgstr ""
 
-#: ../doc/glossary.rst:418
+#: ../glossary.rst:419
 msgid "An edit in which the audio starts before or after the picture cut.  Used for easing the transition from one scene or shot to another."
 msgstr ""
 
-#: ../doc/glossary.rst:419
+#: ../glossary.rst:420
 msgid "Splitscreen:"
 msgstr ""
 
-#: ../doc/glossary.rst:420
+#: ../glossary.rst:421
 msgid "A unique effect that displays two or more scenes simultaneously on different parts of the screen."
 msgstr ""
 
-#: ../doc/glossary.rst:421
+#: ../glossary.rst:422
 msgid "Sound Effects:"
 msgstr ""
 
-#: ../doc/glossary.rst:422
+#: ../glossary.rst:423
 msgid "Sound effects are contrived audio, usually prerecorded, incorporated with a video soundtrack to resemble a real occurrence.  Blowing on a microphone, for example, might simulate wind to accompany hurricane images."
 msgstr ""
 
-#: ../doc/glossary.rst:423
+#: ../glossary.rst:424
 msgid "Soundtrack:"
 msgstr ""
 
-#: ../doc/glossary.rst:424
+#: ../glossary.rst:425
 msgid "The soundtrack is the audio portion of a video recording, often multifaceted with natural sound, voiceovers, background music, or other sounds."
 msgstr ""
 
-#: ../doc/glossary.rst:425
+#: ../glossary.rst:426
 msgid "Stabilization:"
 msgstr ""
 
-#: ../doc/glossary.rst:426
+#: ../glossary.rst:427
 msgid "Image stabilization is a family of techniques that reduce blurring associated with the motion of a camera or other imaging device during exposure."
 msgstr ""
 
-#: ../doc/glossary.rst:427
+#: ../glossary.rst:428
 msgid "Standard Definition (SD):"
 msgstr ""
 
-#: ../doc/glossary.rst:428
+#: ../glossary.rst:429
 msgid "Television broadcasting standard with a lower resolution than high definition."
 msgstr ""
 
-#: ../doc/glossary.rst:429
+#: ../glossary.rst:430
 msgid "Step:"
 msgstr ""
 
-#: ../doc/glossary.rst:430
+#: ../glossary.rst:431
 msgid "The act of moving forward or backward through video one frame at a time."
 msgstr ""
 
-#: ../doc/glossary.rst:431
+#: ../glossary.rst:432
 msgid "Still Frame:"
 msgstr ""
 
-#: ../doc/glossary.rst:432
+#: ../glossary.rst:433
 msgid "A single frame of video is repeated, so it appears to have no motion."
 msgstr ""
 
-#: ../doc/glossary.rst:433
+#: ../glossary.rst:434
 msgid "Straight Cut:"
 msgstr ""
 
-#: ../doc/glossary.rst:434
+#: ../glossary.rst:435
 msgid "The most common edit, consecutive clips placed one after another in the Timeline window.  Straight cuts are preferable to transitions when the scenes are similar, and you do not want edits to be noticeable."
 msgstr ""
 
-#: ../doc/glossary.rst:435
+#: ../glossary.rst:436
 msgid "Superimposing:"
 msgstr ""
 
-#: ../doc/glossary.rst:436
+#: ../glossary.rst:437
 msgid "Combining images, where one or more layers involve transparency."
 msgstr ""
 
-#: ../doc/glossary.rst:437
+#: ../glossary.rst:438
 msgid "Sync (Synchronization):"
 msgstr ""
 
-#: ../doc/glossary.rst:438
+#: ../glossary.rst:439
 msgid "Synchronization refers to the relative timing of audio (sound) and video (image) parts during creation, post-production (mixing), transmission, reception, and play-back processing."
 msgstr ""
 
-#: ../doc/glossary.rst:439
+#: ../glossary.rst:440
 msgid "SECAM:"
 msgstr ""
 
-#: ../doc/glossary.rst:440
+#: ../glossary.rst:441
 msgid "Systeme Electronique Couleur Avec Memoire, a TV format used mainly in Eastern Europe, Russia, and Africa."
 msgstr ""
 
-#: ../doc/glossary.rst:442
+#: ../glossary.rst:443
 msgid "SV3D (Spherical Video metadata):"
 msgstr ""
 
-#: ../doc/glossary.rst:442
+#: ../glossary.rst:443
 msgid "The “sv3d” atom in MP4/MOV files—side-data that marks a clip as 360° and carries projection, yaw/pitch/roll parameters."
 msgstr ""
 
-#: ../doc/glossary.rst:447
+#: ../glossary.rst:448
 msgid "-T-"
 msgstr ""
 
-#: ../doc/glossary.rst:448
+#: ../glossary.rst:449
 msgid "Tilt:"
 msgstr ""
 
-#: ../doc/glossary.rst:449
+#: ../glossary.rst:450
 msgid "Tilting is a cinematographic technique in which the camera stays in a fixed position but rotates up/down in a vertical plane."
 msgstr ""
 
-#: ../doc/glossary.rst:450
+#: ../glossary.rst:451
 msgid "Timecode:"
 msgstr ""
 
-#: ../doc/glossary.rst:451
+#: ../glossary.rst:452
 msgid "The timecode is the discrete address given to each frame of the video (for example, 1:20:24:09).  Timecode makes frame-accurate editing possible and allows editors to identify scenes precisely in a log."
 msgstr ""
 
-#: ../doc/glossary.rst:452
+#: ../glossary.rst:453
 msgid "Time-lapse:"
 msgstr ""
 
-#: ../doc/glossary.rst:453
+#: ../glossary.rst:454
 msgid "It is a technique for capturing each frame in a video at a much slower rate than usual.  When played back at regular speed, time appears to go by faster.  An editing program achieves this by fast-forwarding or increasing the speed of your video."
 msgstr ""
 
-#: ../doc/glossary.rst:454
+#: ../glossary.rst:455
 msgid "Timeline:"
 msgstr ""
 
-#: ../doc/glossary.rst:455
+#: ../glossary.rst:456
 msgid "The Timeline is an editing interface that lays out a video project in a linear fashion consisting of clips laid horizontally across the screen."
 msgstr ""
 
-#: ../doc/glossary.rst:456
+#: ../glossary.rst:457
 msgid "Timeline Editing:"
 msgstr ""
 
-#: ../doc/glossary.rst:457
+#: ../glossary.rst:458
 msgid "Timeline editing is a computer-based method of editing, in which bars proportional to the length of a clip, represent video and audio clips on a computer screen."
 msgstr ""
 
-#: ../doc/glossary.rst:458
+#: ../glossary.rst:459
 msgid "Titling:"
 msgstr ""
 
-#: ../doc/glossary.rst:459
+#: ../glossary.rst:460
 msgid "Titling is the process or result of incorporating on-screen text as credits, captions, or any other alphanumeric communication."
 msgstr ""
 
-#: ../doc/glossary.rst:460
+#: ../glossary.rst:461
 msgid "Track:"
 msgstr ""
 
-#: ../doc/glossary.rst:461
+#: ../glossary.rst:462
 msgid "A separate audio or video layer on a timeline."
 msgstr ""
 
-#: ../doc/glossary.rst:462
+#: ../glossary.rst:463
 msgid "Transcode:"
 msgstr ""
 
-#: ../doc/glossary.rst:463
+#: ../glossary.rst:464
 msgid "Converting a digital file to another digital file format.  This usually involves audio and video compression."
 msgstr ""
 
-#: ../doc/glossary.rst:464
+#: ../glossary.rst:465
 msgid "Transparency:"
 msgstr ""
 
-#: ../doc/glossary.rst:465
+#: ../glossary.rst:466
 msgid "Percentage of the opacity of a video clip or element."
 msgstr ""
 
-#: ../doc/glossary.rst:466
+#: ../glossary.rst:467
 msgid "Transition:"
 msgstr ""
 
-#: ../doc/glossary.rst:467
+#: ../glossary.rst:468
 msgid "A method of juxtaposing two scenes.  Transitions can take many forms, including cuts, dissolves, and wipes."
 msgstr ""
 
-#: ../doc/glossary.rst:469
+#: ../glossary.rst:470
 msgid "Trim:"
 msgstr ""
 
-#: ../doc/glossary.rst:469
+#: ../glossary.rst:470
 msgid "Removing frames from the beginning, middle, or end of a clip."
 msgstr ""
 
-#: ../doc/glossary.rst:474
+#: ../glossary.rst:475
 msgid "-V-"
 msgstr ""
 
-#: ../doc/glossary.rst:475
+#: ../glossary.rst:476
 msgid "Video Format:"
 msgstr ""
 
-#: ../doc/glossary.rst:476
+#: ../glossary.rst:477
 msgid "The video format is a standard that determines the way a video signal records on videotape.  Standards include DV, 8-mm, Beta, and VHS."
 msgstr ""
 
-#: ../doc/glossary.rst:477
+#: ../glossary.rst:478
 msgid "Voiceover:"
 msgstr ""
 
-#: ../doc/glossary.rst:478
+#: ../glossary.rst:479
 msgid "A term used to describe off-camera narration that is not part of a scene (non-diegetic)."
 msgstr ""
 
-#: ../doc/glossary.rst:480
+#: ../glossary.rst:481
 msgid "VTR:"
 msgstr ""
 
-#: ../doc/glossary.rst:480
+#: ../glossary.rst:481
 msgid "A Videotape recorder also referred to as a 'deck'.  Decks duplicate videotapes and inputting and outputting from a computer."
 msgstr ""
 
-#: ../doc/glossary.rst:485
+#: ../glossary.rst:486
 msgid "-W-"
 msgstr ""
 
-#: ../doc/glossary.rst:486
+#: ../glossary.rst:487
 msgid "Widescreen:"
 msgstr ""
 
-#: ../doc/glossary.rst:487
+#: ../glossary.rst:488
 msgid "A format in which the width-to-height ratio of the frame is greater than 4:3 so that it is significantly wider than it is tall."
 msgstr ""
 
-#: ../doc/glossary.rst:489
+#: ../glossary.rst:490
 msgid "Wipe:"
 msgstr ""
 
-#: ../doc/glossary.rst:489
+#: ../glossary.rst:490
 msgid "A wipe is a transition from one shot to another.  The edge of the transition moves across the original image as a line or a pattern, revealing the new shot."
 msgstr ""
 
-#: ../doc/glossary.rst:494
+#: ../glossary.rst:495
 msgid "-Z-"
 msgstr ""
 
-#: ../doc/glossary.rst:496
+#: ../glossary.rst:497
 msgid "Zoom:"
 msgstr ""
 
-#: ../doc/glossary.rst:496
+#: ../glossary.rst:497
 msgid "A shot where the image grows more substantial or smaller by adjusting the focal length of the lens instead of physically moving the camera."
 msgstr ""

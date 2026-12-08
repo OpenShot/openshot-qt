@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:22
+#: ../installation.rst:22
 msgid "Installation"
 msgstr "Instalasi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:24
+#: ../installation.rst:24
 msgid ""
 "The latest official **stable** version of OpenShot Video Editor for Linux, "
 "Mac, Chrome OS, and Windows can be downloaded from the official download "
@@ -42,70 +42,134 @@ msgstr ""
 "stabil kami)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:32
+#: ../installation.rst:32
 msgid "Clean Install"
 msgstr "Instalasi Bersih"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:34
+#: ../installation.rst:34
 msgid ""
-"If you are upgrading from a previous version of OpenShot or are experiencing"
-" a crash or error message after launching OpenShot, please see "
-":ref:`preferences_reset_ref` for instructions on clearing the previous "
-"``openshot.settings`` file (for a clean install with **default "
-"preferences**)."
+"Upgrading normally preserves your preferences. If OpenShot fails to launch "
+"or you want to start with **default preferences**, see "
+":ref:`preferences_reset_ref`. A reset is not required for a normal upgrade."
 msgstr ""
-"Jika Anda meningkatkan dari versi OpenShot sebelumnya atau mengalami crash "
-"atau pesan kesalahan setelah meluncurkan OpenShot, silakan lihat "
-":ref:`preferences_reset_ref` untuk petunjuk menghapus file "
-"``openshot.settings`` sebelumnya (untuk instalasi bersih dengan **preferensi"
-" default**)."
+"Peningkatan biasanya mempertahankan preferensi Anda. Jika OpenShot gagal "
+"diluncurkan atau Anda ingin memulai dengan **preferensi default**, lihat "
+":ref:`preferences_reset_ref`. Reset tidak diperlukan untuk peningkatan "
+"normal."
+
+#: ../installation.rst:38
+msgid "Windows (Microsoft Store)"
+msgstr "Windows (Microsoft Store)"
+
+#: ../installation.rst:40
+msgid ""
+"On Windows 10 or 11, open the official `OpenShot Microsoft Store listing "
+"<https://apps.microsoft.com/detail/9P6R2PMH4C04>`_, complete the purchase, "
+"and install OpenShot. Launch it from the Start menu. The Store handles "
+"updates automatically."
+msgstr ""
+"Di Windows 10 atau 11, buka `daftar OpenShot di Microsoft Store resmi "
+"<https://apps.microsoft.com/detail/9P6R2PMH4C04>`_, selesaikan pembelian, "
+"dan instal OpenShot. Jalankan dari menu Start. Store menangani pembaruan "
+"secara otomatis."
+
+#: ../installation.rst:44
+msgid ""
+"The Store purchase supports OpenShot development. The free installer below "
+"provides the same editing features."
+msgstr ""
+"Pembelian di Store mendukung pengembangan OpenShot. Penginstal gratis di "
+"bawah menyediakan fitur penyuntingan yang sama."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:39
+#: ../installation.rst:47
 msgid "Windows (Installer)"
 msgstr "Windows (Penginstal)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:41
+#: ../installation.rst:49
 msgid ""
 "Download the Windows installer from the `official download page "
 "<https://www.openshot.org/download/>`_ (the download page contains both "
 "64-bit and 32-bit versions), double click it, and follow the directions on "
 "screen. Once completed, OpenShot will be installed and available in your "
-"Start menu."
+"Start menu. To update, download and run a newer installer."
 msgstr ""
 "Unduh penginstal Windows dari `halaman unduhan resmi "
 "<https://www.openshot.org/download/>`_ (halaman unduhan berisi versi 64-bit "
 "dan 32-bit), klik dua kali, dan ikuti petunjuk di layar. Setelah selesai, "
-"OpenShot akan terpasang dan tersedia di menu Start Anda."
+"OpenShot akan terpasang dan tersedia di menu Start Anda. Untuk memperbarui, "
+"unduh dan jalankan penginstal yang lebih baru."
+
+#: ../installation.rst:54
+msgid ""
+"GPU acceleration also requires compatible graphics drivers. Start with the "
+"recommended :ref:`automatic GPU settings <gpu_automatic_selection_ref>`. "
+"Intel users should review :ref:`gpu_intel_compatibility_ref`; multi-GPU "
+"laptops may also need the checks in :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"Akselerasi GPU juga memerlukan driver grafis yang kompatibel. Mulailah "
+"dengan :ref:`pengaturan GPU otomatis yang direkomendasikan "
+"<gpu_automatic_selection_ref>`. Pengguna Intel harus meninjau "
+":ref:`gpu_intel_compatibility_ref`; laptop multi-GPU mungkin juga perlu "
+"pemeriksaan di :ref:`gpu_hybrid_graphics_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:50
+#: ../installation.rst:62
 msgid "Windows (Portable)"
 msgstr "Windows (Portabel)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:52
+#: ../installation.rst:64
 msgid ""
 "If you need to install OpenShot on Windows without Administrator "
 "permissions, we also support a portable installation process. Download the "
 "Windows installer from the `official download page "
 "<https://www.openshot.org/download/>`_, open the command prompt, and type "
-"the following commands:"
+"the following commands. Replace ``OpenShot-installer.exe`` with the name of "
+"the downloaded file:"
 msgstr ""
 "Jika Anda perlu menginstal OpenShot di Windows tanpa izin Administrator, "
 "kami juga mendukung proses instalasi portabel. Unduh penginstal Windows dari"
 " `halaman unduhan resmi <https://www.openshot.org/download/>`_, buka command"
-" prompt, dan ketik perintah berikut:"
+" prompt, dan ketik perintah berikut. Ganti ``OpenShot-installer.exe`` dengan"
+" nama file yang diunduh:"
+
+#: ../installation.rst:74
+msgid ""
+"Choose any writable destination folder, including a USB drive. The installer"
+" creates an empty ``portable`` file beside ``openshot-qt.exe``. On Windows, "
+"OpenShot uses this file to keep settings, recovery files, caches, and other "
+"user data in a ``.openshot_qt`` folder within that installation. Each "
+"portable copy has its own user data, and updating it preserves this folder. "
+"You can also create the empty ``portable`` file manually before launching "
+"OpenShot."
+msgstr ""
+"Pilih folder tujuan yang dapat ditulis, termasuk drive USB. Penginstal "
+"membuat file kosong ``portable`` di samping ``openshot-qt.exe``. Di Windows,"
+" OpenShot menggunakan file ini untuk menyimpan pengaturan, file pemulihan, "
+"cache, dan data pengguna lain dalam folder ``.openshot_qt`` di dalam "
+"instalasi tersebut. Setiap salinan portabel memiliki data pengguna sendiri, "
+"dan pembaruan mempertahankan folder ini. Anda juga dapat membuat file kosong"
+" ``portable`` secara manual sebelum menjalankan OpenShot."
+
+#: ../installation.rst:81
+msgid ""
+"Existing settings in your home folder are not copied automatically. Project "
+"media and optional external tools still need to be available on the computer"
+" where you run OpenShot. Other platforms retain their normal user-data "
+"locations."
+msgstr ""
+"Pengaturan yang ada di folder rumah Anda tidak disalin secara otomatis. "
+"Media proyek dan alat eksternal opsional masih harus tersedia di komputer "
+"tempat Anda menjalankan OpenShot. Platform lain mempertahankan lokasi data "
+"pengguna normal mereka."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:67 ../doc/installation.rst:189
+#: ../installation.rst:88 ../installation.rst:231
 msgid "Mac"
 msgstr "Mac"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:69
+#: ../installation.rst:90
 msgid ""
 "Download the DMG file from the `official download page "
 "<https://www.openshot.org/download/>`_, double click it, and then drag the "
@@ -119,40 +183,75 @@ msgstr ""
 " cara kebanyakan aplikasi Mac diinstal. Sekarang jalankan OpenShot dari "
 "`Launchpad` atau `Applications` di Finder."
 
-#: ../doc/installation.rst:74
+#: ../installation.rst:95
 msgid ""
 "The current Mac download is built for Intel Macs. On an Apple Silicon Mac, "
 "you can run this Intel version using Rosetta. A native Apple Silicon version"
-" is not currently available."
+" is planned for a future release."
 msgstr ""
 "Unduhan Mac saat ini dibuat untuk Mac Intel. Pada Mac Apple Silicon, Anda "
-"dapat menjalankan versi Intel ini menggunakan Rosetta. Versi native Apple "
-"Silicon saat ini belum tersedia."
+"dapat menjalankan versi Intel ini menggunakan Rosetta. Versi asli Apple "
+"Silicon direncanakan untuk rilis mendatang."
+
+#: ../installation.rst:102
+msgid "Linux (Snap)"
+msgstr "Linux (Snap)"
+
+#: ../installation.rst:104
+msgid ""
+"Install the official ``openshot-qt`` package from the `Snap Store "
+"<https://snapcraft.io/openshot-qt>`_, or run the command below. If your "
+"distribution does not include Snap support, first follow the `snapd setup "
+"instructions <https://snapcraft.io/docs/installing-snapd/>`_."
+msgstr ""
+"Pasang paket resmi ``openshot-qt`` dari `Snap Store "
+"<https://snapcraft.io/openshot-qt>`_, atau jalankan perintah di bawah ini. "
+"Jika distribusi Anda tidak mendukung Snap, ikuti terlebih dahulu `instruksi "
+"pengaturan snapd <https://snapcraft.io/docs/installing-snapd/>`_."
+
+#: ../installation.rst:112
+msgid ""
+"Launch OpenShot from your applications menu. Snap handles updates "
+"automatically."
+msgstr ""
+"Jalankan OpenShot dari menu aplikasi Anda. Snap menangani pembaruan secara "
+"otomatis."
+
+#: ../installation.rst:114
+msgid ""
+"If external drives, microphone recording, or webcam capture are unavailable,"
+" enable the corresponding permissions in your software manager. You can also"
+" grant the permissions you need in a terminal:"
+msgstr ""
+"Jika drive eksternal, perekaman mikrofon, atau pengambilan webcam tidak "
+"tersedia, aktifkan izin yang sesuai di pengelola perangkat lunak Anda. Anda "
+"juga dapat memberikan izin yang diperlukan melalui terminal:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:81
+#: ../installation.rst:124
 msgid "Linux (AppImage)"
 msgstr "Linux (AppImage)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:83
+#: ../installation.rst:126
 msgid ""
 "Most Linux distributions have a version of OpenShot in their software "
 "repositories, which can be installed using your package manager / software "
-"store. However, these packaged versions are often very outdated (be sure to "
-"check the version number: :guilabel:`Help→About OpenShot`). For this reason,"
-" we recommend installing an AppImage from the `official download page "
-"<https://www.openshot.org/download/>`_."
+"store. These versions can differ from the current OpenShot release; check "
+":guilabel:`Help→About OpenShot`. For a portable version you can run without "
+"installing, download an AppImage from the `official download page "
+"<https://www.openshot.org/download/>`_. To update, download a newer "
+"AppImage."
 msgstr ""
 "Sebagian besar distribusi Linux memiliki versi OpenShot di repositori "
-"perangkat lunak mereka, yang dapat diinstal menggunakan manajer paket / toko"
-" perangkat lunak Anda. Namun, versi paket ini seringkali sangat usang "
-"(pastikan untuk memeriksa nomor versi: :guilabel:`Help→About OpenShot`). "
-"Oleh karena itu, kami menyarankan menginstal AppImage dari `halaman unduhan "
-"resmi <https://www.openshot.org/download/>`_."
+"perangkat lunak mereka, yang dapat dipasang menggunakan pengelola paket / "
+"toko perangkat lunak Anda. Versi-versi ini bisa berbeda dari rilis OpenShot "
+"saat ini; periksa :guilabel:`Bantuan→Tentang OpenShot`. Untuk versi portabel"
+" yang dapat dijalankan tanpa instalasi, unduh AppImage dari `halaman unduhan"
+" resmi <https://www.openshot.org/download/>`_. Untuk memperbarui, unduh "
+"AppImage yang lebih baru."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:89
+#: ../installation.rst:132
 msgid ""
 "Once downloaded, right click on the AppImage, choose Properties, and mark "
 "the file as **Executable**. Finally, double click the AppImage to launch "
@@ -171,44 +270,48 @@ msgstr ""
 "qt/wiki/AppImage-Installation>`_."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:98
+#: ../installation.rst:141
 msgid "Unable to Launch AppImage?"
 msgstr "Tidak Bisa Menjalankan AppImage?"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:99
+#: ../installation.rst:142
 msgid ""
-"Please verify that the ``libfuse2`` library is installed, which is required "
-"to mount and read an AppImage. On newer versions of Ubuntu (i.e. 22.04+), "
-"``libfuse2`` is not installed by default. You can install it with the "
-"following command:"
+"If an AppImage reports a missing FUSE library, install the FUSE 2 "
+"compatibility library. On Ubuntu 24.04 and newer:"
 msgstr ""
-"Harap pastikan bahwa perpustakaan ``libfuse2`` sudah terpasang, yang "
-"diperlukan untuk memasang dan membaca AppImage. Pada versi Ubuntu yang lebih"
-" baru (misalnya 22.04+), ``libfuse2`` tidak terpasang secara default. Anda "
-"dapat menginstalnya dengan perintah berikut:"
+"Jika AppImage melaporkan perpustakaan FUSE yang hilang, pasang perpustakaan "
+"kompatibilitas FUSE 2. Pada Ubuntu 24.04 dan yang lebih baru:"
+
+#: ../installation.rst:149
+msgid ""
+"On Ubuntu 22.04, use ``sudo apt install libfuse2``. For other distributions,"
+" see the `AppImage FUSE instructions <https://docs.appimage.org/user-"
+"guide/troubleshooting/fuse.html>`_."
+msgstr ""
+"Pada Ubuntu 22.04, gunakan ``sudo apt install libfuse2``. Untuk distribusi "
+"lain, lihat `instruksi AppImage FUSE <https://docs.appimage.org/user-"
+"guide/troubleshooting/fuse.html>`_."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:108
+#: ../installation.rst:153
 msgid "Install AppImage Launcher"
 msgstr "Pasang Peluncur AppImage"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:109
+#: ../installation.rst:154
 msgid ""
 "If you plan on using OpenShot often, you will probably want an integrated "
-"launcher for our AppImage. We recommend using AppImageLauncher, which is the"
-" officially supported way to launch (and manage) AppImage files on your "
-"Linux desktop. If you are on a Debian-based distro (Ubuntu, Mint, etc...), "
-"there is an official AppImageLauncher PPA:"
+"launcher for our AppImage. `AppImageLauncher "
+"<https://github.com/TheAssassin/AppImageLauncher>`_ is an optional tool for "
+"adding AppImages to your applications menu. Follow its installation "
+"instructions for your distribution."
 msgstr ""
-"Jika Anda berencana menggunakan OpenShot sering, Anda mungkin ingin peluncur"
-" terintegrasi untuk AppImage kami. Kami merekomendasikan menggunakan "
-"AppImageLauncher, yang merupakan cara resmi untuk meluncurkan (dan "
-"mengelola) file AppImage di desktop Linux Anda. Jika Anda menggunakan distro"
-" berbasis Debian (Ubuntu, Mint, dll...), ada PPA resmi AppImageLauncher:"
+"Jika Anda berencana sering menggunakan OpenShot, Anda mungkin ingin peluncur"
+" terintegrasi untuk AppImage kami. `AppImageLauncher "
+"<https://github.com/TheAssassin/AppImageLauncher>`_ adalah alat opsional "
+"untuk menambahkan AppImage ke menu aplikasi Anda. Ikuti instruksi "
+"pemasangannya sesuai distribusi Anda."
 
-#: ../doc/installation.rst:120
+#: ../installation.rst:158
 msgid ""
 "For command-line editing and automation, see :ref:`cli_ref`. If "
 "AppImageLauncher shows integration dialogs when using ``--cli``, follow the "
@@ -219,40 +322,44 @@ msgstr ""
 "ikuti petunjuk variabel lingkungan di :ref:`cli_appimage_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:125
+#: ../installation.rst:163
 msgid "Linux (PPA)"
 msgstr "Linux (PPA)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:127
+#: ../installation.rst:165
 msgid ""
-"For Debian-based Linux distributions (Ubuntu, Mint, etc...), we also have a "
-"PPA (Personal Package Archive), which adds our official OpenShot software "
-"repository to your package manager, making it possible to install our latest"
-" version, without relying on our AppImages."
+"For supported Ubuntu versions and compatible derivatives such as Linux Mint,"
+" we also have a PPA (Personal Package Archive), which adds our official "
+"OpenShot software repository to your package manager. Check the `PPA's "
+"available packages "
+"<https://launchpad.net/~openshot.developers/+archive/ubuntu/ppa>`_ for your "
+"Ubuntu version; package versions may differ from the AppImage and Snap "
+"releases."
 msgstr ""
-"Untuk distribusi Linux berbasis Debian (Ubuntu, Mint, dll...), kami juga "
-"memiliki PPA (Personal Package Archive), yang menambahkan repositori "
-"perangkat lunak resmi OpenShot ke manajer paket Anda, sehingga memungkinkan "
-"untuk menginstal versi terbaru kami tanpa bergantung pada AppImage kami."
+"Untuk versi Ubuntu yang didukung dan turunannya yang kompatibel seperti "
+"Linux Mint, kami juga memiliki PPA (Personal Package Archive), yang "
+"menambahkan repositori perangkat lunak resmi OpenShot ke pengelola paket "
+"Anda. Periksa `paket PPA yang tersedia "
+"<https://launchpad.net/~openshot.developers/+archive/ubuntu/ppa>`_ untuk "
+"versi Ubuntu Anda; versi paket mungkin berbeda dari rilis AppImage dan Snap."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:132
+#: ../installation.rst:171
 msgid "Stable PPA (Contains only official releases)"
 msgstr "PPA Stabil (Hanya berisi rilis resmi)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:141
+#: ../installation.rst:180
 msgid "Daily PPA (Highly experimental and unstable, for testers)"
 msgstr "PPA Harian (Sangat eksperimental dan tidak stabil, untuk penguji)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:150
+#: ../installation.rst:189
 msgid "Chrome OS (Chromebook)"
 msgstr "Chrome OS (Chromebook)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:152
+#: ../installation.rst:191
 msgid ""
 "Chrome OS supports Linux apps, but this feature is off by default. You can "
 "turn it on in *Settings*. Once Linux is enabled, you can install and run "
@@ -267,38 +374,28 @@ msgstr ""
 "dan mengonfigurasi sistem Anda untuk menjalankan OpenShot dengan sukses."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:157
+#: ../installation.rst:196
 msgid "Navigate to *chrome://os-settings/crostini* (Copy/Paste)"
 msgstr "Buka *chrome://os-settings/crostini* (Salin/Tempel)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:158
-msgid "Under \"Linux (Beta)\" select \"Turn On\". Default values are fine."
-msgstr "Di bawah \"Linux (Beta)\" pilih \"Nyalakan\". Nilai default sudah cukup."
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:160
+#: ../installation.rst:197
 msgid ""
-"When the Terminal appears (i.e. black window), Copy/Paste the following "
-"command:"
+"Under :guilabel:`Linux development environment`, select :guilabel:`Set up`."
 msgstr ""
-"Saat Terminal muncul (misalnya jendela hitam), Salin/Tempel perintah "
-"berikut:"
+"Di bawah :guilabel:`Lingkungan pengembangan Linux`, pilih "
+":guilabel:`Siapkan`."
+
+#: ../installation.rst:198
+msgid "When the Terminal appears, run:"
+msgstr "Saat Terminal muncul, jalankan:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:160
-msgid ""
-"``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
-msgstr ""
-"``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:163
+#: ../installation.rst:205
 msgid "Previous Versions"
 msgstr "Versi Sebelumnya"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:165
+#: ../installation.rst:207
 msgid ""
 "To download old versions of OpenShot Video Editor, you can visit "
 "https://github.com/OpenShot/openshot-qt/tags. Click on the version number "
@@ -313,7 +410,7 @@ msgstr ""
 "komputer Anda, dan ikuti petunjuk instalasi di atas."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:170
+#: ../installation.rst:212
 msgid ""
 "NOTE: Projects (\\*.osp) made with newer versions of OpenShot Video Editor "
 "might not support older versions."
@@ -322,86 +419,262 @@ msgstr ""
 "yang lebih baru mungkin tidak didukung oleh versi yang lebih lama."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:173
+#: ../installation.rst:215
 msgid "Uninstall"
 msgstr "Copot pemasangan"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:175
+#: ../installation.rst:217
 msgid ""
-"To fully uninstall OpenShot from your system, you must **manually delete** "
-"the ``.openshot_qt`` folder: ``~/.openshot_qt/`` or "
-"``C:\\Users\\USERNAME\\.openshot_qt\\``, which contains all settings and "
-"files used by OpenShot. Be sure to **backup** any recovery files of your "
-"existing projects first (\\*.osp files). Please see "
-":ref:`preferences_reset_ref` for instructions on clearing the previous "
-"``openshot.settings`` file (for a clean install with **default "
-"preferences**)."
+"Remove OpenShot using the method you used to install it. You do not need to "
+"delete your projects or media. Preferences and recovery files may remain "
+"after uninstalling. If you also want to remove those, first back up any "
+"recovery files you need, then see :ref:`preferences_reset_ref` for the "
+"settings folder location."
 msgstr ""
-"Untuk menghapus OpenShot sepenuhnya dari sistem Anda, Anda harus **menghapus"
-" secara manual** folder ``.openshot_qt``: ``~/.openshot_qt/`` atau "
-"``C:\\Users\\USERNAME\\.openshot_qt\\``, yang berisi semua pengaturan dan "
-"file yang digunakan oleh OpenShot. Pastikan untuk **mencadangkan** file "
-"pemulihan dari proyek Anda yang ada terlebih dahulu (file \\*.osp). Silakan "
-"lihat :ref:`preferences_reset_ref` untuk petunjuk menghapus file "
-"``openshot.settings`` sebelumnya (untuk instalasi bersih dengan **preferensi"
-" default**)."
+"Hapus OpenShot menggunakan metode yang Anda gunakan untuk menginstalnya. "
+"Anda tidak perlu menghapus proyek atau media Anda. Preferensi dan file "
+"pemulihan mungkin tetap ada setelah penghapusan. Jika Anda juga ingin "
+"menghapusnya, cadangkan terlebih dahulu file pemulihan yang Anda perlukan, "
+"lalu lihat :ref:`preferences_reset_ref` untuk lokasi folder pengaturan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:182
+#: ../installation.rst:222
 msgid "Windows"
 msgstr "Windows"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:184
-msgid "Open **Control Panel** from the Start menu"
-msgstr "Buka **Control Panel** dari menu Start"
+#: ../installation.rst:224
+msgid "Open **Settings** from the Start menu"
+msgstr "Buka **Pengaturan** dari menu Mulai"
+
+#: ../installation.rst:225
+msgid "Go to **Apps** and find OpenShot Video Editor"
+msgstr "Buka **Aplikasi** dan cari OpenShot Video Editor"
+
+#: ../installation.rst:226
+msgid ""
+"Choose **Uninstall** (works for both the Store version and the regular "
+"installer)"
+msgstr ""
+"Pilih **Copot pemasangan** (berfungsi untuk versi Store maupun penginstal "
+"biasa)"
+
+#: ../installation.rst:228
+msgid ""
+"For a portable installation, delete the folder where you installed OpenShot."
+msgstr "Untuk instalasi portabel, hapus folder tempat Anda memasang OpenShot."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:185
-msgid "Click on **Programs and Features**"
-msgstr "Klik pada **Programs and Features**"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:186
-msgid "Select OpenShot Video Editor, then click **Uninstall**"
-msgstr "Pilih OpenShot Video Editor, lalu klik **Copot pemasangan**"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:191
+#: ../installation.rst:233
 msgid "Open **Finder** and go to **Applications**"
 msgstr "Buka **Finder** dan pergi ke **Applications**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:192
+#: ../installation.rst:234
 msgid "Drag the OpenShot Video Editor icon to the **Trash** in the Dock"
 msgstr "Seret ikon OpenShot Video Editor ke **Trash** di Dock"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:193
+#: ../installation.rst:235
 msgid "Right-click **Trash** and choose **Empty Trash**"
 msgstr "Klik kanan pada **Trash** dan pilih **Empty Trash**"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:196
-msgid "Ubuntu (Linux)"
-msgstr "Ubuntu (Linux)"
+#: ../installation.rst:238
+msgid "Linux"
+msgstr "Linux"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:198
-msgid "Open up **Files**"
-msgstr "Buka **Files**"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:199
-msgid "Locate the ``*.AppImage`` and delete the file"
-msgstr "Temukan file ``*.AppImage`` dan hapus file tersebut"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:200
+#: ../installation.rst:240
 msgid ""
-"OR click Activities, Right-click on OpenShot Video Editor icon, and choose "
-"**Remove AppImage from System**"
+"**Snap:** remove it in your software manager, or run ``sudo snap remove "
+"openshot-qt``."
 msgstr ""
-"ATAU klik Activities, klik kanan pada ikon OpenShot Video Editor, dan pilih "
-"**Remove AppImage from System**"
+"**Snap:** hapus melalui pengelola perangkat lunak Anda, atau jalankan ``sudo"
+" snap remove openshot-qt``."
+
+#: ../installation.rst:241
+msgid ""
+"**AppImage:** delete the ``*.AppImage`` file. If you used AppImageLauncher, "
+"choose **Remove AppImage from System**."
+msgstr ""
+"**AppImage:** hapus file ``*.AppImage``. Jika Anda menggunakan "
+"AppImageLauncher, pilih **Hapus AppImage dari Sistem**."
+
+#: ../installation.rst:242
+msgid ""
+"**PPA or distribution package:** remove OpenShot in your package manager, or"
+" run ``sudo apt remove openshot-qt`` on Ubuntu."
+msgstr ""
+"**PPA atau paket distribusi:** hapus OpenShot melalui pengelola paket Anda, "
+"atau jalankan ``sudo apt remove openshot-qt`` di Ubuntu."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you are upgrading from a previous version of OpenShot or are experiencing"
+#~ " a crash or error message after launching OpenShot, please see "
+#~ ":ref:`preferences_reset_ref` for instructions on clearing the previous "
+#~ "``openshot.settings`` file (for a clean install with **default "
+#~ "preferences**)."
+#~ msgstr ""
+#~ "Jika Anda meningkatkan dari versi OpenShot sebelumnya atau mengalami crash "
+#~ "atau pesan kesalahan setelah meluncurkan OpenShot, silakan lihat "
+#~ ":ref:`preferences_reset_ref` untuk petunjuk menghapus file "
+#~ "``openshot.settings`` sebelumnya (untuk instalasi bersih dengan **preferensi"
+#~ " default**)."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Download the Windows installer from the `official download page "
+#~ "<https://www.openshot.org/download/>`_ (the download page contains both "
+#~ "64-bit and 32-bit versions), double click it, and follow the directions on "
+#~ "screen. Once completed, OpenShot will be installed and available in your "
+#~ "Start menu."
+#~ msgstr ""
+#~ "Unduh penginstal Windows dari `halaman unduhan resmi "
+#~ "<https://www.openshot.org/download/>`_ (halaman unduhan berisi versi 64-bit "
+#~ "dan 32-bit), klik dua kali, dan ikuti petunjuk di layar. Setelah selesai, "
+#~ "OpenShot akan terpasang dan tersedia di menu Start Anda."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you need to install OpenShot on Windows without Administrator "
+#~ "permissions, we also support a portable installation process. Download the "
+#~ "Windows installer from the `official download page "
+#~ "<https://www.openshot.org/download/>`_, open the command prompt, and type "
+#~ "the following commands:"
+#~ msgstr ""
+#~ "Jika Anda perlu menginstal OpenShot di Windows tanpa izin Administrator, "
+#~ "kami juga mendukung proses instalasi portabel. Unduh penginstal Windows dari"
+#~ " `halaman unduhan resmi <https://www.openshot.org/download/>`_, buka command"
+#~ " prompt, dan ketik perintah berikut:"
+
+#~ msgid ""
+#~ "The current Mac download is built for Intel Macs. On an Apple Silicon Mac, "
+#~ "you can run this Intel version using Rosetta. A native Apple Silicon version"
+#~ " is not currently available."
+#~ msgstr ""
+#~ "Unduhan Mac saat ini dibuat untuk Mac Intel. Pada Mac Apple Silicon, Anda "
+#~ "dapat menjalankan versi Intel ini menggunakan Rosetta. Versi native Apple "
+#~ "Silicon saat ini belum tersedia."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Most Linux distributions have a version of OpenShot in their software "
+#~ "repositories, which can be installed using your package manager / software "
+#~ "store. However, these packaged versions are often very outdated (be sure to "
+#~ "check the version number: :guilabel:`Help→About OpenShot`). For this reason,"
+#~ " we recommend installing an AppImage from the `official download page "
+#~ "<https://www.openshot.org/download/>`_."
+#~ msgstr ""
+#~ "Sebagian besar distribusi Linux memiliki versi OpenShot di repositori "
+#~ "perangkat lunak mereka, yang dapat diinstal menggunakan manajer paket / toko"
+#~ " perangkat lunak Anda. Namun, versi paket ini seringkali sangat usang "
+#~ "(pastikan untuk memeriksa nomor versi: :guilabel:`Help→About OpenShot`). "
+#~ "Oleh karena itu, kami menyarankan menginstal AppImage dari `halaman unduhan "
+#~ "resmi <https://www.openshot.org/download/>`_."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please verify that the ``libfuse2`` library is installed, which is required "
+#~ "to mount and read an AppImage. On newer versions of Ubuntu (i.e. 22.04+), "
+#~ "``libfuse2`` is not installed by default. You can install it with the "
+#~ "following command:"
+#~ msgstr ""
+#~ "Harap pastikan bahwa perpustakaan ``libfuse2`` sudah terpasang, yang "
+#~ "diperlukan untuk memasang dan membaca AppImage. Pada versi Ubuntu yang lebih"
+#~ " baru (misalnya 22.04+), ``libfuse2`` tidak terpasang secara default. Anda "
+#~ "dapat menginstalnya dengan perintah berikut:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you plan on using OpenShot often, you will probably want an integrated "
+#~ "launcher for our AppImage. We recommend using AppImageLauncher, which is the"
+#~ " officially supported way to launch (and manage) AppImage files on your "
+#~ "Linux desktop. If you are on a Debian-based distro (Ubuntu, Mint, etc...), "
+#~ "there is an official AppImageLauncher PPA:"
+#~ msgstr ""
+#~ "Jika Anda berencana menggunakan OpenShot sering, Anda mungkin ingin peluncur"
+#~ " terintegrasi untuk AppImage kami. Kami merekomendasikan menggunakan "
+#~ "AppImageLauncher, yang merupakan cara resmi untuk meluncurkan (dan "
+#~ "mengelola) file AppImage di desktop Linux Anda. Jika Anda menggunakan distro"
+#~ " berbasis Debian (Ubuntu, Mint, dll...), ada PPA resmi AppImageLauncher:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "For Debian-based Linux distributions (Ubuntu, Mint, etc...), we also have a "
+#~ "PPA (Personal Package Archive), which adds our official OpenShot software "
+#~ "repository to your package manager, making it possible to install our latest"
+#~ " version, without relying on our AppImages."
+#~ msgstr ""
+#~ "Untuk distribusi Linux berbasis Debian (Ubuntu, Mint, dll...), kami juga "
+#~ "memiliki PPA (Personal Package Archive), yang menambahkan repositori "
+#~ "perangkat lunak resmi OpenShot ke manajer paket Anda, sehingga memungkinkan "
+#~ "untuk menginstal versi terbaru kami tanpa bergantung pada AppImage kami."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Under \"Linux (Beta)\" select \"Turn On\". Default values are fine."
+#~ msgstr "Di bawah \"Linux (Beta)\" pilih \"Nyalakan\". Nilai default sudah cukup."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "When the Terminal appears (i.e. black window), Copy/Paste the following "
+#~ "command:"
+#~ msgstr ""
+#~ "Saat Terminal muncul (misalnya jendela hitam), Salin/Tempel perintah "
+#~ "berikut:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
+#~ msgstr ""
+#~ "``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "To fully uninstall OpenShot from your system, you must **manually delete** "
+#~ "the ``.openshot_qt`` folder: ``~/.openshot_qt/`` or "
+#~ "``C:\\Users\\USERNAME\\.openshot_qt\\``, which contains all settings and "
+#~ "files used by OpenShot. Be sure to **backup** any recovery files of your "
+#~ "existing projects first (\\*.osp files). Please see "
+#~ ":ref:`preferences_reset_ref` for instructions on clearing the previous "
+#~ "``openshot.settings`` file (for a clean install with **default "
+#~ "preferences**)."
+#~ msgstr ""
+#~ "Untuk menghapus OpenShot sepenuhnya dari sistem Anda, Anda harus **menghapus"
+#~ " secara manual** folder ``.openshot_qt``: ``~/.openshot_qt/`` atau "
+#~ "``C:\\Users\\USERNAME\\.openshot_qt\\``, yang berisi semua pengaturan dan "
+#~ "file yang digunakan oleh OpenShot. Pastikan untuk **mencadangkan** file "
+#~ "pemulihan dari proyek Anda yang ada terlebih dahulu (file \\*.osp). Silakan "
+#~ "lihat :ref:`preferences_reset_ref` untuk petunjuk menghapus file "
+#~ "``openshot.settings`` sebelumnya (untuk instalasi bersih dengan **preferensi"
+#~ " default**)."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Open **Control Panel** from the Start menu"
+#~ msgstr "Buka **Control Panel** dari menu Start"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Click on **Programs and Features**"
+#~ msgstr "Klik pada **Programs and Features**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Select OpenShot Video Editor, then click **Uninstall**"
+#~ msgstr "Pilih OpenShot Video Editor, lalu klik **Copot pemasangan**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Ubuntu (Linux)"
+#~ msgstr "Ubuntu (Linux)"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Open up **Files**"
+#~ msgstr "Buka **Files**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Locate the ``*.AppImage`` and delete the file"
+#~ msgstr "Temukan file ``*.AppImage`` dan hapus file tersebut"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OR click Activities, Right-click on OpenShot Video Editor icon, and choose "
+#~ "**Remove AppImage from System**"
+#~ msgstr ""
+#~ "ATAU klik Activities, klik kanan pada ikon OpenShot Video Editor, dan pilih "
+#~ "**Remove AppImage from System**"

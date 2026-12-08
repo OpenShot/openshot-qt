@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../doc/agent_cli.rst:6
+#: ../agent_cli.rst:6
 msgid "Command Line Interface"
 msgstr "কমান্ড লাইন ইন্টারফেস"
 
-#: ../doc/agent_cli.rst:8
+#: ../agent_cli.rst:8
 msgid ""
 "Bring OpenShot into your command-line workflow. Import footage, trim and "
 "arrange clips, apply effects, animate properties with keyframes, and export "
@@ -36,7 +36,7 @@ msgstr ""
 "পুনরাবৃত্ত প্রকল্পের জন্য স্ক্রিপ্ট লিখুন, অথবা একটি AI এজেন্টকে ভিডিও সংকলন"
 " এবং পরিমার্জন করতে সাহায্য করতে দিন।"
 
-#: ../doc/agent_cli.rst:13
+#: ../agent_cli.rst:13
 msgid ""
 "The command line works with the same projects as the editor. You can control"
 " an open editor and review changes as you go, or work in a **headless "
@@ -51,11 +51,11 @@ msgstr ""
 "ইতিহাস, এবং এক্সপোর্ট কাজ। যখন খুশি পরবর্তীতে সম্পাদনা চালিয়ে যেতে এটি "
 "``.osp`` প্রকল্প হিসেবে সংরক্ষণ করুন।"
 
-#: ../doc/agent_cli.rst:20
+#: ../agent_cli.rst:20
 msgid "Getting started"
 msgstr "শুরু করা"
 
-#: ../doc/agent_cli.rst:22
+#: ../agent_cli.rst:22
 msgid ""
 "Use your installed OpenShot executable followed by ``--cli``. Start with "
 "``intro`` for a short guide to sessions, editing, animation, and saving, or "
@@ -69,15 +69,15 @@ msgstr ""
 "করুন। এই কমান্ডগুলোর জন্য সক্রিয় সেশন প্রয়োজন হয় না। নিচের উদাহরণগুলো "
 "OpenShot এর এমন একটি বিল্ড প্রয়োজন যা কমান্ড-লাইন সম্পাদনা অন্তর্ভুক্ত করে।"
 
-#: ../doc/agent_cli.rst:30
+#: ../agent_cli.rst:30
 msgid "Linux AppImage"
 msgstr "লিনাক্স AppImage"
 
-#: ../doc/agent_cli.rst:32
+#: ../agent_cli.rst:32
 msgid "From the directory containing your downloaded AppImage::"
 msgstr "আপনার ডাউনলোড করা AppImage থাকা ডিরেক্টরি থেকে::"
 
-#: ../doc/agent_cli.rst:37
+#: ../agent_cli.rst:37
 msgid ""
 "Replace ``OpenShot.AppImage`` with your downloaded filename. If "
 "**AppImageLauncher** shows desktop integration dialogs, set "
@@ -87,13 +87,13 @@ msgstr ""
 "**AppImageLauncher** ডেস্কটপ ইন্টিগ্রেশন ডায়ালগ দেখায়, তাহলে কমান্ড "
 "চালানোর আগে ``APPIMAGELAUNCHER_DISABLE=1`` সেট করুন::"
 
-#: ../doc/agent_cli.rst:43
+#: ../agent_cli.rst:43
 msgid "For scripts or repeated commands, set it once in your current shell::"
 msgstr ""
 "স্ক্রিপ্ট বা পুনরাবৃত্ত কমান্ডের জন্য, এটি আপনার বর্তমান শেলে একবার সেট "
 "করুন::"
 
-#: ../doc/agent_cli.rst:48
+#: ../agent_cli.rst:48
 msgid ""
 "The variable must be set before launching the AppImage: AppImageLauncher can"
 " intercept it before OpenShot receives ``--cli``. Relative media paths and "
@@ -105,16 +105,16 @@ msgstr ""
 "``@batch.json`` ফাইলগুলি আপনার কাজের ডিরেক্টরি থেকে সমাধান করা হয়। এর সেশন "
 "বা এক্সপোর্ট চলাকালীন AppImage ফাইলটি উপলব্ধ রাখুন।"
 
-#: ../doc/agent_cli.rst:54
+#: ../agent_cli.rst:54
 msgid "Linux Snap"
 msgstr "লিনাক্স Snap"
 
-#: ../doc/agent_cli.rst:56
+#: ../agent_cli.rst:56
 msgid "For the `OpenShot Snap <https://snapcraft.io/openshot-qt>`_, use::"
 msgstr ""
 "`OpenShot Snap <https://snapcraft.io/openshot-qt>`_ এর জন্য, ব্যবহার করুন::"
 
-#: ../doc/agent_cli.rst:62
+#: ../agent_cli.rst:62
 msgid ""
 "Snap's file permissions apply to command-line editing too. Keep media, "
 "projects, and exports in locations the Snap can access, such as your home "
@@ -126,11 +126,11 @@ msgstr ""
 "আপনার হোম ফোল্ডার। বাহ্যিক ড্রাইভে অ্যাক্সেস দিতে, removable-media অনুমতি "
 "সংযুক্ত করুন::"
 
-#: ../doc/agent_cli.rst:69
+#: ../agent_cli.rst:69
 msgid "Windows"
 msgstr "উইন্ডোজ"
 
-#: ../doc/agent_cli.rst:73
+#: ../agent_cli.rst:73
 msgid ""
 "**Use openshot-qt-cmd.exe for command-line editing on Windows.** This "
 "console executable displays command results, help, and errors in your "
@@ -144,11 +144,11 @@ msgstr ""
 "টার্মিনালে স্ট্যান্ডার্ড আউটপুট দেখায় না, ফলে কমান্ডগুলো দৃশ্যমান "
 "প্রতিক্রিয়া ছাড়া থাকে এবং CLI ব্যবহার করা কঠিন হয়।"
 
-#: ../doc/agent_cli.rst:79
+#: ../agent_cli.rst:79
 msgid "In PowerShell, from the OpenShot installation directory::"
 msgstr "PowerShell এ, OpenShot ইনস্টলেশন ডিরেক্টরি থেকে::"
 
-#: ../doc/agent_cli.rst:85
+#: ../agent_cli.rst:85
 msgid ""
 "If you are in a different directory, use the full path to ``openshot-qt-"
 "cmd.exe``. Keep ``--cli`` after the executable name."
@@ -156,19 +156,19 @@ msgstr ""
 "যদি আপনি অন্য ডিরেক্টরিতে থাকেন, তাহলে ``openshot-qt-cmd.exe`` এর পূর্ণ পথ "
 "ব্যবহার করুন। এক্সিকিউটেবল নামের পরে ``--cli`` রাখুন।"
 
-#: ../doc/agent_cli.rst:89
+#: ../agent_cli.rst:89
 msgid "macOS"
 msgstr "ম্যাকওএস"
 
-#: ../doc/agent_cli.rst:91
+#: ../agent_cli.rst:91
 msgid "For an installation in Applications::"
 msgstr "Applications এ ইনস্টলেশনের জন্য::"
 
-#: ../doc/agent_cli.rst:97
+#: ../agent_cli.rst:97
 msgid "Finding commands"
 msgstr "কমান্ড খোঁজা"
 
-#: ../doc/agent_cli.rst:99
+#: ../agent_cli.rst:99
 msgid ""
 "Throughout this guide, ``openshot-cli`` is shorthand for your installation's"
 " command above, such as ``snap run openshot-qt --cli`` or "
@@ -182,7 +182,21 @@ msgstr ""
 " থেকে চালানোর সময়, OpenShot এর পাইথন পরিবেশে ``python3 src/launch.py "
 "--cli`` ব্যবহার করুন।"
 
-#: ../doc/agent_cli.rst:105
+#: ../agent_cli.rst:105
+msgid ""
+"Examples with inline JSON and ``\\`` line continuations use Bash syntax. In "
+"PowerShell, use the Windows executable shown above; for longer JSON values, "
+"save them in a file and pass ``--json \"@edits.json\"`` to avoid shell "
+"quoting differences. Replace example paths, object IDs, and layer numbers "
+"with your own."
+msgstr ""
+"ইনলাইন JSON এবং ``\\`` লাইন অব্যাহতির উদাহরণগুলো Bash সিনট্যাক্স ব্যবহার "
+"করে। PowerShell এ, উপরে প্রদর্শিত Windows এক্সিকিউটেবল ব্যবহার করুন; দীর্ঘ "
+"JSON মানের জন্য, সেগুলো একটি ফাইলে সংরক্ষণ করুন এবং শেল কোটিং পার্থক্য "
+"এড়াতে ``--json \"@edits.json\"`` পাস করুন। উদাহরণ পথ, অবজেক্ট আইডি, এবং "
+"লেয়ার নম্বর আপনার নিজের সাথে প্রতিস্থাপন করুন।"
+
+#: ../agent_cli.rst:109
 msgid ""
 "Bare ``--cli``, ``--cli help``, and ``--cli --help`` show the same overview."
 " Help becomes more specific as you navigate commands::"
@@ -190,7 +204,7 @@ msgstr ""
 "শুধুমাত্র ``--cli``, ``--cli help``, এবং ``--cli --help`` একই ওভারভিউ "
 "দেখায়। কমান্ডগুলো অনুসরণ করার সাথে সাথে সাহায্য আরও নির্দিষ্ট হয়::"
 
-#: ../doc/agent_cli.rst:117
+#: ../agent_cli.rst:121
 msgid ""
 "Group help explains workflows with examples; operation help describes "
 "arguments and behavior. ``--help`` is equivalent to trailing ``help``. All "
@@ -200,7 +214,7 @@ msgstr ""
 "এবং আচরণ বর্ণনা করে। ``--help`` শেষের ``help`` এর সমতুল্য। সব সাহায্য কমান্ড"
 " সম্পাদনা সেশন ছাড়াই কাজ করে।"
 
-#: ../doc/agent_cli.rst:121
+#: ../agent_cli.rst:125
 msgid ""
 "``effects list`` shows the available effects with short descriptions. Effect"
 " help explains their properties, defaults, choices, and ranges. ``effects "
@@ -213,11 +227,11 @@ msgstr ""
 "ক্লিপ আইডি সহ। ক্লাস নাম, প্রদর্শন নাম, এবং আন্ডারস্কোর ছদ্মনাম একই ইফেক্ট "
 "চিহ্নিত করে।"
 
-#: ../doc/agent_cli.rst:127
+#: ../agent_cli.rst:131
 msgid "Working with scripts and AI agents"
 msgstr "স্ক্রিপ্ট এবং AI এজেন্টের সাথে কাজ করা"
 
-#: ../doc/agent_cli.rst:129
+#: ../agent_cli.rst:133
 msgid ""
 "AI coding agents such as **Codex** and **Claude Code** can use the CLI to "
 "inspect and edit OpenShot projects through terminal commands. Give your "
@@ -233,7 +247,7 @@ msgstr ""
 "আউটপুট অবস্থান। শুরু করার আগে এটি ``--cli intro`` পড়তে বলুন। একই কমান্ড "
 "আপনি নিজে টাইপ করলে বা স্ক্রিপ্ট থেকে চালালে কাজ করে।"
 
-#: ../doc/agent_cli.rst:136
+#: ../agent_cli.rst:140
 msgid ""
 "Start with ``intro``, then use command-specific help as needed. A useful "
 "workflow is to select a session, inspect the project, make a small set of "
@@ -248,7 +262,7 @@ msgstr ""
 "আইডি এবং ফলাফল সরাসরি ব্যবহার করতে পারে, স্ক্রিন আউটপুট ব্যাখ্যা করার "
 "পরিবর্তে।"
 
-#: ../doc/agent_cli.rst:141
+#: ../agent_cli.rst:145
 msgid ""
 "**Inspect before editing.** Use returned IDs and property information "
 "instead of guessing names, track numbers, or timing. Select a session "
@@ -258,7 +272,7 @@ msgstr ""
 "পরিবর্তে ফেরত আসা আইডি এবং প্রপার্টি তথ্য ব্যবহার করুন। একাধিক প্রকল্প খোলা "
 "থাকলে স্পষ্টভাবে একটি সেশন নির্বাচন করুন।"
 
-#: ../doc/agent_cli.rst:144
+#: ../agent_cli.rst:148
 msgid ""
 "**Group repeated edits.** Use ``edit apply`` for a sequence of changes or "
 "``edit bulk`` to apply a template to selected clips. Validate with ``--dry-"
@@ -268,7 +282,7 @@ msgstr ""
 "apply`` ব্যবহার করুন অথবা নির্বাচিত ক্লিপে একটি টেমপ্লেট প্রয়োগ করতে ``edit"
 " bulk`` ব্যবহার করুন। ব্যাচ প্রয়োগের আগে ``--dry-run`` দিয়ে যাচাই করুন।"
 
-#: ../doc/agent_cli.rst:147
+#: ../agent_cli.rst:151
 msgid ""
 "**Check animation.** Choose a coordinate space, start with a few keyframes, "
 "and use easing presets for familiar motion. ``keyframe preview`` samples the"
@@ -281,7 +295,7 @@ msgstr ""
 " দেখতে পারেন। রেন্ডার করা গতিও পর্যালোচনা করুন; একটি কন্টাক্ট শীট একা "
 "অ্যানিমেশন কেমন লাগে তা দেখাতে পারে না।"
 
-#: ../doc/agent_cli.rst:151
+#: ../agent_cli.rst:155
 msgid ""
 "**Save and follow exports.** Save the project explicitly and check the "
 "export job's status before treating an output as complete. If a request "
@@ -292,26 +306,26 @@ msgstr ""
 "করুন। যদি একটি অনুরোধ সময়সীমা অতিক্রম করে, সম্পাদনা পুনরায় করার আগে তার "
 "অবস্থা পরীক্ষা করুন।"
 
-#: ../doc/agent_cli.rst:155
+#: ../agent_cli.rst:159
 msgid ""
 "The sections below explain these workflows and their timing conventions."
 msgstr ""
 "নিচের বিভাগগুলি এই ওয়ার্কফ্লো এবং তাদের সময় নির্ধারণের নিয়মাবলী ব্যাখ্যা "
 "করে।"
 
-#: ../doc/agent_cli.rst:158
+#: ../agent_cli.rst:162
 msgid "Sessions and outputs"
 msgstr "সেশন এবং আউটপুট"
 
-#: ../doc/agent_cli.rst:161
+#: ../agent_cli.rst:165
 msgid "Starting or finding a session"
 msgstr "একটি সেশন শুরু করা বা খোঁজা"
 
-#: ../doc/agent_cli.rst:163
+#: ../agent_cli.rst:167
 msgid "Start one headless session (without an editor window)::"
 msgstr "একটি হেডলেস সেশন শুরু করুন (সম্পাদকের উইন্ডো ছাড়া)::"
 
-#: ../doc/agent_cli.rst:167
+#: ../agent_cli.rst:171
 msgid ""
 "To open an existing project at startup, add ``--project "
 "\"/path/project.osp\"``. The successful JSON response contains "
@@ -323,7 +337,7 @@ msgstr ""
 "করুন। যদি OpenShot ইতিমধ্যে চলছে, অথবা আপনি আইডি ভুলে গেছেন, উপলব্ধ সেশনগুলি"
 " খুঁজুন::"
 
-#: ../doc/agent_cli.rst:174
+#: ../agent_cli.rst:178
 msgid ""
 "Choose the session for the project you intend to edit. You do not need to "
 "start a new session for each command."
@@ -331,11 +345,11 @@ msgstr ""
 "আপনি যে প্রকল্পটি সম্পাদনা করতে চান তার জন্য সেশন নির্বাচন করুন। প্রতিটি "
 "কমান্ডের জন্য নতুন সেশন শুরু করার প্রয়োজন নেই।"
 
-#: ../doc/agent_cli.rst:180
+#: ../agent_cli.rst:184
 msgid "Selecting a session"
 msgstr "একটি সেশন নির্বাচন করা"
 
-#: ../doc/agent_cli.rst:184
+#: ../agent_cli.rst:188
 msgid ""
 "**Set OPENSHOT_SESSION once, then run commands normally.** Your terminal "
 "remembers the selected session, so you do not need to pass ``--session`` "
@@ -345,7 +359,7 @@ msgstr ""
 " টার্মিনাল নির্বাচিত সেশনটি মনে রাখে, তাই প্রতিটি কমান্ডে ``--session`` পাস "
 "করার প্রয়োজন নেই। নিচের PowerShell বা Bash উদাহরণ ব্যবহার করুন।"
 
-#: ../doc/agent_cli.rst:188
+#: ../agent_cli.rst:192
 msgid ""
 "Replace ``SESSION_ID`` below with the ``session_id`` returned by ``session "
 "start`` or ``session list``."
@@ -353,15 +367,15 @@ msgstr ""
 "নিচের ``SESSION_ID`` প্রতিস্থাপন করুন ``session start`` বা ``session list`` "
 "দ্বারা ফেরত আসা ``session_id`` দিয়ে।"
 
-#: ../doc/agent_cli.rst:191 ../doc/agent_cli.rst:422
+#: ../agent_cli.rst:195 ../agent_cli.rst:458
 msgid "Windows PowerShell::"
 msgstr "Windows PowerShell::"
 
-#: ../doc/agent_cli.rst:197
+#: ../agent_cli.rst:201
 msgid "Linux Bash::"
 msgstr "Linux Bash::"
 
-#: ../doc/agent_cli.rst:203
+#: ../agent_cli.rst:207
 msgid ""
 "On macOS, use the same ``export`` syntax. For macOS or Snap commands, "
 "substitute your installation's executable from Getting started. The "
@@ -374,7 +388,7 @@ msgstr ""
 "হয়। নতুন টার্মিনালে আবার সেট করুন, অথবা অন্য সেশনে স্যুইচ করার সময় এটি "
 "আপডেট করুন।"
 
-#: ../doc/agent_cli.rst:208
+#: ../agent_cli.rst:212
 msgid ""
 "**The remaining editing and export examples assume OPENSHOT_SESSION is "
 "set.** The next subsection shows how to capture the ID automatically for "
@@ -384,7 +398,7 @@ msgstr ""
 "হয়েছে।** পরবর্তী উপবিভাগটি দেখায় কীভাবে স্ক্রিপ্টের জন্য স্বয়ংক্রিয়ভাবে "
 "আইডি ক্যাপচার করবেন।"
 
-#: ../doc/agent_cli.rst:211
+#: ../agent_cli.rst:215
 msgid ""
 "To target a different session for just one command, use ``--session``. It "
 "overrides ``OPENSHOT_SESSION`` without changing your terminal's selection::"
@@ -393,7 +407,7 @@ msgstr ""
 "ব্যবহার করুন। এটি আপনার টার্মিনালের নির্বাচন পরিবর্তন না করে "
 "``OPENSHOT_SESSION`` ওভাররাইড করে::"
 
-#: ../doc/agent_cli.rst:216
+#: ../agent_cli.rst:220
 msgid ""
 "With a packaged executable, put this override after ``--cli`` and before the"
 " command group: ``--cli --session OTHER_SESSION_ID project get``."
@@ -401,7 +415,7 @@ msgstr ""
 "একটি প্যাকেজড এক্সিকিউটেবল দিয়ে, এই ওভাররাইডটি ``--cli`` এর পরে এবং কমান্ড "
 "গ্রুপের আগে রাখুন: ``--cli --session OTHER_SESSION_ID project get``\\ ।"
 
-#: ../doc/agent_cli.rst:219
+#: ../agent_cli.rst:223
 msgid ""
 "Automatic selection only works when exactly one reachable session exists. If"
 " you see ``session_required``, run ``session list`` and explicitly select "
@@ -415,11 +429,11 @@ msgstr ""
 " এবং নতুন আইডি ব্যবহার করুন। সাহায্য, ``intro`` এবং সেশন আবিষ্কার করার জন্য "
 "নির্বাচিত সেশন প্রয়োজন হয় না।"
 
-#: ../doc/agent_cli.rst:225
+#: ../agent_cli.rst:229
 msgid "Capturing the session ID automatically"
 msgstr "স্বয়ংক্রিয়ভাবে সেশন আইডি ক্যাপচার করা"
 
-#: ../doc/agent_cli.rst:227
+#: ../agent_cli.rst:231
 msgid ""
 "Scripts can read ``result.session_id`` directly from the JSON returned by "
 "``session start`` and set ``OPENSHOT_SESSION`` for subsequent commands. "
@@ -432,16 +446,16 @@ msgstr ""
 "পড়ার প্রয়োজন নেই। ফেরত আসা আইডি ব্যবহার করার আগে নিশ্চিত করুন যে স্টার্টআপ"
 " সফল হয়েছে।"
 
-#: ../doc/agent_cli.rst:232
+#: ../agent_cli.rst:236
 msgid "Windows PowerShell (set the executable path for your installation)::"
 msgstr ""
 "Windows PowerShell (আপনার ইনস্টলেশনের জন্য এক্সিকিউটেবল পাথ সেট করুন)::"
 
-#: ../doc/agent_cli.rst:244
+#: ../agent_cli.rst:248
 msgid "Linux Bash (requires ``jq`` to read JSON)::"
 msgstr "Linux Bash (JSON পড়ার জন্য ``jq`` প্রয়োজন)::"
 
-#: ../doc/agent_cli.rst:256
+#: ../agent_cli.rst:260
 msgid ""
 "The environment variable selects a session for commands launched from this "
 "terminal; it does not change a system-wide setting. Starting a session does "
@@ -455,15 +469,15 @@ msgstr ""
 "``Remove-Item Env:OPENSHOT_SESSION`` অথবা Bash-এ ``unset OPENSHOT_SESSION`` "
 "দিয়ে নির্বাচন পরিষ্কার করুন।"
 
-#: ../doc/agent_cli.rst:263
+#: ../agent_cli.rst:267
 msgid "Showing and stopping a session"
 msgstr "সেশন প্রদর্শন এবং বন্ধ করা"
 
-#: ../doc/agent_cli.rst:265
+#: ../agent_cli.rst:269
 msgid "To show the selected session in the editor::"
 msgstr "সম্পাদকে নির্বাচিত সেশন প্রদর্শন করতে::"
 
-#: ../doc/agent_cli.rst:269
+#: ../agent_cli.rst:273
 msgid ""
 "On a desktop, ``session show`` creates the editor in the same process and "
 "keeps the live project, IDs, history, export jobs, and connection. Repeated "
@@ -471,17 +485,35 @@ msgid ""
 "immediately. Sessions started without a display, or with "
 "``QT_QPA_PLATFORM=offscreen``/``minimal``, cannot later show a desktop "
 "window. For those sessions, save and open the project in a new desktop "
-"session. Once shown, close the session through the editor window."
+"session. Close either kind of session gracefully with::"
 msgstr ""
 "ডেস্কটপে, ``session show`` একই প্রসেসে সম্পাদক তৈরি করে এবং লাইভ প্রকল্প, "
 "আইডি, ইতিহাস, রপ্তানি কাজ এবং সংযোগ বজায় রাখে। বারবার কল করলে বিদ্যমান "
-"উইন্ডোটি সামনে আসে। ``session start --show`` এটি তৎক্ষণাৎ খুলে। ডিসপ্লে "
-"ছাড়া শুরু করা সেশন বা ``QT_QPA_PLATFORM=offscreen``/``minimal`` সহ সেশনগুলি"
-" পরে ডেস্কটপ উইন্ডো দেখাতে পারে না। সেই সেশনগুলির জন্য, প্রকল্প সংরক্ষণ করুন"
-" এবং একটি নতুন ডেস্কটপ সেশনে খুলুন। একবার প্রদর্শিত হলে, সম্পাদক উইন্ডোর "
-"মাধ্যমে সেশন বন্ধ করুন।"
+"উইন্ডোটি সামনে আসে। ``session start --show`` তা অবিলম্বে খুলে। ডিসপ্লে ছাড়া"
+" শুরু হওয়া সেশন বা ``QT_QPA_PLATFORM=offscreen``/``minimal`` সহ সেশনগুলি "
+"পরে ডেস্কটপ উইন্ডো দেখাতে পারে না। সেই সেশনগুলোর জন্য, প্রকল্প সংরক্ষণ করুন "
+"এবং নতুন ডেস্কটপ সেশনে খুলুন। যেকোনো ধরনের সেশন সুন্দরভাবে বন্ধ করুন::"
 
-#: ../doc/agent_cli.rst:277
+#: ../agent_cli.rst:283
+msgid ""
+"Closing refuses unsaved edits and active exports. Save first, supply "
+"``--save``, or use ``--discard`` to intentionally discard edits. ``--save`` "
+"and ``--discard`` cannot be combined. Closing follows the application's "
+"normal cleanup, including window settings, playback resources, lock files, "
+"and session discovery records. The response acknowledges the scheduled "
+"close; the session disappears when Qt finishes shutting down. ``session "
+"stop`` remains available for headless sessions."
+msgstr ""
+"বন্ধ করার সময় সংরক্ষিত নয় এমন সম্পাদনা এবং সক্রিয় রপ্তানি প্রত্যাখ্যাত "
+"হয়। প্রথমে সংরক্ষণ করুন, ``--save`` ব্যবহার করুন, অথবা ইচ্ছাকৃতভাবে "
+"সম্পাদনা বাতিল করতে ``--discard`` ব্যবহার করুন। ``--save`` এবং ``--discard``"
+" একসাথে ব্যবহার করা যায় না। বন্ধ করার সময় অ্যাপ্লিকেশনের স্বাভাবিক ক্লিনআপ"
+" অনুসরণ করে, যার মধ্যে উইন্ডো সেটিংস, প্লেব্যাক রিসোর্স, লক ফাইল এবং সেশন "
+"আবিষ্কার রেকর্ড অন্তর্ভুক্ত। প্রতিক্রিয়া নির্ধারিত বন্ধকরণ স্বীকার করে; Qt "
+"শাটডাউন শেষ করলে সেশন অদৃশ্য হয়ে যায়। হেডলেস সেশনের জন্য ``session stop`` "
+"উপলব্ধ থাকে।"
+
+#: ../agent_cli.rst:290
 msgid ""
 "Global options (``--session``, ``--timeout``) go before the command. "
 "``session serve`` stays in the foreground for supervisors; ``session start``"
@@ -495,11 +527,11 @@ msgstr ""
 "এমন পরিবর্তন এবং সক্রিয় রপ্তানি প্রত্যাখ্যান করে। শুধুমাত্র ইচ্ছাকৃতভাবে "
 "সংরক্ষিত নয় এমন সম্পাদনা বাতিল করতে ``--discard`` ব্যবহার করুন।"
 
-#: ../doc/agent_cli.rst:283
+#: ../agent_cli.rst:296
 msgid "Command output"
 msgstr "কমান্ড আউটপুট"
 
-#: ../doc/agent_cli.rst:285
+#: ../agent_cli.rst:298
 msgid ""
 "Results are JSON on stdout, except the default text timeline view. Errors "
 "are JSON on stderr with exit status 1; argument-parser errors exit 2. "
@@ -517,7 +549,7 @@ msgstr ""
 "থেকে লগগুলি তাদের রেজিস্ট্রি রেকর্ডের পাশে থাকে। ``OPENSHOT_SESSION_DIR`` "
 "ডিফল্ট ``~/.openshot_qt/sessions`` ডিরেক্টরি ওভাররাইড করে।"
 
-#: ../doc/agent_cli.rst:292
+#: ../agent_cli.rst:305
 msgid ""
 "Sessions accept commands locally on your computer. Keep the session registry"
 " private, since it contains the credentials used to access your editing "
@@ -529,11 +561,11 @@ msgstr ""
 "শংসাপত্র থাকে। রপ্তানি একটি স্ন্যাপশট থেকে কাজ করে, তাই একটি কাজ চলাকালীন "
 "আপনি সম্পাদনা চালিয়ে যেতে পারেন।"
 
-#: ../doc/agent_cli.rst:297
+#: ../agent_cli.rst:310
 msgid "Opening and saving projects"
 msgstr "প্রকল্প খোলা এবং সংরক্ষণ"
 
-#: ../doc/agent_cli.rst:299
+#: ../agent_cli.rst:312
 msgid ""
 "An OpenShot project (``.osp``) stores your editable timeline. Exporting "
 "creates a finished video; saving the project lets you return to its clips, "
@@ -545,15 +577,15 @@ msgstr ""
 " ইফেক্ট এবং কীফ্রেমে ফিরে যেতে পারবেন। ভিডিও রপ্তানি করার সময়ও আপনার "
 "প্রকল্প আলাদাভাবে সংরক্ষণ করুন।"
 
-#: ../doc/agent_cli.rst:304
+#: ../agent_cli.rst:317
 msgid "Opening a project"
 msgstr "একটি প্রকল্প খোলা"
 
-#: ../doc/agent_cli.rst:306
+#: ../agent_cli.rst:319
 msgid "Start a session with an existing project::"
 msgstr "একটি বিদ্যমান প্রকল্প দিয়ে একটি সেশন শুরু করুন::"
 
-#: ../doc/agent_cli.rst:310
+#: ../agent_cli.rst:323
 msgid ""
 "Add ``--show`` to open its editor window too. To use an editor that is "
 "already running, find it with ``session list``. Set ``OPENSHOT_SESSION`` to "
@@ -564,7 +596,7 @@ msgstr ""
 "করুন তার ফেরত দেওয়া সেশন আইডিতে, তারপর একটি প্রকল্প খুলুন বা পরিদর্শন "
 "করুন::"
 
-#: ../doc/agent_cli.rst:317
+#: ../agent_cli.rst:330
 msgid ""
 "Replace the example path with your own, and quote paths containing spaces. "
 "``project open`` replaces the selected session's current project. It refuses"
@@ -580,7 +612,7 @@ msgstr ""
 " করুন। CLI এর মাধ্যমে খোলা হলে ইন্টারেক্টিভ মিসিং-মিডিয়া ডায়ালগ দেখায় না,"
 " তাই প্রকল্পের সোর্স মিডিয়া উপলব্ধ রাখুন।"
 
-#: ../doc/agent_cli.rst:323
+#: ../agent_cli.rst:336
 msgid ""
 "For a new, empty project, use ``session start`` without ``--project``, then "
 "import media and add clips as described under Editing."
@@ -589,11 +621,11 @@ msgstr ""
 "ব্যবহার করুন, তারপর মিডিয়া আমদানি করুন এবং সম্পাদনার অধীনে বর্ণিত ক্লিপ যোগ"
 " করুন।"
 
-#: ../doc/agent_cli.rst:327
+#: ../agent_cli.rst:340
 msgid "Saving a project or a copy"
 msgstr "একটি প্রকল্প বা একটি কপি সংরক্ষণ"
 
-#: ../doc/agent_cli.rst:329
+#: ../agent_cli.rst:342
 msgid ""
 "Save to a new file, or create a separate version before making more "
 "changes::"
@@ -601,25 +633,45 @@ msgstr ""
 "একটি নতুন ফাইলে সংরক্ষণ করুন, অথবা আরও পরিবর্তন করার আগে একটি পৃথক সংস্করণ "
 "তৈরি করুন::"
 
-#: ../doc/agent_cli.rst:333
+#: ../agent_cli.rst:346
 msgid "To update an existing file, explicitly allow replacement::"
 msgstr "একটি বিদ্যমান ফাইল আপডেট করতে, স্পষ্টভাবে প্রতিস্থাপন অনুমোদন করুন::"
 
-#: ../doc/agent_cli.rst:337
+#: ../agent_cli.rst:350
 msgid ""
 "Always supply the destination path. Saving an ``.osp`` does not package all "
 "your source footage into that file; keep the referenced media available when"
-" moving or reopening the project."
+" moving or reopening the project. To collect a portable copy into a new "
+"directory::"
 msgstr ""
-"সর্বদা গন্তব্য পথ প্রদান করুন। একটি ``.osp`` সংরক্ষণ করলে আপনার সমস্ত সোর্স "
+"সবসময় গন্তব্য পথ প্রদান করুন। একটি ``.osp`` সংরক্ষণ করলে আপনার সমস্ত সোর্স "
 "ফুটেজ সেই ফাইলে প্যাকেজ হয় না; প্রকল্প স্থানান্তর বা পুনরায় খোলার সময় "
-"উল্লেখিত মিডিয়া উপলব্ধ রাখুন।"
+"উল্লেখিত মিডিয়া উপলব্ধ রাখুন। একটি পোর্টেবল কপি নতুন ডিরেক্টরিতে সংগ্রহ "
+"করতে::"
 
-#: ../doc/agent_cli.rst:342
+#: ../agent_cli.rst:356
+msgid ""
+"The copy includes imported media, image sequences, and referenced effect "
+"assets, with relative paths and separate names for files from different "
+"source folders. Missing media fails before publishing the copy. Existing "
+"destination directories are never replaced. The live project and its unsaved"
+" edits remain unchanged; open the returned project path separately to "
+"continue there. Undo history is omitted from the copy so it cannot restore "
+"references to uncollected media."
+msgstr ""
+"কপিতে অন্তর্ভুক্ত থাকে আমদানি করা মিডিয়া, ইমেজ সিকোয়েন্স, এবং উল্লেখিত "
+"ইফেক্ট অ্যাসেট, বিভিন্ন সোর্স ফোল্ডারের ফাইলের জন্য আপেক্ষিক পথ এবং পৃথক নাম"
+" সহ। অনুপস্থিত মিডিয়া থাকলে কপি প্রকাশের আগে ব্যর্থ হয়। বিদ্যমান গন্তব্য "
+"ডিরেক্টরি কখনো প্রতিস্থাপিত হয় না। লাইভ প্রকল্প এবং এর সংরক্ষিত নয় এমন "
+"সম্পাদনা অপরিবর্তিত থাকে; সেখানে চালিয়ে যেতে আলাদা করে ফেরত আসা প্রকল্প পথ "
+"খুলুন। আনডু ইতিহাস কপিতে অন্তর্ভুক্ত নয়, তাই এটি সংগ্রহ না করা মিডিয়ার "
+"রেফারেন্স পুনরুদ্ধার করতে পারে না।"
+
+#: ../agent_cli.rst:364
 msgid "Exporting a video"
 msgstr "একটি ভিডিও রপ্তানি"
 
-#: ../doc/agent_cli.rst:344
+#: ../agent_cli.rst:366
 msgid ""
 "Automate rendering and exporting from scripts or AI agents, using the "
 "project's settings or choosing a different output profile for each render. "
@@ -633,21 +685,50 @@ msgstr ""
 "স্ক্রিপ্ট চালিয়ে যাওয়ার আগে সম্পন্ন হওয়ার জন্য অপেক্ষা করতে পারে। "
 "প্রকল্পের রেজোলিউশন এবং ফ্রেম রেট ব্যবহার করে MP4 রেন্ডার করতে::"
 
-#: ../doc/agent_cli.rst:351
+#: ../agent_cli.rst:373
 msgid ""
-"By default, OpenShot uses H.264 video and AAC audio. Replace the example "
-"path with your destination, using an existing folder and a new filename. "
-"Existing outputs are never overwritten. Exporting does not save your "
-"editable ``.osp`` project; use ``project save`` separately to keep your "
-"editing work."
+"By default, OpenShot uses H.264 video and AAC audio. ``--encoder auto`` "
+"prefers a GPU H.264 encoder that opens with the actual export settings. An "
+"explicitly selected CPU backend keeps the software default. Choose "
+"explicitly with::"
 msgstr ""
-"ডিফল্টরূপে, OpenShot H.264 ভিডিও এবং AAC অডিও ব্যবহার করে। উদাহরণ পথটি আপনার"
-" গন্তব্য দিয়ে প্রতিস্থাপন করুন, একটি বিদ্যমান ফোল্ডার এবং একটি নতুন ফাইলনাম"
-" ব্যবহার করে। বিদ্যমান আউটপুট কখনো ওভাররাইট হয় না। রপ্তানি আপনার "
-"সম্পাদনাযোগ্য ``.osp`` প্রকল্প সংরক্ষণ করে না; আপনার সম্পাদনার কাজ রাখতে "
-"আলাদাভাবে ``project save`` ব্যবহার করুন।"
+"ডিফল্টরূপে, OpenShot H.264 ভিডিও এবং AAC অডিও ব্যবহার করে। ``--encoder "
+"auto`` প্রকৃত রপ্তানি সেটিংস সহ খোলা GPU H.264 এনকোডার পছন্দ করে। স্পষ্টভাবে"
+" নির্বাচিত CPU ব্যাকএন্ড সফটওয়্যার ডিফল্ট রাখে। স্পষ্টভাবে নির্বাচন করুন::"
 
-#: ../doc/agent_cli.rst:356
+#: ../agent_cli.rst:380
+msgid ""
+"``auto`` reports rejected GPU candidates and any software fallback in "
+"``encoder_selection``. ``gpu`` fails if no candidate works; it never "
+"silently switches to software. Explicit preset or JSON codec choices take "
+"precedence and retain their existing failure behavior. Validation opens the "
+"encoder and container in an isolated process without rendering frames or "
+"creating the output. This proves that the settings open, not that every "
+"rendered frame stays on the GPU; effects and platform interop may require "
+"CPU processing."
+msgstr ""
+"``auto`` প্রত্যাখ্যাত GPU প্রার্থী এবং ``encoder_selection`` এ যেকোনো "
+"সফটওয়্যার ফ্যালব্যাক রিপোর্ট করে। কোন প্রার্থী কাজ না করলে ``gpu`` ব্যর্থ "
+"হয়; এটি কখনো নীরবে সফটওয়্যারে স্যুইচ করে না। স্পষ্ট প্রিসেট বা JSON কোডেক "
+"পছন্দ অগ্রাধিকার পায় এবং তাদের বিদ্যমান ব্যর্থতা আচরণ বজায় রাখে। "
+"ভ্যালিডেশন এনকোডার এবং কন্টেইনারকে একটি পৃথক প্রসেসে খুলে, ফ্রেম রেন্ডার বা "
+"আউটপুট তৈরি না করে। এটি প্রমাণ করে যে সেটিংস খোলা হয়েছে, কিন্তু প্রতিটি "
+"রেন্ডার করা ফ্রেম GPU তে থাকে না; ইফেক্ট এবং প্ল্যাটফর্ম ইন্টারঅপ CPU "
+"প্রসেসিং প্রয়োজন হতে পারে।"
+
+#: ../agent_cli.rst:388
+msgid ""
+"Replace the example path with your destination, using an existing folder and"
+" a new filename. Existing outputs are never overwritten. Exporting does not "
+"save your editable ``.osp`` project; use ``project save`` separately to keep"
+" your editing work."
+msgstr ""
+"উদাহরণ পথটি আপনার গন্তব্য দিয়ে প্রতিস্থাপন করুন, বিদ্যমান ফোল্ডার এবং নতুন "
+"ফাইলনাম ব্যবহার করে। বিদ্যমান আউটপুট কখনো ওভাররাইট হয় না। রপ্তানি করলে "
+"আপনার সম্পাদনাযোগ্য ``.osp`` প্রকল্প সংরক্ষণ হয় না; আপনার সম্পাদনার কাজ "
+"রাখতে আলাদাভাবে ``project save`` ব্যবহার করুন।"
+
+#: ../agent_cli.rst:392
 msgid ""
 "The ``--wait`` option keeps the command running until the export completes "
 "or reports a failure. Review the finished video before sharing it."
@@ -655,11 +736,11 @@ msgstr ""
 "``--wait`` অপশনটি কমান্ড চালু রাখে যতক্ষণ না রপ্তানি সম্পন্ন হয় বা "
 "ব্যর্থতার রিপোর্ট দেয়। শেয়ার করার আগে সম্পন্ন ভিডিওটি পর্যালোচনা করুন।"
 
-#: ../doc/agent_cli.rst:360
+#: ../agent_cli.rst:396
 msgid "Checking export progress"
 msgstr "রপ্তানি অগ্রগতি যাচাই"
 
-#: ../doc/agent_cli.rst:362
+#: ../agent_cli.rst:398
 msgid ""
 "Leave off ``--wait`` to start an export in the background. The response "
 "includes a job ID you can use to check its progress::"
@@ -667,7 +748,7 @@ msgstr ""
 "পটভূমিতে রপ্তানি শুরু করতে ``--wait`` বাদ দিন। প্রতিক্রিয়ায় একটি কাজের "
 "আইডি থাকবে যা দিয়ে আপনি এর অগ্রগতি পরীক্ষা করতে পারেন::"
 
-#: ../doc/agent_cli.rst:370
+#: ../agent_cli.rst:406
 msgid ""
 "Replace ``JOB_ID`` with the returned ID. If waiting times out, the export "
 "keeps running; check the same job instead of starting another export. To "
@@ -680,7 +761,7 @@ msgstr ""
 "প্রতিটি কাজ শুরু হওয়ার সময় টাইমলাইন ক্যাপচার করে, তাই পরবর্তী সম্পাদনা "
 "চলমান রপ্তানিকে পরিবর্তন করে না।"
 
-#: ../doc/agent_cli.rst:375
+#: ../agent_cli.rst:411
 msgid ""
 "Waiting defaults to 600 seconds; adjust this with ``--wait-timeout``. This "
 "is separate from the global per-request ``--timeout``. Export failures, "
@@ -691,11 +772,11 @@ msgstr ""
 "বাতিলকরণ, এবং অপেক্ষার সময়সীমা শেষ হলে স্ট্যাটাস ১ দিয়ে প্রস্থান করে এবং "
 "কাজের বিবরণ অন্তর্ভুক্ত করে।"
 
-#: ../doc/agent_cli.rst:380
+#: ../agent_cli.rst:416
 msgid "Exporting in multiple profiles"
 msgstr "একাধিক প্রোফাইলে রপ্তানি"
 
-#: ../doc/agent_cli.rst:382
+#: ../agent_cli.rst:418
 msgid ""
 "Export the same timeline at different resolutions or aspect ratios by "
 "choosing an export profile for each output. **An export profile applies only"
@@ -710,11 +791,11 @@ msgstr ""
 "রেশিও নির্ধারণ করে; একটি রপ্তানি প্রিসেট MP4/H.264 এর মতো এনকোডিং সেটিংস "
 "নির্বাচন করে।"
 
-#: ../doc/agent_cli.rst:388
+#: ../agent_cli.rst:424
 msgid "Find the available profiles and inspect their settings::"
 msgstr "উপলব্ধ প্রোফাইলগুলি খুঁজুন এবং তাদের সেটিংস পরিদর্শন করুন::"
 
-#: ../doc/agent_cli.rst:394
+#: ../agent_cli.rst:430
 msgid ""
 "For example, export landscape versions at 720p and 1080p, then a square "
 "version at 1080 by 1080. These profiles all use 30 fps::"
@@ -723,7 +804,7 @@ msgstr ""
 "১০৮০ বাই ১০৮০ তে একটি স্কয়ার সংস্করণ। এই সমস্ত প্রোফাইল ৩০ fps ব্যবহার "
 "করে::"
 
-#: ../doc/agent_cli.rst:401
+#: ../agent_cli.rst:437
 msgid ""
 "Use a different output filename for each version. Keep edits unchanged "
 "between jobs when you want matching versions. Changing aspect ratio can "
@@ -741,11 +822,11 @@ msgstr ""
 " পরিবর্তন করুন, এবং রপ্তানি করার আগে ক্লিপগুলি সামঞ্জস্য করুন। কাস্টম "
 "প্রোফাইল এবং এনকোডিং বিকল্পের জন্য নিচের প্রোফাইল এবং রপ্তানি সেটিংস দেখুন।"
 
-#: ../doc/agent_cli.rst:409
+#: ../agent_cli.rst:445
 msgid "Batch exporting multiple projects"
 msgstr "একাধিক প্রকল্প ব্যাচ রপ্তানি"
 
-#: ../doc/agent_cli.rst:411
+#: ../agent_cli.rst:447
 msgid ""
 "Reuse one headless session to render several saved projects in sequence. "
 "Open a project, export it with ``--wait``, then open the next project. The "
@@ -760,7 +841,7 @@ msgstr ""
 "প্রতিটি প্রকল্পের জন্য একটি আউটপুট প্রোফাইল ব্যবহার করতে রপ্তানি কমান্ডে "
 "``--profile PROFILE_ID`` যোগ করুন।"
 
-#: ../doc/agent_cli.rst:417
+#: ../agent_cli.rst:453
 msgid ""
 "First run the matching automatic session-ID example above successfully, in "
 "the same terminal. It defines ``openshot`` and selects the new session. "
@@ -774,13 +855,13 @@ msgstr ""
 "ব্যবহার করুন যা ইতিমধ্যে বিদ্যমান নয়; উদাহরণগুলি ব্যাচ শুরু করার আগে সমস্ত "
 "গন্তব্য পরীক্ষা করে।"
 
-#: ../doc/agent_cli.rst:446
+#: ../agent_cli.rst:482
 msgid "Linux Bash (the parentheses keep error handling local to the batch)::"
 msgstr ""
 "লিনাক্স ব্যাশ (ব্র্যাকেটগুলি ত্রুটি পরিচালনাকে ব্যাচের মধ্যে সীমাবদ্ধ "
 "রাখে)::"
 
-#: ../doc/agent_cli.rst:467
+#: ../agent_cli.rst:503
 msgid ""
 "Both recipes stop the batch on a command failure and leave the session "
 "available for inspection. The wait limit here is 24 hours per export. A wait"
@@ -797,15 +878,15 @@ msgstr ""
 " পুনরায় শুরু করার আগে সম্পন্ন প্রকল্পগুলি ব্যাচ থেকে সরিয়ে ফেলুন। ব্যর্থতা"
 " সমাধানের পরে, সেশন বন্ধ করুন এবং শেষ হলে এর পরিবেশ পরিবর্তনশীল মুছে ফেলুন।"
 
-#: ../doc/agent_cli.rst:475
+#: ../agent_cli.rst:511
 msgid "Choosing presets and encoding settings"
 msgstr "প্রিসেট এবং এনকোডিং সেটিংস নির্বাচন করা"
 
-#: ../doc/agent_cli.rst:477
+#: ../agent_cli.rst:513
 msgid "Discover the installed export presets and supported settings::"
 msgstr "ইনস্টল করা রপ্তানি প্রিসেট এবং সমর্থিত সেটিংস আবিষ্কার করুন::"
 
-#: ../doc/agent_cli.rst:484
+#: ../agent_cli.rst:520
 msgid ""
 "Export also accepts ``--from-file FILE_ID`` with optional ``--create-"
 "custom``. Settings resolve in this order: project defaults, preset, advanced"
@@ -819,20 +900,30 @@ msgstr ""
 " বিন্যাস/হার/চ্যানেল, নেটিভ কোডেক বিকল্প, হার্ডওয়্যার ডিভাইস সেটিংস এবং "
 "থ্রেড সংখ্যা প্রকাশ করে।"
 
-#: ../doc/agent_cli.rst:490
+#: ../agent_cli.rst:526
 msgid "For example, select an encoder option through advanced JSON::"
 msgstr ""
 "উদাহরণস্বরূপ, উন্নত JSON এর মাধ্যমে একটি এনকোডার বিকল্প নির্বাচন করুন::"
 
-#: ../doc/agent_cli.rst:495
+#: ../agent_cli.rst:530
+msgid ""
+"This example uses the software H.264 encoder's ``preset`` option. Codec "
+"options differ between encoders; do not assume an option for a CPU encoder "
+"also applies to Vulkan or another hardware encoder."
+msgstr ""
+"এই উদাহরণটি সফটওয়্যার H.264 এনকোডারের ``preset`` অপশন ব্যবহার করে। কোডেক "
+"অপশন এনকোডার অনুযায়ী ভিন্ন হতে পারে; CPU এনকোডারের জন্য একটি অপশন Vulkan বা"
+" অন্য হার্ডওয়্যার এনকোডারের ক্ষেত্রেও প্রযোজ্য হবে এমন ধারণা করবেন না।"
+
+#: ../agent_cli.rst:534
 msgid "Validating export settings"
 msgstr "রপ্তানি সেটিংস যাচাই করা"
 
-#: ../doc/agent_cli.rst:497
+#: ../agent_cli.rst:536
 msgid "Check settings before starting a render::"
 msgstr "রেন্ডার শুরু করার আগে সেটিংস পরীক্ষা করুন::"
 
-#: ../doc/agent_cli.rst:501
+#: ../agent_cli.rst:540
 msgid ""
 "Capabilities report compiled codec availability, not physical GPU "
 "availability. Validation goes further: it opens the encoders (including "
@@ -848,15 +939,15 @@ msgstr ""
 "``incompatible_export`` ত্রুটির সাথে ব্যর্থ হয়, FFmpeg এর নিজস্ব ব্যাখ্যা "
 "এবং পরিবর্তনের জন্য সেটিং (``details.cause.path``)::"
 
-#: ../doc/agent_cli.rst:509
+#: ../agent_cli.rst:548
 msgid "The export worker runs the same check before rendering."
 msgstr "রেন্ডারিংয়ের আগে রপ্তানি কর্মী একই পরীক্ষা চালায়।"
 
-#: ../doc/agent_cli.rst:512
+#: ../agent_cli.rst:551
 msgid "Rendering a frame range"
 msgstr "একটি ফ্রেম পরিসর রেন্ডার করা"
 
-#: ../doc/agent_cli.rst:514
+#: ../agent_cli.rst:553
 msgid ""
 "Use ``--start-frame`` and ``--end-frame`` to render part of the timeline. "
 "Ranges are inclusive and one-based at the **export profile's FPS**. For "
@@ -867,15 +958,15 @@ msgstr ""
 "এক-ভিত্তিক। উদাহরণস্বরূপ, প্রথম ৯০ ফ্রেম ৩০ fps এ রেন্ডার করুন (তিন "
 "সেকেন্ড)::"
 
-#: ../doc/agent_cli.rst:521
+#: ../agent_cli.rst:560
 msgid "Audio-only exports and image sequences"
 msgstr "শুধুমাত্র অডিও রপ্তানি এবং ইমেজ সিকোয়েন্স"
 
-#: ../doc/agent_cli.rst:523
+#: ../agent_cli.rst:562
 msgid "Choose an output mode with advanced JSON::"
 msgstr "উন্নত JSON দিয়ে একটি আউটপুট মোড নির্বাচন করুন::"
 
-#: ../doc/agent_cli.rst:528
+#: ../agent_cli.rst:567
 msgid ""
 "Image sequences require a new output directory. Existing outputs are never "
 "overwritten."
@@ -883,15 +974,15 @@ msgstr ""
 "ইমেজ সিকোয়েন্সের জন্য একটি নতুন আউটপুট ডিরেক্টরি প্রয়োজন। বিদ্যমান আউটপুট "
 "কখনো ওভাররাইট হয় না।"
 
-#: ../doc/agent_cli.rst:532
+#: ../agent_cli.rst:571
 msgid "Editing"
 msgstr "সম্পাদনা"
 
-#: ../doc/agent_cli.rst:535
+#: ../agent_cli.rst:574
 msgid "Adding clips and effects"
 msgstr "ক্লিপ এবং ইফেক্ট যোগ করা"
 
-#: ../doc/agent_cli.rst:537
+#: ../agent_cli.rst:576
 msgid ""
 "Use the IDs returned by import/add/list, and discover layer numbers with "
 "``project get``::"
@@ -899,7 +990,7 @@ msgstr ""
 "import/add/list দ্বারা ফেরত দেওয়া আইডি ব্যবহার করুন, এবং ``project get`` "
 "দিয়ে লেয়ার নম্বর আবিষ্কার করুন::"
 
-#: ../doc/agent_cli.rst:549
+#: ../agent_cli.rst:588
 msgid ""
 "Choose the project profile early when possible; populated projects also "
 "support profile changes through the existing FPS conversion and undo system."
@@ -915,11 +1006,36 @@ msgstr ""
 " ব্যবহার করতে, এর ভিডিও এবং অডিও সক্রিয় করুন, এবং স্বচ্ছ ওভারলে এবং লেয়ার "
 "প্লেসমেন্টের জন্য ইফেক্টের সাহায্য অনুসরণ করুন।"
 
-#: ../doc/agent_cli.rst:556
+#: ../agent_cli.rst:595
+msgid "Inspecting and removing objects"
+msgstr "অবজেক্ট পরিদর্শন এবং অপসারণ"
+
+#: ../agent_cli.rst:597
+msgid ""
+"List objects to find their IDs, inspect them before editing, and use "
+"``properties`` to discover editable values::"
+msgstr ""
+"অবজেক্টের তালিকা দেখুন তাদের আইডি খুঁজে পেতে, সম্পাদনার আগে পরিদর্শন করতে, "
+"এবং সম্পাদনাযোগ্য মান আবিষ্কারের জন্য ``properties`` ব্যবহার করুন::"
+
+#: ../agent_cli.rst:606
+msgid "To remove an effect, clip, or unused source from the project::"
+msgstr ""
+"প্রকল্প থেকে একটি ইফেক্ট, ক্লিপ, বা ব্যবহার না হওয়া সোর্স অপসারণ করতে::"
+
+#: ../agent_cli.rst:612
+msgid ""
+"Removing a source does not delete the media from disk. A file cannot be "
+"removed while clips still reference it."
+msgstr ""
+"সোর্স অপসারণ করলে মিডিয়া ডিস্ক থেকে মুছে যায় না। ক্লিপগুলো যদি এখনও ফাইলটি"
+" রেফার করে, তবে ফাইলটি অপসারণ করা যাবে না।"
+
+#: ../agent_cli.rst:615
 msgid "Understanding clip timing"
 msgstr "ক্লিপের সময় বুঝা"
 
-#: ../doc/agent_cli.rst:558
+#: ../agent_cli.rst:617
 msgid ""
 "The example keyframes assume a 30fps project and a clip trimmed at source "
 "10s. Position is in timeline seconds; start/end are source seconds, with end"
@@ -935,11 +1051,11 @@ msgstr ""
 " প্রকল্প FPS এ ব্যবহার করে, তাই ক্লিপ ট্রিম করলে এর প্রথম দৃশ্যমান কীফ্রেম "
 "ফ্রেম ১ এ চলে যায় না।"
 
-#: ../doc/agent_cli.rst:565
+#: ../agent_cli.rst:624
 msgid "Changing properties"
 msgstr "গুণাবলী পরিবর্তন করা"
 
-#: ../doc/agent_cli.rst:567
+#: ../agent_cli.rst:626
 msgid ""
 "``set`` merges top-level properties. Scalars turn keyframed properties into "
 "constants. A supplied nested curve replaces that curve; use ``keyframe set``"
@@ -959,11 +1075,40 @@ msgstr ""
 " সংশোধন চিহ্নিত করে। GUI স্লাইডার পরিসরগুলি পরামর্শমূলক যেখানে ইঞ্জিন তাদের "
 "বাইরে মান সমর্থন করে।"
 
-#: ../doc/agent_cli.rst:576
+#: ../agent_cli.rst:635
+msgid "Clip labels and result IDs"
+msgstr "ক্লিপ লেবেল এবং ফলাফল আইডি"
+
+#: ../agent_cli.rst:637
+msgid ""
+"New clips use their source filename as the timeline label. Rename a clip "
+"with::"
+msgstr ""
+"নতুন ক্লিপগুলো তাদের সোর্স ফাইলনামকে টাইমলাইন লেবেল হিসেবে ব্যবহার করে। একটি"
+" ক্লিপের নাম পরিবর্তন করুন::"
+
+#: ../agent_cli.rst:641
+msgid ""
+"This changes only the clip label, not the source filename or shared text "
+"content. ``text.add`` returns its clip ID as ``id``, matching ``clip.add`` "
+"and making ``{\"$ref\":\"caption.id\"}`` usable in batches. The existing "
+"``clip.id`` field remains available for scripts using that form."
+msgstr ""
+"এটি শুধুমাত্র ক্লিপ লেবেল পরিবর্তন করে, সোর্স ফাইলনাম বা শেয়ার করা টেক্সট "
+"কনটেন্ট নয়। ``text.add`` তার ক্লিপ আইডি ``id`` হিসেবে ফেরত দেয়, যা "
+"``clip.add`` এর সাথে মেলে এবং ব্যাচে ``{\"$ref\":\"caption.id\"}`` "
+"ব্যবহারযোগ্য করে তোলে। বিদ্যমান ``clip.id`` ক্ষেত্রটি সেই ফর্ম ব্যবহারকারী "
+"স্ক্রিপ্টের জন্য উপলব্ধ থাকে।"
+
+#: ../agent_cli.rst:647
 msgid "Adding fades"
 msgstr "ফেড যোগ করা"
 
-#: ../doc/agent_cli.rst:578
+#: ../agent_cli.rst:649
+msgid "Fade video or audio over the first and last half-second of a clip::"
+msgstr "একটি ক্লিপের প্রথম এবং শেষ আধ সেকেন্ডে ভিডিও বা অডিও ফেড করুন::"
+
+#: ../agent_cli.rst:654
 msgid ""
 "``clip fade ID --in 0.5 --out 0.5`` calculates source-trim keyframe "
 "coordinates automatically. It replaces the alpha curve; ``--property volume "
@@ -977,11 +1122,15 @@ msgstr ""
 "সময়কাল প্রথম এবং শেষ দৃশ্যমান ফ্রেমের মধ্যে ফিট করতে হবে; ফেড-আউট শেষ "
 "ফ্রেমে শূন্যে পৌঁছায়।"
 
-#: ../doc/agent_cli.rst:584
+#: ../agent_cli.rst:660
 msgid "Splitting clips"
 msgstr "ক্লিপ বিভক্ত করা"
 
-#: ../doc/agent_cli.rst:586
+#: ../agent_cli.rst:662
+msgid "Split at a timeline position, using a time inside the clip::"
+msgstr "ক্লিপের ভিতরের একটি সময় ব্যবহার করে টাইমলাইনে বিভক্ত করুন::"
+
+#: ../agent_cli.rst:666
 msgid ""
 "``clip split ID --at 6.5`` uses timeline seconds, snaps to the nearest "
 "project frame, and keeps both halves. It retains source-coordinate curves "
@@ -999,11 +1148,11 @@ msgstr ""
 "``{\"$ref\":\"cut.right.id\"}`` সমর্থন করে। বিভাজনগুলি এন্ডপয়েন্ট এবং লক "
 "করা ট্র্যাক প্রত্যাখ্যান করে। আনডু একটি লেনদেনে মূল ক্লিপ পুনরুদ্ধার করে।"
 
-#: ../doc/agent_cli.rst:595
+#: ../agent_cli.rst:675
 msgid "Clip menu presets"
 msgstr "ক্লিপ মেনু প্রিসেট"
 
-#: ../doc/agent_cli.rst:597
+#: ../agent_cli.rst:677
 msgid ""
 "The editor's clip menu presets use the same code from the command line. Each"
 " command lists its presets in its help, and each one is a single undo step:"
@@ -1012,7 +1161,7 @@ msgstr ""
 "কমান্ড তার সাহায্যে তার প্রিসেটগুলি তালিকাভুক্ত করে, এবং প্রতিটি একটি একক "
 "আনডু ধাপ।"
 
-#: ../doc/agent_cli.rst:611
+#: ../agent_cli.rst:691
 msgid ""
 "Motion presets are relative to the clip's current transform. Look presets "
 "add or replace one effect, and ``none`` removes it. Speed and repeat retime "
@@ -1029,11 +1178,38 @@ msgstr ""
 "``effects add Crop`` দিয়ে ক্রপ। কমান্ডগুলি ``edit apply`` এবং ``edit bulk``"
 " তেও কাজ করে।"
 
-#: ../doc/agent_cli.rst:621
+#: ../agent_cli.rst:699
+msgid "Adding transitions"
+msgstr "ট্রানজিশন যোগ করা"
+
+#: ../agent_cli.rst:701
+msgid ""
+"For a simple fade, use ``clip fade`` above. For a wipe, supply a local "
+"grayscale mask image or SVG. Place the transition on the same layer as the "
+"clip you want to reveal, during that clip's visible range::"
+msgstr ""
+"সরল ফেডের জন্য, উপরের ``clip fade`` ব্যবহার করুন। ওয়াইপের জন্য, একটি "
+"স্থানীয় গ্রেস্কেল মাস্ক ইমেজ বা SVG সরবরাহ করুন। ট্রানজিশনটি সেই ক্লিপের "
+"দৃশ্যমান সীমার মধ্যে একই লেয়ারে রাখুন যা আপনি প্রকাশ করতে চান::"
+
+#: ../agent_cli.rst:709
+msgid ""
+"The default transition reveals the clip; add ``--reverse`` when creating it "
+"to hide the clip instead. To dissolve between two videos, overlap them on "
+"separate layers and fade the upper clip. Transitions also support the "
+"keyframe commands described below. See :ref:`transitions_ref` for choosing "
+"masks."
+msgstr ""
+"ডিফল্ট ট্রানজিশন ক্লিপটি প্রকাশ করে; ক্লিপটি লুকাতে তৈরি করার সময় "
+"``--reverse`` যোগ করুন। দুটি ভিডিওর মধ্যে ডাইজলভ করতে, আলাদা লেয়ারে "
+"ওভারল্যাপ করুন এবং উপরের ক্লিপ ফেড করুন। ট্রানজিশনগুলো নিচে বর্ণিত কীফ্রেম "
+"কমান্ডও সমর্থন করে। মাস্ক নির্বাচন করতে :ref:`transitions_ref` দেখুন।"
+
+#: ../agent_cli.rst:716
 msgid "Adding and styling text"
 msgstr "টেক্সট যোগ করা এবং স্টাইল করা"
 
-#: ../doc/agent_cli.rst:623
+#: ../agent_cli.rst:718
 msgid ""
 "``text add`` creates a text and places it as a clip, using the same text as "
 "the editor's **Text** tool. Options you leave out use the editor's default "
@@ -1043,7 +1219,7 @@ msgstr ""
 "এর **Text** টুলের একই টেক্সট ব্যবহার করে। আপনি যে অপশনগুলি বাদ দেন সেগুলি "
 "সম্পাদক এর ডিফল্ট স্টাইল ব্যবহার করে:"
 
-#: ../doc/agent_cli.rst:637
+#: ../agent_cli.rst:732
 msgid ""
 "The words, font, size, alignment, box width and default colors belong to the"
 " text in Project Files and are shared by every clip that uses it, just like "
@@ -1069,7 +1245,7 @@ msgstr ""
 "দূরত্বের গুণিতক (১ স্বাভাবিক), এবং ``--background-corner`` পটভূমি ও বর্ডার "
 "কোণগুলোকে সেই পরিমাণ পিক্সেল দ্বারা গোলাকার করে।"
 
-#: ../doc/agent_cli.rst:647
+#: ../agent_cli.rst:742
 msgid ""
 "A text clip is an ordinary clip. Position, scale, rotation, opacity, timing,"
 " fades, motion presets and effects all use the normal ``clip`` commands. "
@@ -1087,7 +1263,7 @@ msgstr ""
 "রঙ, আউটলাইন এবং বর্ডার প্রস্থ একই কীফ্রেম কমান্ড দিয়ে অ্যানিমেট করতে পারে "
 "যেভাবে অন্য কোনো প্রপার্টি।"
 
-#: ../doc/agent_cli.rst:659
+#: ../agent_cli.rst:754
 msgid ""
 "The animated properties are ``text_color``, ``text_background``, "
 "``text_stroke`` and ``text_border`` (colors, with ``.red``, ``.green``, "
@@ -1110,22 +1286,33 @@ msgstr ""
 "একসাথে অনেক টেক্সট স্টাইল করতে, সেগুলো নির্বাচন করুন ``{\"text\":true}`` "
 "দিয়ে:"
 
-#: ../doc/agent_cli.rst:672
+#: ../agent_cli.rst:767
 msgid "Applying a batch of edits"
 msgstr "একটি ব্যাচ সম্পাদনা প্রয়োগ করা"
 
-#: ../doc/agent_cli.rst:674
+#: ../agent_cli.rst:769
 msgid ""
-"``edit apply --json @edits.json --expect-revision 12`` accepts up to 256 "
-"ordered mutation commands, using dotted command names such as ``clip.set`` "
-"and ``effects.add`` (the older ``effect.add`` spelling also works)::"
+"Save the following array as ``edits.json``, replacing the media path and "
+"layer number for your project. A batch accepts up to 256 ordered mutation "
+"commands, using dotted command names such as ``clip.set`` and "
+"``effects.add`` (the older ``effect.add`` spelling also works)::"
 msgstr ""
-"``edit apply --json @edits.json --expect-revision 12`` সর্বোচ্চ ২৫৬টি "
-"ক্রমবদ্ধ মিউটেশন কমান্ড গ্রহণ করে, যেমন ``clip.set`` এবং ``effects.add`` এর "
-"মতো ডটযুক্ত কমান্ড নাম ব্যবহার করে (পুরানো ``effect.add`` বানানটিও কাজ "
-"করে)::"
+"নিম্নলিখিত অ্যারে ``edits.json`` নামে সংরক্ষণ করুন, আপনার প্রকল্পের জন্য "
+"মিডিয়া পথ এবং স্তর নম্বর প্রতিস্থাপন করুন। একটি ব্যাচ সর্বোচ্চ ২৫৬টি "
+"ক্রমবদ্ধ পরিবর্তন কমান্ড গ্রহণ করে, যেমন ``clip.set`` এবং ``effects.add`` "
+"ডটযুক্ত কমান্ড নাম ব্যবহার করে (পুরানো ``effect.add`` বানানও কাজ করে)::"
 
-#: ../doc/agent_cli.rst:685
+#: ../agent_cli.rst:780
+msgid ""
+"Validate first, then apply. Replace ``12`` with the current revision from "
+"``project get``; use media at least 15 seconds long for this example's trim "
+"range::"
+msgstr ""
+"প্রথমে যাচাই করুন, তারপর প্রয়োগ করুন। ``project get`` থেকে বর্তমান সংস্করণ "
+"দিয়ে ``12`` প্রতিস্থাপন করুন; এই উদাহরণের ট্রিম রেঞ্জের জন্য কমপক্ষে ১৫ "
+"সেকেন্ড দীর্ঘ মিডিয়া ব্যবহার করুন::"
+
+#: ../agent_cli.rst:787
 msgid ""
 "The optional ``as`` binds a result for later commands in the same batch. A "
 "``{\"$ref\":\"shot.id\"}`` object substitutes that result's field. "
@@ -1149,11 +1336,31 @@ msgstr ""
 "সাহায্যে তার JSON প্যারামিটার নামগুলি তালিকাভুক্ত থাকে, শেল ফ্ল্যাগের "
 "আন্ডারস্কোর বানানসহ (যেমন, ``--fps-num`` হয়ে ``fps_num``)।"
 
-#: ../doc/agent_cli.rst:696
+#: ../agent_cli.rst:798
+msgid "Undoing and redoing edits"
+msgstr "সম্পাদনা পূর্বাবস্থায় ফেরানো এবং পুনরায় করা"
+
+#: ../agent_cli.rst:800
+msgid "CLI edits share the selected session's undo history with the editor::"
+msgstr ""
+"CLI সম্পাদনাগুলি নির্বাচিত সেশনের পূর্বাবস্থায় ফেরানোর ইতিহাস সম্পাদক সঙ্গে"
+" ভাগ করে::"
+
+#: ../agent_cli.rst:805
+msgid ""
+"Each command reverses or reapplies the most recent transaction. A successful"
+" ``edit apply`` or ``edit bulk`` batch is one transaction, so one undo "
+"reverses the whole batch."
+msgstr ""
+"প্রতিটি কমান্ড সর্বশেষ লেনদেন উল্টায় বা পুনরায় প্রয়োগ করে। সফল ``edit "
+"apply`` বা ``edit bulk`` ব্যাচ একটি লেনদেন, তাই একটি পূর্বাবস্থায় ফেরানো "
+"পুরো ব্যাচ উল্টিয়ে দেয়।"
+
+#: ../agent_cli.rst:809
 msgid "Validating batches and handling errors"
 msgstr "ব্যাচ যাচাই এবং ত্রুটি পরিচালনা"
 
-#: ../doc/agent_cli.rst:698
+#: ../agent_cli.rst:811
 msgid ""
 "All commands in edit batches preflight against a detached project before any"
 " live updates. Invalid input leaves the live project and revision unchanged."
@@ -1167,11 +1374,11 @@ msgstr ""
 "আংশিক পরিবর্তন ঘটাতে পারে; ত্রুটিগুলো সম্পন্ন অপারেশন রিপোর্ট করে। টাইমআউট "
 "বাতিলকরণ বোঝায় না, তাই মিউটেশন পুনরায় চেষ্টা করার আগে অবস্থা পরীক্ষা করুন।"
 
-#: ../doc/agent_cli.rst:705
+#: ../agent_cli.rst:818
 msgid "Precise keyframe editing"
 msgstr "নির্দিষ্ট কীফ্রেম সম্পাদনা"
 
-#: ../doc/agent_cli.rst:707
+#: ../agent_cli.rst:820
 msgid ""
 "``clip``, ``transition``, and ``effects`` support ``keyframe list``, "
 "``set``, ``remove``, ``clear``, ``transform``, ``copy``, and ``paste``. "
@@ -1195,7 +1402,7 @@ msgstr ""
 "এবং প্রপার্টি মেটাডেটা প্রকাশ করে। ত্রুটিগুলো অবৈধ ক্ষেত্র চিহ্নিত করে, "
 "কাছাকাছি প্রপার্টি নাম প্রস্তাব করে, এবং কোঅর্ডিনেট সংশোধন ব্যাখ্যা করে।"
 
-#: ../doc/agent_cli.rst:717
+#: ../agent_cli.rst:830
 msgid ""
 "Choose coordinates explicitly with ``--space native|clip|timeline`` and "
 "``--unit frames|seconds``. All frames use project FPS and are 1-based; "
@@ -1215,7 +1422,7 @@ msgstr ""
 " করে। এই কোঅর্ডিনেটগুলি অ্যানিমেশন সময় নির্দেশ করে, টাইম-রিম্যাপিং কার্ভ "
 "দ্বারা নির্বাচিত মিডিয়া ফ্রেম নয়।"
 
-#: ../doc/agent_cli.rst:725
+#: ../agent_cli.rst:838
 msgid ""
 "For a clip positioned at 5 seconds, trimmed at 2 seconds, in a 30 fps "
 "project, clip frame 1, timeline frame 151, and native frame 61 address the "
@@ -1231,15 +1438,15 @@ msgstr ""
 "পারে যাদের ক্লিপ/টাইমলাইন কোঅর্ডিনেটস ধনাত্মক নয়। পুরানো ``--frame`` এখনও "
 "একটি নেটিভ ফ্রেম বোঝায় এবং ``--at`` এর সাথে মিলিত হতে পারে না।"
 
-#: ../doc/agent_cli.rst:731
+#: ../agent_cli.rst:844
 msgid "Examples::"
 msgstr "উদাহরণসমূহ::"
 
-#: ../doc/agent_cli.rst:743
+#: ../agent_cli.rst:856
 msgid "Interpolation, easing, and preview"
 msgstr "ইন্টারপোলেশন, ইজিং, এবং প্রিভিউ"
 
-#: ../doc/agent_cli.rst:745
+#: ../agent_cli.rst:858
 msgid ""
 "Interpolation describes the segment **into the destination point**. Linear "
 "gives a steady rate between points. Constant holds the preceding value until"
@@ -1256,18 +1463,18 @@ msgstr ""
 "দিয়ে শুরু করুন। সাধারণত হ্যান্ডেলগুলি অপরিবর্তিত রাখুন এবং নির্দিষ্ট "
 "স্টাইলের জন্য একটি নামকৃত প্রিসেট নির্বাচন করুন।"
 
-#: ../doc/agent_cli.rst:752
+#: ../agent_cli.rst:865
 msgid ""
 "Discover the same easing presets used by the editor's menus, without a "
 "session::"
 msgstr ""
 "সেশন ছাড়াই সম্পাদক মেনুতে ব্যবহৃত একই ইজিং প্রিসেটগুলি আবিষ্কার করুন::"
 
-#: ../doc/agent_cli.rst:756
+#: ../agent_cli.rst:869
 msgid "Apply a preset to the incoming segment by setting its destination::"
 msgstr "গন্তব্য সেট করে আগত সেগমেন্টে একটি প্রিসেট প্রয়োগ করুন::"
 
-#: ../doc/agent_cli.rst:761
+#: ../agent_cli.rst:874
 msgid ""
 "The easing option implies Bezier. It sets the previous point's outgoing "
 "handle and the destination's incoming handle together, preserving other "
@@ -1285,14 +1492,14 @@ msgstr ""
 " সাধারণ বেজিয়ার ইন্টারপোলেশনে ব্যবহৃত নেটিভ হ্যান্ডেল থেকে আলাদা। ব্যাক "
 "প্রিসেটগুলি এন্ডপয়েন্ট মান অতিরিক্ত করতে পারে।"
 
-#: ../doc/agent_cli.rst:768
+#: ../agent_cli.rst:881
 msgid ""
 "Inspect motion **before rendering**, using the native curve evaluator::"
 msgstr ""
 "নেটিভ কার্ভ ইভ্যালুয়েটর ব্যবহার করে **রেন্ডারিং এর আগে** গতি পরিদর্শন "
 "করুন::"
 
-#: ../doc/agent_cli.rst:773
+#: ../agent_cli.rst:886
 msgid ""
 "Preview is read-only and works identically for effects and transitions. It "
 "returns values and signed incoming_rate / outgoing_rate in property units "
@@ -1310,7 +1517,7 @@ msgstr ""
 "পয়েন্টের আশেপাশে প্রায় শূন্য রেট একটি বিরতি প্রকাশ করে; ভিন্ন রেট গতি "
 "পরিবর্তন প্রকাশ করে। কনস্ট্যান্ট ইন্টারপোলেশন গন্তব্যে লাফ দেখায়।"
 
-#: ../doc/agent_cli.rst:781
+#: ../agent_cli.rst:894
 msgid ""
 "Without a range, preview spans the curve's first and last points. Ranges are"
 " inclusive, with 17 evenly spaced samples by default (--count: 2–256). "
@@ -1328,7 +1535,7 @@ msgstr ""
 "অনুরোধকৃত স্থানীয় কোঅর্ডিনেট এবং প্রকৃত নেটিভ ফ্রেম রিপোর্ট করে; "
 "সেকেন্ডগুলি প্রকল্প ফ্রেমে স্ন্যাপ করে যেমন সম্পাদনার জন্য হয়।"
 
-#: ../doc/agent_cli.rst:789
+#: ../agent_cli.rst:902
 msgid ""
 "For advanced custom handles, both X and Y are normalized to the segment: X "
 "is a fraction of its frame span; Y is a fraction of its value change. The "
@@ -1346,7 +1553,7 @@ msgstr ""
 "পয়েন্টের মাধ্যমে ধারাবাহিক ট্যাঙ্গেন্ট পুনরায় গণনা হয় না। একটি পয়েন্ট "
 "সরানোর সময় বিদ্যমান হ্যান্ডেলগুলি সংরক্ষিত থাকে।"
 
-#: ../doc/agent_cli.rst:797
+#: ../agent_cli.rst:910
 msgid ""
 "Keyframe ranges are **inclusive**, unlike clip-selection time ranges. List "
 "emits ``points`` whose ``co.X`` values use the requested coordinate "
@@ -1366,7 +1573,7 @@ msgstr ""
 " প্রথম নির্বাচিত উৎস পয়েন্টকে লক্ষ্যস্থলে ``--at`` এ অঙ্কিত করে। অন্যান্য "
 "কার্ভ এবং উৎস অবজেক্ট অপরিবর্তিত থাকে।"
 
-#: ../doc/agent_cli.rst:805
+#: ../agent_cli.rst:918
 msgid ""
 "``transform`` applies a positive time scale around the first selected point,"
 " or ``--pivot``, followed by a signed ``--offset`` in the chosen unit. Frame"
@@ -1386,7 +1593,7 @@ msgstr ""
 "--handles`` শুধুমাত্র সরবরাহকৃত হ্যান্ডেল পরিবর্তন করে। ইন্টারপোলেশন গন্তব্য"
 " পয়েন্টের অন্তর্গত।"
 
-#: ../doc/agent_cli.rst:813
+#: ../agent_cli.rst:926
 msgid ""
 "``clear`` retains a constant base point at native frame 1: specify "
 "``--value`` or sample the existing curve with ``--at`` (default native frame"
@@ -1398,11 +1605,11 @@ msgstr ""
 "ফ্রেম ১)। শেষ পয়েন্ট সরানোও একটি ধ্রুবক বেস রাখে, তাই পরবর্তী কীফ্রেম যোগ "
 "করা বৈধ থাকে।"
 
-#: ../doc/agent_cli.rst:818
+#: ../agent_cli.rst:931
 msgid "Selecting and editing many clips"
 msgstr "অনেকগুলি ক্লিপ নির্বাচন এবং সম্পাদনা"
 
-#: ../doc/agent_cli.rst:820
+#: ../agent_cli.rst:933
 msgid ""
 "Use ``edit apply --dry-run`` to validate a batch without changing the "
 "project. Use ``edit bulk`` to repeat a small command template for each "
@@ -1412,11 +1619,11 @@ msgstr ""
 "করুন। প্রতিটি নির্বাচিত ক্লিপের জন্য একটি ছোট কমান্ড টেমপ্লেট পুনরাবৃত্তি "
 "করতে ``edit bulk`` ব্যবহার করুন, সমস্ত পরিবর্তন একক আনডু ধাপে গুচ্ছবদ্ধ করে।"
 
-#: ../doc/agent_cli.rst:824
+#: ../agent_cli.rst:937
 msgid "First preview a selection::"
 msgstr "প্রথমে একটি নির্বাচন প্রিভিউ করুন::"
 
-#: ../doc/agent_cli.rst:828
+#: ../agent_cli.rst:941
 msgid ""
 "Selectors support ``ids`` (unique clip ID array), ``layer``, "
 "``start``/``end`` (timeline seconds), ``file_id``, ``effect`` (class name or"
@@ -1438,17 +1645,17 @@ msgstr ""
 " জন্য স্পষ্টভাবে ``{\"all\":true}`` ব্যবহার করুন। নির্বাচনগুলি ২৫৬ ক্লিপ "
 "পর্যন্ত সীমাবদ্ধ এবং কখনও নীরবে ছাঁটাই হয় না।"
 
-#: ../doc/agent_cli.rst:837
+#: ../agent_cli.rst:950
 msgid "For example, save this array as ``templates.json``::"
 msgstr "উদাহরণস্বরূপ, এই অ্যারে ``templates.json`` হিসেবে সংরক্ষণ করুন::"
 
-#: ../doc/agent_cli.rst:846
+#: ../agent_cli.rst:959
 msgid "Validate it, then apply against the revision returned by selection::"
 msgstr ""
 "এটি যাচাই করুন, তারপর নির্বাচনের মাধ্যমে ফেরত আসা সংস্করণের বিরুদ্ধে প্রয়োগ"
 " করুন::"
 
-#: ../doc/agent_cli.rst:851
+#: ../agent_cli.rst:964
 msgid ""
 "Existing-clip commands inherit ``id``; ``effects.add`` inherits ``clip_id``."
 " Omit these target parameters in templates. Effect edits must reference an "
@@ -1467,7 +1674,7 @@ msgstr ""
 "আইডি সেট সম্প্রসারণের আগে স্থির থাকে; অবস্থান বা ইফেক্ট পরিবর্তন বাকি "
 "লক্ষ্যগুলি পরিবর্তন করে না।"
 
-#: ../doc/agent_cli.rst:858
+#: ../agent_cli.rst:971
 msgid ""
 "``clip set`` applies absolute properties; ``clip adjust`` applies "
 "``multiply`` then ``add`` to a numeric property or every value in a curve, "
@@ -1481,7 +1688,7 @@ msgstr ""
 "সংরক্ষণ করে। এটি ফলাফল মান যাচাই করে, যার মধ্যে অ-নেগেটিভ অবস্থান এবং ভলিউম "
 "অন্তর্ভুক্ত। কাঠামোগত ক্ষেত্রগুলি সুরক্ষিত থাকে।"
 
-#: ../doc/agent_cli.rst:863
+#: ../agent_cli.rst:976
 msgid ""
 "Bulk operations reject empty selections, locked target tracks, and more than"
 " 256 expanded commands. Every expanded operation passes detached preflight "
@@ -1501,16 +1708,16 @@ msgstr ""
 "লেনদেন রেখে যেতে পারে; ত্রুটি সম্পন্ন অপারেশনগুলি রিপোর্ট করে এবং আনডু সেই "
 "গ্রুপটি ফিরিয়ে আনে, যেমন ``edit apply``\\ ।"
 
-#: ../doc/agent_cli.rst:872
+#: ../agent_cli.rst:985
 msgid "Profiles"
 msgstr "প্রোফাইল"
 
-#: ../doc/agent_cli.rst:874
+#: ../agent_cli.rst:987
 msgid "Discover profiles and match imported video without guessing IDs::"
 msgstr ""
 "প্রোফাইল আবিষ্কার করুন এবং অনুমান ছাড়াই আমদানি করা ভিডিও মিলান করুন::"
 
-#: ../doc/agent_cli.rst:884
+#: ../agent_cli.rst:997
 msgid ""
 "Catalog entries include stable IDs, descriptions, dimensions, rational FPS, "
 "aspect ratios, and scan settings. List/search is paginated. Source matching "
@@ -1528,7 +1735,7 @@ msgstr ""
 " এবং শুধুমাত্র অডিও সোর্স ভিডিও প্রোফাইল নির্ধারণ করতে পারে না। মিলানো ঘোষিত"
 " সোর্স FPS ব্যবহার করে।"
 
-#: ../doc/agent_cli.rst:891
+#: ../agent_cli.rst:1004
 msgid ""
 "Custom settings are embedded in the saved project, including rational rates,"
 " so reopening does not require installing a separate profile file. Project "
@@ -1544,7 +1751,7 @@ msgstr ""
 "রাউন্ডিং-সংবেদনশীল অবস্থানও রয়েছে। এক্সপোর্ট প্রকল্প পরিবর্তন ছাড়াই "
 "স্বাধীনভাবে একটি প্রোফাইল নির্বাচন করতে পারে।"
 
-#: ../doc/agent_cli.rst:897
+#: ../agent_cli.rst:1010
 msgid ""
 "Saved undo history follows the editor's history-limit preference. The limit "
 "is a soft action budget: all records belonging to retained transactions are "
@@ -1557,23 +1764,31 @@ msgstr ""
 " ব্যাচকে আংশিক আনডু ক্রিয়ায় ছাঁটাই করতে পারে না। শূন্য সংরক্ষিত ইতিহাস "
 "নিষ্ক্রিয় করে। পৃথক ২৫৬-কমান্ড ব্যাচ অনুরোধ সীমা এখনও প্রযোজ্য।"
 
-#: ../doc/agent_cli.rst:903
+#: ../agent_cli.rst:1016
 msgid "Inspecting media and timelines"
 msgstr "মিডিয়া এবং টাইমলাইন পরিদর্শন"
 
-#: ../doc/agent_cli.rst:905
+#: ../agent_cli.rst:1018
 msgid ""
-"Inspect clip timing and track layout as text or JSON, or render images to "
-"review composition and framing before exporting."
+"Choose the review tool that fits the change. Text/JSON views report exact "
+"timing; contact sheets review composition and titles; zoomed timeline images"
+" expose clip boundaries and audio envelopes. Short or full exports are "
+"equally useful when you need to hear the mix, judge motion, or review the "
+"complete result. Images alone cannot establish whether a sound feels "
+"synchronized."
 msgstr ""
-"টেক্সট বা JSON হিসাবে ক্লিপের সময় এবং ট্র্যাক বিন্যাস পরিদর্শন করুন, অথবা "
-"রপ্তানি করার আগে রচনা এবং ফ্রেমিং পর্যালোচনার জন্য ছবি রেন্ডার করুন।"
+"পরিবর্তনের জন্য উপযুক্ত পর্যালোচনা সরঞ্জাম নির্বাচন করুন। টেক্সট/JSON ভিউ "
+"সঠিক সময় জানায়; কন্টাক্ট শীটগুলি রচনা এবং শিরোনাম পর্যালোচনা করে; জুম করা "
+"টাইমলাইন ছবি ক্লিপ সীমানা এবং অডিও এনভেলপ প্রকাশ করে। সংক্ষিপ্ত বা পূর্ণ "
+"রপ্তানি সমানভাবে কার্যকর যখন আপনাকে মিক্স শুনতে হবে, গতি বিচার করতে হবে, বা "
+"সম্পূর্ণ ফলাফল পর্যালোচনা করতে হবে। শুধুমাত্র ছবি দিয়ে নির্ধারণ করা যায় না"
+" যে শব্দটি সিঙ্ক্রোনাইজড কিনা।"
 
-#: ../doc/agent_cli.rst:909
+#: ../agent_cli.rst:1025
 msgid "Timeline summaries"
 msgstr "টাইমলাইন সারাংশ"
 
-#: ../doc/agent_cli.rst:911
+#: ../agent_cli.rst:1027
 msgid ""
 "Use a text view for a quick overview, or structured JSON for scripts and "
 "agents::"
@@ -1581,7 +1796,7 @@ msgstr ""
 "দ্রুত ওভারভিউর জন্য টেক্সট ভিউ ব্যবহার করুন, অথবা স্ক্রিপ্ট এবং এজেন্টের "
 "জন্য কাঠামোবদ্ধ JSON ব্যবহার করুন::"
 
-#: ../doc/agent_cli.rst:917
+#: ../agent_cli.rst:1033
 msgid ""
 "``timeline view`` defaults to compact text with used tracks, object IDs, "
 "timeline/source intervals, stream state, gain, and gaps/overlaps. Use "
@@ -1595,7 +1810,7 @@ msgstr ""
 "ব্যবহার করুন, কাঠামোবদ্ধ প্রসঙ্গের জন্য ``--format json`` এবং ফলাফল "
 "কেন্দ্রীভূত করতে ``--start/--end``, ``--layer``, এবং পেজিনেশন ব্যবহার করুন।"
 
-#: ../doc/agent_cli.rst:922
+#: ../agent_cli.rst:1038
 msgid ""
 "``timeline overview`` supplies compact structured context without image "
 "bytes: ordered IDs, sequence per track, timeline/source intervals, visible "
@@ -1618,11 +1833,11 @@ msgstr ""
 "স্পষ্টভাবে অনুমানকৃত সোর্স ম্যাপিংগুলি আটকায়। ফেরত আসা সংস্করণ ``edit apply"
 " --expect-revision`` এর সাথে ব্যবহার করুন।"
 
-#: ../doc/agent_cli.rst:932
+#: ../agent_cli.rst:1048
 msgid "Frame previews and contact sheets"
 msgstr "ফ্রেম প্রিভিউ এবং কন্টাক্ট শীট"
 
-#: ../doc/agent_cli.rst:934
+#: ../agent_cli.rst:1050
 msgid ""
 "Render a single frame with ``thumbnail`` or sample a range with ``strip``. "
 "Use ``file`` to inspect source media and ``timeline`` to inspect the "
@@ -1633,7 +1848,7 @@ msgstr ""
 "পরিদর্শনের জন্য ``timeline`` ব্যবহার করুন, যার মধ্যে ইফেক্ট এবং স্তরযুক্ত "
 "ক্লিপ অন্তর্ভুক্ত::"
 
-#: ../doc/agent_cli.rst:943
+#: ../agent_cli.rst:1059
 msgid ""
 "Frame images default to 320x180 pixels; contact sheets default to 160x90 per"
 " tile, plus timecode labels. Use ``--width`` and ``--height`` to choose "
@@ -1648,11 +1863,11 @@ msgstr ""
 "সাহায্য করে; সেই নমুনাগুলির মধ্যে গতি মূল্যায়নের জন্য কীফ্রেম প্রিভিউ এবং "
 "রেন্ডার করা ভিডিও ব্যবহার করুন।"
 
-#: ../doc/agent_cli.rst:950
+#: ../agent_cli.rst:1066
 msgid "Timeline images"
 msgstr "টাইমলাইন চিত্রসমূহ"
 
-#: ../doc/agent_cli.rst:952
+#: ../agent_cli.rst:1068
 msgid ""
 "Capture the editor's track layout, including its ruler, thumbnails, effects,"
 " transitions, and waveforms::"
@@ -1660,7 +1875,7 @@ msgstr ""
 "সম্পাদকের ট্র্যাক বিন্যাস ক্যাপচার করুন, যার মধ্যে রয়েছে এর রুলার, "
 "থাম্বনেইল, ইফেক্ট, ট্রানজিশন এবং ওয়েভফর্মসমূহ::"
 
-#: ../doc/agent_cli.rst:957
+#: ../agent_cli.rst:1073
 msgid ""
 "Specifying ``--output`` selects image format; ``--format image`` also "
 "selects it explicitly. The capture does not change the editor's viewport or "
@@ -1671,7 +1886,7 @@ msgstr ""
 "পরিবর্তন করে না। প্রতিক্রিয়াগুলিতে ক্লিপ আইডি এবং সময়ের সাথে পিক্সেল "
 "সীমানা অন্তর্ভুক্ত থাকে।"
 
-#: ../doc/agent_cli.rst:961
+#: ../agent_cli.rst:1077
 msgid ""
 "Images default to 1280 pixels wide, with height fitted to used tracks. Use "
 "``--width``, ``--height``, or ``--all-tracks`` to adjust the layout, and "
@@ -1686,29 +1901,45 @@ msgstr ""
 " জুম নির্ধারণ করে; পরিবর্তে ``--pixels-per-second`` সময় পরিসীমা থেকে প্রস্থ"
 " নির্ধারণ করে।"
 
-#: ../doc/agent_cli.rst:968
+#: ../agent_cli.rst:1084
 msgid "Audio waveform views"
 msgstr "অডিও ওয়েভফর্ম ভিউসমূহ"
 
-#: ../doc/agent_cli.rst:970
+#: ../agent_cli.rst:1086
 msgid ""
 "Choose ``--mode waveforms`` to inspect audio envelopes on the timeline::"
 msgstr ""
 "টাইমলাইনে অডিও এনভেলপ পরীক্ষা করতে ``--mode waveforms`` নির্বাচন করুন::"
 
-#: ../doc/agent_cli.rst:974
+#: ../agent_cli.rst:1090
 msgid ""
 "``--mode auto`` uses the existing cached waveform display; ``--mode "
 "thumbnails`` shows thumbnails instead. Waveforms represent source peak/RMS "
 "levels with clip volume and timing adjustments, before audio effects or "
-"mixing."
+"mixing. For close synchronization, narrow the range and increase the "
+"timeline scale::"
 msgstr ""
 "``--mode auto`` বিদ্যমান ক্যাশ করা ওয়েভফর্ম প্রদর্শন ব্যবহার করে; পরিবর্তে "
-"``--mode thumbnails`` থাম্বনেইল দেখায়। ওয়েভফর্মগুলি উৎসের পিক/আরএমএস "
-"স্তরগুলি ক্লিপ ভলিউম এবং সময় সামঞ্জস্যের সাথে উপস্থাপন করে, অডিও ইফেক্ট বা "
-"মিক্সিংয়ের আগে।"
+"``--mode thumbnails`` থাম্বনেইল দেখায়। ওয়েভফর্মগুলি উৎস পিক/আরএমএস "
+"স্তরগুলি ক্লিপ ভলিউম এবং সময় সামঞ্জস্য সহ উপস্থাপন করে, অডিও ইফেক্ট বা "
+"মিক্সিংয়ের আগে। ঘনিষ্ঠ সিঙ্ক্রোনাইজেশনের জন্য, পরিসর সংকীর্ণ করুন এবং "
+"টাইমলাইন স্কেল বাড়ান::"
 
-#: ../doc/agent_cli.rst:978
+#: ../agent_cli.rst:1098
+msgid ""
+"The overview reports source and project frame boundaries; the image helps "
+"align waveform onsets with clip edges. Use ``timeline thumbnail --frame N`` "
+"for an exact composed frame. Check the rendered sound with a short or full "
+"export as needed; ``--start-frame`` and ``--end-frame`` use the export FPS, "
+"with both ends inclusive."
+msgstr ""
+"ওভারভিউ উৎস এবং প্রকল্প ফ্রেম সীমানা রিপোর্ট করে; ছবি ওয়েভফর্ম শুরু ক্লিপ "
+"প্রান্তের সাথে সঙ্গতিপূর্ণ করতে সাহায্য করে। সঠিক গঠিত ফ্রেমের জন্য "
+"``timeline thumbnail --frame N`` ব্যবহার করুন। প্রয়োজন অনুযায়ী সংক্ষিপ্ত "
+"বা পূর্ণ রপ্তানির মাধ্যমে রেন্ডার করা শব্দ পরীক্ষা করুন; ``--start-frame`` "
+"এবং ``--end-frame`` রপ্তানি FPS ব্যবহার করে, উভয় প্রান্ত অন্তর্ভুক্ত।"
+
+#: ../agent_cli.rst:1103
 msgid ""
 "Uncached waveform extraction decodes whole sources, limited to 600 seconds "
 "per source and 1200 source-seconds per request. Narrowing the visible range "
@@ -1722,11 +1953,11 @@ msgstr ""
 "করুন অথবা থাম্বনেইল মোড ব্যবহার করুন। পরবর্তী অনুরোধে ক্যাশ করা ওয়েভফর্ম "
 "পুনরায় ব্যবহার করা যেতে পারে।"
 
-#: ../doc/agent_cli.rst:984
+#: ../agent_cli.rst:1109
 msgid "Image output and limits"
 msgstr "চিত্র আউটপুট এবং সীমাবদ্ধতা"
 
-#: ../doc/agent_cli.rst:986
+#: ../agent_cli.rst:1111
 msgid ""
 "Image paths must be new PNG files in existing directories. Images are "
 "limited to 4096 pixels per axis, 8,388,608 total pixels, and 64 contact-"
@@ -1736,7 +1967,7 @@ msgstr ""
 " অক্ষ ৪০৯৬ পিক্সেল, মোট ৮,৩৮৮,৬০৮ পিক্সেল এবং ৬৪টি কন্টাক্ট-শিট নমুনা "
 "সীমাবদ্ধ। এই সীমা ছাড়িয়ে গেলে অনুরোধ রেন্ডারিংয়ের আগে ব্যর্থ হয়।"
 
-#: ../doc/agent_cli.rst:990
+#: ../agent_cli.rst:1115
 msgid ""
 "Images are written to files; JSON responses include their paths and "
 "``image_bytes`` sizes. Inspection waits for the image to finish, and large "
@@ -1746,11 +1977,11 @@ msgstr ""
 "``image_bytes`` আকার অন্তর্ভুক্ত থাকে। পরিদর্শন চিত্র শেষ হওয়া পর্যন্ত "
 "অপেক্ষা করে, এবং বড় অনুরোধগুলি সাময়িকভাবে সম্পাদককে ব্যস্ত রাখতে পারে।"
 
-#: ../doc/agent_cli.rst:995
+#: ../agent_cli.rst:1120
 msgid "Handling command timeouts"
 msgstr "কমান্ড টাইমআউট পরিচালনা"
 
-#: ../doc/agent_cli.rst:997
+#: ../agent_cli.rst:1122
 msgid ""
 "A request timeout does not mean a mutation failed. Use the operation ID in "
 "the error with ``operation get ID`` before retrying. ``operation list`` "
@@ -1771,3 +2002,70 @@ msgstr ""
 "হয়। এই রেকর্ডগুলি শুধুমাত্র চলমান সেশনের জন্য থাকে। এগুলি ক্র্যাশের পর "
 "প্রকল্প পুনরুদ্ধার করে না বা একই সম্পাদনা পুনরায় প্রয়োগ থেকে প্রতিরোধ করে "
 "না। এক্সপোর্ট কাজের জন্য তাদের নিজস্ব স্ট্যাটাস/লিস্ট কমান্ড রয়েছে।"
+
+#~ msgid ""
+#~ "On a desktop, ``session show`` creates the editor in the same process and "
+#~ "keeps the live project, IDs, history, export jobs, and connection. Repeated "
+#~ "calls raise the existing window. ``session start --show`` opens it "
+#~ "immediately. Sessions started without a display, or with "
+#~ "``QT_QPA_PLATFORM=offscreen``/``minimal``, cannot later show a desktop "
+#~ "window. For those sessions, save and open the project in a new desktop "
+#~ "session. Once shown, close the session through the editor window."
+#~ msgstr ""
+#~ "ডেস্কটপে, ``session show`` একই প্রসেসে সম্পাদক তৈরি করে এবং লাইভ প্রকল্প, "
+#~ "আইডি, ইতিহাস, রপ্তানি কাজ এবং সংযোগ বজায় রাখে। বারবার কল করলে বিদ্যমান "
+#~ "উইন্ডোটি সামনে আসে। ``session start --show`` এটি তৎক্ষণাৎ খুলে। ডিসপ্লে "
+#~ "ছাড়া শুরু করা সেশন বা ``QT_QPA_PLATFORM=offscreen``/``minimal`` সহ সেশনগুলি"
+#~ " পরে ডেস্কটপ উইন্ডো দেখাতে পারে না। সেই সেশনগুলির জন্য, প্রকল্প সংরক্ষণ করুন"
+#~ " এবং একটি নতুন ডেস্কটপ সেশনে খুলুন। একবার প্রদর্শিত হলে, সম্পাদক উইন্ডোর "
+#~ "মাধ্যমে সেশন বন্ধ করুন।"
+
+#~ msgid ""
+#~ "Always supply the destination path. Saving an ``.osp`` does not package all "
+#~ "your source footage into that file; keep the referenced media available when"
+#~ " moving or reopening the project."
+#~ msgstr ""
+#~ "সর্বদা গন্তব্য পথ প্রদান করুন। একটি ``.osp`` সংরক্ষণ করলে আপনার সমস্ত সোর্স "
+#~ "ফুটেজ সেই ফাইলে প্যাকেজ হয় না; প্রকল্প স্থানান্তর বা পুনরায় খোলার সময় "
+#~ "উল্লেখিত মিডিয়া উপলব্ধ রাখুন।"
+
+#~ msgid ""
+#~ "By default, OpenShot uses H.264 video and AAC audio. Replace the example "
+#~ "path with your destination, using an existing folder and a new filename. "
+#~ "Existing outputs are never overwritten. Exporting does not save your "
+#~ "editable ``.osp`` project; use ``project save`` separately to keep your "
+#~ "editing work."
+#~ msgstr ""
+#~ "ডিফল্টরূপে, OpenShot H.264 ভিডিও এবং AAC অডিও ব্যবহার করে। উদাহরণ পথটি আপনার"
+#~ " গন্তব্য দিয়ে প্রতিস্থাপন করুন, একটি বিদ্যমান ফোল্ডার এবং একটি নতুন ফাইলনাম"
+#~ " ব্যবহার করে। বিদ্যমান আউটপুট কখনো ওভাররাইট হয় না। রপ্তানি আপনার "
+#~ "সম্পাদনাযোগ্য ``.osp`` প্রকল্প সংরক্ষণ করে না; আপনার সম্পাদনার কাজ রাখতে "
+#~ "আলাদাভাবে ``project save`` ব্যবহার করুন।"
+
+#~ msgid ""
+#~ "``edit apply --json @edits.json --expect-revision 12`` accepts up to 256 "
+#~ "ordered mutation commands, using dotted command names such as ``clip.set`` "
+#~ "and ``effects.add`` (the older ``effect.add`` spelling also works)::"
+#~ msgstr ""
+#~ "``edit apply --json @edits.json --expect-revision 12`` সর্বোচ্চ ২৫৬টি "
+#~ "ক্রমবদ্ধ মিউটেশন কমান্ড গ্রহণ করে, যেমন ``clip.set`` এবং ``effects.add`` এর "
+#~ "মতো ডটযুক্ত কমান্ড নাম ব্যবহার করে (পুরানো ``effect.add`` বানানটিও কাজ "
+#~ "করে)::"
+
+#~ msgid ""
+#~ "Inspect clip timing and track layout as text or JSON, or render images to "
+#~ "review composition and framing before exporting."
+#~ msgstr ""
+#~ "টেক্সট বা JSON হিসাবে ক্লিপের সময় এবং ট্র্যাক বিন্যাস পরিদর্শন করুন, অথবা "
+#~ "রপ্তানি করার আগে রচনা এবং ফ্রেমিং পর্যালোচনার জন্য ছবি রেন্ডার করুন।"
+
+#~ msgid ""
+#~ "``--mode auto`` uses the existing cached waveform display; ``--mode "
+#~ "thumbnails`` shows thumbnails instead. Waveforms represent source peak/RMS "
+#~ "levels with clip volume and timing adjustments, before audio effects or "
+#~ "mixing."
+#~ msgstr ""
+#~ "``--mode auto`` বিদ্যমান ক্যাশ করা ওয়েভফর্ম প্রদর্শন ব্যবহার করে; পরিবর্তে "
+#~ "``--mode thumbnails`` থাম্বনেইল দেখায়। ওয়েভফর্মগুলি উৎসের পিক/আরএমএস "
+#~ "স্তরগুলি ক্লিপ ভলিউম এবং সময় সামঞ্জস্যের সাথে উপস্থাপন করে, অডিও ইফেক্ট বা "
+#~ "মিক্সিংয়ের আগে।"

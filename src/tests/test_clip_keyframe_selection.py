@@ -2,7 +2,7 @@
 import copy
 import types
 import unittest
-from unittest.mock import Mock
+from unittest.mock import Mock, call
 
 from qt_api import QColor, QImage, QPainter, QPen, QPointF, QRectF, Qt
 from windows.views.timeline_backend.qwidget.clip import ClipInteractionMixin
@@ -65,6 +65,85 @@ class SelectionHelper(KeyframeMixin, ClipInteractionMixin):
 
 
 class ClipKeyframeSelectionTests(unittest.TestCase):
+    def multi_item_helper(self, transition=False):
+        from classes.query import Transition
+        helper = SelectionHelper()
+        other = Transition() if transition else types.SimpleNamespace()
+        other.id = 'T2' if transition else 'C2'
+        helper.geometry.iter_items = lambda: [
+            (QRectF(100, 40, 100, 40), helper.clip, True, 'clip'),
+            (QRectF(220, 40, 100, 40), other, False,
+             'transition' if transition else 'clip')]
+        helper._complete_keyframe_markers = lambda: [
+            {'key': ('clip', 'C1', 31), 'rect': QRectF(125, 74.5, 10, 10)},
+            {'key': ('effect', 'E2', 31), 'rect': QRectF(245, 74.5, 10, 10)}]
+        return helper, other
+
+    def test_broad_box_selects_multiple_owners_despite_keyframes(self):
+        for transition in (False, True):
+            for ctrl in (False, True):
+                with self.subTest(transition=transition, ctrl=ctrl):
+                    helper, other = self.multi_item_helper(transition)
+                    helper.box(QRectF(90, 45, 240, 45), ctrl=ctrl)
+                    self.assertFalse(helper._selected_keyframe_keys)
+                    self.assertEqual(helper.win.addSelection.call_args_list, [
+                        call('C1', 'clip', False),
+                        call(other.id, 'transition' if transition else 'clip', False)])
+                    self.assertEqual(helper.win.clearSelections.call_count, 0 if ctrl else 1)
+
+    def test_narrow_icon_box_across_owners_still_selects_keyframes(self):
+        helper, _ = self.multi_item_helper()
+        helper.box(QRectF(90, 75, 240, 12))
+        self.assertEqual(helper._selected_keyframe_keys,
+                         {('clip', 'C1', 31), ('effect', 'E2', 31)})
+        helper.win.clearSelections.assert_not_called()
+        helper.win.addSelection.assert_not_called()
+
+    def test_broad_box_does_not_preview_incidental_keyframe_selection(self):
+        helper, _ = self.multi_item_helper()
+        helper._last_event = types.SimpleNamespace(
+            modifiers=lambda: Qt.NoModifier, position=lambda: QPointF(90, 45))
+        helper._startBoxSelect()
+        helper._last_event.position = lambda: QPointF(330, 90)
+        helper._boxMove()
+        self.assertFalse(helper._selected_keyframe_keys)
+
+    def test_ctrl_icon_box_preserves_existing_keyframes(self):
+        helper, _ = self.multi_item_helper()
+        helper._selected_keyframe_keys = {('clip', 'C1', 80)}
+        helper.box(QRectF(90, 75, 240, 12), ctrl=True)
+        self.assertEqual(helper._selected_keyframe_keys,
+                         {('clip', 'C1', 80), ('clip', 'C1', 31), ('effect', 'E2', 31)})
+        helper.win.addSelection.assert_not_called()
+
+    def test_box_starting_in_header_preserves_selection(self):
+        helper = SelectionHelper()
+        helper.track_name_width = 150
+        existing = {("clip", "C1", 80)}
+        helper._selected_keyframe_keys = set(existing)
+        helper.box(QRectF(120, 73, 60, 13))
+        self.assertTrue(helper.selection_rect.isNull())
+        self.assertEqual(helper._selected_keyframe_keys, existing)
+        helper.win.clearSelections.assert_not_called()
+        helper.win.addSelection.assert_not_called()
+
+    def test_content_box_clips_out_hidden_keyframes_behind_header(self):
+        helper = SelectionHelper()
+        helper.track_name_width = 150
+        helper._complete_keyframe_markers = lambda: [
+            {"key": ("clip", "C1", 1), "rect": QRectF(125, 73, 10, 10)},
+            {"key": ("clip", "C1", 2), "rect": QRectF(165, 73, 10, 10)}]
+        helper._last_event = types.SimpleNamespace(
+            modifiers=lambda: Qt.NoModifier, position=lambda: QPointF(180, 86))
+        helper._startBoxSelect()
+        helper._last_event.position = lambda: QPointF(110, 73)
+        helper._boxMove()
+        self.assertEqual(helper.selection_rect.left(), 150)
+        self.assertEqual(helper._selected_keyframe_keys, {("clip", "C1", 2)})
+        helper._finishBoxSelect()
+        self.assertEqual(helper._selected_keyframe_keys, {("clip", "C1", 2)})
+        helper.win.clearSelections.assert_not_called()
+
     def test_live_distort_markers_use_recorded_effect_before_commit(self):
         from windows.views.timeline_backend.qwidget.base import TimelineWidgetBase
 
@@ -264,6 +343,17 @@ class KeyframeBoxGestureTests(unittest.TestCase):
         self.app.processEvents()
         self.app.processEvents()
 
+    def test_header_gesture_never_enters_box_selection(self):
+        for panel in (False, True):
+            with self.subTest(panel=panel):
+                widget = self.make_widget(panel=panel)
+                widget.track_name_width = 150
+                self.gesture(widget, QRectF(120, 73, 60, 13))
+                self.assertEqual(widget.starts, 0)
+                self.assertEqual(widget.finishes, 0)
+                self.assertEqual(widget.win.selected_clips, ['C1'])
+                widget.win.clearSelections.assert_not_called()
+
     def test_clip_box_gesture_finishes_once_and_keeps_owner_and_panel(self):
         widget=self.make_widget()
         self.gesture(widget,QRectF(125,73,20,13))
@@ -295,6 +385,17 @@ class KeyframeBoxGestureTests(unittest.TestCase):
         self.assertEqual(widget.win.selected_clips,['C1'])
         self.assertTrue(widget.panel_visible)
         widget.win.clearSelections.assert_not_called()
+
+    def test_panel_origin_keeps_keyframe_priority_across_multiple_bodies(self):
+        widget = self.make_widget(panel=True)
+        other = types.SimpleNamespace(id='C2')
+        widget.geometry.iter_items = lambda: [
+            (QRectF(100, 40, 100, 40), widget.clip, True, 'clip'),
+            (QRectF(150, 40, 100, 40), other, False, 'clip')]
+        self.gesture(widget, QRectF(125, 45, 65, 85), reverse=True)
+        self.assertIn(('clip', 'C1', 31), widget._selected_keyframe_keys)
+        widget.win.clearSelections.assert_not_called()
+        widget.win.addSelection.assert_not_called()
 
     def test_two_top_columns_select_all_five_child_rows_and_delete_them(self):
         widget=self.make_widget(panel=True)

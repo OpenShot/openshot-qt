@@ -51,6 +51,26 @@ from classes.keyframe_editing import auto_keyframes_enabled, edit_frame, is_keyf
 from classes.app import get_app
 from classes.query import Clip, Effect
 
+_GPU_DEBUG = any(name in os.environ for name in (
+    "OPENSHOT_GPU_DEBUG", "OPENSHOT_TRACE_PRESENTATION"))
+
+
+def _trace_cpu_preview(widget, stage, image=None):
+    """Save bounded CPU-display checkpoints without accessing GL or pixel data."""
+    counts = getattr(widget, "_gpu_cpu_trace_counts", None)
+    if counts is None:
+        counts = widget._gpu_cpu_trace_counts = {}
+    count = counts.get(stage, 0) + 1
+    counts[stage] = count
+    if count > 20 and count % 100:
+        return
+    details = "none"
+    if image is not None:
+        details = "%sx%s format=%s stride=%s key=%s" % (
+            image.width(), image.height(), image.format(), image.bytesPerLine(), image.cacheKey())
+    log.info("GPU CPU preview widget=%x %s count=%s image=%s", id(widget), stage, count, details)
+
+
 MARGIN_BOX_EFFECTS = {"Bars", "Blur", "Caption", "Crop", "Pixelate"}
 OBJECT_MASK_PREVIEW_COLOR = QColor(83, 160, 237, 120)
 OBJECT_MASK_PREVIEW_STROKE_COLOR = QColor(255, 255, 255, 255)
@@ -630,6 +650,13 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         """ Custom paint event """
         if event is not None:
             event.accept()
+        # A collapsed/redocking preview can receive queued paints before Qt has
+        # a drawable framebuffer again. The max-size guard on the timeline only
+        # protects frame generation, not this presentation path.
+        if self.width() <= 0 or self.height() <= 0:
+            return
+        if _GPU_PREVIEW and (not self.isValid() or not self.defaultFramebufferObject()):
+            return
         self.mutex.lock()
 
         # Ensure screen-space handle attribute exists and reset each paint
@@ -649,7 +676,11 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
             self.paint_fps_counter += 1
 
         # Paint custom frame image on QWidget
+        if _GPU_DEBUG:
+            _trace_cpu_preview(self, "painter begin")
         painter = QPainter(self)
+        if _GPU_DEBUG:
+            _trace_cpu_preview(self, "painter ready")
         try:
             painter.setRenderHints(
                 QPainter.Antialiasing
@@ -672,14 +703,24 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
                 # collected by Python mid-paint) leaves no context current.
                 if QtGui.QOpenGLContext.currentContext() is not self.context():
                     self.makeCurrent()
+                if _GPU_DEBUG:
+                    _trace_cpu_preview(self, "native painting begin")
                 painter.beginNativePainting()
                 try:
+                    if _GPU_DEBUG:
+                        _trace_cpu_preview(self, "native draw begin")
                     gpu_drawn = self.gpu_presenter.Draw(
                         round(viewport.x() * scale),
                         round((self.height() - viewport.y() - viewport.height()) * scale),
                         round(viewport.width() * scale), round(viewport.height() * scale))
+                    if _GPU_DEBUG:
+                        _trace_cpu_preview(self, "native draw returned")
                 finally:
+                    if _GPU_DEBUG:
+                        _trace_cpu_preview(self, "native painting end begin")
                     painter.endNativePainting()
+                    if _GPU_DEBUG:
+                        _trace_cpu_preview(self, "native painting end complete")
                 diagnostics = getattr(get_app(), "gpu_diagnostics", None)
                 if diagnostics and self._gpu_diagnostic_id is not None:
                     reason = ""
@@ -699,12 +740,18 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
                 self.curr_frame_size = pix_size
 
                 scale = self.devicePixelRatioF()
+                if _GPU_DEBUG:
+                    _trace_cpu_preview(self, "image scale begin", self.current_image)
                 scaled_img = self.current_image.scaled(
                     pix_size * scale,
                     Qt.KeepAspectRatio,
                     Qt.SmoothTransformation
                 )
+                if _GPU_DEBUG:
+                    _trace_cpu_preview(self, "image scale complete; draw begin", scaled_img)
                 painter.drawImage(viewport, scaled_img)
+                if _GPU_DEBUG:
+                    _trace_cpu_preview(self, "image draw complete", scaled_img)
 
             if getattr(self, "source_frame_number_overlay", False):
                 source_frame = getattr(self, "source_frame_number", 1)
@@ -1036,7 +1083,11 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
 
         finally:
             if painter.isActive():
+                if _GPU_DEBUG:
+                    _trace_cpu_preview(self, "painter end begin")
                 painter.end()
+                if _GPU_DEBUG:
+                    _trace_cpu_preview(self, "painter end complete")
             self.mutex.unlock()
 
     def centeredViewport(self, width, height):
@@ -1058,9 +1109,13 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
     @pyqtSlot(QImage)
     def present(self, image, *args):
         """ Present the current frame """
+        if _GPU_DEBUG:
+            _trace_cpu_preview(self, "CPU delivery begin", image)
         # CPU seek/hover requests must supersede the last retained GPU frame.
         if self.gpu_presenter:
             self.gpu_presenter.Clear()
+        if _GPU_DEBUG:
+            _trace_cpu_preview(self, "presenter clear complete", image)
 
         self._record_present()
 
@@ -1069,6 +1124,8 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
 
         # Request an async paint to avoid recursive QWidget repaint on Windows.
         self.update()
+        if _GPU_DEBUG:
+            _trace_cpu_preview(self, "CPU delivery complete", image)
 
     @pyqtSlot(int)
     def gpu_presented(self, frame_number):
@@ -3622,7 +3679,7 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         self.regionBottomRightHandle = None
         self.curr_frame_size = None # Frame size
         self.preview_pan_enabled = False
-        self.setToolTip(get_app()._tr("Scroll to zoom. Drag with the middle mouse button to pan."))
+        self.setToolTip('\n'.join((_("Scroll to zoom."), _("Middle-drag to pan."))))
         self.zoom = 1.0  # Zoom of widget (does not affect video, only workspace)
         self.pan_x = 0.0
         self.pan_y = 0.0

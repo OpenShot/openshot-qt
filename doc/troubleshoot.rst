@@ -25,6 +25,8 @@ Troubleshooting
 If you are experiencing an issue with OpenShot, such as a freeze, crash, or error message, there are many different
 techniques which can be useful for troubleshooting the issue.
 
+.. _gpu_playback_problems_ref:
+
 GPU Playback Problems
 ---------------------
 
@@ -36,6 +38,39 @@ also check :guilabel:`Preferred GPU`. See :ref:`preferences_performance_ref`.
 If memory use is high, reduce the preview size or :guilabel:`Cache Limit (MB)` and close other GPU-heavy
 applications. Both system RAM and GPU memory matter; see :ref:`preferences_cache_ref`. When reporting a problem,
 include the processing mode, GPU and driver, and the report from :guilabel:`Help → About OpenShot → Copy Version Info`.
+
+.. _gpu_intel_windows_ref:
+
+Intel Graphics on Windows
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Some videos use CPU decoding for compatibility; GPU effects and other supported tasks can still work.
+See :ref:`gpu_intel_compatibility_ref`.
+
+For green, corrupted, or missing video, or playback crashes:
+
+1. Update your graphics driver through your computer manufacturer or
+   `Intel's driver installer <https://www.intel.com/content/www/us/en/support/articles/000005629/graphics.html>`_.
+2. Leave :guilabel:`Preferred GPU` on :guilabel:`Automatic (recommended)` and restart OpenShot.
+3. If the problem continues, select :guilabel:`CPU compatibility mode`, restart, and try the same video.
+4. When asking for help, include :guilabel:`Help → About OpenShot → Copy Version Info`, your driver version,
+   and whether CPU mode helps. See :ref:`logging_ref`.
+
+.. _gpu_hybrid_graphics_ref:
+
+Laptops and Multiple GPUs
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+On some laptops, Windows uses a different GPU to display OpenShot's window than OpenShot uses to process
+video. This can make **Display** use the CPU even while effects use the GPU.
+
+To try using the same GPU for both:
+
+1. Open Windows :menuselection:`Settings --> System --> Display --> Graphics` and select OpenShot.
+2. Choose the GPU you want to use, then select the same device in OpenShot's :guilabel:`Preferred GPU` setting.
+3. Restart OpenShot and check :ref:`gpu_inspector_ref`.
+
+Direct GPU display also depends on driver support, so CPU display may still be needed.
 
 .. _large_waveform_projects_ref:
 

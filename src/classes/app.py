@@ -37,6 +37,7 @@ import json
 from qt_api import QT_API, QT_VERSION_STR, BINDING_VERSION_STR, Qt, Slot
 from qt_api import QApplication, QMessageBox, QTimer
 from qt_api import request_android_storage_permission_if_needed
+from qt_api import delete as delete_qt_object
 
 
 def get_app():
@@ -407,3 +408,20 @@ def onLogTheEnd():
         import logging
         log = logging.getLogger(".")
         log.debug('Failed to write session ended log', exc_info=1)
+
+
+@atexit.register
+def destroy_main_window():
+    """Destroy the main window before PyQt5 sweeps up Qt objects at exit.
+
+    PyQt5 deletes every remaining Qt object when the interpreter exits. Leaving
+    the whole window to that sweep intermittently crashes it, so tear the
+    window down here first. This runs before PyQt5's handler because it was
+    registered after the binding was imported.
+    """
+    if QT_API != "pyqt5":
+        return
+    try:
+        delete_qt_object(getattr(get_app(), "window", None))
+    except Exception:
+        pass

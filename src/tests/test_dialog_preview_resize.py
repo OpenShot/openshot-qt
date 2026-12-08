@@ -84,6 +84,21 @@ class DummyFraction:
 
 
 class DialogPreviewResizeTests(unittest.TestCase):
+    def test_preview_skips_paint_until_collapsed_framebuffer_recovers(self):
+        from windows import video_widget
+        for width, height, valid, framebuffer in ((100, 0, True, 1),
+                                                  (0, 100, True, 1),
+                                                  (100, 100, False, 1),
+                                                  (100, 100, True, 0)):
+            with self.subTest(width=width, height=height, valid=valid, framebuffer=framebuffer):
+                preview = types.SimpleNamespace(
+                    width=lambda: width, height=lambda: height,
+                    isValid=lambda: valid, defaultFramebufferObject=lambda: framebuffer)
+                with patch.object(video_widget, '_GPU_PREVIEW', True), \
+                        patch.object(video_widget, 'QPainter') as painter:
+                    VideoWidget._paint_preview(preview)
+                    painter.assert_not_called()
+
     def test_application_exit_waits_for_preview_before_finalizing(self):
         for already_stopping in (False, True):
             with self.subTest(already_stopping=already_stopping):

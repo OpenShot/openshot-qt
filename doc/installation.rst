@@ -51,6 +51,10 @@ Download the Windows installer from the `official download page
 32-bit versions), double click it, and follow the directions on screen. Once completed,
 OpenShot will be installed and available in your Start menu. To update, download and run a newer installer.
 
+GPU acceleration also requires compatible graphics drivers. Start with the recommended
+:ref:`automatic GPU settings <gpu_automatic_selection_ref>`. Intel users should review
+:ref:`gpu_intel_compatibility_ref`; multi-GPU laptops may also need the checks in :ref:`gpu_hybrid_graphics_ref`.
+
 .. image:: images/windows-installer-language.jpg
 .. image:: images/windows-installer-tasks.jpg
 
@@ -66,6 +70,17 @@ and type the following commands. Replace ``OpenShot-installer.exe`` with the nam
 
     cd /d "%USERPROFILE%\Downloads"
     OpenShot-installer.exe /portable=1 /currentuser /noicons
+
+Choose any writable destination folder, including a USB drive. The installer
+creates an empty ``portable`` file beside ``openshot-qt.exe``. On Windows,
+OpenShot uses this file to keep settings, recovery files, caches, and other user
+data in a ``.openshot_qt`` folder within that installation. Each portable copy
+has its own user data, and updating it preserves this folder. You can also
+create the empty ``portable`` file manually before launching OpenShot.
+
+Existing settings in your home folder are not copied automatically. Project
+media and optional external tools still need to be available on the computer
+where you run OpenShot. Other platforms retain their normal user-data locations.
 
 .. image:: images/windows-installer-portable.jpg
 

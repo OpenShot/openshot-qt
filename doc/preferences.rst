@@ -355,9 +355,10 @@ Performance
 -----------
 .. image:: images/preferences-6-performance.png
 
-Use :guilabel:`Automatic (Vulkan)` to let OpenShot use a supported GPU for video processing, with CPU fallback
-where needed. Availability depends on your graphics hardware, driver, and OpenShot build. Keep your graphics driver
-up to date. See :ref:`gpu_inspector_ref` to check actual playback activity.
+Use :guilabel:`Automatic (Vulkan)` for supported GPU video processing, or choose
+:guilabel:`CPU compatibility mode` for CPU video processing. Availability depends on your graphics hardware,
+driver, and OpenShot build. Restart OpenShot after changing either :guilabel:`GPU processing` or
+:guilabel:`Preferred GPU`.
 
 Reading video, applying effects, and encoding an export are separate steps. Accelerating one does not guarantee
 that the others use the GPU. Export encoding is selected separately; see :ref:`export_hardware_accel_ref`.
@@ -371,13 +372,57 @@ that the others use the GPU. Export encoding is selected separately; see :ref:`e
    * - GPU processing
      - Automatic (Vulkan) enables supported GPU video processing. CPU compatibility mode uses CPU video processing. Restart after changing this setting.
    * - Preferred GPU
-     - Select a GPU for Vulkan video processing, or leave Automatic selected. Useful on computers with multiple GPUs. Restart after changing this setting.
+     - Leave Automatic (recommended) selected to try available GPUs, or select a specific GPU for Vulkan video processing. Restart after changing this setting.
    * - CPU Processing Threads
      - Number of CPU workers used for effects and other processing. More threads are not always faster.
    * - CPU Video Codec Threads
      - Number of CPU workers used by video codecs for decoding and encoding.
    * - Use Blender GPU rendering for Animated Titles
      - Enable GPU rendering for Blender-based animated titles.
+
+.. _gpu_automatic_selection_ref:
+
+Choosing a GPU
+""""""""""""""
+
+**Recommended:** leave :guilabel:`GPU processing` on :guilabel:`Automatic (Vulkan)` and
+:guilabel:`Preferred GPU` on :guilabel:`Automatic (recommended)`.
+
+- OpenShot tries discrete GPUs before integrated GPUs and uses the first one that works.
+- If no compatible GPU is available, OpenShot uses the CPU.
+- To use a particular GPU, select its name under :guilabel:`Preferred GPU`. If it cannot be used,
+  OpenShot uses the CPU instead.
+- **Restart OpenShot after changing either setting.**
+
+Open :ref:`gpu_inspector_ref` to see the selected GPU and its activity. OpenShot uses one GPU for video
+processing; it does not combine GPUs. For laptops with more than one GPU, see :ref:`gpu_hybrid_graphics_ref`.
+
+.. _gpu_fallback_ref:
+
+When the CPU Is Used
+""""""""""""""""""""
+
+OpenShot can use the GPU for some tasks and the CPU for others. For example, a video may need CPU decoding
+while its effects still run on the GPU. **An amber indicator does not mean GPU acceleration is off.**
+
+OpenShot falls back to CPU processing when a format or driver needs it. If playback becomes unstable,
+try :guilabel:`CPU compatibility mode` and restart. After a graphics-driver reset, restart OpenShot before
+trying GPU processing again. See :ref:`gpu_playback_problems_ref`.
+
+.. _gpu_intel_compatibility_ref:
+
+Intel GPUs
+""""""""""
+
+Intel graphics can still accelerate supported effects, preview, and exports. To avoid known decoding
+problems, OpenShot reads these videos using the CPU:
+
+- **AV1 videos** on Intel GPUs.
+- **Certain H.264 videos**, including some GoPro recordings.
+
+These safeguards are enabled by default on Windows and Linux. Leave them enabled for normal editing;
+updating your driver does not turn them off. If you see green or corrupted video, follow
+:ref:`gpu_intel_windows_ref`.
 
 .. _preferences_keyboard_ref:
 

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,15 +18,15 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:23
+#: ../transitions.rst:23
 msgid "Transitions"
 msgstr "Chuyển tiếp"
 
-#: ../doc/transitions.rst:25
+#: ../transitions.rst:25
 msgid ""
 "A transition is used to gradually fade (also called a **cross dissolve** or "
-"**crossfade**) or wipe between two clip images. In OpenShot, transitions are"
-" represented by blue, rounded rectangles on the timeline. They are "
+"**crossfade**) or wipe between two clip images. In OpenShot, transitions are "
+"represented by blue, rounded rectangles on the timeline. They are "
 "automatically created when you overlap two clips, and can be added manually "
 "by dragging one onto the timeline from the **Transitions** panel. A "
 "transition must be placed on top of a clip (overlapping it), with the most "
@@ -34,70 +34,70 @@ msgid ""
 msgstr ""
 "Chuyển tiếp được sử dụng để mờ dần dần (còn gọi là **cross dissolve** hoặc "
 "**crossfade**) hoặc xóa dần giữa hai hình ảnh clip. Trong OpenShot, các "
-"chuyển tiếp được biểu diễn bằng các hình chữ nhật bo tròn màu xanh trên dòng"
-" thời gian. Chúng được tạo tự động khi bạn chồng hai clip lên nhau, và có "
-"thể được thêm thủ công bằng cách kéo một chuyển tiếp lên dòng thời gian từ "
-"bảng **Transitions**. Một chuyển tiếp phải được đặt chồng lên một clip "
-"(chồng lên nó), vị trí phổ biến nhất là đầu hoặc cuối clip."
+"chuyển tiếp được biểu diễn bằng các hình chữ nhật bo tròn màu xanh trên dòng "
+"thời gian. Chúng được tạo tự động khi bạn chồng hai clip lên nhau, và có thể "
+"được thêm thủ công bằng cách kéo một chuyển tiếp lên dòng thời gian từ bảng "
+"**Transitions**. Một chuyển tiếp phải được đặt chồng lên một clip (chồng lên "
+"nó), vị trí phổ biến nhất là đầu hoặc cuối clip."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:31
+#: ../transitions.rst:31
 msgid ""
 "NOTE: Transitions **do not** affect **audio**, so if you are intending to "
 "fade in/out the audio volume of a clip, you must adjust the ``volume`` clip "
 "property. See :ref:`clip_properties_ref`"
 msgstr ""
-"LƯU Ý: Chuyển tiếp **không** ảnh hưởng đến **âm thanh**, vì vậy nếu bạn muốn"
-" làm mờ âm lượng âm thanh của một clip, bạn phải điều chỉnh thuộc tính "
+"LƯU Ý: Chuyển tiếp **không** ảnh hưởng đến **âm thanh**, vì vậy nếu bạn muốn "
+"làm mờ âm lượng âm thanh của một clip, bạn phải điều chỉnh thuộc tính "
 "``volume`` của clip. Xem :ref:`clip_properties_ref`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:35
+#: ../transitions.rst:35
 msgid "Overview"
 msgstr "Tổng quan"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:40
+#: ../transitions.rst:40
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:40
+#: ../transitions.rst:40
 msgid "Name"
 msgstr "Tên"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:40 ../doc/transitions.rst:106
+#: ../transitions.rst:40 ../transitions.rst:106
 msgid "Description"
 msgstr "Mô tả"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:42
+#: ../transitions.rst:42
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:42
+#: ../transitions.rst:42
 msgid "Clip 1"
 msgstr "Clip 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:42
+#: ../transitions.rst:42
 msgid "A video clip"
 msgstr "Một clip video"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:43
+#: ../transitions.rst:43
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:43
+#: ../transitions.rst:43
 msgid "Transition"
 msgstr "Chuyển tiếp"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:43
+#: ../transitions.rst:43
 msgid ""
 "A gradual fade transition between the 2 clip images, created automatically "
 "by overlapping the clips (does not affect the audio)"
@@ -106,30 +106,30 @@ msgstr ""
 "chồng các clip lên nhau (không ảnh hưởng đến âm thanh)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:44
+#: ../transitions.rst:44
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:44
+#: ../transitions.rst:44
 msgid "Clip 2"
 msgstr "Clip 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:44
+#: ../transitions.rst:44
 msgid "An image clip"
 msgstr "Một clip hình ảnh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:48
+#: ../transitions.rst:48
 msgid "Direction"
 msgstr "Hướng"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:49
+#: ../transitions.rst:49
 msgid ""
-"Transitions adjust the alpha/transparency of the overlapping clip image "
-"(i.e. the clip under the transition), and can either fade from opaque to "
+"Transitions adjust the alpha/transparency of the overlapping clip image (i."
+"e. the clip under the transition), and can either fade from opaque to "
 "transparent, or transparent to opaque (does not affect the audio). Right "
 "click and choose :guilabel:`Reverse Transition` to change the direction of "
 "the fade. You can also manually adjust the **Brightness** curve, animating "
@@ -137,29 +137,29 @@ msgid ""
 msgstr ""
 "Chuyển tiếp điều chỉnh alpha/độ trong suốt của hình ảnh clip chồng lên nhau "
 "(tức là clip nằm dưới chuyển tiếp), và có thể làm mờ từ đục sang trong suốt "
-"hoặc ngược lại (không ảnh hưởng đến âm thanh). Nhấp chuột phải và chọn "
-":guilabel:`Reverse Transition` để thay đổi hướng làm mờ. Bạn cũng có thể "
-"điều chỉnh thủ công đường cong **Brightness**, tạo hiệu ứng làm mờ hình ảnh "
-"theo cách bạn muốn."
+"hoặc ngược lại (không ảnh hưởng đến âm thanh). Nhấp chuột phải và chọn :"
+"guilabel:`Reverse Transition` để thay đổi hướng làm mờ. Bạn cũng có thể điều "
+"chỉnh thủ công đường cong **Brightness**, tạo hiệu ứng làm mờ hình ảnh theo "
+"cách bạn muốn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:56
+#: ../transitions.rst:56
 msgid "Transparency"
 msgstr "Độ trong suốt"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:57
+#: ../transitions.rst:57
 msgid ""
-"If transitions are used on images or videos that contain transparency (*i.e."
-" alpha channel*) this will result in the original clip disappearing abruptly"
-" (or popping out of existence), since OpenShot's transition system expects "
+"If transitions are used on images or videos that contain transparency (*i.e. "
+"alpha channel*) this will result in the original clip disappearing abruptly "
+"(or popping out of existence), since OpenShot's transition system expects "
 "the 2nd clip to fully cover up the first clip. For example, if the 2nd clip "
-"does not fully cover the first clip, a transition might not be the best tool"
-" to use. Instead, you should consider adjusting the ``alpha`` property of "
-"the first clip to make it fade out where needed, see "
-":ref:`clip_properties_ref` or :ref:`clip_presets_ref`. Alternatively, you "
-"can combine a transition and ``alpha`` fade when using transparent clips to "
-"more smoothly fade between then."
+"does not fully cover the first clip, a transition might not be the best tool "
+"to use. Instead, you should consider adjusting the ``alpha`` property of the "
+"first clip to make it fade out where needed, see :ref:`clip_properties_ref` "
+"or :ref:`clip_presets_ref`. Alternatively, you can combine a transition and "
+"``alpha`` fade when using transparent clips to more smoothly fade between "
+"then."
 msgstr ""
 "Nếu chuyển tiếp được sử dụng trên hình ảnh hoặc video có chứa độ trong suốt "
 "(*tức là kênh alpha*), điều này sẽ khiến clip gốc biến mất đột ngột (hoặc "
@@ -167,18 +167,18 @@ msgstr ""
 "thứ hai che phủ hoàn toàn clip đầu tiên. Ví dụ, nếu clip thứ hai không che "
 "phủ hoàn toàn clip đầu tiên, chuyển tiếp có thể không phải là công cụ tốt "
 "nhất để sử dụng. Thay vào đó, bạn nên cân nhắc điều chỉnh thuộc tính "
-"``alpha`` của clip đầu tiên để làm mờ dần ở những chỗ cần thiết, xem "
-":ref:`clip_properties_ref` hoặc :ref:`clip_presets_ref`. Ngoài ra, bạn có "
-"thể kết hợp chuyển tiếp và làm mờ ``alpha`` khi sử dụng các clip trong suốt "
-"để làm mờ mượt mà hơn."
+"``alpha`` của clip đầu tiên để làm mờ dần ở những chỗ cần thiết, xem :ref:"
+"`clip_properties_ref` hoặc :ref:`clip_presets_ref`. Ngoài ra, bạn có thể kết "
+"hợp chuyển tiếp và làm mờ ``alpha`` khi sử dụng các clip trong suốt để làm "
+"mờ mượt mà hơn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:65
+#: ../transitions.rst:65
 msgid "Cutting & Slicing"
 msgstr "Cắt & Chẻ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:66
+#: ../transitions.rst:66
 msgid ""
 "OpenShot has many easy ways to adjust the start and end trim positions of a "
 "transition (otherwise known as cutting or trimming). The most common method "
@@ -188,22 +188,22 @@ msgid ""
 "sections."
 msgstr ""
 "OpenShot có nhiều cách dễ dàng để điều chỉnh vị trí cắt đầu và cuối của một "
-"chuyển tiếp (còn gọi là cắt hoặc tỉa). Phương pháp phổ biến nhất là kéo cạnh"
-" trái (hoặc phải) của chuyển tiếp. Để xem hướng dẫn đầy đủ về chẻ và tất cả "
-"các phím tắt có sẵn, xem các phần :ref:`clips_cutting_slicing_ref` và "
-":ref:`keyboard_shortcut_ref`."
+"chuyển tiếp (còn gọi là cắt hoặc tỉa). Phương pháp phổ biến nhất là kéo cạnh "
+"trái (hoặc phải) của chuyển tiếp. Để xem hướng dẫn đầy đủ về chẻ và tất cả "
+"các phím tắt có sẵn, xem các phần :ref:`clips_cutting_slicing_ref` và :ref:"
+"`keyboard_shortcut_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:71
+#: ../transitions.rst:71
 msgid "Mask"
 msgstr "Mặt nạ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:72
+#: ../transitions.rst:72
 msgid ""
 "In video editing, masks are powerful tools that allow you to selectively "
-"display specific areas of a video clip. Similar to masking in image editing,"
-" video masks define a region where changes will be applied while leaving "
+"display specific areas of a video clip. Similar to masking in image editing, "
+"video masks define a region where changes will be applied while leaving "
 "other parts of the video unaffected."
 msgstr ""
 "Trong chỉnh sửa video, mặt nạ là công cụ mạnh mẽ cho phép bạn hiển thị chọn "
@@ -212,18 +212,18 @@ msgstr ""
 "trong khi các phần khác của video không bị ảnh hưởng."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:76
+#: ../transitions.rst:76
 msgid ""
 "A mask can be thought of as a shape or path that outlines the area you want "
 "to target. Commonly used shapes include rectangles, circles, and freeform "
 "paths. The masked area is referred to as the \"masked region.\""
 msgstr ""
-"Một mặt nạ có thể được coi là một hình dạng hoặc đường dẫn bao quanh khu vực"
-" bạn muốn nhắm tới. Các hình dạng thường dùng bao gồm hình chữ nhật, hình "
+"Một mặt nạ có thể được coi là một hình dạng hoặc đường dẫn bao quanh khu vực "
+"bạn muốn nhắm tới. Các hình dạng thường dùng bao gồm hình chữ nhật, hình "
 "tròn và đường tự do. Khu vực được mặt nạ gọi là \"vùng được mặt nạ\"."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:79
+#: ../transitions.rst:79
 msgid ""
 "Masks can be animated, allowing you to change the shape or position over "
 "time. This enables dynamic effects like revealing hidden elements or "
@@ -238,17 +238,17 @@ msgstr ""
 "phần ẩn hoặc chuyển đổi giữa các trạng thái hình ảnh khác nhau. Trong "
 "OpenShot, bạn có thể chuyển đổi một chuyển tiếp thành mặt nạ bằng cách tùy "
 "chỉnh đường cong khung hình chính :guilabel:`Brightness`. Giữ giá trị độ "
-"sáng tĩnh (không đổi) sẽ duy trì vị trí mặt nạ cố định. Kết hợp điều này với"
-" hình ảnh chuyển tiếp tùy chỉnh, hoặc thậm chí chuỗi hình ảnh tùy chỉnh, để "
+"sáng tĩnh (không đổi) sẽ duy trì vị trí mặt nạ cố định. Kết hợp điều này với "
+"hình ảnh chuyển tiếp tùy chỉnh, hoặc thậm chí chuỗi hình ảnh tùy chỉnh, để "
 "tạo mặt nạ động phức tạp."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:86
+#: ../transitions.rst:86
 msgid "Custom Transition"
 msgstr "Chuyển tiếp tùy chỉnh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:87
+#: ../transitions.rst:87
 msgid ""
 "Any greyscale image can be used as a transition (or mask), by adding it to "
 "your ``~/.openshot_qt/transitions/`` folder. Just be sure to name your file "
@@ -256,17 +256,17 @@ msgid ""
 "transition/mask will now show up in the list of transitions."
 msgstr ""
 "Bất kỳ hình ảnh thang độ xám nào cũng có thể được sử dụng làm chuyển tiếp "
-"(hoặc mặt nạ), bằng cách thêm nó vào thư mục ``~/.openshot_qt/transitions/``"
-" của bạn. Chỉ cần đảm bảo đặt tên tệp sao cho dễ nhận biết, và khởi động lại"
-" OpenShot. Chuyển tiếp/mặt nạ tùy chỉnh của bạn sẽ xuất hiện trong danh sách"
-" chuyển tiếp."
+"(hoặc mặt nạ), bằng cách thêm nó vào thư mục ``~/.openshot_qt/transitions/`` "
+"của bạn. Chỉ cần đảm bảo đặt tên tệp sao cho dễ nhận biết, và khởi động lại "
+"OpenShot. Chuyển tiếp/mặt nạ tùy chỉnh của bạn sẽ xuất hiện trong danh sách "
+"chuyển tiếp."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:92
+#: ../transitions.rst:92
 msgid "Transition Properties"
 msgstr "Thuộc tính chuyển tiếp"
 
-#: ../doc/transitions.rst:93
+#: ../transitions.rst:93
 msgid ""
 "Below is a list of transition properties which can be edited, and in most "
 "cases, animated over time. To view a transition's properties, right click "
@@ -281,15 +281,15 @@ msgstr ""
 "tính của một chuyển tiếp, nhấp chuột phải và chọn :guilabel:`Properties`. "
 "Trình chỉnh sửa thuộc tính sẽ xuất hiện, nơi bạn có thể thay đổi các thuộc "
 "tính này. Di chuyển đầu phát đến một khung khóa để điều chỉnh phần đó của "
-"chuyển tiếp. Nếu bạn muốn thêm thay đổi giữa các khung khóa hiện có, hãy bật"
-" :ref:`auto_keyframes_ref` và chỉnh sửa tại vị trí mới. Khi tắt, việc chỉnh "
-"sửa giữa các khung khóa sẽ điều chỉnh khung khóa trước đó."
+"chuyển tiếp. Nếu bạn muốn thêm thay đổi giữa các khung khóa hiện có, hãy "
+"bật :ref:`auto_keyframes_ref` và chỉnh sửa tại vị trí mới. Khi tắt, việc "
+"chỉnh sửa giữa các khung khóa sẽ điều chỉnh khung khóa trước đó."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:99
+#: ../transitions.rst:99
 msgid ""
-"NOTE: Transitions do not affect audio, so if you are intending to fade "
-"in/out the audio volume of a clip, you must adjust the ``volume`` clip "
+"NOTE: Transitions do not affect audio, so if you are intending to fade in/"
+"out the audio volume of a clip, you must adjust the ``volume`` clip "
 "property. See :ref:`clip_properties_ref`."
 msgstr ""
 "LƯU Ý: Chuyển tiếp không ảnh hưởng đến âm thanh, vì vậy nếu bạn muốn làm mờ "
@@ -297,41 +297,41 @@ msgstr ""
 "của clip. Xem :ref:`clip_properties_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:106
+#: ../transitions.rst:106
 msgid "Transition Property Name"
 msgstr "Tên thuộc tính chuyển tiếp"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:106
+#: ../transitions.rst:106
 msgid "Type"
 msgstr "Loại"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:108
+#: ../transitions.rst:108
 msgid "Brightness"
 msgstr "Độ sáng"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:108 ../doc/transitions.rst:109
+#: ../transitions.rst:108 ../transitions.rst:109
 msgid "Key-frame"
 msgstr "Khung hình chính"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:108
+#: ../transitions.rst:108
 msgid ""
-"Curve representing the brightness of the transition image, which affects the"
-" fade/wipe (-1 to 1)"
+"Curve representing the brightness of the transition image, which affects the "
+"fade/wipe (-1 to 1)"
 msgstr ""
 "Đường cong biểu diễn độ sáng của hình ảnh chuyển tiếp, ảnh hưởng đến hiệu "
 "ứng mờ/dò (-1 đến 1)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:109
+#: ../transitions.rst:109
 msgid "Contrast"
 msgstr "Độ tương phản"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:109
+#: ../transitions.rst:109
 msgid ""
 "Curve representing the contrast of the transition image, which affects the "
 "softness/hardness of the fade/wipe (0 to 20)"
@@ -340,43 +340,43 @@ msgstr ""
 "độ mềm/mịn của hiệu ứng mờ/dò (0 đến 20)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:110 ../doc/transitions.rst:125
+#: ../transitions.rst:110 ../transitions.rst:125
 msgid "Duration"
 msgstr "Thời lượng"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:110 ../doc/transitions.rst:111
-#: ../doc/transitions.rst:118 ../doc/transitions.rst:120
+#: ../transitions.rst:110 ../transitions.rst:111 ../transitions.rst:118
+#: ../transitions.rst:120
 msgid "Float"
 msgstr "Số thực"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:110
+#: ../transitions.rst:110
 msgid "The length of the transition (in seconds). Read-only property."
 msgstr "Độ dài của chuyển tiếp (tính bằng giây). Thuộc tính chỉ đọc."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:111 ../doc/transitions.rst:133
+#: ../transitions.rst:111 ../transitions.rst:133
 msgid "End"
 msgstr "Kết thúc"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:111
+#: ../transitions.rst:111
 msgid "The end trimming position of the transition (in seconds)."
 msgstr "Vị trí cắt cuối của chuyển tiếp (tính bằng giây)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:112 ../doc/transitions.rst:141
+#: ../transitions.rst:112 ../transitions.rst:141
 msgid "ID"
 msgstr "ID"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:112 ../doc/transitions.rst:117
+#: ../transitions.rst:112 ../transitions.rst:117
 msgid "String"
 msgstr "Chuỗi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:112
+#: ../transitions.rst:112
 msgid ""
 "A randomly generated GUID (globally unique identifier) assigned to each "
 "transition. Read-only property."
@@ -384,42 +384,40 @@ msgstr ""
 "Một GUID (định danh duy nhất toàn cầu) được tạo ngẫu nhiên và gán cho mỗi "
 "chuyển tiếp. Thuộc tính chỉ đọc."
 
-#: ../doc/transitions.rst:113
+#: ../transitions.rst:113
 msgid "Mask: Invert"
 msgstr "Mặt nạ: Đảo ngược"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:113 ../doc/transitions.rst:114
-#: ../doc/transitions.rst:119
+#: ../transitions.rst:113 ../transitions.rst:114 ../transitions.rst:119
 msgid "Bool"
 msgstr "Bool"
 
-#: ../doc/transitions.rst:113
+#: ../transitions.rst:113
 msgid ""
 "Invert the mask source so light areas become dark and dark areas become "
 "light."
 msgstr ""
-"Đảo ngược nguồn mặt nạ để vùng sáng trở thành tối và vùng tối trở thành "
-"sáng."
+"Đảo ngược nguồn mặt nạ để vùng sáng trở thành tối và vùng tối trở thành sáng."
 
-#: ../doc/transitions.rst:114
+#: ../transitions.rst:114
 msgid "Mask: Loop"
 msgstr "Mặt nạ: Lặp lại"
 
-#: ../doc/transitions.rst:114
+#: ../transitions.rst:114
 msgid ""
 "Loop an animated mask source when the transition is longer than the source."
 msgstr "Lặp lại nguồn mặt nạ động khi chuyển tiếp dài hơn nguồn."
 
-#: ../doc/transitions.rst:115
+#: ../transitions.rst:115
 msgid "Mask: Source"
 msgstr "Mặt nạ: Nguồn"
 
-#: ../doc/transitions.rst:115
+#: ../transitions.rst:115
 msgid "Reader"
 msgstr "Trình đọc"
 
-#: ../doc/transitions.rst:115
+#: ../transitions.rst:115
 msgid ""
 "The image, image sequence, or video used as the transition's grayscale mask "
 "source."
@@ -427,50 +425,50 @@ msgstr ""
 "Hình ảnh, chuỗi hình ảnh hoặc video được sử dụng làm nguồn mặt nạ thang độ "
 "xám cho chuyển tiếp."
 
-#: ../doc/transitions.rst:116
+#: ../transitions.rst:116
 msgid "Mask: Time Mode"
 msgstr "Mặt nạ: Chế độ thời gian"
 
-#: ../doc/transitions.rst:116
+#: ../transitions.rst:116
 msgid "Enum"
 msgstr "Liệt kê"
 
-#: ../doc/transitions.rst:116
+#: ../transitions.rst:116
 msgid "Controls how OpenShot maps transition time to an animated mask source."
 msgstr ""
 "Điều khiển cách OpenShot ánh xạ thời gian chuyển tiếp tới nguồn mặt nạ động."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:117
+#: ../transitions.rst:117
 msgid "Parent"
 msgstr "Cha"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:117
+#: ../transitions.rst:117
 msgid ""
 "The parent object to this transition, which makes many of these keyframe "
 "values initialize to the parent value."
 msgstr ""
-"Đối tượng cha của chuyển tiếp này, khiến nhiều giá trị khung hình chính được"
-" khởi tạo theo giá trị của cha."
+"Đối tượng cha của chuyển tiếp này, khiến nhiều giá trị khung hình chính được "
+"khởi tạo theo giá trị của cha."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:118
+#: ../transitions.rst:118
 msgid "Position"
 msgstr "Vị trí"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:118
+#: ../transitions.rst:118
 msgid "The position of the transition on the timeline (in seconds)."
 msgstr "Vị trí của chuyển tiếp trên dòng thời gian (tính bằng giây)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:119
+#: ../transitions.rst:119
 msgid "Replace Image"
 msgstr "Thay thế hình ảnh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:119
+#: ../transitions.rst:119
 msgid ""
 "For debugging a problem, this property displays the transition image "
 "(instead of becoming a transparency)."
@@ -479,39 +477,39 @@ msgstr ""
 "trong suốt)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:120
+#: ../transitions.rst:120
 msgid "Start"
 msgstr "Bắt đầu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:120
+#: ../transitions.rst:120
 msgid "The start trimming position of the transition (in seconds)."
 msgstr "Vị trí cắt đầu của chuyển tiếp (tính bằng giây)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:121 ../doc/transitions.rst:159
+#: ../transitions.rst:121 ../transitions.rst:159
 msgid "Track"
 msgstr "Lớp"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:121
+#: ../transitions.rst:121
 msgid "Int"
 msgstr "Số nguyên"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:121
+#: ../transitions.rst:121
 msgid ""
 "The layer which holds the transition (higher tracks are rendered on top of "
 "lower tracks)."
 msgstr "Lớp chứa chuyển tiếp (lớp cao hơn được hiển thị trên lớp thấp hơn)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:126
+#: ../transitions.rst:126
 msgid ""
 "The :guilabel:`Duration` property is a float value indicating the length of "
 "the transition in seconds. This is a Read-only property. This is calculated "
-"by: End - Start. To modify duration, you must edit the :guilabel:`Start` "
-"and/or :guilabel:`End` transition properties."
+"by: End - Start. To modify duration, you must edit the :guilabel:`Start` and/"
+"or :guilabel:`End` transition properties."
 msgstr ""
 "Thuộc tính :guilabel:`Duration` là một giá trị số thực biểu thị độ dài của "
 "chuyển tiếp tính bằng giây. Đây là thuộc tính chỉ đọc. Giá trị được tính "
@@ -519,16 +517,16 @@ msgstr ""
 "tính chuyển tiếp :guilabel:`Start` và/hoặc :guilabel:`End`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:129
+#: ../transitions.rst:129
 msgid ""
 "**Usage Example:** Inspect the duration of a transition to ensure it fits a "
 "specific time slot in the project."
 msgstr ""
-"**Ví dụ sử dụng:** Kiểm tra thời lượng của chuyển tiếp để đảm bảo nó phù hợp"
-" với khoảng thời gian cụ thể trong dự án."
+"**Ví dụ sử dụng:** Kiểm tra thời lượng của chuyển tiếp để đảm bảo nó phù hợp "
+"với khoảng thời gian cụ thể trong dự án."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:130
+#: ../transitions.rst:130
 msgid ""
 "**Tip:** Consider using the \"Duration\" property for transitions that need "
 "to match specific time intervals, such as dialogue or scenes."
@@ -537,20 +535,20 @@ msgstr ""
 "cần khớp với khoảng thời gian cụ thể, như đoạn hội thoại hoặc cảnh."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:134
+#: ../transitions.rst:134
 msgid ""
 "The :guilabel:`End` property defines the trimming point at the end of the "
-"transition in seconds, allowing you to control how much of the transition is"
-" visible in the timeline. Changing this property will impact the "
-":guilabel:`Duration` transition property."
+"transition in seconds, allowing you to control how much of the transition is "
+"visible in the timeline. Changing this property will impact the :guilabel:"
+"`Duration` transition property."
 msgstr ""
 "Thuộc tính :guilabel:`End` xác định điểm cắt cuối của chuyển tiếp tính bằng "
 "giây, cho phép bạn kiểm soát phần chuyển tiếp hiển thị trên dòng thời gian. "
-"Thay đổi thuộc tính này sẽ ảnh hưởng đến thuộc tính :guilabel:`Duration` của"
-" chuyển tiếp."
+"Thay đổi thuộc tính này sẽ ảnh hưởng đến thuộc tính :guilabel:`Duration` của "
+"chuyển tiếp."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:137
+#: ../transitions.rst:137
 msgid ""
 "**Usage Example:** Trimming the end of a transition to align with another "
 "clip or trimming off unwanted sections of the transition."
@@ -559,48 +557,48 @@ msgstr ""
 "hoặc loại bỏ các phần không mong muốn của chuyển tiếp."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:138
+#: ../transitions.rst:138
 msgid ""
 "**Tip:** Combine the \"Start\" and \"End\" properties to precisely control "
 "the visible portion of the transition."
 msgstr ""
-"**Mẹo:** Kết hợp thuộc tính \"Start\" và \"End\" để kiểm soát chính xác phần"
-" chuyển tiếp hiển thị."
+"**Mẹo:** Kết hợp thuộc tính \"Start\" và \"End\" để kiểm soát chính xác phần "
+"chuyển tiếp hiển thị."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:142
+#: ../transitions.rst:142
 msgid ""
-"The :guilabel:`ID` property holds a randomly generated GUID (Globally Unique"
-" Identifier) assigned to each transition, ensuring its uniqueness. This is a"
-" Read-only property, and assigned by OpenShot when a transition is created."
+"The :guilabel:`ID` property holds a randomly generated GUID (Globally Unique "
+"Identifier) assigned to each transition, ensuring its uniqueness. This is a "
+"Read-only property, and assigned by OpenShot when a transition is created."
 msgstr ""
 "Thuộc tính :guilabel:`ID` chứa một GUID (Định danh duy nhất toàn cầu) được "
 "tạo ngẫu nhiên và gán cho mỗi chuyển tiếp, đảm bảo tính duy nhất. Đây là "
 "thuộc tính chỉ đọc, được OpenShot gán khi tạo chuyển tiếp."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:145
+#: ../transitions.rst:145
 msgid ""
-"**Usage Example:** Referencing specific transitions within custom scripts or"
-" automation tasks."
+"**Usage Example:** Referencing specific transitions within custom scripts or "
+"automation tasks."
 msgstr ""
 "**Ví dụ sử dụng:** Tham chiếu các chuyển tiếp cụ thể trong các kịch bản tùy "
 "chỉnh hoặc tác vụ tự động hóa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:146
+#: ../transitions.rst:146
 msgid ""
-"**Tip:** While typically managed behind the scenes, understanding transition"
-" IDs can aid in advanced project customization."
+"**Tip:** While typically managed behind the scenes, understanding transition "
+"IDs can aid in advanced project customization."
 msgstr ""
-"**Mẹo:** Mặc dù thường được quản lý ngầm, hiểu về ID chuyển tiếp có thể giúp"
-" tùy chỉnh dự án nâng cao."
+"**Mẹo:** Mặc dù thường được quản lý ngầm, hiểu về ID chuyển tiếp có thể giúp "
+"tùy chỉnh dự án nâng cao."
 
-#: ../doc/transitions.rst:149
+#: ../transitions.rst:149
 msgid "Mask Properties"
 msgstr "Thuộc tính Mặt nạ"
 
-#: ../doc/transitions.rst:150
+#: ../transitions.rst:150
 msgid ""
 "The :guilabel:`Mask: Source`, :guilabel:`Mask: Time Mode`, :guilabel:`Mask: "
 "Loop`, and :guilabel:`Mask: Invert` properties control the grayscale mask "
@@ -608,22 +606,22 @@ msgid ""
 "use video or image sequences, with time mapping and looping options "
 "determining which source frame is used at each point in the transition."
 msgstr ""
-"Các thuộc tính :guilabel:`Mask: Source`, :guilabel:`Mask: Time Mode`, "
-":guilabel:`Mask: Loop`, và :guilabel:`Mask: Invert` điều khiển mặt nạ thang "
+"Các thuộc tính :guilabel:`Mask: Source`, :guilabel:`Mask: Time Mode`, :"
+"guilabel:`Mask: Loop`, và :guilabel:`Mask: Invert` điều khiển mặt nạ thang "
 "độ xám được sử dụng bởi một chuyển tiếp. Mặt nạ tĩnh sử dụng một hình ảnh "
 "duy nhất. Mặt nạ động có thể sử dụng video hoặc chuỗi hình ảnh, với các tùy "
 "chọn ánh xạ thời gian và lặp lại xác định khung nguồn nào được sử dụng tại "
 "mỗi điểm trong chuyển tiếp."
 
-#: ../doc/transitions.rst:155
+#: ../transitions.rst:155
 msgid ""
 "**Usage Example:** Use :guilabel:`Mask: Invert` when the visible and hidden "
 "areas of a custom mask are reversed."
 msgstr ""
-"**Ví dụ sử dụng:** Sử dụng :guilabel:`Mask: Invert` khi các vùng hiển thị và"
-" ẩn của mặt nạ tùy chỉnh bị đảo ngược."
+"**Ví dụ sử dụng:** Sử dụng :guilabel:`Mask: Invert` khi các vùng hiển thị và "
+"ẩn của mặt nạ tùy chỉnh bị đảo ngược."
 
-#: ../doc/transitions.rst:156
+#: ../transitions.rst:156
 msgid ""
 "**Tip:** When using an animated mask, trim the mask source carefully before "
 "enabling loop behavior."
@@ -632,18 +630,18 @@ msgstr ""
 "bật chế độ lặp lại."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:160
+#: ../transitions.rst:160
 msgid ""
 "The :guilabel:`Track` property is an integer indicating the layer on which "
 "the transition is placed. Transitions on higher tracks are rendered above "
 "those on lower tracks."
 msgstr ""
 "Thuộc tính :guilabel:`Track` là một số nguyên chỉ lớp mà chuyển tiếp được "
-"đặt lên. Các chuyển tiếp trên lớp cao hơn sẽ được hiển thị trên các lớp thấp"
-" hơn."
+"đặt lên. Các chuyển tiếp trên lớp cao hơn sẽ được hiển thị trên các lớp thấp "
+"hơn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:163
+#: ../transitions.rst:163
 msgid ""
 "**Usage Example:** Arranging transitions in different layers for creating "
 "visual depth and complexity."
@@ -652,7 +650,7 @@ msgstr ""
 "chiều sâu và độ phức tạp về hình ảnh."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:164
+#: ../transitions.rst:164
 msgid ""
 "**Tip:** Use higher tracks for elements that need to appear above others, "
 "like text overlays or graphics."
@@ -666,31 +664,31 @@ msgstr ""
 #~ "cases, animated over time. To view a transition's properties, right click "
 #~ "and choose :guilabel:`Properties`. The property editor will appear, where "
 #~ "you can change these properties. NOTE: Pay close attention to where the "
-#~ "play-head (i.e. red playback line) is. Key frames are automatically created "
-#~ "at the current playback position, to help create animations."
+#~ "play-head (i.e. red playback line) is. Key frames are automatically "
+#~ "created at the current playback position, to help create animations."
 #~ msgstr ""
-#~ "Dưới đây là danh sách các thuộc tính chuyển tiếp có thể chỉnh sửa, và trong "
-#~ "hầu hết các trường hợp, có thể tạo hiệu ứng động theo thời gian. Để xem "
-#~ "thuộc tính của một chuyển tiếp, nhấp chuột phải và chọn "
-#~ ":guilabel:`Properties`. Trình chỉnh sửa thuộc tính sẽ xuất hiện, nơi bạn có "
-#~ "thể thay đổi các thuộc tính này. LƯU Ý: Hãy chú ý vị trí của đầu phát (tức "
-#~ "là đường phát màu đỏ). Các khung hình chính được tạo tự động tại vị trí phát"
-#~ " hiện tại để hỗ trợ tạo hiệu ứng động."
+#~ "Dưới đây là danh sách các thuộc tính chuyển tiếp có thể chỉnh sửa, và "
+#~ "trong hầu hết các trường hợp, có thể tạo hiệu ứng động theo thời gian. Để "
+#~ "xem thuộc tính của một chuyển tiếp, nhấp chuột phải và chọn :guilabel:"
+#~ "`Properties`. Trình chỉnh sửa thuộc tính sẽ xuất hiện, nơi bạn có thể "
+#~ "thay đổi các thuộc tính này. LƯU Ý: Hãy chú ý vị trí của đầu phát (tức là "
+#~ "đường phát màu đỏ). Các khung hình chính được tạo tự động tại vị trí phát "
+#~ "hiện tại để hỗ trợ tạo hiệu ứng động."
 
 # Translated with gpt-4.1-mini
 #~ msgid ""
-#~ "A transition is used to gradually fade (or wipe) between two clip images. In"
-#~ " OpenShot, transitions are represented by blue, rounded rectangles on the "
-#~ "timeline. They are automatically created when you overlap two clips, and can"
-#~ " be added manually by dragging one onto the timeline from the "
+#~ "A transition is used to gradually fade (or wipe) between two clip images. "
+#~ "In OpenShot, transitions are represented by blue, rounded rectangles on "
+#~ "the timeline. They are automatically created when you overlap two clips, "
+#~ "and can be added manually by dragging one onto the timeline from the "
 #~ "**Transitions** panel. A transition must be placed on top of a clip "
-#~ "(overlapping it), with the most common location being the beginning or end "
-#~ "of a clip."
+#~ "(overlapping it), with the most common location being the beginning or "
+#~ "end of a clip."
 #~ msgstr ""
 #~ "Chuyển tiếp được sử dụng để dần dần làm mờ (hoặc xóa) giữa hai hình ảnh "
-#~ "clip. Trong OpenShot, các chuyển tiếp được biểu diễn bằng các hình chữ nhật "
-#~ "bo tròn màu xanh trên dòng thời gian. Chúng được tạo tự động khi bạn chồng "
-#~ "hai clip lên nhau, và có thể được thêm thủ công bằng cách kéo một chuyển "
-#~ "tiếp vào dòng thời gian từ bảng **Transitions**. Một chuyển tiếp phải được "
-#~ "đặt chồng lên một clip (chồng lên nó), vị trí phổ biến nhất là đầu hoặc cuối"
-#~ " clip."
+#~ "clip. Trong OpenShot, các chuyển tiếp được biểu diễn bằng các hình chữ "
+#~ "nhật bo tròn màu xanh trên dòng thời gian. Chúng được tạo tự động khi bạn "
+#~ "chồng hai clip lên nhau, và có thể được thêm thủ công bằng cách kéo một "
+#~ "chuyển tiếp vào dòng thời gian từ bảng **Transitions**. Một chuyển tiếp "
+#~ "phải được đặt chồng lên một clip (chồng lên nó), vị trí phổ biến nhất là "
+#~ "đầu hoặc cuối clip."

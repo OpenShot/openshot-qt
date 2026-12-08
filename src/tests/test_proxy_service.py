@@ -27,6 +27,7 @@
 
 import json
 import os
+import subprocess
 import sys
 import tempfile
 import types
@@ -122,6 +123,9 @@ class ProxyServiceTests(unittest.TestCase):
 
      def setUp(self):
          ensure_app_state(self.app)
+         previous_settings = self.app.settings
+         self.app.settings = DummySettings()
+         self.addCleanup(setattr, self.app, "settings", previous_settings)
          self.win = DummyWindow()
          self.app.window = self.win
          self.service = ProxyService(self.win)
@@ -346,6 +350,99 @@ class ProxyServiceTests(unittest.TestCase):
          self.assertEqual(self.win.timeline_sync.timeline.cache_clears, [True])
          self.assertEqual(self.win.refreshFrameSignal.calls, 1)
 
+     def test_hardware_worker_crash_retries_cpu_and_publishes_only_complete_output(self):
+         from pathlib import Path
+         attempts = []
+         with tempfile.TemporaryDirectory() as root:
+             source = Path(root) / "source.mp4"
+             source.write_bytes(b"source")
+             output = Path(root) / "proxy.mp4"
+             output.write_bytes(b"previous proxy")
+
+             def start(command, **kwargs):
+                 directory = Path(command[-1])
+                 spec = json.loads((directory / "spec.json").read_text())
+                 partial = Path(spec["output_path"])
+                 self.assertFalse(partial.exists())
+                 self.assertEqual(output.read_bytes(), b"previous proxy")
+                 attempts.append((spec["hardware"], kwargs["env"]["OPENSHOT_RENDER_BACKEND"]))
+                 staging = directory / "thumbnails"
+                 self.assertFalse(staging.exists())
+                 staging.mkdir()
+                 (staging / "1.png").write_bytes(b"broken thumbnail" if spec["hardware"] else b"complete thumbnail")
+                 partial.write_bytes(b"broken" if spec["hardware"] else b"complete proxy")
+                 if not spec["hardware"]:
+                     (directory / "status.json").write_text(json.dumps({
+                         "encoder": "libx264", "result": {"path": str(partial), "id": "F1"}}))
+                 process = Mock(returncode=-11 if spec["hardware"] else 0)
+                 process.poll.return_value = process.returncode
+                 return process
+
+             with patch("classes.agent.protocol.cli_environment", return_value={"OPENSHOT_RENDER_BACKEND": "vulkan"}), \
+                  patch("classes.agent.protocol.cli_command", side_effect=lambda *args: list(args)), \
+                  patch("classes.proxy_service.subprocess.Popen", side_effect=start), \
+                  patch("classes.proxy_service.ThumbnailPathForFrame", return_value=str(Path(root) / "thumbs" / "1.png")), \
+                  patch.object(self.service, "_reserved_or_computed_proxy_output_path", return_value=str(output)):
+                 result = self.service._build_proxy_reader("F1", {"path": str(source), "media_type": "video"})
+             self.assertEqual(attempts, [(True, "vulkan"), (False, "cpu")])
+             self.assertEqual(result["path"], str(output))
+             self.assertEqual(output.read_bytes(), b"complete proxy")
+             self.assertEqual(source.read_bytes(), b"source")
+             self.assertEqual((Path(root) / "thumbs" / "1.png").read_bytes(), b"complete thumbnail")
+             self.assertFalse(list(Path(root).glob(".*.partial.mp4")))
+
+     def test_cancel_worker_stops_process_without_retry_or_publishing_partial(self):
+         from pathlib import Path
+         from classes.proxy_service import _ProxyJobCanceled
+         process = Mock()
+         process.poll.return_value = None
+         process.wait.side_effect = [subprocess.TimeoutExpired("worker", 0.1), None]
+         with tempfile.TemporaryDirectory() as root:
+             source = Path(root) / "source.mp4"
+             source.write_bytes(b"source")
+             output = Path(root) / "proxy.mp4"
+             output.write_bytes(b"previous proxy")
+             def start(command, **kwargs):
+                 spec = json.loads((Path(command[-1]) / "spec.json").read_text())
+                 Path(spec["output_path"]).write_bytes(b"partial")
+                 self.service._jobs["F1"] = {"cancel_requested": True}
+                 return process
+             with patch("classes.agent.protocol.cli_environment", return_value={"OPENSHOT_RENDER_BACKEND": "vulkan"}), \
+                  patch("classes.agent.protocol.cli_command", side_effect=lambda *args: list(args)), \
+                  patch("classes.proxy_service.subprocess.Popen", side_effect=start) as launch, \
+                  patch.object(self.service, "_reserved_or_computed_proxy_output_path", return_value=str(output)):
+                 with self.assertRaises(_ProxyJobCanceled):
+                     self.service._build_proxy_reader("F1", {"path": str(source), "media_type": "video"})
+             process.terminate.assert_called_once()
+             self.assertEqual(launch.call_count, 1)
+             self.assertEqual(output.read_bytes(), b"previous proxy")
+             self.assertFalse(list(Path(root).glob(".*.partial.mp4")))
+
+     def test_cpu_worker_failure_does_not_retry_or_replace_existing_output(self):
+         from pathlib import Path
+         with tempfile.TemporaryDirectory() as root:
+             source = Path(root) / "source.mp4"
+             source.touch()
+             output = Path(root) / "proxy.mp4"
+             output.write_bytes(b"previous proxy")
+             def start(command, **kwargs):
+                 spec = json.loads((Path(command[-1]) / "spec.json").read_text())
+                 self.assertFalse(spec["hardware"])
+                 self.assertEqual(kwargs["env"]["OPENSHOT_RENDER_BACKEND"], "cpu")
+                 Path(spec["output_path"]).write_bytes(b"broken")
+                 process = Mock(returncode=1)
+                 process.poll.return_value = 1
+                 return process
+             with patch("classes.agent.protocol.cli_environment", return_value={"OPENSHOT_RENDER_BACKEND": "cpu"}), \
+                  patch("classes.agent.protocol.cli_command", side_effect=lambda *args: list(args)), \
+                  patch("classes.proxy_service.subprocess.Popen", side_effect=start) as launch, \
+                  patch.object(self.service, "_reserved_or_computed_proxy_output_path", return_value=str(output)):
+                 with self.assertRaisesRegex(RuntimeError, "worker exited with code 1"):
+                     self.service._build_proxy_reader("F1", {"path": str(source), "media_type": "video"})
+             self.assertEqual(launch.call_count, 1)
+             self.assertEqual(output.read_bytes(), b"previous proxy")
+             self.assertFalse(list(Path(root).glob(".*.partial.mp4")))
+
      def test_build_proxy_reader_opens_and_closes_source_clip(self):
          class DummyCache:
              def __init__(self):
@@ -428,13 +525,14 @@ class ProxyServiceTests(unittest.TestCase):
               patch("classes.proxy_service.GenerateThumbnailFromFrame", side_effect=lambda frame, path, width, height, mask, overlay, rotate=0.0: thumbnail_calls.append((frame, path, width, height, rotate))), \
               patch.object(self.service, "_proxy_root", return_value="/project/optimized"), \
               patch.object(self.service, "_reader_json_for_path", return_value={"id": "F1", "path": "/project/optimized/source_proxy.mp4"}):
-             result = self.service._build_proxy_reader("F1", {"path": "/media/source.mp4", "media_type": "video"})
+             result = self.service._encode_proxy_reader("F1", {"path": "/media/source.mp4", "media_type": "video"})
 
          self.assertTrue(clip_obj.opened)
          self.assertTrue(clip_obj.closed)
          self.assertTrue(writer_obj.opened)
          self.assertEqual(writer_obj.options, [
              (openshot.VIDEO_STREAM, "crf", "23"),
+             (openshot.VIDEO_STREAM, "g", "12"),
          ])
          self.assertTrue(writer_obj.closed)
          self.assertEqual(len(created_timelines), 1)
@@ -874,7 +972,8 @@ class ProxyServiceTests(unittest.TestCase):
                  "id": file_id, "path": path, "media_type": "video"})
                  for file_id, path in (("F1", source), ("F2", second_source))]
              try:
-                 with patch.object(self.service, "_optimize_worker_count", return_value=1), \
+                 with patch.object(self.service, "_build_proxy_reader", side_effect=self.service._encode_proxy_reader), \
+                      patch.object(self.service, "_optimize_worker_count", return_value=1), \
                       patch.object(self.service, "_proxy_root", return_value=root), \
                       patch.object(self.service, "_create_optimize_timeline", return_value=Mock()), \
                       patch.object(self.service, "_thumbnail_prewarm_frames", return_value=[]), \
