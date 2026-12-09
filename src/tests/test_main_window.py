@@ -47,7 +47,7 @@ if PATH not in sys.path:
 
 from qt_api import QByteArray, QCoreApplication, QEvent, QKeySequence, Qt
 from qt_api import QContextMenuEvent, QMouseEvent, QPoint, QPointF, QRect, QTabBar
-from qt_api import QApplication, QDialog, QDockWidget, QMainWindow, QMenu, QStandardItem, QStandardItemModel
+from qt_api import QApplication, QDialog, QDockWidget, QMainWindow, QMenu, QStandardItem, QStandardItemModel, QUrl
 from qt_api import QObject, pyqtSignal, pyqtSlot
 
 from classes import qt_types
@@ -60,7 +60,7 @@ QCoreApplication.setAttribute(Qt.AA_ShareOpenGLContexts, True)
 
 
 class DummySettings:
-    actionType = types.SimpleNamespace(LOAD="load")
+    actionType = types.SimpleNamespace(LOAD="load", SAVE="save")
 
     def __init__(self):
         self.values = {
@@ -78,6 +78,9 @@ class DummySettings:
 
     def set(self, key, value):
         self.values[key] = value
+
+    def getDefaultPath(self, action):
+        return self.default_paths.get(action, "")
 
     def setDefaultPath(self, action, path):
         self.default_paths[action] = path
@@ -1527,6 +1530,112 @@ class MainWindowTests(unittest.TestCase):
 
     def test_open_project_success_loads_project_and_refreshes_ui(self):
         self._check_open_project_success()
+
+    def test_open_project_menu_confirms_discard_once(self):
+        module = self.main_window_module
+
+        for autosave_pending in (False, True):
+            with self.subTest(autosave_pending=autosave_pending):
+                project = types.SimpleNamespace(
+                    needs_save=lambda: True, read_project_candidate=Mock(return_value={}), load=Mock())
+                window = MagicMock(_autosave_job=object() if autosave_pending else None)
+                window.open_project.side_effect = lambda *args, **kwargs: module.MainWindow.open_project(
+                    window, *args, **kwargs)
+                window.OpenProjectSignal.emit.side_effect = window.open_project
+
+                with tempfile.TemporaryDirectory() as directory:
+                    path = os.path.join(directory, "selected.osp")
+                    with open(path, "w", encoding="utf-8") as stream:
+                        stream.write("{}")
+
+                    def select_project(_window, _caption, _directory, _filter, on_complete, **_kwargs):
+                        on_complete([QUrl.fromLocalFile(path)])
+
+                    with patch.object(self.app, "project", project), \
+                            patch.object(self.app, "updates", Mock()), \
+                            patch.object(module, "show_open_file_dialog", side_effect=select_project), \
+                            patch.object(module.QMessageBox, "question", return_value=module.QMessageBox.No) as question, \
+                            patch.object(module.QTimer, "singleShot") as timer:
+                        module.MainWindow.actionOpen_trigger(window)
+                        if autosave_pending:
+                            project.load.assert_not_called()
+                            delay, resume = timer.call_args.args
+                            self.assertEqual(delay, 50)
+                            window._autosave_job = None
+                            resume()
+
+                self.assertEqual(question.call_count, 1)
+                project.load.assert_called_once_with(
+                    QUrl.fromLocalFile(path).toLocalFile(), True, interactive=True, candidate={})
+                window.actionSave_trigger.assert_not_called()
+
+
+    def test_open_project_menu_opens_picker_only_after_successful_save(self):
+        module = self.main_window_module
+        cases = (
+            ("cancel", "", "", False, False),
+            ("untitled failure", "", "chosen.osp", False, False),
+            ("untitled success", "", "chosen.osp", True, False),
+            ("save waits for autosave", "", "chosen.osp", True, True),
+            ("named failure", "current.osp", "", False, False),
+            ("named success", "current.osp", "", True, False),
+        )
+        for case, current_path, chosen_path, saved, autosave_pending in cases:
+            with self.subTest(case=case):
+                project = types.SimpleNamespace(current_filepath=current_path, needs_save=lambda: True)
+                window = MagicMock(_autosave_job=None)
+                window.actionSave_trigger.side_effect = lambda **kwargs: module.MainWindow.actionSave_trigger(
+                    window, **kwargs)
+                window.save_project.return_value = saved
+                saves_before_picker = []
+
+                with patch.object(self.app, "project", project), \
+                        patch.object(module, "show_save_file_dialog") as save_dialog, \
+                        patch.object(module, "show_open_file_dialog") as open_dialog, \
+                        patch.object(module.QMessageBox, "question", return_value=module.QMessageBox.Yes) as question, \
+                        patch.object(module.QTimer, "singleShot") as timer:
+                    open_dialog.side_effect = lambda *args, **kwargs: saves_before_picker.append(
+                        window.save_project.call_count)
+                    module.MainWindow.actionOpen_trigger(window)
+                    if not current_path:
+                        open_dialog.assert_not_called()
+                        save_dialog.assert_called_once()
+                        if autosave_pending:
+                            window._autosave_job = object()
+                        save_dialog.call_args.args[4](chosen_path)
+                        if autosave_pending:
+                            open_dialog.assert_not_called()
+                            window.save_project.assert_not_called()
+                            timer.assert_called_once()
+                            window._autosave_job = None
+                            timer.call_args.args[1]()
+                    else:
+                        save_dialog.assert_not_called()
+
+                    question.assert_called_once()
+                    if current_path or chosen_path:
+                        window.save_project.assert_called_once_with(current_path or chosen_path)
+                    else:
+                        window.save_project.assert_not_called()
+                    self.assertEqual(saves_before_picker, [1] if saved else [])
+
+
+    def test_direct_open_project_still_confirms_unsaved_changes(self):
+        module = self.main_window_module
+        project = types.SimpleNamespace(
+            needs_save=lambda: True, read_project_candidate=Mock(return_value={}), load=Mock())
+        window = MagicMock(_autosave_job=None)
+        with tempfile.TemporaryDirectory() as directory:
+            path = os.path.join(directory, "selected.osp")
+            with open(path, "w", encoding="utf-8") as stream:
+                stream.write("{}")
+            with patch.object(self.app, "project", project), \
+                    patch.object(module.QMessageBox, "question", return_value=module.QMessageBox.Cancel) as question:
+                self.assertFalse(module.MainWindow.open_project(window, path))
+
+        question.assert_called_once()
+        project.load.assert_not_called()
+
 
     def test_open_project_accepts_uppercase_extension(self):
         self._check_open_project_success("existing.OSP")

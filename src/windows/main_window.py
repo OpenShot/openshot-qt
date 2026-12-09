@@ -754,10 +754,12 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
                 except Exception as e:
                     log.error(f"Failed to delete file {file_path}: {e}")
 
-    def open_project(self, file_path, clear_thumbnails=True, interactive=True, recovering=False):
+    def open_project(self, file_path, clear_thumbnails=True, interactive=True, recovering=False, *, discard_confirmed=False):
         """ Open a project from a file path, and refresh the screen """
         if interactive and MainWindow._defer_during_autosave(
-                self, lambda: self.open_project(file_path, clear_thumbnails, interactive, recovering=recovering)):
+                self, lambda: self.open_project(
+                    file_path, clear_thumbnails, interactive,
+                    recovering=recovering, discard_confirmed=discard_confirmed)):
             return False
         if not interactive and getattr(self, "_autosave_job", None) is not None:
             raise RuntimeError("Project autosave is still in progress; retry opening after it completes")
@@ -812,7 +814,7 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         QCoreApplication.processEvents()
 
         # Do we have unsaved changes?
-        if interactive and app.project.needs_save():
+        if interactive and not discard_confirmed and app.project.needs_save():
             ret = QMessageBox.question(
                 self,
                 _("Unsaved Changes"),
@@ -963,14 +965,17 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         s = app.get_settings()
         recommended_folder = s.getDefaultPath(s.actionType.LOAD)
 
-        def _show_open_dialog():
+        def _show_open_dialog(discard_confirmed=False):
             def _on_file_selected(qurl_list):
                 if not qurl_list:
                     return
                 file_path = qurl_list[0].toLocalFile() or qurl_list[0].toString()
                 if file_path:
                     s.setDefaultPath(s.actionType.LOAD, file_path)
-                    self.OpenProjectSignal.emit(file_path)
+                    if discard_confirmed:
+                        self.open_project(file_path, discard_confirmed=True)
+                    else:
+                        self.OpenProjectSignal.emit(file_path)
 
             show_open_file_dialog(
                 self,
@@ -989,40 +994,37 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
                 _("Save changes to project first?"),
                 QMessageBox.Cancel | QMessageBox.No | QMessageBox.Yes)
             if ret == QMessageBox.Yes:
-                # Save project first, then open
-                self.actionSave_trigger()
-                _show_open_dialog()
-            elif ret == QMessageBox.Cancel:
-                return
-            else:
-                _show_open_dialog()
+                self.actionSave_trigger(on_saved=_show_open_dialog)
+            elif ret == QMessageBox.No:
+                _show_open_dialog(discard_confirmed=True)
         else:
             _show_open_dialog()
 
-    def actionSave_trigger(self):
-        if MainWindow._defer_during_autosave(self, lambda: self.actionSave_trigger()):
+    def actionSave_trigger(self, *, on_saved=None):
+        if MainWindow._defer_during_autosave(self, lambda: self.actionSave_trigger(on_saved=on_saved)):
             return
         app = get_app()
         s = app.get_settings()
         _ = app._tr
 
+        def _on_path(path):
+            if not path:
+                return
+            if MainWindow._defer_during_autosave(self, lambda: _on_path(path)):
+                return
+            s.setDefaultPath(s.actionType.SAVE, path)
+            if self.save_project(ensure_extension(path, ".osp")) and on_saved is not None:
+                on_saved()
+
         # If the project already has a path, save immediately without a dialog.
         file_path = app.project.current_filepath
         if file_path:
-            s.setDefaultPath(s.actionType.SAVE, file_path)
-            file_path = ensure_extension(file_path, ".osp")
-            self.save_project(file_path)
+            _on_path(file_path)
             return
 
         # No existing path — ask the user where to save.
         recommended_folder = s.getDefaultPath(s.actionType.SAVE)
         suggested_name = _("Untitled Project") + ".osp"
-
-        def _on_path(path):
-            if not path:
-                return
-            s.setDefaultPath(s.actionType.SAVE, path)
-            self.save_project(ensure_extension(path, ".osp"))
 
         show_save_file_dialog(
             self,
