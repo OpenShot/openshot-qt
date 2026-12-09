@@ -994,38 +994,37 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
                 _("Save changes to project first?"),
                 QMessageBox.Cancel | QMessageBox.No | QMessageBox.Yes)
             if ret == QMessageBox.Yes:
-                # Save project first, then open
-                self.actionSave_trigger()
-                _show_open_dialog()
+                self.actionSave_trigger(on_saved=_show_open_dialog)
             elif ret == QMessageBox.No:
                 _show_open_dialog(discard_confirmed=True)
         else:
             _show_open_dialog()
 
-    def actionSave_trigger(self):
-        if MainWindow._defer_during_autosave(self, lambda: self.actionSave_trigger()):
+    def actionSave_trigger(self, *, on_saved=None):
+        if MainWindow._defer_during_autosave(self, lambda: self.actionSave_trigger(on_saved=on_saved)):
             return
         app = get_app()
         s = app.get_settings()
         _ = app._tr
 
+        def _on_path(path):
+            if not path:
+                return
+            if MainWindow._defer_during_autosave(self, lambda: _on_path(path)):
+                return
+            s.setDefaultPath(s.actionType.SAVE, path)
+            if self.save_project(ensure_extension(path, ".osp")) and on_saved is not None:
+                on_saved()
+
         # If the project already has a path, save immediately without a dialog.
         file_path = app.project.current_filepath
         if file_path:
-            s.setDefaultPath(s.actionType.SAVE, file_path)
-            file_path = ensure_extension(file_path, ".osp")
-            self.save_project(file_path)
+            _on_path(file_path)
             return
 
         # No existing path — ask the user where to save.
         recommended_folder = s.getDefaultPath(s.actionType.SAVE)
         suggested_name = _("Untitled Project") + ".osp"
-
-        def _on_path(path):
-            if not path:
-                return
-            s.setDefaultPath(s.actionType.SAVE, path)
-            self.save_project(ensure_extension(path, ".osp"))
 
         show_save_file_dialog(
             self,
