@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor (version: 4.3.0)\n"
 "Report-Msgid-Bugs-To: Jonathan Thomas <Jonathan.Oomph@gmail.com>\n"
-"POT-Creation-Date: 2026-11-26 22:12:40.403584\n"
+"POT-Creation-Date: 2026-12-04 22:59:44.154836\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: Jonathan Thomas <Jonathan.Oomph@gmail.com>\n"
 "Language-Team: https://translations.launchpad.net/+groups/launchpad-translators\n"
@@ -17,8 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: /home/jonathan/apps/openshot-qt/src/windows/animated_title.py:80
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:44
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:56
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:48
 msgid "Render"
 msgstr ""
 
@@ -27,7 +26,7 @@ msgstr ""
 #: /home/jonathan/apps/openshot-qt/src/windows/export.py:1097
 #: /home/jonathan/apps/openshot-qt/src/windows/views/optimized_preview_menu.py:84
 #: /home/jonathan/apps/openshot-qt/src/windows/text_style.py:312
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4831
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4837
 #: /home/jonathan/apps/openshot-qt/src/windows/export_clips.py:210
 #: /home/jonathan/apps/openshot-qt/src/windows/file_properties.py:80
 #: /home/jonathan/apps/openshot-qt/src/windows/process_effect.py:468
@@ -39,57 +38,61 @@ msgstr ""
 msgid "Cancel"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:585
+#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:605
 msgid "Selection"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:588
+#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:608
 #: /home/jonathan/apps/openshot-qt/src/windows/views/timeline.py:1780
 #: libopenshot (Effect Metadata)
 msgid "Crop"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:590 libopenshot
+#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:610 libopenshot
 #: (Effect Metadata)
 msgid "Distort"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:592
+#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:612
 #: /home/jonathan/apps/openshot-qt/src/windows/audio_recording.py:929
 #: effect_init (Effect parameter for Tracker)
 msgid "Region"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:594
+#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:614
 #: /home/jonathan/apps/openshot-qt/src/windows/views/timeline.py:1759
 msgid "Transform"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:596
+#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:616
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/main-window.ui:259
 msgid "Video Preview"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:601
+#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:621
 #, python-format
 msgid ""
 " (Speed: %(speed)sx, Paint: %(pfps)s FPS, Render: %(rfps)s FPS, "
 "%(width)sx%(height)s)"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:1115
+#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:1172
 msgid "Reset Selected Points"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:1115
+#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:1172
 msgid "Reset All Points"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:3625
-msgid "Scroll to zoom. Drag with the middle mouse button to pan."
+#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:3682
+msgid "Scroll to zoom."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:3631
+#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:3682
+msgid "Middle-drag to pan."
+msgstr ""
+
+#: /home/jonathan/apps/openshot-qt/src/windows/video_widget.py:3688
 msgid "Reset Zoom"
 msgstr ""
 
@@ -113,7 +116,7 @@ msgstr ""
 #: /home/jonathan/apps/openshot-qt/src/windows/export.py:163
 #: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:1019
 #: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:1131
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4019
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4025
 #: /home/jonathan/apps/openshot-qt/src/classes/exporters/edl.py:149
 #: /home/jonathan/apps/openshot-qt/src/classes/exporters/final_cut_pro.py:520
 msgid "Untitled Project"
@@ -325,8 +328,8 @@ msgstr ""
 #: /home/jonathan/apps/openshot-qt/src/windows/views/properties_tableview.py:1844
 #: /home/jonathan/apps/openshot-qt/src/windows/views/timeline.py:676
 #: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3235
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1626
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1736
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1633
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1743
 #: /home/jonathan/apps/openshot-qt/src/windows/add_to_timeline.py:540
 #: /home/jonathan/apps/openshot-qt/src/windows/audio_recording.py:1828
 #: /home/jonathan/apps/openshot-qt/src/windows/audio_recording.py:1854
@@ -365,59 +368,59 @@ msgstr ""
 msgid "Close gap"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3023
+#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3050
 msgid "Unlock track"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3023
+#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3050
 msgid "Lock track"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3027
+#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3054
 msgid "Hide keyframes"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3027
+#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3054
 msgid "Show keyframes"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3047
+#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3077
 #, python-format
 msgid "Effect: %s"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3048
+#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3078
 #: /home/jonathan/apps/openshot-qt/src/windows/views/timeline.py:1317
 msgid "Effect"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3054
+#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3084
 #, python-format
 msgid "Transition: %s"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3055
+#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3085
 #: /home/jonathan/apps/openshot-qt/src/windows/views/timeline.py:3962
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/add-to-timeline.ui:341
 msgid "Transition"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3066
+#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3096
 #: /home/jonathan/apps/openshot-qt/src/windows/views/timeline.py:1494
 #: libopenshot (Clip Properties)
 msgid "Clip"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3067
+#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:3097
 #, python-format
 msgid "Clip: %s"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:4005
+#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:4067
 msgid "Keyframe Properties"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:4044
+#: /home/jonathan/apps/openshot-qt/src/windows/views/timeline_backend/qwidget/base.py:4106
 msgid "No keyframes are avaialble"
 msgstr ""
 
@@ -533,7 +536,7 @@ msgid "Edit"
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/views/properties_tableview.py:1863
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:140
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:151
 #: /home/jonathan/apps/openshot-qt/src/windows/color_grade_editor.py:1128
 #: /home/jonathan/apps/openshot-qt/src/windows/color_grade_editor.py:1877
 #: /home/jonathan/apps/openshot-qt/src/windows/color_grade_editor.py:1910
@@ -604,113 +607,137 @@ msgstr ""
 msgid "View on GitHub"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:14
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:16
 msgid "GPU pipeline measurements"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:21
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:23
 msgid "Read"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:21
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:23
 msgid "Process"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:21
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:45
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:51
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:57
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:59
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:23
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:49
 msgid "Copy-free"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:22
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:46
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:58
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:24
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:50
 msgid "Encode"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:22
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:46
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:57
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:24
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:50
 msgid "Display"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:26
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:28
 msgid "GPU measurements are unavailable."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:30
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:31
 msgid "GPU acceleration"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:31
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:32
 msgid "Green: GPU · Amber: CPU involved · Gray: not measured"
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:34
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_diagnostics.py:224
+#, python-format
+msgid "GPU: %s"
+msgstr ""
+
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:37
 msgid "Some GPU work could not be completed."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:110
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:113
 #, python-format
 msgid "Warming up: %s of %s %s"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:112
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:115
 msgid "No measured work yet"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:121
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:124
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:126
 msgid "GPU Inspector"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:136
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:144
+msgid "The GPU that OpenShot uses through Vulkan"
+msgstr ""
+
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:147
 msgid "Observed GPU work"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:156
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:152
+msgid "Reset measurements"
+msgstr ""
+
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:168
 msgid "CPU transfers"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:162
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:169
+msgid "Memory transfers"
+msgstr ""
+
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:176
 msgid "Readbacks"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:162
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:176
+msgid "Images copied from GPU to RAM"
+msgstr ""
+
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:177
 msgid "Uploads"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:163
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:177
+msgid "Images copied from RAM to GPU"
+msgstr ""
+
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:178
 msgid "Upload failures"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:164
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:178
+msgid "Images that could not upload to GPU"
+msgstr ""
+
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:179
 msgid "Image requests"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:241
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:179
+msgid "Frames requested from still images"
+msgstr ""
+
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:259
 msgid ""
 "Native work counters are unavailable in the loaded library. Rebuild "
 "libopenshot and restart OpenShot. Display measurements remain available."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:257
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:277
 msgid "Image sources are expected CPU-origin work, not GPU decode failures."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:259
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:279
 msgid "Readback causes"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:260
-msgid ""
-"Green bar = GPU path; amber = CPU path. Copy-free shows GPU work without "
-"readback. Counts exclude repeated cached work."
-msgstr ""
-
-#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:279
-msgid "Click to open GPU Inspector."
+#: /home/jonathan/apps/openshot-qt/src/windows/views/gpu_metrics.py:302
+msgid "Click to toggle GPU Inspector."
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/views/transitions_treeview.py:51
@@ -864,7 +891,7 @@ msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/views/timeline.py:1499
 #: /home/jonathan/apps/openshot-qt/src/windows/views/timeline.py:3967
-#: /home/jonathan/apps/openshot-qt/src/windows/views/emojis_listview.py:275
+#: /home/jonathan/apps/openshot-qt/src/windows/views/emojis_listview.py:229
 msgid "All"
 msgstr ""
 
@@ -1679,7 +1706,7 @@ msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/views/timeline.py:2140
 #: /home/jonathan/apps/openshot-qt/src/windows/text_style.py:258
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5833
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5851
 #: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:95
 #: /home/jonathan/apps/openshot-qt/src/classes/direct_text.py:46
 msgid "Text"
@@ -1762,7 +1789,7 @@ msgid "Remove Transition"
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/views/timeline.py:5314
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5768
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5779
 #: /home/jonathan/apps/openshot-qt/src/classes/tray_status.py:49
 msgid "Recording"
 msgstr ""
@@ -1777,7 +1804,7 @@ msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/views/files_listview.py:216
 #: /home/jonathan/apps/openshot-qt/src/windows/views/files_treeview.py:210
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4812
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4818
 msgid "Cancel Job"
 msgstr ""
 
@@ -1905,22 +1932,22 @@ msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/views/optimized_preview_menu.py:75
 #: /home/jonathan/apps/openshot-qt/src/windows/views/optimized_preview_menu.py:90
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4819
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4825
 msgid "Optimize Video"
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/views/optimized_preview_menu.py:94
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4823
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4829
 msgid "Link to Existing..."
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/views/optimized_preview_menu.py:99
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4827
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4833
 msgid "Unlink"
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/views/optimized_preview_menu.py:103
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4835
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4841
 msgid "Delete && Unlink"
 msgstr ""
 
@@ -1956,7 +1983,7 @@ msgid "Remove"
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/views/find_file.py:109
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:309
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:313
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/export.ui:1108
 msgid "Browse..."
 msgstr ""
@@ -2324,7 +2351,7 @@ msgid "Lines longer than this wrap"
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/text_style.py:306
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:1092
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:1104
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/export.ui:48
 msgid "Restore Defaults"
 msgstr ""
@@ -2356,107 +2383,117 @@ msgid ""
 "longer than this to generate. Lower values include more videos."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:314
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:306
+msgid "Automatic"
+msgstr ""
+
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:308
+msgid ""
+"Leave empty to use the automatic folder. Changes take effect after "
+"restarting OpenShot."
+msgstr ""
+
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:318
 msgid "Check"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:348
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:352
 msgid "Automatic (recommended)"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:357
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:361
 msgid ""
 "GPU used for Vulkan video processing. Automatic is recommended. Restart "
 "OpenShot after changing this setting."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:359
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:363
 msgid ""
 "Try GPU processing with Vulkan, or use CPU compatibility mode. Export "
 "encoding is selected separately. Restart OpenShot after changing this "
 "setting."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:379
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:383
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/export.ui:203
 msgid "Search Profiles"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:416
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:420
 #, python-format
 msgid "%d%% (Custom)"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:437 Settings for
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:441 Settings for
 #: timeline-track-size
 msgid "Default"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:458
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:462
 #: /home/jonathan/apps/openshot-qt/src/windows/about.py:652
 msgid "Test"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:469
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:473
 #, python-format
 msgid "Graphics Card %s"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:646
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:650
 msgid "Select assets folder"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:668
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:673
 msgid "Select executable file"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:739
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:744
 msgid "Log interface details"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:742
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:747
 msgid "Log video and audio details"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:861
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:873
 msgid "ComfyUI URL is empty."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:872
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:884
 msgid "Checking ComfyUI connection..."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:883
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:912
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:895
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:924
 msgid "Connection failed."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:896
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:908
 msgid "ComfyUI URL changed. Click Check to validate the new value."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:906
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:918
 msgid "Connection successful. AI menus are enabled."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:912
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:924
 msgid "Connection failed: {}"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:918
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:930
 msgid "AI menus are disabled until ComfyUI is reachable."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:1093
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:1105
 #, python-brace-format
 msgid "Restore default values for {category}?"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:1178
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:1190
 msgid "Restart Required"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:1179
+#: /home/jonathan/apps/openshot-qt/src/windows/preferences.py:1191
 msgid "Please restart OpenShot for all preferences to take effect."
 msgstr ""
 
@@ -2711,180 +2748,180 @@ msgstr ""
 msgid "Track Name:"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3399
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3405
 msgid "My Views"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3407
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3413
 msgid "Recording View"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3415
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3421
 msgid "Docks"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3418
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3424
 msgid "Scopes"
-msgstr ""
-
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3520
-#, python-format
-msgid "Update \"%s\""
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3526
 #, python-format
-msgid "Delete \"%s\""
+msgid "Update \"%s\""
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3532
+#, python-format
+msgid "Delete \"%s\""
+msgstr ""
+
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3538
 msgid "Save Current View As..."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3555
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3561
 msgid "Show All Scopes"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3555
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3561
 msgid "Close All Scopes"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3616
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3624
 msgid "Save Current View"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3617
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3625
 msgid "View Name:"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3628
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3636
 msgid "Custom View Exists"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3629
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3637
 #, python-format
 msgid "A custom view named \"%s\" already exists."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3662
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3670
 msgid "Delete Custom View"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3663
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3671
 #, python-format
 msgid "Delete \"%s\"?"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3891
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:3897
 msgid "Enter caption text..."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4221
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4227
 msgid "Recent Projects"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4233
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4239
 msgid "No Recent Projects"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4270
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4276
 msgid "{} seconds ago"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4273
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4279
 msgid "{} minutes ago"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4276
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4282
 msgid "{} hours ago"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4279
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4285
 msgid "{} days ago"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4282
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4288
 msgid "{} weeks ago"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4285
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4291
 msgid "{} months ago"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4288
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4294
 msgid "{} years ago"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4297
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4303
 msgid "Recovery"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4318
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4324
 msgid "No Previous Versions Available"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4349
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4355
 msgid "Recovery Could Not Be Completed"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4399
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4416
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4435
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4446
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5788
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4405
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4422
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4441
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4452
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5806
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/main-window.ui:431
 msgid "Filter"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4462
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4468
 msgid "Caption Toolbar"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4804
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:4810
 msgid "Generate..."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5654 Settings for
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5665 Settings for
 #: actionFullscreen
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/main-window.ui:1116
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/main-window.ui:1119
 msgid "Fullscreen"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5655
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5666
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/main-window.ui:1243
 msgid "Color View"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5691
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5702
 msgid "Error starting local HTTP server"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5692
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5703
 msgid "Failed multiple attempts to start server:"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5729
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5740
 msgid "Luma Waveform"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5739
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5750
 msgid "Histogram"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5750
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5761
 msgid "Vectorscope"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5759
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5770
 msgid "Audio Levels"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5827
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5845
 msgid "Tt — Add Text"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5830
+#: /home/jonathan/apps/openshot-qt/src/windows/main_window.py:5848
 msgid ""
 "Add text at the playhead (Shift+T): Enter to apply, Shift+Enter for a new "
 "line, Escape to cancel"
@@ -2894,7 +2931,7 @@ msgstr ""
 #: /home/jonathan/apps/openshot-qt/src/windows/models/blender_model.py:69
 #: /home/jonathan/apps/openshot-qt/src/windows/models/transition_model.py:167
 #: /home/jonathan/apps/openshot-qt/src/windows/models/effects_model.py:128
-#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:354
+#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:360
 msgid "Thumb"
 msgstr ""
 
@@ -2905,7 +2942,7 @@ msgstr ""
 #: /home/jonathan/apps/openshot-qt/src/windows/models/titles_model.py:91
 #: /home/jonathan/apps/openshot-qt/src/windows/models/emoji_model.py:84
 #: /home/jonathan/apps/openshot-qt/src/windows/models/effects_model.py:128
-#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:354
+#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:360
 #: /home/jonathan/apps/openshot-qt/src/windows/preview_design.py:271
 msgid "Name"
 msgstr ""
@@ -2964,33 +3001,33 @@ msgstr ""
 msgid "Text Background Padding"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1129
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1604
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1716
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1136
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1611
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1723
 msgid "False"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1522
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1529
 #, python-format
 msgid "Editing keyframe at frame %s"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1552
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1559
 msgid "Transparency"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1602
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1714
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1609
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1721
 msgid "True"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1939
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1962
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1946
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1969
 msgid "Property"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1939
-#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1962
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1946
+#: /home/jonathan/apps/openshot-qt/src/windows/models/properties_model.py:1969
 msgid "Value"
 msgstr ""
 
@@ -3069,36 +3106,36 @@ msgstr ""
 msgid "360°"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:266
+#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:272
 msgid "Queued for optimization"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:269
+#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:275
 msgid "Optimizing for smoother playback — {}%"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:271
+#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:277
 msgid "Canceling optimization"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:273
+#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:279
 msgid "Optimized for smoother playback"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:275
+#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:281
 msgid "Optimized preview missing"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:354
+#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:360
 msgid "Tags"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:546
+#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:552
 #, python-format
 msgid "Importing %(count)d / %(total)d"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:588
+#: /home/jonathan/apps/openshot-qt/src/windows/models/files_model.py:594
 #, python-format
 msgid "Imported %(count)d files"
 msgstr ""
@@ -3236,13 +3273,13 @@ msgid "Couldn’t open Microsoft Store. Please try again."
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/feedback.py:138
-#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:317
+#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:347
 msgid "Unable to open browser"
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/windows/feedback.py:139
-#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:315
-#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:318
+#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:345
+#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:348
 msgid "Couldn’t open your browser. Please try again."
 msgstr ""
 
@@ -3277,33 +3314,33 @@ msgstr ""
 msgid "Zoom Out"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:89
-#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:90
+#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:101
+#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:102
 msgid "Dismiss notification"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:275 Settings
+#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:305 Settings
 #: for actionUpdate
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/main-window.ui:1456
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/main-window.ui:1459
 msgid "Update Available"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:276
-#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:287
+#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:306
+#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:317
 #, python-format
 msgid "Update Available: %s"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:285
+#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:315
 msgid "Upgrade to the latest version of OpenShot."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:285
+#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:315
 msgid "Upgrade"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:287
+#: /home/jonathan/apps/openshot-qt/src/windows/notifications.py:317
 #: /home/jonathan/apps/openshot-qt/src/windows/source_range.py:138
 #: /home/jonathan/apps/openshot-qt/src/windows/audio_recording.py:1025 Settings
 #: Category for Preview
@@ -4731,31 +4768,31 @@ msgstr ""
 msgid "Float"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/app.py:223
+#: /home/jonathan/apps/openshot-qt/src/classes/app.py:224
 msgid "Wrong Version of libopenshot Detected"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/app.py:224
+#: /home/jonathan/apps/openshot-qt/src/classes/app.py:225
 #, python-format
 msgid ""
 "<b>Version %(minimum_version)s is required</b>, but %(current_version)s was "
 "detected. Please update libopenshot or download our latest installer."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/app.py:279
+#: /home/jonathan/apps/openshot-qt/src/classes/app.py:280
 msgid "Permission Error"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/app.py:280
+#: /home/jonathan/apps/openshot-qt/src/classes/app.py:281
 #, python-format
 msgid "%(error)s. Please delete <b>%(path)s</b> and launch OpenShot again."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/app.py:359
+#: /home/jonathan/apps/openshot-qt/src/classes/app.py:360
 msgid "Settings Error"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/app.py:360
+#: /home/jonathan/apps/openshot-qt/src/classes/app.py:361
 #, python-format
 msgid "Error loading settings file: %(file_path)s. Settings will be reset."
 msgstr ""
@@ -4974,69 +5011,67 @@ msgstr ""
 msgid "This folder doesn't exist."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:44
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:56
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:74
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:48
 msgid "Decode"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:56
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:60
 msgid "decoded video frames"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:56
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:60
 msgid "render operations"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:57
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:61
 msgid "GPU work requests"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:57
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:61
 msgid "presentation attempts"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:58
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:62
 msgid "encoder submissions"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:60
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:64
 msgid "exported frames"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:70
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:74
 msgid "GPU acceleration unavailable"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:70
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:74
 msgid "Acceleration measurements are unavailable for this export."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:73
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:77
 msgid "No GPU acceleration"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:73
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:77
 msgid "Your computer’s main processor handled this export."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:76
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:80
 msgid "Fully GPU accelerated"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:76
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:80
 msgid "Your GPU handled the video from start to finish."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:78
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:82
 msgid "Your GPU prepared the video. Your CPU encoded the file."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:80
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:84
 msgid "Your GPU handled part of the video processing."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:81
+#: /home/jonathan/apps/openshot-qt/src/classes/gpu_metrics.py:85
 msgid "Partially GPU accelerated"
 msgstr ""
 
@@ -5248,11 +5283,6 @@ msgid "GPU: checking capabilities…"
 msgstr ""
 
 #: /home/jonathan/apps/openshot-qt/src/classes/gpu_diagnostics.py:224
-#, python-format
-msgid "GPU: %s"
-msgstr ""
-
-#: /home/jonathan/apps/openshot-qt/src/classes/gpu_diagnostics.py:224
 msgid "GPU: not available through Vulkan"
 msgstr ""
 
@@ -5288,11 +5318,11 @@ msgstr ""
 msgid "Choose an unlocked timeline track before adding an asset."
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/themes/base.py:492
+#: /home/jonathan/apps/openshot-qt/src/themes/base.py:503
 msgid "Pause"
 msgstr ""
 
-#: /home/jonathan/apps/openshot-qt/src/themes/base.py:492
+#: /home/jonathan/apps/openshot-qt/src/themes/base.py:503
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/cutting.ui:261
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/cutting.ui:264
 #: /home/jonathan/apps/openshot-qt/src/windows/ui/region.ui:94
@@ -7352,6 +7382,10 @@ msgstr ""
 
 #: Settings for gpu-mode
 msgid "Automatic (Vulkan)"
+msgstr ""
+
+#: Settings for show-gpu-indicator
+msgid "Show GPU Indicator"
 msgstr ""
 
 #: Settings for gpu-device

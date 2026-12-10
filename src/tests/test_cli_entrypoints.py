@@ -23,6 +23,8 @@
  You should have received a copy of the GNU General Public License
  along with OpenShot Library.  If not, see <http://www.gnu.org/licenses/>.
  """
+import contextlib
+import io
 import json
 import os
 from pathlib import Path
@@ -37,6 +39,64 @@ from classes.agent.protocol import CommandError, cli_command
 
 
 class CommonEntryTests(unittest.TestCase):
+    def test_project_destinations_are_resolved_in_the_client(self):
+        from classes.agent import client
+        from cli import main
+
+        cases = (
+            (['project', 'save', 'edit.osp'], 'project.save',
+             {'path': str(Path('edit.osp').resolve()), 'overwrite': False}),
+            (['session', 'close', '--save', 'edit.osp', '--overwrite'], 'session.close',
+             {'save': str(Path('edit.osp').resolve()), 'overwrite': True, 'discard': False}),
+            (['session', 'close', '--save', '~/edit.osp'], 'session.close',
+             {'save': str((Path.home() / 'edit.osp').resolve()), 'overwrite': False, 'discard': False}),
+            (['session', 'close', '--discard'], 'session.close',
+             {'overwrite': False, 'discard': True}),
+            (['project', 'collect', 'portable', '--name', 'edit.osp'], 'project.collect',
+             {'directory': str(Path('portable').resolve()), 'name': 'edit.osp'}),
+        )
+        for argv, method, params in cases:
+            with self.subTest(argv=argv), contextlib.redirect_stdout(io.StringIO()):
+                with patch.object(client, 'select') as select, patch.object(client, 'request', return_value={}) as request:
+                    self.assertEqual(main(argv), 0)
+                    request.assert_called_once_with(select.return_value, method, params, 30)
+
+    def test_empty_project_destinations_reach_session_validation(self):
+        from classes.agent import client
+        from classes.agent.validation import arguments
+        from cli import main
+
+        def validate_request(_record, method, params, _timeout):
+            arguments(method, params)
+            return {}
+
+        cases = ((['session', 'close', '--save', ''], 'params.save'),
+                 (['project', 'collect', ''], 'params.directory'))
+        for argv, field in cases:
+            with self.subTest(argv=argv), contextlib.redirect_stderr(io.StringIO()) as stderr:
+                with patch.object(client, 'select'), patch.object(client, 'request', side_effect=validate_request):
+                    self.assertEqual(main(argv), 1)
+                error = json.loads(stderr.getvalue())['error']
+                self.assertEqual(error['code'], 'validation_error')
+                self.assertEqual(error['details']['path'], field)
+
+    def test_unresolvable_project_destinations_report_a_client_error(self):
+        from classes.agent import client
+        from cli import main
+
+        cases = (
+            (['session', 'close', '--save', '~unknown/edit.osp'], 'expanduser', 'Cannot determine home directory'),
+            (['project', 'collect', 'loop'], 'resolve', 'Symlink loop'),
+        )
+        for argv, operation, message in cases:
+            with self.subTest(argv=argv), contextlib.redirect_stderr(io.StringIO()) as stderr:
+                with patch.object(client, 'select') as select, patch.object(client, 'request') as request:
+                    with patch.object(Path, operation, side_effect=RuntimeError(message)):
+                        self.assertEqual(main(argv), 1)
+                    select.assert_not_called()
+                    request.assert_not_called()
+                self.assertEqual(json.loads(stderr.getvalue())['error'], {'code': 'client_error', 'message': message})
+
     def test_source_and_installed_cli_help_without_native_or_qt(self):
         source = Path(__file__).resolve().parents[1]
         for installed in (False, True):
@@ -91,6 +151,28 @@ class CommonEntryTests(unittest.TestCase):
         for output in outputs:
             self.assertEqual(outputs[0], output)
         self.assertIn('Workflow:', outputs[0])
+
+    def test_json_file_accepts_utf8_with_or_without_bom(self):
+        from cli import read_json
+
+        payload = {'title': 'Caf\u00e9 \ud55c\uae00'}
+        data = json.dumps(payload, ensure_ascii=False)
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'edits.json'
+            for encoding in ('utf-8', 'utf-8-sig'):
+                with self.subTest(encoding=encoding):
+                    path.write_bytes(data.encode(encoding))
+                    self.assertEqual(read_json('@' + str(path)), payload)
+
+    def test_json_file_falls_back_to_locale_encoding(self):
+        from cli import read_json
+
+        payload = {'title': 'Caf\u00e9'}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'edits.json'
+            path.write_bytes(json.dumps(payload, ensure_ascii=False).encode('cp1252'))
+            with patch('cli.locale.getpreferredencoding', return_value='cp1252'):
+                self.assertEqual(read_json('@' + str(path)), payload)
 
     def test_frozen_resource_paths_match_platform_packaging(self):
         info = Path(__file__).resolve().parents[1] / 'classes/info.py'

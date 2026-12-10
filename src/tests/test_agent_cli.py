@@ -61,6 +61,39 @@ class HelpTests(unittest.TestCase):
         self.assertEqual(build_parser().parse_args(['effects', 'list']).method, 'effect.types')
         self.assertEqual(build_parser().parse_args(['effects', 'instances']).method, 'effect.list')
 
+    def test_trailing_help_preserves_user_input(self):
+        parser = build_parser()
+        cases = (
+            (['text', 'add', '--layer', '1000000', '--text', 'help'], 'text'),
+            (['text', 'add', '--layer', '1000000', '--tex', 'help'], 'text'),
+            (['text', 'list', '--search', 'help'], 'search'),
+            (['--sess', 'editor', 'text', 'list', '--search', 'help'], 'search'),
+            (['project', 'save', '--', 'help'], 'path'),
+        )
+        for argv, field in cases:
+            with self.subTest(argv=argv):
+                parsed = parser.parse_args(normalize_help(argv))
+                self.assertEqual(getattr(parsed, field), 'help')
+
+    def test_trailing_help_still_works_after_a_switch(self):
+        self.assertEqual(normalize_help(['session', 'stop', '--discard', 'help'])[-1], '--help')
+        self.assertEqual(normalize_help(['export', 'start', 'out.mp4', '--wait', 'help'])[-1], '--help')
+
+    def test_trailing_help_still_works_after_stdin_value(self):
+        self.assertEqual(normalize_help(['edit', 'apply', '--json', '-', 'help'])[-1], '--help')
+
+    def test_help_shortcuts_still_work_with_a_parent_separator(self):
+        self.assertEqual(normalize_help(['--', 'project', 'save', 'help'])[-1], '--help')
+        self.assertEqual(normalize_help(['project', '--', 'save', 'help'])[-1], '--help')
+        args = build_parser().parse_args(normalize_help(['effects', 'Blur', 'help', '--']))
+        self.assertEqual((args.method, args.type), ('effect.describe', 'Blur'))
+        for argv in (
+            ['effects', '--', 'help', '--', 'help'],
+            ['effects', '--', 'help', 'Blur', '--property', 'help'],
+        ):
+            with self.subTest(argv=argv):
+                self.assertEqual(normalize_help(argv), argv)
+
     def test_help_does_not_import_native_dependencies(self):
         from tests.agent_test_support import subprocess_environment
         script = """import cli, sys
@@ -74,6 +107,16 @@ assert 'qt_api' not in sys.modules
         result = subprocess.run([sys.executable, '-c', script], capture_output=True,  # nosec B603 - Fixed test executable and argument array; no shell.
                                 env=subprocess_environment())
         self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_optimize_wait_polls_file_status(self):
+        from unittest.mock import Mock, patch
+        from classes.agent.waiting import wait_for_export
+        request = Mock(return_value={'data': {'job_id': 'file', 'state': 'completed'}})
+        with patch('classes.agent.waiting.time.sleep'):
+            result = wait_for_export({}, {'data': {'job_id': 'file', 'state': 'running'}},
+                                     request, 30, 10, kind='optimize')
+        self.assertEqual(result['data']['state'], 'completed')
+        self.assertEqual(request.call_args.args[1:3], ('file.optimize.status', {'id': 'file'}))
 
     def test_fragmented_and_multiple_messages(self):
         packet = encode({'method': 'clip.get', 'params': {'id': 'abc'}})
@@ -146,6 +189,32 @@ class EditingTests(unittest.TestCase):
     def add_clip(self):
         file = self.call('file.import', path=self.path)
         return self.call('clip.add', file_id=file['id'], layer=self.layer, end=2)
+
+    def test_optimize_links_completed_preview_in_headless_session(self):
+        from unittest.mock import patch
+        import time
+        from classes.query import File
+        from qt_api import QApplication
+        file = self.call('file.import', path=self.path)
+        obj = File.get(id=file['id'])
+        obj.data['media_type'] = 'video'
+        obj.save()
+        self.assertEqual(self.call('file.optimize.status', id=file['id'])['state'], 'not_started')
+        proxy = self.service.optimize_service
+        self.addCleanup(proxy.shutdown)
+        output = Path(self.temp.name) / 'optimized.mp4'
+        output.write_bytes(b'completed preview')
+        reader = dict(obj.data, path=str(output))
+        with patch.object(proxy, '_build_proxy_reader', return_value=reader):
+            self.call('file.optimize', id=file['id'])
+            deadline = time.monotonic() + 3
+            while proxy.get_active_job_for_file(file['id']) and time.monotonic() < deadline:
+                QApplication.processEvents()
+                time.sleep(0.01)
+        status = self.call('file.optimize.status', id=file['id'])
+        self.assertEqual(status['state'], 'completed')
+        self.assertEqual(status['proxy_reader']['path'], str(output))
+        self.assertEqual(self.call('file.get', id=file['id'])['proxy_reader']['path'], str(output))
 
     def test_show_rejects_offscreen_without_changing_project(self):
         if self.app.platformName().lower() not in ('offscreen', 'minimal'):

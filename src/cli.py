@@ -26,6 +26,7 @@
  """
 import argparse
 import json
+import locale
 import math
 import os
 from pathlib import Path
@@ -61,6 +62,10 @@ Inspect before editing
   IDs rather than guessing. Importing media adds a source file;
   placing a clip adds an instance of it to the timeline.
   Choose the project profile before building animations.
+
+Prepare slow footage for smoother editing
+  file optimize FILE_ID --wait creates an H.264 preview and
+  pre-generates thumbnails. Save afterward; exports use originals.
 
 Keep the two clocks straight
   Position is timeline time; start/end trim the source footage.
@@ -112,7 +117,7 @@ COMMAND_SUMMARIES = {
     'profile': 'Find video profiles or match source footage',
     'operation': 'Inspect recent edit results and errors',
     'history': 'Undo or redo edits, including batches',
-    'file': 'Import media and inspect source files',
+    'file': 'Import, inspect, and optimize source media',
     'clip': 'Add, trim, split, and animate timeline clips',
     'transition': 'Create and animate transitions between clips',
     'effects': 'Discover, apply, and animate audio/video effects',
@@ -123,6 +128,13 @@ COMMAND_SUMMARIES = {
 }
 
 GROUP_HELP = {
+    'file': """Import with file import PATH; use the returned file ID.
+For smoother editing, file optimize FILE_ID --wait creates an H.264 preview
+and pre-generates thumbnails. Save afterward. Uses extra disk space; exports
+use originals. Hardware encoding
+is tried when Vulkan is enabled, with CPU fallback. Import does not optimize.
+Check/resume: file optimize-status FILE_ID --wait
+Cancel: file optimize-cancel FILE_ID. A wait timeout leaves the job running.""",
     'session': """Start with session list to discover running editors, or session start
 --project /path/edit.osp to open a persistent headless session.
 Use --session ID before commands when multiple sessions exist.
@@ -365,13 +377,22 @@ def build_parser():
     s = group('history', 'Use the same undo/redo history as the editor.')
     for op in ('undo', 'redo'):
         command(s, op, op.title() + ' the latest transaction, including a CLI batch.', 'history.' + op)
-    for kind, description in [('file', 'Import and inspect source media.'), ('clip', 'Place and edit timeline clips.'), ('transition', 'Create and edit timeline mask transitions.'), ('effect', 'Browse with effects list; learn with effects TYPE help; inspect attached effects with instances/get.')]:
+    for kind, description in [('file', 'Import and inspect source media, or prepare optimized previews for smoother editing.'), ('clip', 'Place and edit timeline clips.'), ('transition', 'Create and edit timeline mask transitions.'), ('effect', 'Browse with effects list; learn with effects TYPE help; inspect attached effects with instances/get.')]:
         s = group('effects' if kind == 'effect' else kind, description)
         command(s, 'instances' if kind == 'effect' else 'list', 'List project objects with stable IDs and summary fields.', kind + '.list')
         p = command(s, 'get', 'Return the full native JSON for one object.', kind + '.get')
         p.add_argument('id', help='Object ID returned by list or add/import.')
         p = command(s, 'remove', ('Remove an imported file; rejected while any clip uses it. Undoable.' if kind == 'file' else 'Remove this project object. Undoable.'), kind + '.remove')
         p.add_argument('id', help='Object ID.')
+        if kind == 'file':
+            for name, method, description in (
+                ('optimize', 'file.optimize', 'Create an H.264 preview and pre-generate thumbnails for smoother editing. Hardware encoding with CPU fallback. Uses extra disk space; exports use originals. Save afterward.'),
+                ('optimize-status', 'file.optimize.status', 'Show state, progress, and completed proxy_reader. Use --wait to follow or resume waiting.'),
+                ('optimize-cancel', 'file.optimize.cancel', 'Cancel optimization and remove partial output; keep completed previews.')):
+                p = command(s, name, description, method)
+                p.add_argument('id', help='Imported video ID from file import or file list.')
+                if name != 'optimize-cancel':
+                    add_wait(p)
         if kind != 'file':
             p = command(s, 'set', ('Merge clip properties: title renames the timeline label, volume:0 mutes, has_video:0 hides album art. Scalars set constants; Points replace curves. See properties.' if kind == 'clip' else 'Merge editable properties from get/properties. Scalars set constant keyframes; Points replace the whole curve.'), kind + '.set')
             p.add_argument('id', help='Object ID.')
@@ -640,8 +661,8 @@ def add_profile_selection(parser, positional=False):
 
 
 def add_wait(parser):
-    parser.add_argument('--wait', action='store_true', help='Wait client-side for completed/failed/cancelled state. Export failures exit 1; the editor remains responsive.')
-    parser.add_argument('--wait-timeout', type=number, default=600, help='Maximum wait in seconds; timeout exits 1 with job ID, leaving the export running. Separate from global per-request --timeout.')
+    parser.add_argument('--wait', action='store_true', help='Wait client-side for completed/failed/cancelled state. Job failures exit 1; the editor remains responsive.')
+    parser.add_argument('--wait-timeout', type=number, default=600, help='Maximum wait in seconds; timeout exits 1 with job ID, leaving the job running. Separate from global per-request --timeout.')
 
 
 def add_images(subs, kind, command):
@@ -667,29 +688,66 @@ def read_json(value):
     if value == '-':
         return parse_json(sys.stdin.read())
     if value.startswith('@'):
-        return parse_json(Path(value[1:]).read_text())
+        data = Path(value[1:]).read_bytes()
+        try:
+            text = data.decode('utf-8-sig')
+        except UnicodeDecodeError:
+            # Preserve compatibility with files saved in the original default encoding.
+            text = data.decode(locale.getpreferredencoding(False))
+        return parse_json(text)
     return parse_json(value)
 
 
-def normalize_help(argv):
-    """Support trailing help uniformly, plus effect-specific native help."""
+def _option_takes_value(parser, option):
+    action = parser._option_string_actions.get(option)
+    if action is not None:
+        return action.nargs != 0
+    if not parser.allow_abbrev or not option.startswith('--'):
+        return False
+    matches = [action for name, action in parser._option_string_actions.items() if name.startswith(option)]
+    return len(matches) == 1 and matches[0].nargs != 0
+
+
+def _command_parser(parser, command_path):
+    index = 0
+    while index < len(command_path):
+        choices = next((action.choices for action in parser._actions
+                        if isinstance(action, argparse._SubParsersAction)), {})
+        # A separator before a subcommand belongs to its parent parser.
+        command_index = index + (command_path[index] == '--')
+        if command_index == len(command_path) or command_path[command_index] not in choices:
+            break
+        parser = choices[command_path[command_index]]
+        index = command_index + 1
+    return parser, index
+
+
+def normalize_help(argv, parser=None):
+    """Normalize help shortcuts while preserving option values and literal arguments."""
     argv = list(argv)
     if argv and argv[0] == 'help':
-        argv = argv[1:] + ['help']
+        argv = argv[1:] + ['--help']
+    parser = parser or build_parser()
     index = 0
     while index < len(argv) and argv[index].startswith('--'):
-        if argv[index] in ('--session', '--timeout'):
+        if _option_takes_value(parser, argv[index]):
             index += 2
         elif '=' in argv[index]:
             index += 1
         else:
             break
     if index < len(argv) and argv[index] == 'effects':
-        commands = {'list', 'instances', 'get', 'remove', 'set', 'properties', 'keyframe', 'add', 'help', '--help', '-h'}
+        commands = {'list', 'instances', 'get', 'remove', 'set', 'properties', 'keyframe', 'add', 'help', '--help', '-h', '--'}
         if len(argv) > index+2 and argv[index+1] not in commands and argv[index+2] in ('help', '--help', '-h'):
             return argv[:index] + ['effects', 'help', argv[index+1]] + argv[index+3:]
     if argv and argv[-1] == 'help':
-        argv[-1] = '--help'
+        remaining = argv[index:-1]
+        target_parser, arguments_start = _command_parser(parser, remaining)
+        if '--' in remaining[arguments_start:]:
+            return argv
+        preceding = argv[-2] if len(argv) > 1 else ''
+        if not preceding.startswith('-') or not _option_takes_value(target_parser, preceding):
+            argv[-1] = '--help'
     return argv
 
 
@@ -702,6 +760,9 @@ def main(argv=None):
     # The dedicated console alias also accepts the common executable prefix.
     if argv[:1] == ['--cli']:
         argv.pop(0)
+    if len(argv) == 2 and argv[0] == '--_optimize-worker':
+        from classes.proxy_worker import main as optimize_worker
+        return optimize_worker(argv[1])
     if len(argv) == 2 and argv[0] == '--_export-worker':
         from classes.agent.export_worker import main as export_worker
         return export_worker(argv[1])
@@ -713,7 +774,7 @@ def main(argv=None):
         if argv[index+1:index+2] == ['profile'] and any(flag in argv[index+2:] for flag in ('--width', '--height')) and argv[index+2:index+3] != ['set']:
             argv.insert(index+2, 'set')
     parser = build_parser()
-    args = parser.parse_args(normalize_help(argv))
+    args = parser.parse_args(normalize_help(argv, parser))
     if not args.group or (not getattr(args, 'method', None) and not getattr(args, 'local', None)):
         getattr(args, 'help_parser', parser).print_help()
         return 0
@@ -761,13 +822,21 @@ def main(argv=None):
                 for key in ('path', 'mask', 'output'):
                     if key in params:
                         params[key] = str(Path(params[key]).expanduser().resolve())
+                for key in ('directory', 'save'):
+                    # Leave empty paths for the session's argument validation.
+                    if params.get(key):
+                        try:
+                            params[key] = str(Path(params[key]).expanduser().resolve())
+                        except RuntimeError as exc:
+                            raise CommandError('client_error', str(exc)) from exc
                 wait = params.pop('wait', False)
                 wait_timeout = params.pop('wait_timeout', 600)
                 record = select(args.session)
                 result = request(record, args.method, params, args.timeout)
                 if wait:
                     from classes.agent.waiting import wait_for_export
-                    result = wait_for_export(record, result, request, args.timeout, wait_timeout)
+                    result = wait_for_export(record, result, request, args.timeout, wait_timeout,
+                                             kind="optimize" if args.method.startswith("file.optimize") else "export")
         if isinstance(result, dict) and isinstance(result.get('data'), dict) and result['data'].get('format') == 'text':
             print(result['data']['text'])
         else:

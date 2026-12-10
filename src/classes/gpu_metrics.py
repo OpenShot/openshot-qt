@@ -30,10 +30,14 @@ class GpuMeasurements:
         probe = getattr(self.native, 'GpuMetricsSnapshot', None)
         raw = json.loads(probe(exporting)) if callable(probe) else {}
         raw['native_available'] = callable(probe)
-        if not exporting and self.diagnostics:
-            previews = self.diagnostics.snapshot()['previews']
-            raw['display_gpu'] = sum(p['native_draws'] for p in previews if p['name'] == 'timeline')
-            raw['display_cpu'] = sum(p['cpu_draws'] for p in previews if p['name'] == 'timeline')
+        if self.diagnostics:
+            state = self.diagnostics.snapshot()
+            # The GPU that Vulkan decoding, rendering and encoding run on.
+            raw['device'] = state.get('selected', '')
+            if not exporting:
+                previews = state['previews']
+                raw['display_gpu'] = sum(p['native_draws'] for p in previews if p['name'] == 'timeline')
+                raw['display_cpu'] = sum(p['cpu_draws'] for p in previews if p['name'] == 'timeline')
         return raw
 
 

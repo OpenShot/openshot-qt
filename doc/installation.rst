@@ -51,6 +51,10 @@ Download the Windows installer from the `official download page
 32-bit versions), double click it, and follow the directions on screen. Once completed,
 OpenShot will be installed and available in your Start menu. To update, download and run a newer installer.
 
+GPU acceleration also requires compatible graphics drivers. Start with the recommended
+:ref:`automatic GPU settings <gpu_automatic_selection_ref>`. Intel users should review
+:ref:`gpu_intel_compatibility_ref`; multi-GPU laptops may also need the checks in :ref:`gpu_hybrid_graphics_ref`.
+
 .. image:: images/windows-installer-language.jpg
 .. image:: images/windows-installer-tasks.jpg
 

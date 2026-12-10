@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:23
+#: ../preferences.rst:23
 msgid "Preferences"
 msgstr "التفضيلات"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:25
+#: ../preferences.rst:25
 msgid ""
 "The Preferences window contains many important settings and configuration "
 "options for OpenShot. They can be found in the top menu under "
@@ -38,7 +38,7 @@ msgstr ""
 " بعد تطبيق التغييرات."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:29
+#: ../preferences.rst:29
 msgid ""
 "NOTE: Some features such as `Animated Titles` and `external SVG editing` "
 "require setting the paths for **Blender** and **Inkscape** under the General"
@@ -51,12 +51,12 @@ msgstr ""
 "علامة التبويب المعاينة."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:36
+#: ../preferences.rst:36
 msgid "General"
 msgstr "عام"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:40
+#: ../preferences.rst:40
 msgid ""
 "The General tab of the Preferences window allows you to modify the settings "
 "that apply to OpenShot as a whole."
@@ -65,137 +65,126 @@ msgstr ""
 "على OpenShot ككل."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:46 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:191
-#: ../doc/preferences.rst:248 ../doc/preferences.rst:295
-#: ../doc/preferences.rst:325 ../doc/preferences.rst:381
-#: ../doc/preferences.rst:420
+#: ../preferences.rst:46 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:195 ../preferences.rst:252 ../preferences.rst:335
+#: ../preferences.rst:370 ../preferences.rst:464 ../preferences.rst:503
 msgid "Setting"
 msgstr "الإعداد"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:47 ../doc/preferences.rst:50
-#: ../doc/preferences.rst:109 ../doc/preferences.rst:111
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:172
-#: ../doc/preferences.rst:192 ../doc/preferences.rst:248
-#: ../doc/preferences.rst:421
+#: ../preferences.rst:47 ../preferences.rst:50 ../preferences.rst:109
+#: ../preferences.rst:112 ../preferences.rst:171 ../preferences.rst:173
+#: ../preferences.rst:196 ../preferences.rst:252 ../preferences.rst:504
 msgid "Default"
 msgstr "افتراضي"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:48 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:193
-#: ../doc/preferences.rst:295 ../doc/preferences.rst:326
-#: ../doc/preferences.rst:381 ../doc/preferences.rst:401
-#: ../doc/preferences.rst:422
+#: ../preferences.rst:48 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:197 ../preferences.rst:335 ../preferences.rst:371
+#: ../preferences.rst:464 ../preferences.rst:484 ../preferences.rst:505
 msgid "Description"
 msgstr "الوصف"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:49
+#: ../preferences.rst:49
 msgid "Language"
 msgstr "اللغة"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:51
+#: ../preferences.rst:51
 msgid "Choose your preferred language for OpenShot menus and windows"
 msgstr "اختر لغتك المفضلة لقوائم ونوافذ OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:52
+#: ../preferences.rst:52
 msgid "Default Theme"
 msgstr "السمة الافتراضية"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:53
+#: ../preferences.rst:53
 msgid "Cosmic Dusk"
 msgstr "الغسق الكوني"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:54
-#, fuzzy
+#: ../preferences.rst:54
 msgid "Choose your theme for OpenShot"
-msgstr "اختر السمة الخاصة بـ OpenShot، إما فاتحة أو داكنة أو لا شيء"
+msgstr "اختر السمة الخاصة بك لـ OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:55
+#: ../preferences.rst:55
 msgid "User Interface Scale"
 msgstr "مقياس واجهة المستخدم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:56
+#: ../preferences.rst:56
 msgid "100%"
 msgstr "100%"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:57
+#: ../preferences.rst:57
 msgid ""
 "Choose a preset UI scaling factor for larger or smaller interface elements"
 msgstr "اختر عامل مقياس واجهة مستخدم محدد لعناصر واجهة أكبر أو أصغر"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:58
-#, fuzzy
+#: ../preferences.rst:58
 msgid "Default Profile"
-msgstr "الملف الشخصي الافتراضي للفيديو"
+msgstr "الملف الافتراضي"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:59
-#, fuzzy
+#: ../preferences.rst:59
 msgid "HD 720p 30 fps"
-msgstr "HD 720P 30 إطارًا في الثانية"
+msgstr "HD 720p 30 إطارًا في الثانية"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:60
-#, fuzzy
+#: ../preferences.rst:60
 msgid "Select the default profile for new projects and exports"
-msgstr "اختر الملف الشخصي للإعدادات الافتراضية للمعاينة والتصدير"
+msgstr "اختر الملف الافتراضي للمشاريع والتصديرات الجديدة"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:61
+#: ../preferences.rst:61
 msgid "Blender Command (path)"
 msgstr "أمر Blender (المسار)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:62
+#: ../preferences.rst:62
 msgid "blender"
 msgstr "بلندر"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:63
+#: ../preferences.rst:63
 msgid "The path to the binary for Blender (version 5.0+)"
 msgstr "المسار إلى الملف التنفيذي لـ Blender (الإصدار 5.0+)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:64
+#: ../preferences.rst:64
 msgid "Advanced Title Editor (path)"
 msgstr "محرر العناوين المتقدم (المسار)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:65
+#: ../preferences.rst:65
 msgid "inkscape"
 msgstr "إنكسكيب"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:66
+#: ../preferences.rst:66
 msgid "The path to the binary for Inkscape"
 msgstr "المسار إلى الملف التنفيذي لـ Inkscape"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:69
+#: ../preferences.rst:69
 msgid "Themes"
 msgstr "السمات"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:70
+#: ../preferences.rst:70
 msgid ""
 "OpenShot comes with 3 standard themes, which change the look and feel of the"
 " program."
 msgstr "يأتي OpenShot مع 3 سمات قياسية، تغير مظهر وشعور البرنامج."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:72
-#, fuzzy
+#: ../preferences.rst:72
 msgid ""
 "**Cosmic Dusk:** [Default Theme] A bluish theme with a more modern UI "
 "design, enhancing the visual aesthetics of the editor. This theme features "
@@ -203,13 +192,13 @@ msgid ""
 "feel. It combines modern aesthetics with functionality, offering a fresh and"
 " visually appealing workspace for video editing."
 msgstr ""
-"**Cosmic Dusk:** سمة زرقاء مع تصميم واجهة مستخدم أكثر حداثة، تعزز الجماليات "
-"البصرية للمحرر. تتميز هذه السمة بدرجات الأزرق والبنفسجي، مما يمنح الواجهة "
-"شعورًا معاصرًا وديناميكيًا. تجمع بين الجماليات الحديثة والوظائف، مقدمة مساحة"
-" عمل جديدة وجذابة بصريًا لتحرير الفيديو."
+"**Cosmic Dusk:** [السمة الافتراضية] سمة زرقاء مع تصميم واجهة مستخدم أكثر "
+"حداثة، تعزز الجمالية البصرية للمحرر. تتميز هذه السمة بدرجات من الأزرق "
+"والبنفسجي، مما يمنح الواجهة شعورًا معاصرًا وديناميكيًا. تجمع بين الجماليات "
+"الحديثة والوظائف، مقدمة مساحة عمل جديدة وجذابة بصريًا لتحرير الفيديو."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:73
+#: ../preferences.rst:73
 msgid ""
 "**Humanity Dark:** A dark theme with dark gray tones, providing a modern and"
 " sleek look. This theme is designed for users who prefer working in low-"
@@ -223,7 +212,7 @@ msgstr ""
 "الداكنة من الوهج وإجهاد العين، مما يجعله مناسبًا لجلسات التحرير الطويلة."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:74
+#: ../preferences.rst:74
 msgid ""
 "**Retro:** A light theme that offers a classic and clean appearance. This "
 "theme uses light gray and white tones, making it ideal for users who prefer "
@@ -236,12 +225,12 @@ msgstr ""
 "المضاءة جيدًا."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:79
+#: ../preferences.rst:79
 msgid "Restoring Defaults"
 msgstr "استعادة الإعدادات الافتراضية"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:80
+#: ../preferences.rst:80
 msgid ""
 "In OpenShot, each preferences category (or tab) in the Preferences window "
 "has a **Restore Defaults** button that allows you to easily reset the values"
@@ -256,7 +245,7 @@ msgstr ""
 "التأثير على بقية إعداداتك المخصصة."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:84
+#: ../preferences.rst:84
 msgid ""
 "**Where to Find the Restore Defaults Button:** Each category or tab in the "
 "Preferences window has a **Restore Defaults** button located in the bottom "
@@ -271,7 +260,7 @@ msgstr ""
 "الإعدادات الافتراضية: لوحة المفاتيح**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:89
+#: ../preferences.rst:89
 msgid ""
 "**How It Works:** Only the settings in the currently selected category will "
 "be restored to their default values. This selective restoration makes it "
@@ -282,7 +271,7 @@ msgstr ""
 " معينة دون التأثير على الأخرى."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:93
+#: ../preferences.rst:93
 msgid ""
 "**Tip for Beginners:** - If you're not sure about a change you've made in a "
 "particular category, don’t hesitate to use the **Restore Defaults** button. "
@@ -295,11 +284,11 @@ msgstr ""
 " التأثير على إعداداتك العامة."
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/preferences.rst:99
+#: ../preferences.rst:99
 msgid "Timeline"
 msgstr "شريط الوقت"
 
-#: ../doc/preferences.rst:103
+#: ../preferences.rst:103
 msgid ""
 "The Timeline tab controls default timeline behavior and clip/transition "
 "insertion defaults."
@@ -307,93 +296,103 @@ msgstr ""
 "تتحكم علامة التبويب الجدول الزمني في سلوك الجدول الزمني الافتراضي وإعدادات "
 "الإدراج الافتراضية للمقاطع/الانتقالات."
 
-#: ../doc/preferences.rst:111 ../doc/preferences.rst:128
+#: ../preferences.rst:111
+msgid "Default Number of Tracks"
+msgstr "عدد المسارات الافتراضي"
+
+#: ../preferences.rst:111
+msgid "5"
+msgstr "5"
+
+#: ../preferences.rst:111
+msgid "Number of tracks in a new project"
+msgstr "عدد المسارات في مشروع جديد"
+
+#: ../preferences.rst:112 ../preferences.rst:129
 msgid "Track Size"
 msgstr "حجم المسار"
 
-#: ../doc/preferences.rst:111
+#: ../preferences.rst:112
 msgid "Theme-specific track sizing: Minimal, Compact, Default, or Relaxed"
 msgstr ""
 "تحديد حجم المسار حسب السمة: الحد الأدنى، المضغوط، الافتراضي، أو المريح"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail Style"
 msgstr "نمط الصورة المصغرة"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Entire Clip"
 msgstr "المقطع الكامل"
 
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail density for the timeline"
 msgstr "كثافة الصور المصغرة للجدول الزمني"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Image Length (seconds)"
 msgstr "مدة الصورة (بالثواني)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113 ../doc/preferences.rst:114
+#: ../preferences.rst:114 ../preferences.rst:115
 msgid "10.00"
 msgstr "10.00"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Default duration for still images added to the timeline"
 msgstr "المدة الافتراضية للصور الثابتة المضافة إلى الجدول الزمني"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
-#, fuzzy
+#: ../preferences.rst:115
 msgid "Transition Length (seconds)"
-msgstr "مدة الصورة (بالثواني)"
+msgstr "طول الانتقال (بالثواني)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
+#: ../preferences.rst:115
 msgid "Default duration for newly added transitions"
 msgstr "المدة الافتراضية للانتقالات المضافة حديثًا"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Waveform Samples (per second)"
 msgstr "عينات الموجة (لكل ثانية)"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "200"
 msgstr "200"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Detail stored for new peak/RMS timeline waveforms (20–400)"
 msgstr "التفاصيل المخزنة لموجات الذروة/RMS الجديدة في الجدول الزمني (20–400)"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Auto Keyframes on Startup"
 msgstr "الإطارات الرئيسية التلقائية عند بدء التشغيل"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:116 ../doc/preferences.rst:117
-#: ../doc/preferences.rst:250 ../doc/preferences.rst:433
-#: ../doc/preferences.rst:439
+#: ../preferences.rst:117 ../preferences.rst:118 ../preferences.rst:254
+#: ../preferences.rst:516 ../preferences.rst:522
 msgid "Enabled"
 msgstr "مفعل"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Start OpenShot with automatic keyframing enabled"
 msgstr "ابدأ OpenShot مع تمكين الإطارات الرئيسية التلقائية"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Auto-Transition (overlap clips)"
 msgstr "الانتقال التلقائي (تداخل المقاطع)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Automatically create transitions when clips overlap"
 msgstr "إنشاء انتقالات تلقائيًا عند تداخل المقاطع"
 
-#: ../doc/preferences.rst:120
+#: ../preferences.rst:121
 msgid ""
 "**Auto Keyframes on Startup** chooses whether your edits automatically "
 "create keyframes when OpenShot opens. Turn it off if you prefer to place "
@@ -407,7 +406,7 @@ msgstr ""
 "OpenShot. لا يزال بإمكانك استخدام زر الإطارات الرئيسية التلقائية في الجدول "
 "الزمني للتبديل بين الأوضاع أثناء التحرير دون تغيير تفضيل بدء التشغيل."
 
-#: ../doc/preferences.rst:130
+#: ../preferences.rst:131
 msgid ""
 "Choose **Preferences → Timeline → Track Size** to control how many tracks "
 "fit vertically in the timeline:"
@@ -415,7 +414,7 @@ msgstr ""
 "اختر **التفضيلات → الجدول الزمني → حجم المسار** للتحكم في عدد المسارات التي "
 "تناسب العرض عموديًا في الجدول الزمني:"
 
-#: ../doc/preferences.rst:133
+#: ../preferences.rst:134
 msgid ""
 "**Minimal:** Fit the most tracks on screen, useful for large projects with "
 "many video, audio, and overlay layers."
@@ -423,7 +422,7 @@ msgstr ""
 "**الحد الأدنى:** يناسب أكبر عدد من المسارات على الشاشة، مفيد للمشاريع "
 "الكبيرة التي تحتوي على العديد من طبقات الفيديو والصوت والتراكب."
 
-#: ../doc/preferences.rst:135
+#: ../preferences.rst:136
 msgid ""
 "**Compact:** Show more tracks while leaving a little more room for clip "
 "content and track controls than Minimal."
@@ -431,7 +430,7 @@ msgstr ""
 "**المضغوط:** يعرض المزيد من المسارات مع ترك مساحة أكبر قليلاً لمحتوى المقطع "
 "وعناصر تحكم المسار مقارنة بالحد الأدنى."
 
-#: ../doc/preferences.rst:137
+#: ../preferences.rst:138
 msgid ""
 "**Default:** Use the theme's original track height, matching the layout "
 "before changing this preference."
@@ -439,7 +438,7 @@ msgstr ""
 "**الافتراضي:** استخدم ارتفاع المسار الأصلي للسمة، مطابقًا للتخطيط قبل تغيير "
 "هذا التفضيل."
 
-#: ../doc/preferences.rst:139
+#: ../preferences.rst:140
 msgid ""
 "**Relaxed:** Give clips, thumbnails, and controls more vertical room when "
 "working with fewer tracks."
@@ -447,7 +446,7 @@ msgstr ""
 "**المريح:** يمنح المقاطع والصور المصغرة وعناصر التحكم مساحة عمودية أكبر عند "
 "العمل مع عدد أقل من المسارات."
 
-#: ../doc/preferences.rst:142
+#: ../preferences.rst:143
 msgid ""
 "Sizes are theme-specific; Cosmic Dusk offers the shortest Minimal tracks. "
 "Track gaps, clip and transition heights, and keyframe panel rows adapt with "
@@ -459,7 +458,7 @@ msgstr ""
 "الإطارات الرئيسية مع الحجم المحدد. يضع وضعي الحد الأدنى والمضغوط عناصر تحكم "
 "المسار بجانب اسم المسار."
 
-#: ../doc/preferences.rst:146
+#: ../preferences.rst:147
 msgid ""
 "Changes take effect immediately without restarting OpenShot. This is an "
 "application preference: it changes the timeline display, not your project's "
@@ -470,7 +469,7 @@ msgstr ""
 "يغير عرض الجدول الزمني، وليس مقاطع مشروعك أو الفيديو المصدر. اختر "
 "**الافتراضي** في أي وقت لاستعادة حجم السمة الحالي الأصلي."
 
-#: ../doc/preferences.rst:151
+#: ../preferences.rst:152
 msgid ""
 "Try Minimal or Compact to compare layers with less vertical scrolling. Use "
 "Relaxed when you want larger thumbnails. Track Size changes vertical space; "
@@ -483,11 +482,11 @@ msgstr ""
 "بشكل منفصل في كيفية توزيع الصور المصغرة على طول كل مقطع."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:159
+#: ../preferences.rst:160
 msgid "Preview"
 msgstr "المعاينة"
 
-#: ../doc/preferences.rst:163
+#: ../preferences.rst:164
 msgid ""
 "The Preview tab of the Preferences window controls real-time preview audio "
 "behavior, including device selection, sample rate, channels, buffering, and "
@@ -498,82 +497,84 @@ msgstr ""
 "ومستوى الصوت أثناء التشغيل."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Playback Audio Device"
 msgstr "جهاز صوت التشغيل"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Audio output device used during preview playback"
 msgstr "جهاز إخراج الصوت المستخدم أثناء تشغيل المعاينة"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
+#: ../preferences.rst:174
 msgid "Default Audio Sample Rate"
 msgstr "معدل عينة الصوت الافتراضي"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "48000"
-msgstr "44100"
+msgstr "48000"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "Default preview sample rate"
-msgstr "معدل عينة الصوت الافتراضي"
+msgstr "معدل العينة الافتراضي للمعاينة"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default Audio Channels"
 msgstr "قنوات الصوت الافتراضية"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Stereo (2 Channel)"
 msgstr "ستيريو (قناتان)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default preview channel layout"
 msgstr "تخطيط القنوات الافتراضي للمعاينة"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Playback Audio Buffer Size"
 msgstr "حجم مخزن مؤقت لصوت التشغيل"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "512"
 msgstr "512"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Audio samples buffered before playback begins (128 to 4096)"
 msgstr "عينات الصوت المخزنة مؤقتًا قبل بدء التشغيل (من 128 إلى 4096)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Volume"
 msgstr "مستوى الصوت"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "75"
 msgstr "75"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Preview playback volume percentage"
 msgstr "نسبة حجم تشغيل المعاينة"
 
-#: ../doc/preferences.rst:182
+#: ../preferences.rst:183
 msgid "Optimize"
 msgstr "تحسين"
 
-#: ../doc/preferences.rst:184
+#: ../preferences.rst:-1
+msgid "Optimize preferences for creating smaller preview copies"
+msgstr "تفضيلات التحسين لإنشاء نسخ معاينة أصغر"
+
+#: ../preferences.rst:188
 msgid ""
 "The Optimize tab controls automatic suggestions and the smaller preview "
 "copies used for smoother editing. Original files and export quality stay "
@@ -582,15 +583,15 @@ msgstr ""
 "تتحكم علامة التبويب تحسين في الاقتراحات التلقائية ونسخ المعاينة الأصغر "
 "المستخدمة لتحرير أكثر سلاسة. تبقى الملفات الأصلية وجودة التصدير دون تغيير."
 
-#: ../doc/preferences.rst:194
+#: ../preferences.rst:198
 msgid "Auto-Optimize"
 msgstr "التحسين التلقائي"
 
-#: ../doc/preferences.rst:195
+#: ../preferences.rst:199
 msgid "Ask"
 msgstr "اسأل"
 
-#: ../doc/preferences.rst:196
+#: ../preferences.rst:200
 msgid ""
 "Choose Ask, Always, or Never as the default for projects without a saved "
 "Auto-Optimize choice."
@@ -598,15 +599,15 @@ msgstr ""
 "اختر اسأل، دائمًا، أو أبدًا كإعداد افتراضي للمشاريع التي لا تحتوي على اختيار"
 " تحسين تلقائي محفوظ."
 
-#: ../doc/preferences.rst:197
+#: ../preferences.rst:201
 msgid "Auto-Optimize Threshold"
 msgstr "عتبة التحسين التلقائي"
 
-#: ../doc/preferences.rst:198
+#: ../preferences.rst:202
 msgid "200 ms"
 msgstr "200 مللي ثانية"
 
-#: ../doc/preferences.rst:199
+#: ../preferences.rst:203
 msgid ""
 "Videos qualify when their first thumbnail frame takes longer than this to "
 "generate. Lower values include more videos; higher values include fewer."
@@ -615,44 +616,44 @@ msgstr ""
 "هذا. القيم الأقل تشمل المزيد من الفيديوهات؛ القيم الأعلى تشمل عددًا أقل."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:200
+#: ../preferences.rst:204
 msgid "Concurrent Optimize Jobs"
 msgstr "وظائف التحسين المتزامنة"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:201
+#: ../preferences.rst:205
 msgid "2"
 msgstr "2"
 
-#: ../doc/preferences.rst:202
+#: ../preferences.rst:206
 msgid "Number of videos OpenShot can optimize at the same time."
 msgstr "عدد الفيديوهات التي يمكن لـ OpenShot تحسينها في نفس الوقت."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:203
+#: ../preferences.rst:207
 msgid "Optimized Preview Resolution"
 msgstr "دقة المعاينة المحسّنة"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:204
+#: ../preferences.rst:208
 msgid "1280x720"
 msgstr "1280x720"
 
-#: ../doc/preferences.rst:205
+#: ../preferences.rst:209
 msgid "Maximum resolution used for optimized preview copies."
 msgstr "أقصى دقة مستخدمة لنسخ المعاينة المحسنة."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:206
+#: ../preferences.rst:210
 msgid "Thumbnail Preload Rate / second"
 msgstr "معدل تحميل الصور المصغرة / في الثانية"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:207
+#: ../preferences.rst:211
 msgid "4"
 msgstr "4"
 
-#: ../doc/preferences.rst:208
+#: ../preferences.rst:212
 msgid ""
 "Number of thumbnail preview frames per second pre-generated while optimizing"
 " a video."
@@ -660,11 +661,11 @@ msgstr ""
 "عدد إطارات معاينة الصور المصغرة في الثانية التي يتم إنشاؤها مسبقًا أثناء "
 "تحسين الفيديو."
 
-#: ../doc/preferences.rst:210
+#: ../preferences.rst:214
 msgid "The :guilabel:`Auto-Optimize` choices work as follows:"
 msgstr "تعمل خيارات :guilabel:`التحسين التلقائي` كما يلي:"
 
-#: ../doc/preferences.rst:212
+#: ../preferences.rst:216
 msgid ""
 ":guilabel:`Ask`: show a banner when qualifying videos are found. Accepting "
 "enables automatic optimization for that project; dismissing remembers your "
@@ -673,18 +674,18 @@ msgstr ""
 ":guilabel:`اسأل`: عرض لافتة عند العثور على فيديوهات مؤهلة. قبول ذلك يُمكّن "
 "التحسين التلقائي لذلك المشروع؛ تجاهلها يحفظ قرارك."
 
-#: ../doc/preferences.rst:214
+#: ../preferences.rst:218
 msgid ""
 ":guilabel:`Always`: automatically optimize qualifying videos without a "
 "banner."
 msgstr ":guilabel:`دائمًا`: تحسين الفيديوهات المؤهلة تلقائيًا دون عرض لافتة."
 
-#: ../doc/preferences.rst:215
+#: ../preferences.rst:219
 msgid ""
 ":guilabel:`Never`: do not show the banner or start automatic optimization."
 msgstr ":guilabel:`أبدًا`: لا تعرض اللافتة ولا تبدأ التحسين التلقائي."
 
-#: ../doc/preferences.rst:217
+#: ../preferences.rst:221
 msgid ""
 "These are defaults, not overrides of saved project choices. For example, "
 "selecting :guilabel:`Never` here does not turn off a project where you "
@@ -697,7 +698,7 @@ msgstr ""
 ":menuselection:`ملف --> التحسين التلقائي` فيه مسبقًا. استخدم ذلك الخيار في "
 "القائمة لتغيير إعداد المشروع الحالي. يظل التحسين اليدوي متاحًا مع كل تفضيل."
 
-#: ../doc/preferences.rst:222
+#: ../preferences.rst:226
 msgid ""
 "The threshold is measured in milliseconds (**ms**). With the default **200 "
 "ms**, a video with a recorded time of 350 ms qualifies, while one with a "
@@ -711,7 +712,7 @@ msgstr ""
 " فك ترميز الفيديوهات مرة أخرى؛ ولا يلغي الوظائف الموجودة في قائمة الانتظار "
 "أو التي تعمل."
 
-#: ../doc/preferences.rst:227
+#: ../preferences.rst:231
 msgid ""
 "The timing comes from normal thumbnail generation. Older projects without "
 "saved timings are checked in the background, one small thumbnail at a time, "
@@ -730,12 +731,12 @@ msgstr ""
 " وخيارات التحسين اليدوي."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:236
+#: ../preferences.rst:240
 msgid "Autosave"
 msgstr "الحفظ التلقائي"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:240
+#: ../preferences.rst:244
 msgid ""
 "Autosave is a feature in OpenShot which automatically saves the current "
 "changes to your project after a specific number of minutes, helping to "
@@ -747,47 +748,47 @@ msgstr ""
 " حالة حدوث تعطل أو تجميد أو خطأ من المستخدم."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:250
+#: ../preferences.rst:254
 msgid "Enable Autosave"
 msgstr "تفعيل الحفظ التلقائي"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "Autosave Interval (minutes)"
 msgstr "فاصل الحفظ التلقائي (بالدقائق)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "History Limit (# of undo/redo)"
 msgstr "حد التاريخ (عدد التراجع/الإعادة)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "15"
 msgstr "15"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "Recovery Limit (# of project copies)"
 msgstr "حد الاسترداد (عدد نسخ المشروع)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "30"
 msgstr "30"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:257
+#: ../preferences.rst:261
 msgid "Recovery"
 msgstr "الاسترداد"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:259
+#: ../preferences.rst:263
 msgid ""
 "**Before each save**, a compressed ``*.zip`` copy of the current project is "
 "saved in the recovery folder, to further reduce the risk of data loss. The "
@@ -799,31 +800,111 @@ msgstr ""
 "``~/.openshot_qt/recovery/`` أو "
 "``C:\\Users\\USERNAME\\.openshot_qt\\recovery``."
 
-# Main-window terminology review, 2026-09-26.
-#: ../doc/preferences.rst:263
+#: ../preferences.rst:267
 msgid ""
-"To recover a corrupt or broken ``*.osp`` project file, use the "
-":guilabel:`File->Recovery` menu on the main window after opening your "
-"project. If available, a list of matching project versions from the recovery"
-" folder are listed in chronological order (most recent one at the top). This"
-" will automatically rename your current project file to ``{project-"
-"name}-{time}-backup.osp``, and replace it with the recovery project file. "
-"You can repeat this process until you find the correct recovery project. "
-"NOTE: If for some unexpected reason the recovery process fails, you can "
-"always rename the \"-backup.osp\" file to the original project file name to "
-"restore it."
+"When a project cannot open, choose :guilabel:`Repair Project` or select a "
+"dated backup and choose :guilabel:`Restore Backup`. Both actions operate "
+"from the same dialog. If there are no matching backups, the list says "
+":guilabel:`No backups available` and Restore Backup is disabled."
 msgstr ""
-"لاسترداد ملف مشروع ``*.osp`` تالف أو مكسور، استخدم قائمة "
-":guilabel:`ملف->Recovery` في النافذة الرئيسية بعد فتح مشروعك. إذا كانت "
-"متوفرة، يتم سرد قائمة بإصدارات المشروع المطابقة من مجلد الاسترداد بترتيب "
-"زمني (الأحدث في الأعلى). سيقوم هذا تلقائيًا بإعادة تسمية ملف مشروعك الحالي "
-"إلى ``{project-name}-{time}-backup.osp``، واستبداله بملف مشروع الاسترداد. "
-"يمكنك تكرار هذه العملية حتى تجد مشروع الاسترداد الصحيح. ملاحظة: إذا فشلت "
-"عملية الاسترداد لأي سبب غير متوقع، يمكنك دائمًا إعادة تسمية ملف "
-"\"-backup.osp\" إلى اسم ملف المشروع الأصلي لاستعادته."
+"عندما لا يمكن فتح مشروع، اختر :guilabel:`إصلاح المشروع` أو حدد نسخة احتياطية"
+" بتاريخ واختر :guilabel:`استعادة النسخة الاحتياطية`. كلا الإجراءين يتمان من "
+"نفس الحوار. إذا لم تكن هناك نسخ احتياطية مطابقة، تظهر القائمة :guilabel:`لا "
+"توجد نسخ احتياطية متاحة` ويتم تعطيل استعادة النسخة الاحتياطية."
+
+#: ../preferences.rst:272
+msgid ""
+"A failed attempt displays its error in this dialog. Repair is disabled after"
+" a failed repair; a failed backup is disabled while other backups remain "
+"selectable. Write failures keep the options available for retry. Cancel "
+"closes the dialog."
+msgstr ""
+"تعرض المحاولة الفاشلة خطأها في هذا الحوار. يتم تعطيل الإصلاح بعد إصلاح فاشل؛"
+" ويتم تعطيل النسخة الاحتياطية الفاشلة بينما تبقى النسخ الاحتياطية الأخرى "
+"قابلة للاختيار. فشل الكتابة يبقي الخيارات متاحة لإعادة المحاولة. إلغاء يغلق "
+"الحوار."
+
+#: ../preferences.rst:276
+msgid ""
+"A successful attempt creates a **separate project** with an automatically "
+"chosen, unused filename beside the original and attempts to open it. There "
+"is no filename picker or success confirmation. Repairs show a modeless "
+"report of their changes, including omitted incomplete clips, while the user "
+"can continue editing. The report is resizable and scrolls vertically through"
+" long lists; Close stays outside the scrolling area."
+msgstr ""
+"تنشئ المحاولة الناجحة **مشروعًا منفصلًا** باسم ملف غير مستخدم يتم اختياره "
+"تلقائيًا بجانب الأصلي وتحاول فتحه. لا يوجد محدد اسم ملف أو تأكيد نجاح. تعرض "
+"الإصلاحات تقريرًا غير نمطي عن تغييراتها، بما في ذلك المقاطع غير المكتملة "
+"المحذوفة، بينما يمكن للمستخدم الاستمرار في التحرير. التقرير قابل لتغيير "
+"الحجم ويمرر عموديًا عبر القوائم الطويلة؛ زر الإغلاق يبقى خارج منطقة التمرير."
+
+#: ../preferences.rst:283
+msgid ""
+"Repairs can remove a UTF-8 byte-order mark, trailing commas outside strings,"
+" or incomplete clip records, and quote damaged keys in OpenShot 2.6.0 "
+"projects. They can also discard invalid waveform caches, which can be "
+"regenerated, and repair filename quote escaping when exactly one corrected "
+"path identifies an existing file. Missing or ambiguous files prevent "
+"filename repair."
+msgstr ""
+"يمكن للإصلاحات إزالة علامة ترتيب البايت UTF-8، الفواصل الزائدة خارج السلاسل،"
+" أو سجلات المقاطع غير المكتملة، واقتباس المفاتيح التالفة في مشاريع OpenShot "
+"2.6.0. يمكنها أيضًا تجاهل ذاكرات الموجة غير الصالحة التي يمكن إعادة إنشائها،"
+" وإصلاح هروب علامات الاقتباس في أسماء الملفات عندما يحدد مسار مصحح واحد "
+"ملفًا موجودًا. تمنع الملفات المفقودة أو الغامضة إصلاح أسماء الملفات."
+
+#: ../preferences.rst:289
+msgid ""
+"For damaged undo/redo entries, repair retains the reachable recent actions "
+"in each stack, truncating at the damaged transaction without splitting "
+"transactions. If the history JSON is unreadable but the preceding current "
+"project fields are complete, repair discards history and the unreadable "
+"remainder of the file. The report explains this loss; current clips are not "
+"reconstructed from history."
+msgstr ""
+"بالنسبة لإدخالات التراجع/الإعادة التالفة، يحتفظ الإصلاح بالإجراءات الحديثة "
+"المتاحة في كل مكدس، ويقطع عند المعاملة التالفة دون تقسيم المعاملات. إذا كان "
+"ملف JSON الخاص بالتاريخ غير قابل للقراءة ولكن حقول المشروع الحالية السابقة "
+"كاملة، يتجاهل الإصلاح التاريخ وبقية الملف غير القابلة للقراءة. يشرح التقرير "
+"هذا الفقدان؛ ولا يتم إعادة بناء المقاطع الحالية من التاريخ."
+
+#: ../preferences.rst:295
+msgid ""
+"This does not establish that omitted clips are unrecoverable by other means,"
+" or that all remaining edits and media will work. Check the timeline, relink"
+" missing media, and test playback and export. A project backup cannot "
+"restore deleted media. Recovery copies may also be incomplete, damaged, or "
+"missing recent changes."
+msgstr ""
+"هذا لا يعني أن المقاطع المحذوفة لا يمكن استعادتها بوسائل أخرى، أو أن جميع "
+"التعديلات والوسائط المتبقية ستعمل بشكل صحيح. تحقق من الجدول الزمني، وأعد ربط"
+" الوسائط المفقودة، واختبر التشغيل والتصدير. لا يمكن لنسخة احتياطية للمشروع "
+"استعادة الوسائط المحذوفة. قد تكون نسخ الاسترداد أيضًا غير مكتملة أو تالفة أو"
+" تفتقد التغييرات الأخيرة."
+
+#: ../preferences.rst:300
+msgid ""
+"The :guilabel:`File->Recovery` menu uses the same backup matching and dates,"
+" and also chooses a separate filename automatically. Older archives identify"
+" projects by filename rather than their original folder; check the contents "
+"if different projects shared the same filename."
+msgstr ""
+"يستخدم قائمة :guilabel:`File->Recovery` نفس مطابقة النسخ الاحتياطية "
+"والتواريخ، كما يختار اسم ملف منفصل تلقائيًا. تحدد الأرشيفات القديمة المشاريع"
+" بواسطة اسم الملف بدلاً من المجلد الأصلي؛ تحقق من المحتويات إذا شاركت مشاريع"
+" مختلفة نفس اسم الملف."
+
+#: ../preferences.rst:305
+msgid ""
+"OpenShot 1.x pickle projects are no longer opened because that format can "
+"execute code. Modern JSON ``*.osp`` projects remain supported."
+msgstr ""
+"لم يعد يتم فتح مشاريع OpenShot 1.x بتنسيق pickle لأن هذا التنسيق يمكنه تنفيذ"
+" التعليمات البرمجية. لا تزال مشاريع JSON الحديثة ``*.osp`` مدعومة."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:271
+#: ../preferences.rst:308
 msgid ""
 "To **manually** recover a corrupt or broken ``*.osp`` project file, please "
 "find the most recent copy in the recovery folder, and copy/paste the file "
@@ -842,79 +923,87 @@ msgstr ""
 "على الملف لاختيار الإصدار الذي ترغب في استرداده."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:281
+#: ../preferences.rst:318
 msgid "Cache"
 msgstr "التخزين المؤقت"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:285
+#: ../preferences.rst:322
 msgid ""
-"Cache settings can be adjusted to make real-time playback faster or less CPU"
-" intensive. The cache is used to store image and audio data for each frame "
-"of video requested. The more frames that are cached, the smoother the real-"
-"time playback will be. However, the more that needs to be cached requires "
-"more CPU to generate the cache. There is a balance, and the default settings"
-" provide a generally sane set of cache values, which should allow most "
-"computers to playback video and audio smoothly. See :ref:`playback_ref`."
-msgstr ""
-"يمكن ضبط إعدادات التخزين المؤقت لجعل التشغيل في الوقت الحقيقي أسرع أو أقل "
-"استهلاكًا لوحدة المعالجة المركزية. يُستخدم التخزين المؤقت لتخزين بيانات "
-"الصورة والصوت لكل إطار فيديو مطلوب. كلما زاد عدد الإطارات المخزنة مؤقتًا، "
-"كان التشغيل في الوقت الحقيقي أكثر سلاسة. ومع ذلك، كلما زاد ما يجب تخزينه "
-"مؤقتًا، زاد استهلاك وحدة المعالجة المركزية لتوليد التخزين المؤقت. هناك "
-"توازن، وتوفر الإعدادات الافتراضية مجموعة معقولة من قيم التخزين المؤقت، والتي"
-" يجب أن تسمح لمعظم الحواسيب بتشغيل الفيديو والصوت بسلاسة. انظر "
+"The playback cache stores prepared video frames and audio so they can be "
+"reused. A larger cache can help absorb short slowdowns, but cannot make a "
+"demanding effect render faster. Start with the defaults and reduce the "
+"preview size or use optimized videos if playback cannot keep up. See "
 ":ref:`playback_ref`."
+msgstr ""
+"يخزن ذاكرة التخزين المؤقت للتشغيل إطارات الفيديو والصوت المحضرة بحيث يمكن "
+"إعادة استخدامها. يمكن لذاكرة تخزين مؤقت أكبر أن تساعد في امتصاص التباطؤات "
+"القصيرة، لكنها لا تجعل تأثيرًا متطلبًا يُعرض بشكل أسرع. ابدأ بالإعدادات "
+"الافتراضية وقلل حجم المعاينة أو استخدم فيديوهات محسنة إذا لم يستطع التشغيل "
+"المتابعة. انظر :ref:`playback_ref`."
+
+#: ../preferences.rst:326
+msgid ""
+"With Vulkan processing, cached video frames can stay in graphics memory "
+"(**VRAM**). CPU-rendered frames and audio use system **RAM**; integrated "
+"GPUs usually share system memory. :guilabel:`Cache Limit (MB)` is a budget "
+"for the playback cache, not a limit on OpenShot's total RAM or VRAM use. "
+"Decoding and effects also need working memory. Leave room for those "
+"operations and other applications, especially with 4K video or several "
+"layers."
+msgstr ""
+"مع معالجة Vulkan، يمكن أن تبقى إطارات الفيديو المخزنة مؤقتًا في ذاكرة "
+"الرسومات (**VRAM**). تستخدم الإطارات والصوت المعالجة بواسطة وحدة المعالجة "
+"المركزية ذاكرة النظام (**RAM**); عادةً ما تشارك وحدات معالجة الرسومات "
+"المدمجة ذاكرة النظام. :guilabel:`Cache Limit (MB)` هو ميزانية لذاكرة التخزين"
+" المؤقت للتشغيل، وليس حدًا لاستخدام OpenShot لإجمالي ذاكرة RAM أو VRAM. "
+"يحتاج فك التشفير والتأثيرات أيضًا إلى ذاكرة عمل. اترك مساحة لهذه العمليات "
+"وللتطبيقات الأخرى، خاصة مع فيديو 4K أو عدة طبقات."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid "Cache Mode"
 msgstr "وضع التخزين المؤقت"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid ""
-"Choose between Memory or Disk caching (memory caching is preferred). Disk "
-"caching writes image data to the hard disk for later retrieving, and works "
-"best with an SSD."
+"Memory keeps frames in RAM or GPU memory and is recommended for Vulkan. Disk"
+" saves frames to storage, requiring extra image transfers when using Vulkan;"
+" an SSD is preferable."
 msgstr ""
-"اختر بين التخزين المؤقت في الذاكرة أو القرص (يفضل التخزين المؤقت في "
-"الذاكرة). يقوم التخزين المؤقت على القرص بكتابة بيانات الصورة إلى القرص الصلب"
-" لاسترجاعها لاحقًا، ويعمل بشكل أفضل مع SSD."
+"الذاكرة تحتفظ بالإطارات في ذاكرة RAM أو ذاكرة GPU ويوصى بها لـ Vulkan. يحفظ "
+"القرص الإطارات على التخزين، مما يتطلب نقل صور إضافي عند استخدام Vulkan؛ "
+"ويفضل استخدام SSD."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid "Cache Limit (MB)"
 msgstr "حد التخزين المؤقت (ميغابايت)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid ""
-"How many MB are set aside for cache related data. Larger numbers are not "
-"always better, since it takes more CPU to generate more frames to fill the "
-"cache."
+"Memory or disk-space budget for cached playback frames. This is not memory "
+"reserved in advance. Higher values do not always improve playback."
 msgstr ""
-"كم عدد الميغابايت المخصصة لبيانات التخزين المؤقت. الأرقام الأكبر ليست دائمًا"
-" أفضل، لأنها تتطلب المزيد من وحدة المعالجة المركزية لتوليد المزيد من "
-"الإطارات لملء التخزين المؤقت."
+"ميزانية الذاكرة أو مساحة القرص لإطارات التشغيل المخزنة مؤقتًا. هذه ليست "
+"ذاكرة محجوزة مسبقًا. القيم الأعلى لا تحسن التشغيل دائمًا."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image Format (Disk Only)"
 msgstr "تنسيق الصورة (على القرص فقط)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image format to store disk cache image data"
 msgstr "تنسيق الصورة لتخزين بيانات صورة التخزين المؤقت على القرص"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid "Scale Factor (Disk Only)"
 msgstr "عامل المقياس (على القرص فقط)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid ""
 "Percentage (0.1 to 1.0) to reduce the size of disk based image files stored "
 "in the disk cache. Smaller numbers make writing and reading cached image "
@@ -925,12 +1014,12 @@ msgstr ""
 "أسرع."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid "Image Quality (Disk Only)"
 msgstr "جودة الصورة (على القرص فقط)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid ""
 "Quality of the image files used in disk cache. The higher compression can "
 "cause more slowness, but results in smaller file sizes."
@@ -939,213 +1028,271 @@ msgstr ""
 " بطئًا أكثر، لكنه ينتج ملفات أصغر حجمًا."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid "Cache Pre-roll: Min Frames:"
 msgstr "التخزين المؤقت المسبق: الحد الأدنى للإطارات:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid ""
-"Minimum # of frames that must be cached before playback begins. The larger "
-"the #, the larger the wait before playback begins."
+"Starting buffer target before playback. OpenShot adjusts buffering to "
+"playback conditions and available cache space."
 msgstr ""
-"الحد الأدنى لعدد الإطارات التي يجب تخزينها مؤقتًا قبل بدء التشغيل. كلما زاد "
-"العدد، زاد وقت الانتظار قبل بدء التشغيل."
+"هدف المخزن المؤقت الابتدائي قبل التشغيل. يقوم OpenShot بضبط التخزين المؤقت "
+"حسب ظروف التشغيل ومساحة التخزين المؤقت المتاحة."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid "Cache Pre-roll: Max Frames:"
 msgstr "التمهيد المؤقت للتخزين المؤقت: الحد الأقصى للإطارات:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid ""
-"Maximum # of frames that can be cached during playback (in front of the "
-"playhead). The larger the #, the more CPU is required to cache ahead - vs "
-"display the already cached frames."
+"Upper limit for the pre-roll target, not the total number of frames cached "
+"ahead. Larger buffers can mean a longer wait before playback."
 msgstr ""
-"الحد الأقصى لعدد الإطارات التي يمكن تخزينها مؤقتًا أثناء التشغيل (أمام رأس "
-"التشغيل). كلما زاد العدد، زاد استهلاك وحدة المعالجة المركزية للتخزين المسبق "
-"بدلاً من عرض الإطارات المخزنة بالفعل."
+"الحد الأعلى لهدف التخزين المؤقت المسبق، وليس العدد الإجمالي للإطارات المخزنة"
+" مسبقًا. المخازن المؤقتة الأكبر قد تعني انتظارًا أطول قبل التشغيل."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid "Cache Ahead (Percent):"
 msgstr "التخزين المسبق (بالنسبة المئوية):"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid ""
-"Between 0.0 and 1.0. This represents how much % we cache ahead of the "
-"playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
-"playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+"Fraction of cache capacity used to prepare frames in the playback direction."
+" For example, 0.7 requests up to 70% ahead; it does not guarantee that the "
+"remaining 30% stays cached behind."
 msgstr ""
-"بين 0.0 و 1.0. هذا يمثل النسبة المئوية التي نخزنها مسبقًا أمام رأس التشغيل. "
-"على سبيل المثال، 0.5 يعني تخزين 50% خلف و50% أمام رأس التشغيل. 0.8 يعني "
-"تخزين 20% خلف و80% أمام رأس التشغيل."
+"جزء من سعة التخزين المؤقت المستخدمة لتحضير الإطارات في اتجاه التشغيل. على "
+"سبيل المثال، 0.7 يطلب حتى 70% للأمام؛ ولا يضمن بقاء الـ 30% المتبقية مخزنة "
+"خلف."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
+#: ../preferences.rst:345
 msgid "Cache Max Frames:"
 msgstr "الحد الأقصى لإطارات التخزين المسبق:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
-#, fuzzy
+#: ../preferences.rst:345
 msgid ""
-"This is an override on the total allowed frames that can be cached by our "
-"caching thread. It defaults to 900 frames, but even if you give a huge "
-"amount of RAM to OpenShot's cache size, this will override the max # of "
-"frames cached. The reason is... sometimes when the preview window is very "
-"small, and the cache size is set very high, OpenShot might calculate that we"
-" can cache 30,000 frames, or something silly which will take a huge amount "
-"of CPU, lagging the system. This setting is designed to clamp the upper "
-"limit of the cache to something reasonable... even on systems that give "
-"OpenShot huge amounts of RAM to work with."
+"Maximum number of frames the playback caching thread prepares, even when the"
+" memory budget could hold more."
 msgstr ""
-"هذا تعيين لتجاوز الحد الأقصى لإطارات التخزين المسبق التي يمكن أن يخزنها خيط "
-"التخزين المؤقت. القيمة الافتراضية هي 600 إطار، ولكن حتى إذا خصصت كمية كبيرة "
-"من الذاكرة لـ OpenShot، فإن هذا الإعداد سيحدد الحد الأقصى لعدد الإطارات "
-"المخزنة. السبب هو... أحيانًا عندما تكون نافذة المعاينة صغيرة جدًا وحجم "
-"التخزين المسبق مرتفع جدًا، قد يحسب OpenShot أنه يمكن تخزين 30,000 إطار، أو "
-"رقم غير منطقي مما يستهلك الكثير من وحدة المعالجة المركزية ويبطئ النظام. هذا "
-"الإعداد مصمم لتحديد حد معقول للذاكرة المؤقتة... حتى على الأنظمة التي توفر لـ"
-" OpenShot كميات كبيرة من الذاكرة."
+"الحد الأقصى لعدد الإطارات التي يحضرها خيط التخزين المؤقت للتشغيل، حتى عندما "
+"تسمح ميزانية الذاكرة بالمزيد."
+
+#: ../preferences.rst:348
+msgid ""
+"The default memory budget is **768 MB**, with **900** max frames. The memory"
+" budget, frame-count limit, preview size, and remaining video all affect how"
+" far ahead OpenShot can cache. Increasing only the memory budget may not "
+"lengthen the cached region. Larger previews need more memory per frame in "
+"both CPU and Vulkan modes."
+msgstr ""
+"ميزانية الذاكرة الافتراضية هي **768 ميجابايت**، مع حد أقصى **900** إطار. "
+"تؤثر ميزانية الذاكرة، حد عدد الإطارات، حجم المعاينة، والفيديو المتبقي جميعها"
+" على مدى تقدم التخزين المؤقت في OpenShot. زيادة ميزانية الذاكرة فقط قد لا "
+"تطيل منطقة التخزين المؤقت. المعاينات الأكبر تحتاج إلى ذاكرة أكثر لكل إطار في"
+" وضعي CPU وVulkan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:308
-msgid ""
-"OpenShot's default cache settings now target a balanced preview experience: "
-"roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
-" and **900** max frames. In practice, this improves scrubbing and seek "
-"behavior while reducing stale preview frames on slower systems."
-msgstr ""
-"تستهدف إعدادات التخزين المؤقت الافتراضية في OpenShot الآن تجربة معاينة "
-"متوازنة: تقريبًا **50% خلف / 50% أمام** رأس التشغيل، وذاكرة تخزين مؤقت بحجم "
-"**768 ميجابايت**، و**900** إطار كحد أقصى. في الممارسة العملية، يحسن هذا سلوك"
-" التمرير والبحث مع تقليل الإطارات القديمة في المعاينة على الأنظمة الأبطأ."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:314
+#: ../preferences.rst:355
 msgid "Performance"
 msgstr "الأداء"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:317
+#: ../preferences.rst:358
 msgid ""
-"Please keep in mind that GPU hardware acceleration is experimental at the "
-"moment. OpenShot supports both decoding and encoding acceleration. For more "
-"information take a look at our `Github HW-ACCEL Doc "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"NOTE: On systems with older graphics cards, hardware acceleration may not "
-"always be faster than CPU encoding."
+"Use :guilabel:`Automatic (Vulkan)` for supported GPU video processing, or "
+"choose :guilabel:`CPU compatibility mode` for CPU video processing. "
+"Availability depends on your graphics hardware, driver, and OpenShot build. "
+"Restart OpenShot after changing either :guilabel:`GPU processing` or "
+":guilabel:`Preferred GPU`."
 msgstr ""
-"يرجى ملاحظة أن تسريع الأجهزة باستخدام GPU لا يزال تجريبيًا في الوقت الحالي. "
-"يدعم OpenShot تسريع فك الترميز وترميزه. لمزيد من المعلومات، راجع وثيقة "
-"`Github HW-ACCEL "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"ملاحظة: في الأنظمة التي تحتوي على بطاقات رسومات قديمة، قد لا يكون تسريع "
-"الأجهزة دائمًا أسرع من ترميز وحدة المعالجة المركزية."
+"استخدم :guilabel:`Automatic (Vulkan)` لمعالجة الفيديو بواسطة GPU المدعوم، أو"
+" اختر :guilabel:`CPU compatibility mode` لمعالجة الفيديو بواسطة CPU. تعتمد "
+"التوفر على جهاز الرسومات، التعريف، وبناء OpenShot الخاص بك. أعد تشغيل "
+"OpenShot بعد تغيير أي من :guilabel:`GPU processing` أو :guilabel:`Preferred "
+"GPU`."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:327
-msgid "Hardware Decoder Mode"
-msgstr "وضع فك التشفير العتادي"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:328
+#: ../preferences.rst:363
 msgid ""
-"Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
-"the selected decoder mode."
+"Reading video, applying effects, and encoding an export are separate steps. "
+"Accelerating one does not guarantee that the others use the GPU. Export "
+"encoding is selected separately; see :ref:`export_hardware_accel_ref`."
 msgstr ""
-"اختر واجهة فك التشفير العتادي التي سيتم استخدامها. استخدم :guilabel:`اختبار`"
-" للتحقق من وضع فك التشفير المحدد."
+"قراءة الفيديو، تطبيق التأثيرات، وترميز التصدير هي خطوات منفصلة. تسريع واحدة "
+"لا يضمن استخدام الأخرى للـ GPU. يتم اختيار ترميز التصدير بشكل منفصل؛ انظر "
+":ref:`export_hardware_accel_ref`."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:329
-msgid "Hardware Decoder Graphics Card"
-msgstr "بطاقة الرسومات لفك التشفير العتادي"
+#: ../preferences.rst:372
+msgid "GPU processing"
+msgstr "معالجة GPU"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:330
-msgid "Choose which GPU device is used for hardware decoding."
-msgstr "اختر جهاز GPU المستخدم لفك التشفير العتادي."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:331
-msgid "Hardware Encoder Graphics Card"
-msgstr "بطاقة الرسومات للترميز العتادي"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:332
-msgid "Choose which GPU device is used for hardware encoding."
-msgstr "اختر جهاز GPU المستخدم للترميز العتادي."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:333
-msgid "OMP Threads"
-msgstr "خيوط OMP"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:334
+#: ../preferences.rst:373
 msgid ""
-"Number of OpenMP worker threads used by performance-sensitive processing."
-msgstr "عدد خيوط العمل OpenMP المستخدمة في المعالجة الحساسة للأداء."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:335
-msgid "FFmpeg Threads"
-msgstr "خيوط FFmpeg"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:336
-msgid "Number of FFmpeg threads used for decoding/encoding."
-msgstr "عدد خيوط FFmpeg المستخدمة في فك الترميز/الترميز."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:337
-msgid "Hardware Decoder Max Width (0 = Default)"
-msgstr "العرض الأقصى لفك التشفير العتادي (0 = الافتراضي)"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:338
-msgid ""
-"Optional maximum width for hardware decoding. Use ``0`` for no explicit "
-"limit."
+"Automatic (Vulkan) enables supported GPU video processing. CPU compatibility"
+" mode uses CPU video processing. Restart after changing this setting."
 msgstr ""
-"العرض الأقصى الاختياري لفك التشفير العتادي. استخدم ``0`` لعدم وجود حد صريح."
+"التلقائي (Vulkan) يُمكّن معالجة الفيديو بواسطة GPU المدعوم. وضع التوافق مع "
+"CPU يستخدم معالجة الفيديو بواسطة CPU. أعد التشغيل بعد تغيير هذا الإعداد."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:339
-msgid "Hardware Decoder Max Height (0 = Default)"
-msgstr "الارتفاع الأقصى لفك التشفير العتادي (0 = الافتراضي)"
+#: ../preferences.rst:374
+msgid "Preferred GPU"
+msgstr "GPU المفضل"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:340
+#: ../preferences.rst:375
 msgid ""
-"Optional maximum height for hardware decoding. Use ``0`` for no explicit "
-"limit."
+"Leave Automatic (recommended) selected to try available GPUs, or select a "
+"specific GPU for Vulkan video processing. Restart after changing this "
+"setting."
 msgstr ""
-"الارتفاع الأقصى الاختياري لفك التشفير العتادي. استخدم ``0`` لعدم وجود حد "
-"صريح."
+"اترك الخيار التلقائي (موصى به) محددًا لتجربة وحدات GPU المتاحة، أو اختر GPU "
+"معين لمعالجة فيديو Vulkan. أعد التشغيل بعد تغيير هذا الإعداد."
+
+#: ../preferences.rst:376
+msgid "CPU Processing Threads"
+msgstr "خيوط معالجة CPU"
+
+#: ../preferences.rst:377
+msgid ""
+"Number of CPU workers used for effects and other processing. More threads "
+"are not always faster."
+msgstr ""
+"عدد عمال CPU المستخدمين للتأثيرات والمعالجة الأخرى. المزيد من الخيوط ليس "
+"دائمًا أسرع."
+
+#: ../preferences.rst:378
+msgid "CPU Video Codec Threads"
+msgstr "خيوط ترميز فيديو CPU"
+
+#: ../preferences.rst:379
+msgid "Number of CPU workers used by video codecs for decoding and encoding."
+msgstr ""
+"عدد عمال CPU المستخدمين بواسطة برامج ترميز الفيديو لفك التشفير والترميز."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:341
+#: ../preferences.rst:380
 msgid "Use Blender GPU rendering for Animated Titles"
 msgstr "استخدام عرض GPU في Blender للعناوين المتحركة"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:342
+#: ../preferences.rst:381
 msgid "Enable GPU rendering for Blender-based animated titles."
 msgstr "تمكين عرض GPU للعناوين المتحركة المعتمدة على Blender."
 
+#: ../preferences.rst:386
+msgid "Choosing a GPU"
+msgstr "اختيار GPU"
+
+#: ../preferences.rst:388
+msgid ""
+"**Recommended:** leave :guilabel:`GPU processing` on :guilabel:`Automatic "
+"(Vulkan)` and :guilabel:`Preferred GPU` on :guilabel:`Automatic "
+"(recommended)`."
+msgstr ""
+"**موصى به:** اترك :guilabel:`GPU processing` على :guilabel:`Automatic "
+"(Vulkan)` و :guilabel:`Preferred GPU` على :guilabel:`Automatic "
+"(recommended)`."
+
+#: ../preferences.rst:391
+msgid ""
+"OpenShot tries discrete GPUs before integrated GPUs and uses the first one "
+"that works."
+msgstr ""
+"يحاول OpenShot استخدام وحدات GPU المنفصلة قبل المدمجة ويستخدم أول واحدة "
+"تعمل."
+
+#: ../preferences.rst:392
+msgid "If no compatible GPU is available, OpenShot uses the CPU."
+msgstr ""
+"إذا لم تتوفر وحدة GPU متوافقة، يستخدم OpenShot وحدة المعالجة المركزية (CPU)."
+
+#: ../preferences.rst:393
+msgid ""
+"To use a particular GPU, select its name under :guilabel:`Preferred GPU`. If"
+" it cannot be used, OpenShot uses the CPU instead."
+msgstr ""
+"لاستخدام GPU معين، اختر اسمه تحت :guilabel:`Preferred GPU`. إذا لم يكن "
+"قابلًا للاستخدام، يستخدم OpenShot وحدة المعالجة المركزية بدلاً منه."
+
+#: ../preferences.rst:395
+msgid "**Restart OpenShot after changing either setting.**"
+msgstr "**أعد تشغيل OpenShot بعد تغيير أي من الإعدادين.**"
+
+#: ../preferences.rst:397
+msgid ""
+"Open :ref:`gpu_inspector_ref` to see the selected GPU and its activity. "
+"OpenShot uses one GPU for video processing; it does not combine GPUs. For "
+"laptops with more than one GPU, see :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"افتح :ref:`gpu_inspector_ref` لرؤية GPU المختار ونشاطه. يستخدم OpenShot وحدة"
+" GPU واحدة لمعالجة الفيديو؛ لا يجمع بين وحدات GPU. لأجهزة اللابتوب التي "
+"تحتوي على أكثر من GPU، انظر :ref:`gpu_hybrid_graphics_ref`."
+
+#: ../preferences.rst:403
+msgid "When the CPU Is Used"
+msgstr "عندما يُستخدم CPU"
+
+#: ../preferences.rst:405
+msgid ""
+"OpenShot can use the GPU for some tasks and the CPU for others. For example,"
+" a video may need CPU decoding while its effects still run on the GPU. **An "
+"amber indicator does not mean GPU acceleration is off.**"
+msgstr ""
+"يمكن لـ OpenShot استخدام GPU لبعض المهام وCPU لغيرها. على سبيل المثال، قد "
+"يحتاج الفيديو إلى فك تشفير بواسطة CPU بينما تستمر تأثيراته في العمل على GPU."
+" **المؤشر البرتقالي لا يعني أن تسريع GPU متوقف.**"
+
+#: ../preferences.rst:408
+msgid ""
+"OpenShot falls back to CPU processing when a format or driver needs it. If "
+"playback becomes unstable, try :guilabel:`CPU compatibility mode` and "
+"restart. After a graphics-driver reset, restart OpenShot before trying GPU "
+"processing again. See :ref:`gpu_playback_problems_ref`."
+msgstr ""
+"يلجأ OpenShot إلى معالجة CPU عندما يحتاج التنسيق أو التعريف لذلك. إذا أصبح "
+"التشغيل غير مستقر، جرب :guilabel:`CPU compatibility mode` وأعد التشغيل. بعد "
+"إعادة تعيين تعريف الرسومات، أعد تشغيل OpenShot قبل محاولة معالجة GPU مرة "
+"أخرى. انظر :ref:`gpu_playback_problems_ref`."
+
+#: ../preferences.rst:415
+msgid "Intel GPUs"
+msgstr "وحدات GPU من Intel"
+
+#: ../preferences.rst:417
+msgid ""
+"Intel graphics can still accelerate supported effects, preview, and exports."
+" To avoid known decoding problems, OpenShot reads these videos using the "
+"CPU:"
+msgstr ""
+"يمكن لرسومات Intel تسريع التأثيرات المدعومة والمعاينة والتصدير. لتجنب مشاكل "
+"فك التشفير المعروفة، يقرأ OpenShot هذه الفيديوهات باستخدام CPU:"
+
+#: ../preferences.rst:420
+msgid "**AV1 videos** on Intel GPUs."
+msgstr "**فيديوهات AV1** على وحدات GPU من Intel."
+
+#: ../preferences.rst:421
+msgid "**Certain H.264 videos**, including some GoPro recordings."
+msgstr "**بعض فيديوهات H.264 معينة**، بما في ذلك بعض تسجيلات GoPro."
+
+#: ../preferences.rst:423
+msgid ""
+"These safeguards are enabled by default on Windows and Linux. Leave them "
+"enabled for normal editing; updating your driver does not turn them off. If "
+"you see green or corrupted video, follow :ref:`gpu_intel_windows_ref`."
+msgstr ""
+"يتم تمكين هذه الحمايات افتراضيًا على نظامي Windows و Linux. اتركها مفعلة "
+"للتحرير العادي؛ تحديث برنامج التشغيل الخاص بك لا يعطلها. إذا رأيت فيديو أخضر"
+" أو تالف، اتبع :ref:`gpu_intel_windows_ref`."
+
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:347
+#: ../preferences.rst:430
 msgid "Keyboard"
 msgstr "لوحة المفاتيح"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:350
+#: ../preferences.rst:433
 msgid ""
 "This section allows you to view and customize hotkeys for various actions in"
 " the application. Here, you can assign and manage multiple shortcuts for the"
@@ -1156,7 +1303,7 @@ msgstr ""
 "الافتراضية عند الحاجة."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:353
+#: ../preferences.rst:436
 msgid ""
 "**Assign Multiple Shortcuts**: You can assign multiple keyboard shortcuts to"
 " the same action by separating them with a pipe (``|``) delimiter. This "
@@ -1168,7 +1315,7 @@ msgstr ""
 "التي تحتاجها لكل إجراء."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:356
+#: ../preferences.rst:439
 msgid ""
 "**Immediate Application**: No restart is required after adjusting keyboard "
 "shortcuts. Changes are applied immediately, so you can start using your "
@@ -1179,7 +1326,7 @@ msgstr ""
 "الفور."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:359
+#: ../preferences.rst:442
 msgid ""
 "**Restore Default Shortcuts**: If needed, you can reset all keyboard "
 "shortcuts to their default settings by clicking on the :guilabel:`Restore "
@@ -1192,7 +1339,7 @@ msgstr ""
 "اليسرى من شاشة التفضيلات."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:362
+#: ../preferences.rst:445
 msgid ""
 "**Unique Shortcuts**: Each keyboard shortcut must be unique. If there are "
 "any duplicate shortcuts, they will be highlighted in **red** and will not "
@@ -1202,7 +1349,7 @@ msgstr ""
 "اختصارات مكررة، فسيتم تمييزها باللون **الأحمر** ولن تعمل حتى يتم حل التعارض."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:366
+#: ../preferences.rst:449
 msgid ""
 "For more detailed information on how to use and customize keyboard "
 "shortcuts, see :ref:`keyboard_shortcut_ref`."
@@ -1211,12 +1358,12 @@ msgstr ""
 "المفاتيح، راجع :ref:`keyboard_shortcut_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:369
+#: ../preferences.rst:452
 msgid "Location"
 msgstr "الموقع"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:373
+#: ../preferences.rst:456
 msgid ""
 "Default file path locations for saving/opening projects, importing files, "
 "and exporting videos can be configured here. This can save you time by "
@@ -1228,44 +1375,44 @@ msgstr ""
 "بالمجلد الأنسب (الخيارات موضحة أدناه)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "File Import"
 msgstr "استيراد الملفات"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "Default folder to choose when importing a file"
 msgstr "المجلد الافتراضي للاختيار عند استيراد ملف"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Save or Open Project"
 msgstr "حفظ أو فتح المشروع"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Default folder to choose when saving or opening a project file"
 msgstr "المجلد الافتراضي للاختيار عند حفظ أو فتح ملف المشروع"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Video Export"
 msgstr "تصدير الفيديو"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Default folder to choose when exporting a video"
 msgstr "المجلد الافتراضي للاختيار عند تصدير فيديو"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Unsaved Project Assets Folder"
 msgstr "مجلد أصول المشروع غير المحفوظة"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Folder for assets created before a project is saved (restart required)"
 msgstr "مجلد للأصول التي تم إنشاؤها قبل حفظ المشروع (يتطلب إعادة تشغيل)"
 
-#: ../doc/preferences.rst:389
+#: ../preferences.rst:472
 msgid ""
 "On Linux, the unsaved assets folder defaults to ``~/Videos/.openshot-tmp`` "
 "when ``~/Videos`` exists and the hidden child folder is writable. Otherwise,"
@@ -1286,17 +1433,17 @@ msgstr ""
 "للحذف."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:401
+#: ../preferences.rst:484
 msgid "Values"
 msgstr "القيم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid "**Recent Folder**"
 msgstr "**المجلد الأخير**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid ""
 "The last folder used for this same operation. Project folders, Import "
 "folders, and Export folders are tracked separately."
@@ -1305,12 +1452,12 @@ msgstr ""
 "والتصدير بشكل منفصل."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid "**Project Folder**"
 msgstr "**مجلد المشروع**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid ""
 "The current project folder (or the user's home folder, if the project is not"
 " yet saved)"
@@ -1318,42 +1465,40 @@ msgstr ""
 "مجلد المشروع الحالي (أو مجلد المستخدم الرئيسي إذا لم يتم حفظ المشروع بعد)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:410
+#: ../preferences.rst:493
 msgid "Advanced"
 msgstr "متقدم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:414
+#: ../preferences.rst:497
 msgid "The Advanced tab includes ComfyUI integration and debugging options."
 msgstr "تتضمن علامة التبويب المتقدمة تكامل ComfyUI وخيارات التصحيح."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:423
+#: ../preferences.rst:506
 msgid "Comfy UI URL"
 msgstr "رابط واجهة Comfy UI"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:424
+#: ../preferences.rst:507
 msgid "``http://127.0.0.1:8188``"
 msgstr "``http://127.0.0.1:8188``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:425
+#: ../preferences.rst:508
 msgid "URL of your local or remote ComfyUI server"
 msgstr "رابط خادم ComfyUI المحلي أو البعيد الخاص بك"
 
-#: ../doc/preferences.rst:426
+#: ../preferences.rst:509
 msgid "User Interface Debug Logging"
 msgstr "تسجيل تصحيح واجهة المستخدم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:427 ../doc/preferences.rst:430
-#: ../doc/preferences.rst:436
-#, fuzzy
+#: ../preferences.rst:510 ../preferences.rst:513 ../preferences.rst:519
 msgid "Disabled"
-msgstr "مفعل"
+msgstr "معطل"
 
-#: ../doc/preferences.rst:428
+#: ../preferences.rst:511
 msgid ""
 "Record interface and project details in ``openshot-qt.log``. The matching "
 "``--debug-ui`` (or ``--debug``) argument enables these details for one "
@@ -1363,11 +1508,11 @@ msgstr ""
 "``--debug-ui`` (أو ``--debug``) هذه التفاصيل لإطلاق واحد، بما في ذلك مخرجات "
 "الطرفية. انظر :ref:`logging_ref`."
 
-#: ../doc/preferences.rst:429
+#: ../preferences.rst:512
 msgid "Video & Audio Engine Debug Logging"
 msgstr "تسجيل تصحيح محرك الفيديو والصوت"
 
-#: ../doc/preferences.rst:431
+#: ../preferences.rst:514
 msgid ""
 "Record video and audio processing details in ``libopenshot.log``. The "
 "matching ``--debug-engine`` argument enables these details for one launch, "
@@ -1380,31 +1525,31 @@ msgstr ""
 ":ref:`logging_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:432
+#: ../preferences.rst:515
 msgid "Send Anonymous Metrics and Errors"
 msgstr "إرسال مقاييس وأخطاء مجهولة"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:434
+#: ../preferences.rst:517
 msgid "Send anonymous telemetry and error reports"
 msgstr "إرسال تقارير القياس عن بُعد والأخطاء بشكل مجهول"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:435
+#: ../preferences.rst:518
 msgid "Show Playback Performance (FPS)"
 msgstr "عرض أداء التشغيل (الإطارات في الثانية)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:437
+#: ../preferences.rst:520
 msgid "Display live FPS in preview playback"
 msgstr "عرض الإطارات في الثانية الحية أثناء تشغيل المعاينة"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:438
+#: ../preferences.rst:521
 msgid "Show Export Dialog when Finished"
 msgstr "عرض مربع حوار التصدير عند الانتهاء"
 
-#: ../doc/preferences.rst:440
+#: ../preferences.rst:523
 msgid ""
 "Display the Export Video window when export completes, with a summary of the"
 " result. See :ref:`export_complete_ref`."
@@ -1412,15 +1557,15 @@ msgstr ""
 "عرض نافذة تصدير الفيديو عند اكتمال التصدير، مع ملخص للنتيجة. انظر "
 ":ref:`export_complete_ref`."
 
-#: ../doc/preferences.rst:441
+#: ../preferences.rst:524
 msgid "Celebrate Exports"
 msgstr "الاحتفال بالتصديرات"
 
-#: ../doc/preferences.rst:442
+#: ../preferences.rst:525
 msgid "First Export"
 msgstr "التصدير الأول"
 
-#: ../doc/preferences.rst:443
+#: ../preferences.rst:526
 msgid ""
 "Show a burst of confetti when an export succeeds: on the ``First Export`` "
 "only, on ``Every Export``, or ``Never``"
@@ -1429,7 +1574,7 @@ msgstr ""
 " ``كل تصدير``\\ ، أو ``أبدًا``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:445
+#: ../preferences.rst:528
 msgid ""
 "The ComfyUI **Check** button updates an inline status icon: green checkmark "
 "for success, red icon for failure. If OpenShot cannot reach this server, AI "
@@ -1442,12 +1587,12 @@ msgstr ""
 ":ref:`ai_ref` لتفاصيل الإعداد والمتطلبات وخيارات سير العمل."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:452
+#: ../preferences.rst:535
 msgid "Reset (Default Values)"
 msgstr "إعادة التعيين (القيم الافتراضية)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:454
+#: ../preferences.rst:537
 msgid ""
 "To reset **all** preferences to their default values, please delete the "
 "``openshot.settings`` file and re-launch OpenShot. The settings file can be "
@@ -1463,7 +1608,7 @@ msgstr ""
 "OpenShot، سيقوم بإنشاء ملف ``openshot.settings`` المفقود بالقيم الافتراضية."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:459
+#: ../preferences.rst:542
 msgid ""
 "Optionally, you can delete the entire ``.openshot_qt/`` folder and re-launch"
 " OpenShot. However, please make a **backup** of any customized folders: "
@@ -1478,7 +1623,7 @@ msgstr ""
 "الحالية (ملفات ``*.osp``)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:464
+#: ../preferences.rst:547
 msgid ""
 "Deleting the ``.openshot_qt/`` folder is the quickest method to restore "
 "OpenShot preferences and settings to their Default values (i.e. also called "
@@ -1493,6 +1638,213 @@ msgstr ""
 " الإعدادات. راجع دليلنا `الخطوة بخطوة <https://github.com/OpenShot/openshot-"
 "qt/wiki/Clean-Installation-of-OpenShot>`_ لمزيد من المعلومات حول **التثبيتات"
 " النظيفة** لـ OpenShot."
+
+# Main-window terminology review, 2026-09-26.
+#~ msgid ""
+#~ "To recover a corrupt or broken ``*.osp`` project file, use the "
+#~ ":guilabel:`File->Recovery` menu on the main window after opening your "
+#~ "project. If available, a list of matching project versions from the recovery"
+#~ " folder are listed in chronological order (most recent one at the top). This"
+#~ " will automatically rename your current project file to ``{project-"
+#~ "name}-{time}-backup.osp``, and replace it with the recovery project file. "
+#~ "You can repeat this process until you find the correct recovery project. "
+#~ "NOTE: If for some unexpected reason the recovery process fails, you can "
+#~ "always rename the \"-backup.osp\" file to the original project file name to "
+#~ "restore it."
+#~ msgstr ""
+#~ "لاسترداد ملف مشروع ``*.osp`` تالف أو مكسور، استخدم قائمة "
+#~ ":guilabel:`ملف->Recovery` في النافذة الرئيسية بعد فتح مشروعك. إذا كانت "
+#~ "متوفرة، يتم سرد قائمة بإصدارات المشروع المطابقة من مجلد الاسترداد بترتيب "
+#~ "زمني (الأحدث في الأعلى). سيقوم هذا تلقائيًا بإعادة تسمية ملف مشروعك الحالي "
+#~ "إلى ``{project-name}-{time}-backup.osp``، واستبداله بملف مشروع الاسترداد. "
+#~ "يمكنك تكرار هذه العملية حتى تجد مشروع الاسترداد الصحيح. ملاحظة: إذا فشلت "
+#~ "عملية الاسترداد لأي سبب غير متوقع، يمكنك دائمًا إعادة تسمية ملف "
+#~ "\"-backup.osp\" إلى اسم ملف المشروع الأصلي لاستعادته."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Cache settings can be adjusted to make real-time playback faster or less CPU"
+#~ " intensive. The cache is used to store image and audio data for each frame "
+#~ "of video requested. The more frames that are cached, the smoother the real-"
+#~ "time playback will be. However, the more that needs to be cached requires "
+#~ "more CPU to generate the cache. There is a balance, and the default settings"
+#~ " provide a generally sane set of cache values, which should allow most "
+#~ "computers to playback video and audio smoothly. See :ref:`playback_ref`."
+#~ msgstr ""
+#~ "يمكن ضبط إعدادات التخزين المؤقت لجعل التشغيل في الوقت الحقيقي أسرع أو أقل "
+#~ "استهلاكًا لوحدة المعالجة المركزية. يُستخدم التخزين المؤقت لتخزين بيانات "
+#~ "الصورة والصوت لكل إطار فيديو مطلوب. كلما زاد عدد الإطارات المخزنة مؤقتًا، "
+#~ "كان التشغيل في الوقت الحقيقي أكثر سلاسة. ومع ذلك، كلما زاد ما يجب تخزينه "
+#~ "مؤقتًا، زاد استهلاك وحدة المعالجة المركزية لتوليد التخزين المؤقت. هناك "
+#~ "توازن، وتوفر الإعدادات الافتراضية مجموعة معقولة من قيم التخزين المؤقت، والتي"
+#~ " يجب أن تسمح لمعظم الحواسيب بتشغيل الفيديو والصوت بسلاسة. انظر "
+#~ ":ref:`playback_ref`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Choose between Memory or Disk caching (memory caching is preferred). Disk "
+#~ "caching writes image data to the hard disk for later retrieving, and works "
+#~ "best with an SSD."
+#~ msgstr ""
+#~ "اختر بين التخزين المؤقت في الذاكرة أو القرص (يفضل التخزين المؤقت في "
+#~ "الذاكرة). يقوم التخزين المؤقت على القرص بكتابة بيانات الصورة إلى القرص الصلب"
+#~ " لاسترجاعها لاحقًا، ويعمل بشكل أفضل مع SSD."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "How many MB are set aside for cache related data. Larger numbers are not "
+#~ "always better, since it takes more CPU to generate more frames to fill the "
+#~ "cache."
+#~ msgstr ""
+#~ "كم عدد الميغابايت المخصصة لبيانات التخزين المؤقت. الأرقام الأكبر ليست دائمًا"
+#~ " أفضل، لأنها تتطلب المزيد من وحدة المعالجة المركزية لتوليد المزيد من "
+#~ "الإطارات لملء التخزين المؤقت."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Minimum # of frames that must be cached before playback begins. The larger "
+#~ "the #, the larger the wait before playback begins."
+#~ msgstr ""
+#~ "الحد الأدنى لعدد الإطارات التي يجب تخزينها مؤقتًا قبل بدء التشغيل. كلما زاد "
+#~ "العدد، زاد وقت الانتظار قبل بدء التشغيل."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Maximum # of frames that can be cached during playback (in front of the "
+#~ "playhead). The larger the #, the more CPU is required to cache ahead - vs "
+#~ "display the already cached frames."
+#~ msgstr ""
+#~ "الحد الأقصى لعدد الإطارات التي يمكن تخزينها مؤقتًا أثناء التشغيل (أمام رأس "
+#~ "التشغيل). كلما زاد العدد، زاد استهلاك وحدة المعالجة المركزية للتخزين المسبق "
+#~ "بدلاً من عرض الإطارات المخزنة بالفعل."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Between 0.0 and 1.0. This represents how much % we cache ahead of the "
+#~ "playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
+#~ "playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+#~ msgstr ""
+#~ "بين 0.0 و 1.0. هذا يمثل النسبة المئوية التي نخزنها مسبقًا أمام رأس التشغيل. "
+#~ "على سبيل المثال، 0.5 يعني تخزين 50% خلف و50% أمام رأس التشغيل. 0.8 يعني "
+#~ "تخزين 20% خلف و80% أمام رأس التشغيل."
+
+# Translated with gpt-4.1-mini
+#, fuzzy
+#~ msgid ""
+#~ "This is an override on the total allowed frames that can be cached by our "
+#~ "caching thread. It defaults to 900 frames, but even if you give a huge "
+#~ "amount of RAM to OpenShot's cache size, this will override the max # of "
+#~ "frames cached. The reason is... sometimes when the preview window is very "
+#~ "small, and the cache size is set very high, OpenShot might calculate that we"
+#~ " can cache 30,000 frames, or something silly which will take a huge amount "
+#~ "of CPU, lagging the system. This setting is designed to clamp the upper "
+#~ "limit of the cache to something reasonable... even on systems that give "
+#~ "OpenShot huge amounts of RAM to work with."
+#~ msgstr ""
+#~ "هذا تعيين لتجاوز الحد الأقصى لإطارات التخزين المسبق التي يمكن أن يخزنها خيط "
+#~ "التخزين المؤقت. القيمة الافتراضية هي 600 إطار، ولكن حتى إذا خصصت كمية كبيرة "
+#~ "من الذاكرة لـ OpenShot، فإن هذا الإعداد سيحدد الحد الأقصى لعدد الإطارات "
+#~ "المخزنة. السبب هو... أحيانًا عندما تكون نافذة المعاينة صغيرة جدًا وحجم "
+#~ "التخزين المسبق مرتفع جدًا، قد يحسب OpenShot أنه يمكن تخزين 30,000 إطار، أو "
+#~ "رقم غير منطقي مما يستهلك الكثير من وحدة المعالجة المركزية ويبطئ النظام. هذا "
+#~ "الإعداد مصمم لتحديد حد معقول للذاكرة المؤقتة... حتى على الأنظمة التي توفر لـ"
+#~ " OpenShot كميات كبيرة من الذاكرة."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot's default cache settings now target a balanced preview experience: "
+#~ "roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
+#~ " and **900** max frames. In practice, this improves scrubbing and seek "
+#~ "behavior while reducing stale preview frames on slower systems."
+#~ msgstr ""
+#~ "تستهدف إعدادات التخزين المؤقت الافتراضية في OpenShot الآن تجربة معاينة "
+#~ "متوازنة: تقريبًا **50% خلف / 50% أمام** رأس التشغيل، وذاكرة تخزين مؤقت بحجم "
+#~ "**768 ميجابايت**، و**900** إطار كحد أقصى. في الممارسة العملية، يحسن هذا سلوك"
+#~ " التمرير والبحث مع تقليل الإطارات القديمة في المعاينة على الأنظمة الأبطأ."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please keep in mind that GPU hardware acceleration is experimental at the "
+#~ "moment. OpenShot supports both decoding and encoding acceleration. For more "
+#~ "information take a look at our `Github HW-ACCEL Doc "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "NOTE: On systems with older graphics cards, hardware acceleration may not "
+#~ "always be faster than CPU encoding."
+#~ msgstr ""
+#~ "يرجى ملاحظة أن تسريع الأجهزة باستخدام GPU لا يزال تجريبيًا في الوقت الحالي. "
+#~ "يدعم OpenShot تسريع فك الترميز وترميزه. لمزيد من المعلومات، راجع وثيقة "
+#~ "`Github HW-ACCEL "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "ملاحظة: في الأنظمة التي تحتوي على بطاقات رسومات قديمة، قد لا يكون تسريع "
+#~ "الأجهزة دائمًا أسرع من ترميز وحدة المعالجة المركزية."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Mode"
+#~ msgstr "وضع فك التشفير العتادي"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
+#~ "the selected decoder mode."
+#~ msgstr ""
+#~ "اختر واجهة فك التشفير العتادي التي سيتم استخدامها. استخدم :guilabel:`اختبار`"
+#~ " للتحقق من وضع فك التشفير المحدد."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Graphics Card"
+#~ msgstr "بطاقة الرسومات لفك التشفير العتادي"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware decoding."
+#~ msgstr "اختر جهاز GPU المستخدم لفك التشفير العتادي."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Encoder Graphics Card"
+#~ msgstr "بطاقة الرسومات للترميز العتادي"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware encoding."
+#~ msgstr "اختر جهاز GPU المستخدم للترميز العتادي."
+
+# Translated with gpt-4.1-mini
+#~ msgid "OMP Threads"
+#~ msgstr "خيوط OMP"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Number of OpenMP worker threads used by performance-sensitive processing."
+#~ msgstr "عدد خيوط العمل OpenMP المستخدمة في المعالجة الحساسة للأداء."
+
+# Translated with gpt-4.1-mini
+#~ msgid "FFmpeg Threads"
+#~ msgstr "خيوط FFmpeg"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Number of FFmpeg threads used for decoding/encoding."
+#~ msgstr "عدد خيوط FFmpeg المستخدمة في فك الترميز/الترميز."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Width (0 = Default)"
+#~ msgstr "العرض الأقصى لفك التشفير العتادي (0 = الافتراضي)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum width for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr ""
+#~ "العرض الأقصى الاختياري لفك التشفير العتادي. استخدم ``0`` لعدم وجود حد صريح."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Height (0 = Default)"
+#~ msgstr "الارتفاع الأقصى لفك التشفير العتادي (0 = الافتراضي)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum height for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr ""
+#~ "الارتفاع الأقصى الاختياري لفك التشفير العتادي. استخدم ``0`` لعدم وجود حد "
+#~ "صريح."
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

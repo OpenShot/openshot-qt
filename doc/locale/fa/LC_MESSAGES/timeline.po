@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:23
+#: ../timeline.rst:23
 msgid "Timeline"
 msgstr "خط زمان"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:25
+#: ../timeline.rst:25
 msgid ""
 "The timeline is where your video comes together. You arrange clips, trim "
 "them, layer visuals, and make timing decisions here. If you are new to "
@@ -38,7 +38,7 @@ msgstr ""
 " داستان ساده از چپ به راست در نظر بگیرید: لحظات اولیه در سمت چپ و لحظات بعدی"
 " در سمت راست."
 
-#: ../doc/timeline.rst:32
+#: ../timeline.rst:32
 msgid ""
 "If you are just getting started, read :ref:`quick_tutorial_ref` first, then "
 "come back here for more detail. For a labeled breakdown of toolbar controls,"
@@ -56,42 +56,42 @@ msgstr ""
 "قرار دهید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:40
+#: ../timeline.rst:40
 msgid "Timeline Basics"
 msgstr "مبانی خط زمان"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:42
+#: ../timeline.rst:42
 msgid "These terms are used often in this guide:"
 msgstr "این اصطلاحات اغلب در این راهنما استفاده می‌شوند:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:48
+#: ../timeline.rst:48
 msgid "Term"
 msgstr "اصطلاح"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:48
+#: ../timeline.rst:48
 msgid "Meaning"
 msgstr "معنی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:50
+#: ../timeline.rst:50
 msgid "Playhead"
 msgstr "سر پخش"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:50
+#: ../timeline.rst:50
 msgid "The red line that shows your current time position."
 msgstr "خط قرمزی که موقعیت زمانی فعلی شما را نشان می‌دهد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:51
+#: ../timeline.rst:51
 msgid "Track"
 msgstr "ردیف"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:51
+#: ../timeline.rst:51
 msgid ""
 "A horizontal layer that holds clips (top tracks appear above lower tracks)."
 msgstr ""
@@ -99,55 +99,55 @@ msgstr ""
 "پایین‌تر نمایش داده می‌شوند)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:52
+#: ../timeline.rst:52
 msgid "Clip"
 msgstr "کلیپ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:52
+#: ../timeline.rst:52
 msgid "A video, audio, or image item placed on a track."
 msgstr "یک آیتم ویدئویی، صوتی یا تصویری که روی یک ردیف قرار گرفته است."
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/timeline.rst:53
+#: ../timeline.rst:53
 msgid "Transition"
 msgstr "گذار"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:53
+#: ../timeline.rst:53
 msgid "A blend between two overlapping clips."
 msgstr "ترکیبی بین دو کلیپ همپوشان."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:54
+#: ../timeline.rst:54
 msgid "Marker"
 msgstr "نشانگر"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:54
+#: ../timeline.rst:54
 msgid "A saved point in time you can jump back to quickly."
 msgstr "نقطه‌ای ذخیره شده در زمان که می‌توانید سریع به آن بازگردید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:55
+#: ../timeline.rst:55
 msgid "Keyframe"
 msgstr "کی‌فریم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:55
+#: ../timeline.rst:55
 msgid "A saved value at a point in time (used for animation)."
 msgstr "مقداری ذخیره شده در یک نقطه زمانی (برای انیمیشن استفاده می‌شود)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:58
+#: ../timeline.rst:58
 msgid "For a full glossary, see :ref:`glossary_ref`."
 msgstr "برای واژه‌نامه کامل، به :ref:`glossary_ref` مراجعه کنید."
 
-#: ../doc/timeline.rst:61
+#: ../timeline.rst:61
 msgid "Current Timecode"
 msgstr "کد زمانی فعلی"
 
-#: ../doc/timeline.rst:63
+#: ../timeline.rst:63
 msgid ""
 "The current timecode appears at the left side of the timeline ruler and "
 "shows the playhead's exact position. Click the timecode, enter a new value, "
@@ -157,7 +157,7 @@ msgstr ""
 "پخش را نشان می‌دهد. روی کد زمانی کلیک کنید، مقدار جدیدی وارد کنید و برای "
 "حرکت سر پخش به آن فریم، کلید :kbd:`Enter` را فشار دهید."
 
-#: ../doc/timeline.rst:67
+#: ../timeline.rst:67
 msgid ""
 "Clear the field or enter ``0`` to jump to the start of the timeline. Press "
 ":kbd:`Up` or :kbd:`Down` to step the selected timecode segment; hold "
@@ -171,38 +171,38 @@ msgstr ""
 "کلید :kbd:`Esc` را فشار دهید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:73
+#: ../timeline.rst:73
 msgid "Common Timeline Tasks"
 msgstr "وظایف رایج خط زمان"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:75
+#: ../timeline.rst:75
 msgid "Most editing sessions follow a similar flow:"
 msgstr "بیشتر جلسات ویرایش روند مشابهی دارند:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:77
+#: ../timeline.rst:77
 msgid "Add media to the project using :ref:`import_files_ref`."
 msgstr "با استفاده از :ref:`import_files_ref` رسانه را به پروژه اضافه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:78
+#: ../timeline.rst:78
 msgid "Drag files from the project panel onto timeline tracks."
 msgstr "فایل‌ها را از پنل پروژه روی ردیف‌های خط زمان بکشید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:79
+#: ../timeline.rst:79
 msgid "Trim clip edges to remove extra content."
 msgstr "لبه‌های کلیپ را برش دهید تا محتوای اضافی حذف شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:80
+#: ../timeline.rst:80
 msgid "Move clips into order and stack tracks to build your scene."
 msgstr ""
 "کلیپ‌ها را مرتب کنید و ردیف‌ها را روی هم قرار دهید تا صحنه خود را بسازید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:81
+#: ../timeline.rst:81
 msgid ""
 "Add transitions and effects where needed (:ref:`transitions_ref`, "
 ":ref:`effects_ref`)."
@@ -211,12 +211,12 @@ msgstr ""
 ":ref:`effects_ref`)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:82
+#: ../timeline.rst:82
 msgid "Preview and adjust timing (:ref:`playback_ref`)."
 msgstr "پیش‌نمایش و تنظیم زمان‌بندی (:ref:`playback_ref`)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:84
+#: ../timeline.rst:84
 msgid ""
 "Clip trimming, slicing, and clip context menu actions are covered in detail "
 "in :ref:`clips_ref`."
@@ -225,27 +225,27 @@ msgstr ""
 "داده شده است."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:87
+#: ../timeline.rst:87
 msgid "Selecting Clips and Transitions"
 msgstr "انتخاب کلیپ‌ها و انتقال‌ها"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:89
+#: ../timeline.rst:89
 msgid "Selection is one of the most important timeline skills:"
 msgstr "انتخاب یکی از مهم‌ترین مهارت‌های خط زمان است:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:91
+#: ../timeline.rst:91
 msgid "Click an item to select it."
 msgstr "برای انتخاب یک آیتم روی آن کلیک کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:92
+#: ../timeline.rst:92
 msgid ":kbd:`Ctrl+Click` adds or removes items from selection."
 msgstr ":kbd:`Ctrl+Click` آیتم‌ها را به انتخاب اضافه یا از آن حذف می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:93
+#: ../timeline.rst:93
 msgid ""
 ":kbd:`Shift+Click` selects a range between your anchor item and the clicked "
 "item."
@@ -254,12 +254,12 @@ msgstr ""
 "می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:94
+#: ../timeline.rst:94
 msgid ":kbd:`Ctrl+Shift+Click` adds that range to your current selection."
 msgstr ":kbd:`Ctrl+Shift+Click` آن بازه را به انتخاب فعلی شما اضافه می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:95
+#: ../timeline.rst:95
 msgid ""
 ":kbd:`Alt+Click` ripple-selects from the clicked item to the end of the "
 "track."
@@ -268,21 +268,21 @@ msgstr ""
 "می‌دهد."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:96
+#: ../timeline.rst:96
 msgid "Drag an empty-area selection box to select multiple items."
 msgstr "برای انتخاب چندین آیتم، یک کادر انتخاب در ناحیه خالی بکشید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:98
+#: ../timeline.rst:98
 msgid "See :ref:`clips_ref` for the full list and examples."
 msgstr "برای فهرست کامل و مثال‌ها به :ref:`clips_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:101
+#: ../timeline.rst:101
 msgid "Timeline Toolbar and Zoom"
 msgstr "نوار ابزار خط زمان و بزرگنمایی"
 
-#: ../doc/timeline.rst:103
+#: ../timeline.rst:103
 msgid ""
 "The timeline toolbar helps with common navigation and editing actions "
 "(snapping, auto keyframes, retime, razor, markers, centering, and zoom)."
@@ -290,7 +290,7 @@ msgstr ""
 "نوار ابزار تایم‌لاین به انجام عملیات رایج ناوبری و ویرایش کمک می‌کند "
 "(چسبندگی، کلیدهای خودکار، تغییر زمان، تیغ، نشانگرها، مرکزدهی و بزرگنمایی)."
 
-#: ../doc/timeline.rst:106
+#: ../timeline.rst:106
 msgid ""
 "Use the diamond button to turn :ref:`auto_keyframes_ref` on or off. Leave it"
 " on to build animations as you edit, or turn it off to adjust existing "
@@ -300,7 +300,7 @@ msgstr ""
 "کنید. آن را روشن بگذارید تا هنگام ویرایش انیمیشن بسازید، یا خاموش کنید تا "
 "بدون افزودن کلیدهای جدید، مقادیر موجود را تنظیم کنید."
 
-#: ../doc/timeline.rst:109
+#: ../timeline.rst:109
 msgid ""
 "The :ref:`razor_tool_ref` shows a cut guide and timecode over the target "
 "clip. While paused, hovering also previews the cut frame without moving the "
@@ -316,7 +316,7 @@ msgstr ""
 "استفاده می‌کند."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:115
+#: ../timeline.rst:115
 msgid ""
 "Tip: If timeline editing feels crowded, zoom in with the timeline slider to "
 "make small clip adjustments easier."
@@ -325,7 +325,7 @@ msgstr ""
 "کنید تا تنظیمات کوچک کلیپ آسان‌تر شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:118
+#: ../timeline.rst:118
 msgid ""
 "You can also zoom the timeline with :kbd:`Ctrl+Scroll Wheel`. On the QWidget"
 " timeline, hold :kbd:`Ctrl` and drag with the middle mouse button for smooth"
@@ -336,33 +336,33 @@ msgstr ""
 " ماوس بکشید تا زوم نرم انجام شود."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:123
+#: ../timeline.rst:123
 msgid "Tracks, Locking, and Inserting"
 msgstr "ردیف‌ها، قفل کردن و درج"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:125
+#: ../timeline.rst:125
 msgid "Tracks help organize your edit. A common setup is:"
 msgstr ""
 "ردیف‌ها به سازماندهی ویرایش شما کمک می‌کنند. یک تنظیم رایج به این صورت است:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:127
+#: ../timeline.rst:127
 msgid "Top tracks: titles, overlays, logos, picture-in-picture"
 msgstr "ردیف‌های بالا: عناوین، پوشش‌ها، لوگوها، تصویر در تصویر"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:128
+#: ../timeline.rst:128
 msgid "Middle tracks: main video content"
 msgstr "ردیف‌های میانی: محتوای اصلی ویدئو"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:129
+#: ../timeline.rst:129
 msgid "Lower tracks: music and sound effects"
 msgstr "ردیف‌های پایین: موسیقی و افکت‌های صوتی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:131
+#: ../timeline.rst:131
 msgid ""
 "You can lock tracks to protect them from accidental edits and use "
 "insert/ripple editing when you need later clips to move automatically."
@@ -371,7 +371,7 @@ msgstr ""
 "به جابجایی خودکار کلیپ‌های بعدی، از ویرایش درج/موجی استفاده کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:134
+#: ../timeline.rst:134
 msgid ""
 "For track layout basics, see :ref:`tracks_ref`. For detailed clip editing "
 "behavior, see :ref:`clips_cutting_slicing_ref`."
@@ -379,7 +379,7 @@ msgstr ""
 "برای مبانی چیدمان ردیف‌ها، به :ref:`tracks_ref` مراجعه کنید. برای رفتار دقیق"
 " ویرایش کلیپ، به :ref:`clips_cutting_slicing_ref` مراجعه کنید."
 
-#: ../doc/timeline.rst:138
+#: ../timeline.rst:138
 msgid ""
 "For projects with many layers, choose **Minimal** or **Compact** under "
 "**Preferences → Timeline → Track Size** to see more tracks with less "
@@ -395,12 +395,12 @@ msgstr ""
 ":ref:`preferences_track_size_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:145
+#: ../timeline.rst:145
 msgid "Keyframes in the Timeline"
 msgstr "کی‌فریم‌ها در خط زمان"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:147
+#: ../timeline.rst:147
 msgid ""
 "Keyframes let you change values over time, such as position, scale, "
 "rotation, opacity, and effect settings."
@@ -409,7 +409,7 @@ msgstr ""
 "موقعیت، مقیاس، چرخش، شفافیت و تنظیمات افکت."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:150
+#: ../timeline.rst:150
 msgid ""
 "In the timeline keyframe panel, each row represents one animated property. "
 "You can:"
@@ -417,26 +417,26 @@ msgstr ""
 "در پنل کی‌فریم خط زمان، هر ردیف نمایانگر یک ویژگی متحرک است. شما می‌توانید:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:152
+#: ../timeline.rst:152
 msgid "Add a keyframe row for a property"
 msgstr "یک ردیف کی‌فریم برای یک ویژگی اضافه کنید"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:153
+#: ../timeline.rst:153
 msgid "Insert new keyframes along the row"
 msgstr "کی‌فریم‌های جدید را در طول ردیف وارد کنید"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:154
+#: ../timeline.rst:154
 msgid "Move keyframes to change timing"
 msgstr "کی‌فریم‌ها را جابجا کنید تا زمان‌بندی تغییر کند"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:155
+#: ../timeline.rst:155
 msgid "Change interpolation to control motion style"
 msgstr "درون‌یابی را تغییر دهید تا سبک حرکت کنترل شود"
 
-#: ../doc/timeline.rst:157
+#: ../timeline.rst:157
 msgid ""
 "Single-click a keyframe on a clip or in the keyframe panel to select it and "
 "move the playhead to its frame. This leaves the Properties dock open or "
@@ -449,20 +449,48 @@ msgstr ""
 "فریم دوبار کلیک کنید یا راست‌کلیک کرده و :guilabel:`Properties` را انتخاب "
 "کنید."
 
+#: ../timeline.rst:162
+msgid ""
+"To select several keyframes on selected clips, drag a rectangle from empty "
+"space across the keyframe icons along the clip bottoms. Selected icons have "
+"an outline. Hold :kbd:`Ctrl` to add to the selection. Press :kbd:`Delete` to"
+" remove the selected keyframes while keeping the clips. Selection includes "
+"keys whose icons are hidden at the current zoom level. With a keyframe panel"
+" open, you can drag its selection rectangle upward through the clip-edge "
+"icons to select both levels together. Selecting an icon on the clip also "
+"selects the keyframes at that moment across all rows in the panel. The "
+"highlighted icons show which keyframes will be affected. Drag a selected "
+"clip-edge icon to move the selection together, or press :kbd:`Delete` to "
+"remove it. If your rectangle contains no keyframes, it selects clips and "
+"transitions instead."
+msgstr ""
+"برای انتخاب چندین کی‌فریم روی کلیپ‌های انتخاب‌شده، یک مستطیل از فضای خالی "
+"بکشید که از روی آیکون‌های کی‌فریم در پایین کلیپ‌ها عبور کند. آیکون‌های "
+"انتخاب‌شده دارای حاشیه هستند. برای افزودن به انتخاب، کلید :kbd:`Ctrl` را نگه"
+" دارید. برای حذف کی‌فریم‌های انتخاب‌شده در حالی که کلیپ‌ها حفظ می‌شوند، کلید"
+" :kbd:`Delete` را فشار دهید. انتخاب شامل کی‌فریم‌هایی است که آیکون‌هایشان در"
+" سطح بزرگنمایی فعلی پنهان است. با باز بودن پنل کی‌فریم، می‌توانید مستطیل "
+"انتخاب را به سمت بالا از روی آیکون‌های لبه کلیپ بکشید تا هر دو سطح را همزمان"
+" انتخاب کنید. انتخاب یک آیکون روی کلیپ همچنین کی‌فریم‌های آن لحظه را در تمام"
+" ردیف‌های پنل انتخاب می‌کند. آیکون‌های برجسته نشان می‌دهند کدام کی‌فریم‌ها "
+"تحت تأثیر قرار می‌گیرند. برای جابجایی انتخاب، یک آیکون لبه کلیپ انتخاب‌شده "
+"را بکشید یا برای حذف آن کلید :kbd:`Delete` را فشار دهید. اگر مستطیل شما هیچ "
+"کی‌فریمی نداشته باشد، به جای آن کلیپ‌ها و انتقال‌ها را انتخاب می‌کند."
+
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:162
+#: ../timeline.rst:174
 msgid ""
 "For keyframe concepts and animation examples, see :ref:`animation_ref`."
 msgstr ""
 "برای مفاهیم کی‌فریم و مثال‌های انیمیشن، به :ref:`animation_ref` مراجعه کنید."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:165
+#: ../timeline.rst:177
 msgid "Next Steps"
 msgstr "گام‌های بعدی"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:167
+#: ../timeline.rst:179
 msgid ""
 "After you are comfortable with timeline basics, these sections are the best "
 "next reads:"
@@ -471,22 +499,22 @@ msgstr ""
 "هستند:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:169
+#: ../timeline.rst:181
 msgid ":ref:`clips_ref` for trimming, slicing, and clip properties"
 msgstr ":ref:`clips_ref` برای برش، تقسیم و ویژگی‌های کلیپ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:170
+#: ../timeline.rst:182
 msgid ":ref:`effects_ref` for video/audio effects"
 msgstr ":ref:`effects_ref` برای افکت‌های ویدئو/صوت"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:171
+#: ../timeline.rst:183
 msgid ":ref:`animation_ref` for keyframe animation workflows"
 msgstr ":ref:`animation_ref` برای جریان‌های کاری انیمیشن کی‌فریم"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:172
+#: ../timeline.rst:184
 msgid ":doc:`export` for creating your final video file"
 msgstr ":doc:`export` برای ایجاد فایل ویدیویی نهایی شما"
 

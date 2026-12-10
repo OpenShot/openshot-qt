@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,195 +18,302 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:21
+#: ../import_export.rst:21
 msgid "Import & Export"
 msgstr "导入与导出"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:23
+#: ../import_export.rst:23
 msgid ""
-"Video editing projects (including tracks, clips, and keyframes) can be "
-"**imported** and **exported** from OpenShot Video Editor in widely supported"
-" formats (**EDL**: Edit Decision Lists, and **XML**: Final Cut Pro format). "
-"For example, if you start editing a video in a different program (Adobe "
-"Premier, Final Cut Pro, etc...), but later need to move all your edits to "
-"OpenShot (or vice versa)."
+"Use **EDL** or **Final Cut Pro XML** to move edits between OpenShot and "
+"another video editor. These files describe clip placement, trims, and "
+"supported keyframes; they do not contain your media or preserve every "
+"editing feature. Keep an :guilabel:`OpenShot Project (*.osp)` copy for "
+"continued editing in OpenShot."
 msgstr ""
-"视频编辑项目（包括轨道、剪辑和关键帧）可以通过 OpenShot Video Editor 以广泛支持的格式（\\ **EDL** ：编辑决策列表，和 "
-"**XML** ：Final Cut Pro 格式）\\ **导入** 和\\ **导出** 。例如，如果您在其他程序（Adobe "
-"Premiere、Final Cut Pro 等）中开始编辑视频，但后来需要将所有编辑内容转移到 OpenShot（或反之）。"
+"使用 **EDL** 或 **Final Cut Pro XML** 在 OpenShot "
+"和其他视频编辑器之间传输编辑内容。这些文件描述剪辑位置、裁剪和支持的关键帧；它们不包含您的媒体文件，也不会保留所有编辑功能。请保留一个 "
+":guilabel:`OpenShot Project (*.osp)` 副本以便在 OpenShot 中继续编辑。"
+
+#: ../import_export.rst:27
+msgid ""
+"For importing video, audio, or images, see :ref:`import_files_ref`. To "
+"render a finished video, audio file, or image sequence, see :doc:`export`."
+msgstr ""
+"有关导入视频、音频或图像，请参见 :ref:`import_files_ref`。要渲染完成的视频、音频文件或图像序列，请参见 "
+":doc:`export`。"
+
+#: ../import_export.rst:31
+msgid "Transfer a Timeline"
+msgstr "传输时间线"
+
+#: ../import_export.rst:33
+msgid ""
+"Save your project. Before importing, choose a project profile matching the "
+"source timeline's frame rate and dimensions; import uses the current project"
+" settings to interpret timing and placement."
+msgstr "保存您的项目。导入前，请选择与源时间线帧率和尺寸匹配的项目配置文件；导入时使用当前项目设置来解释时间和位置。"
+
+#: ../import_export.rst:35
+msgid ""
+"Choose :guilabel:`File → Import Project` or :guilabel:`File → Export "
+"Project`, then choose **EDL** or **XML (Final Cut Pro)**. Import adds tracks"
+" to the current project; start a new project if you want a separate "
+"timeline."
+msgstr ""
+"选择 :guilabel:`文件 → 导入项目` 或 :guilabel:`文件 → 导出项目`，然后选择 **EDL** 或 **XML（Final "
+"Cut Pro）**。导入会将轨道添加到当前项目；如果需要独立时间线，请新建项目。"
+
+#: ../import_export.rst:37
+msgid ""
+"Keep the original media available. The interchange file references media "
+"paths rather than copying files. If prompted for missing media, locate the "
+"original files."
+msgstr "保持原始媒体可用。交换文件引用媒体路径，而不是复制文件。如果提示缺少媒体，请定位原始文件。"
+
+#: ../import_export.rst:39
+msgid ""
+"Review the imported timeline, especially timing, audio, and animated "
+"properties. Transitions, effects, text, and speed changes may need "
+"rebuilding in the other editor. Render those sections first if you need to "
+"preserve their finished appearance."
+msgstr ""
+"检查导入的时间线，特别是时间、音频和动画属性。转场、效果、文本和速度变化可能需要在另一个编辑器中重新构建。如果需要保留其最终效果，请先渲染这些部分。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:29
+#: ../import_export.rst:44
 msgid "EDL (Edit Decision Lists)"
 msgstr "EDL（编辑决策列表）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:30
+#: ../import_export.rst:45
 msgid ""
 "The following features are supported when importing and exporting an EDL "
 "file with OpenShot."
 msgstr "使用 OpenShot 导入和导出 EDL 文件时支持以下功能。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:36
+#: ../import_export.rst:51
 msgid "EDL Option Name"
 msgstr "EDL 选项名称"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:36 ../doc/import_export.rst:122
+#: ../import_export.rst:51 ../import_export.rst:93
 msgid "Description"
 msgstr "描述"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:38
+#: ../import_export.rst:53
 msgid "EDL Format"
 msgstr "EDL 格式"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:38
+#: ../import_export.rst:53
 msgid "CMX-3600 (a very widely supported variation)"
 msgstr "CMX-3600（广泛支持的变体）"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:39
-msgid "Single Track"
-msgstr "单轨"
+#: ../import_export.rst:54
+msgid "Tracks"
+msgstr "轨道"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:39
+#: ../import_export.rst:54
 msgid ""
-"Only a single track can be imported at a time (this is a limitation of the "
-"EDL format)"
-msgstr "一次只能导入单个轨道（这是 EDL 格式的限制）"
+"Export writes one EDL file per nonempty track. Import each file separately "
+"to recreate several tracks."
+msgstr "导出时每个非空轨道写入一个 EDL 文件。导入时分别导入每个文件以重建多个轨道。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:40
+#: ../import_export.rst:55
 msgid "Tape Name"
 msgstr "磁带名称"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:40
-msgid "Only **AX** and **BL** tape names are currently supported in OpenShot"
-msgstr "OpenShot 当前仅支持 **AX** 和 **BL** 磁带名称"
+#: ../import_export.rst:55
+msgid ""
+"AX identifies media by default; other reel names are accepted. BL represents"
+" a gap."
+msgstr "默认情况下，AX 用于识别媒体；其他卷轴名称也被接受。BL 表示空白段。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:41
+#: ../import_export.rst:56
 msgid "Edits (V and A)"
 msgstr "编辑（视频和音频）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:41
+#: ../import_export.rst:56
 msgid "Only edits are currently supported (transitions are not yet supported)"
 msgstr "当前仅支持编辑（暂不支持转场）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:42 ../doc/import_export.rst:127
+#: ../import_export.rst:57 ../import_export.rst:98
 msgid "Opacity"
 msgstr "不透明度"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:42 ../doc/import_export.rst:127
+#: ../import_export.rst:57 ../import_export.rst:98
 msgid "Opacity keyframes are supported"
 msgstr "支持不透明度关键帧"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:43 ../doc/import_export.rst:128
+#: ../import_export.rst:58 ../import_export.rst:99
 msgid "Audio Levels"
 msgstr "音频级别"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:43 ../doc/import_export.rst:128
+#: ../import_export.rst:58 ../import_export.rst:99
 msgid "Volume keyframes are supported"
 msgstr "支持音量关键帧"
 
+#: ../import_export.rst:59 ../import_export.rst:100
+msgid "Transforms"
+msgstr "变换"
+
+#: ../import_export.rst:59
+msgid ""
+"Scale, location, rotation, and shear keyframes use OpenShot-specific "
+"comments. Other editors may ignore them."
+msgstr "缩放、位置、旋转和剪切关键帧使用 OpenShot 特定的注释。其他编辑器可能会忽略它们。"
+
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:47
+#: ../import_export.rst:63
 msgid "Example EDL Output"
 msgstr "EDL 输出示例"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:49
+#: ../import_export.rst:65
 msgid ""
-"OpenShot follows the CMX 3600 layout for event lines and uses comment lines "
-"(`* ...`) to carry keyframes. CMX 3600 does not define units or "
-"interpolation in comments, so our exporter adds readable values and "
-"interpolation names, and our importer is very forgiving: it accepts units "
-"with or without spaces, mixed case, optional interpolation tokens, and "
-"ignores unknown trailing text/reel tags to maximize compatibility."
+"This example is one track at **24 fps**, with a one-second gap followed by a"
+" two-second video clip with audio. The media file ``clip.mp4`` is beside the"
+" EDL file. OpenShot includes opacity, volume, and transform keyframes as "
+"comment lines; other editors may ignore these extensions."
 msgstr ""
-"OpenShot 遵循 CMX 3600 事件行布局，并使用注释行（`*...` ）携带关键帧。CMX 3600 "
-"在注释中未定义单位或插值，因此我们的导出器添加了可读的数值和插值名称，导入器也非常宽容：接受带或不带空格的单位、大小写混合、可选插值标记，并忽略未知的尾随文本/卷标，以最大化兼容性。"
+"此示例为一个 **24 fps** 的轨道，包含一秒的空白，随后是一个带音频的两秒视频剪辑。媒体文件 ``clip.mp4`` 位于 EDL "
+"文件旁。OpenShot 将不透明度、音量和变换关键帧作为注释行包含在内；其他编辑器可能会忽略这些扩展。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:109
+#: ../import_export.rst:84
 msgid "XML (Final Cut Pro format)"
 msgstr "XML（Final Cut Pro 格式）"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:110
+#: ../import_export.rst:85
 msgid ""
-"The following features are supported when importing and exporting an XML "
-"file with OpenShot. This XML format is supported in many video editors (not "
-"just Final Cut Pro). In fact, most commercial video editors have some "
-"support for importing and exporting this same XML format."
+"OpenShot imports and exports legacy Final Cut Pro XML (**xmeml**); export "
+"writes version 4. Choose a compatible legacy XML option in the other editor."
+" Modern Final Cut Pro **FCPXML** (``*.fcpxml``) is a different format and is"
+" not supported. These import/export commands also do not support AAF or "
+"OpenTimelineIO files."
 msgstr ""
-"使用 OpenShot 导入和导出 XML 文件时支持以下功能。该 XML 格式被许多视频编辑器支持（不仅限于 Final Cut "
-"Pro）。事实上，大多数商业视频编辑器都支持导入和导出此相同的 XML 格式。"
+"OpenShot 支持导入和导出传统的 Final Cut Pro XML (**xmeml**)；导出时写入版本 4。请在其他编辑器中选择兼容的传统 "
+"XML 选项。现代 Final Cut Pro **FCPXML** （``*.fcpxml``）是不同的格式，不被支持。这些导入/导出命令也不支持 "
+"AAF 或 OpenTimelineIO 文件。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:114
-msgid ""
-"OpenShot uses the legacy Final Cut Pro XML Interchange Format (**xmeml**) "
-"from Final Cut Pro 7. Our exporter writes `<!DOCTYPE xmeml>` projects that "
-"follow the Final Cut Pro XML DTD v1.0, and is compatible with the v4 and v5 "
-"schema versions of that interchange format (the DTDs shipped with Final Cut "
-"Pro 7)."
-msgstr ""
-"OpenShot 使用来自 Final Cut Pro 7 的传统 Final Cut Pro XML 交换格式（\\ **xmeml** "
-"）。我们的导出器生成符合 Final Cut Pro XML DTD v1.0 的 `<!DOCTYPE xmeml>` 项目，并兼容该交换格式的 v4"
-" 和 v5 架构版本（随 Final Cut Pro 7 提供的 DTD）。"
-
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:122
+#: ../import_export.rst:93
 msgid "XML Option Name"
 msgstr "XML 选项名称"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:124
+#: ../import_export.rst:95
 msgid "XML Format"
 msgstr "XML 格式"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:124
-msgid ""
-"Final Cut Pro format (but most commercial video editors also support this "
-"format)"
-msgstr "Final Cut Pro 格式（但大多数商业视频编辑器也支持此格式）"
+#: ../import_export.rst:95
+msgid "Legacy Final Cut Pro XML (xmeml), also supported by other editors"
+msgstr "传统 Final Cut Pro XML（xmeml），其他编辑器也支持"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:125
+#: ../import_export.rst:96
 msgid "All Tracks"
 msgstr "所有轨道"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:125
+#: ../import_export.rst:96
 msgid "All video and audio tracks are supported"
 msgstr "支持所有视频和音频轨道"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:126
+#: ../import_export.rst:97
 msgid "Edits"
 msgstr "编辑"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:126
+#: ../import_export.rst:97
 msgid ""
 "All clips on all tracks are supported (video, image, and audio files). "
 "Transitions are not yet supported."
 msgstr "支持所有轨道上的所有剪辑（视频、图像和音频文件）。暂不支持转场。"
 
+#: ../import_export.rst:100
+msgid ""
+"Position, uniform scale, and rotation keyframes are supported. Separate X/Y "
+"scales are combined on export; shear is not transferred."
+msgstr "支持位置、统一缩放和旋转关键帧。导出时会合并单独的 X/Y 缩放；剪切不会被传输。"
+
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:132
+#: ../import_export.rst:104
 msgid "Example XML Output (tree view)"
 msgstr "XML 输出示例（树状视图）"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Video editing projects (including tracks, clips, and keyframes) can be "
+#~ "**imported** and **exported** from OpenShot Video Editor in widely supported"
+#~ " formats (**EDL**: Edit Decision Lists, and **XML**: Final Cut Pro format). "
+#~ "For example, if you start editing a video in a different program (Adobe "
+#~ "Premier, Final Cut Pro, etc...), but later need to move all your edits to "
+#~ "OpenShot (or vice versa)."
+#~ msgstr ""
+#~ "视频编辑项目（包括轨道、剪辑和关键帧）可以通过 OpenShot Video Editor 以广泛支持的格式（\\ **EDL** ：编辑决策列表，和 "
+#~ "**XML** ：Final Cut Pro 格式）\\ **导入** 和\\ **导出** 。例如，如果您在其他程序（Adobe "
+#~ "Premiere、Final Cut Pro 等）中开始编辑视频，但后来需要将所有编辑内容转移到 OpenShot（或反之）。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Single Track"
+#~ msgstr "单轨"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Only a single track can be imported at a time (this is a limitation of the "
+#~ "EDL format)"
+#~ msgstr "一次只能导入单个轨道（这是 EDL 格式的限制）"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Only **AX** and **BL** tape names are currently supported in OpenShot"
+#~ msgstr "OpenShot 当前仅支持 **AX** 和 **BL** 磁带名称"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot follows the CMX 3600 layout for event lines and uses comment lines "
+#~ "(`* ...`) to carry keyframes. CMX 3600 does not define units or "
+#~ "interpolation in comments, so our exporter adds readable values and "
+#~ "interpolation names, and our importer is very forgiving: it accepts units "
+#~ "with or without spaces, mixed case, optional interpolation tokens, and "
+#~ "ignores unknown trailing text/reel tags to maximize compatibility."
+#~ msgstr ""
+#~ "OpenShot 遵循 CMX 3600 事件行布局，并使用注释行（`*...` ）携带关键帧。CMX 3600 "
+#~ "在注释中未定义单位或插值，因此我们的导出器添加了可读的数值和插值名称，导入器也非常宽容：接受带或不带空格的单位、大小写混合、可选插值标记，并忽略未知的尾随文本/卷标，以最大化兼容性。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The following features are supported when importing and exporting an XML "
+#~ "file with OpenShot. This XML format is supported in many video editors (not "
+#~ "just Final Cut Pro). In fact, most commercial video editors have some "
+#~ "support for importing and exporting this same XML format."
+#~ msgstr ""
+#~ "使用 OpenShot 导入和导出 XML 文件时支持以下功能。该 XML 格式被许多视频编辑器支持（不仅限于 Final Cut "
+#~ "Pro）。事实上，大多数商业视频编辑器都支持导入和导出此相同的 XML 格式。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot uses the legacy Final Cut Pro XML Interchange Format (**xmeml**) "
+#~ "from Final Cut Pro 7. Our exporter writes `<!DOCTYPE xmeml>` projects that "
+#~ "follow the Final Cut Pro XML DTD v1.0, and is compatible with the v4 and v5 "
+#~ "schema versions of that interchange format (the DTDs shipped with Final Cut "
+#~ "Pro 7)."
+#~ msgstr ""
+#~ "OpenShot 使用来自 Final Cut Pro 7 的传统 Final Cut Pro XML 交换格式（\\ **xmeml** "
+#~ "）。我们的导出器生成符合 Final Cut Pro XML DTD v1.0 的 `<!DOCTYPE xmeml>` 项目，并兼容该交换格式的 v4"
+#~ " 和 v5 架构版本（随 Final Cut Pro 7 提供的 DTD）。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Final Cut Pro format (but most commercial video editors also support this "
+#~ "format)"
+#~ msgstr "Final Cut Pro 格式（但大多数商业视频编辑器也支持此格式）"

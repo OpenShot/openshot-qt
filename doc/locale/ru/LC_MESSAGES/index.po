@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,11 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/index.rst:21
+#: ../index.rst:21
 msgid "OpenShot User Guide"
 msgstr "Руководство пользователя OpenShot"
 
-#: ../doc/index.rst:23
+#: ../index.rst:23
 msgid ""
 "OpenShot Video Editor is a free, award-winning, open-source video editor, "
 "available on Linux, Mac, Chrome OS, and Windows. OpenShot can create "
@@ -35,7 +35,7 @@ msgstr ""
 "интерфейса и богатого набора функций."
 
 # Translated with gpt-4.1-mini
-#: ../doc/index.rst:30
+#: ../index.rst:30
 msgid "Table of Contents:"
 msgstr "Содержание:"
 
@@ -48,5 +48,5 @@ msgstr "Содержание:"
 #~ msgstr ""
 #~ "OpenShot Video Editor — это отмеченный наградами видеоредактор с открытым "
 #~ "исходным кодом, доступный для Linux, Mac, Chrome OS и Windows. OpenShot "
-#~ "позволяет создавать потрясающие видео, фильмы и анимации с помощью удобного "
-#~ "интерфейса и богатого набора функций."
+#~ "позволяет создавать потрясающие видео, фильмы и анимации с помощью "
+#~ "удобного интерфейса и богатого набора функций."

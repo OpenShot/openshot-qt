@@ -282,6 +282,10 @@ GPU video encoding can reduce export time, depending on your hardware, settings,
 export settings are preserved. CPU and GPU choices can share a name such as :guilabel:`MP4 (H.264)`; use their
 badges and hover over a choice for encoder details.
 
+CPU decoding does not prevent GPU export encoding. This also applies to videos covered by
+:ref:`Intel's compatibility safeguards <gpu_intel_compatibility_ref>`. Check the completion summary to see
+which tasks used your GPU.
+
 .. table::
    :widths: 35 20 45
 

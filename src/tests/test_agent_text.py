@@ -82,6 +82,62 @@ class AgentTextTests(unittest.TestCase):
         self.assertEqual(self.app.project.get('clips'), [])
         self.assertEqual(self.app.project.get('files'), [])
 
+    def test_cli_export_worker_renders_text_created_by_agent(self):
+        import os
+        from unittest.mock import patch
+
+        from qt_api import QImage
+
+        def has_red_text(path):
+            image = QImage(str(path))
+            self.assertFalse(image.isNull(), f"Could not read {path}")
+            for y in range(image.height()):
+                for x in range(image.width()):
+                    color = image.pixelColor(x, y)
+                    if color.red() > 160 and color.green() < 80 and color.blue() < 80:
+                        return True
+            return False
+
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        directory = Path(temporary.name)
+        frame = round(2.5 * self.service.fps()) + 1
+        preview = directory / "preview.png"
+        self.call("timeline.thumbnail", frame=frame, output=str(preview), width=320, height=180)
+        self.assertTrue(has_red_text(preview), "The generated title must appear in timeline preview")
+
+        output = directory / "out.mp4"
+        with patch.dict(os.environ, {"OPENSHOT_SESSION_DIR": str(directory / "sessions")}):
+            if os.name == "nt":
+                os.environ.pop("QT_QPA_FONTDIR", None)
+            job = self.call(
+                "export.start",
+                output=str(output),
+                start_frame=frame,
+                end_frame=frame + 5,
+                encoder="software",
+                config={"mode": "video", "format": "mp4"},
+            )
+            process = self.service.jobs[job["job_id"]]["process"]
+            try:
+                process.wait(timeout=45)
+            finally:
+                if process.poll() is None:
+                    process.kill()
+                    process.wait(timeout=5)
+            status = self.call("export.status", job_id=job["job_id"])
+        self.assertEqual(status["state"], "completed", status)
+
+        rendered = directory / "rendered.png"
+        reader = openshot.FFmpegReader(str(output))
+        reader.Open()
+        try:
+            reader.GetFrame(1).Save(str(rendered), 1.0, "png", -1)
+        finally:
+            reader.Close()
+        self.assertTrue(has_red_text(rendered), "The CLI export worker must render the generated title")
+
+
     def test_set_changes_every_clip_sharing_the_text_unless_this_clip_only(self):
         second = self.call('clip.add', file_id=self.added['file_id'], layer=self.layer, position=8)
         self.assertEqual(self.clip(second['id'])['direct_text']['text'], 'Hello')

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,46 +20,46 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:23
+#: ../titles.rst:23
 msgid "Text & Titles"
 msgstr "テキストとタイトル"
 
-#: ../doc/titles.rst:25
+#: ../titles.rst:25
 msgid ""
-"Adding text overlays, lower thirds, and titles is an important aspect of "
-"video editing, and OpenShot comes with an easy-to-use Title Editor. Use the "
-"Title menu (located in the main menu of OpenShot) to launch the Title "
-"Editor. You can also use the keyboard shortcut :kbd:`Ctrl+T`."
+"For most headings, labels, and lower thirds, **edit text directly in the "
+"preview**. This is the recommended way to add text: type your words, adjust "
+"their style, and position them over your video."
 msgstr ""
-"テキストオーバーレイ、ローワーサード、タイトルの追加はビデオ編集の重要な要素であり、OpenShot "
-"には使いやすいタイトルエディターが付属しています。タイトルメニュー（OpenShot "
-"のメインメニューにあります）を使ってタイトルエディターを起動してください。また、キーボードショートカット :kbd:`Ctrl+T` も使用できます。"
+"ほとんどの見出し、ラベル、ローワーサードでは、 **プレビュー上で直接テキストを編集** "
+"してください。これはテキストを追加する推奨方法です：文字を入力し、スタイルを調整し、ビデオ上に配置します。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/titles.rst:29
+#: ../titles.rst:28
 msgid ""
-"Titles are simply vector image files with transparent backgrounds "
-"(``*.svg``). OpenShot comes with many easy-to-use templates, but you can "
-"also create your own or import new templates into OpenShot. These templates "
-"allow you to quickly change the text, font, size, color, and background "
-"color. You can also launch an advanced, external SVG editor for further "
-"customizations (if needed). Once the title is added to your project, drag "
-"and drop the title on a Track above a video clip. The transparent background"
-" will allow the video below to appear behind the text."
+"For timed subtitles or dialogue, use the :ref:`Caption effect "
+"<caption_effect_ref>`, which supports SRT and VTT captions and an editor for"
+" their timing. For more graphical designs, use :ref:`title templates "
+"<title_editor_ref>`: customizable layouts with text, shapes, and artwork. "
+"See :ref:`animated_titles_ref` for Blender-based 3D titles."
 msgstr ""
-"タイトルは透明な背景を持つベクター画像ファイル（\\ ``*.svg`` "
-"）です。OpenShotには多くの使いやすいテンプレートが付属していますが、自分で作成したり新しいテンプレートをOpenShotにインポートすることもできます。これらのテンプレートを使うと、テキスト、フォント、サイズ、色、背景色を素早く変更できます。必要に応じて、高度な外部SVGエディターを起動してさらにカスタマイズすることも可能です。タイトルをプロジェクトに追加したら、ビデオクリップの上のトラックにドラッグ＆ドロップしてください。透明な背景により、テキストの背後にビデオが表示されます。"
+"タイミング付き字幕や対話には、SRT と VTT 字幕およびタイミング編集をサポートする :ref:`キャプションエフェクト "
+"<caption_effect_ref>` を使用してください。よりグラフィカルなデザインには、テキスト、図形、アートワークをカスタマイズできる "
+":ref:`タイトルテンプレート <title_editor_ref>` を使用します。Blender ベースの 3D タイトルについては "
+":ref:`animated_titles_ref` を参照してください。"
 
-#: ../doc/titles.rst:38
+#: ../titles.rst:35
 msgid "Edit text directly in the preview"
 msgstr "プレビューで直接テキストを編集する"
 
-#: ../doc/titles.rst:40
+#: ../titles.rst:37
 msgid ""
 "The quickest way to add text is to type it straight onto the video preview."
 msgstr "テキストを追加する最も速い方法は、ビデオプレビューに直接入力することです。"
 
-#: ../doc/titles.rst:42
+#: ../titles.rst:-1
+msgid "Timeline toolbar with the Tt Add Text button"
+msgstr "Tt 追加テキストボタンがあるタイムラインツールバー"
+
+#: ../titles.rst:42
 msgid ""
 "Click **Tt** in the **Timeline** toolbar, choose **Title → Text**, or press "
 ":kbd:`Shift+T`. A text clip is added at the playhead, above the clips "
@@ -70,11 +70,11 @@ msgstr ""
 ":kbd:`Shift+T` "
 "を押します。プレイヘッドの位置にテキストクリップが追加され、既存のクリップの上に表示されます。プレースホルダーテキストが選択されているので、すぐに入力して置き換えることができます。"
 
-#: ../doc/titles.rst:45
+#: ../titles.rst:45
 msgid "Type your text. Press :kbd:`Shift+Enter` for a new line."
 msgstr "テキストを入力します。新しい行を作るには :kbd:`Shift+Enter` を押します。"
 
-#: ../doc/titles.rst:46
+#: ../titles.rst:46
 msgid ""
 "Press :kbd:`Enter`, or click outside the text, to finish. Clicking anywhere "
 "else (the preview, the timeline, another dock), moving the playhead, or "
@@ -90,88 +90,96 @@ msgstr ""
 "ドックは編集を終了せずにテキストを変更できます。クリップは通常の変形ハンドルを表示し、移動、拡大縮小、回転が可能になります。直前に追加したテキストを削除するには"
 " :kbd:`Escape` を押します（既存のテキストを編集中の場合は、この編集セッションを破棄します）。"
 
-#: ../doc/titles.rst:53
+#: ../titles.rst:53
 msgid ""
 "To edit an existing text, double-click it in the preview, select its clip "
 "and press :kbd:`Enter`, or right-click the clip and choose **Text → Edit "
-"Text**. All of its text is selected, so typing replaces it. Starting "
-"playback or seeking ends editing without keeping unfinished changes, so "
-"press :kbd:`Enter` first to keep them."
+"Text**. All of its text is selected, so typing replaces it."
 msgstr ""
 "既存のテキストを編集するには、プレビューでダブルクリックするか、クリップを選択して :kbd:`Enter` を押すか、クリップを右クリックして "
-"**Text → Edit Text** "
-"を選択します。テキスト全体が選択されるので、入力すると置き換わります。再生やシークを開始すると未保存の変更は破棄されるため、変更を保存するには先に "
-":kbd:`Enter` を押してください。"
+"**テキスト → テキストを編集** を選択します。すべてのテキストが選択されているので、入力すると置き換わります。"
 
-#: ../doc/titles.rst:61
+#: ../titles.rst:-1
+msgid ""
+"Editing a text clip directly in the Video Preview with the floating style "
+"bar visible"
+msgstr "浮動スタイルバーが表示された状態でビデオプレビュー上でテキストクリップを直接編集"
+
+#: ../titles.rst:63
 msgid "Text style bar"
 msgstr "テキストスタイルバー"
 
-#: ../doc/titles.rst:63
+#: ../titles.rst:65
 msgid "While you type, a small style bar floats over the video preview:"
 msgstr "入力中、小さなスタイルバーがビデオプレビューの上に浮かびます："
 
-#: ../doc/titles.rst:69
+#: ../titles.rst:-1
+msgid ""
+"Text style bar with font, size, bold, italic, color, alignment, and More "
+"controls"
+msgstr "フォント、サイズ、太字、斜体、色、配置、その他のコントロールがあるテキストスタイルバー"
+
+#: ../titles.rst:74
 msgid "Control"
 msgstr "コントロール"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:69 ../doc/titles.rst:165 ../doc/titles.rst:184
-#: ../doc/titles.rst:306 ../doc/titles.rst:325
+#: ../titles.rst:74 ../titles.rst:179 ../titles.rst:198 ../titles.rst:320
+#: ../titles.rst:339
 msgid "Description"
 msgstr "説明"
 
-#: ../doc/titles.rst:71
+#: ../titles.rst:76
 msgid "Font"
 msgstr "フォント"
 
-#: ../doc/titles.rst:71
+#: ../titles.rst:76
 msgid "The font family, from the fonts installed on your computer"
 msgstr "コンピューターにインストールされているフォントファミリー"
 
-#: ../doc/titles.rst:72
+#: ../titles.rst:77
 msgid "Size"
 msgstr "サイズ"
 
-#: ../doc/titles.rst:72
+#: ../titles.rst:77
 msgid "The font size, in project pixels"
 msgstr "プロジェクトピクセル単位のフォントサイズ"
 
-#: ../doc/titles.rst:73
+#: ../titles.rst:78
 msgid "Bold / Italic"
 msgstr "太字 / 斜体"
 
-#: ../doc/titles.rst:73
+#: ../titles.rst:78
 msgid "Toggle bold and italic for the whole text"
 msgstr "テキスト全体の太字と斜体を切り替えます"
 
-#: ../doc/titles.rst:74
+#: ../titles.rst:79
 msgid "Color"
 msgstr "色"
 
-#: ../doc/titles.rst:74
+#: ../titles.rst:79
 msgid "The text color (choose a transparent color to show only the outline)"
 msgstr "テキストの色（アウトラインのみ表示するには透明色を選択）"
 
-#: ../doc/titles.rst:75
+#: ../titles.rst:80
 msgid "Alignment"
 msgstr "配置"
 
-#: ../doc/titles.rst:75
+#: ../titles.rst:80
 msgid "Align lines left, center or right inside the text box"
 msgstr "テキストボックス内の行を左揃え、中央揃え、右揃えにします"
 
-#: ../doc/titles.rst:76
+#: ../titles.rst:81
 msgid "More (…)"
 msgstr "その他（…）"
 
-#: ../doc/titles.rst:76
+#: ../titles.rst:81
 msgid ""
 "Open **Edit Style** for background, padding, rounded corners, outline, "
 "border, box width, and letter and line spacing"
 msgstr "背景、パディング、角丸、アウトライン、境界線、ボックス幅、文字間隔と行間隔の設定を行う **Edit Style** を開きます"
 
-#: ../doc/titles.rst:80
+#: ../titles.rst:85
 msgid ""
 "The style bar sits at the **top** of the video preview. If that would cover "
 "the text you are editing, it jumps to the **bottom** of the preview instead,"
@@ -180,14 +188,14 @@ msgid ""
 "video, so it never resizes the preview. Changes from the style bar show on "
 "the video right away."
 msgstr ""
-"スタイルバーはビデオプレビューの\\ **上部**\\ に表示されます。編集中のテキストを隠す場合は、プレビューの\\ **下部**\\ "
+"スタイルバーはビデオプレビューの\\ **上部** \\ に表示されます。編集中のテキストを隠す場合は、プレビューの\\ **下部** \\ "
 "に移動し、テキストがバーから離れると再び上部に戻ります（例えば、テキストを移動したり小さくした後など）。スタイルバーはビデオの上に浮かんでいるため、プレビューのサイズを変更しません。スタイルバーの変更はすぐにビデオに反映されます。"
 
-#: ../doc/titles.rst:89
+#: ../titles.rst:94
 msgid "Edit Style"
 msgstr "スタイルを編集"
 
-#: ../doc/titles.rst:91
+#: ../titles.rst:96
 msgid ""
 "**Edit Style** has every text setting in one place. **Text** holds the "
 "words. **Font** has the style bar controls, the text outline (color and "
@@ -202,13 +210,18 @@ msgid ""
 msgstr ""
 "**Edit Style** にはすべてのテキスト設定が一箇所にまとめられています。\\ **Text** は文字内容を保持します。\\ "
 "**Font** はスタイルバーのコントロール、テキストのアウトライン（色と幅）、文字間隔と行間隔を含みます。\\ **Background** "
-"はテキストの背後のボックスで、色、パディング、角丸、境界線（色と幅）、ボックス幅（折り返し位置）を設定します。スタイルバーの **More "
-"(…)**\\ 、クリップのコンテキストメニューの **Text → Edit Style…**\\ 、またはプロジェクトファイルの **Edit "
+"はテキストの背後のボックスで、色、パディング、角丸、境界線（色と幅）、ボックス幅（折り返し位置）を設定します。スタイルバーの **More (…)** "
+"\\ 、クリップのコンテキストメニューの **Text → Edit Style…** \\ 、またはプロジェクトファイルの **Edit "
 "Text…** から開けます。上部のプレビューは変更をリアルタイムに表示します。変更を保存するには :kbd:`Ctrl+Enter` を押すか "
 "**Apply** をクリックします。\\ :kbd:`Enter` は新しい行を追加し、\\ **Cancel** は変更を破棄します。\\ "
 "**Restore Defaults** はテキスト以外のすべてをデフォルトスタイルに戻します。"
 
-#: ../doc/titles.rst:100
+#: ../titles.rst:-1
+msgid ""
+"Edit Style dialog with text, font, outline, spacing, and background controls"
+msgstr "テキスト、フォント、アウトライン、間隔、背景のコントロールがあるスタイル編集ダイアログ"
+
+#: ../titles.rst:108
 msgid ""
 "**Line spacing** sets the distance between lines as a multiple of the normal"
 " distance: 1.0 is normal, 1.5 adds half a line of space, and values below "
@@ -223,7 +236,7 @@ msgstr ""
 "**角丸半径** は背景と境界線の角をピクセル単位で丸めます。0 "
 "は角を四角のままにします。テキストのアウトラインは文字の後ろに描画されるため、太いアウトラインは文字を覆わず外側に広がります。中空文字にするには、テキストにアウトラインを付け、カラーピッカーでテキスト色の不透明度を0に設定してください。アウトラインのみが描画され、文字の部分は動画が透けて見えます。"
 
-#: ../doc/titles.rst:107
+#: ../titles.rst:115
 msgid ""
 "Select several text clips (or several texts in Project Files) and choose "
 "**Edit Style…** to change their style together. The text box is grayed out, "
@@ -233,7 +246,7 @@ msgstr ""
 "複数のテキストクリップ（またはプロジェクトファイル内の複数のテキスト）を選択し、\\ **Edit Style…** "
 "を選ぶと一括でスタイルを変更できます。テキストボックスはグレーアウトされます。各テキストはそれぞれの文字内容を保持し、変更した設定のみがすべてに適用されます。"
 
-#: ../doc/titles.rst:111
+#: ../titles.rst:119
 msgid ""
 "To reset text clips without opening the dialog, right-click them and choose "
 "**Text → Reset Style**. Their font, size, colors and outlines return to the "
@@ -243,7 +256,7 @@ msgstr ""
 "ダイアログを開かずにテキストクリップをリセットするには、それらを右クリックして **Text → Reset Style** "
 "を選択します。フォント、サイズ、色、アウトラインがデフォルトに戻り、クリップ上の色やアウトラインのキーフレームは削除されますが、文字内容は保持されます。"
 
-#: ../doc/titles.rst:115
+#: ../titles.rst:123
 msgid ""
 "To give other text clips the same look, right-click a text clip and choose "
 "**Copy → Text Style**, then select the other text clips, right-click and "
@@ -258,7 +271,7 @@ msgstr ""
 "を選びます。フォント、サイズ、色、アウトライン、境界線、角丸、間隔に加え、コピー元クリップの色、アウトライン、境界線、角丸のキーフレームも適用されますが、文字内容とボックス幅は保持されます。テキストスタイルを他の種類のクリップに貼り付けても変更はありません。\\"
 " **Copy → Keyframes → All** はテキストクリップ自身のテキストキーフレームも含みます。"
 
-#: ../doc/titles.rst:122
+#: ../titles.rst:130
 msgid ""
 "A new text starts with the style you used last (font, size, colors, outline,"
 " border and spacing), so a series of titles stays consistent. Without a "
@@ -266,11 +279,11 @@ msgid ""
 msgstr ""
 "新しいテキストは最後に使用したスタイル（フォント、サイズ、色、アウトライン、境界線、間隔）で開始されるため、一連のタイトルのスタイルが一貫します。前のテキストがない場合は、コンピューターにインストールされている標準フォントを使用します。"
 
-#: ../doc/titles.rst:127
+#: ../titles.rst:135
 msgid "Project Files and Properties"
 msgstr "プロジェクトファイルとプロパティ"
 
-#: ../doc/titles.rst:129
+#: ../titles.rst:137
 msgid ""
 "Each text also appears in **Project Files**, with a thumbnail on black. Drag"
 " it onto the timeline like an image to use it again. Right-click it and "
@@ -278,12 +291,12 @@ msgid ""
 "the timeline. **Duplicate** opens a copy, ready to type, and **Apply** adds "
 "it as a new, independent text."
 msgstr ""
-"各テキストは\\ **Project Files**\\ "
-"にも表示され、黒い背景のサムネイルが付いています。画像のようにタイムラインにドラッグして再利用できます。右クリックして\\ **Edit "
-"Text…**\\ を選択するか（またはダブルクリックして）、タイムラインに配置せずに編集できます。\\ **Duplicate**\\ "
-"はコピーを開き、入力の準備ができ、\\ **Apply**\\ は新しい独立したテキストとして追加します。"
+"各テキストは\\ **Project Files** \\ "
+"にも表示され、黒い背景のサムネイルが付いています。画像のようにタイムラインにドラッグして再利用できます。右クリックして\\ **Edit Text…**"
+" \\ を選択するか（またはダブルクリックして）、タイムラインに配置せずに編集できます。\\ **Duplicate** \\ "
+"はコピーを開き、入力の準備ができ、\\ **Apply** \\ は新しい独立したテキストとして追加します。"
 
-#: ../doc/titles.rst:134
+#: ../titles.rst:142
 msgid ""
 "The words, font, size, spacing, alignment, box width, padding and default "
 "colors belong to the text in Project Files, so editing them updates every "
@@ -294,10 +307,10 @@ msgid ""
 msgstr ""
 "単語、フォント、サイズ、間隔、配置、ボックス幅、パディング、デフォルトの色はProject "
 "Files内のテキストに属しているため、それらを編集するとそのテキストを使用するすべてのクリップが更新されます。テキストクリップが選択されると、これらの設定は\\"
-" **Properties**\\ の上部にも表示され（例：\\ **Text Box Width**\\ や\\ **Text Background "
-"Padding**\\ ）、そこでの変更はすぐにビデオに反映されます（入力中も含む）。"
+" **Properties** \\ の上部にも表示され（例：\\ **Text Box Width** \\ や\\ **Text "
+"Background Padding** \\ ）、そこでの変更はすぐにビデオに反映されます（入力中も含む）。"
 
-#: ../doc/titles.rst:140
+#: ../titles.rst:148
 msgid ""
 "Text color, background, outline and border colors, outline and border "
 "widths, and corner radius can be animated on each clip with keyframes in "
@@ -308,11 +321,11 @@ msgid ""
 "for all text changes."
 msgstr ""
 "テキストの色、背景、アウトラインおよびボーダーの色、アウトラインおよびボーダーの幅、角の半径は、他のクリッププロパティと同様に\\ "
-"**Properties**\\ のキーフレームで各クリップごとにアニメーション化できます。これらはプレイヘッドの\\ **Auto "
-"Keyframes**\\ "
+"**Properties** \\ のキーフレームで各クリップごとにアニメーション化できます。これらはプレイヘッドの\\ **Auto "
+"Keyframes** \\ "
 "に従います。フォントサイズ、パディング、ボックス幅、文字間および行間はテキストボックスのサイズを設定するため、テキストごとに1つの値を持ちます。テキストのサイズをアニメーション化するには、クリップのスケールをアニメーション化してください。UndoとRedoはすべてのテキスト変更に対応しています。"
 
-#: ../doc/titles.rst:146
+#: ../titles.rst:154
 msgid ""
 "Text is saved in the project file and drawn by OpenShot's video library, so "
 "it needs no image files. Fonts come from your computer: to see the same text"
@@ -321,104 +334,115 @@ msgid ""
 msgstr ""
 "テキストはプロジェクトファイルに保存され、OpenShotのビデオライブラリによって描画されるため、画像ファイルは不要です。フォントはコンピューターから取得されます。別のコンピューターで同じテキストを表示するには、同じフォントをインストールしてください。1つのスタイルがテキストのすべての行に適用されます。"
 
-#: ../doc/titles.rst:150
+#: ../titles.rst:158
 msgid ""
 "Text can also be added and styled from the command line; see "
 ":ref:`cli_text_ref`."
 msgstr "テキストはコマンドラインからも追加およびスタイル設定が可能です。詳細は :ref:`cli_text_ref` を参照してください。"
 
-#: ../doc/titles.rst:152
+#: ../titles.rst:163
+msgid "Title Editor"
+msgstr "タイトルエディター"
+
+#: ../titles.rst:165
 msgid ""
-"The **Title** editor (SVG templates and animated titles) and **Captions** "
-"(timed subtitles) remain available for more elaborate designs."
+"Use :guilabel:`Title → Title` or press :kbd:`Ctrl+T` to open the Title "
+"Editor. Title templates are vector image files with transparent backgrounds "
+"(``*.svg``). Choose a template and change its text, font, size, and colors. "
+"For more customization, open it in an external SVG editor such as Inkscape. "
+"You can also create or import your own templates."
 msgstr ""
-"**Title**\\ エディター（SVGテンプレートおよびアニメーションタイトル）と\\ **Captions**\\ "
-"（タイムド字幕）は、より凝ったデザインのために引き続き利用可能です。"
+":guilabel:`タイトル → タイトル` を使うか :kbd:`Ctrl+T` "
+"を押してタイトルエディターを開きます。タイトルテンプレートは透明背景のベクター画像ファイル（``*.svg``）です。テンプレートを選び、テキスト、フォント、サイズ、色を変更します。さらにカスタマイズするには、Inkscape"
+" などの外部 SVG エディターで開いてください。独自のテンプレートを作成またはインポートすることもできます。"
+
+#: ../titles.rst:170
+msgid ""
+"Once the title is added to your project, drag it onto a track above a video "
+"clip. Its transparent background allows the video below to appear behind the"
+" design."
+msgstr ""
+"タイトルをプロジェクトに追加したら、ビデオクリップの上のトラックにドラッグします。透明な背景により、下のビデオがデザインの背後に表示されます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:157
-msgid "Overview"
-msgstr "概要"
-
-# Translated with gpt-4.1-mini
-#: ../doc/titles.rst:165 ../doc/titles.rst:306
+#: ../titles.rst:179 ../titles.rst:320
 msgid "#"
 msgstr "＃"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:165 ../doc/titles.rst:306
+#: ../titles.rst:179 ../titles.rst:320
 msgid "Name"
 msgstr "名前"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167 ../doc/titles.rst:308
+#: ../titles.rst:181 ../titles.rst:322
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167 ../doc/titles.rst:308
+#: ../titles.rst:181 ../titles.rst:322
 msgid "Choose a Template"
 msgstr "テンプレートを選択"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167
+#: ../titles.rst:181
 msgid "Choose from any available vector title template"
 msgstr "利用可能なベクタータイトルテンプレートから選択"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "Preview Title"
 msgstr "タイトルをプレビュー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "Preview your title as you make changes"
 msgstr "変更を加えながらタイトルをプレビュー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169 ../doc/titles.rst:310
+#: ../titles.rst:183 ../titles.rst:324
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169 ../doc/titles.rst:310
+#: ../titles.rst:183 ../titles.rst:324
 msgid "Title Properties"
 msgstr "タイトルのプロパティ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169
+#: ../titles.rst:183
 msgid ""
 "Change the text, font, size, colors, or edit in an advanced, external SVG "
 "image editor (such as Inkscape)"
 msgstr "テキスト、フォント、サイズ、色を変更するか、高度な外部SVG画像エディター（Inkscapeなど）で編集"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170 ../doc/titles.rst:311
+#: ../titles.rst:184 ../titles.rst:325
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170
+#: ../titles.rst:184
 msgid "Save"
 msgstr "保存"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170
+#: ../titles.rst:184
 msgid "Save and add the title to your project"
 msgstr "保存してタイトルをプロジェクトに追加"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:174
+#: ../titles.rst:188
 msgid "Title Templates"
 msgstr "タイトルテンプレート"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:176
+#: ../titles.rst:190
 msgid ""
 "OpenShot includes a variety of vector title templates that can be used to "
 "enhance your video projects. Below is a table listing the available titles "
@@ -427,535 +451,532 @@ msgstr ""
 "OpenShotには、ビデオプロジェクトを強化するために使用できるさまざまなベクタータイトルテンプレートが含まれています。以下は利用可能なタイトルとその説明の一覧表です："
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:183
+#: ../titles.rst:197
 msgid "Title Name"
 msgstr "タイトル名"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:185
+#: ../titles.rst:199
 msgid "Bar 1"
 msgstr "バー 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:186
+#: ../titles.rst:200
 msgid "A simple bar with text centered."
 msgstr "中央にテキストが配置されたシンプルなバー。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:187
+#: ../titles.rst:201
 msgid "Bar 2"
 msgstr "バー 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:188
+#: ../titles.rst:202
 msgid "A simple bar, centered, with 2 lines of text."
 msgstr "中央に配置された2行のテキストを持つシンプルなバー。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:189
+#: ../titles.rst:203
 msgid "Bar 3"
 msgstr "バー 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:190
+#: ../titles.rst:204
 msgid "Another variation of a simple bar with text, for lower 3rds."
 msgstr "ローワーサード用のテキスト付きシンプルバーの別バリエーション。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:191
+#: ../titles.rst:205
 msgid "Box"
 msgstr "ボックス"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:192
-#, fuzzy
+#: ../titles.rst:206
 msgid "A simple boxed title layout for centered text."
-msgstr "中央にテキストが配置されたシンプルなバー。"
+msgstr "中央揃えテキスト用のシンプルなボックス付きタイトルレイアウト。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:193
+#: ../titles.rst:207
 msgid "Bubbles 1"
 msgstr "バブル 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:194
+#: ../titles.rst:208
 msgid "A title with bubble graphics for a playful look."
 msgstr "遊び心のあるバブルグラフィック付きタイトル。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:195
+#: ../titles.rst:209
 msgid "Bubbles 2"
 msgstr "バブル 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:196
+#: ../titles.rst:210
 msgid "A different bubble design for a fun and creative title."
 msgstr "楽しくクリエイティブなタイトルのための別のバブルデザイン。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:197
+#: ../titles.rst:211
 msgid "Camera Border"
 msgstr "カメラボーダー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:198
+#: ../titles.rst:212
 msgid "A border that mimics a camera viewfinder with centered text."
 msgstr "中央にテキストが配置されたカメラのファインダーを模した枠。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:199
+#: ../titles.rst:213
 msgid "Cloud 1"
 msgstr "クラウド 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:200
+#: ../titles.rst:214
 msgid "A title with a playful cloud graphic and text."
 msgstr "遊び心のあるクラウドグラフィックとテキストのタイトル。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:201
+#: ../titles.rst:215
 msgid "Cloud 2"
 msgstr "クラウド 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:202
+#: ../titles.rst:216
 msgid "Another playful cloud design with 3 clouds and text."
 msgstr "3つのクラウドとテキストを使った別の遊び心あるクラウドデザイン。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:203
+#: ../titles.rst:217
 msgid "Creative Commons 1"
 msgstr "クリエイティブ・コモンズ 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:204
+#: ../titles.rst:218
 msgid "Contains text and icons for Creative Commons attribution."
 msgstr "クリエイティブ・コモンズの帰属表示用テキストとアイコンを含む。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:205
+#: ../titles.rst:219
 msgid "Creative Commons 2"
 msgstr "クリエイティブ・コモンズ 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:206
+#: ../titles.rst:220
 msgid ""
 "Another Creative Commons design with different styling plus website text."
 msgstr "異なるスタイルとウェブサイトテキストを含む別のクリエイティブ・コモンズデザイン。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:207
+#: ../titles.rst:221
 msgid "Film Rating 1"
 msgstr "映画レーティング 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:208
+#: ../titles.rst:222
 msgid "Displays a film rating for all audiences."
 msgstr "すべての観客向けの映画レーティングを表示。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:209
+#: ../titles.rst:223
 msgid "Film Rating 2"
 msgstr "映画レーティング 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:210
+#: ../titles.rst:224
 msgid "Displays a film rating of \"R\" restricted."
 msgstr "「R」指定の映画レーティングを表示。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:211
+#: ../titles.rst:225
 msgid "Film Rating 3"
 msgstr "映画レーティング 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:212
+#: ../titles.rst:226
 msgid "Displays a film rating of \"G\" for general audiences."
 msgstr "一般向けの「G」指定映画レーティングを表示。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:213
+#: ../titles.rst:227
 msgid "Film Rating 4"
 msgstr "映画レーティング 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:214
+#: ../titles.rst:228
 msgid "Displays a film rating of \"PG-13\", parents strongly cautioned."
 msgstr "「PG-13」指定の映画レーティングを表示。保護者の強い注意が必要。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:215
-#, fuzzy
+#: ../titles.rst:229
 msgid "Flare"
-msgstr "グレア"
+msgstr "フレア"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:216
-#, fuzzy
+#: ../titles.rst:230
 msgid "A title with a bright flare effect for a cinematic look."
-msgstr "ドラマチックな見た目のスモーク効果付きタイトル。"
+msgstr "シネマティックな外観の明るいフレア効果付きタイトル。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:217
+#: ../titles.rst:231
 msgid "Flames"
 msgstr "炎"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:218
+#: ../titles.rst:232
 msgid "A title with flame graphics for a fiery effect."
 msgstr "炎のグラフィックを使った燃えるような効果のタイトル。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:219
+#: ../titles.rst:233
 msgid "Footer 1"
 msgstr "フッター 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:220
+#: ../titles.rst:234
 msgid "A footer bar for lower thirds (left aligned)."
 msgstr "ローワーサード用のフッターバー（左揃え）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:221
+#: ../titles.rst:235
 msgid "Footer 2"
 msgstr "フッター 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:222
+#: ../titles.rst:236
 msgid "A footer bar for lower thirds (center aligned)."
 msgstr "ローワーサード用のフッターバー（中央揃え）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:223
+#: ../titles.rst:237
 msgid "Footer 3"
 msgstr "フッター 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:224
+#: ../titles.rst:238
 msgid "A footer bar for lower thirds (right aligned)."
 msgstr "ローワーサード用のフッターバー（右揃え）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:225
+#: ../titles.rst:239
 msgid "Gold 1"
 msgstr "ゴールド 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:226
+#: ../titles.rst:240
 msgid "A title with a gold color scheme, centered with one line of text."
 msgstr "ゴールドのカラースキームで中央に1行のテキストがあるタイトル。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:227
+#: ../titles.rst:241
 msgid "Gold 2"
 msgstr "ゴールド 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:228
+#: ../titles.rst:242
 msgid "Another gold-themed title, centered with two lines of text."
 msgstr "ゴールドをテーマにした別のタイトルで、中央に2行のテキスト。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:229
+#: ../titles.rst:243
 msgid "Gold Bottom"
 msgstr "ゴールドボトム"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:230
+#: ../titles.rst:244
 msgid "Gold title positioned at the bottom of the screen."
 msgstr "画面下部に配置されたゴールドのタイトル。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:231
+#: ../titles.rst:245
 msgid "Gold Top"
 msgstr "ゴールドトップ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:232
+#: ../titles.rst:246
 msgid "Gold title positioned at the top of the screen."
 msgstr "画面上部に配置されたゴールドのタイトル。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:233
+#: ../titles.rst:247
 msgid "Gray Box 1"
 msgstr "グレーボックス 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:234
+#: ../titles.rst:248
 msgid ""
 "A simple gray box for highlighting text (one line of text, top-left "
 "aligned)."
 msgstr "テキストを強調するためのシンプルなグレーボックス（1行テキスト、左上揃え）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:235
+#: ../titles.rst:249
 msgid "Gray Box 2"
 msgstr "グレーボックス 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:236
+#: ../titles.rst:250
 msgid ""
 "A simple gray box for highlighting text (two lins of text, top-left "
 "aligned)."
 msgstr "テキストを強調するためのシンプルなグレーボックス（2行テキスト、左上揃え）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:237
+#: ../titles.rst:251
 msgid "Gray Box 3"
 msgstr "グレーボックス 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:238
+#: ../titles.rst:252
 msgid ""
 "A simple gray box for highlighting text (one line of text, bottom-right "
 "aligned)."
 msgstr "テキストを強調表示するためのシンプルなグレーのボックス（一行のテキスト、右下揃え）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:239
+#: ../titles.rst:253
 msgid "Gray Box 4"
 msgstr "グレーボックス 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:240
+#: ../titles.rst:254
 msgid ""
 "A simple gray box for highlighting text (two lines of text, bottom-right "
 "aligned)."
 msgstr "テキストを強調表示するためのシンプルなグレーのボックス（二行のテキスト、右下揃え）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:241
+#: ../titles.rst:255
 msgid "Header 1"
 msgstr "ヘッダー 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:242
+#: ../titles.rst:256
 msgid "A header bar for titles or section headers (top-left aligned)."
 msgstr "タイトルやセクションヘッダー用のヘッダーバー（左上揃え）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:243
+#: ../titles.rst:257
 msgid "Header 2"
 msgstr "ヘッダー 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:244
+#: ../titles.rst:258
 msgid "A header bar for titles or section headers (center aligned)."
 msgstr "タイトルやセクションヘッダー用のヘッダーバー（中央揃え）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:245
+#: ../titles.rst:259
 msgid "Header 3"
 msgstr "ヘッダー 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:246
+#: ../titles.rst:260
 msgid "A header bar for titles or section headers (top-right aligned)."
 msgstr "タイトルやセクションヘッダー用のヘッダーバー（右上揃え）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:247
+#: ../titles.rst:261
 msgid "OpenShot"
 msgstr "OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:248
+#: ../titles.rst:262
 msgid "A title featuring OpenShot branding."
 msgstr "OpenShot ブランディングを特徴とするタイトルです。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:249
+#: ../titles.rst:263
 msgid "Oval 1"
 msgstr "オーバル 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:250
+#: ../titles.rst:264
 msgid "An oval shape for highlighting or decorative purposes, text centered."
 msgstr "強調表示や装飾用の楕円形、テキストは中央揃え。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:251
+#: ../titles.rst:265
 msgid "Oval 2"
 msgstr "オーバル 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:252
+#: ../titles.rst:266
 msgid "Another oval design with a different style, text centered."
 msgstr "別のスタイルの楕円形デザイン、テキストは中央揃え。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:253
+#: ../titles.rst:267
 msgid "Oval 3"
 msgstr "オーバル 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:254
+#: ../titles.rst:268
 msgid ""
 "Another oval design with two-lines of text, one at the top, one at the "
 "bottom."
 msgstr "上下に一行ずつテキストがある別の楕円形デザイン。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:255
+#: ../titles.rst:269
 msgid "Oval 4"
 msgstr "オーバル 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:256
+#: ../titles.rst:270
 msgid "Yet another oval design, with text centered plus refection."
 msgstr "テキストが中央揃えで反射効果のある別の楕円形デザイン。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:257
+#: ../titles.rst:271
 msgid "Post it"
 msgstr "ポストイット"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:258
+#: ../titles.rst:272
 msgid "Mimics a sticky note for annotations or reminders."
 msgstr "注釈やリマインダー用の付箋を模したデザイン。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:259
+#: ../titles.rst:273
 msgid "Ribbon 1"
 msgstr "リボン 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:260
+#: ../titles.rst:274
 msgid "A ribbon graphic with text."
 msgstr "テキスト付きのリボングラフィック。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:261
+#: ../titles.rst:275
 msgid "Ribbon 2"
 msgstr "リボン 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:262
+#: ../titles.rst:276
 msgid "Another ribbon design with text."
 msgstr "テキスト付きの別のリボンデザイン。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:263
+#: ../titles.rst:277
 msgid "Ribbon 3"
 msgstr "リボン 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:264
+#: ../titles.rst:278
 msgid "A third variation of a ribbon design with text."
 msgstr "テキスト付きリボンデザインの3番目のバリエーション。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:265
+#: ../titles.rst:279
 msgid "Smoke 1"
 msgstr "スモーク 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:266
+#: ../titles.rst:280
 msgid "A title with smoke effects for a dramatic look."
 msgstr "ドラマチックな見た目のスモーク効果付きタイトル。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:267
+#: ../titles.rst:281
 msgid "Smoke 2"
 msgstr "スモーク 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:268
+#: ../titles.rst:282
 msgid "Another smoke design with a different style."
 msgstr "別のスタイルのスモークデザイン。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:269
+#: ../titles.rst:283
 msgid "Smoke 3"
 msgstr "スモーク 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:270
+#: ../titles.rst:284
 msgid "A third variation of smoke effects."
 msgstr "スモーク効果の3番目のバリエーション。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:271
+#: ../titles.rst:285
 msgid "Solid Color"
 msgstr "単色"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:272
+#: ../titles.rst:286
 msgid "A full-screen color background for various uses."
 msgstr "さまざまな用途の全画面カラーバックグラウンド。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:273
+#: ../titles.rst:287
 msgid "Standard 1"
 msgstr "スタンダード 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:274
+#: ../titles.rst:288
 msgid "A standard title design for general purposes (two lines centered)."
 msgstr "一般用途向けの標準的なタイトルデザイン（中央揃えの2行）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:275
+#: ../titles.rst:289
 msgid "Standard 2"
 msgstr "スタンダード 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:276
+#: ../titles.rst:290
 msgid ""
 "Another standard title with a different style (one line of text plus "
 "reflection)."
 msgstr "別のスタイルの標準タイトル（テキスト1行＋反射効果）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:277
+#: ../titles.rst:291
 msgid "Standard 3"
 msgstr "スタンダード 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:278
+#: ../titles.rst:292
 msgid "A third variation of a standard title (three lines of text)."
 msgstr "標準タイトルの3番目のバリエーション（テキスト3行）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:279
+#: ../titles.rst:293
 msgid "Standard 4"
 msgstr "スタンダード 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:280
+#: ../titles.rst:294
 msgid "Yet another standard title design (four lines of text)."
 msgstr "さらに別の標準タイトルデザイン（テキスト4行）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:281
+#: ../titles.rst:295
 msgid "Sunset"
 msgstr "サンセット"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:282
+#: ../titles.rst:296
 msgid "A title with sunset gradient for a warm, end-of-day theme."
 msgstr "暖かく一日の終わりを感じさせるサンセットグラデーションのタイトル。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:283
+#: ../titles.rst:297
 msgid "TV Rating"
 msgstr "テレビ番組のレーティング"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:284
+#: ../titles.rst:298
 msgid ""
 "Displays TV ratings badge such as \"G\" and \"PG\" (for the corner of the "
 "screen)."
 msgstr "画面の隅に「G」や「PG」などのテレビ番組レーティングバッジを表示。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:288
+#: ../titles.rst:302
 msgid "Custom Title Templates"
 msgstr "カスタムタイトルテンプレート"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:289
+#: ../titles.rst:303
 msgid ""
 "OpenShot can use any vector SVG image file as a custom title template in the"
 " :guilabel:`Title Editor` dialog. Just add an SVG image file to your "
@@ -972,7 +993,7 @@ msgstr ""
 "を選択することもできます。"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/titles.rst:293
+#: ../titles.rst:307
 msgid ""
 "Note: These SVG templates are only used by the :guilabel:`Title Editor` "
 "dialog, and not :guilabel:`Animated Title` dialog."
@@ -981,12 +1002,12 @@ msgstr ""
 ":guilabel:`アニメーションタイトル` ダイアログでは使用されません。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:298
+#: ../titles.rst:312
 msgid "3D Animated Titles"
 msgstr "3Dアニメーションタイトル"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:299
+#: ../titles.rst:313
 msgid ""
 "Adding a 3D animated title is just as easy, using our **Animated Title** "
 "dialog. Use the Title menu (located in the main menu of OpenShot) to launch "
@@ -1001,32 +1022,32 @@ msgstr ""
 ":ref:`blender_install_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:308
+#: ../titles.rst:322
 msgid "Choose from any available 3D title templates"
 msgstr "利用可能な3Dタイトルテンプレートから選択"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:310
+#: ../titles.rst:324
 msgid "Change the text, colors, and advanced properties"
 msgstr "テキスト、色、詳細設定を変更"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:311
+#: ../titles.rst:325
 msgid "Render"
 msgstr "レンダー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:311
+#: ../titles.rst:325
 msgid "Render the 3D animation, and add it to your project"
 msgstr "3Dアニメーションをレンダーしてプロジェクトに追加"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:315
+#: ../titles.rst:329
 msgid "3D Animated Templates"
 msgstr "3Dアニメーションテンプレート"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:317
+#: ../titles.rst:331
 msgid ""
 "OpenShot includes a variety of 3D animated templates that can be used to add"
 " dynamic and engaging elements to your video projects. Below is a table "
@@ -1035,227 +1056,227 @@ msgstr ""
 "OpenShotには、動画プロジェクトに動的で魅力的な要素を追加できるさまざまな3Dアニメーションテンプレートが含まれています。以下は利用可能なテンプレートとその説明の一覧表です："
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:324
+#: ../titles.rst:338
 msgid "Template Name"
 msgstr "テンプレート名"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:326
+#: ../titles.rst:340
 msgid "Blinds (Two Titles)"
 msgstr "ブラインド（2つのタイトル）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:327
+#: ../titles.rst:341
 msgid "An animation featuring a blinds effect."
 msgstr "ブラインド効果を特徴とするアニメーション。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:328
+#: ../titles.rst:342
 msgid "Blur"
 msgstr "ブラー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:329
+#: ../titles.rst:343
 msgid ""
 "A template that blurs text in and out, providing a smooth transition effect."
 msgstr "テキストをぼかして表示・非表示にする、滑らかなトランジション効果のテンプレート。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:330
+#: ../titles.rst:344
 msgid "Color Tiles"
 msgstr "カラータイル"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:331
+#: ../titles.rst:345
 msgid ""
 "An animation with changing colors, suitable for vibrant and dynamic titles."
 msgstr "色が変化するアニメーションで、鮮やかで動的なタイトルに適しています。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:332
+#: ../titles.rst:346
 msgid "Dissolving Text"
 msgstr "溶解テキスト"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:333
+#: ../titles.rst:347
 msgid ""
 "A dissolve effect that turns any text into particles which get blown away by"
 " the wind."
 msgstr "テキストを粒子に分解し、風で吹き飛ばす溶解効果。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:334
+#: ../titles.rst:348
 msgid "World Map"
 msgstr "ワールドマップ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:335
+#: ../titles.rst:349
 msgid "A template featuring a rotating Earth between 2 locations."
 msgstr "2つの地点間で地球が回転するテンプレート。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:336
+#: ../titles.rst:350
 msgid "Exploding Text"
 msgstr "爆発するテキスト"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:337
+#: ../titles.rst:351
 msgid ""
 "An animation where the title explode into pieces, adding dramatic impact."
 msgstr "タイトルが破片に爆発するアニメーションで、劇的な効果を加えます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:338
+#: ../titles.rst:352
 msgid "Fly Towards Camera"
 msgstr "カメラに向かって飛ぶ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:339
+#: ../titles.rst:353
 msgid "A fly-by animation with a single title zooming past the screen."
 msgstr "画面を通り過ぎる単一のタイトルのフライバイアニメーション。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:340
+#: ../titles.rst:354
 msgid "Fly Towards Camera (Two Titles)"
 msgstr "カメラに向かって飛ぶ（2つのタイトル）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:341
+#: ../titles.rst:355
 msgid "Similar to Fly By 1, but with two titles flying by."
 msgstr "Fly By 1に似ていますが、2つのタイトルが飛びます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:342
+#: ../titles.rst:356
 msgid "Glare"
 msgstr "グレア"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:343
+#: ../titles.rst:357
 msgid "An animation with a glare effect, adding a bright, reflective look."
 msgstr "明るく反射する外観を加えるグレア効果のアニメーション。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:344
+#: ../titles.rst:358
 msgid "Glass Slider"
 msgstr "ガラススライダー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:345
+#: ../titles.rst:359
 msgid "A sliding glass effect, providing a modern and sleek transition."
 msgstr "モダンで洗練されたトランジションを提供するスライドするガラス効果。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:346
+#: ../titles.rst:360
 msgid "Lens Flare"
 msgstr "レンズフレア"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:347
+#: ../titles.rst:361
 msgid "An animation featuring a lens flare, adding a cinematic touch."
 msgstr "映画的な効果を加えるレンズフレアを特徴としたアニメーション。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:348
+#: ../titles.rst:362
 msgid "Magic Wand"
 msgstr "魔法の杖"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:349
+#: ../titles.rst:363
 msgid "A whimsical magic wand effect, ideal for magical or fantasy themes."
 msgstr "魔法やファンタジーのテーマに最適な風変わりな魔法の杖効果。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:350
+#: ../titles.rst:364
 msgid "Neon Curves"
 msgstr "ネオンクルーブ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:351
+#: ../titles.rst:365
 msgid "An animation with neon curves, creating a futuristic and vibrant look."
 msgstr "未来的で鮮やかな外観を作り出すネオンクルーブのアニメーション。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:352
+#: ../titles.rst:366
 msgid "Picture Frames (4 pictures)"
 msgstr "写真フレーム（4枚の写真）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:353
+#: ../titles.rst:367
 msgid ""
 "A template featuring four picture frames, suitable for showcasing images or "
 "video clips."
 msgstr "画像やビデオクリップの表示に適した4つの写真フレームを特徴とするテンプレート。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:354
+#: ../titles.rst:368
 msgid "Rotate 360"
 msgstr "360度回転"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:355
+#: ../titles.rst:369
 msgid "A 360-degree rotation effect, providing a dynamic title animation."
 msgstr "動的なタイトルアニメーションを提供する360度回転効果。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:356
+#: ../titles.rst:370
 msgid "Slide Left to Right"
 msgstr "左から右へのスライド"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:357
+#: ../titles.rst:371
 msgid "A sliding effect where titles move from left to right."
 msgstr "タイトルが左から右に移動するスライド効果。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:358
+#: ../titles.rst:372
 msgid "Snow"
 msgstr "雪"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:359
+#: ../titles.rst:373
 msgid ""
 "An animation with falling snow particles, perfect for winter or holiday "
 "themes."
 msgstr "冬や休日のテーマに最適な降る雪の粒子のアニメーション。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:360
+#: ../titles.rst:374
 msgid "Space Movie Intro"
 msgstr "宇宙映画のイントロ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:361
+#: ../titles.rst:375
 msgid "A cinematic space-themed intro, ideal for epic or sci-fi projects."
 msgstr "壮大なまたはSFプロジェクトに最適な映画的な宇宙テーマのイントロ。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:362
+#: ../titles.rst:376
 msgid "Wireframe Text"
 msgstr "ワイヤーフレームテキスト"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:363
+#: ../titles.rst:377
 msgid "An animation with wireframe text, adding a technical or digital look."
 msgstr "技術的またはデジタルな外観を加えるワイヤーフレームテキストのアニメーション。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:364
+#: ../titles.rst:378
 msgid "Zoom to Clapboard"
 msgstr "クラップボードへのズーム"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:365
+#: ../titles.rst:379
 msgid ""
 "A zoom title with a clapboard, perfect for film or video production themes."
 msgstr "映画やビデオ制作のテーマに最適なクラップボード付きのズームタイトル。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:368
+#: ../titles.rst:382
 msgid "Importing Text"
 msgstr "テキストのインポート"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:370
+#: ../titles.rst:384
 msgid ""
 "You can generate text & titles in many different programs, such as Blender, "
 "Inkscape, Krita, Gimp, etc... Before you can import text into OpenShot, you "
@@ -1266,7 +1287,7 @@ msgstr ""
 " **透明な背景** と\\ **アルファ** チャンネルを含む互換性のある画像形式でテキストをエクスポートする必要があります。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:374
+#: ../titles.rst:388
 msgid ""
 "The ``SVG`` format is a great choice for vector graphics (curves, shapes, "
 "text effects and paths), however it is **not** always 100% compatible with "
@@ -1282,7 +1303,7 @@ msgstr ""
 "形式の使用を推奨します。透明な背景とアルファチャンネルは、テキストが下のタイムライン上のビデオや画像を覆わないようにするためにOpenShotで必要です。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:379
+#: ../titles.rst:393
 msgid ""
 "For information on importing animated sequences into OpenShot, please see "
 ":ref:`animation_image_seq_ref`."
@@ -1291,12 +1312,12 @@ msgstr ""
 "を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:382
+#: ../titles.rst:396
 msgid "Installing Inkscape"
 msgstr "Inkscapeのインストール"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:384
+#: ../titles.rst:398
 msgid ""
 "The :guilabel:`Advanced Editor` feature in the :guilabel:`Title Editor` "
 "dialog requires the latest version of Inkscape "
@@ -1310,12 +1331,12 @@ msgstr ""
 "タブを参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:391
+#: ../titles.rst:405
 msgid "Installing Blender"
 msgstr "Blenderのインストール"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/titles.rst:393
+#: ../titles.rst:407
 msgid ""
 "The :guilabel:`Animated Title` feature in OpenShot requires the latest "
 "version of Blender (https://www.blender.org/download/) be installed and the "
@@ -1331,15 +1352,62 @@ msgstr ""
 "Editorと互換性がありません。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:399
+#: ../titles.rst:413
 msgid ""
 "For a detailed guide on how to install these dependencies, see `Blender & "
 "Inkscape Guide <https://github.com/OpenShot/openshot-qt/wiki/Blender-and-"
 "Inkscape-Guide>`_."
 msgstr ""
-"これらの依存関係のインストール方法の詳細なガイドについては、`Blender & Inkscape Guide "
+"これらの依存関係のインストール方法の詳細なガイドについては、 `Blender & Inkscape Guide "
 "<https://github.com/OpenShot/openshot-qt/wiki/Blender-and-Inkscape-Guide>`_ "
 "を参照してください。"
+
+#~ msgid ""
+#~ "Adding text overlays, lower thirds, and titles is an important aspect of "
+#~ "video editing, and OpenShot comes with an easy-to-use Title Editor. Use the "
+#~ "Title menu (located in the main menu of OpenShot) to launch the Title "
+#~ "Editor. You can also use the keyboard shortcut :kbd:`Ctrl+T`."
+#~ msgstr ""
+#~ "テキストオーバーレイ、ローワーサード、タイトルの追加はビデオ編集の重要な要素であり、OpenShot "
+#~ "には使いやすいタイトルエディターが付属しています。タイトルメニュー（OpenShot "
+#~ "のメインメニューにあります）を使ってタイトルエディターを起動してください。また、キーボードショートカット :kbd:`Ctrl+T` も使用できます。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Titles are simply vector image files with transparent backgrounds "
+#~ "(``*.svg``). OpenShot comes with many easy-to-use templates, but you can "
+#~ "also create your own or import new templates into OpenShot. These templates "
+#~ "allow you to quickly change the text, font, size, color, and background "
+#~ "color. You can also launch an advanced, external SVG editor for further "
+#~ "customizations (if needed). Once the title is added to your project, drag "
+#~ "and drop the title on a Track above a video clip. The transparent background"
+#~ " will allow the video below to appear behind the text."
+#~ msgstr ""
+#~ "タイトルは透明な背景を持つベクター画像ファイル（\\ ``*.svg`` "
+#~ "）です。OpenShotには多くの使いやすいテンプレートが付属していますが、自分で作成したり新しいテンプレートをOpenShotにインポートすることもできます。これらのテンプレートを使うと、テキスト、フォント、サイズ、色、背景色を素早く変更できます。必要に応じて、高度な外部SVGエディターを起動してさらにカスタマイズすることも可能です。タイトルをプロジェクトに追加したら、ビデオクリップの上のトラックにドラッグ＆ドロップしてください。透明な背景により、テキストの背後にビデオが表示されます。"
+
+#~ msgid ""
+#~ "To edit an existing text, double-click it in the preview, select its clip "
+#~ "and press :kbd:`Enter`, or right-click the clip and choose **Text → Edit "
+#~ "Text**. All of its text is selected, so typing replaces it. Starting "
+#~ "playback or seeking ends editing without keeping unfinished changes, so "
+#~ "press :kbd:`Enter` first to keep them."
+#~ msgstr ""
+#~ "既存のテキストを編集するには、プレビューでダブルクリックするか、クリップを選択して :kbd:`Enter` を押すか、クリップを右クリックして "
+#~ "**Text → Edit Text** "
+#~ "を選択します。テキスト全体が選択されるので、入力すると置き換わります。再生やシークを開始すると未保存の変更は破棄されるため、変更を保存するには先に "
+#~ ":kbd:`Enter` を押してください。"
+
+#~ msgid ""
+#~ "The **Title** editor (SVG templates and animated titles) and **Captions** "
+#~ "(timed subtitles) remain available for more elaborate designs."
+#~ msgstr ""
+#~ "**Title**\\ エディター（SVGテンプレートおよびアニメーションタイトル）と\\ **Captions**\\ "
+#~ "（タイムド字幕）は、より凝ったデザインのために引き続き利用可能です。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Overview"
+#~ msgstr "概要"
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

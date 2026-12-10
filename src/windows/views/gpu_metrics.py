@@ -28,10 +28,11 @@ class GpuSegments(QWidget):
             summary = _('GPU measurements are unavailable.')
         else:
             summary = ' · '.join('%s %s' % pair for pair in zip(labels, values))
-        text = '\n'.join((
-            _('GPU acceleration'), summary,
-            _('Green: GPU · Amber: CPU involved · Gray: not measured'),
-        ))
+        lines = [_('GPU acceleration'), summary,
+                 _('Green: GPU · Amber: CPU involved · Gray: not measured')]
+        if self.raw.get('device'):
+            lines.insert(1, _('GPU: %s') % self.raw['device'])
+        text = '\n'.join(lines)
         if self.raw.get('upload_failures'):
             text += '\n' + _('Some GPU work could not be completed.')
         self.setToolTip(text)
@@ -136,6 +137,12 @@ class GpuMetricsDock(QDockWidget):
         layout = QVBoxLayout(panel)
         layout.setContentsMargins(20, 18, 20, 20)
         layout.setSpacing(15)
+        self.device = QLabel(panel)
+        self.device.setWordWrap(True)
+        self.device.setTextFormat(Qt.PlainText)
+        self.device.setStyleSheet('font-weight: 600;')
+        self.device.setToolTip(translate('The GPU that OpenShot uses through Vulkan'))
+        layout.addWidget(self.device)
         top = QHBoxLayout()
         subtitle = QLabel(translate('Observed GPU work'), panel)
         subtitle.setStyleSheet('color: palette(mid); font-size: 11px;')
@@ -251,6 +258,8 @@ class GpuMetricsDock(QDockWidget):
         available = raw.get('native_available', True)
         self.notice.setText(self.translate('Native work counters are unavailable in the loaded library. Rebuild libopenshot and restart OpenShot. Display measurements remain available.'))
         self.notice.setVisible(not available)
+        self.device.setText(raw.get('device') or '')
+        self.device.setVisible(bool(raw.get('device')))
         for widget, row in zip(self.stage_rows, stages(raw)):
             widget.set_stage(row)
         self.encode_row.set_stage(stages(raw, exporting=True)[3])

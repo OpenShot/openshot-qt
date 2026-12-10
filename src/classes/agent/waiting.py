@@ -1,6 +1,6 @@
 """
  @file
- @brief Client-side export waiting; never blocks the editor's Qt event loop.
+ @brief Client-side job waiting; never blocks the editor's Qt event loop.
 
  @section LICENSE
 
@@ -28,7 +28,10 @@ import time
 from .protocol import CommandError
 
 
-def wait_for_export(record, result, request, request_timeout, wait_timeout):
+def wait_for_export(record, result, request, request_timeout, wait_timeout, kind="export"):
+    status_method = "file.optimize.status" if kind == "optimize" else "export.status"
+    id_field = "id" if kind == "optimize" else "job_id"
+    status_command = "file optimize-status" if kind == "optimize" else "export status"
     started = time.monotonic()
     deadline = started + wait_timeout
     polls = 0
@@ -39,19 +42,19 @@ def wait_for_export(record, result, request, request_timeout, wait_timeout):
         if state == 'completed':
             result['wait'] = metrics
             return result
-        if state in ('failed', 'cancelled'):
-            raise CommandError('export_' + state, job.get('error') or 'Export ' + state,
+        if state in ('failed', 'cancelled', 'not_started'):
+            raise CommandError(kind + '_' + state, job.get('error') or kind.title() + ' ' + state,
                                dict(job, wait=metrics))
         remaining = deadline - time.monotonic()
         if remaining <= 0:
-            raise CommandError('wait_timeout', 'Export is still running. Inspect with export status {} --wait; do not start it again.'.format(job['job_id']),
+            raise CommandError('wait_timeout', 'Job is still running. Inspect with {} {} --wait; do not start it again.'.format(status_command, job['job_id']),
                                dict(job, wait=metrics))
         time.sleep(min(0.5, remaining))
         remaining = deadline - time.monotonic()
         if remaining > 0:
             polls += 1
             try:
-                result = request(record, 'export.status', {'job_id': job['job_id']}, min(request_timeout, remaining))
+                result = request(record, status_method, {id_field: job['job_id']}, min(request_timeout, remaining))
             except CommandError as exc:
-                raise CommandError(exc.code, str(exc) + ' Resume with export status {} --wait; do not start another export.'.format(job['job_id']),
+                raise CommandError(exc.code, str(exc) + ' Resume with {} {} --wait; do not start another job.'.format(status_command, job['job_id']),
                                    dict(job, cause=exc.details, wait={'seconds': round(time.monotonic()-started, 3), 'status_requests': polls})) from exc

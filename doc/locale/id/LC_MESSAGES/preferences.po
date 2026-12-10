@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:23
+#: ../preferences.rst:23
 msgid "Preferences"
 msgstr "Preferensi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:25
+#: ../preferences.rst:25
 msgid ""
 "The Preferences window contains many important settings and configuration "
 "options for OpenShot. They can be found in the top menu under "
@@ -38,7 +38,7 @@ msgstr ""
 "untuk dimulai ulang setelah perubahan Anda diterapkan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:29
+#: ../preferences.rst:29
 msgid ""
 "NOTE: Some features such as `Animated Titles` and `external SVG editing` "
 "require setting the paths for **Blender** and **Inkscape** under the General"
@@ -52,12 +52,12 @@ msgstr ""
 "Preview."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:36
+#: ../preferences.rst:36
 msgid "General"
 msgstr "Umum"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:40
+#: ../preferences.rst:40
 msgid ""
 "The General tab of the Preferences window allows you to modify the settings "
 "that apply to OpenShot as a whole."
@@ -66,70 +66,63 @@ msgstr ""
 "berlaku untuk OpenShot secara keseluruhan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:46 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:191
-#: ../doc/preferences.rst:248 ../doc/preferences.rst:295
-#: ../doc/preferences.rst:325 ../doc/preferences.rst:381
-#: ../doc/preferences.rst:420
+#: ../preferences.rst:46 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:195 ../preferences.rst:252 ../preferences.rst:335
+#: ../preferences.rst:370 ../preferences.rst:464 ../preferences.rst:503
 msgid "Setting"
 msgstr "Pengaturan"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:47 ../doc/preferences.rst:50
-#: ../doc/preferences.rst:109 ../doc/preferences.rst:111
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:172
-#: ../doc/preferences.rst:192 ../doc/preferences.rst:248
-#: ../doc/preferences.rst:421
+#: ../preferences.rst:47 ../preferences.rst:50 ../preferences.rst:109
+#: ../preferences.rst:112 ../preferences.rst:171 ../preferences.rst:173
+#: ../preferences.rst:196 ../preferences.rst:252 ../preferences.rst:504
 msgid "Default"
 msgstr "Default"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:48 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:193
-#: ../doc/preferences.rst:295 ../doc/preferences.rst:326
-#: ../doc/preferences.rst:381 ../doc/preferences.rst:401
-#: ../doc/preferences.rst:422
+#: ../preferences.rst:48 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:197 ../preferences.rst:335 ../preferences.rst:371
+#: ../preferences.rst:464 ../preferences.rst:484 ../preferences.rst:505
 msgid "Description"
 msgstr "Deskripsi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:49
+#: ../preferences.rst:49
 msgid "Language"
 msgstr "Bahasa"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:51
+#: ../preferences.rst:51
 msgid "Choose your preferred language for OpenShot menus and windows"
 msgstr "Pilih bahasa yang Anda inginkan untuk menu dan jendela OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:52
+#: ../preferences.rst:52
 msgid "Default Theme"
 msgstr "Tema Default"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:53
+#: ../preferences.rst:53
 msgid "Cosmic Dusk"
 msgstr "Senja Kosmik"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:54
-#, fuzzy
+#: ../preferences.rst:54
 msgid "Choose your theme for OpenShot"
-msgstr "Pilih tema untuk OpenShot, bisa Light, Dark, atau None"
+msgstr "Pilih tema Anda untuk OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:55
+#: ../preferences.rst:55
 msgid "User Interface Scale"
 msgstr "Skala Antarmuka Pengguna"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:56
+#: ../preferences.rst:56
 msgid "100%"
 msgstr "100%"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:57
+#: ../preferences.rst:57
 msgid ""
 "Choose a preset UI scaling factor for larger or smaller interface elements"
 msgstr ""
@@ -137,60 +130,57 @@ msgstr ""
 "lebih besar atau lebih kecil"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:58
-#, fuzzy
+#: ../preferences.rst:58
 msgid "Default Profile"
-msgstr "Profil Video Default"
+msgstr "Profil Default"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:59
-#, fuzzy
+#: ../preferences.rst:59
 msgid "HD 720p 30 fps"
-msgstr "HD 720P 30 fps"
+msgstr "HD 720p 30 fps"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:60
-#, fuzzy
+#: ../preferences.rst:60
 msgid "Select the default profile for new projects and exports"
-msgstr "Pilih profil untuk default Pratinjau dan Ekspor"
+msgstr "Pilih profil default untuk proyek baru dan ekspor"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:61
+#: ../preferences.rst:61
 msgid "Blender Command (path)"
 msgstr "Perintah Blender (jalur)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:62
+#: ../preferences.rst:62
 msgid "blender"
 msgstr "blender"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:63
+#: ../preferences.rst:63
 msgid "The path to the binary for Blender (version 5.0+)"
 msgstr "Jalur ke binary untuk Blender (versi 5.0+)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:64
+#: ../preferences.rst:64
 msgid "Advanced Title Editor (path)"
 msgstr "Editor Judul Lanjutan (jalur)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:65
+#: ../preferences.rst:65
 msgid "inkscape"
 msgstr "inkscape"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:66
+#: ../preferences.rst:66
 msgid "The path to the binary for Inkscape"
 msgstr "Jalur ke binary untuk Inkscape"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:69
+#: ../preferences.rst:69
 msgid "Themes"
 msgstr "Tema"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:70
+#: ../preferences.rst:70
 msgid ""
 "OpenShot comes with 3 standard themes, which change the look and feel of the"
 " program."
@@ -199,8 +189,7 @@ msgstr ""
 "program."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:72
-#, fuzzy
+#: ../preferences.rst:72
 msgid ""
 "**Cosmic Dusk:** [Default Theme] A bluish theme with a more modern UI "
 "design, enhancing the visual aesthetics of the editor. This theme features "
@@ -208,14 +197,14 @@ msgid ""
 "feel. It combines modern aesthetics with functionality, offering a fresh and"
 " visually appealing workspace for video editing."
 msgstr ""
-"**Cosmic Dusk:** Tema kebiruan dengan desain UI yang lebih modern, "
-"meningkatkan estetika visual editor. Tema ini menampilkan nuansa biru dan "
-"ungu, memberikan antarmuka nuansa kontemporer dan dinamis. Menggabungkan "
-"estetika modern dengan fungsionalitas, menawarkan ruang kerja yang segar dan"
-" menarik secara visual untuk pengeditan video."
+"**Cosmic Dusk:** [Tema Default] Tema kebiruan dengan desain UI yang lebih "
+"modern, meningkatkan estetika visual editor. Tema ini menampilkan nuansa "
+"biru dan ungu, memberikan antarmuka kesan kontemporer dan dinamis. "
+"Menggabungkan estetika modern dengan fungsionalitas, menawarkan ruang kerja "
+"yang segar dan menarik secara visual untuk pengeditan video."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:73
+#: ../preferences.rst:73
 msgid ""
 "**Humanity Dark:** A dark theme with dark gray tones, providing a modern and"
 " sleek look. This theme is designed for users who prefer working in low-"
@@ -230,7 +219,7 @@ msgstr ""
 "dan ketegangan mata, membuatnya cocok untuk sesi pengeditan yang panjang."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:74
+#: ../preferences.rst:74
 msgid ""
 "**Retro:** A light theme that offers a classic and clean appearance. This "
 "theme uses light gray and white tones, making it ideal for users who prefer "
@@ -243,12 +232,12 @@ msgstr ""
 "tradisional yang nyaman di mata, terutama di lingkungan yang terang."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:79
+#: ../preferences.rst:79
 msgid "Restoring Defaults"
 msgstr "Mengembalikan ke Default"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:80
+#: ../preferences.rst:80
 msgid ""
 "In OpenShot, each preferences category (or tab) in the Preferences window "
 "has a **Restore Defaults** button that allows you to easily reset the values"
@@ -264,7 +253,7 @@ msgstr ""
 "lainnya."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:84
+#: ../preferences.rst:84
 msgid ""
 "**Where to Find the Restore Defaults Button:** Each category or tab in the "
 "Preferences window has a **Restore Defaults** button located in the bottom "
@@ -279,7 +268,7 @@ msgstr ""
 "bertuliskan **Restore Defaults: Keyboard**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:89
+#: ../preferences.rst:89
 msgid ""
 "**How It Works:** Only the settings in the currently selected category will "
 "be restored to their default values. This selective restoration makes it "
@@ -290,7 +279,7 @@ msgstr ""
 "untuk mengatur ulang preferensi tertentu tanpa memengaruhi yang lain."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:93
+#: ../preferences.rst:93
 msgid ""
 "**Tip for Beginners:** - If you're not sure about a change you've made in a "
 "particular category, don’t hesitate to use the **Restore Defaults** button. "
@@ -304,11 +293,11 @@ msgstr ""
 "pengaturan keseluruhan Anda."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:99
+#: ../preferences.rst:99
 msgid "Timeline"
 msgstr "Garis Waktu"
 
-#: ../doc/preferences.rst:103
+#: ../preferences.rst:103
 msgid ""
 "The Timeline tab controls default timeline behavior and clip/transition "
 "insertion defaults."
@@ -316,93 +305,103 @@ msgstr ""
 "Tab Timeline mengontrol perilaku timeline default dan pengaturan default "
 "penyisipan klip/transisi."
 
-#: ../doc/preferences.rst:111 ../doc/preferences.rst:128
+#: ../preferences.rst:111
+msgid "Default Number of Tracks"
+msgstr "Jumlah Trek Default"
+
+#: ../preferences.rst:111
+msgid "5"
+msgstr "5"
+
+#: ../preferences.rst:111
+msgid "Number of tracks in a new project"
+msgstr "Jumlah trek dalam proyek baru"
+
+#: ../preferences.rst:112 ../preferences.rst:129
 msgid "Track Size"
 msgstr "Ukuran Trek"
 
-#: ../doc/preferences.rst:111
+#: ../preferences.rst:112
 msgid "Theme-specific track sizing: Minimal, Compact, Default, or Relaxed"
 msgstr "Ukuran trek khusus tema: Minimal, Kompak, Default, atau Santai"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail Style"
 msgstr "Gaya Thumbnail"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Entire Clip"
 msgstr "Seluruh Klip"
 
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail density for the timeline"
 msgstr "Kepadatan thumbnail untuk timeline"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Image Length (seconds)"
 msgstr "Durasi Gambar (detik)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113 ../doc/preferences.rst:114
+#: ../preferences.rst:114 ../preferences.rst:115
 msgid "10.00"
 msgstr "10.00"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Default duration for still images added to the timeline"
 msgstr "Durasi default untuk gambar diam yang ditambahkan ke garis waktu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
-#, fuzzy
+#: ../preferences.rst:115
 msgid "Transition Length (seconds)"
-msgstr "Durasi Gambar (detik)"
+msgstr "Durasi Transisi (detik)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
+#: ../preferences.rst:115
 msgid "Default duration for newly added transitions"
 msgstr "Durasi default untuk transisi yang baru ditambahkan"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Waveform Samples (per second)"
 msgstr "Sampel Gelombang (per detik)"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "200"
 msgstr "200"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Detail stored for new peak/RMS timeline waveforms (20–400)"
 msgstr ""
 "Detail yang disimpan untuk gelombang puncak/RMS timeline baru (20–400)"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Auto Keyframes on Startup"
 msgstr "Keyframe Otomatis saat Memulai"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:116 ../doc/preferences.rst:117
-#: ../doc/preferences.rst:250 ../doc/preferences.rst:433
-#: ../doc/preferences.rst:439
+#: ../preferences.rst:117 ../preferences.rst:118 ../preferences.rst:254
+#: ../preferences.rst:516 ../preferences.rst:522
 msgid "Enabled"
 msgstr "Diaktifkan"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Start OpenShot with automatic keyframing enabled"
 msgstr "Mulai OpenShot dengan keyframe otomatis diaktifkan"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Auto-Transition (overlap clips)"
 msgstr "Transisi Otomatis (tumpang tindih klip)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Automatically create transitions when clips overlap"
 msgstr "Buat transisi secara otomatis saat klip tumpang tindih"
 
-#: ../doc/preferences.rst:120
+#: ../preferences.rst:121
 msgid ""
 "**Auto Keyframes on Startup** chooses whether your edits automatically "
 "create keyframes when OpenShot opens. Turn it off if you prefer to place "
@@ -417,7 +416,7 @@ msgstr ""
 "di timeline untuk mengganti mode saat mengedit tanpa mengubah preferensi "
 "saat memulai."
 
-#: ../doc/preferences.rst:130
+#: ../preferences.rst:131
 msgid ""
 "Choose **Preferences → Timeline → Track Size** to control how many tracks "
 "fit vertically in the timeline:"
@@ -425,7 +424,7 @@ msgstr ""
 "Pilih **Preferensi → Timeline → Ukuran Trek** untuk mengatur berapa banyak "
 "trek yang muat secara vertikal di timeline:"
 
-#: ../doc/preferences.rst:133
+#: ../preferences.rst:134
 msgid ""
 "**Minimal:** Fit the most tracks on screen, useful for large projects with "
 "many video, audio, and overlay layers."
@@ -433,7 +432,7 @@ msgstr ""
 "**Minimal:** Memuat trek terbanyak di layar, berguna untuk proyek besar "
 "dengan banyak lapisan video, audio, dan overlay."
 
-#: ../doc/preferences.rst:135
+#: ../preferences.rst:136
 msgid ""
 "**Compact:** Show more tracks while leaving a little more room for clip "
 "content and track controls than Minimal."
@@ -441,7 +440,7 @@ msgstr ""
 "**Kompak:** Menampilkan lebih banyak trek sambil memberikan sedikit ruang "
 "lebih untuk konten klip dan kontrol trek dibandingkan Minimal."
 
-#: ../doc/preferences.rst:137
+#: ../preferences.rst:138
 msgid ""
 "**Default:** Use the theme's original track height, matching the layout "
 "before changing this preference."
@@ -449,7 +448,7 @@ msgstr ""
 "**Default:** Gunakan tinggi trek asli tema, sesuai dengan tata letak sebelum"
 " mengubah preferensi ini."
 
-#: ../doc/preferences.rst:139
+#: ../preferences.rst:140
 msgid ""
 "**Relaxed:** Give clips, thumbnails, and controls more vertical room when "
 "working with fewer tracks."
@@ -457,7 +456,7 @@ msgstr ""
 "**Santai:** Memberikan ruang vertikal lebih untuk klip, thumbnail, dan "
 "kontrol saat bekerja dengan trek yang lebih sedikit."
 
-#: ../doc/preferences.rst:142
+#: ../preferences.rst:143
 msgid ""
 "Sizes are theme-specific; Cosmic Dusk offers the shortest Minimal tracks. "
 "Track gaps, clip and transition heights, and keyframe panel rows adapt with "
@@ -469,7 +468,7 @@ msgstr ""
 "menyesuaikan dengan ukuran yang dipilih. Minimal dan Kompak menempatkan "
 "kontrol trek di samping nama trek."
 
-#: ../doc/preferences.rst:146
+#: ../preferences.rst:147
 msgid ""
 "Changes take effect immediately without restarting OpenShot. This is an "
 "application preference: it changes the timeline display, not your project's "
@@ -481,7 +480,7 @@ msgstr ""
 "video yang diekspor. Pilih **Default** kapan saja untuk mengembalikan ukuran"
 " asli tema saat ini."
 
-#: ../doc/preferences.rst:151
+#: ../preferences.rst:152
 msgid ""
 "Try Minimal or Compact to compare layers with less vertical scrolling. Use "
 "Relaxed when you want larger thumbnails. Track Size changes vertical space; "
@@ -496,11 +495,11 @@ msgstr ""
 "setiap klip."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:159
+#: ../preferences.rst:160
 msgid "Preview"
 msgstr "Pratinjau"
 
-#: ../doc/preferences.rst:163
+#: ../preferences.rst:164
 msgid ""
 "The Preview tab of the Preferences window controls real-time preview audio "
 "behavior, including device selection, sample rate, channels, buffering, and "
@@ -511,83 +510,86 @@ msgstr ""
 "dan volume pemutaran."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Playback Audio Device"
 msgstr "Perangkat Audio Pemutaran"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Audio output device used during preview playback"
 msgstr "Perangkat keluaran audio yang digunakan selama pemutaran pratinjau"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
+#: ../preferences.rst:174
 msgid "Default Audio Sample Rate"
 msgstr "Laju Sampel Audio Default"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "48000"
-msgstr "44100"
+msgstr "48000"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "Default preview sample rate"
-msgstr "Laju Sampel Audio Default"
+msgstr "Sample rate pratinjau default"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default Audio Channels"
 msgstr "Saluran Audio Default"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Stereo (2 Channel)"
 msgstr "Stereo (2 Saluran)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default preview channel layout"
 msgstr "Tata letak saluran pratinjau default"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Playback Audio Buffer Size"
 msgstr "Ukuran Buffer Audio Pemutaran"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "512"
 msgstr "512"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Audio samples buffered before playback begins (128 to 4096)"
 msgstr ""
 "Sampel audio yang di-buffer sebelum pemutaran dimulai (128 hingga 4096)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Volume"
 msgstr "Volume"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "75"
 msgstr "75"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Preview playback volume percentage"
 msgstr "Persentase volume pemutaran pratinjau"
 
-#: ../doc/preferences.rst:182
+#: ../preferences.rst:183
 msgid "Optimize"
 msgstr "Optimalkan"
 
-#: ../doc/preferences.rst:184
+#: ../preferences.rst:-1
+msgid "Optimize preferences for creating smaller preview copies"
+msgstr ""
+"Optimalkan preferensi untuk membuat salinan pratinjau yang lebih kecil"
+
+#: ../preferences.rst:188
 msgid ""
 "The Optimize tab controls automatic suggestions and the smaller preview "
 "copies used for smoother editing. Original files and export quality stay "
@@ -597,15 +599,15 @@ msgstr ""
 "kecil yang digunakan untuk penyuntingan lebih lancar. File asli dan kualitas"
 " ekspor tetap tidak berubah."
 
-#: ../doc/preferences.rst:194
+#: ../preferences.rst:198
 msgid "Auto-Optimize"
 msgstr "Optimalkan Otomatis"
 
-#: ../doc/preferences.rst:195
+#: ../preferences.rst:199
 msgid "Ask"
 msgstr "Tanya"
 
-#: ../doc/preferences.rst:196
+#: ../preferences.rst:200
 msgid ""
 "Choose Ask, Always, or Never as the default for projects without a saved "
 "Auto-Optimize choice."
@@ -613,15 +615,15 @@ msgstr ""
 "Pilih Tanya, Selalu, atau Tidak Pernah sebagai default untuk proyek tanpa "
 "pilihan Optimalkan Otomatis yang tersimpan."
 
-#: ../doc/preferences.rst:197
+#: ../preferences.rst:201
 msgid "Auto-Optimize Threshold"
 msgstr "Ambang Optimalkan Otomatis"
 
-#: ../doc/preferences.rst:198
+#: ../preferences.rst:202
 msgid "200 ms"
 msgstr "200 ms"
 
-#: ../doc/preferences.rst:199
+#: ../preferences.rst:203
 msgid ""
 "Videos qualify when their first thumbnail frame takes longer than this to "
 "generate. Lower values include more videos; higher values include fewer."
@@ -631,45 +633,45 @@ msgstr ""
 "banyak video; nilai lebih tinggi mencakup lebih sedikit."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:200
+#: ../preferences.rst:204
 msgid "Concurrent Optimize Jobs"
 msgstr "Pekerjaan Optimasi Bersamaan"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:201
+#: ../preferences.rst:205
 msgid "2"
 msgstr "2"
 
-#: ../doc/preferences.rst:202
+#: ../preferences.rst:206
 msgid "Number of videos OpenShot can optimize at the same time."
 msgstr "Jumlah video yang dapat dioptimalkan OpenShot secara bersamaan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:203
+#: ../preferences.rst:207
 msgid "Optimized Preview Resolution"
 msgstr "Resolusi Pratinjau yang Dioptimalkan"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:204
+#: ../preferences.rst:208
 msgid "1280x720"
 msgstr "1280x720"
 
-#: ../doc/preferences.rst:205
+#: ../preferences.rst:209
 msgid "Maximum resolution used for optimized preview copies."
 msgstr ""
 "Resolusi maksimum yang digunakan untuk salinan pratinjau yang dioptimalkan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:206
+#: ../preferences.rst:210
 msgid "Thumbnail Preload Rate / second"
 msgstr "Laju Pra-muat Thumbnail / detik"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:207
+#: ../preferences.rst:211
 msgid "4"
 msgstr "4"
 
-#: ../doc/preferences.rst:208
+#: ../preferences.rst:212
 msgid ""
 "Number of thumbnail preview frames per second pre-generated while optimizing"
 " a video."
@@ -677,11 +679,11 @@ msgstr ""
 "Jumlah bingkai pratinjau thumbnail per detik yang dibuat sebelumnya saat "
 "mengoptimalkan video."
 
-#: ../doc/preferences.rst:210
+#: ../preferences.rst:214
 msgid "The :guilabel:`Auto-Optimize` choices work as follows:"
 msgstr "Pilihan :guilabel:`Optimalkan Otomatis` bekerja sebagai berikut:"
 
-#: ../doc/preferences.rst:212
+#: ../preferences.rst:216
 msgid ""
 ":guilabel:`Ask`: show a banner when qualifying videos are found. Accepting "
 "enables automatic optimization for that project; dismissing remembers your "
@@ -691,7 +693,7 @@ msgstr ""
 "ditemukan. Menerima mengaktifkan optimasi otomatis untuk proyek tersebut; "
 "menolak mengingat keputusan Anda."
 
-#: ../doc/preferences.rst:214
+#: ../preferences.rst:218
 msgid ""
 ":guilabel:`Always`: automatically optimize qualifying videos without a "
 "banner."
@@ -699,14 +701,14 @@ msgstr ""
 ":guilabel:`Selalu`: secara otomatis optimalkan video yang memenuhi syarat "
 "tanpa spanduk."
 
-#: ../doc/preferences.rst:215
+#: ../preferences.rst:219
 msgid ""
 ":guilabel:`Never`: do not show the banner or start automatic optimization."
 msgstr ""
 ":guilabel:`Tidak Pernah`: jangan tampilkan spanduk atau mulai optimasi "
 "otomatis."
 
-#: ../doc/preferences.rst:217
+#: ../preferences.rst:221
 msgid ""
 "These are defaults, not overrides of saved project choices. For example, "
 "selecting :guilabel:`Never` here does not turn off a project where you "
@@ -720,7 +722,7 @@ msgstr ""
 "Gunakan menu tersebut untuk mengubah pengaturan proyek saat ini. Optimasi "
 "manual tetap tersedia dengan setiap preferensi."
 
-#: ../doc/preferences.rst:222
+#: ../preferences.rst:226
 msgid ""
 "The threshold is measured in milliseconds (**ms**). With the default **200 "
 "ms**, a video with a recorded time of 350 ms qualifies, while one with a "
@@ -733,7 +735,7 @@ msgstr ""
 "Mengubah ambang akan mengevaluasi ulang waktu yang ada tanpa mendekode video"
 " lagi; ini tidak membatalkan pekerjaan yang sudah antre atau berjalan."
 
-#: ../doc/preferences.rst:227
+#: ../preferences.rst:231
 msgid ""
 "The timing comes from normal thumbnail generation. Older projects without "
 "saved timings are checked in the background, one small thumbnail at a time, "
@@ -753,12 +755,12 @@ msgstr ""
 " manual."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:236
+#: ../preferences.rst:240
 msgid "Autosave"
 msgstr "Simpan Otomatis"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:240
+#: ../preferences.rst:244
 msgid ""
 "Autosave is a feature in OpenShot which automatically saves the current "
 "changes to your project after a specific number of minutes, helping to "
@@ -771,47 +773,47 @@ msgstr ""
 "freeze, atau kesalahan pengguna."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:250
+#: ../preferences.rst:254
 msgid "Enable Autosave"
 msgstr "Aktifkan Simpan Otomatis"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "Autosave Interval (minutes)"
 msgstr "Interval Simpan Otomatis (menit)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "History Limit (# of undo/redo)"
 msgstr "Batas Riwayat (# undo/redo)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "15"
 msgstr "15"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "Recovery Limit (# of project copies)"
 msgstr "Batas Pemulihan (# salinan proyek)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "30"
 msgstr "30"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:257
+#: ../preferences.rst:261
 msgid "Recovery"
 msgstr "Pemulihan"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:259
+#: ../preferences.rst:263
 msgid ""
 "**Before each save**, a compressed ``*.zip`` copy of the current project is "
 "saved in the recovery folder, to further reduce the risk of data loss. The "
@@ -823,33 +825,118 @@ msgstr ""
 "kehilangan data. Folder pemulihan terletak di ``~/.openshot_qt/recovery/`` "
 "atau ``C:\\Users\\USERNAME\\.openshot_qt\\recovery``."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:263
+#: ../preferences.rst:267
 msgid ""
-"To recover a corrupt or broken ``*.osp`` project file, use the "
-":guilabel:`File->Recovery` menu on the main window after opening your "
-"project. If available, a list of matching project versions from the recovery"
-" folder are listed in chronological order (most recent one at the top). This"
-" will automatically rename your current project file to ``{project-"
-"name}-{time}-backup.osp``, and replace it with the recovery project file. "
-"You can repeat this process until you find the correct recovery project. "
-"NOTE: If for some unexpected reason the recovery process fails, you can "
-"always rename the \"-backup.osp\" file to the original project file name to "
-"restore it."
+"When a project cannot open, choose :guilabel:`Repair Project` or select a "
+"dated backup and choose :guilabel:`Restore Backup`. Both actions operate "
+"from the same dialog. If there are no matching backups, the list says "
+":guilabel:`No backups available` and Restore Backup is disabled."
 msgstr ""
-"Untuk memulihkan file proyek ``*.osp`` yang rusak atau korup, gunakan menu "
-":guilabel:`File->Recovery` di jendela utama setelah membuka proyek Anda. "
-"Jika tersedia, daftar versi proyek yang cocok dari folder pemulihan akan "
-"ditampilkan dalam urutan kronologis (yang terbaru di atas). Ini akan secara "
-"otomatis mengganti nama file proyek Anda saat ini menjadi ``{project-"
-"name}-{time}-backup.osp``, dan menggantinya dengan file proyek pemulihan. "
-"Anda dapat mengulangi proses ini sampai menemukan proyek pemulihan yang "
-"benar. CATATAN: Jika karena alasan tak terduga proses pemulihan gagal, Anda "
-"selalu dapat mengganti nama file \"-backup.osp\" menjadi nama file proyek "
-"asli untuk mengembalikannya."
+"Saat proyek tidak dapat dibuka, pilih :guilabel:`Repair Project` atau pilih "
+"cadangan bertanggal dan pilih :guilabel:`Restore Backup`. Kedua tindakan "
+"dilakukan dari dialog yang sama. Jika tidak ada cadangan yang cocok, daftar "
+"akan menampilkan :guilabel:`No backups available` dan Restore Backup "
+"dinonaktifkan."
+
+#: ../preferences.rst:272
+msgid ""
+"A failed attempt displays its error in this dialog. Repair is disabled after"
+" a failed repair; a failed backup is disabled while other backups remain "
+"selectable. Write failures keep the options available for retry. Cancel "
+"closes the dialog."
+msgstr ""
+"Upaya yang gagal menampilkan kesalahannya di dialog ini. Perbaikan "
+"dinonaktifkan setelah perbaikan gagal; cadangan yang gagal dinonaktifkan "
+"sementara cadangan lain tetap dapat dipilih. Kegagalan penulisan menjaga "
+"opsi tersedia untuk dicoba ulang. Batal menutup dialog."
+
+#: ../preferences.rst:276
+msgid ""
+"A successful attempt creates a **separate project** with an automatically "
+"chosen, unused filename beside the original and attempts to open it. There "
+"is no filename picker or success confirmation. Repairs show a modeless "
+"report of their changes, including omitted incomplete clips, while the user "
+"can continue editing. The report is resizable and scrolls vertically through"
+" long lists; Close stays outside the scrolling area."
+msgstr ""
+"Upaya yang berhasil membuat **proyek terpisah** dengan nama file yang "
+"dipilih otomatis dan belum digunakan di samping file asli dan mencoba "
+"membukanya. Tidak ada pemilih nama file atau konfirmasi keberhasilan. "
+"Perbaikan menampilkan laporan modeless tentang perubahan mereka, termasuk "
+"klip yang tidak lengkap yang dihilangkan, sementara pengguna dapat terus "
+"mengedit. Laporan dapat diubah ukurannya dan menggulir secara vertikal "
+"melalui daftar panjang; Tutup tetap di luar area pengguliran."
+
+#: ../preferences.rst:283
+msgid ""
+"Repairs can remove a UTF-8 byte-order mark, trailing commas outside strings,"
+" or incomplete clip records, and quote damaged keys in OpenShot 2.6.0 "
+"projects. They can also discard invalid waveform caches, which can be "
+"regenerated, and repair filename quote escaping when exactly one corrected "
+"path identifies an existing file. Missing or ambiguous files prevent "
+"filename repair."
+msgstr ""
+"Perbaikan dapat menghapus tanda urutan byte UTF-8, koma di akhir di luar "
+"string, atau catatan klip yang tidak lengkap, dan mengutip kunci yang rusak "
+"dalam proyek OpenShot 2.6.0. Mereka juga dapat membuang cache gelombang yang"
+" tidak valid, yang dapat dibuat ulang, dan memperbaiki pelolosan kutipan "
+"nama file ketika tepat satu jalur yang diperbaiki mengidentifikasi file yang"
+" ada. File yang hilang atau ambigu mencegah perbaikan nama file."
+
+#: ../preferences.rst:289
+msgid ""
+"For damaged undo/redo entries, repair retains the reachable recent actions "
+"in each stack, truncating at the damaged transaction without splitting "
+"transactions. If the history JSON is unreadable but the preceding current "
+"project fields are complete, repair discards history and the unreadable "
+"remainder of the file. The report explains this loss; current clips are not "
+"reconstructed from history."
+msgstr ""
+"Untuk entri undo/redo yang rusak, perbaikan mempertahankan tindakan terbaru "
+"yang dapat dijangkau di setiap tumpukan, memotong pada transaksi yang rusak "
+"tanpa memecah transaksi. Jika JSON riwayat tidak dapat dibaca tetapi bidang "
+"proyek saat ini sebelumnya lengkap, perbaikan membuang riwayat dan sisa file"
+" yang tidak dapat dibaca. Laporan menjelaskan kehilangan ini; klip saat ini "
+"tidak direkonstruksi dari riwayat."
+
+#: ../preferences.rst:295
+msgid ""
+"This does not establish that omitted clips are unrecoverable by other means,"
+" or that all remaining edits and media will work. Check the timeline, relink"
+" missing media, and test playback and export. A project backup cannot "
+"restore deleted media. Recovery copies may also be incomplete, damaged, or "
+"missing recent changes."
+msgstr ""
+"Ini tidak berarti bahwa klip yang dihilangkan tidak dapat dipulihkan dengan "
+"cara lain, atau bahwa semua suntingan dan media yang tersisa akan berfungsi."
+" Periksa timeline, sambungkan kembali media yang hilang, dan uji pemutaran "
+"serta ekspor. Cadangan proyek tidak dapat mengembalikan media yang dihapus. "
+"Salinan pemulihan juga mungkin tidak lengkap, rusak, atau kehilangan "
+"perubahan terbaru."
+
+#: ../preferences.rst:300
+msgid ""
+"The :guilabel:`File->Recovery` menu uses the same backup matching and dates,"
+" and also chooses a separate filename automatically. Older archives identify"
+" projects by filename rather than their original folder; check the contents "
+"if different projects shared the same filename."
+msgstr ""
+"Menu :guilabel:`File->Recovery` menggunakan pencocokan cadangan dan tanggal "
+"yang sama, serta secara otomatis memilih nama file terpisah. Arsip lama "
+"mengidentifikasi proyek berdasarkan nama file daripada folder aslinya; "
+"periksa isi jika proyek berbeda menggunakan nama file yang sama."
+
+#: ../preferences.rst:305
+msgid ""
+"OpenShot 1.x pickle projects are no longer opened because that format can "
+"execute code. Modern JSON ``*.osp`` projects remain supported."
+msgstr ""
+"Proyek OpenShot 1.x dengan format pickle tidak lagi dibuka karena format "
+"tersebut dapat menjalankan kode. Proyek JSON ``*.osp`` modern tetap "
+"didukung."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:271
+#: ../preferences.rst:308
 msgid ""
 "To **manually** recover a corrupt or broken ``*.osp`` project file, please "
 "find the most recent copy in the recovery folder, and copy/paste the file "
@@ -870,79 +957,89 @@ msgstr ""
 " pulihkan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:281
+#: ../preferences.rst:318
 msgid "Cache"
 msgstr "Cache"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:285
+#: ../preferences.rst:322
 msgid ""
-"Cache settings can be adjusted to make real-time playback faster or less CPU"
-" intensive. The cache is used to store image and audio data for each frame "
-"of video requested. The more frames that are cached, the smoother the real-"
-"time playback will be. However, the more that needs to be cached requires "
-"more CPU to generate the cache. There is a balance, and the default settings"
-" provide a generally sane set of cache values, which should allow most "
-"computers to playback video and audio smoothly. See :ref:`playback_ref`."
+"The playback cache stores prepared video frames and audio so they can be "
+"reused. A larger cache can help absorb short slowdowns, but cannot make a "
+"demanding effect render faster. Start with the defaults and reduce the "
+"preview size or use optimized videos if playback cannot keep up. See "
+":ref:`playback_ref`."
 msgstr ""
-"Pengaturan cache dapat disesuaikan untuk membuat pemutaran waktu nyata lebih"
-" cepat atau menggunakan CPU lebih sedikit. Cache digunakan untuk menyimpan "
-"data gambar dan audio untuk setiap frame video yang diminta. Semakin banyak "
-"frame yang di-cache, semakin lancar pemutaran waktu nyata. Namun, semakin "
-"banyak yang harus di-cache membutuhkan lebih banyak CPU untuk menghasilkan "
-"cache. Ada keseimbangan, dan pengaturan default menyediakan nilai cache yang"
-" umumnya masuk akal, yang seharusnya memungkinkan sebagian besar komputer "
-"memutar video dan audio dengan lancar. Lihat :ref:`playback_ref`."
+"Cache pemutaran menyimpan frame video dan audio yang sudah disiapkan agar "
+"dapat digunakan kembali. Cache yang lebih besar dapat membantu mengatasi "
+"perlambatan singkat, tetapi tidak dapat mempercepat rendering efek yang "
+"berat. Mulailah dengan pengaturan default dan kurangi ukuran pratinjau atau "
+"gunakan video yang dioptimalkan jika pemutaran tidak lancar. Lihat "
+":ref:`playback_ref`."
+
+#: ../preferences.rst:326
+msgid ""
+"With Vulkan processing, cached video frames can stay in graphics memory "
+"(**VRAM**). CPU-rendered frames and audio use system **RAM**; integrated "
+"GPUs usually share system memory. :guilabel:`Cache Limit (MB)` is a budget "
+"for the playback cache, not a limit on OpenShot's total RAM or VRAM use. "
+"Decoding and effects also need working memory. Leave room for those "
+"operations and other applications, especially with 4K video or several "
+"layers."
+msgstr ""
+"Dengan pemrosesan Vulkan, frame video yang di-cache dapat tetap berada di "
+"memori grafis (**VRAM**). Frame yang dirender CPU dan audio menggunakan "
+"**RAM** sistem; GPU terintegrasi biasanya berbagi memori sistem. "
+":guilabel:`Cache Limit (MB)` adalah anggaran untuk cache pemutaran, bukan "
+"batas penggunaan total RAM atau VRAM OpenShot. Dekode dan efek juga "
+"membutuhkan memori kerja. Sisakan ruang untuk operasi tersebut dan aplikasi "
+"lain, terutama dengan video 4K atau beberapa lapisan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid "Cache Mode"
 msgstr "Mode Cache"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid ""
-"Choose between Memory or Disk caching (memory caching is preferred). Disk "
-"caching writes image data to the hard disk for later retrieving, and works "
-"best with an SSD."
+"Memory keeps frames in RAM or GPU memory and is recommended for Vulkan. Disk"
+" saves frames to storage, requiring extra image transfers when using Vulkan;"
+" an SSD is preferable."
 msgstr ""
-"Pilih antara caching Memori atau Disk (caching memori lebih disukai). "
-"Caching disk menulis data gambar ke hard disk untuk pengambilan nanti, dan "
-"bekerja paling baik dengan SSD."
+"Memori menyimpan frame di RAM atau memori GPU dan direkomendasikan untuk "
+"Vulkan. Disk menyimpan frame ke penyimpanan, membutuhkan transfer gambar "
+"tambahan saat menggunakan Vulkan; SSD lebih disarankan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid "Cache Limit (MB)"
 msgstr "Batas Cache (MB)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid ""
-"How many MB are set aside for cache related data. Larger numbers are not "
-"always better, since it takes more CPU to generate more frames to fill the "
-"cache."
+"Memory or disk-space budget for cached playback frames. This is not memory "
+"reserved in advance. Higher values do not always improve playback."
 msgstr ""
-"Berapa MB yang disisihkan untuk data terkait cache. Angka yang lebih besar "
-"tidak selalu lebih baik, karena membutuhkan lebih banyak CPU untuk "
-"menghasilkan lebih banyak frame untuk mengisi cache."
+"Anggaran memori atau ruang disk untuk frame pemutaran yang di-cache. Ini "
+"bukan memori yang disisihkan sebelumnya. Nilai yang lebih tinggi tidak "
+"selalu meningkatkan pemutaran."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image Format (Disk Only)"
 msgstr "Format Gambar (Hanya Disk)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image format to store disk cache image data"
 msgstr "Format gambar untuk menyimpan data gambar cache disk"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid "Scale Factor (Disk Only)"
 msgstr "Faktor Skala (Hanya Disk)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid ""
 "Percentage (0.1 to 1.0) to reduce the size of disk based image files stored "
 "in the disk cache. Smaller numbers make writing and reading cached image "
@@ -953,12 +1050,12 @@ msgstr ""
 "penulisan dan pembacaan file gambar cache lebih cepat."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid "Image Quality (Disk Only)"
 msgstr "Kualitas Gambar (Hanya Disk)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid ""
 "Quality of the image files used in disk cache. The higher compression can "
 "cause more slowness, but results in smaller file sizes."
@@ -968,220 +1065,280 @@ msgstr ""
 "yang lebih kecil."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid "Cache Pre-roll: Min Frames:"
 msgstr "Cache Pre-roll: Frame Minimum:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid ""
-"Minimum # of frames that must be cached before playback begins. The larger "
-"the #, the larger the wait before playback begins."
+"Starting buffer target before playback. OpenShot adjusts buffering to "
+"playback conditions and available cache space."
 msgstr ""
-"Jumlah minimum frame yang harus di-cache sebelum pemutaran dimulai. Semakin "
-"besar jumlahnya, semakin lama waktu tunggu sebelum pemutaran dimulai."
+"Target buffer awal sebelum pemutaran. OpenShot menyesuaikan buffering sesuai"
+" kondisi pemutaran dan ruang cache yang tersedia."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid "Cache Pre-roll: Max Frames:"
 msgstr "Cache Pre-roll: Frame Maksimum:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid ""
-"Maximum # of frames that can be cached during playback (in front of the "
-"playhead). The larger the #, the more CPU is required to cache ahead - vs "
-"display the already cached frames."
+"Upper limit for the pre-roll target, not the total number of frames cached "
+"ahead. Larger buffers can mean a longer wait before playback."
 msgstr ""
-"Jumlah maksimum frame yang dapat di-cache selama pemutaran (di depan "
-"playhead). Semakin besar jumlahnya, semakin banyak CPU yang dibutuhkan untuk"
-" melakukan cache ke depan dibandingkan menampilkan frame yang sudah di-"
-"cache."
+"Batas atas untuk target pre-roll, bukan jumlah total frame yang di-cache di "
+"depan. Buffer yang lebih besar dapat berarti waktu tunggu yang lebih lama "
+"sebelum pemutaran."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid "Cache Ahead (Percent):"
 msgstr "Cache ke Depan (Persen):"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid ""
-"Between 0.0 and 1.0. This represents how much % we cache ahead of the "
-"playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
-"playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+"Fraction of cache capacity used to prepare frames in the playback direction."
+" For example, 0.7 requests up to 70% ahead; it does not guarantee that the "
+"remaining 30% stays cached behind."
 msgstr ""
-"Antara 0,0 dan 1,0. Ini menunjukkan berapa persen yang kita cache di depan "
-"playhead. Misalnya, 0,5 akan meng-cache 50% di belakang dan 50% di depan "
-"playhead. 0,8 akan meng-cache 20% di belakang dan 80% di depan playhead."
+"Fraksi kapasitas cache yang digunakan untuk menyiapkan frame ke arah "
+"pemutaran. Misalnya, 0,7 meminta hingga 70% ke depan; ini tidak menjamin "
+"bahwa 30% sisanya tetap di-cache di belakang."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
+#: ../preferences.rst:345
 msgid "Cache Max Frames:"
 msgstr "Maksimum Frame Cache:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
-#, fuzzy
+#: ../preferences.rst:345
 msgid ""
-"This is an override on the total allowed frames that can be cached by our "
-"caching thread. It defaults to 900 frames, but even if you give a huge "
-"amount of RAM to OpenShot's cache size, this will override the max # of "
-"frames cached. The reason is... sometimes when the preview window is very "
-"small, and the cache size is set very high, OpenShot might calculate that we"
-" can cache 30,000 frames, or something silly which will take a huge amount "
-"of CPU, lagging the system. This setting is designed to clamp the upper "
-"limit of the cache to something reasonable... even on systems that give "
-"OpenShot huge amounts of RAM to work with."
+"Maximum number of frames the playback caching thread prepares, even when the"
+" memory budget could hold more."
 msgstr ""
-"Ini adalah pengaturan override untuk jumlah total frame yang dapat di-cache "
-"oleh thread cache kami. Defaultnya adalah 600 frame, tetapi meskipun Anda "
-"memberikan jumlah RAM yang besar untuk ukuran cache OpenShot, ini akan "
-"mengesampingkan jumlah maksimum frame yang di-cache. Alasannya... terkadang "
-"ketika jendela pratinjau sangat kecil dan ukuran cache diatur sangat tinggi,"
-" OpenShot mungkin menghitung bahwa kita dapat meng-cache 30.000 frame, atau "
-"sesuatu yang tidak masuk akal yang akan memakan banyak CPU dan membuat "
-"sistem melambat. Pengaturan ini dirancang untuk membatasi batas atas cache "
-"ke sesuatu yang wajar... bahkan pada sistem yang memberikan OpenShot jumlah "
-"RAM yang besar untuk digunakan."
+"Jumlah maksimum frame yang disiapkan oleh thread cache pemutaran, meskipun "
+"anggaran memori dapat menampung lebih banyak."
+
+#: ../preferences.rst:348
+msgid ""
+"The default memory budget is **768 MB**, with **900** max frames. The memory"
+" budget, frame-count limit, preview size, and remaining video all affect how"
+" far ahead OpenShot can cache. Increasing only the memory budget may not "
+"lengthen the cached region. Larger previews need more memory per frame in "
+"both CPU and Vulkan modes."
+msgstr ""
+"Anggaran memori default adalah **768 MB**, dengan maksimum **900** frame. "
+"Anggaran memori, batas jumlah frame, ukuran pratinjau, dan sisa video "
+"semuanya memengaruhi seberapa jauh OpenShot dapat melakukan cache. "
+"Meningkatkan hanya anggaran memori mungkin tidak memperpanjang wilayah "
+"cache. Pratinjau yang lebih besar membutuhkan lebih banyak memori per frame "
+"baik dalam mode CPU maupun Vulkan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:308
-msgid ""
-"OpenShot's default cache settings now target a balanced preview experience: "
-"roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
-" and **900** max frames. In practice, this improves scrubbing and seek "
-"behavior while reducing stale preview frames on slower systems."
-msgstr ""
-"Pengaturan cache default OpenShot sekarang menargetkan pengalaman pratinjau "
-"yang seimbang: sekitar **50% di belakang / 50% di depan** playhead, memori "
-"cache **768 MB**, dan maksimum **900** frame. Dalam praktiknya, ini "
-"meningkatkan perilaku scrubbing dan pencarian sambil mengurangi frame "
-"pratinjau usang pada sistem yang lebih lambat."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:314
+#: ../preferences.rst:355
 msgid "Performance"
 msgstr "Performa"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:317
+#: ../preferences.rst:358
 msgid ""
-"Please keep in mind that GPU hardware acceleration is experimental at the "
-"moment. OpenShot supports both decoding and encoding acceleration. For more "
-"information take a look at our `Github HW-ACCEL Doc "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"NOTE: On systems with older graphics cards, hardware acceleration may not "
-"always be faster than CPU encoding."
+"Use :guilabel:`Automatic (Vulkan)` for supported GPU video processing, or "
+"choose :guilabel:`CPU compatibility mode` for CPU video processing. "
+"Availability depends on your graphics hardware, driver, and OpenShot build. "
+"Restart OpenShot after changing either :guilabel:`GPU processing` or "
+":guilabel:`Preferred GPU`."
 msgstr ""
-"Harap diingat bahwa akselerasi perangkat keras GPU saat ini masih "
-"eksperimental. OpenShot mendukung akselerasi decoding dan encoding. Untuk "
-"informasi lebih lanjut, lihat `Dokumen HW-ACCEL Github "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"CATATAN: Pada sistem dengan kartu grafis lama, akselerasi perangkat keras "
-"mungkin tidak selalu lebih cepat daripada encoding CPU."
+"Gunakan :guilabel:`Automatic (Vulkan)` untuk pemrosesan video GPU yang "
+"didukung, atau pilih :guilabel:`CPU compatibility mode` untuk pemrosesan "
+"video CPU. Ketersediaan tergantung pada perangkat keras grafis, driver, dan "
+"build OpenShot Anda. Mulai ulang OpenShot setelah mengubah :guilabel:`GPU "
+"processing` atau :guilabel:`Preferred GPU`."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:327
-msgid "Hardware Decoder Mode"
-msgstr "Mode Dekoder Perangkat Keras"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:328
+#: ../preferences.rst:363
 msgid ""
-"Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
-"the selected decoder mode."
+"Reading video, applying effects, and encoding an export are separate steps. "
+"Accelerating one does not guarantee that the others use the GPU. Export "
+"encoding is selected separately; see :ref:`export_hardware_accel_ref`."
 msgstr ""
-"Pilih backend decoding perangkat keras yang akan digunakan. Gunakan "
-":guilabel:`Test` untuk memverifikasi mode dekoder yang dipilih."
+"Membaca video, menerapkan efek, dan mengenkode ekspor adalah langkah "
+"terpisah. Mempercepat salah satunya tidak menjamin yang lain menggunakan "
+"GPU. Pengkodean ekspor dipilih secara terpisah; lihat "
+":ref:`export_hardware_accel_ref`."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:329
-msgid "Hardware Decoder Graphics Card"
-msgstr "Kartu Grafis Dekoder Perangkat Keras"
+#: ../preferences.rst:372
+msgid "GPU processing"
+msgstr "Pemrosesan GPU"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:330
-msgid "Choose which GPU device is used for hardware decoding."
-msgstr "Pilih perangkat GPU yang digunakan untuk decoding perangkat keras."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:331
-msgid "Hardware Encoder Graphics Card"
-msgstr "Kartu Grafis Encoder Perangkat Keras"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:332
-msgid "Choose which GPU device is used for hardware encoding."
-msgstr "Pilih perangkat GPU yang digunakan untuk encoding perangkat keras."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:333
-msgid "OMP Threads"
-msgstr "Thread OMP"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:334
+#: ../preferences.rst:373
 msgid ""
-"Number of OpenMP worker threads used by performance-sensitive processing."
+"Automatic (Vulkan) enables supported GPU video processing. CPU compatibility"
+" mode uses CPU video processing. Restart after changing this setting."
 msgstr ""
-"Jumlah thread pekerja OpenMP yang digunakan oleh pemrosesan sensitif "
-"kinerja."
+"Automatic (Vulkan) mengaktifkan pemrosesan video GPU yang didukung. Mode "
+"kompatibilitas CPU menggunakan pemrosesan video CPU. Mulai ulang setelah "
+"mengubah pengaturan ini."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:335
-msgid "FFmpeg Threads"
-msgstr "Thread FFmpeg"
+#: ../preferences.rst:374
+msgid "Preferred GPU"
+msgstr "GPU Pilihan"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:336
-msgid "Number of FFmpeg threads used for decoding/encoding."
-msgstr "Jumlah thread FFmpeg yang digunakan untuk decoding/encoding."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:337
-msgid "Hardware Decoder Max Width (0 = Default)"
-msgstr "Lebar Maksimum Dekoder Perangkat Keras (0 = Default)"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:338
+#: ../preferences.rst:375
 msgid ""
-"Optional maximum width for hardware decoding. Use ``0`` for no explicit "
-"limit."
+"Leave Automatic (recommended) selected to try available GPUs, or select a "
+"specific GPU for Vulkan video processing. Restart after changing this "
+"setting."
 msgstr ""
-"Lebar maksimum opsional untuk decoding perangkat keras. Gunakan ``0`` untuk "
-"tanpa batasan eksplisit."
+"Biarkan Automatic (disarankan) dipilih untuk mencoba GPU yang tersedia, atau"
+" pilih GPU tertentu untuk pemrosesan video Vulkan. Mulai ulang setelah "
+"mengubah pengaturan ini."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:339
-msgid "Hardware Decoder Max Height (0 = Default)"
-msgstr "Tinggi Maksimum Dekoder Perangkat Keras (0 = Default)"
+#: ../preferences.rst:376
+msgid "CPU Processing Threads"
+msgstr "Thread Pemrosesan CPU"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:340
+#: ../preferences.rst:377
 msgid ""
-"Optional maximum height for hardware decoding. Use ``0`` for no explicit "
-"limit."
+"Number of CPU workers used for effects and other processing. More threads "
+"are not always faster."
 msgstr ""
-"Tinggi maksimum opsional untuk decoding perangkat keras. Gunakan ``0`` untuk"
-" tanpa batasan eksplisit."
+"Jumlah pekerja CPU yang digunakan untuk efek dan pemrosesan lainnya. Lebih "
+"banyak thread tidak selalu lebih cepat."
+
+#: ../preferences.rst:378
+msgid "CPU Video Codec Threads"
+msgstr "Thread Codec Video CPU"
+
+#: ../preferences.rst:379
+msgid "Number of CPU workers used by video codecs for decoding and encoding."
+msgstr ""
+"Jumlah pekerja CPU yang digunakan oleh codec video untuk dekode dan enkode."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:341
+#: ../preferences.rst:380
 msgid "Use Blender GPU rendering for Animated Titles"
 msgstr "Gunakan rendering GPU Blender untuk Judul Animasi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:342
+#: ../preferences.rst:381
 msgid "Enable GPU rendering for Blender-based animated titles."
 msgstr "Aktifkan rendering GPU untuk judul animasi berbasis Blender."
 
+#: ../preferences.rst:386
+msgid "Choosing a GPU"
+msgstr "Memilih GPU"
+
+#: ../preferences.rst:388
+msgid ""
+"**Recommended:** leave :guilabel:`GPU processing` on :guilabel:`Automatic "
+"(Vulkan)` and :guilabel:`Preferred GPU` on :guilabel:`Automatic "
+"(recommended)`."
+msgstr ""
+"**Disarankan:** biarkan :guilabel:`GPU processing` pada :guilabel:`Automatic"
+" (Vulkan)` dan :guilabel:`Preferred GPU` pada :guilabel:`Automatic "
+"(recommended)`."
+
+#: ../preferences.rst:391
+msgid ""
+"OpenShot tries discrete GPUs before integrated GPUs and uses the first one "
+"that works."
+msgstr ""
+"OpenShot mencoba GPU diskrit sebelum GPU terintegrasi dan menggunakan yang "
+"pertama yang berhasil."
+
+#: ../preferences.rst:392
+msgid "If no compatible GPU is available, OpenShot uses the CPU."
+msgstr "Jika tidak ada GPU yang kompatibel, OpenShot menggunakan CPU."
+
+#: ../preferences.rst:393
+msgid ""
+"To use a particular GPU, select its name under :guilabel:`Preferred GPU`. If"
+" it cannot be used, OpenShot uses the CPU instead."
+msgstr ""
+"Untuk menggunakan GPU tertentu, pilih namanya di bawah :guilabel:`Preferred "
+"GPU`. Jika tidak dapat digunakan, OpenShot akan menggunakan CPU sebagai "
+"gantinya."
+
+#: ../preferences.rst:395
+msgid "**Restart OpenShot after changing either setting.**"
+msgstr "**Mulai ulang OpenShot setelah mengubah salah satu pengaturan.**"
+
+#: ../preferences.rst:397
+msgid ""
+"Open :ref:`gpu_inspector_ref` to see the selected GPU and its activity. "
+"OpenShot uses one GPU for video processing; it does not combine GPUs. For "
+"laptops with more than one GPU, see :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"Buka :ref:`gpu_inspector_ref` untuk melihat GPU yang dipilih dan "
+"aktivitasnya. OpenShot menggunakan satu GPU untuk pemrosesan video; tidak "
+"menggabungkan GPU. Untuk laptop dengan lebih dari satu GPU, lihat "
+":ref:`gpu_hybrid_graphics_ref`."
+
+#: ../preferences.rst:403
+msgid "When the CPU Is Used"
+msgstr "Saat CPU Digunakan"
+
+#: ../preferences.rst:405
+msgid ""
+"OpenShot can use the GPU for some tasks and the CPU for others. For example,"
+" a video may need CPU decoding while its effects still run on the GPU. **An "
+"amber indicator does not mean GPU acceleration is off.**"
+msgstr ""
+"OpenShot dapat menggunakan GPU untuk beberapa tugas dan CPU untuk tugas "
+"lainnya. Misalnya, sebuah video mungkin perlu dekode CPU sementara efeknya "
+"masih berjalan di GPU. **Indikator kuning tidak berarti akselerasi GPU "
+"dimatikan.**"
+
+#: ../preferences.rst:408
+msgid ""
+"OpenShot falls back to CPU processing when a format or driver needs it. If "
+"playback becomes unstable, try :guilabel:`CPU compatibility mode` and "
+"restart. After a graphics-driver reset, restart OpenShot before trying GPU "
+"processing again. See :ref:`gpu_playback_problems_ref`."
+msgstr ""
+"OpenShot beralih ke pemrosesan CPU ketika format atau driver membutuhkannya."
+" Jika pemutaran menjadi tidak stabil, coba :guilabel:`CPU compatibility "
+"mode` dan mulai ulang. Setelah reset driver grafis, mulai ulang OpenShot "
+"sebelum mencoba pemrosesan GPU lagi. Lihat :ref:`gpu_playback_problems_ref`."
+
+#: ../preferences.rst:415
+msgid "Intel GPUs"
+msgstr "GPU Intel"
+
+#: ../preferences.rst:417
+msgid ""
+"Intel graphics can still accelerate supported effects, preview, and exports."
+" To avoid known decoding problems, OpenShot reads these videos using the "
+"CPU:"
+msgstr ""
+"Grafis Intel masih dapat mempercepat efek, pratinjau, dan ekspor yang "
+"didukung. Untuk menghindari masalah dekode yang diketahui, OpenShot membaca "
+"video ini menggunakan CPU:"
+
+#: ../preferences.rst:420
+msgid "**AV1 videos** on Intel GPUs."
+msgstr "**Video AV1** pada GPU Intel."
+
+#: ../preferences.rst:421
+msgid "**Certain H.264 videos**, including some GoPro recordings."
+msgstr "**Video H.264 tertentu**, termasuk beberapa rekaman GoPro."
+
+#: ../preferences.rst:423
+msgid ""
+"These safeguards are enabled by default on Windows and Linux. Leave them "
+"enabled for normal editing; updating your driver does not turn them off. If "
+"you see green or corrupted video, follow :ref:`gpu_intel_windows_ref`."
+msgstr ""
+"Perlindungan ini diaktifkan secara default di Windows dan Linux. Biarkan "
+"tetap aktif untuk pengeditan normal; memperbarui driver Anda tidak akan "
+"mematikannya. Jika Anda melihat video berwarna hijau atau rusak, ikuti "
+":ref:`gpu_intel_windows_ref`."
+
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:347
+#: ../preferences.rst:430
 msgid "Keyboard"
 msgstr "Keyboard"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:350
+#: ../preferences.rst:433
 msgid ""
 "This section allows you to view and customize hotkeys for various actions in"
 " the application. Here, you can assign and manage multiple shortcuts for the"
@@ -1193,7 +1350,7 @@ msgstr ""
 "diperlukan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:353
+#: ../preferences.rst:436
 msgid ""
 "**Assign Multiple Shortcuts**: You can assign multiple keyboard shortcuts to"
 " the same action by separating them with a pipe (``|``) delimiter. This "
@@ -1206,7 +1363,7 @@ msgstr ""
 " pintasan yang Anda butuhkan untuk setiap aksi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:356
+#: ../preferences.rst:439
 msgid ""
 "**Immediate Application**: No restart is required after adjusting keyboard "
 "shortcuts. Changes are applied immediately, so you can start using your "
@@ -1217,7 +1374,7 @@ msgstr ""
 "menggunakan pintasan yang diperbarui."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:359
+#: ../preferences.rst:442
 msgid ""
 "**Restore Default Shortcuts**: If needed, you can reset all keyboard "
 "shortcuts to their default settings by clicking on the :guilabel:`Restore "
@@ -1230,7 +1387,7 @@ msgstr ""
 "layar Preferensi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:362
+#: ../preferences.rst:445
 msgid ""
 "**Unique Shortcuts**: Each keyboard shortcut must be unique. If there are "
 "any duplicate shortcuts, they will be highlighted in **red** and will not "
@@ -1241,7 +1398,7 @@ msgstr ""
 " sampai konflik diselesaikan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:366
+#: ../preferences.rst:449
 msgid ""
 "For more detailed information on how to use and customize keyboard "
 "shortcuts, see :ref:`keyboard_shortcut_ref`."
@@ -1250,12 +1407,12 @@ msgstr ""
 "pintasan keyboard, lihat :ref:`keyboard_shortcut_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:369
+#: ../preferences.rst:452
 msgid "Location"
 msgstr "Lokasi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:373
+#: ../preferences.rst:456
 msgid ""
 "Default file path locations for saving/opening projects, importing files, "
 "and exporting videos can be configured here. This can save you time by "
@@ -1268,45 +1425,45 @@ msgstr ""
 "sesuai (opsi dijelaskan di bawah)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "File Import"
 msgstr "Impor File"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "Default folder to choose when importing a file"
 msgstr "Folder default yang dipilih saat mengimpor file"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Save or Open Project"
 msgstr "Simpan atau Buka Proyek"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Default folder to choose when saving or opening a project file"
 msgstr "Folder default yang dipilih saat menyimpan atau membuka file proyek"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Video Export"
 msgstr "Ekspor Video"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Default folder to choose when exporting a video"
 msgstr "Folder default yang dipilih saat mengekspor video"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Unsaved Project Assets Folder"
 msgstr "Folder Aset Proyek yang Belum Disimpan"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Folder for assets created before a project is saved (restart required)"
 msgstr ""
 "Folder untuk aset yang dibuat sebelum proyek disimpan (perlu memulai ulang)"
 
-#: ../doc/preferences.rst:389
+#: ../preferences.rst:472
 msgid ""
 "On Linux, the unsaved assets folder defaults to ``~/Videos/.openshot-tmp`` "
 "when ``~/Videos`` exists and the hidden child folder is writable. Otherwise,"
@@ -1328,17 +1485,17 @@ msgstr ""
 "hapus folder ini sebagai data cache yang bisa dibuang biasa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:401
+#: ../preferences.rst:484
 msgid "Values"
 msgstr "Nilai"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid "**Recent Folder**"
 msgstr "**Folder Terbaru**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid ""
 "The last folder used for this same operation. Project folders, Import "
 "folders, and Export folders are tracked separately."
@@ -1347,12 +1504,12 @@ msgstr ""
 "folder impor, dan folder ekspor dilacak secara terpisah."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid "**Project Folder**"
 msgstr "**Folder Proyek**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid ""
 "The current project folder (or the user's home folder, if the project is not"
 " yet saved)"
@@ -1361,42 +1518,40 @@ msgstr ""
 "disimpan)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:410
+#: ../preferences.rst:493
 msgid "Advanced"
 msgstr "Lanjutan"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:414
+#: ../preferences.rst:497
 msgid "The Advanced tab includes ComfyUI integration and debugging options."
 msgstr "Tab Lanjutan mencakup integrasi ComfyUI dan opsi debugging."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:423
+#: ../preferences.rst:506
 msgid "Comfy UI URL"
 msgstr "URL Comfy UI"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:424
+#: ../preferences.rst:507
 msgid "``http://127.0.0.1:8188``"
 msgstr "``http://127.0.0.1:8188``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:425
+#: ../preferences.rst:508
 msgid "URL of your local or remote ComfyUI server"
 msgstr "URL server ComfyUI lokal atau jarak jauh Anda"
 
-#: ../doc/preferences.rst:426
+#: ../preferences.rst:509
 msgid "User Interface Debug Logging"
 msgstr "Pencatatan Debug Antarmuka Pengguna"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:427 ../doc/preferences.rst:430
-#: ../doc/preferences.rst:436
-#, fuzzy
+#: ../preferences.rst:510 ../preferences.rst:513 ../preferences.rst:519
 msgid "Disabled"
-msgstr "Diaktifkan"
+msgstr "Dinonaktifkan"
 
-#: ../doc/preferences.rst:428
+#: ../preferences.rst:511
 msgid ""
 "Record interface and project details in ``openshot-qt.log``. The matching "
 "``--debug-ui`` (or ``--debug``) argument enables these details for one "
@@ -1406,11 +1561,11 @@ msgstr ""
 "ui`` (atau ``--debug``) yang sesuai mengaktifkan detail ini untuk satu "
 "peluncuran, termasuk keluaran terminal. Lihat :ref:`logging_ref`."
 
-#: ../doc/preferences.rst:429
+#: ../preferences.rst:512
 msgid "Video & Audio Engine Debug Logging"
 msgstr "Pencatatan Debug Mesin Video & Audio"
 
-#: ../doc/preferences.rst:431
+#: ../preferences.rst:514
 msgid ""
 "Record video and audio processing details in ``libopenshot.log``. The "
 "matching ``--debug-engine`` argument enables these details for one launch, "
@@ -1423,31 +1578,31 @@ msgstr ""
 "matikan saat selesai. Lihat :ref:`logging_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:432
+#: ../preferences.rst:515
 msgid "Send Anonymous Metrics and Errors"
 msgstr "Kirim Metrik dan Kesalahan Anonim"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:434
+#: ../preferences.rst:517
 msgid "Send anonymous telemetry and error reports"
 msgstr "Kirim telemetri dan laporan kesalahan anonim"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:435
+#: ../preferences.rst:518
 msgid "Show Playback Performance (FPS)"
 msgstr "Tampilkan Performa Pemutaran (FPS)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:437
+#: ../preferences.rst:520
 msgid "Display live FPS in preview playback"
 msgstr "Tampilkan FPS langsung saat pemutaran pratinjau"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:438
+#: ../preferences.rst:521
 msgid "Show Export Dialog when Finished"
 msgstr "Tampilkan Dialog Ekspor saat Selesai"
 
-#: ../doc/preferences.rst:440
+#: ../preferences.rst:523
 msgid ""
 "Display the Export Video window when export completes, with a summary of the"
 " result. See :ref:`export_complete_ref`."
@@ -1455,15 +1610,15 @@ msgstr ""
 "Tampilkan jendela Ekspor Video saat ekspor selesai, dengan ringkasan hasil. "
 "Lihat :ref:`export_complete_ref`."
 
-#: ../doc/preferences.rst:441
+#: ../preferences.rst:524
 msgid "Celebrate Exports"
 msgstr "Rayakan Ekspor"
 
-#: ../doc/preferences.rst:442
+#: ../preferences.rst:525
 msgid "First Export"
 msgstr "Ekspor Pertama"
 
-#: ../doc/preferences.rst:443
+#: ../preferences.rst:526
 msgid ""
 "Show a burst of confetti when an export succeeds: on the ``First Export`` "
 "only, on ``Every Export``, or ``Never``"
@@ -1472,7 +1627,7 @@ msgstr ""
 "Pertama``, pada ``Setiap Ekspor``, atau ``Tidak Pernah``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:445
+#: ../preferences.rst:528
 msgid ""
 "The ComfyUI **Check** button updates an inline status icon: green checkmark "
 "for success, red icon for failure. If OpenShot cannot reach this server, AI "
@@ -1485,12 +1640,12 @@ msgstr ""
 "detail pengaturan, persyaratan, dan opsi alur kerja."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:452
+#: ../preferences.rst:535
 msgid "Reset (Default Values)"
 msgstr "Reset (Nilai Default)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:454
+#: ../preferences.rst:537
 msgid ""
 "To reset **all** preferences to their default values, please delete the "
 "``openshot.settings`` file and re-launch OpenShot. The settings file can be "
@@ -1507,7 +1662,7 @@ msgstr ""
 "dengan nilai default."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:459
+#: ../preferences.rst:542
 msgid ""
 "Optionally, you can delete the entire ``.openshot_qt/`` folder and re-launch"
 " OpenShot. However, please make a **backup** of any customized folders: "
@@ -1522,7 +1677,7 @@ msgstr ""
 "salinan cadangan dari semua proyek yang ada (file ``*.osp``)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:464
+#: ../preferences.rst:547
 msgid ""
 "Deleting the ``.openshot_qt/`` folder is the quickest method to restore "
 "OpenShot preferences and settings to their Default values (i.e. also called "
@@ -1539,6 +1694,222 @@ msgstr ""
 "<https://github.com/OpenShot/openshot-qt/wiki/Clean-Installation-of-"
 "OpenShot>`_ kami untuk informasi lebih lanjut tentang **instalasi bersih** "
 "OpenShot."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "To recover a corrupt or broken ``*.osp`` project file, use the "
+#~ ":guilabel:`File->Recovery` menu on the main window after opening your "
+#~ "project. If available, a list of matching project versions from the recovery"
+#~ " folder are listed in chronological order (most recent one at the top). This"
+#~ " will automatically rename your current project file to ``{project-"
+#~ "name}-{time}-backup.osp``, and replace it with the recovery project file. "
+#~ "You can repeat this process until you find the correct recovery project. "
+#~ "NOTE: If for some unexpected reason the recovery process fails, you can "
+#~ "always rename the \"-backup.osp\" file to the original project file name to "
+#~ "restore it."
+#~ msgstr ""
+#~ "Untuk memulihkan file proyek ``*.osp`` yang rusak atau korup, gunakan menu "
+#~ ":guilabel:`File->Recovery` di jendela utama setelah membuka proyek Anda. "
+#~ "Jika tersedia, daftar versi proyek yang cocok dari folder pemulihan akan "
+#~ "ditampilkan dalam urutan kronologis (yang terbaru di atas). Ini akan secara "
+#~ "otomatis mengganti nama file proyek Anda saat ini menjadi ``{project-"
+#~ "name}-{time}-backup.osp``, dan menggantinya dengan file proyek pemulihan. "
+#~ "Anda dapat mengulangi proses ini sampai menemukan proyek pemulihan yang "
+#~ "benar. CATATAN: Jika karena alasan tak terduga proses pemulihan gagal, Anda "
+#~ "selalu dapat mengganti nama file \"-backup.osp\" menjadi nama file proyek "
+#~ "asli untuk mengembalikannya."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Cache settings can be adjusted to make real-time playback faster or less CPU"
+#~ " intensive. The cache is used to store image and audio data for each frame "
+#~ "of video requested. The more frames that are cached, the smoother the real-"
+#~ "time playback will be. However, the more that needs to be cached requires "
+#~ "more CPU to generate the cache. There is a balance, and the default settings"
+#~ " provide a generally sane set of cache values, which should allow most "
+#~ "computers to playback video and audio smoothly. See :ref:`playback_ref`."
+#~ msgstr ""
+#~ "Pengaturan cache dapat disesuaikan untuk membuat pemutaran waktu nyata lebih"
+#~ " cepat atau menggunakan CPU lebih sedikit. Cache digunakan untuk menyimpan "
+#~ "data gambar dan audio untuk setiap frame video yang diminta. Semakin banyak "
+#~ "frame yang di-cache, semakin lancar pemutaran waktu nyata. Namun, semakin "
+#~ "banyak yang harus di-cache membutuhkan lebih banyak CPU untuk menghasilkan "
+#~ "cache. Ada keseimbangan, dan pengaturan default menyediakan nilai cache yang"
+#~ " umumnya masuk akal, yang seharusnya memungkinkan sebagian besar komputer "
+#~ "memutar video dan audio dengan lancar. Lihat :ref:`playback_ref`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Choose between Memory or Disk caching (memory caching is preferred). Disk "
+#~ "caching writes image data to the hard disk for later retrieving, and works "
+#~ "best with an SSD."
+#~ msgstr ""
+#~ "Pilih antara caching Memori atau Disk (caching memori lebih disukai). "
+#~ "Caching disk menulis data gambar ke hard disk untuk pengambilan nanti, dan "
+#~ "bekerja paling baik dengan SSD."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "How many MB are set aside for cache related data. Larger numbers are not "
+#~ "always better, since it takes more CPU to generate more frames to fill the "
+#~ "cache."
+#~ msgstr ""
+#~ "Berapa MB yang disisihkan untuk data terkait cache. Angka yang lebih besar "
+#~ "tidak selalu lebih baik, karena membutuhkan lebih banyak CPU untuk "
+#~ "menghasilkan lebih banyak frame untuk mengisi cache."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Minimum # of frames that must be cached before playback begins. The larger "
+#~ "the #, the larger the wait before playback begins."
+#~ msgstr ""
+#~ "Jumlah minimum frame yang harus di-cache sebelum pemutaran dimulai. Semakin "
+#~ "besar jumlahnya, semakin lama waktu tunggu sebelum pemutaran dimulai."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Maximum # of frames that can be cached during playback (in front of the "
+#~ "playhead). The larger the #, the more CPU is required to cache ahead - vs "
+#~ "display the already cached frames."
+#~ msgstr ""
+#~ "Jumlah maksimum frame yang dapat di-cache selama pemutaran (di depan "
+#~ "playhead). Semakin besar jumlahnya, semakin banyak CPU yang dibutuhkan untuk"
+#~ " melakukan cache ke depan dibandingkan menampilkan frame yang sudah di-"
+#~ "cache."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Between 0.0 and 1.0. This represents how much % we cache ahead of the "
+#~ "playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
+#~ "playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+#~ msgstr ""
+#~ "Antara 0,0 dan 1,0. Ini menunjukkan berapa persen yang kita cache di depan "
+#~ "playhead. Misalnya, 0,5 akan meng-cache 50% di belakang dan 50% di depan "
+#~ "playhead. 0,8 akan meng-cache 20% di belakang dan 80% di depan playhead."
+
+# Translated with gpt-4.1-mini
+#, fuzzy
+#~ msgid ""
+#~ "This is an override on the total allowed frames that can be cached by our "
+#~ "caching thread. It defaults to 900 frames, but even if you give a huge "
+#~ "amount of RAM to OpenShot's cache size, this will override the max # of "
+#~ "frames cached. The reason is... sometimes when the preview window is very "
+#~ "small, and the cache size is set very high, OpenShot might calculate that we"
+#~ " can cache 30,000 frames, or something silly which will take a huge amount "
+#~ "of CPU, lagging the system. This setting is designed to clamp the upper "
+#~ "limit of the cache to something reasonable... even on systems that give "
+#~ "OpenShot huge amounts of RAM to work with."
+#~ msgstr ""
+#~ "Ini adalah pengaturan override untuk jumlah total frame yang dapat di-cache "
+#~ "oleh thread cache kami. Defaultnya adalah 600 frame, tetapi meskipun Anda "
+#~ "memberikan jumlah RAM yang besar untuk ukuran cache OpenShot, ini akan "
+#~ "mengesampingkan jumlah maksimum frame yang di-cache. Alasannya... terkadang "
+#~ "ketika jendela pratinjau sangat kecil dan ukuran cache diatur sangat tinggi,"
+#~ " OpenShot mungkin menghitung bahwa kita dapat meng-cache 30.000 frame, atau "
+#~ "sesuatu yang tidak masuk akal yang akan memakan banyak CPU dan membuat "
+#~ "sistem melambat. Pengaturan ini dirancang untuk membatasi batas atas cache "
+#~ "ke sesuatu yang wajar... bahkan pada sistem yang memberikan OpenShot jumlah "
+#~ "RAM yang besar untuk digunakan."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot's default cache settings now target a balanced preview experience: "
+#~ "roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
+#~ " and **900** max frames. In practice, this improves scrubbing and seek "
+#~ "behavior while reducing stale preview frames on slower systems."
+#~ msgstr ""
+#~ "Pengaturan cache default OpenShot sekarang menargetkan pengalaman pratinjau "
+#~ "yang seimbang: sekitar **50% di belakang / 50% di depan** playhead, memori "
+#~ "cache **768 MB**, dan maksimum **900** frame. Dalam praktiknya, ini "
+#~ "meningkatkan perilaku scrubbing dan pencarian sambil mengurangi frame "
+#~ "pratinjau usang pada sistem yang lebih lambat."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please keep in mind that GPU hardware acceleration is experimental at the "
+#~ "moment. OpenShot supports both decoding and encoding acceleration. For more "
+#~ "information take a look at our `Github HW-ACCEL Doc "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "NOTE: On systems with older graphics cards, hardware acceleration may not "
+#~ "always be faster than CPU encoding."
+#~ msgstr ""
+#~ "Harap diingat bahwa akselerasi perangkat keras GPU saat ini masih "
+#~ "eksperimental. OpenShot mendukung akselerasi decoding dan encoding. Untuk "
+#~ "informasi lebih lanjut, lihat `Dokumen HW-ACCEL Github "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "CATATAN: Pada sistem dengan kartu grafis lama, akselerasi perangkat keras "
+#~ "mungkin tidak selalu lebih cepat daripada encoding CPU."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Mode"
+#~ msgstr "Mode Dekoder Perangkat Keras"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
+#~ "the selected decoder mode."
+#~ msgstr ""
+#~ "Pilih backend decoding perangkat keras yang akan digunakan. Gunakan "
+#~ ":guilabel:`Test` untuk memverifikasi mode dekoder yang dipilih."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Graphics Card"
+#~ msgstr "Kartu Grafis Dekoder Perangkat Keras"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware decoding."
+#~ msgstr "Pilih perangkat GPU yang digunakan untuk decoding perangkat keras."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Encoder Graphics Card"
+#~ msgstr "Kartu Grafis Encoder Perangkat Keras"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware encoding."
+#~ msgstr "Pilih perangkat GPU yang digunakan untuk encoding perangkat keras."
+
+# Translated with gpt-4.1-mini
+#~ msgid "OMP Threads"
+#~ msgstr "Thread OMP"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Number of OpenMP worker threads used by performance-sensitive processing."
+#~ msgstr ""
+#~ "Jumlah thread pekerja OpenMP yang digunakan oleh pemrosesan sensitif "
+#~ "kinerja."
+
+# Translated with gpt-4.1-mini
+#~ msgid "FFmpeg Threads"
+#~ msgstr "Thread FFmpeg"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Number of FFmpeg threads used for decoding/encoding."
+#~ msgstr "Jumlah thread FFmpeg yang digunakan untuk decoding/encoding."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Width (0 = Default)"
+#~ msgstr "Lebar Maksimum Dekoder Perangkat Keras (0 = Default)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum width for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr ""
+#~ "Lebar maksimum opsional untuk decoding perangkat keras. Gunakan ``0`` untuk "
+#~ "tanpa batasan eksplisit."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Height (0 = Default)"
+#~ msgstr "Tinggi Maksimum Dekoder Perangkat Keras (0 = Default)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum height for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr ""
+#~ "Tinggi maksimum opsional untuk decoding perangkat keras. Gunakan ``0`` untuk"
+#~ " tanpa batasan eksplisit."
 
 # Translated with gpt-4.1-mini
 #~ msgid ""
