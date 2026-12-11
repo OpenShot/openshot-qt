@@ -43,13 +43,11 @@ class CommonEntryTests(unittest.TestCase):
         from classes.agent import client
         from cli import main
 
-        cases = [
+        cases = (
             ['--session', 'project', 'project', 'profile', '--width', '1280', '--height', '720'],
             ['--session=project', 'project', 'profile', '--width=1280', '--height=720'],
             ['--session', 'project', 'project', 'profile', 'set', '--width=1280', '--height=720'],
-        ]
-        if sys.version_info >= (3, 12):
-            cases.append(['--session', 'project', '--', 'project', 'profile', '--width=1280', '--height=720'])
+        )
         for argv in cases:
             with self.subTest(argv=argv), contextlib.redirect_stdout(io.StringIO()):
                 with patch.object(client, 'select') as select, patch.object(client, 'request', return_value={}) as request:
@@ -58,6 +56,26 @@ class CommonEntryTests(unittest.TestCase):
                     request.assert_called_once_with(
                         select.return_value, 'project.profile.set',
                         {'create_custom': False, 'width': 1280, 'height': 720}, 30)
+
+    def test_legacy_project_profile_matches_explicit_set_with_root_separator(self):
+        from classes.agent import client
+        from cli import main
+
+        command = ['--session', 'project', '--', 'project', 'profile']
+        dimensions = ['--width=1280', '--height=720']
+
+        def invoke(argv):
+            with patch.object(client, 'select', return_value='session'):
+                with patch.object(client, 'request', return_value={}) as request:
+                    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                        try:
+                            status = main(argv)
+                        except SystemExit as exc:
+                            status = exc.code
+                return status, request.call_args_list
+
+        # Argparse versions differ on a separator before the top-level subcommand.
+        self.assertEqual(invoke(command + dimensions), invoke(command + ['set'] + dimensions))
 
     def test_legacy_project_profile_keeps_literal_help_option_value(self):
         from classes.agent import client
