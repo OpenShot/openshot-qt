@@ -39,6 +39,80 @@ from classes.agent.protocol import CommandError, cli_command
 
 
 class CommonEntryTests(unittest.TestCase):
+    def test_legacy_project_profile_options_target_the_selected_session(self):
+        from classes.agent import client
+        from cli import main
+
+        cases = (
+            ['--session', 'project', 'project', 'profile', '--width', '1280', '--height', '720'],
+            ['--session=project', 'project', 'profile', '--width=1280', '--height=720'],
+            ['--session', 'project', 'project', 'profile', 'set', '--width=1280', '--height=720'],
+        )
+        for argv in cases:
+            with self.subTest(argv=argv), contextlib.redirect_stdout(io.StringIO()):
+                with patch.object(client, 'select') as select, patch.object(client, 'request', return_value={}) as request:
+                    self.assertEqual(main(argv), 0)
+                    select.assert_called_once_with('project')
+                    request.assert_called_once_with(
+                        select.return_value, 'project.profile.set',
+                        {'create_custom': False, 'width': 1280, 'height': 720}, 30)
+
+    def test_legacy_project_profile_matches_explicit_set_with_root_separator(self):
+        from classes.agent import client
+        from cli import main
+
+        command = ['--session', 'project', '--', 'project', 'profile']
+        dimensions = ['--width=1280', '--height=720']
+
+        def invoke(argv):
+            with patch.object(client, 'select', return_value='session'):
+                with patch.object(client, 'request', return_value={}) as request:
+                    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                        try:
+                            status = main(argv)
+                        except SystemExit as exc:
+                            status = exc.code
+                return status, request.call_args_list
+
+        # Argparse versions differ on a separator before the top-level subcommand.
+        self.assertEqual(invoke(command + dimensions), invoke(command + ['set'] + dimensions))
+
+    def test_legacy_project_profile_keeps_literal_help_option_value(self):
+        from classes.agent import client
+        from cli import main
+
+        argv = ['project', 'profile', '--height', '720', '--from-file', 'help']
+        with contextlib.redirect_stdout(io.StringIO()):
+            with patch.object(client, 'select') as select, patch.object(client, 'request', return_value={}) as request:
+                self.assertEqual(main(argv), 0)
+                request.assert_called_once_with(
+                    select.return_value, 'project.profile.set',
+                    {'create_custom': False, 'height': 720, 'from_file': 'help'}, 30)
+
+    def test_legacy_project_profile_does_not_reinterpret_a_literal_dimension(self):
+        from classes.agent import client
+        from cli import main
+
+        with patch.object(client, 'request') as request, contextlib.redirect_stderr(io.StringIO()):
+            with self.assertRaises(SystemExit) as error:
+                main(['project', 'profile', '--', '--width=1280'])
+            self.assertEqual(error.exception.code, 2)
+            request.assert_not_called()
+
+    def test_legacy_project_profile_preserves_explicit_help(self):
+        from cli import main
+
+        cases = (
+            (['get', '--help'], 'Return full current profile settings'),
+            (['--help'], 'Inspect or change the project profile'),
+        )
+        for args, description in cases:
+            with self.subTest(args=args), contextlib.redirect_stdout(io.StringIO()) as output:
+                with self.assertRaises(SystemExit) as error:
+                    main(['project', 'profile', *args, '--width=1280'])
+                self.assertEqual(error.exception.code, 0)
+                self.assertIn(description, output.getvalue())
+
     def test_project_destinations_are_resolved_in_the_client(self):
         from classes.agent import client
         from cli import main
