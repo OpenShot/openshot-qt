@@ -317,6 +317,12 @@ re-init-builders:
 
 deployer:
   stage: deploy
+  # Exclude unsigned Windows build artifacts, which share the signed filenames.
+  dependencies:
+    - linux
+    - mac
+    - win-sign-x64
+    - win-sign-x86
   artifacts:
     expire_in: 2 weeks
     paths:
@@ -336,6 +342,9 @@ deployer:
 
 publisher:
   stage: publish
+  # Publishing needs release metadata, not installer artifacts.
+  dependencies:
+    - linux
   artifacts:
     expire_in: 2 weeks
     paths:
