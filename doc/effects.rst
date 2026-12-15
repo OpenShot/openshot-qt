@@ -40,7 +40,7 @@ effect icons to select them all, the Properties dock will show an entry such as
 Masks and Effects
 -----------------
 
-All effects can now use a **static or animated mask** to limit where the effect
+Video effects can use a **static or animated mask** to limit where the effect
 is applied. This makes effects much more precise, because you can target only
 the subject or region you care about and blend the result smoothly into the
 original image.
@@ -55,12 +55,12 @@ How to use effect masks:
 
 1. Add an effect to a clip.
 2. Open the effect :guilabel:`Properties`.
-3. Choose a :guilabel:`Mask: Source` (static image, animated mask video, :guilabel:`Tracker`, or
-   :guilabel:`Object Detector`).
-4. Adjust :guilabel:`Mask Mode` (for example, *Limit to Mask* or *Vary Strength*).
+3. Choose :guilabel:`Mask: Source` to use an imported image or video, or :guilabel:`Mask: Effect Source`
+   to use a mask from :guilabel:`Tracker`, :guilabel:`Object Detector`, or :guilabel:`Object Mask`.
+4. Preview the result. Use :guilabel:`Mask: Invert` to affect the area outside the mask instead.
 
 For quick rectangular masks, add a :guilabel:`Tracker` effect to the clip, draw a box around the area you want to
-affect, then choose that tracker as the :guilabel:`Mask: Source` for another effect, such as
+affect, then choose that tracker as the :guilabel:`Mask: Effect Source` for another effect, such as
 :guilabel:`Blur` or :guilabel:`Pixelate`. The tracker box can be moved or resized directly in the video preview while
 the Tracker effect is selected, and those box changes can be keyframed over time. Tracker boxes also work on static
 photos, so the same workflow can limit an effect to one region of an image.
@@ -98,7 +98,7 @@ Keyframes off change the keyframe at or before the playhead.
 
 List of Effects
 ---------------
-OpenShot Video Editor has a total of 43 built-in video and audio effects: 34 video effects and 9 audio effects.
+OpenShot Video Editor has a total of 45 built-in video and audio effects: 35 video effects and 10 audio effects.
 These effects can be added to a clip by dragging the effect onto a clip. The following table contains
 the name and short description of each effect.
 
@@ -246,6 +246,10 @@ the name and short description of each effect.
    :width: 50px
    :alt: Delay Icon
 
+.. |distort_icon| image:: ../src/effects/icons/distort@2x.png
+   :width: 50px
+   :alt: Distort Icon
+
 .. |distortion_icon| image:: ../src/effects/icons/distortion@2x.png
    :width: 50px
    :alt: Distortion Icon
@@ -265,6 +269,10 @@ the name and short description of each effect.
 .. |parametriceq_icon| image:: ../src/effects/icons/parametriceq@2x.png
    :width: 50px
    :alt: Parametric EQ Icon
+
+.. |pitchshift_icon| image:: ../src/effects/icons/pitchshift@2x.png
+   :width: 50px
+   :alt: Pitch Shift Icon
 
 .. |robotization_icon| image:: ../src/effects/icons/robotization@2x.png
    :width: 50px
@@ -299,6 +307,7 @@ the name and short description of each effect.
    |delay_icon|                Delay                         Adjust audio-video synchronism.
    |denoiseimage_icon|         Denoise Image                 Reduce visible grain and color speckles in video frames.
    |displace_icon|             Displacement Map              Use a grayscale image or video to warp the frame.
+   |distort_icon|              Distort                       Bend and stretch an image with an editable mesh.
    |distortion_icon|           Distortion                    Clip audio signal for distortion.
    |echo_icon|                 Echo                          Add delayed sound reflection.
    |expander_icon|             Expander                      Make loud parts relatively louder.
@@ -312,6 +321,7 @@ the name and short description of each effect.
    |objectmask_icon|           Object Mask                   Select and follow a subject with a detailed animated mask.
    |outline_icon|              Outline                       Add outline around any image or text.
    |parametriceq_icon|         Parametric EQ                 Adjust frequency volume in audio.
+   |pitchshift_icon|           Pitch Shift                   Raise or lower pitch without changing duration.
    |pixelate_icon|             Pixelate                      Increase or decrease visible pixels.
    |robotization_icon|         Robotization                  Transform audio into robotic voice.
    |shadow_icon|               Shadow                        Add a soft drop shadow behind visible pixels.
@@ -343,14 +353,14 @@ more information on individual effects and their unique properties.
    ======================  ==========  ============
    Effect Property Name    Type        Description
    ======================  ==========  ============
-   Apply Before Clip       Boolean     Apply this effect before the Clip processes keyframes? (default is Yes)
+   Apply to Source         Boolean     Apply the effect before the clip's transforms (Yes), or after them (No). Defaults to Yes.
    Duration                Float       The length of the effect (in seconds). Read-only property. Most effects default to the length of a clip. This property is hidden when an effect belongs to a clip.
    End                     Float       The end trimming position of the effect (in seconds). This property is hidden when an effect belongs to a clip.
    ID                      String      A randomly generated GUID (globally unique identifier) assigned to each effect. Read-only property.
    Mask: Invert            Bool        Invert the mask source so light areas become dark and dark areas become light.
-   Mask: Loop              Bool        Loop an animated mask source when the effect is longer than the source.
-   Mask Mode               Enum        Controls how the mask limits or varies the strength of the effect.
-   Mask: Source            Reader      The image, image sequence, video, Tracker, or Object Detector used as the effect's grayscale mask source.
+   Mask: Loop              Enum        Play an animated mask once, repeat it, or alternate forward and backward playback.
+   Mask: Source            Reader      An imported image, image sequence, or video used to control where the effect is applied.
+   Mask: Effect Source     String      A Tracker, Object Detector, or Object Mask effect that supplies the mask.
    Mask: Time Mode         Enum        Controls how OpenShot maps effect time to an animated mask source.
    Parent                  String      The parent object to this effect, which makes many of these keyframe values initialize to the parent value.
    Position                Float       The position of the effect on the timeline (in seconds). This property is hidden when an effect belongs to a clip.
@@ -379,12 +389,21 @@ ensuring its uniqueness. This is a Read-only property, and assigned by OpenShot 
 
 Mask Properties
 """""""""""""""
-The :guilabel:`Mask: Source`, :guilabel:`Mask Mode`, :guilabel:`Mask: Time Mode`, :guilabel:`Mask: Loop`, and
-:guilabel:`Mask: Invert` properties limit where an effect is applied. The mask source can be a static image, image
-sequence, video, :guilabel:`Tracker`, or :guilabel:`Object Detector`. Light areas of the mask usually apply more of
-the effect, while dark areas apply less; use :guilabel:`Mask: Invert` when you need the opposite result. Tracker and
-Object Detector sources use their bounding boxes as the masked region, which is useful for limiting effects such as
-blur, pixelation, color correction, or sharpening to a specific subject.
+Masks control where an effect is applied. Choose the source in the properties of the effect you want to limit:
+
+- :guilabel:`Mask: Source` uses an imported image or video. For example, a white circle on a black background
+  makes Blur affect only the circle. White areas apply the effect; black areas leave the clip unchanged, and gray
+  areas blend between the two.
+- :guilabel:`Mask: Effect Source` uses a mask from another effect. For example, select a processed Object Mask
+  to blur only the person it follows. Tracker supplies a rectangular region; Object Mask supplies the subject's outline.
+
+Use :guilabel:`Mask: Invert` to swap the affected and unaffected areas. For example, invert a person's mask to
+blur the background instead. For an animated mask file, :guilabel:`Mask: Time Mode` and :guilabel:`Mask: Loop`
+control its playback. To return from a generated mask to a file mask, set :guilabel:`Mask: Effect Source` to
+:guilabel:`None`, then choose the file under :guilabel:`Mask: Source`.
+
+Blur also has a :guilabel:`Mask Mode` control. :guilabel:`Limit to Mask` blends the blurred image through the mask;
+:guilabel:`Vary Strength` uses the mask to vary the amount of blur across the image.
 
 Track
 """""
@@ -1086,9 +1105,17 @@ you can adjust the crop visually.
 
 Deinterlace
 """""""""""
-The Deinterlace effect is used to remove interlacing artifacts from video footage, which are commonly seen as
-horizontal lines across moving objects. This effect is essential for converting interlaced video (such as from
-older video cameras or broadcast sources) into a progressive format suitable for modern displays.
+Deinterlace reduces comb-like horizontal lines along moving edges in interlaced footage, such as older camera
+recordings or broadcast video.
+
+To try it, pause on a moving subject with visible comb-like lines along its edges. Add :guilabel:`Deinterlace`
+and compare :guilabel:`Is Odd Frame` set to :guilabel:`Yes` and :guilabel:`No`. Yes keeps the odd rows; No keeps
+the even rows. Each setting fills the missing rows using the rows it keeps. Choose the result with cleaner edges.
+The control selects rows within each picture, not odd- or even-numbered video frames.
+
+Use a large preview and a project profile matching the source video when judging the result. Resizing in a small
+preview can make it harder to judge which rows to keep. Ordinary progressive footage may show little improvement
+and can lose vertical detail, so use this effect on footage with visible interlacing.
 
 .. table::
    :widths: 26 80
@@ -1096,7 +1123,7 @@ older video cameras or broadcast sources) into a progressive format suitable for
    ==========================  ============
    Property Name               Description
    ==========================  ============
-   isOdd                       ``(bool, choices: ['Yes', 'No'])`` Use odd or even lines
+   isOdd                       ``(bool, choices: ['Yes', 'No'])`` **Is Odd Frame.** Yes keeps odd rows; No keeps even rows.
    ==========================  ============
 
 Denoise Image
@@ -1186,6 +1213,11 @@ Usage Notes
 - **Map: Invert** flips the direction driven by light and dark areas.
 - **Replace Image** is a debug preview that shows the processed map instead of the warped frame.
 
+For a simple example, import a black-to-white gradient image and add :guilabel:`Displacement Map` to a video clip.
+Select the gradient under :guilabel:`Map: Source`, set :guilabel:`Vertical` to ``0``, and try :guilabel:`Horizontal`
+at ``0.05`` with :guilabel:`Strength` at ``1``. The gradient shifts parts of the picture left or right. Lower the
+horizontal value for a gentler warp, or choose a moving grayscale video to animate the distortion.
+
 .. table::
    :widths: 26 80
 
@@ -1201,6 +1233,86 @@ Usage Notes
    contrast                    ``(float, 0 to 20)`` Contrast adjustment applied to the displacement map before warping
    replace_image               ``(int, choices: ['Yes', 'No'])`` Replace the output image with the processed map, useful for previewing or debugging the distortion map
    ==========================  ============================================================================
+
+.. _distort_ref:
+
+Distort
+"""""""
+The **Distort** effect bends and stretches an image using a grid of 16 control points.
+Use it to curve a title, reshape a logo, bend a photo, or create a flowing entrance
+or exit. Moving a point smoothly changes the image around it.
+
+Start shaping an image
+^^^^^^^^^^^^^^^^^^^^^^
+
+1. Drag :guilabel:`Distort` from the :guilabel:`Effects` tab onto a clip.
+2. Select the effect's badge on the clip to show its grid in the video preview.
+3. Drag a control point to bend or stretch that part of the image.
+4. Open the effect's :guilabel:`Properties` to choose a starting shape or make precise adjustments.
+
+To move several points together, drag a selection rectangle from empty preview
+space around the points you want. Selected points turn white. Drag any selected
+point to move the group. Hold :kbd:`Ctrl` or :kbd:`Shift` and click a point to add
+it to or remove it from the selection. This also works for points at the edges
+of the preview, without zooming out. Click empty space to clear the selection.
+
+Points can move beyond the image edges. Areas left uncovered become transparent,
+and anything moved outside the video frame is cut off. For a smooth, recognizable
+shape, start with small movements; large movements can fold the image over itself.
+
+Shape presets and properties
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+- **Preset**: Choose :guilabel:`Custom` for a flat starting grid, or try
+  :guilabel:`Bend`, :guilabel:`Flag`, :guilabel:`Bulge`, :guilabel:`Pinch`,
+  :guilabel:`Taper`, or :guilabel:`Squeeze`. These are starting shapes, not automatic
+  animations. Changing the preset keeps your individual point adjustments.
+- **Strength**: Set how much distortion is visible. At 0 the image is unchanged;
+  at 1 the full shape is visible. Negative values bend it in the opposite direction.
+  Use a nonzero strength to drag points in the preview.
+- **Selected Point**: Choose a point by row and column, or select its handle in the preview.
+- **Point X Offset / Point Y Offset**: Adjust the selected point horizontally or
+  vertically. For example, an X offset of 0.1 moves it by one tenth of the image width
+  when Strength is 1.
+
+Resetting points
+^^^^^^^^^^^^^^^^
+
+Select the points you want to straighten, then right-click the preview and choose
+:guilabel:`Reset Selected Points`. To restore the whole grid, click empty space
+first, then right-click and choose :guilabel:`Reset All Points`.
+
+Reset returns points to their normal grid positions, even with a shape preset
+active. It follows your Auto Keyframes setting, so resetting at one moment does
+not remove the rest of an animation. Use Undo to undo a drag or reset.
+
+Animating Distort
+^^^^^^^^^^^^^^^^^
+
+Turn on :ref:`auto_keyframes_ref`, move the playhead to a moment you want to change,
+and drag a point or group. Move to another moment and choose a new shape. OpenShot
+animates between those shapes. You can also animate **Strength** to gradually
+introduce or remove a distortion.
+
+To record a movement as you watch, start playback and drag the points. Keyframe
+icons appear on the clip while you move, giving you feedback that your animation
+is being recorded. Each drag can be undone in one step. With Auto Keyframes off,
+your edits adjust the existing keyframe at or before the playhead instead.
+
+For ready-made animations, right-click the **clip on the timeline**, then open
+:guilabel:`Motion → In`, :guilabel:`Motion → Out`, or :guilabel:`Motion → Emphasis`.
+The preview right-click menu contains the point reset commands; the animations
+are in the clip menu:
+
+- **Lens Resolve In / Lens Resolve Out**: A curved, lens-like image settles into place or bends away.
+- **Ribbon In / Ribbon Out**: A compressed, curved image opens out or folds away.
+- **Wave In / Wave Out**: The image stretches into or out of place with a gentle return ripple.
+- **Emphasis → Wave Pass**: A bend travels through the image while its outer edges stay in place.
+
+Choose the In or Out version of each entrance or exit preset. These animations
+include fades that overlap the movement. Wave Pass adds a brief accent at the
+playhead without fading or moving the whole clip. See :ref:`clip_presets_ref`
+for the Motion menu and :ref:`animation_ref` for editing keyframes.
 
 Film Grain
 """"""""""
@@ -1328,7 +1440,7 @@ Object Mask
 The Object Mask effect creates a detailed, animated mask around a subject that you identify. Instead of drawing a
 rectangular tracking box, you mark the subject with points or rectangles and OpenShot follows its visible outline
 through the clip. Use it to highlight a person or product, create a colored cutout or outline, or provide the
-:guilabel:`Mask: Source` for another effect such as Blur, Pixelate, or Color Grade.
+:guilabel:`Mask: Effect Source` for another effect such as Blur, Pixelate, or Color Grade.
 
 Object Mask runs locally in OpenShot and does not require a ComfyUI server. OpenShot uses an
 `EfficientSAM model <https://github.com/OpenShot/openshot-onnx/tree/main/efficient-sam>`_ to turn your prompts into a
@@ -1354,8 +1466,12 @@ Creating an Object Mask
    effect. Cancel the job if you need to revise the prompts or settings.
 
 After processing, select the Object Mask effect to change its fill and outline. To apply another effect only inside
-the detected subject, add that effect to the same clip and select Object Mask under its :guilabel:`Mask: Source`
+the detected subject, add that effect to the same clip and select Object Mask under its :guilabel:`Mask: Effect Source`
 property. Use :guilabel:`Mask: Invert` on the other effect when you want to modify the background instead.
+
+All subjects selected within one Object Mask effect share one combined mask and the same fill and outline settings.
+For example, selecting two heads lets you blur both together. To style them separately, add a separate Object Mask
+effect for each person and select only that person in each effect.
 
 Object Mask and Advanced AI
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -1387,7 +1503,7 @@ Object Detector
 The Object Detector effect automatically finds and follows known classes of objects throughout a video. Depending
 on the selected YOLO model, these can include people, vehicles, animals, and many common objects. OpenShot stores each
 detection as a tracked object, allowing you to display boxes and labels, customize individual detections, parent
-another clip to a detected object, or use detections as the :guilabel:`Mask: Source` for another effect.
+another clip to a detected object, or use detections as the :guilabel:`Mask: Effect Source` for another effect.
 
 Unlike Object Mask, Object Detector does not require you to mark a particular subject first. It scans the clip for
 all object classes known by the selected model. Use Object Detector when you want automatic discovery or several
@@ -1635,7 +1751,10 @@ pick a projection mode for the output, and select a sampling mode that balances 
 - **Create a fisheye output:**
   Choose one of the **Fisheye** projection modes (2..5). **Out FOV** controls disk coverage (180 gives a classic circular fisheye).
 - If the image looks mirrored, turn **Invert** off. If you need the back view on equirect, use **Invert** or add +180 to **Yaw**.
-- If the output looks soft or aliased, reduce **Out FOV** or increase export resolution. **Auto** interpolation adapts the filter to scaling.
+- For a normal view of a 360° clip, a smaller **Out FOV** zooms in and a larger value shows more of the scene.
+  Zooming in stretches a smaller part of the source across the output, which can make it look soft. Try a wider
+  field of view or higher-resolution source footage if you need more detail. **Auto** interpolation smooths the
+  result, but cannot restore detail missing from the source. Judge sharpness in a large preview or a short export.
 
 Stabilizer
 """"""""""
@@ -1713,11 +1832,11 @@ then follows this object from frame to frame, recording its position, scale, and
 
 The tracked box can also be used as a live mask source for any other effect. For example, add a
 :guilabel:`Tracker` effect, draw a box around a face or license plate, add a :guilabel:`Blur` or
-:guilabel:`Pixelate` effect to the same clip, and set that effect's :guilabel:`Mask: Source` to the tracker. The blur
+:guilabel:`Pixelate` effect to the same clip, and set that effect's :guilabel:`Mask: Effect Source` to the tracker. The blur
 or pixelation is then limited to the tracked box and updates in the video preview as you adjust it.
 
 Tracker boxes are not limited to moving video. You can add a Tracker effect to a static photo, use its box as the
-:guilabel:`Mask: Source` for another effect, and keyframe the box position or size if the masked region should move
+:guilabel:`Mask: Effect Source` for another effect, and keyframe the box position or size if the masked region should move
 over time. Select the Tracker effect, then use the video preview transform handles to move or resize the box; OpenShot
 updates the box properties such as ``x1``, ``y1``, ``x2``, and ``y2`` so the masked effect follows the adjusted region.
 
@@ -1916,6 +2035,50 @@ shape the tonal balance of the audio.
    frequency                   ``(int, 20 to 20000)``
    gain                        ``(int, -24 to 24)``
    q_factor                    ``(float, 0 to 20)``
+   ==========================  ============
+
+.. _pitch_shift_effect:
+
+Pitch Shift
+"""""""""""
+The Pitch Shift effect raises or lowers audio pitch without changing playback speed or clip duration.
+Drag **Pitch Shift** from the **Audio** effects onto a clip, then select its effect badge to edit
+its properties. Start with a small change, such as ``-3`` or ``+3`` semitones, and preview the result.
+
+**Pitch (semitones)** controls how far to raise or lower the pitch. ``+12`` raises it one octave;
+``-12`` lowers it one octave. Fractional values provide fine tuning: ``0.25`` is 25 cents
+(one quarter of a semitone). The default value of ``0`` leaves the audio unchanged.
+
+**Mix** blends the original audio with the shifted audio. The default, ``1``, plays only the
+shifted audio; ``0`` plays only the original. Try ``0.5`` with a small pitch shift for doubling,
+or with a musical interval, such as ``+7``, to blend in a harmony. Mix does not change the pitch
+interval itself.
+
+**Preserve Formants** helps voices retain their natural character and is **On** by default.
+Turn it **Off** for exaggerated character voices. Large pitch shifts can still sound artificial.
+**Quality** balances processing speed and audio quality: start with **Balanced**,
+use **Fast** on slower computers, and try **High** for demanding material. Quality and formant
+preservation apply to the whole effect and do not support keyframes.
+
+Pitch and Mix support **Linear**, **Bézier**, and **Constant** keyframes. Linear pitch keyframes
+produce a steady musical glide; Bézier curves ease the change; Constant keyframes produce stepped
+changes. For example, animate Pitch from ``0`` to ``12`` to rise one octave, or animate Mix from
+``0`` to ``1`` to gradually introduce a fixed pitch shift. See :ref:`animation_ref` for keyframe editing.
+
+Processing delay is compensated to keep audio synchronized with video. After a seek, the effect
+reconstructs recent audio history using a bounded pre-roll. Long delay or feedback histories in
+earlier effects can therefore differ from uninterrupted playback.
+
+.. table::
+   :widths: 26 80
+
+   ==========================  ============
+   Property Name               Description
+   ==========================  ============
+   pitch                       ``(float, -24 to 24)`` Semitones; default ``0``. Supports keyframes.
+   mix                         ``(float, 0 to 1)`` Shifted audio proportion; default ``1``. Supports keyframes.
+   preserve_formants           ``(bool)`` Preserve voice character; default On. No keyframes.
+   quality                     ``(int, choices: ['Fast', 'Balanced', 'High'])`` Default Balanced. No keyframes.
    ==========================  ============
 
 Robotization

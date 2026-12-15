@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:21
+#: ../developers.rst:21
 msgid "Developers"
 msgstr "開発者"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:23
+#: ../developers.rst:23
 msgid ""
 "If you are a programmer (or want to become a programmer), and are interested"
 " in developing new features, fixing bugs, or improving the user interface "
@@ -33,188 +33,208 @@ msgstr ""
 "プログラマーであるか、プログラマーになりたい方で、OpenShotの新機能開発、バグ修正、ユーザーインターフェースの改善に興味がある場合、以下のセクションで始め方と参加方法を説明します！"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:28
+#: ../developers.rst:28
 msgid "The Big Picture"
 msgstr "全体像"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:29
+#: ../developers.rst:29
 msgid ""
-"OpenShot Video Editor has 3 main components, a Python & PyQt user interface "
+"OpenShot Video Editor has 3 main components, a Python and Qt user interface "
 "(:openshot-github:`openshot-qt`), a C++ audio library (:openshot-"
 "github:`libopenshot-audio`) and a C++ video library (:openshot-"
-"github:`libopenshot`). If you are not familiar with Python, PyQt, or C++, "
+"github:`libopenshot`). If you are not familiar with Python, Qt, or C++, "
 "those would be great topics to research and learn more about at this point."
 msgstr ""
-"OpenShot Video Editorは、PythonとPyQtのユーザーインターフェース（:openshot-github:`openshot-"
-"qt` ）、C++のオーディオライブラリ（:openshot-github:`libopenshot-audio` "
-"）、C++のビデオライブラリ（:openshot-github:`libopenshot` "
-"）の3つの主要コンポーネントで構成されています。Python、PyQt、C++に不慣れな場合は、この段階でそれらを調査し学ぶことをお勧めします。"
+"OpenShot Video "
+"Editorは3つの主要コンポーネントで構成されています。PythonとQtのユーザーインターフェース（:openshot-"
+"github:`openshot-qt`）、C++のオーディオライブラリ（:openshot-github:`libopenshot-"
+"audio`）、およびC++のビデオライブラリ（:openshot-"
+"github:`libopenshot`）です。Python、Qt、またはC++に慣れていない場合は、この段階でそれらを調査し、より深く学ぶことをお勧めします。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:35
+#: ../developers.rst:35
 msgid ""
-"However, many bugs can be fixed and new features added with only Python "
-"knowledge, since the C++ components are not involved in the user interface "
-"at all. Python is an amazing language, and is super fun to learn, and is the"
-" only prerequisite skill needed to become an OpenShot developer!"
+"Many interface changes need only Python. Video processing, effects, text "
+"rendering, and playback also use the C++ libraries, so changes to those "
+"features may require work in more than one repository."
 msgstr ""
-"ただし、C++コンポーネントはユーザーインターフェースに関与していないため、多くのバグ修正や新機能追加はPythonの知識だけで可能です。Pythonは素晴らしい言語で、学ぶのも非常に楽しく、OpenShot開発者になるために必要な唯一の前提スキルです！"
+"多くのインターフェースの変更はPythonだけで済みます。ビデオ処理、エフェクト、テキストレンダリング、再生はC++ライブラリも使用するため、これらの機能の変更には複数のリポジトリでの作業が必要になる場合があります。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:42
+#: ../developers.rst:38
 msgid ""
-"The instructions that follow are for Ubuntu Linux, which is the easiest "
-"environment to configure for OpenShot development. If you are using another "
-"OS, I suggest running a virtual machine with Ubuntu LTS before continuing "
-"any further."
+"In ``openshot-qt``, window and dialog code is under ``src/windows``, shared "
+"application logic is under ``src/classes``, and tests are under "
+"``src/tests``. Import Qt classes through ``qt_api`` rather than directly "
+"from PyQt or PySide, so changes work with all supported bindings."
 msgstr ""
-"以下の手順はUbuntu Linux向けで、OpenShot開発に最も設定が簡単な環境です。別のOSを使用している場合は、先にUbuntu "
-"LTSの仮想マシンを実行することをお勧めします。"
+"``openshot-qt`` では、ウィンドウとダイアログのコードは ``src/windows`` にあり、共有アプリケーションロジックは "
+"``src/classes`` に、テストは ``src/tests`` にあります。QtクラスはPyQtやPySideから直接ではなく、 "
+"``qt_api`` を通じてインポートしてください。これにより、すべてのサポートされているバインディングで変更が機能します。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:47
+#: ../developers.rst:42
 msgid ""
-"If you must use a Windows or Mac system for development, start by referring "
-"to the build notes in the ``libopenshot`` wiki. Building the library with "
-"all of its dependencies is the most challenging part of the process."
+"The examples below use Ubuntu 24.04 LTS with Qt5/PyQt5. For platform-"
+"specific dependencies and build options, see:"
 msgstr ""
-"開発にWindowsまたはMacシステムを使用する必要がある場合は、まず\\ ``libopenshot`` "
-"ウィキのビルドノートを参照してください。すべての依存関係を含めてライブラリをビルドするのが最も難しい部分です。"
+"以下の例はUbuntu 24.04 "
+"LTSとQt5/PyQt5を使用しています。プラットフォーム固有の依存関係やビルドオプションについては、以下を参照してください："
+
+#: ../developers.rst:44
+msgid ""
+":libopenshot-wiki:`Linux Build Instructions <Linux-Build-Instructions>`"
+msgstr ""
+":libopenshot-wiki:`Linux Build Instructions <Linux-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:51
+#: ../developers.rst:45
 msgid ""
 ":libopenshot-wiki:`Windows Build Instructions <Windows-Build-Instructions>`"
 msgstr ":libopenshot-wiki:`Windows ビルド手順 <Windows-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:52
+#: ../developers.rst:46
 msgid ":libopenshot-wiki:`Mac Build Instructions <Mac-Build-Instructions>`"
 msgstr ":libopenshot-wiki:`Mac ビルド手順 <Mac-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:55
+#: ../developers.rst:49
 msgid "Getting the Latest Source Code"
 msgstr "最新のソースコードの取得"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:56
+#: ../developers.rst:50
 msgid ""
 "Before we can fix any bugs or add any features, we need to get the source "
 "code onto your computer."
 msgstr "バグ修正や新機能追加の前に、ソースコードをコンピューターに取得する必要があります。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:59
-msgid "Use git to clone our 3 repositories:"
-msgstr "gitを使って3つのリポジトリをクローンしてください："
+#: ../developers.rst:53
+msgid ""
+"Clone the ``develop`` branch of each repository into the same parent "
+"directory:"
+msgstr "各リポジトリの ``develop`` ブランチを同じ親ディレクトリにクローンします："
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:68
+#: ../developers.rst:62
 msgid "Configuring your Development Environment"
 msgstr "開発環境の設定"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:69
+#: ../developers.rst:63
 msgid ""
-"In order to actually compile or run OpenShot, we need to install some "
-"dependencies on your system. The easiest way to accomplish this is with our "
-"`Daily PPA <https://www.openshot.org/ppa/>`_. A PPA is an unofficial Ubuntu "
-"repository, which has our software packages available to download and "
-"install."
+"Install the compiler, native-library dependencies, and Python runtime "
+"packages. The following is a Qt5 starting point, including Wayland screen-"
+"capture dependencies. Package requirements for supported Ubuntu releases are"
+" maintained in the `OpenShot packaging repository "
+"<https://git.launchpad.net/openshot-packaging/tree/>`_ under each "
+"component's ``debian/control`` and ``debian/rules``. Automated build "
+"examples are also available in the source repositories' "
+"``.github/workflows`` and ``.gitlab-ci.yml`` files."
 msgstr ""
-"OpenShotを実際にコンパイルまたは実行するには、システムにいくつかの依存関係をインストールする必要があります。これを最も簡単に行う方法は、`Daily"
-" PPA <https://www.openshot.org/ppa/>`_ "
-"を利用することです。PPAは非公式のUbuntuリポジトリで、当社のソフトウェアパッケージをダウンロードおよびインストールできます。"
+"コンパイラ、ネイティブライブラリの依存関係、およびPythonランタイムパッケージをインストールします。以下はWaylandの画面キャプチャ依存関係を含むQt5の出発点です。サポートされているUbuntuリリースのパッケージ要件は、各コンポーネントの"
+" ``debian/control`` および ``debian/rules`` にある `OpenShot packaging repository "
+"<https://git.launchpad.net/openshot-packaging/tree/>`_ "
+"で管理されています。自動ビルドの例はソースリポジトリの ``.github/workflows`` および ``.gitlab-ci.yml`` "
+"ファイルにもあります。"
 
-#: ../doc/developers.rst:110
+#: ../developers.rst:83
+msgid ""
+"This source-build recipe does not need Debian package-building tools such as"
+" ``debhelper`` or ``dh-python``, or the packaged OpenShot libraries: the "
+"following steps build those libraries from source. Optional FFmpeg encoders "
+"depend on how FFmpeg itself was built; installing an encoder's development "
+"package does not enable it in an already-built FFmpeg library."
+msgstr ""
+"このソースビルド手順では、 ``debhelper`` や ``dh-python`` "
+"などのDebianパッケージビルドツールやパッケージ化されたOpenShotライブラリは必要ありません。以下の手順でこれらのライブラリをソースからビルドします。オプションのFFmpegエンコーダはFFmpeg自体のビルド方法に依存します。エンコーダの開発パッケージをインストールしても、既にビルドされたFFmpegライブラリで有効になるわけではありません。"
+
+#: ../developers.rst:88
 msgid ""
 "OpenShot supports PyQt5, PyQt6, and PySide6. libopenshot must be built "
 "against the correct Qt version for the binding you are using (Qt5: PyQt5, "
-"Qt6: PyQt6 or PySide6)."
+"Qt6: PyQt6 or PySide6). Select the Python binding with "
+"``OPENSHOT_QT_API=pyqt5``, ``pyqt6``, or ``pyside6``. Use ``-DUSE_QT6=OFF`` "
+"for Qt5 or ``-DUSE_QT6=ON`` for Qt6 when configuring libopenshot. Use the "
+"same Python interpreter to build the native bindings and launch OpenShot."
 msgstr ""
-"OpenShot は PyQt5、PyQt6、および PySide6 をサポートしています。libopenshot "
-"は、使用しているバインディングに対応した正しい Qt バージョン（Qt5: PyQt5、Qt6: PyQt6 または "
-"PySide6）でビルドする必要があります。"
+"OpenShotはPyQt5、PyQt6、PySide6をサポートしています。libopenshotは使用しているバインディングに対応した正しいQtバージョンでビルドする必要があります（Qt5：PyQt5、Qt6：PyQt6またはPySide6）。Pythonバインディングは"
+" ``OPENSHOT_QT_API=pyqt5``、 ``pyqt6``、または ``pyside6`` "
+"で選択します。libopenshotの設定時にはQt5の場合は ``-DUSE_QT6=OFF``、Qt6の場合は ``-DUSE_QT6=ON`` "
+"を使用してください。ネイティブバインディングのビルドとOpenShotの起動には同じPythonインタプリタを使用してください。"
 
-#: ../doc/developers.rst:114
-msgid "For PySide6 (Qt6) bindings, install these packages:"
-msgstr "PySide6 (Qt6) バインディングの場合、これらのパッケージをインストールしてください:"
-
-#: ../doc/developers.rst:127
-msgid "For PyQt6, install these packages:"
-msgstr "PyQt6 の場合、これらのパッケージをインストールしてください:"
-
-#: ../doc/developers.rst:137
+#: ../developers.rst:95
 msgid ""
-"The PyQt6 runtime must provide ``QtCore``, ``QtGui``, ``QtWidgets``, "
-"``QtSvg``, ``QtStateMachine``, and ``uic``. Some distributions split these "
-"modules into separate packages. In particular, Ubuntu 24.04's "
-"``python3-pyqt6`` package does not include ``QtStateMachine``. On that "
-"release, use the PySide6 packages above or install the complete PyQt6 wheel "
-"in a Python virtual environment:"
+"For Qt6 development, use a complete PyQt6 or PySide6 environment and build "
+"libopenshot against its matching Qt6 development libraries. Required Python "
+"modules include ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, and "
+"``QtStateMachine``, plus ``uic`` for PyQt or ``QtUiTools`` for PySide. Avoid"
+" mixing Qt libraries from different installations."
 msgstr ""
-"PyQt6 ランタイムは ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, "
-"``QtStateMachine``, および ``uic`` "
-"を提供する必要があります。いくつかのディストリビューションでは、これらのモジュールが別々のパッケージに分割されています。特に、Ubuntu 24.04 "
-"の ``python3-pyqt6`` パッケージには ``QtStateMachine`` が含まれていません。そのリリースでは、上記の "
-"PySide6 パッケージを使用するか、Python 仮想環境に完全な PyQt6 ホイールをインストールしてください:"
+"Qt6開発には、完全なPyQt6またはPySide6環境を使用し、対応するQt6開発ライブラリに対してlibopenshotをビルドしてください。必要なPythonモジュールには"
+" ``QtCore``、 ``QtGui``、 ``QtWidgets``、 ``QtSvg``、 ``QtStateMachine`` "
+"が含まれ、PyQtの場合は ``uic``、PySideの場合は ``QtUiTools`` "
+"も必要です。異なるインストールからのQtライブラリの混在は避けてください。"
 
-#: ../doc/developers.rst:149
+#: ../developers.rst:100
 msgid ""
-"Verify the selected Qt binding and its required modules before launching "
-"OpenShot:"
-msgstr "OpenShot を起動する前に、選択した Qt バインディングとその必要なモジュールを確認してください:"
+"On **Ubuntu 26.04 or newer**, the following commands can also be used for "
+"Qt6 development. Install the Qt6 development libraries, then choose one "
+"Python binding:"
+msgstr ""
+"**Ubuntu 26.04以降** "
+"では、以下のコマンドもQt6開発に使用できます。Qt6開発ライブラリをインストールし、Pythonバインディングのいずれかを選択してください："
+
+#: ../developers.rst:107
+msgid "For **PyQt6**:"
+msgstr "**PyQt6** の場合："
+
+#: ../developers.rst:113
+msgid "For **PySide6**:"
+msgstr "**PySide6** の場合："
+
+#: ../developers.rst:121
+msgid ""
+"When following the build steps below, use a separate Qt6 build directory and"
+" installation prefix, replace ``-DUSE_QT6=OFF`` with ``-DUSE_QT6=ON``, and "
+"select ``OPENSHOT_QT_API=pyqt6`` or ``pyside6`` when launching. The main "
+"examples below continue to use Qt5/PyQt5."
+msgstr ""
+"以下のビルド手順に従う場合は、別のQt6ビルドディレクトリとインストールプレフィックスを使用し、 ``-DUSE_QT6=OFF`` を "
+"``-DUSE_QT6=ON`` に置き換え、起動時に ``OPENSHOT_QT_API=pyqt6`` または ``pyside6`` "
+"を選択してください。以下の主な例は引き続きQt5/PyQt5を使用しています。"
+
+#: ../developers.rst:125
+msgid ""
+"The build commands below run from the parent directory containing all three "
+"checkouts. Install the libraries into a private prefix so development builds"
+" do not replace your system libraries:"
+msgstr ""
+"以下のビルドコマンドは、3つのチェックアウトを含む親ディレクトリから実行します。開発ビルドがシステムライブラリを置き換えないように、ライブラリはプライベートプレフィックスにインストールしてください："
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:157
-msgid ""
-"At this point, you should have all 3 OpenShot components source code cloned "
-"into local folders, the OpenShot daily PPA installed, and all of the "
-"required development and runtime dependencies installed. This is a great "
-"start, and we are now ready to start compiling some code!"
-msgstr ""
-"この時点で、3つのOpenShotコンポーネントのソースコードがローカルフォルダにクローンされ、OpenShotのDaily "
-"PPAがインストールされ、必要な開発および実行時依存関係がすべてインストールされているはずです。これは素晴らしいスタートであり、コードのコンパイルを始める準備が整いました！"
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:162
+#: ../developers.rst:133
 msgid "libopenshot-audio (Build Instructions)"
 msgstr "libopenshot-audio（ビルド手順）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:163
+#: ../developers.rst:134
 msgid ""
 "This library is required for audio playback and audio effects. It is based "
 "on the JUCE audio framework. Here are the commands to build it:"
 msgstr ""
 "このライブラリはオーディオ再生とオーディオエフェクトに必要です。JUCEオーディオフレームワークに基づいています。ビルドするためのコマンドは以下の通りです："
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:176
+#: ../developers.rst:145
 msgid ""
-"Essentially, we are switching to the ``libopenshot-audio/build`` folder, "
-"then running ``cmake ..`` on the parent folder. This finds dependencies and "
-"creates all the needed Makefiles used to compile this library. Then ``make``"
-" uses those Makefiles to compile this library, and ``make install`` installs"
-" them in the location we specified. If ``CMAKE_INSTALL_PREFIX`` isn't set, "
-"the files will install to ``/usr/local/`` (by default) and ``make install`` "
-"will require administrative privileges to run."
-msgstr ""
-"基本的に、\\ ``libopenshot-audio/build`` フォルダに移動し、親フォルダで\\ ``cmake ..`` "
-"を実行します。これにより依存関係が検出され、このライブラリをコンパイルするために必要なMakefileがすべて作成されます。次に\\ ``make`` "
-"でこれらのMakefileを使ってライブラリをコンパイルし、\\ ``make install`` で指定した場所にインストールします。\\ "
-"``CMAKE_INSTALL_PREFIX`` が設定されていない場合、ファイルはデフォルトで\\ ``/usr/local/`` "
-"にインストールされ、\\ ``make install`` の実行には管理者権限が必要です。"
+"The private installation does not require administrator permissions. Adjust "
+"the parallel build count for your computer."
+msgstr "プライベートインストールは管理者権限を必要としません。コンピュータに合わせて並列ビルド数を調整してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:184
+#: ../developers.rst:148
 msgid "libopenshot (Build Instructions)"
 msgstr "libopenshot（ビルド手順）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:185
+#: ../developers.rst:149
 msgid ""
 "This library is required for video decoding, encoding, animation, and just "
 "about everything else. It does all the heavy lifting of video editing and "
@@ -222,38 +242,101 @@ msgid ""
 msgstr ""
 "このライブラリはビデオのデコード、エンコード、アニメーション、その他ほぼすべてに必要です。ビデオ編集と再生の重い処理をすべて行います。ビルドするためのコマンドは以下の通りです："
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:197
+#: ../developers.rst:163
 msgid ""
-"Essentially, we are switching to the ``libopenshot/build`` folder, then "
-"running ``cmake ..`` on the parent folder. This finds dependencies and "
-"creates all the needed Makefiles used to compile this library. Then ``make``"
-" uses those Makefiles to compile this library. Because we provided the "
-"location of our compiled ``libopenshot-audio`` installation, that version of"
-" the library will be used instead of the system version (if any)."
+"``CMAKE_PREFIX_PATH`` selects the audio library installed above. Python "
+"bindings are installed under ``$OPENSHOT_DEV_PREFIX/python``. If you use "
+"another Python interpreter, replace ``/usr/bin/python3`` accordingly."
 msgstr ""
-"基本的に、\\ ``libopenshot/build`` フォルダに移動し、親フォルダで\\ ``cmake ..`` "
-"を実行します。これにより依存関係が検出され、このライブラリをコンパイルするために必要なMakefileがすべて作成されます。次に\\ ``make`` "
-"でこれらのMakefileを使ってライブラリをコンパイルします。コンパイル済みの\\ ``libopenshot-audio`` "
-"の場所を指定しているため、システムのバージョン（存在する場合）ではなくそのバージョンが使用されます。"
+"``CMAKE_PREFIX_PATH`` は上記でインストールしたオーディオライブラリを選択します。Pythonバインディングは "
+"``$OPENSHOT_DEV_PREFIX/python`` にインストールされます。別のPythonインタプリタを使用する場合は、 "
+"``/usr/bin/python3`` を適宜置き換えてください。"
+
+#: ../developers.rst:167
+msgid "Vulkan Development"
+msgstr "Vulkan開発"
+
+#: ../developers.rst:169
+msgid ""
+"The packaging rules enable GPU frame processing with FFmpeg 6.1 or newer, "
+"Vulkan development files version 1.3.275 or newer, and ``glslangValidator``."
+" Ubuntu 24.04 provides this baseline. Stock Ubuntu 22.04 packages are older;"
+" use the CPU build above or supply a newer compatible dependency stack."
+msgstr ""
+"パッケージングルールは、FFmpeg 6.1以降、Vulkan開発ファイルバージョン1.3.275以降、および ``glslangValidator``"
+" を使用したGPUフレーム処理を有効にします。Ubuntu 24.04がこの基準を提供します。標準のUbuntu "
+"22.04パッケージは古いため、上記のCPUビルドを使用するか、より新しい互換性のある依存関係スタックを用意してください。"
+
+#: ../developers.rst:173
+msgid ""
+"To include GPU frame processing on Ubuntu 24.04, install Vulkan headers and "
+"the shader compiler, then enable it in the same build:"
+msgstr ""
+"Ubuntu 24.04でGPUフレーム処理を含めるには、Vulkanヘッダーとシェーダーコンパイラをインストールし、同じビルドで有効にします："
+
+#: ../developers.rst:183
+msgid ""
+"Running this path also requires a compatible GPU and driver. Hardware "
+"decoding and encoding depend on the FFmpeg build as well. Check "
+":ref:`gpu_inspector_ref` for actual activity; compiling Vulkan support alone"
+" does not mean every processing stage uses the GPU."
+msgstr ""
+"この方法を実行するには、互換性のあるGPUとドライバーも必要です。ハードウェアデコードとエンコードはFFmpegのビルドにも依存します。実際の動作は "
+":ref:`gpu_inspector_ref` "
+"を確認してください。Vulkanサポートをコンパイルしただけではすべての処理段階がGPUを使用するわけではありません。"
+
+#: ../developers.rst:188
+msgid "GPU Compatibility Testing"
+msgstr "GPU互換性テスト"
+
+#: ../developers.rst:190
+msgid ""
+"See :ref:`gpu_automatic_selection_ref` and "
+":ref:`gpu_intel_compatibility_ref` for user-facing behavior."
+msgstr ""
+"ユーザー向けの動作については :ref:`gpu_automatic_selection_ref` および "
+":ref:`gpu_intel_compatibility_ref` を参照してください。"
+
+#: ../developers.rst:192
+msgid ""
+"``ENABLE_INTEL_VULKAN_WORKAROUNDS`` defaults to ``ON`` in libopenshot. For "
+"controlled driver tests, ``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` disables "
+"the safeguards; ``=1`` enables them regardless of the build default. Rules "
+"apply to Intel Vulkan decoding outside macOS, based on codec and stream "
+"parameters rather than driver version. Disabling them can cause incorrect "
+"pictures or crashes; remove the override afterward."
+msgstr ""
+"libopenshot では ``ENABLE_INTEL_VULKAN_WORKAROUNDS`` はデフォルトで ``ON`` "
+"になっています。制御されたドライバーテストの場合、 ``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` "
+"で安全対策を無効にし、 ``=1`` でビルドのデフォルトに関係なく有効にします。ルールは macOS 以外の Intel Vulkan "
+"デコードに適用され、ドライバーバージョンではなくコーデックとストリームのパラメータに基づきます。無効にすると画像の誤表示やクラッシュが発生する可能性があるため、後でオーバーライドを解除してください。"
+
+#: ../developers.rst:196
+msgid ""
+"``OPENSHOT_RENDER_BACKEND`` and ``OPENSHOT_VULKAN_DEVICE`` override saved "
+"preferences. Set them before launch and restart between comparisons."
+msgstr ""
+"``OPENSHOT_RENDER_BACKEND`` と ``OPENSHOT_VULKAN_DEVICE`` "
+"は保存された設定を上書きします。起動前に設定し、比較の間に再起動してください。"
+
+#: ../developers.rst:198
+msgid ""
+"Collect :guilabel:`Copy Version Info`, driver and FFmpeg versions, a media "
+"sample, and Inspector results. Compare default settings with CPU mode. Run "
+"libopenshot's reader recovery tests, which also work without a physical GPU,"
+" alongside GPU-enabled tests."
+msgstr ""
+":guilabel:`Copy Version Info`、ドライバーと FFmpeg のバージョン、メディアサンプル、Inspector "
+"の結果を収集します。デフォルト設定と CPU モードを比較してください。libopenshot のリーダー回復テストは物理 GPU "
+"がなくても動作し、GPU 有効テストと併せて実行します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:204
-msgid ""
-"We don't install our ``libopenshot`` after building, because we don't need "
-"to. For testing purposes, we can tell OpenShot to use ``libopenshot`` right "
-"from our ``build`` directory."
-msgstr ""
-"ビルド後に\\ ``libopenshot`` をインストールしないのは、必要ないためです。テスト目的で、OpenShotに\\ ``build`` "
-"ディレクトリから直接\\ ``libopenshot`` を使うよう指示できます。"
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:208
+#: ../developers.rst:203
 msgid "Language Bindings"
 msgstr "言語バインディング"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:209
+#: ../developers.rst:204
 msgid ""
 "The ``libopenshot`` API is available in several languages through SWIG "
 "bindings.  Python is used by the OpenShot user interface, and we also "
@@ -268,24 +351,25 @@ msgstr ""
 "の実験的サポートも含まれています。これらすべてのバインディングは同じC++コードベースにマッピングされているため、お好みの環境からビデオ編集が可能です。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:215
+#: ../developers.rst:210
 msgid "openshot-qt (Launch Instructions)"
 msgstr "openshot-qt（起動手順）"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:216
+#: ../developers.rst:211
 msgid ""
-"This is our main PyQt Python application. Because it is written in Python, "
-"it does not require any compiling to run. To launch OpenShot from the source"
-" code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
+"This is our main Python/Qt application. Python and UI-file changes do not "
+"require compiling the application; native-library changes require rebuilding"
+" and reinstalling the affected library. To launch OpenShot from the source "
+"code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
 "libraries, use the following commands:"
 msgstr ""
-"これは当社のメインのPyQt Pythonアプリケーションです。Pythonで書かれているため、実行にコンパイルは不要です。新たにビルドした\\ "
-"``libopenshot-audio`` と\\ ``libopenshot`` "
-"ライブラリを使ってソースコードからOpenShotを起動するには、以下のコマンドを使用してください："
+"これは私たちのメインの Python/Qt アプリケーションです。Python と UI "
+"ファイルの変更はアプリケーションのコンパイルを必要としませんが、ネイティブライブラリの変更は該当ライブラリの再ビルドと再インストールが必要です。新たにビルドした"
+" ``libopenshot-audio`` と ``libopenshot`` ライブラリを使ってソースコードから OpenShot "
+"を起動するには、以下のコマンドを使用してください:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:227
+#: ../developers.rst:225
 msgid ""
 "This should launch the OpenShot user interface. Any changes you have made to"
 " the source code files (``*.py`` Python files, ``*.ui`` PyQt UI files, "
@@ -297,21 +381,81 @@ msgstr ""
 "``*.ui`` のPyQt UIファイルなど）に加えた変更はすべて含まれます。これには\\ ``libopenshot-audio`` および\\ "
 "``libopenshot`` ライブラリが必要であり、上記の手順で何か問題があった場合、OpenShotは起動しない可能性があります。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:233
+#: ../developers.rst:231
 msgid ""
-"If OpenShot launches at this point, congratulations! You now have a working "
-"local version of OpenShot, which is running off your local source code. Try "
-"making some changes to the source code and re-launch OpenShot... you should "
-"now see your changes!"
+"If you prefer to run without installing libopenshot, its build-tree Python "
+"bindings are under ``libopenshot/build/bindings/python``. Set ``PYTHONPATH``"
+" to that directory and make the matching native libraries available to the "
+"loader. Check ``openshot.__file__`` to confirm which build Python actually "
+"imported."
 msgstr ""
-"この時点でOpenShotが起動したら、おめでとうございます！これでローカルのソースコードから動作するOpenShotのローカル版が完成しました。ソースコードにいくつか変更を加えてOpenShotを再起動してみてください…変更が反映されているはずです！"
+"libopenshot をインストールせずに実行したい場合、そのビルドツリーの Python バインディングは "
+"``libopenshot/build/bindings/python`` にあります。 ``PYTHONPATH`` "
+"をそのディレクトリに設定し、対応するネイティブライブラリをローダーが利用できるようにしてください。どのビルドの Python "
+"が実際にインポートされたかは ``openshot.__file__`` で確認できます。"
 
-#: ../doc/developers.rst:241
+#: ../developers.rst:236
+msgid "Testing Changes"
+msgstr "変更のテスト"
+
+#: ../developers.rst:238
+msgid ""
+"From the ``openshot-qt`` checkout, using the same interpreter and library "
+"environment as the launch command:"
+msgstr "起動コマンドと同じインタプリタとライブラリ環境を使い、 ``openshot-qt`` のチェックアウトから実行します:"
+
+#: ../developers.rst:244
+msgid ""
+"For a focused change, run the relevant test module instead, for example "
+"``PYTHONPATH=\"src:$PYTHONPATH\" /usr/bin/python3 -m unittest "
+"tests.test_agent_cli.HelpTests``. Some tests need native libraries, optional"
+" dependencies, or a working GPU. Offscreen tests do not replace checking "
+"changed interactions in the editor. For engine changes, also run the "
+"libopenshot tests:"
+msgstr ""
+"特定の変更に対しては、関連するテストモジュールを実行してください。例えば ``PYTHONPATH=\"src:$PYTHONPATH\" "
+"/usr/bin/python3 -m unittest tests.test_agent_cli.HelpTests`` "
+"のようにします。一部のテストはネイティブライブラリ、オプションの依存関係、または動作する GPU "
+"を必要とします。オフスクリーンテストはエディター内の変更された操作の確認に代わるものではありません。エンジンの変更には libopenshot "
+"のテストも実行してください:"
+
+#: ../developers.rst:253
+msgid ""
+"Catch2 must be available when configuring libopenshot to build its tests. "
+"For GPU changes, compare CPU and Vulkan results and check transfers with GPU"
+" Inspector where applicable."
+msgstr ""
+"libopenshot のテストをビルドする際には Catch2 が利用可能でなければなりません。GPU の変更では、CPU と Vulkan "
+"の結果を比較し、該当する場合は GPU Inspector で転送を確認してください。"
+
+#: ../developers.rst:257
+msgid "Building the User Guide"
+msgstr "ユーザーガイドのビルド"
+
+#: ../developers.rst:259
+msgid ""
+"Documentation-only changes do not need the video libraries. From ``openshot-"
+"qt``, install Sphinx and the theme dependencies in a Python environment, "
+"then build the English guide:"
+msgstr ""
+"ドキュメントのみの変更はビデオライブラリを必要としません。 ``openshot-qt`` から Python 環境に Sphinx "
+"とテーマの依存関係をインストールし、英語ガイドをビルドしてください:"
+
+#: ../developers.rst:267
+msgid ""
+"Open ``doc/_build/html/index.html`` to review the result. Keep user-facing "
+"instructions clear and concise; translation updates and localized builds are"
+" described in ``doc/README.md``."
+msgstr ""
+"結果を確認するには ``doc/_build/html/index.html`` "
+"を開いてください。ユーザー向けの指示は明確かつ簡潔に保ち、翻訳の更新やローカライズされたビルドについては ``doc/README.md`` "
+"に記載されています。"
+
+#: ../developers.rst:273
 msgid "Command-Line Launch Options"
 msgstr "コマンドライン起動オプション"
 
-#: ../doc/developers.rst:243
+#: ../developers.rst:275
 msgid ""
 "For editing, animation, batch changes, and exports from a terminal or "
 "script, see :ref:`cli_ref`. Start with ``openshot-qt --cli intro`` (or "
@@ -319,10 +463,22 @@ msgid ""
 "followed by the editing command and its options."
 msgstr ""
 "端末やスクリプトからの編集、アニメーション、バッチ変更、エクスポートについては :ref:`cli_ref` を参照してください。まず "
-"``openshot-qt --cli intro``\\ （またはソースからは ``python3 src/launch.py --cli "
-"intro``\\ ）で開始します。\\ ``--cli`` を最初に置き、その後に編集コマンドとそのオプションを続けてください。"
+"``openshot-qt --cli intro`` \\ （またはソースからは ``python3 src/launch.py --cli "
+"intro`` \\ ）で開始します。\\ ``--cli`` を最初に置き、その後に編集コマンドとそのオプションを続けてください。"
 
-#: ../doc/developers.rst:248
+#: ../developers.rst:280
+msgid ""
+"The CLI supports shared GUI/headless sessions, graceful ``session close``, "
+"portable copies with ``project collect``, and runtime-checked export encoder"
+" selection. For review, choose timeline summaries, zoomed waveform views, "
+"contact sheets, exact frame previews, or rendered video as appropriate; the "
+"CLI guide covers timing conventions and examples."
+msgstr ""
+"CLI は共有 GUI/ヘッドレスセッション、優雅な ``session close``、 ``project collect`` "
+"によるポータブルコピー、実行時にチェックされるエクスポートエンコーダー選択をサポートします。レビューにはタイムラインの概要、ズームされた波形ビュー、コンタクトシート、正確なフレームプレビュー、またはレンダリング済みビデオを適宜選択してください。CLI"
+" ガイドにはタイミングの規約と例が記載されています。"
+
+#: ../developers.rst:286
 msgid ""
 "The launch options below work with the installed OpenShot application, "
 "including ``openshot-qt-cmd.exe`` on Windows for visible terminal output. "
@@ -336,171 +492,171 @@ msgstr ""
 "のコンソール実行可能ファイルの案内に従ってください。ソースから実行する場合は、アプリケーション名の代わりに ``python3 "
 "src/launch.py`` を使用します。OpenShotに開かせたいファイルパスの前にオプションを置いてください。"
 
-#: ../doc/developers.rst:255
+#: ../developers.rst:293
 msgid "OpenShot command-line options"
 msgstr "OpenShot コマンドラインオプション"
 
-#: ../doc/developers.rst:259
+#: ../developers.rst:297
 msgid "Option"
 msgstr "オプション"
 
-#: ../doc/developers.rst:260
+#: ../developers.rst:298
 msgid "What it does"
 msgstr "機能"
 
-#: ../doc/developers.rst:261
+#: ../developers.rst:299
 msgid "``--cli``"
 msgstr "``--cli``"
 
-#: ../doc/developers.rst:262
+#: ../developers.rst:300
 msgid "Enter the :ref:`cli_ref`. Use ``--cli help`` for editing commands."
 msgstr ":ref:`cli_ref` に入ります。編集コマンドには ``--cli help`` を使用してください。"
 
-#: ../doc/developers.rst:263
+#: ../developers.rst:301
 msgid "``-h``, ``--help``"
 msgstr "``-h``, ``--help``"
 
-#: ../doc/developers.rst:264
+#: ../developers.rst:302
 msgid ""
 "Show application launch options and exit. Use ``--cli help`` for editing "
 "commands."
 msgstr "アプリケーションの起動オプションを表示して終了します。編集コマンドには ``--cli help`` を使用してください。"
 
-#: ../doc/developers.rst:265
+#: ../developers.rst:303
 msgid "``-V``, ``--version``"
 msgstr "``-V``, ``--version``"
 
-#: ../doc/developers.rst:266
+#: ../developers.rst:304
 msgid "Print the OpenShot version and exit."
 msgstr "OpenShot のバージョンを表示して終了します。"
 
-#: ../doc/developers.rst:267
+#: ../developers.rst:305
 msgid "``-l CODE``, ``--lang CODE``"
 msgstr "``-l CODE``, ``--lang CODE``"
 
-#: ../doc/developers.rst:268
+#: ../developers.rst:306
 msgid ""
 "Use the chosen interface language for this launch. The code must be one of "
 "those shown by ``--list-languages``."
 msgstr ""
 "この起動で選択したインターフェース言語を使用します。コードは ``--list-languages`` で表示されるもののいずれかでなければなりません。"
 
-#: ../doc/developers.rst:270
+#: ../developers.rst:308
 msgid "``--list-languages``"
 msgstr "``--list-languages``"
 
-#: ../doc/developers.rst:271
+#: ../developers.rst:309
 msgid "List supported language codes and exit."
 msgstr "対応する言語コードを一覧表示して終了します。"
 
-#: ../doc/developers.rst:272
+#: ../developers.rst:310
 msgid "``--path FOLDER``"
 msgstr "``--path FOLDER``"
 
-#: ../doc/developers.rst:273
+#: ../developers.rst:311
 msgid ""
 "Add a folder to the Python module search path. You can repeat this option to"
 " add more than one folder."
 msgstr "Python モジュール検索パスにフォルダーを追加します。このオプションは複数回指定して複数のフォルダーを追加できます。"
 
-#: ../doc/developers.rst:275
+#: ../developers.rst:313
 msgid "``--feedback-preview``"
 msgstr "``--feedback-preview``"
 
-#: ../doc/developers.rst:276
+#: ../developers.rst:314
 msgid ""
 "Show the feedback notice on launch without marking the invitation as shown "
 "in saved settings."
 msgstr "起動時にフィードバック通知を表示しますが、保存された設定で招待が表示済みとしてマークしません。"
 
-#: ../doc/developers.rst:278
+#: ../developers.rst:316
 msgid "``--update-preview``"
 msgstr "``--update-preview``"
 
-#: ../doc/developers.rst:279
+#: ../developers.rst:317
 msgid ""
 "Show the update notice on launch. Both preview options can be used together."
 msgstr "起動時に更新通知を表示します。両方のプレビューオプションは同時に使用できます。"
 
-#: ../doc/developers.rst:280
+#: ../developers.rst:318
 msgid "``--test-models``"
 msgstr "``--test-models``"
 
-#: ../doc/developers.rst:281
+#: ../developers.rst:319
 msgid ""
 "Enable Qt's data model tester for development (requires Qt 5.11 or later)."
 msgstr "開発用に Qt のデータモデルテスターを有効にします（Qt 5.11 以降が必要）。"
 
-#: ../doc/developers.rst:282
+#: ../developers.rst:320
 msgid "``-d``, ``--debug``, ``--debug-ui``"
 msgstr "``-d``, ``--debug``, ``--debug-ui``"
 
-#: ../doc/developers.rst:283
+#: ../developers.rst:321
 msgid "Add detailed interface messages to its log file and the terminal."
 msgstr "詳細なインターフェースメッセージをログファイルと端末に追加します。"
 
-#: ../doc/developers.rst:284
+#: ../developers.rst:322
 msgid "``--debug-engine``"
 msgstr "``--debug-engine``"
 
-#: ../doc/developers.rst:285
+#: ../developers.rst:323
 msgid ""
 "Add detailed video and audio engine messages to its log file and the "
 "terminal."
 msgstr "詳細なビデオおよびオーディオエンジンのメッセージをログファイルと端末に追加します。"
 
-#: ../doc/developers.rst:286
+#: ../developers.rst:324
 msgid "``--log-level LEVEL``"
 msgstr "``--log-level LEVEL``"
 
-#: ../doc/developers.rst:287
+#: ../developers.rst:325
 msgid ""
 "Set the logging level for both parts of OpenShot, in files and the terminal."
 msgstr "OpenShot の両方の部分のログレベルをファイルと端末で設定します。"
 
-#: ../doc/developers.rst:288
+#: ../developers.rst:326
 msgid "``--log-file-level LEVEL``"
 msgstr "``--log-file-level LEVEL``"
 
-#: ../doc/developers.rst:289
+#: ../developers.rst:327
 msgid "Set the logging level in both log files."
 msgstr "両方のログファイルのログレベルを設定します。"
 
-#: ../doc/developers.rst:290
+#: ../developers.rst:328
 msgid "``--log-console-level LEVEL``"
 msgstr "``--log-console-level LEVEL``"
 
-#: ../doc/developers.rst:291
+#: ../developers.rst:329
 msgid "Set the logging level in the terminal for both parts of OpenShot."
 msgstr "OpenShot の両方の部分の端末でのログレベルを設定します。"
 
-#: ../doc/developers.rst:292
+#: ../developers.rst:330
 msgid "``--debug-file``"
 msgstr "``--debug-file``"
 
-#: ../doc/developers.rst:293
+#: ../developers.rst:331
 msgid ""
 "Add detailed interface messages to its log file only. This older option is "
 "accepted but is not shown by ``--help``."
 msgstr ""
 "詳細なインターフェースメッセージをログファイルのみに追加します。この古いオプションは受け付けられますが、\\ ``--help`` には表示されません。"
 
-#: ../doc/developers.rst:295
+#: ../developers.rst:333
 msgid "``--debug-console``"
 msgstr "``--debug-console``"
 
-#: ../doc/developers.rst:296
+#: ../developers.rst:334
 msgid ""
 "Add detailed interface messages to the terminal only. This older option is "
 "accepted but is not shown by ``--help``."
 msgstr ""
 "詳細なインターフェースメッセージを端末のみに追加します。この古いオプションは受け付けられますが、\\ ``--help`` には表示されません。"
 
-#: ../doc/developers.rst:298
+#: ../developers.rst:336
 msgid "``PROJECT.osp`` or media file paths"
 msgstr "``PROJECT.osp`` またはメディアファイルのパス"
 
-#: ../doc/developers.rst:299
+#: ../developers.rst:337
 msgid ""
 "Open a project when the first file path ends in ``.osp``. Otherwise, start a"
 " new project and import the supplied media files."
@@ -508,7 +664,7 @@ msgstr ""
 "最初のファイルパスが ``.osp`` "
 "で終わる場合はプロジェクトを開きます。そうでなければ新しいプロジェクトを開始し、指定されたメディアファイルをインポートします。"
 
-#: ../doc/developers.rst:302
+#: ../developers.rst:340
 msgid ""
 "For ``LEVEL``, use ``debug``, ``info``, ``warning``, ``error``, "
 "``critical``, or ``off``. See :ref:`logging_ref` for log file locations, "
@@ -518,12 +674,12 @@ msgstr ""
 "``off`` を使用します。ログファイルの場所、例、ログオプションの選択については :ref:`logging_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:307
+#: ../developers.rst:345
 msgid "GitHub Issues"
 msgstr "GitHubの課題"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:308
+#: ../developers.rst:346
 msgid ""
 "Now that you have successfully compiled and launched OpenShot Video Editor "
 "from source code, be sure to check out our list of bug reports on GitHub: "
@@ -532,28 +688,205 @@ msgid ""
 "yourself!"
 msgstr ""
 "ソースコードからOpenShot Video Editorを正常にコンパイルして起動できたので、GitHubのバグ報告一覧（`OpenShot "
-"Issues`_ ）をぜひご覧ください。また、簡単な`contributor form "
+"Issues`_ ）をぜひご覧ください。また、簡単な `contributor form "
 "<https://forms.gle/CRqkS5tLMJE1V36V8>`_ にご記入いただき、ご自身を紹介していただくことも推奨します！"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:314
+#: ../developers.rst:352
 msgid "Share your Changes"
 msgstr "変更を共有する"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:315
+#: ../developers.rst:353
 msgid ""
-"Once you have fixed a bug or added an amazing new feature, be sure to share "
-"it with the OpenShot team. Ideally, we can merge this into our main source "
-"code branch. The easiest way to share your changes is by creating a fork of "
-"our repo, pushing your changes back to GitHub, and creating a `Pull "
-"Request`_. A Pull Request lets the OpenShot team know you have changes ready"
-" to be merged. Then we can review things, give feedback, and hopefully merge"
-" your changes into the main branch."
+"Create a descriptive branch from ``develop`` in your fork, make your "
+"changes, and include relevant tests and documentation. See `CONTRIBUTING.md "
+"<https://github.com/OpenShot/openshot-qt/blob/develop/CONTRIBUTING.md>`_ for"
+" the contribution workflow. The easiest way to share your changes is by "
+"creating a fork of our repo, pushing your changes back to GitHub, and "
+"creating a `Pull Request`_. A Pull Request lets the OpenShot team know you "
+"have changes ready to be merged. Target the ``develop`` branch, explain what"
+" changed and why, link related issues, and address any failing checks."
 msgstr ""
-"バグを修正したり素晴らしい新機能を追加したら、必ずOpenShotチームと共有してください。理想的には、これをメインのソースコードブランチにマージできます。変更を共有する最も簡単な方法は、リポジトリをフォークし、変更をGitHubにプッシュして"
-" `Pull Request`_ を作成することです。Pull "
-"RequestはOpenShotチームに変更がマージ準備完了であることを知らせます。その後、レビューやフィードバックを行い、変更をメインブランチにマージできることを期待します。"
+"フォークの ``develop`` から説明的なブランチを作成し、変更を加え、関連するテストとドキュメントを含めてください。貢献のワークフローについては"
+" `CONTRIBUTING.md <https://github.com/OpenShot/openshot-"
+"qt/blob/develop/CONTRIBUTING.md>`_ "
+"を参照してください。変更を共有する最も簡単な方法は、当リポジトリをフォークし、変更を GitHub にプッシュし、 `Pull Request`_ "
+"を作成することです。Pull Request により OpenShot チームはマージ準備ができていることを知ります。ターゲットは "
+"``develop`` ブランチで、何がなぜ変わったかを説明し、関連する問題をリンクし、失敗したチェックに対応してください。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot Video Editor has 3 main components, a Python & PyQt user interface "
+#~ "(:openshot-github:`openshot-qt`), a C++ audio library (:openshot-"
+#~ "github:`libopenshot-audio`) and a C++ video library (:openshot-"
+#~ "github:`libopenshot`). If you are not familiar with Python, PyQt, or C++, "
+#~ "those would be great topics to research and learn more about at this point."
+#~ msgstr ""
+#~ "OpenShot Video Editorは、PythonとPyQtのユーザーインターフェース（:openshot-github:`openshot-"
+#~ "qt` ）、C++のオーディオライブラリ（:openshot-github:`libopenshot-audio` "
+#~ "）、C++のビデオライブラリ（:openshot-github:`libopenshot` "
+#~ "）の3つの主要コンポーネントで構成されています。Python、PyQt、C++に不慣れな場合は、この段階でそれらを調査し学ぶことをお勧めします。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "However, many bugs can be fixed and new features added with only Python "
+#~ "knowledge, since the C++ components are not involved in the user interface "
+#~ "at all. Python is an amazing language, and is super fun to learn, and is the"
+#~ " only prerequisite skill needed to become an OpenShot developer!"
+#~ msgstr ""
+#~ "ただし、C++コンポーネントはユーザーインターフェースに関与していないため、多くのバグ修正や新機能追加はPythonの知識だけで可能です。Pythonは素晴らしい言語で、学ぶのも非常に楽しく、OpenShot開発者になるために必要な唯一の前提スキルです！"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The instructions that follow are for Ubuntu Linux, which is the easiest "
+#~ "environment to configure for OpenShot development. If you are using another "
+#~ "OS, I suggest running a virtual machine with Ubuntu LTS before continuing "
+#~ "any further."
+#~ msgstr ""
+#~ "以下の手順はUbuntu Linux向けで、OpenShot開発に最も設定が簡単な環境です。別のOSを使用している場合は、先にUbuntu "
+#~ "LTSの仮想マシンを実行することをお勧めします。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you must use a Windows or Mac system for development, start by referring "
+#~ "to the build notes in the ``libopenshot`` wiki. Building the library with "
+#~ "all of its dependencies is the most challenging part of the process."
+#~ msgstr ""
+#~ "開発にWindowsまたはMacシステムを使用する必要がある場合は、まず\\ ``libopenshot`` "
+#~ "ウィキのビルドノートを参照してください。すべての依存関係を含めてライブラリをビルドするのが最も難しい部分です。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Use git to clone our 3 repositories:"
+#~ msgstr "gitを使って3つのリポジトリをクローンしてください："
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "In order to actually compile or run OpenShot, we need to install some "
+#~ "dependencies on your system. The easiest way to accomplish this is with our "
+#~ "`Daily PPA <https://www.openshot.org/ppa/>`_. A PPA is an unofficial Ubuntu "
+#~ "repository, which has our software packages available to download and "
+#~ "install."
+#~ msgstr ""
+#~ "OpenShotを実際にコンパイルまたは実行するには、システムにいくつかの依存関係をインストールする必要があります。これを最も簡単に行う方法は、`Daily"
+#~ " PPA <https://www.openshot.org/ppa/>`_ "
+#~ "を利用することです。PPAは非公式のUbuntuリポジトリで、当社のソフトウェアパッケージをダウンロードおよびインストールできます。"
+
+#~ msgid ""
+#~ "OpenShot supports PyQt5, PyQt6, and PySide6. libopenshot must be built "
+#~ "against the correct Qt version for the binding you are using (Qt5: PyQt5, "
+#~ "Qt6: PyQt6 or PySide6)."
+#~ msgstr ""
+#~ "OpenShot は PyQt5、PyQt6、および PySide6 をサポートしています。libopenshot "
+#~ "は、使用しているバインディングに対応した正しい Qt バージョン（Qt5: PyQt5、Qt6: PyQt6 または "
+#~ "PySide6）でビルドする必要があります。"
+
+#~ msgid "For PySide6 (Qt6) bindings, install these packages:"
+#~ msgstr "PySide6 (Qt6) バインディングの場合、これらのパッケージをインストールしてください:"
+
+#~ msgid "For PyQt6, install these packages:"
+#~ msgstr "PyQt6 の場合、これらのパッケージをインストールしてください:"
+
+#~ msgid ""
+#~ "The PyQt6 runtime must provide ``QtCore``, ``QtGui``, ``QtWidgets``, "
+#~ "``QtSvg``, ``QtStateMachine``, and ``uic``. Some distributions split these "
+#~ "modules into separate packages. In particular, Ubuntu 24.04's "
+#~ "``python3-pyqt6`` package does not include ``QtStateMachine``. On that "
+#~ "release, use the PySide6 packages above or install the complete PyQt6 wheel "
+#~ "in a Python virtual environment:"
+#~ msgstr ""
+#~ "PyQt6 ランタイムは ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, "
+#~ "``QtStateMachine``, および ``uic`` "
+#~ "を提供する必要があります。いくつかのディストリビューションでは、これらのモジュールが別々のパッケージに分割されています。特に、Ubuntu 24.04 "
+#~ "の ``python3-pyqt6`` パッケージには ``QtStateMachine`` が含まれていません。そのリリースでは、上記の "
+#~ "PySide6 パッケージを使用するか、Python 仮想環境に完全な PyQt6 ホイールをインストールしてください:"
+
+#~ msgid ""
+#~ "Verify the selected Qt binding and its required modules before launching "
+#~ "OpenShot:"
+#~ msgstr "OpenShot を起動する前に、選択した Qt バインディングとその必要なモジュールを確認してください:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "At this point, you should have all 3 OpenShot components source code cloned "
+#~ "into local folders, the OpenShot daily PPA installed, and all of the "
+#~ "required development and runtime dependencies installed. This is a great "
+#~ "start, and we are now ready to start compiling some code!"
+#~ msgstr ""
+#~ "この時点で、3つのOpenShotコンポーネントのソースコードがローカルフォルダにクローンされ、OpenShotのDaily "
+#~ "PPAがインストールされ、必要な開発および実行時依存関係がすべてインストールされているはずです。これは素晴らしいスタートであり、コードのコンパイルを始める準備が整いました！"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Essentially, we are switching to the ``libopenshot-audio/build`` folder, "
+#~ "then running ``cmake ..`` on the parent folder. This finds dependencies and "
+#~ "creates all the needed Makefiles used to compile this library. Then ``make``"
+#~ " uses those Makefiles to compile this library, and ``make install`` installs"
+#~ " them in the location we specified. If ``CMAKE_INSTALL_PREFIX`` isn't set, "
+#~ "the files will install to ``/usr/local/`` (by default) and ``make install`` "
+#~ "will require administrative privileges to run."
+#~ msgstr ""
+#~ "基本的に、\\ ``libopenshot-audio/build`` フォルダに移動し、親フォルダで\\ ``cmake ..`` "
+#~ "を実行します。これにより依存関係が検出され、このライブラリをコンパイルするために必要なMakefileがすべて作成されます。次に\\ ``make`` "
+#~ "でこれらのMakefileを使ってライブラリをコンパイルし、\\ ``make install`` で指定した場所にインストールします。\\ "
+#~ "``CMAKE_INSTALL_PREFIX`` が設定されていない場合、ファイルはデフォルトで\\ ``/usr/local/`` "
+#~ "にインストールされ、\\ ``make install`` の実行には管理者権限が必要です。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Essentially, we are switching to the ``libopenshot/build`` folder, then "
+#~ "running ``cmake ..`` on the parent folder. This finds dependencies and "
+#~ "creates all the needed Makefiles used to compile this library. Then ``make``"
+#~ " uses those Makefiles to compile this library. Because we provided the "
+#~ "location of our compiled ``libopenshot-audio`` installation, that version of"
+#~ " the library will be used instead of the system version (if any)."
+#~ msgstr ""
+#~ "基本的に、\\ ``libopenshot/build`` フォルダに移動し、親フォルダで\\ ``cmake ..`` "
+#~ "を実行します。これにより依存関係が検出され、このライブラリをコンパイルするために必要なMakefileがすべて作成されます。次に\\ ``make`` "
+#~ "でこれらのMakefileを使ってライブラリをコンパイルします。コンパイル済みの\\ ``libopenshot-audio`` "
+#~ "の場所を指定しているため、システムのバージョン（存在する場合）ではなくそのバージョンが使用されます。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "We don't install our ``libopenshot`` after building, because we don't need "
+#~ "to. For testing purposes, we can tell OpenShot to use ``libopenshot`` right "
+#~ "from our ``build`` directory."
+#~ msgstr ""
+#~ "ビルド後に\\ ``libopenshot`` をインストールしないのは、必要ないためです。テスト目的で、OpenShotに\\ ``build`` "
+#~ "ディレクトリから直接\\ ``libopenshot`` を使うよう指示できます。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "This is our main PyQt Python application. Because it is written in Python, "
+#~ "it does not require any compiling to run. To launch OpenShot from the source"
+#~ " code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
+#~ "libraries, use the following commands:"
+#~ msgstr ""
+#~ "これは当社のメインのPyQt Pythonアプリケーションです。Pythonで書かれているため、実行にコンパイルは不要です。新たにビルドした\\ "
+#~ "``libopenshot-audio`` と\\ ``libopenshot`` "
+#~ "ライブラリを使ってソースコードからOpenShotを起動するには、以下のコマンドを使用してください："
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If OpenShot launches at this point, congratulations! You now have a working "
+#~ "local version of OpenShot, which is running off your local source code. Try "
+#~ "making some changes to the source code and re-launch OpenShot... you should "
+#~ "now see your changes!"
+#~ msgstr ""
+#~ "この時点でOpenShotが起動したら、おめでとうございます！これでローカルのソースコードから動作するOpenShotのローカル版が完成しました。ソースコードにいくつか変更を加えてOpenShotを再起動してみてください…変更が反映されているはずです！"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Once you have fixed a bug or added an amazing new feature, be sure to share "
+#~ "it with the OpenShot team. Ideally, we can merge this into our main source "
+#~ "code branch. The easiest way to share your changes is by creating a fork of "
+#~ "our repo, pushing your changes back to GitHub, and creating a `Pull "
+#~ "Request`_. A Pull Request lets the OpenShot team know you have changes ready"
+#~ " to be merged. Then we can review things, give feedback, and hopefully merge"
+#~ " your changes into the main branch."
+#~ msgstr ""
+#~ "バグを修正したり素晴らしい新機能を追加したら、必ずOpenShotチームと共有してください。理想的には、これをメインのソースコードブランチにマージできます。変更を共有する最も簡単な方法は、リポジトリをフォークし、変更をGitHubにプッシュして"
+#~ " `Pull Request`_ を作成することです。Pull "
+#~ "RequestはOpenShotチームに変更がマージ準備完了であることを知らせます。その後、レビューやフィードバックを行い、変更をメインブランチにマージできることを期待します。"
 
 #~ msgid "Command-Line Options"
 #~ msgstr "コマンドラインオプション"

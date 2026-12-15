@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,55 +20,51 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:23
+#: ../titles.rst:23
 msgid "Text & Titles"
 msgstr "Tekst og titler"
 
-#: ../doc/titles.rst:25
+#: ../titles.rst:25
 msgid ""
-"Adding text overlays, lower thirds, and titles is an important aspect of "
-"video editing, and OpenShot comes with an easy-to-use Title Editor. Use the "
-"Title menu (located in the main menu of OpenShot) to launch the Title "
-"Editor. You can also use the keyboard shortcut :kbd:`Ctrl+T`."
+"For most headings, labels, and lower thirds, **edit text directly in the "
+"preview**. This is the recommended way to add text: type your words, adjust "
+"their style, and position them over your video."
 msgstr ""
-"Å legge til tekstoverlegg, nedre tredjedeler og titler er en viktig del av "
-"videoredigering, og OpenShot har en brukervennlig tittelredigerer. Bruk "
-"Tittel-menyen (plassert i hovedmenyen i OpenShot) for å åpne "
-"tittelredigereren. Du kan også bruke hurtigtasten :kbd:`Ctrl+T`."
+"For de fleste overskrifter, etiketter og nedre tredjedeler, **rediger "
+"teksten direkte i forhåndsvisningen**. Dette er den anbefalte måten å legge "
+"til tekst på: skriv ordene dine, juster stilen, og plasser dem over videoen "
+"din."
 
-# Translated with gpt-4.1-mini
-#: ../doc/titles.rst:29
+#: ../titles.rst:28
 msgid ""
-"Titles are simply vector image files with transparent backgrounds "
-"(``*.svg``). OpenShot comes with many easy-to-use templates, but you can "
-"also create your own or import new templates into OpenShot. These templates "
-"allow you to quickly change the text, font, size, color, and background "
-"color. You can also launch an advanced, external SVG editor for further "
-"customizations (if needed). Once the title is added to your project, drag "
-"and drop the title on a Track above a video clip. The transparent background"
-" will allow the video below to appear behind the text."
+"For timed subtitles or dialogue, use the :ref:`Caption effect "
+"<caption_effect_ref>`, which supports SRT and VTT captions and an editor for"
+" their timing. For more graphical designs, use :ref:`title templates "
+"<title_editor_ref>`: customizable layouts with text, shapes, and artwork. "
+"See :ref:`animated_titles_ref` for Blender-based 3D titles."
 msgstr ""
-"Titler er enkelt sagt vektorbildefiler med gjennomsiktig bakgrunn "
-"(``*.svg``). OpenShot leveres med mange brukervennlige maler, men du kan "
-"også lage dine egne eller importere nye maler til OpenShot. Disse malene lar"
-" deg raskt endre tekst, font, størrelse, farge og bakgrunnsfarge. Du kan "
-"også åpne en avansert, ekstern SVG-redigerer for ytterligere tilpasninger "
-"(om nødvendig). Når tittelen er lagt til prosjektet ditt, dra og slipp "
-"tittelen på et spor over en videoklipp. Den gjennomsiktige bakgrunnen gjør "
-"at videoen under vises bak teksten."
+"For tidsbestemte undertekster eller dialog, bruk :ref:`Teksteffekt "
+"<caption_effect_ref>`, som støtter SRT- og VTT-undertekster og en editor for"
+" tidsinnstilling. For mer grafiske design, bruk :ref:`tittelmaler "
+"<title_editor_ref>`: tilpassbare oppsett med tekst, former og grafikk. Se "
+":ref:`animated_titles_ref` for Blender-baserte 3D-titler."
 
-#: ../doc/titles.rst:38
+#: ../titles.rst:35
 msgid "Edit text directly in the preview"
 msgstr "Rediger tekst direkte i forhåndsvisningen"
 
-#: ../doc/titles.rst:40
+#: ../titles.rst:37
 msgid ""
 "The quickest way to add text is to type it straight onto the video preview."
 msgstr ""
 "Den raskeste måten å legge til tekst på er å skrive den rett på "
 "videoforhåndsvisningen."
 
-#: ../doc/titles.rst:42
+#: ../titles.rst:-1
+msgid "Timeline toolbar with the Tt Add Text button"
+msgstr "Tidslinjeverktøylinje med Tt Legg til tekst-knappen"
+
+#: ../titles.rst:42
 msgid ""
 "Click **Tt** in the **Timeline** toolbar, choose **Title → Text**, or press "
 ":kbd:`Shift+T`. A text clip is added at the playhead, above the clips "
@@ -80,11 +76,11 @@ msgstr ""
 "over klippene som allerede er der, og plassholderteksten er valgt, klar til "
 "å erstattes ved å skrive."
 
-#: ../doc/titles.rst:45
+#: ../titles.rst:45
 msgid "Type your text. Press :kbd:`Shift+Enter` for a new line."
 msgstr "Skriv inn teksten din. Trykk :kbd:`Shift+Enter` for en ny linje."
 
-#: ../doc/titles.rst:46
+#: ../titles.rst:46
 msgid ""
 "Press :kbd:`Enter`, or click outside the text, to finish. Clicking anywhere "
 "else (the preview, the timeline, another dock), moving the playhead, or "
@@ -103,84 +99,95 @@ msgstr ""
 "la til (eller, når du redigerer en eksisterende tekst, for å forkaste denne "
 "redigeringsøkten)."
 
-#: ../doc/titles.rst:53
+#: ../titles.rst:53
 msgid ""
 "To edit an existing text, double-click it in the preview, select its clip "
 "and press :kbd:`Enter`, or right-click the clip and choose **Text → Edit "
-"Text**. All of its text is selected, so typing replaces it. Starting "
-"playback or seeking ends editing without keeping unfinished changes, so "
-"press :kbd:`Enter` first to keep them."
+"Text**. All of its text is selected, so typing replaces it."
 msgstr ""
-"For å redigere en eksisterende tekst, dobbeltklikk på den i "
-"forhåndsvisningen, velg klippet og trykk :kbd:`Enter`, eller høyreklikk på "
-"klippet og velg **Tekst → Rediger tekst**. All teksten er valgt, så når du "
-"skriver, erstattes den. Å starte avspilling eller søke avslutter "
-"redigeringen uten å beholde uferdige endringer, så trykk :kbd:`Enter` først "
-"for å beholde dem."
+"For å redigere eksisterende tekst, dobbeltklikk den i forhåndsvisningen, "
+"velg klippet og trykk :kbd:`Enter`, eller høyreklikk klippet og velg **Tekst"
+" → Rediger tekst**. All tekst blir valgt, så skriving erstatter den."
 
-#: ../doc/titles.rst:61
+#: ../titles.rst:-1
+msgid ""
+"Editing a text clip directly in the Video Preview with the floating style "
+"bar visible"
+msgstr ""
+"Redigerer et tekstklipp direkte i videoforhåndsvisningen med den flytende "
+"stilbaren synlig"
+
+#: ../titles.rst:63
 msgid "Text style bar"
 msgstr "Tekststilfelt"
 
-#: ../doc/titles.rst:63
+#: ../titles.rst:65
 msgid "While you type, a small style bar floats over the video preview:"
 msgstr "Mens du skriver, flyter et lite stilfelt over videoforhåndsvisningen:"
 
-#: ../doc/titles.rst:69
+#: ../titles.rst:-1
+msgid ""
+"Text style bar with font, size, bold, italic, color, alignment, and More "
+"controls"
+msgstr ""
+"Tekststilbar med skrifttype, størrelse, fet, kursiv, farge, justering og "
+"flere kontroller"
+
+#: ../titles.rst:74
 msgid "Control"
 msgstr "Kontroll"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:69 ../doc/titles.rst:165 ../doc/titles.rst:184
-#: ../doc/titles.rst:306 ../doc/titles.rst:325
+#: ../titles.rst:74 ../titles.rst:179 ../titles.rst:198 ../titles.rst:320
+#: ../titles.rst:339
 msgid "Description"
 msgstr "Beskrivelse"
 
-#: ../doc/titles.rst:71
+#: ../titles.rst:76
 msgid "Font"
 msgstr "Skrift"
 
-#: ../doc/titles.rst:71
+#: ../titles.rst:76
 msgid "The font family, from the fonts installed on your computer"
 msgstr "Skrifttypen, fra skrifter installert på datamaskinen din"
 
-#: ../doc/titles.rst:72
+#: ../titles.rst:77
 msgid "Size"
 msgstr "Størrelse"
 
-#: ../doc/titles.rst:72
+#: ../titles.rst:77
 msgid "The font size, in project pixels"
 msgstr "Skriftstørrelsen, i prosjektpiksler"
 
-#: ../doc/titles.rst:73
+#: ../titles.rst:78
 msgid "Bold / Italic"
 msgstr "Fet / Kursiv"
 
-#: ../doc/titles.rst:73
+#: ../titles.rst:78
 msgid "Toggle bold and italic for the whole text"
 msgstr "Slå fet og kursiv på eller av for hele teksten"
 
-#: ../doc/titles.rst:74
+#: ../titles.rst:79
 msgid "Color"
 msgstr "Farge"
 
-#: ../doc/titles.rst:74
+#: ../titles.rst:79
 msgid "The text color (choose a transparent color to show only the outline)"
 msgstr "Tekstfargen (velg en gjennomsiktig farge for å vise bare omrisset)"
 
-#: ../doc/titles.rst:75
+#: ../titles.rst:80
 msgid "Alignment"
 msgstr "Justering"
 
-#: ../doc/titles.rst:75
+#: ../titles.rst:80
 msgid "Align lines left, center or right inside the text box"
 msgstr "Juster linjer til venstre, midten eller høyre inne i tekstboksen"
 
-#: ../doc/titles.rst:76
+#: ../titles.rst:81
 msgid "More (…)"
 msgstr "Mer (…)"
 
-#: ../doc/titles.rst:76
+#: ../titles.rst:81
 msgid ""
 "Open **Edit Style** for background, padding, rounded corners, outline, "
 "border, box width, and letter and line spacing"
@@ -188,7 +195,7 @@ msgstr ""
 "Åpne **Rediger stil** for bakgrunn, polstring, avrundede hjørner, omriss, "
 "kant, boksbredde, og bokstav- og linjeavstand"
 
-#: ../doc/titles.rst:80
+#: ../titles.rst:85
 msgid ""
 "The style bar sits at the **top** of the video preview. If that would cover "
 "the text you are editing, it jumps to the **bottom** of the preview instead,"
@@ -204,11 +211,11 @@ msgstr ""
 "den mindre). Stilfeltet flyter over videoen, så det endrer aldri størrelsen "
 "på forhåndsvisningen. Endringer fra stilfeltet vises umiddelbart på videoen."
 
-#: ../doc/titles.rst:89
+#: ../titles.rst:94
 msgid "Edit Style"
 msgstr "Rediger stil"
 
-#: ../doc/titles.rst:91
+#: ../titles.rst:96
 msgid ""
 "**Edit Style** has every text setting in one place. **Text** holds the "
 "words. **Font** has the style bar controls, the text outline (color and "
@@ -232,7 +239,14 @@ msgstr ""
 ":kbd:`Enter` legger til en ny linje, og **Avbryt** forkaster endringene. "
 "**Gjenopprett standarder** returnerer alt unntatt teksten til standardstil."
 
-#: ../doc/titles.rst:100
+#: ../titles.rst:-1
+msgid ""
+"Edit Style dialog with text, font, outline, spacing, and background controls"
+msgstr ""
+"Rediger stil-dialog med tekst, skrifttype, kontur, avstand og "
+"bakgrunnskontroller"
+
+#: ../titles.rst:108
 msgid ""
 "**Line spacing** sets the distance between lines as a multiple of the normal"
 " distance: 1.0 is normal, 1.5 adds half a line of space, and values below "
@@ -252,7 +266,7 @@ msgstr ""
 " og sett tekstfargens opasitet til 0 i fargevelgeren: bare omrisset tegnes, "
 "og videoen vises gjennom bokstavene."
 
-#: ../doc/titles.rst:107
+#: ../titles.rst:115
 msgid ""
 "Select several text clips (or several texts in Project Files) and choose "
 "**Edit Style…** to change their style together. The text box is grayed out, "
@@ -264,7 +278,7 @@ msgstr ""
 "fordi hver tekst beholder sine egne ord, og bare innstillingene du endrer, "
 "brukes på alle."
 
-#: ../doc/titles.rst:111
+#: ../titles.rst:119
 msgid ""
 "To reset text clips without opening the dialog, right-click them and choose "
 "**Text → Reset Style**. Their font, size, colors and outlines return to the "
@@ -276,7 +290,7 @@ msgstr ""
 "tilbake til standard, eventuelle farge- eller omriss-nøkkelbilder på disse "
 "klippene fjernes, og ordene beholdes."
 
-#: ../doc/titles.rst:115
+#: ../titles.rst:123
 msgid ""
 "To give other text clips the same look, right-click a text clip and choose "
 "**Copy → Text Style**, then select the other text clips, right-click and "
@@ -295,7 +309,7 @@ msgstr ""
 "**Kopier → Nøkkelbilder → Alle** inkluderer også et tekstklipps egne tekst-"
 "nøkkelbilder."
 
-#: ../doc/titles.rst:122
+#: ../titles.rst:130
 msgid ""
 "A new text starts with the style you used last (font, size, colors, outline,"
 " border and spacing), so a series of titles stays consistent. Without a "
@@ -306,11 +320,11 @@ msgstr ""
 "Uten en tidligere tekst bruker den en standard skrift installert på "
 "datamaskinen din."
 
-#: ../doc/titles.rst:127
+#: ../titles.rst:135
 msgid "Project Files and Properties"
 msgstr "Prosjektfiler og egenskaper"
 
-#: ../doc/titles.rst:129
+#: ../titles.rst:137
 msgid ""
 "Each text also appears in **Project Files**, with a thumbnail on black. Drag"
 " it onto the timeline like an image to use it again. Right-click it and "
@@ -324,7 +338,7 @@ msgstr ""
 "redigere den uten å plassere den på tidslinjen. **Dupliser** åpner en kopi, "
 "klar til å skrive i, og **Bruk** legger den til som en ny, uavhengig tekst."
 
-#: ../doc/titles.rst:134
+#: ../titles.rst:142
 msgid ""
 "The words, font, size, spacing, alignment, box width, padding and default "
 "colors belong to the text in Project Files, so editing them updates every "
@@ -340,7 +354,7 @@ msgstr ""
 "**Tekstboksbredde** og **Tekstbakgrunnspolstring**), og endringer der vises "
 "umiddelbart i videoen (inkludert mens du skriver)."
 
-#: ../doc/titles.rst:140
+#: ../titles.rst:148
 msgid ""
 "Text color, background, outline and border colors, outline and border "
 "widths, and corner radius can be animated on each clip with keyframes in "
@@ -358,7 +372,7 @@ msgstr ""
 "tekst; for å animere tekststørrelsen, animer klippets skala. Angre og Gjør "
 "om fungerer for alle tekstendringer."
 
-#: ../doc/titles.rst:146
+#: ../titles.rst:154
 msgid ""
 "Text is saved in the project file and drawn by OpenShot's video library, so "
 "it needs no image files. Fonts come from your computer: to see the same text"
@@ -370,7 +384,7 @@ msgstr ""
 "samme tekst på en annen datamaskin, installer de samme skrifttypene der. Én "
 "stil gjelder for alle linjene i en tekst."
 
-#: ../doc/titles.rst:150
+#: ../titles.rst:158
 msgid ""
 "Text can also be added and styled from the command line; see "
 ":ref:`cli_text_ref`."
@@ -378,71 +392,86 @@ msgstr ""
 "Tekst kan også legges til og styles fra kommandolinjen; se "
 ":ref:`cli_text_ref`."
 
-#: ../doc/titles.rst:152
+#: ../titles.rst:163
+msgid "Title Editor"
+msgstr "Tittelredigerer"
+
+#: ../titles.rst:165
 msgid ""
-"The **Title** editor (SVG templates and animated titles) and **Captions** "
-"(timed subtitles) remain available for more elaborate designs."
+"Use :guilabel:`Title → Title` or press :kbd:`Ctrl+T` to open the Title "
+"Editor. Title templates are vector image files with transparent backgrounds "
+"(``*.svg``). Choose a template and change its text, font, size, and colors. "
+"For more customization, open it in an external SVG editor such as Inkscape. "
+"You can also create or import your own templates."
 msgstr ""
-"**Tittel**-redigereren (SVG-maler og animerte titler) og **Tekster** (timede"
-" undertekster) er fortsatt tilgjengelige for mer avanserte design."
+"Bruk :guilabel:`Tittel → Tittel` eller trykk :kbd:`Ctrl+T` for å åpne "
+"tittelredigereren. Tittelmaler er vektorbildfiler med gjennomsiktig bakgrunn"
+" (``*.svg``). Velg en mal og endre tekst, skrifttype, størrelse og farger. "
+"For mer tilpasning, åpne den i en ekstern SVG-editor som Inkscape. Du kan "
+"også lage eller importere dine egne maler."
+
+#: ../titles.rst:170
+msgid ""
+"Once the title is added to your project, drag it onto a track above a video "
+"clip. Its transparent background allows the video below to appear behind the"
+" design."
+msgstr ""
+"Når tittelen er lagt til i prosjektet ditt, dra den til et spor over et "
+"videoklipp. Den gjennomsiktige bakgrunnen lar videoen under vises bak "
+"designet."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:157
-msgid "Overview"
-msgstr "Oversikt"
-
-# Translated with gpt-4.1-mini
-#: ../doc/titles.rst:165 ../doc/titles.rst:306
+#: ../titles.rst:179 ../titles.rst:320
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:165 ../doc/titles.rst:306
+#: ../titles.rst:179 ../titles.rst:320
 msgid "Name"
 msgstr "Navn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167 ../doc/titles.rst:308
+#: ../titles.rst:181 ../titles.rst:322
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167 ../doc/titles.rst:308
+#: ../titles.rst:181 ../titles.rst:322
 msgid "Choose a Template"
 msgstr "Velg en mal"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167
+#: ../titles.rst:181
 msgid "Choose from any available vector title template"
 msgstr "Velg fra tilgjengelige vektor-tittelmaler"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "Preview Title"
 msgstr "Forhåndsvis tittel"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "Preview your title as you make changes"
 msgstr "Forhåndsvis tittelen mens du gjør endringer"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169 ../doc/titles.rst:310
+#: ../titles.rst:183 ../titles.rst:324
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169 ../doc/titles.rst:310
+#: ../titles.rst:183 ../titles.rst:324
 msgid "Title Properties"
 msgstr "Tittelegenskaper"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169
+#: ../titles.rst:183
 msgid ""
 "Change the text, font, size, colors, or edit in an advanced, external SVG "
 "image editor (such as Inkscape)"
@@ -451,27 +480,27 @@ msgstr ""
 "SVG-bildebehandler (som Inkscape)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170 ../doc/titles.rst:311
+#: ../titles.rst:184 ../titles.rst:325
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170
+#: ../titles.rst:184
 msgid "Save"
 msgstr "Lagre"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170
+#: ../titles.rst:184
 msgid "Save and add the title to your project"
 msgstr "Lagre og legg til tittelen i prosjektet ditt"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:174
+#: ../titles.rst:188
 msgid "Title Templates"
 msgstr "Tittelmaler"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:176
+#: ../titles.rst:190
 msgid ""
 "OpenShot includes a variety of vector title templates that can be used to "
 "enhance your video projects. Below is a table listing the available titles "
@@ -482,262 +511,259 @@ msgstr ""
 "tilgjengelige titler og deres beskrivelser:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:183
+#: ../titles.rst:197
 msgid "Title Name"
 msgstr "Tittelnavn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:185
+#: ../titles.rst:199
 msgid "Bar 1"
 msgstr "Stang 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:186
+#: ../titles.rst:200
 msgid "A simple bar with text centered."
 msgstr "En enkel stang med sentrert tekst."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:187
+#: ../titles.rst:201
 msgid "Bar 2"
 msgstr "Stang 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:188
+#: ../titles.rst:202
 msgid "A simple bar, centered, with 2 lines of text."
 msgstr "En enkel stang, sentrert, med 2 tekstlinjer."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:189
+#: ../titles.rst:203
 msgid "Bar 3"
 msgstr "Stang 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:190
+#: ../titles.rst:204
 msgid "Another variation of a simple bar with text, for lower 3rds."
 msgstr "En annen variant av en enkel stang med tekst, for nedre tredjedeler."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:191
+#: ../titles.rst:205
 msgid "Box"
 msgstr "Boks"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:192
-#, fuzzy
+#: ../titles.rst:206
 msgid "A simple boxed title layout for centered text."
-msgstr "En enkel stang med sentrert tekst."
+msgstr "Et enkelt boksetitteloppsett for sentrert tekst."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:193
+#: ../titles.rst:207
 msgid "Bubbles 1"
 msgstr "Bobler 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:194
+#: ../titles.rst:208
 msgid "A title with bubble graphics for a playful look."
 msgstr "En tittel med boblegrafikk for et lekent utseende."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:195
+#: ../titles.rst:209
 msgid "Bubbles 2"
 msgstr "Bobler 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:196
+#: ../titles.rst:210
 msgid "A different bubble design for a fun and creative title."
 msgstr "Et annet bobledesign for en morsom og kreativ tittel."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:197
+#: ../titles.rst:211
 msgid "Camera Border"
 msgstr "Kameraramme"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:198
+#: ../titles.rst:212
 msgid "A border that mimics a camera viewfinder with centered text."
 msgstr "En ramme som etterligner en kamerakikker med sentrert tekst."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:199
+#: ../titles.rst:213
 msgid "Cloud 1"
 msgstr "Sky 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:200
+#: ../titles.rst:214
 msgid "A title with a playful cloud graphic and text."
 msgstr "En tittel med lekent sky-grafikk og tekst."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:201
+#: ../titles.rst:215
 msgid "Cloud 2"
 msgstr "Sky 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:202
+#: ../titles.rst:216
 msgid "Another playful cloud design with 3 clouds and text."
 msgstr "Et annet lekent skydesign med 3 skyer og tekst."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:203
+#: ../titles.rst:217
 msgid "Creative Commons 1"
 msgstr "Creative Commons 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:204
+#: ../titles.rst:218
 msgid "Contains text and icons for Creative Commons attribution."
 msgstr "Inneholder tekst og ikoner for Creative Commons-tilskrivning."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:205
+#: ../titles.rst:219
 msgid "Creative Commons 2"
 msgstr "Creative Commons 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:206
+#: ../titles.rst:220
 msgid ""
 "Another Creative Commons design with different styling plus website text."
 msgstr ""
 "Et annet Creative Commons-design med forskjellig stil og nettsidetekst."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:207
+#: ../titles.rst:221
 msgid "Film Rating 1"
 msgstr "Filmvurdering 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:208
+#: ../titles.rst:222
 msgid "Displays a film rating for all audiences."
 msgstr "Viser en filmvurdering for alle aldersgrupper."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:209
+#: ../titles.rst:223
 msgid "Film Rating 2"
 msgstr "Filmvurdering 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:210
+#: ../titles.rst:224
 msgid "Displays a film rating of \"R\" restricted."
 msgstr "Viser en filmvurdering med \"R\" for restriksjon."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:211
+#: ../titles.rst:225
 msgid "Film Rating 3"
 msgstr "Filmvurdering 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:212
+#: ../titles.rst:226
 msgid "Displays a film rating of \"G\" for general audiences."
 msgstr "Viser en filmvurdering med \"G\" for generell publikum."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:213
+#: ../titles.rst:227
 msgid "Film Rating 4"
 msgstr "Filmvurdering 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:214
+#: ../titles.rst:228
 msgid "Displays a film rating of \"PG-13\", parents strongly cautioned."
 msgstr "Viser en filmvurdering med \"PG-13\", foreldre sterkt advart."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:215
-#, fuzzy
+#: ../titles.rst:229
 msgid "Flare"
-msgstr "Blending"
+msgstr "Glorie"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:216
-#, fuzzy
+#: ../titles.rst:230
 msgid "A title with a bright flare effect for a cinematic look."
-msgstr "En tittel med røyk-effekter for et dramatisk utseende."
+msgstr "En tittel med en lys glorieeffekt for et filmatisk utseende."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:217
+#: ../titles.rst:231
 msgid "Flames"
 msgstr "Flammer"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:218
+#: ../titles.rst:232
 msgid "A title with flame graphics for a fiery effect."
 msgstr "En tittel med flammegrafikk for en ildfull effekt."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:219
+#: ../titles.rst:233
 msgid "Footer 1"
 msgstr "Bunntekst 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:220
+#: ../titles.rst:234
 msgid "A footer bar for lower thirds (left aligned)."
 msgstr "En bunntekstlinje for nedre tredjedeler (venstrejustert)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:221
+#: ../titles.rst:235
 msgid "Footer 2"
 msgstr "Bunntekst 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:222
+#: ../titles.rst:236
 msgid "A footer bar for lower thirds (center aligned)."
 msgstr "En bunntekstlinje for nedre tredjedeler (sentrert)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:223
+#: ../titles.rst:237
 msgid "Footer 3"
 msgstr "Bunntekst 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:224
+#: ../titles.rst:238
 msgid "A footer bar for lower thirds (right aligned)."
 msgstr "En bunntekstlinje for nedre tredjedeler (høyrejustert)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:225
+#: ../titles.rst:239
 msgid "Gold 1"
 msgstr "Gull 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:226
+#: ../titles.rst:240
 msgid "A title with a gold color scheme, centered with one line of text."
 msgstr "En tittel med gullfargetema, sentrert med én tekstlinje."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:227
+#: ../titles.rst:241
 msgid "Gold 2"
 msgstr "Gull 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:228
+#: ../titles.rst:242
 msgid "Another gold-themed title, centered with two lines of text."
 msgstr "En annen gullfarget tittel, sentrert med to tekstlinjer."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:229
+#: ../titles.rst:243
 msgid "Gold Bottom"
 msgstr "Gull nederst"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:230
+#: ../titles.rst:244
 msgid "Gold title positioned at the bottom of the screen."
 msgstr "Gulltittel plassert nederst på skjermen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:231
+#: ../titles.rst:245
 msgid "Gold Top"
 msgstr "Gull øverst"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:232
+#: ../titles.rst:246
 msgid "Gold title positioned at the top of the screen."
 msgstr "Gulltittel plassert øverst på skjermen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:233
+#: ../titles.rst:247
 msgid "Gray Box 1"
 msgstr "Grå boks 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:234
+#: ../titles.rst:248
 msgid ""
 "A simple gray box for highlighting text (one line of text, top-left "
 "aligned)."
@@ -745,12 +771,12 @@ msgstr ""
 "En enkel grå boks for å fremheve tekst (én tekstlinje, øverst til venstre)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:235
+#: ../titles.rst:249
 msgid "Gray Box 2"
 msgstr "Grå boks 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:236
+#: ../titles.rst:250
 msgid ""
 "A simple gray box for highlighting text (two lins of text, top-left "
 "aligned)."
@@ -758,12 +784,12 @@ msgstr ""
 "En enkel grå boks for å fremheve tekst (to tekstlinjer, øverst til venstre)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:237
+#: ../titles.rst:251
 msgid "Gray Box 3"
 msgstr "Grå boks 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:238
+#: ../titles.rst:252
 msgid ""
 "A simple gray box for highlighting text (one line of text, bottom-right "
 "aligned)."
@@ -772,12 +798,12 @@ msgstr ""
 "justert)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:239
+#: ../titles.rst:253
 msgid "Gray Box 4"
 msgstr "Grå boks 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:240
+#: ../titles.rst:254
 msgid ""
 "A simple gray box for highlighting text (two lines of text, bottom-right "
 "aligned)."
@@ -786,188 +812,188 @@ msgstr ""
 "justert)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:241
+#: ../titles.rst:255
 msgid "Header 1"
 msgstr "Overskrift 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:242
+#: ../titles.rst:256
 msgid "A header bar for titles or section headers (top-left aligned)."
 msgstr ""
 "En overskriftslinje for titler eller seksjonsoverskrifter (øverst til "
 "venstre justert)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:243
+#: ../titles.rst:257
 msgid "Header 2"
 msgstr "Overskrift 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:244
+#: ../titles.rst:258
 msgid "A header bar for titles or section headers (center aligned)."
 msgstr "En overskriftslinje for titler eller seksjonsoverskrifter (sentrert)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:245
+#: ../titles.rst:259
 msgid "Header 3"
 msgstr "Overskrift 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:246
+#: ../titles.rst:260
 msgid "A header bar for titles or section headers (top-right aligned)."
 msgstr ""
 "En overskriftslinje for titler eller seksjonsoverskrifter (øverst til høyre "
 "justert)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:247
+#: ../titles.rst:261
 msgid "OpenShot"
 msgstr "OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:248
+#: ../titles.rst:262
 msgid "A title featuring OpenShot branding."
 msgstr "En tittel med OpenShot-merkevare."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:249
+#: ../titles.rst:263
 msgid "Oval 1"
 msgstr "Oval 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:250
+#: ../titles.rst:264
 msgid "An oval shape for highlighting or decorative purposes, text centered."
 msgstr "En oval form for å fremheve eller dekorere, tekst sentrert."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:251
+#: ../titles.rst:265
 msgid "Oval 2"
 msgstr "Oval 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:252
+#: ../titles.rst:266
 msgid "Another oval design with a different style, text centered."
 msgstr "Et annet ovaldesign med en annen stil, tekst sentrert."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:253
+#: ../titles.rst:267
 msgid "Oval 3"
 msgstr "Oval 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:254
+#: ../titles.rst:268
 msgid ""
 "Another oval design with two-lines of text, one at the top, one at the "
 "bottom."
 msgstr "Et annet ovaldesign med to tekstlinjer, én øverst og én nederst."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:255
+#: ../titles.rst:269
 msgid "Oval 4"
 msgstr "Oval 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:256
+#: ../titles.rst:270
 msgid "Yet another oval design, with text centered plus refection."
 msgstr "Enda et ovaldesign, med tekst sentrert pluss refleksjon."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:257
+#: ../titles.rst:271
 msgid "Post it"
 msgstr "Post-it"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:258
+#: ../titles.rst:272
 msgid "Mimics a sticky note for annotations or reminders."
 msgstr "Etterligner en klistrelapp for notater eller påminnelser."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:259
+#: ../titles.rst:273
 msgid "Ribbon 1"
 msgstr "Bånd 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:260
+#: ../titles.rst:274
 msgid "A ribbon graphic with text."
 msgstr "En båndgrafikk med tekst."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:261
+#: ../titles.rst:275
 msgid "Ribbon 2"
 msgstr "Bånd 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:262
+#: ../titles.rst:276
 msgid "Another ribbon design with text."
 msgstr "Et annet bånddesign med tekst."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:263
+#: ../titles.rst:277
 msgid "Ribbon 3"
 msgstr "Bånd 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:264
+#: ../titles.rst:278
 msgid "A third variation of a ribbon design with text."
 msgstr "En tredje variant av et bånddesign med tekst."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:265
+#: ../titles.rst:279
 msgid "Smoke 1"
 msgstr "Røyk 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:266
+#: ../titles.rst:280
 msgid "A title with smoke effects for a dramatic look."
 msgstr "En tittel med røyk-effekter for et dramatisk utseende."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:267
+#: ../titles.rst:281
 msgid "Smoke 2"
 msgstr "Røyk 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:268
+#: ../titles.rst:282
 msgid "Another smoke design with a different style."
 msgstr "Et annet røykdesign med en annen stil."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:269
+#: ../titles.rst:283
 msgid "Smoke 3"
 msgstr "Røyk 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:270
+#: ../titles.rst:284
 msgid "A third variation of smoke effects."
 msgstr "En tredje variant av røyk-effekter."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:271
+#: ../titles.rst:285
 msgid "Solid Color"
 msgstr "Hel farge"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:272
+#: ../titles.rst:286
 msgid "A full-screen color background for various uses."
 msgstr "En helskjerms fargebakgrunn for ulike bruksområder."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:273
+#: ../titles.rst:287
 msgid "Standard 1"
 msgstr "Standard 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:274
+#: ../titles.rst:288
 msgid "A standard title design for general purposes (two lines centered)."
 msgstr "Et standard titteldesign for generelle formål (to linjer sentrert)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:275
+#: ../titles.rst:289
 msgid "Standard 2"
 msgstr "Standard 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:276
+#: ../titles.rst:290
 msgid ""
 "Another standard title with a different style (one line of text plus "
 "reflection)."
@@ -976,54 +1002,54 @@ msgstr ""
 "refleksjon)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:277
+#: ../titles.rst:291
 msgid "Standard 3"
 msgstr "Standard 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:278
+#: ../titles.rst:292
 msgid "A third variation of a standard title (three lines of text)."
 msgstr "En tredje variant av en standard tittel (tre tekstlinjer)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:279
+#: ../titles.rst:293
 msgid "Standard 4"
 msgstr "Standard 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:280
+#: ../titles.rst:294
 msgid "Yet another standard title design (four lines of text)."
 msgstr "Enda et standard titteldesign (fire tekstlinjer)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:281
+#: ../titles.rst:295
 msgid "Sunset"
 msgstr "Solnedgang"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:282
+#: ../titles.rst:296
 msgid "A title with sunset gradient for a warm, end-of-day theme."
 msgstr "En tittel med solnedgangsgradient for et varmt, avslutnings-tema."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:283
+#: ../titles.rst:297
 msgid "TV Rating"
 msgstr "TV-vurdering"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:284
+#: ../titles.rst:298
 msgid ""
 "Displays TV ratings badge such as \"G\" and \"PG\" (for the corner of the "
 "screen)."
 msgstr "Viser TV-vurderingsmerker som \"G\" og \"PG\" (for hjørnet av skjermen)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:288
+#: ../titles.rst:302
 msgid "Custom Title Templates"
 msgstr "Egendefinerte tittelskabeloner"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:289
+#: ../titles.rst:303
 msgid ""
 "OpenShot can use any vector SVG image file as a custom title template in the"
 " :guilabel:`Title Editor` dialog. Just add an SVG image file to your "
@@ -1040,7 +1066,7 @@ msgstr ""
 "tittel** eller **Dupliser tittel**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:293
+#: ../titles.rst:307
 msgid ""
 "Note: These SVG templates are only used by the :guilabel:`Title Editor` "
 "dialog, and not :guilabel:`Animated Title` dialog."
@@ -1049,12 +1075,12 @@ msgstr ""
 " og ikke :guilabel:`Animerte tittel`-dialogen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:298
+#: ../titles.rst:312
 msgid "3D Animated Titles"
 msgstr "3D-animerte titler"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:299
+#: ../titles.rst:313
 msgid ""
 "Adding a 3D animated title is just as easy, using our **Animated Title** "
 "dialog. Use the Title menu (located in the main menu of OpenShot) to launch "
@@ -1069,32 +1095,32 @@ msgstr ""
 "fungerer i OpenShot. Se :ref:`blender_install_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:308
+#: ../titles.rst:322
 msgid "Choose from any available 3D title templates"
 msgstr "Velg blant tilgjengelige 3D-tittelskabeloner"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:310
+#: ../titles.rst:324
 msgid "Change the text, colors, and advanced properties"
 msgstr "Endre tekst, farger og avanserte egenskaper"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:311
+#: ../titles.rst:325
 msgid "Render"
 msgstr "Render"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:311
+#: ../titles.rst:325
 msgid "Render the 3D animation, and add it to your project"
 msgstr "Render 3D-animasjonen og legg den til i prosjektet ditt"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:315
+#: ../titles.rst:329
 msgid "3D Animated Templates"
 msgstr "3D-animerte maler"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:317
+#: ../titles.rst:331
 msgid ""
 "OpenShot includes a variety of 3D animated templates that can be used to add"
 " dynamic and engaging elements to your video projects. Below is a table "
@@ -1105,51 +1131,51 @@ msgstr ""
 " en tabell som viser tilgjengelige maler og deres beskrivelser:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:324
+#: ../titles.rst:338
 msgid "Template Name"
 msgstr "Malnavn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:326
+#: ../titles.rst:340
 msgid "Blinds (Two Titles)"
 msgstr "Persienner (to titler)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:327
+#: ../titles.rst:341
 msgid "An animation featuring a blinds effect."
 msgstr "En animasjon med persienneeffekt."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:328
+#: ../titles.rst:342
 msgid "Blur"
 msgstr "Uskarphet"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:329
+#: ../titles.rst:343
 msgid ""
 "A template that blurs text in and out, providing a smooth transition effect."
 msgstr ""
 "En mal som gjør teksten uskarp inn og ut, og gir en jevn overgangseffekt."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:330
+#: ../titles.rst:344
 msgid "Color Tiles"
 msgstr "Farget fliser"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:331
+#: ../titles.rst:345
 msgid ""
 "An animation with changing colors, suitable for vibrant and dynamic titles."
 msgstr ""
 "En animasjon med skiftende farger, egnet for livlige og dynamiske titler."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:332
+#: ../titles.rst:346
 msgid "Dissolving Text"
 msgstr "Oppløsende tekst"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:333
+#: ../titles.rst:347
 msgid ""
 "A dissolve effect that turns any text into particles which get blown away by"
 " the wind."
@@ -1158,108 +1184,108 @@ msgstr ""
 "av vinden."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:334
+#: ../titles.rst:348
 msgid "World Map"
 msgstr "Verdenskart"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:335
+#: ../titles.rst:349
 msgid "A template featuring a rotating Earth between 2 locations."
 msgstr "En mal med en roterende jordklode mellom to steder."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:336
+#: ../titles.rst:350
 msgid "Exploding Text"
 msgstr "Eksploderende tekst"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:337
+#: ../titles.rst:351
 msgid ""
 "An animation where the title explode into pieces, adding dramatic impact."
 msgstr ""
 "En animasjon der tittelen eksploderer i biter, og tilfører dramatisk effekt."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:338
+#: ../titles.rst:352
 msgid "Fly Towards Camera"
 msgstr "Fly mot kamera"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:339
+#: ../titles.rst:353
 msgid "A fly-by animation with a single title zooming past the screen."
 msgstr ""
 "En fly-forbi-animasjon med en enkelt tittel som zoomer forbi skjermen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:340
+#: ../titles.rst:354
 msgid "Fly Towards Camera (Two Titles)"
 msgstr "Fly mot kamera (to titler)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:341
+#: ../titles.rst:355
 msgid "Similar to Fly By 1, but with two titles flying by."
 msgstr "Ligner på Fly By 1, men med to titler som flyr forbi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:342
+#: ../titles.rst:356
 msgid "Glare"
 msgstr "Blending"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:343
+#: ../titles.rst:357
 msgid "An animation with a glare effect, adding a bright, reflective look."
 msgstr ""
 "En animasjon med blendingseffekt som gir et lyst, reflekterende utseende."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:344
+#: ../titles.rst:358
 msgid "Glass Slider"
 msgstr "Glasslider"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:345
+#: ../titles.rst:359
 msgid "A sliding glass effect, providing a modern and sleek transition."
 msgstr "En skyveeffekt med glass, som gir en moderne og elegant overgang."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:346
+#: ../titles.rst:360
 msgid "Lens Flare"
 msgstr "Linseflare"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:347
+#: ../titles.rst:361
 msgid "An animation featuring a lens flare, adding a cinematic touch."
 msgstr "En animasjon med linseflare som tilfører et filmatisk preg."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:348
+#: ../titles.rst:362
 msgid "Magic Wand"
 msgstr "Tryllestav"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:349
+#: ../titles.rst:363
 msgid "A whimsical magic wand effect, ideal for magical or fantasy themes."
 msgstr ""
 "En fantasifull tryllestaveffekt, ideell for magiske eller fantasy-temaer."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:350
+#: ../titles.rst:364
 msgid "Neon Curves"
 msgstr "Neonkurver"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:351
+#: ../titles.rst:365
 msgid "An animation with neon curves, creating a futuristic and vibrant look."
 msgstr ""
 "En animasjon med neonkurver som skaper et futuristisk og livlig utseende."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:352
+#: ../titles.rst:366
 msgid "Picture Frames (4 pictures)"
 msgstr "Bilderammer (4 bilder)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:353
+#: ../titles.rst:367
 msgid ""
 "A template featuring four picture frames, suitable for showcasing images or "
 "video clips."
@@ -1267,32 +1293,32 @@ msgstr ""
 "En mal med fire bilderammer, egnet for å vise bilder eller videoklipp."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:354
+#: ../titles.rst:368
 msgid "Rotate 360"
 msgstr "Roter 360"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:355
+#: ../titles.rst:369
 msgid "A 360-degree rotation effect, providing a dynamic title animation."
 msgstr "En 360-graders rotasjonseffekt som gir en dynamisk tittel-animasjon."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:356
+#: ../titles.rst:370
 msgid "Slide Left to Right"
 msgstr "Skyv fra venstre til høyre"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:357
+#: ../titles.rst:371
 msgid "A sliding effect where titles move from left to right."
 msgstr "En skyveeffekt der titler beveger seg fra venstre til høyre."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:358
+#: ../titles.rst:372
 msgid "Snow"
 msgstr "Snø"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:359
+#: ../titles.rst:373
 msgid ""
 "An animation with falling snow particles, perfect for winter or holiday "
 "themes."
@@ -1301,34 +1327,34 @@ msgstr ""
 "høytidstemaer."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:360
+#: ../titles.rst:374
 msgid "Space Movie Intro"
 msgstr "Romfilm-intro"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:361
+#: ../titles.rst:375
 msgid "A cinematic space-themed intro, ideal for epic or sci-fi projects."
 msgstr ""
 "En filmatisk intro med romtema, ideell for episke eller sci-fi-prosjekter."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:362
+#: ../titles.rst:376
 msgid "Wireframe Text"
 msgstr "Wireframe-tekst"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:363
+#: ../titles.rst:377
 msgid "An animation with wireframe text, adding a technical or digital look."
 msgstr ""
 "En animasjon med wireframe-tekst som gir et teknisk eller digitalt utseende."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:364
+#: ../titles.rst:378
 msgid "Zoom to Clapboard"
 msgstr "Zoom til klappebrett"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:365
+#: ../titles.rst:379
 msgid ""
 "A zoom title with a clapboard, perfect for film or video production themes."
 msgstr ""
@@ -1336,12 +1362,12 @@ msgstr ""
 "videoproduksjonstemaer."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:368
+#: ../titles.rst:382
 msgid "Importing Text"
 msgstr "Importer tekst"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:370
+#: ../titles.rst:384
 msgid ""
 "You can generate text & titles in many different programs, such as Blender, "
 "Inkscape, Krita, Gimp, etc... Before you can import text into OpenShot, you "
@@ -1354,7 +1380,7 @@ msgstr ""
 "bildeformat som inneholder en **gjennomsiktig bakgrunn** og **alfakanal**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:374
+#: ../titles.rst:388
 msgid ""
 "The ``SVG`` format is a great choice for vector graphics (curves, shapes, "
 "text effects and paths), however it is **not** always 100% compatible with "
@@ -1372,7 +1398,7 @@ msgstr ""
 "tillate at teksten ikke dekker til videoer og bilder på tidslinjen under."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:379
+#: ../titles.rst:393
 msgid ""
 "For information on importing animated sequences into OpenShot, please see "
 ":ref:`animation_image_seq_ref`."
@@ -1381,12 +1407,12 @@ msgstr ""
 ":ref:`animation_image_seq_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:382
+#: ../titles.rst:396
 msgid "Installing Inkscape"
 msgstr "Installere Inkscape"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:384
+#: ../titles.rst:398
 msgid ""
 "The :guilabel:`Advanced Editor` feature in the :guilabel:`Title Editor` "
 "dialog requires the latest version of Inkscape "
@@ -1401,12 +1427,12 @@ msgstr ""
 "fanen :ref:`preferences_general_ref` i Innstillinger."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:391
+#: ../titles.rst:405
 msgid "Installing Blender"
 msgstr "Installere Blender"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:393
+#: ../titles.rst:407
 msgid ""
 "The :guilabel:`Animated Title` feature in OpenShot requires the latest "
 "version of Blender (https://www.blender.org/download/) be installed and the "
@@ -1423,7 +1449,7 @@ msgstr ""
 "ikke kompatible med OpenShot Video Editor."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:399
+#: ../titles.rst:413
 msgid ""
 "For a detailed guide on how to install these dependencies, see `Blender & "
 "Inkscape Guide <https://github.com/OpenShot/openshot-qt/wiki/Blender-and-"
@@ -1432,6 +1458,62 @@ msgstr ""
 "For en detaljert veiledning om hvordan du installerer disse avhengighetene, "
 "se `Blender & Inkscape Guide <https://github.com/OpenShot/openshot-"
 "qt/wiki/Blender-and-Inkscape-Guide>`_."
+
+#~ msgid ""
+#~ "Adding text overlays, lower thirds, and titles is an important aspect of "
+#~ "video editing, and OpenShot comes with an easy-to-use Title Editor. Use the "
+#~ "Title menu (located in the main menu of OpenShot) to launch the Title "
+#~ "Editor. You can also use the keyboard shortcut :kbd:`Ctrl+T`."
+#~ msgstr ""
+#~ "Å legge til tekstoverlegg, nedre tredjedeler og titler er en viktig del av "
+#~ "videoredigering, og OpenShot har en brukervennlig tittelredigerer. Bruk "
+#~ "Tittel-menyen (plassert i hovedmenyen i OpenShot) for å åpne "
+#~ "tittelredigereren. Du kan også bruke hurtigtasten :kbd:`Ctrl+T`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Titles are simply vector image files with transparent backgrounds "
+#~ "(``*.svg``). OpenShot comes with many easy-to-use templates, but you can "
+#~ "also create your own or import new templates into OpenShot. These templates "
+#~ "allow you to quickly change the text, font, size, color, and background "
+#~ "color. You can also launch an advanced, external SVG editor for further "
+#~ "customizations (if needed). Once the title is added to your project, drag "
+#~ "and drop the title on a Track above a video clip. The transparent background"
+#~ " will allow the video below to appear behind the text."
+#~ msgstr ""
+#~ "Titler er enkelt sagt vektorbildefiler med gjennomsiktig bakgrunn "
+#~ "(``*.svg``). OpenShot leveres med mange brukervennlige maler, men du kan "
+#~ "også lage dine egne eller importere nye maler til OpenShot. Disse malene lar"
+#~ " deg raskt endre tekst, font, størrelse, farge og bakgrunnsfarge. Du kan "
+#~ "også åpne en avansert, ekstern SVG-redigerer for ytterligere tilpasninger "
+#~ "(om nødvendig). Når tittelen er lagt til prosjektet ditt, dra og slipp "
+#~ "tittelen på et spor over en videoklipp. Den gjennomsiktige bakgrunnen gjør "
+#~ "at videoen under vises bak teksten."
+
+#~ msgid ""
+#~ "To edit an existing text, double-click it in the preview, select its clip "
+#~ "and press :kbd:`Enter`, or right-click the clip and choose **Text → Edit "
+#~ "Text**. All of its text is selected, so typing replaces it. Starting "
+#~ "playback or seeking ends editing without keeping unfinished changes, so "
+#~ "press :kbd:`Enter` first to keep them."
+#~ msgstr ""
+#~ "For å redigere en eksisterende tekst, dobbeltklikk på den i "
+#~ "forhåndsvisningen, velg klippet og trykk :kbd:`Enter`, eller høyreklikk på "
+#~ "klippet og velg **Tekst → Rediger tekst**. All teksten er valgt, så når du "
+#~ "skriver, erstattes den. Å starte avspilling eller søke avslutter "
+#~ "redigeringen uten å beholde uferdige endringer, så trykk :kbd:`Enter` først "
+#~ "for å beholde dem."
+
+#~ msgid ""
+#~ "The **Title** editor (SVG templates and animated titles) and **Captions** "
+#~ "(timed subtitles) remain available for more elaborate designs."
+#~ msgstr ""
+#~ "**Tittel**-redigereren (SVG-maler og animerte titler) og **Tekster** (timede"
+#~ " undertekster) er fortsatt tilgjengelige for mer avanserte design."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Overview"
+#~ msgstr "Oversikt"
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

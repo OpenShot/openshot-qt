@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/timeline.rst:23
+#: ../timeline.rst:23
 msgid "Timeline"
 msgstr "Tijdbalk"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:25
+#: ../timeline.rst:25
 msgid ""
 "The timeline is where your video comes together. You arrange clips, trim "
 "them, layer visuals, and make timing decisions here. If you are new to "
@@ -38,7 +38,7 @@ msgstr ""
 "naar rechts: eerdere momenten aan de linkerkant, latere momenten aan de "
 "rechterkant."
 
-#: ../doc/timeline.rst:32
+#: ../timeline.rst:32
 msgid ""
 "If you are just getting started, read :ref:`quick_tutorial_ref` first, then "
 "come back here for more detail. For a labeled breakdown of toolbar controls,"
@@ -56,42 +56,42 @@ msgstr ""
 " afspeelkop op de doelspoor te plaatsen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:40
+#: ../timeline.rst:40
 msgid "Timeline Basics"
 msgstr "Basisprincipes van de tijdlijn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:42
+#: ../timeline.rst:42
 msgid "These terms are used often in this guide:"
 msgstr "Deze termen worden vaak gebruikt in deze gids:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:48
+#: ../timeline.rst:48
 msgid "Term"
 msgstr "Term"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:48
+#: ../timeline.rst:48
 msgid "Meaning"
 msgstr "Betekenis"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:50
+#: ../timeline.rst:50
 msgid "Playhead"
 msgstr "Afspelpunt"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:50
+#: ../timeline.rst:50
 msgid "The red line that shows your current time position."
 msgstr "De rode lijn die je huidige tijdpositie aangeeft."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:51
+#: ../timeline.rst:51
 msgid "Track"
 msgstr "Spoor"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:51
+#: ../timeline.rst:51
 msgid ""
 "A horizontal layer that holds clips (top tracks appear above lower tracks)."
 msgstr ""
@@ -99,55 +99,55 @@ msgstr ""
 "lagere sporen)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:52
+#: ../timeline.rst:52
 msgid "Clip"
 msgstr "Clip"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:52
+#: ../timeline.rst:52
 msgid "A video, audio, or image item placed on a track."
 msgstr "Een video-, audio- of afbeeldingsitem geplaatst op een spoor."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:53
+#: ../timeline.rst:53
 msgid "Transition"
 msgstr "Overgang"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:53
+#: ../timeline.rst:53
 msgid "A blend between two overlapping clips."
 msgstr "Een menging tussen twee overlappende clips."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:54
+#: ../timeline.rst:54
 msgid "Marker"
 msgstr "Markering"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:54
+#: ../timeline.rst:54
 msgid "A saved point in time you can jump back to quickly."
 msgstr "Een opgeslagen tijdspunt waar je snel naar terug kunt springen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:55
+#: ../timeline.rst:55
 msgid "Keyframe"
 msgstr "Keyframe"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:55
+#: ../timeline.rst:55
 msgid "A saved value at a point in time (used for animation)."
 msgstr "Een opgeslagen waarde op een tijdstip (gebruikt voor animatie)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:58
+#: ../timeline.rst:58
 msgid "For a full glossary, see :ref:`glossary_ref`."
 msgstr "Voor een volledige woordenlijst, zie :ref:`glossary_ref`."
 
-#: ../doc/timeline.rst:61
+#: ../timeline.rst:61
 msgid "Current Timecode"
 msgstr "Huidige tijdcode"
 
-#: ../doc/timeline.rst:63
+#: ../timeline.rst:63
 msgid ""
 "The current timecode appears at the left side of the timeline ruler and "
 "shows the playhead's exact position. Click the timecode, enter a new value, "
@@ -158,7 +158,7 @@ msgstr ""
 "nieuwe waarde in en druk op :kbd:`Enter` om de afspeelkop naar dat frame te "
 "verplaatsen."
 
-#: ../doc/timeline.rst:67
+#: ../timeline.rst:67
 msgid ""
 "Clear the field or enter ``0`` to jump to the start of the timeline. Press "
 ":kbd:`Up` or :kbd:`Down` to step the selected timecode segment; hold "
@@ -172,39 +172,39 @@ msgstr ""
 "ingedrukt om met één seconde te stappen. Druk op :kbd:`Esc` om te annuleren."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:73
+#: ../timeline.rst:73
 msgid "Common Timeline Tasks"
 msgstr "Veelvoorkomende taken op de tijdlijn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:75
+#: ../timeline.rst:75
 msgid "Most editing sessions follow a similar flow:"
 msgstr "De meeste bewerksessies volgen een vergelijkbare volgorde:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:77
+#: ../timeline.rst:77
 msgid "Add media to the project using :ref:`import_files_ref`."
 msgstr "Voeg media toe aan het project met :ref:`import_files_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:78
+#: ../timeline.rst:78
 msgid "Drag files from the project panel onto timeline tracks."
 msgstr "Sleep bestanden vanuit het projectpaneel naar tijdlijnsporen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:79
+#: ../timeline.rst:79
 msgid "Trim clip edges to remove extra content."
 msgstr "Knip clipranden bij om overtollige inhoud te verwijderen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:80
+#: ../timeline.rst:80
 msgid "Move clips into order and stack tracks to build your scene."
 msgstr ""
 "Verplaats clips in de juiste volgorde en stapel sporen om je scène op te "
 "bouwen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:81
+#: ../timeline.rst:81
 msgid ""
 "Add transitions and effects where needed (:ref:`transitions_ref`, "
 ":ref:`effects_ref`)."
@@ -213,12 +213,12 @@ msgstr ""
 ":ref:`effects_ref`)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:82
+#: ../timeline.rst:82
 msgid "Preview and adjust timing (:ref:`playback_ref`)."
 msgstr "Bekijk een voorbeeld en pas de timing aan (:ref:`playback_ref`)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:84
+#: ../timeline.rst:84
 msgid ""
 "Clip trimming, slicing, and clip context menu actions are covered in detail "
 "in :ref:`clips_ref`."
@@ -227,28 +227,28 @@ msgstr ""
 "in :ref:`clips_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:87
+#: ../timeline.rst:87
 msgid "Selecting Clips and Transitions"
 msgstr "Clips en overgangen selecteren"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:89
+#: ../timeline.rst:89
 msgid "Selection is one of the most important timeline skills:"
 msgstr "Selecteren is een van de belangrijkste vaardigheden op de tijdlijn:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:91
+#: ../timeline.rst:91
 msgid "Click an item to select it."
 msgstr "Klik op een item om het te selecteren."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:92
+#: ../timeline.rst:92
 msgid ":kbd:`Ctrl+Click` adds or removes items from selection."
 msgstr ""
 ":kbd:`Ctrl+Klik` voegt items toe aan of verwijdert items uit de selectie."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:93
+#: ../timeline.rst:93
 msgid ""
 ":kbd:`Shift+Click` selects a range between your anchor item and the clicked "
 "item."
@@ -257,12 +257,12 @@ msgstr ""
 "aangeklikte item."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:94
+#: ../timeline.rst:94
 msgid ":kbd:`Ctrl+Shift+Click` adds that range to your current selection."
 msgstr ":kbd:`Ctrl+Shift+Klik` voegt dat bereik toe aan je huidige selectie."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:95
+#: ../timeline.rst:95
 msgid ""
 ":kbd:`Alt+Click` ripple-selects from the clicked item to the end of the "
 "track."
@@ -271,22 +271,22 @@ msgstr ""
 "einde van het spoor."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:96
+#: ../timeline.rst:96
 msgid "Drag an empty-area selection box to select multiple items."
 msgstr ""
 "Sleep een selectiebox over een lege ruimte om meerdere items te selecteren."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:98
+#: ../timeline.rst:98
 msgid "See :ref:`clips_ref` for the full list and examples."
 msgstr "Zie :ref:`clips_ref` voor de volledige lijst en voorbeelden."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:101
+#: ../timeline.rst:101
 msgid "Timeline Toolbar and Zoom"
 msgstr "Werkbalk en zoom van de tijdlijn"
 
-#: ../doc/timeline.rst:103
+#: ../timeline.rst:103
 msgid ""
 "The timeline toolbar helps with common navigation and editing actions "
 "(snapping, auto keyframes, retime, razor, markers, centering, and zoom)."
@@ -295,7 +295,7 @@ msgstr ""
 " (vastklikken, automatische keyframes, tijd aanpassen, scheermes, "
 "markeringen, centreren en zoomen)."
 
-#: ../doc/timeline.rst:106
+#: ../timeline.rst:106
 msgid ""
 "Use the diamond button to turn :ref:`auto_keyframes_ref` on or off. Leave it"
 " on to build animations as you edit, or turn it off to adjust existing "
@@ -305,7 +305,7 @@ msgstr ""
 "Laat het aan om animaties op te bouwen terwijl je bewerkt, of zet het uit om"
 " bestaande waarden aan te passen zonder keyframes toe te voegen."
 
-#: ../doc/timeline.rst:109
+#: ../timeline.rst:109
 msgid ""
 "The :ref:`razor_tool_ref` shows a cut guide and timecode over the target "
 "clip. While paused, hovering also previews the cut frame without moving the "
@@ -321,7 +321,7 @@ msgstr ""
 "andere tijdlijnbewerkingen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:115
+#: ../timeline.rst:115
 msgid ""
 "Tip: If timeline editing feels crowded, zoom in with the timeline slider to "
 "make small clip adjustments easier."
@@ -330,7 +330,7 @@ msgstr ""
 "tijdlijnschuifregelaar om kleine clipaanpassingen makkelijker te maken."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:118
+#: ../timeline.rst:118
 msgid ""
 "You can also zoom the timeline with :kbd:`Ctrl+Scroll Wheel`. On the QWidget"
 " timeline, hold :kbd:`Ctrl` and drag with the middle mouse button for smooth"
@@ -341,33 +341,33 @@ msgstr ""
 "muisknop voor vloeiend zoomen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:123
+#: ../timeline.rst:123
 msgid "Tracks, Locking, and Inserting"
 msgstr "Sporen, vergrendelen en invoegen"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:125
+#: ../timeline.rst:125
 msgid "Tracks help organize your edit. A common setup is:"
 msgstr ""
 "Sporen helpen je bewerking te organiseren. Een veelvoorkomende indeling is:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:127
+#: ../timeline.rst:127
 msgid "Top tracks: titles, overlays, logos, picture-in-picture"
 msgstr "Bovenste sporen: titels, overlays, logo's, beeld-in-beeld"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:128
+#: ../timeline.rst:128
 msgid "Middle tracks: main video content"
 msgstr "Middelste sporen: hoofdvideo-inhoud"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:129
+#: ../timeline.rst:129
 msgid "Lower tracks: music and sound effects"
 msgstr "Onderste sporen: muziek en geluidseffecten"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:131
+#: ../timeline.rst:131
 msgid ""
 "You can lock tracks to protect them from accidental edits and use "
 "insert/ripple editing when you need later clips to move automatically."
@@ -377,7 +377,7 @@ msgstr ""
 " verschuiven."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:134
+#: ../timeline.rst:134
 msgid ""
 "For track layout basics, see :ref:`tracks_ref`. For detailed clip editing "
 "behavior, see :ref:`clips_cutting_slicing_ref`."
@@ -385,7 +385,7 @@ msgstr ""
 "Voor basisprincipes van spoorindeling, zie :ref:`tracks_ref`. Voor "
 "gedetailleerd clipbewerkingsgedrag, zie :ref:`clips_cutting_slicing_ref`."
 
-#: ../doc/timeline.rst:138
+#: ../timeline.rst:138
 msgid ""
 "For projects with many layers, choose **Minimal** or **Compact** under "
 "**Preferences → Timeline → Track Size** to see more tracks with less "
@@ -401,12 +401,12 @@ msgstr ""
 "voor details."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:145
+#: ../timeline.rst:145
 msgid "Keyframes in the Timeline"
 msgstr "Keyframes in de tijdlijn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:147
+#: ../timeline.rst:147
 msgid ""
 "Keyframes let you change values over time, such as position, scale, "
 "rotation, opacity, and effect settings."
@@ -415,7 +415,7 @@ msgstr ""
 " schaal, rotatie, doorzichtigheid en effectinstellingen."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:150
+#: ../timeline.rst:150
 msgid ""
 "In the timeline keyframe panel, each row represents one animated property. "
 "You can:"
@@ -424,26 +424,26 @@ msgstr ""
 "geanimeerde eigenschap. Je kunt:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:152
+#: ../timeline.rst:152
 msgid "Add a keyframe row for a property"
 msgstr "Een keyframerij toevoegen voor een eigenschap"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:153
+#: ../timeline.rst:153
 msgid "Insert new keyframes along the row"
 msgstr "Nieuwe keyframes invoegen langs de rij"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:154
+#: ../timeline.rst:154
 msgid "Move keyframes to change timing"
 msgstr "Keyframes verplaatsen om de timing te wijzigen"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:155
+#: ../timeline.rst:155
 msgid "Change interpolation to control motion style"
 msgstr "Interpolatie wijzigen om de bewegingsstijl te bepalen"
 
-#: ../doc/timeline.rst:157
+#: ../timeline.rst:157
 msgid ""
 "Single-click a keyframe on a clip or in the keyframe panel to select it and "
 "move the playhead to its frame. This leaves the Properties dock open or "
@@ -456,20 +456,51 @@ msgstr ""
 " op het keyframe, of klik er met de rechtermuisknop op en kies "
 ":guilabel:`Eigenschappen` om het paneel te openen."
 
+#: ../timeline.rst:162
+msgid ""
+"To select several keyframes on selected clips, drag a rectangle from empty "
+"space across the keyframe icons along the clip bottoms. Selected icons have "
+"an outline. Hold :kbd:`Ctrl` to add to the selection. Press :kbd:`Delete` to"
+" remove the selected keyframes while keeping the clips. Selection includes "
+"keys whose icons are hidden at the current zoom level. With a keyframe panel"
+" open, you can drag its selection rectangle upward through the clip-edge "
+"icons to select both levels together. Selecting an icon on the clip also "
+"selects the keyframes at that moment across all rows in the panel. The "
+"highlighted icons show which keyframes will be affected. Drag a selected "
+"clip-edge icon to move the selection together, or press :kbd:`Delete` to "
+"remove it. If your rectangle contains no keyframes, it selects clips and "
+"transitions instead."
+msgstr ""
+"Om meerdere keyframes op geselecteerde clips te selecteren, sleept u een "
+"rechthoek vanuit lege ruimte over de keyframe-pictogrammen langs de "
+"onderkant van de clips. Geselecteerde pictogrammen hebben een omlijning. "
+"Houd :kbd:`Ctrl` ingedrukt om toe te voegen aan de selectie. Druk op "
+":kbd:`Delete` om de geselecteerde keyframes te verwijderen terwijl de clips "
+"behouden blijven. De selectie omvat sleutels waarvan de pictogrammen "
+"verborgen zijn op het huidige zoomniveau. Met een geopend keyframe-paneel "
+"kunt u het selectie-rechthoek omhoog slepen door de clip-randpictogrammen om"
+" beide niveaus samen te selecteren. Het selecteren van een pictogram op de "
+"clip selecteert ook de keyframes op dat moment over alle rijen in het "
+"paneel. De gemarkeerde pictogrammen tonen welke keyframes worden beïnvloed. "
+"Sleep een geselecteerd clip-randpictogram om de selectie samen te "
+"verplaatsen, of druk op :kbd:`Delete` om het te verwijderen. Als uw "
+"rechthoek geen keyframes bevat, selecteert deze in plaats daarvan clips en "
+"overgangen."
+
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:162
+#: ../timeline.rst:174
 msgid ""
 "For keyframe concepts and animation examples, see :ref:`animation_ref`."
 msgstr ""
 "Voor keyframeconcepten en animatievoorbeelden, zie :ref:`animation_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:165
+#: ../timeline.rst:177
 msgid "Next Steps"
 msgstr "Volgende stappen"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:167
+#: ../timeline.rst:179
 msgid ""
 "After you are comfortable with timeline basics, these sections are the best "
 "next reads:"
@@ -478,22 +509,22 @@ msgstr ""
 "volgende leesstukken:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:169
+#: ../timeline.rst:181
 msgid ":ref:`clips_ref` for trimming, slicing, and clip properties"
 msgstr ":ref:`clips_ref` voor bijsnijden, snijden en clip-eigenschappen"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:170
+#: ../timeline.rst:182
 msgid ":ref:`effects_ref` for video/audio effects"
 msgstr ":ref:`effects_ref` voor video-/audio-effecten"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:171
+#: ../timeline.rst:183
 msgid ":ref:`animation_ref` for keyframe animation workflows"
 msgstr ":ref:`animation_ref` voor keyframe-animatieworkflows"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:172
+#: ../timeline.rst:184
 msgid ":doc:`export` for creating your final video file"
 msgstr ":doc:`export` voor het maken van uw definitieve videobestand"
 

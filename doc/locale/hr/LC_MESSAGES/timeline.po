@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:23
+#: ../timeline.rst:23
 msgid "Timeline"
 msgstr "Vremenska Crta"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:25
+#: ../timeline.rst:25
 msgid ""
 "The timeline is where your video comes together. You arrange clips, trim "
 "them, layer visuals, and make timing decisions here. If you are new to "
@@ -38,7 +38,7 @@ msgstr ""
 " priču s lijeva na desno: raniji trenuci s lijeve strane, kasniji trenuci s "
 "desne strane."
 
-#: ../doc/timeline.rst:32
+#: ../timeline.rst:32
 msgid ""
 "If you are just getting started, read :ref:`quick_tutorial_ref` first, then "
 "come back here for more detail. For a labeled breakdown of toolbar controls,"
@@ -56,42 +56,42 @@ msgstr ""
 "odabranih datoteka na pokazivač reprodukcije na ciljnoj stazi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:40
+#: ../timeline.rst:40
 msgid "Timeline Basics"
 msgstr "Osnove vremenske crte"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:42
+#: ../timeline.rst:42
 msgid "These terms are used often in this guide:"
 msgstr "Ovi se pojmovi često koriste u ovom vodiču:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:48
+#: ../timeline.rst:48
 msgid "Term"
 msgstr "Pojam"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:48
+#: ../timeline.rst:48
 msgid "Meaning"
 msgstr "Značenje"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:50
+#: ../timeline.rst:50
 msgid "Playhead"
 msgstr "Pokretač reprodukcije"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:50
+#: ../timeline.rst:50
 msgid "The red line that shows your current time position."
 msgstr "Crvena linija koja pokazuje vašu trenutnu vremensku poziciju."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:51
+#: ../timeline.rst:51
 msgid "Track"
 msgstr "Staza"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:51
+#: ../timeline.rst:51
 msgid ""
 "A horizontal layer that holds clips (top tracks appear above lower tracks)."
 msgstr ""
@@ -99,55 +99,55 @@ msgstr ""
 " staza)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:52
+#: ../timeline.rst:52
 msgid "Clip"
 msgstr "Isječak"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:52
+#: ../timeline.rst:52
 msgid "A video, audio, or image item placed on a track."
 msgstr "Video, audio ili slikovni element postavljen na stazu."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:53
+#: ../timeline.rst:53
 msgid "Transition"
 msgstr "Prijelaz"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:53
+#: ../timeline.rst:53
 msgid "A blend between two overlapping clips."
 msgstr "Miješanje između dva preklapajuća isječka."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:54
+#: ../timeline.rst:54
 msgid "Marker"
 msgstr "Oznaka"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:54
+#: ../timeline.rst:54
 msgid "A saved point in time you can jump back to quickly."
 msgstr "Spremljena vremenska točka na koju se možete brzo vratiti."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:55
+#: ../timeline.rst:55
 msgid "Keyframe"
 msgstr "Ključni kadar"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:55
+#: ../timeline.rst:55
 msgid "A saved value at a point in time (used for animation)."
 msgstr "Spremljena vrijednost u određenom trenutku (koristi se za animaciju)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:58
+#: ../timeline.rst:58
 msgid "For a full glossary, see :ref:`glossary_ref`."
 msgstr "Za potpuni rječnik, pogledajte :ref:`glossary_ref`."
 
-#: ../doc/timeline.rst:61
+#: ../timeline.rst:61
 msgid "Current Timecode"
 msgstr "Trenutni vremenski kod"
 
-#: ../doc/timeline.rst:63
+#: ../timeline.rst:63
 msgid ""
 "The current timecode appears at the left side of the timeline ruler and "
 "shows the playhead's exact position. Click the timecode, enter a new value, "
@@ -158,7 +158,7 @@ msgstr ""
 "vremenski kod, unesite novu vrijednost i pritisnite :kbd:`Enter` da biste "
 "pomaknuli pokazivač na taj kadar."
 
-#: ../doc/timeline.rst:67
+#: ../timeline.rst:67
 msgid ""
 "Clear the field or enter ``0`` to jump to the start of the timeline. Press "
 ":kbd:`Up` or :kbd:`Down` to step the selected timecode segment; hold "
@@ -172,39 +172,39 @@ msgstr ""
 ":kbd:`Esc` za otkazivanje."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:73
+#: ../timeline.rst:73
 msgid "Common Timeline Tasks"
 msgstr "Uobičajeni zadaci na vremenskoj crti"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:75
+#: ../timeline.rst:75
 msgid "Most editing sessions follow a similar flow:"
 msgstr "Većina uređivačkih sesija slijedi sličan tijek:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:77
+#: ../timeline.rst:77
 msgid "Add media to the project using :ref:`import_files_ref`."
 msgstr "Dodajte medije u projekt koristeći :ref:`import_files_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:78
+#: ../timeline.rst:78
 msgid "Drag files from the project panel onto timeline tracks."
 msgstr "Povucite datoteke iz panela projekta na staze vremenske crte."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:79
+#: ../timeline.rst:79
 msgid "Trim clip edges to remove extra content."
 msgstr "Skraćujte rubove isječaka kako biste uklonili dodatni sadržaj."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:80
+#: ../timeline.rst:80
 msgid "Move clips into order and stack tracks to build your scene."
 msgstr ""
 "Pomaknite isječke u redoslijed i složite staze kako biste izgradili svoju "
 "scenu."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:81
+#: ../timeline.rst:81
 msgid ""
 "Add transitions and effects where needed (:ref:`transitions_ref`, "
 ":ref:`effects_ref`)."
@@ -213,12 +213,12 @@ msgstr ""
 ":ref:`effects_ref`)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:82
+#: ../timeline.rst:82
 msgid "Preview and adjust timing (:ref:`playback_ref`)."
 msgstr "Pregledajte i prilagodite vrijeme (:ref:`playback_ref`)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:84
+#: ../timeline.rst:84
 msgid ""
 "Clip trimming, slicing, and clip context menu actions are covered in detail "
 "in :ref:`clips_ref`."
@@ -227,27 +227,27 @@ msgstr ""
 "detaljno su obrađene u :ref:`clips_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:87
+#: ../timeline.rst:87
 msgid "Selecting Clips and Transitions"
 msgstr "Odabir isječaka i prijelaza"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:89
+#: ../timeline.rst:89
 msgid "Selection is one of the most important timeline skills:"
 msgstr "Odabir je jedna od najvažnijih vještina na vremenskoj crti:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:91
+#: ../timeline.rst:91
 msgid "Click an item to select it."
 msgstr "Kliknite stavku da je odaberete."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:92
+#: ../timeline.rst:92
 msgid ":kbd:`Ctrl+Click` adds or removes items from selection."
 msgstr ":kbd:`Ctrl+Klik` dodaje ili uklanja stavke iz odabira."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:93
+#: ../timeline.rst:93
 msgid ""
 ":kbd:`Shift+Click` selects a range between your anchor item and the clicked "
 "item."
@@ -256,34 +256,34 @@ msgstr ""
 "stavke."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:94
+#: ../timeline.rst:94
 msgid ":kbd:`Ctrl+Shift+Click` adds that range to your current selection."
 msgstr ":kbd:`Ctrl+Shift+Klik` dodaje taj raspon vašem trenutnom odabiru."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:95
+#: ../timeline.rst:95
 msgid ""
 ":kbd:`Alt+Click` ripple-selects from the clicked item to the end of the "
 "track."
 msgstr ":kbd:`Alt+Klik` odabire valovito od kliknute stavke do kraja staze."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:96
+#: ../timeline.rst:96
 msgid "Drag an empty-area selection box to select multiple items."
 msgstr ""
 "Povucite okvir za odabir praznog područja da biste odabrali više stavki."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:98
+#: ../timeline.rst:98
 msgid "See :ref:`clips_ref` for the full list and examples."
 msgstr "Pogledajte :ref:`clips_ref` za potpuni popis i primjere."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:101
+#: ../timeline.rst:101
 msgid "Timeline Toolbar and Zoom"
 msgstr "Alatna traka vremenske crte i zumiranje"
 
-#: ../doc/timeline.rst:103
+#: ../timeline.rst:103
 msgid ""
 "The timeline toolbar helps with common navigation and editing actions "
 "(snapping, auto keyframes, retime, razor, markers, centering, and zoom)."
@@ -292,7 +292,7 @@ msgstr ""
 "uređivanja (prianjanje, automatski ključni okviri, promjena vremena, britva,"
 " oznake, centriranje i zumiranje)."
 
-#: ../doc/timeline.rst:106
+#: ../timeline.rst:106
 msgid ""
 "Use the diamond button to turn :ref:`auto_keyframes_ref` on or off. Leave it"
 " on to build animations as you edit, or turn it off to adjust existing "
@@ -303,7 +303,7 @@ msgstr ""
 "tijekom uređivanja ili ga isključite za podešavanje postojećih vrijednosti "
 "bez dodavanja ključnih okvira."
 
-#: ../doc/timeline.rst:109
+#: ../timeline.rst:109
 msgid ""
 "The :ref:`razor_tool_ref` shows a cut guide and timecode over the target "
 "clip. While paused, hovering also previews the cut frame without moving the "
@@ -319,7 +319,7 @@ msgstr ""
 "toleranciju za poravnavanje kao i ostale izmjene vremenske linije."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:115
+#: ../timeline.rst:115
 msgid ""
 "Tip: If timeline editing feels crowded, zoom in with the timeline slider to "
 "make small clip adjustments easier."
@@ -328,7 +328,7 @@ msgstr ""
 "klizača vremenske crte kako biste olakšali male prilagodbe isječaka."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:118
+#: ../timeline.rst:118
 msgid ""
 "You can also zoom the timeline with :kbd:`Ctrl+Scroll Wheel`. On the QWidget"
 " timeline, hold :kbd:`Ctrl` and drag with the middle mouse button for smooth"
@@ -339,32 +339,32 @@ msgstr ""
 "za glatko zumiranje."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:123
+#: ../timeline.rst:123
 msgid "Tracks, Locking, and Inserting"
 msgstr "Staze, zaključavanje i umetanje"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:125
+#: ../timeline.rst:125
 msgid "Tracks help organize your edit. A common setup is:"
 msgstr "Staze pomažu organizirati vaš uređivački rad. Uobičajena postavka je:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:127
+#: ../timeline.rst:127
 msgid "Top tracks: titles, overlays, logos, picture-in-picture"
 msgstr "Gornje staze: naslovi, slojevi, logotipi, slika u slici"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:128
+#: ../timeline.rst:128
 msgid "Middle tracks: main video content"
 msgstr "Srednje staze: glavni video sadržaj"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:129
+#: ../timeline.rst:129
 msgid "Lower tracks: music and sound effects"
 msgstr "Donje staze: glazba i zvučni efekti"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:131
+#: ../timeline.rst:131
 msgid ""
 "You can lock tracks to protect them from accidental edits and use "
 "insert/ripple editing when you need later clips to move automatically."
@@ -374,7 +374,7 @@ msgstr ""
 "automatski pomaknu."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:134
+#: ../timeline.rst:134
 msgid ""
 "For track layout basics, see :ref:`tracks_ref`. For detailed clip editing "
 "behavior, see :ref:`clips_cutting_slicing_ref`."
@@ -382,7 +382,7 @@ msgstr ""
 "Za osnove rasporeda staza pogledajte :ref:`tracks_ref`. Za detaljno "
 "ponašanje uređivanja isječaka pogledajte :ref:`clips_cutting_slicing_ref`."
 
-#: ../doc/timeline.rst:138
+#: ../timeline.rst:138
 msgid ""
 "For projects with many layers, choose **Minimal** or **Compact** under "
 "**Preferences → Timeline → Track Size** to see more tracks with less "
@@ -398,12 +398,12 @@ msgstr ""
 ":ref:`preferences_track_size_ref` za detalje."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:145
+#: ../timeline.rst:145
 msgid "Keyframes in the Timeline"
 msgstr "Ključni kadrovi na vremenskoj crti"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:147
+#: ../timeline.rst:147
 msgid ""
 "Keyframes let you change values over time, such as position, scale, "
 "rotation, opacity, and effect settings."
@@ -412,7 +412,7 @@ msgstr ""
 "položaja, veličine, rotacije, neprozirnosti i postavki efekata."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:150
+#: ../timeline.rst:150
 msgid ""
 "In the timeline keyframe panel, each row represents one animated property. "
 "You can:"
@@ -421,26 +421,26 @@ msgstr ""
 "animirano svojstvo. Možete:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:152
+#: ../timeline.rst:152
 msgid "Add a keyframe row for a property"
 msgstr "Dodati redak ključnih kadrova za svojstvo"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:153
+#: ../timeline.rst:153
 msgid "Insert new keyframes along the row"
 msgstr "Umetnuti nove ključne kadrove duž retka"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:154
+#: ../timeline.rst:154
 msgid "Move keyframes to change timing"
 msgstr "Pomaknuti ključne kadrove za promjenu vremena"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:155
+#: ../timeline.rst:155
 msgid "Change interpolation to control motion style"
 msgstr "Promijeniti interpolaciju za kontrolu stila pokreta"
 
-#: ../doc/timeline.rst:157
+#: ../timeline.rst:157
 msgid ""
 "Single-click a keyframe on a clip or in the keyframe panel to select it and "
 "move the playhead to its frame. This leaves the Properties dock open or "
@@ -453,8 +453,37 @@ msgstr ""
 "klikom na ključni okvir ili desnim klikom i odabirom :guilabel:`Svojstva` "
 "otvorite panel."
 
+#: ../timeline.rst:162
+msgid ""
+"To select several keyframes on selected clips, drag a rectangle from empty "
+"space across the keyframe icons along the clip bottoms. Selected icons have "
+"an outline. Hold :kbd:`Ctrl` to add to the selection. Press :kbd:`Delete` to"
+" remove the selected keyframes while keeping the clips. Selection includes "
+"keys whose icons are hidden at the current zoom level. With a keyframe panel"
+" open, you can drag its selection rectangle upward through the clip-edge "
+"icons to select both levels together. Selecting an icon on the clip also "
+"selects the keyframes at that moment across all rows in the panel. The "
+"highlighted icons show which keyframes will be affected. Drag a selected "
+"clip-edge icon to move the selection together, or press :kbd:`Delete` to "
+"remove it. If your rectangle contains no keyframes, it selects clips and "
+"transitions instead."
+msgstr ""
+"Za odabir više ključnih okvira na odabranim isječcima, povucite pravokutnik "
+"iz praznog prostora preko ikona ključnih okvira duž donjeg dijela isječaka. "
+"Odabrane ikone imaju obrub. Držite :kbd:`Ctrl` za dodavanje u odabir. "
+"Pritisnite :kbd:`Delete` za uklanjanje odabranih ključnih okvira, a da "
+"isječci ostanu. Odabir uključuje ključeve čije su ikone skrivene na "
+"trenutnoj razini zumiranja. Kad je otvoren panel ključnih okvira, možete "
+"povući njegov pravokutnik odabira prema gore kroz ikone rubova isječaka da "
+"odaberete obje razine zajedno. Odabirom ikone na isječku također se odabiru "
+"ključni okviri u tom trenutku u svim redovima panela. Istaknute ikone "
+"pokazuju koji će ključni okviri biti pogođeni. Povucite odabranu ikonu ruba "
+"isječka da pomaknete odabir zajedno ili pritisnite :kbd:`Delete` da je "
+"uklonite. Ako vaš pravokutnik ne sadrži ključne okvire, umjesto toga odabire"
+" isječke i prijelaze."
+
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:162
+#: ../timeline.rst:174
 msgid ""
 "For keyframe concepts and animation examples, see :ref:`animation_ref`."
 msgstr ""
@@ -462,12 +491,12 @@ msgstr ""
 ":ref:`animation_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:165
+#: ../timeline.rst:177
 msgid "Next Steps"
 msgstr "Sljedeći koraci"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:167
+#: ../timeline.rst:179
 msgid ""
 "After you are comfortable with timeline basics, these sections are the best "
 "next reads:"
@@ -476,22 +505,22 @@ msgstr ""
 " koraci za čitanje:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:169
+#: ../timeline.rst:181
 msgid ":ref:`clips_ref` for trimming, slicing, and clip properties"
 msgstr ":ref:`clips_ref` za skraćivanje, rezanje i svojstva isječaka"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:170
+#: ../timeline.rst:182
 msgid ":ref:`effects_ref` for video/audio effects"
 msgstr ":ref:`effects_ref` za video/audio efekte"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:171
+#: ../timeline.rst:183
 msgid ":ref:`animation_ref` for keyframe animation workflows"
 msgstr ":ref:`animation_ref` za tijekove rada animacije ključnih kadrova"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:172
+#: ../timeline.rst:184
 msgid ":doc:`export` for creating your final video file"
 msgstr ":doc:`export` za stvaranje vaše konačne video datoteke"
 

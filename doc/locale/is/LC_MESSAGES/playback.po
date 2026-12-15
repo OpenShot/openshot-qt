@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:23
+#: ../playback.rst:23
 msgid "Playback"
 msgstr "Spilun"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:24
+#: ../playback.rst:24
 msgid ""
 "The preview window is where video & audio playback takes place in OpenShot "
 "Video Editor. The preview window utilizes real-time video rendering, "
@@ -41,7 +41,7 @@ msgstr ""
 "örgjörvann þinn og krefst nútímalegs tölvu og nokkurra skynsamlegra "
 "forsendna og þátta (sem taldir eru upp hér að neðan)."
 
-#: ../doc/playback.rst:29
+#: ../playback.rst:29
 msgid ""
 "To watch a file or choose a section before adding it to the timeline, right-"
 "click it in Project Files and choose :guilabel:`Preview File` or "
@@ -52,40 +52,37 @@ msgstr ""
 ":guilabel:`Skipta skrá`. Sjá :ref:`source_preview_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:34
+#: ../playback.rst:34
 msgid "Real-Time Preview"
 msgstr "Rauntíma forskoðun"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:35
+#: ../playback.rst:35
 msgid ""
-"Many factors affect how smoothly the **real-time video preview** can "
-"playback on your computer. This requires a fast, modern multi-threaded CPU, "
-"lots of RAM (memory), and a modern GPU. We have listed many of the important"
-" factors below."
+"Many factors affect how smoothly the **real-time video preview** plays, "
+"including CPU speed, available memory, and GPU support. The important "
+"factors are listed below."
 msgstr ""
-"Margir þættir hafa áhrif á hversu hnökralaust **rauntíma myndforskoðun** "
-"spilar á tölvunni þinni. Þetta krefst hraðs, nútímalegs fjölþráða örgjörva, "
-"mikils vinnsluminni (RAM) og nútímalegs skjákorts. Við höfum talið upp marga"
-" mikilvæga þætti hér að neðan."
+"Margir þættir hafa áhrif á hversu hnökralaust **rauntíma "
+"myndbandsforskoðun** spilar, þar á meðal hraði CPU, tiltækt minni og GPU "
+"stuðningur. Mikilvægir þættir eru taldir upp hér að neðan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:42
+#: ../playback.rst:42
 msgid "Factor"
 msgstr "Þáttur"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:42 ../doc/playback.rst:101
+#: ../playback.rst:42 ../playback.rst:116
 msgid "Description"
 msgstr "Lýsing"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:44
+#: ../playback.rst:44
 msgid "CPU"
 msgstr "Örgjörvi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:44
+#: ../playback.rst:44
 msgid ""
 "If your CPU is too slow or has too few cores, you will likely experience a "
 "slow, choppy preview. We recommend installing OpenShot on fairly modern "
@@ -98,12 +95,12 @@ msgstr ""
 "upplýsingar um vélbúnaðar kröfur OpenShot Video Editor."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:47
+#: ../playback.rst:47
 msgid "Memory"
 msgstr "Vinnsluminni"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:47
+#: ../playback.rst:47
 msgid ""
 "If your available RAM memory is too limited, you will likely see huge drops "
 "in real-time performance, and your entire system will lag. We recommend "
@@ -116,153 +113,119 @@ msgstr ""
 ":ref:`min_system_req_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:50
+#: ../playback.rst:50
 msgid "Cache"
 msgstr "Skyndiminni"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:50
+#: ../playback.rst:50
 msgid ""
-"Your cache settings in the OpenShot Preferences are very important for "
-"determining how many frames to processes in advance. A value too low or too "
-"high can cause lag during the real-time video preview. The cache is also "
-"related to the available RAM. The higher the cache values, the more RAM and "
-"CPU is needed. We recommend experimenting with the Cache Preferences in "
-"OpenShot if you are experiencing issues with smooth playback. This same "
-"caching system also prepares frames ahead of time during export, speeding up"
-" the final render. See :ref:`preferences_cache_ref`."
+"Caching prepares frames ahead of playback. It can absorb short slowdowns, "
+"but cannot sustain smooth playback if frames take too long to render. Vulkan"
+" can keep video frames in GPU memory; CPU processing uses system RAM. See "
+":ref:`preferences_cache_ref` for memory budgets and buffering controls."
 msgstr ""
-"Stillingar skyndiminnis í OpenShot valkostum eru mjög mikilvægar til að "
-"ákvarða hversu mörg rammar eru unnin fyrirfram. Of lágt eða of hátt gildi "
-"getur valdið töfum í rauntíma myndforskoðun. Skyndiminnið tengist einnig "
-"tiltæku vinnsluminni. Því hærri sem skyndiminnið er, því meira vinnsluminni "
-"og örgjörvi þarf. Við mælum með að prófa skyndiminni valkostina í OpenShot "
-"ef þú lendir í vandræðum með hnökralausa spilun. Sama skyndiminni kerfið "
-"undirbýr einnig ramma fyrirfram við útflutning, sem hraðar endanlegri "
-"úrvinnslu. Sjá :ref:`preferences_cache_ref`."
+"Skynjun undirbýr ramma fyrirfram fyrir spilun. Hún getur bætt úr stuttum "
+"töfum, en getur ekki haldið áfram hnökralausri spilun ef rammar taka of "
+"langan tíma að vinna. Vulkan getur haldið myndbandsrömmum í GPU minni; CPU "
+"vinnsla notar kerfisminnis. Sjá :ref:`preferences_cache_ref` fyrir minni- og"
+" biðminnisstjórnun."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:56
+#: ../playback.rst:53
 msgid "Preview Size"
 msgstr "Stærð forskoðunar"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:56
+#: ../playback.rst:53
 msgid ""
 "The height x width of your preview dock (widget) is very important for "
 "smooth real-time previews. The larger the window size, the more pixels must "
-"be rendered per frame, and the more CPU and RAM are required. It is "
-"recommended to keep reducing the preview window size until you achieve "
-"smooth video playback. On a slower computer, the preview window size might "
-"need to be very small for real-time previews (i.e. 320 x 240)."
+"be rendered per frame, and the more CPU and RAM are required, along with GPU"
+" memory when using Vulkan. It is recommended to keep reducing the preview "
+"window size until you achieve smooth video playback. On a slower computer, "
+"the preview window size might need to be very small for real-time previews "
+"(i.e. 320 x 240)."
 msgstr ""
 "Hæð x breidd forskoðunarglugga (viðmótsþáttar) er mjög mikilvæg fyrir "
-"hnökralausa rauntíma forskoðun. Því stærri sem gluggastærðin er, því fleiri "
-"pixlar þurfa að vera unnir á hverjum ramma, og því meira örgjörvi og "
-"vinnsluminni þarf. Mælt er með að minnka stærð forskoðunargluggans þar til "
-"hnökralaus myndspilun næst. Á hægari tölvu gæti þurft að hafa gluggann mjög "
-"lítinn fyrir rauntíma forskoðun (t.d. 320 x 240)."
+"hnökralausa rauntíma forskoðun. Því stærra sem gluggastærðin er, því fleiri "
+"pixlar þurfa að vera renderaðir á hverja ramma, og því meira CPU og "
+"vinnsluminni þarf, ásamt GPU minni þegar Vulkan er notað. Mælt er með að "
+"minnka forskoðunargluggann þar til myndbandið spilar hnökralaust. Á hægari "
+"tölvum gæti þurft að hafa gluggann mjög lítinn fyrir rauntíma forskoðun "
+"(t.d. 320 x 240)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:61
+#: ../playback.rst:58
 msgid "Profile"
 msgstr "Prófíll"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:61
+#: ../playback.rst:58
 msgid ""
-"Your project profile determines which size (width x height) and frame rate "
-"(FPS) are used during both playback and exporting. For example, if you are "
-"using a FHD 1920x1080 sized profile, you can also choose a smaller profile "
-"with the same aspect ratio (``16x9`` in this example), to improve the "
-"preview speed on slower computers. See :ref:`profiles_ref` for more "
-"information on available profiles."
+"Choose the project profile for your intended video. To improve editing "
+"speed, try a smaller preview or optimized videos before changing the "
+"project's resolution or frame rate. See :ref:`profiles_ref`."
 msgstr ""
-"Prófíll verkefnisins ákvarðar hvaða stærð (breidd x hæð) og rammastuðull "
-"(FPS) eru notuð bæði við spilun og útflutning. Til dæmis, ef þú notar FHD "
-"1920x1080 prófíl, getur þú einnig valið minni prófíl með sama hlutfalli "
-"(``16x9`` í þessu dæmi), til að bæta forskoðunartíma á hægari tölvum. Sjá "
-":ref:`profiles_ref` fyrir frekari upplýsingar um fáanlega prófíla."
+"Veldu verkefnaprófíl fyrir tilætlað myndband. Til að bæta vinnsluhraða "
+"skaltu prófa minni forskoðun eða hagræðingarmyndbönd áður en þú breytir "
+"upplausn eða rammatíðni verkefnisins. Sjá :ref:`profiles_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:65
+#: ../playback.rst:60
 msgid "FPS (Frame Rate)"
 msgstr "FPS (Rammastuðull)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:65
+#: ../playback.rst:60
 msgid ""
 "The FPS of your project is also very important, and a large factor for "
 "smooth video playback. For example, a 60 FPS video must render twice the "
-"number of frames, compared to a 30 FPS video. If you are experiencing slow "
-"downs in real-time performance, it can be helpful to reduce your project's "
-"FPS to a lower value, such as 30 or 24."
+"number of frames, compared to a 30 FPS video. Choose a lower project FPS "
+"only if it suits your final video; it changes how smooth motion looks."
 msgstr ""
-"FPS verkefnisins þíns er einnig mjög mikilvægt og stór þáttur fyrir "
-"hnökralausa myndspilun. Til dæmis þarf 60 FPS myndband að vinna tvöfalt "
-"fleiri ramma en 30 FPS myndband. Ef þú lendir í hægagang í rauntíma "
-"frammistöðu getur verið gagnlegt að lækka FPS verkefnisins í lægra gildi, "
-"eins og 30 eða 24."
+"Rammatíðni (FPS) verkefnisins er einnig mjög mikilvæg og stór þáttur í "
+"hnökralausri myndbandsupptöku. Til dæmis þarf 60 FPS myndband að rendera "
+"tvöfalt fleiri ramma en 30 FPS myndband. Veldu lægri FPS aðeins ef það "
+"hentar lokamyndbandinu þínu; það breytir hvernig hreyfing lítur út."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:69
+#: ../playback.rst:63
 msgid "Matching Rates"
 msgstr "Samsvarandi tíðni"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:69
+#: ../playback.rst:63
 msgid ""
-"It is very important to match your source assets FPS and Sample Rate with "
-"your Project FPS and Project sample rate. If either rate does not match "
-"exactly, it requires lots of additional CPU and RAM for OpenShot to "
-"normalize the mismatching rates. This can lead to audio pops, mis-"
-"alignments, duplicate frames, and extra lag in the real-time video preview. "
-"You can right-click a file and choose :guilabel:`File Properties`, to "
-"inspect the source asset rates, and ensure they match your Project settings "
-"(shown at the top of OpenShot). See :ref:`file_properties_ref`."
+"OpenShot converts source frame rates and audio sample rates to the project "
+"settings when needed. Matching your main footage can reduce conversion work."
+" Check source rates under :guilabel:`File Properties`; see "
+":ref:`file_properties_ref`."
 msgstr ""
-"Það er mjög mikilvægt að samræma FPS og sýnatíðni upprunalegra gagna við FPS"
-" og sýnatíðni verkefnisins. Ef annað hvort gildi passar ekki nákvæmlega, "
-"þarf OpenShot mikla viðbótar örgjörva og vinnsluminni til að samræma "
-"ósamræmd gildi. Þetta getur valdið hljóðtruflunum, röngum samstillingum, "
-"tvöföldum rammum og auknum töfum í rauntíma myndforskoðun. Þú getur "
-"hægrismellt á skrá og valið :guilabel:`Skráareiginleikar` til að skoða tíðni"
-" upprunalegra gagna og tryggja að þau passi við verkefnisstillingarnar þínar"
-" (sýndar efst í OpenShot). Sjá :ref:`file_properties_ref`."
+"OpenShot breytir rammatíðni og hljóðsýnatíðni heimildarskráa í "
+"verkefnastillingar þegar þörf krefur. Að samræma aðalupptökuna getur minnkað"
+" umbreytingarvinnu. Skoðaðu heimildartíðnir undir :guilabel:`File "
+"Properties`; sjá :ref:`file_properties_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:75
+#: ../playback.rst:66
 msgid "Source Assets"
 msgstr "Upprunaleg gögn"
 
-# Translated with gpt-4.1-mini
-#: ../doc/playback.rst:75
+#: ../playback.rst:66
 msgid ""
-"For example, if you are editing 4K 60 FPS source assets, this is likely "
-"going to put a strain on your system. A common solution is using another "
-"tool (such as FFmpeg) to create a copy (or proxy) of all your source assets,"
-" at a lower resolution (and maybe even a lower FPS). It is recommended to "
-"keep these proxy video files in their own folder, separate from the original"
-" video files. Once you have completed your video editing with the proxy "
-"files, simply copy/paste your `*.osp` project file back into the original "
-"folder, and export the higher quality, original files."
+"Large or difficult-to-decode videos, such as 4K 60 FPS footage, can strain "
+"your system. Use :guilabel:`Optimize` or :guilabel:`File → Auto-Optimize` to"
+" create smaller editing copies. Exports still use the originals. See "
+":ref:`optimize_ref`."
 msgstr ""
-"Til dæmis, ef þú ert að klippa 4K 60 FPS upprunaleg gögn, mun það líklega "
-"setja mikla álag á kerfið þitt. Algeng lausn er að nota annað tæki (eins og "
-"FFmpeg) til að búa til afrit (eða proxy) af öllum upprunalegum gögnum þínum,"
-" í lægri upplausn (og jafnvel lægri FPS). Mælt er með að halda þessum proxy "
-"myndbands-skrám í sér möppu, aðskildri frá upprunalegu myndbands-skránum. "
-"Þegar þú hefur lokið myndvinnslu með proxy skrám, einfaldlega afritaðu/límdu"
-" `*.osp` verkefnisskrána aftur í upprunalegu möppuna og flytja út hærri "
-"gæðaskrár, upprunalegu skrárnar."
+"Stór eða erfitt að afkóða myndbönd, eins og 4K 60 FPS upptökur, geta sett "
+"kerfið þitt undir álag. Notaðu :guilabel:`Optimize` eða :guilabel:`File → "
+"Auto-Optimize` til að búa til minni afrit fyrir klippingu. Útflutningur "
+"notar samt upprunalegu skrárnar. Sjá :ref:`optimize_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:81 ../doc/playback.rst:105
+#: ../playback.rst:69 ../playback.rst:120
 msgid "Audio Device"
 msgstr "Hljóðtæki"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:81
+#: ../playback.rst:69
 msgid ""
 "If you are still having issues with audio lag or sync, please verify you are"
 " using the correct :guilabel:`Playback Audio Device` for playback (in the "
@@ -292,13 +255,93 @@ msgstr ""
 "hækka) þetta gildi til að fá mjúka og tafarlausa hljóðspilun. Gakktu úr "
 "skugga um að endurræsa OpenShot eftir að hafa breytt hljóðstillingum."
 
+#: ../playback.rst:83
+msgid "GPU Inspector"
+msgstr "GPU skoðari"
+
+#: ../playback.rst:85
+msgid ""
+"Click the GPU indicator below the preview to open :guilabel:`GPU Inspector`."
+" It shows the selected GPU and which tasks use it. Play a few seconds to "
+"collect results. :guilabel:`Reset` clears the measurements."
+msgstr ""
+"Smelltu á GPU vísirinn undir forskoðuninni til að opna :guilabel:`GPU "
+"Inspector`. Hann sýnir valið GPU og hvaða verkefni nota það. Spilaðu nokkrar"
+" sekúndur til að safna niðurstöðum. :guilabel:`Reset` hreinsar mælingarnar."
+
+#: ../playback.rst:-1
+msgid "GPU Inspector's processing stages and transfer counters"
+msgstr "Vinnslustig og flutningatalningar GPU skoðarans"
+
+#: ../playback.rst:91
+msgid ""
+"**Read / Decode** shows GPU video decoding; **Process / Render** shows GPU "
+"video rendering."
+msgstr ""
+"**Read / Decode** sýnir GPU myndbandsafkóðun; **Process / Render** sýnir GPU"
+" myndbandsvinnslu."
+
+#: ../playback.rst:92
+msgid ""
+"**Copy-free** shows how much measured work avoids image transfers between "
+"GPU and CPU."
+msgstr ""
+"**Copy-free** sýnir hversu mikið af mældu verki forðast myndaflutninga milli"
+" GPU og CPU."
+
+#: ../playback.rst:93
+msgid ""
+"**Display** shows GPU presentation of the preview. During export, **Encode**"
+" replaces Display."
+msgstr ""
+"**Display** sýnir GPU framsetningu forskoðunar. Við útflutning kemur "
+"**Encode** í stað Display."
+
+#: ../playback.rst:95
+msgid ""
+"Green indicates mostly GPU work, amber indicates CPU involvement, and gray "
+"means there is not enough data yet or measurements are unavailable. These "
+"percentages describe observed work, not GPU load or a speed increase. "
+":guilabel:`Readbacks` copy images from GPU to CPU; :guilabel:`Uploads` copy "
+"images in the other direction. Software-decoded video, images, and changing "
+"text can need uploads, so CPU involvement is not automatically a problem."
+msgstr ""
+"Grænt táknar aðallega GPU vinnu, appelsínugult CPU þátttöku og grátt þýðir "
+"að ekki er næg gögn eða mælingar ekki tiltækar. Þessar prósentur lýsa mældu "
+"verki, ekki GPU álagi eða hraðabót. :guilabel:`Readbacks` afrita myndir frá "
+"GPU til CPU; :guilabel:`Uploads` afrita myndir í hina áttina. "
+"Hugbúnaðarafkóðuð myndbönd, myndir og breytilegur texti geta þurft uploads, "
+"svo CPU þátttaka er ekki endilega vandamál."
+
+#: ../playback.rst:100
+msgid ""
+"**CPU decoding can be normal**, including for some videos on Intel GPUs. "
+"Effects may still use the GPU. See :ref:`gpu_intel_compatibility_ref`. For a"
+" CPU-backed **Display** stage on a multi-GPU laptop, see "
+":ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"**CPU afkóðun getur verið eðlileg**, þar á meðal fyrir sum myndbönd á Intel "
+"GPU. Áhrif geta samt notað GPU. Sjá :ref:`gpu_intel_compatibility_ref`. "
+"Fyrir CPU-stutt **Display** stig á fartölvu með mörgum GPU, sjá "
+":ref:`gpu_hybrid_graphics_ref`."
+
+#: ../playback.rst:104
+msgid ""
+"GPU video processing does not move audio processing or initial tracking and "
+"object analysis onto Vulkan. Those tasks can still use the CPU or their own "
+"processing-device settings."
+msgstr ""
+"GPU myndbandsvinnsla flytur ekki hljóðvinnslu né upphaflega rekjanir og "
+"hlutagreiningu yfir á Vulkan. Þessi verkefni geta enn notað CPU eða sínar "
+"eigin vinnslustillingar."
+
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:93
+#: ../playback.rst:108
 msgid "Audio Troubleshooting"
 msgstr "Hljóðvandamálaleit"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:94
+#: ../playback.rst:109
 msgid ""
 "If you are still experiencing audio related issues, and the above real-time "
 "playback factors did not resolve your issue, here are some additional "
@@ -309,17 +352,17 @@ msgstr ""
 "vandamál."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:101
+#: ../playback.rst:116
 msgid "Step"
 msgstr "Skref"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:103
+#: ../playback.rst:118
 msgid "Latest Daily Build"
 msgstr "Nýjasta daglega útgáfan"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:103
+#: ../playback.rst:118
 msgid ""
 "Verify you are running the latest daily build of OpenShot: "
 "https://www.openshot.org/download#daily"
@@ -328,17 +371,17 @@ msgstr ""
 "https://www.openshot.org/download#daily"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:104
+#: ../playback.rst:119
 msgid "Clean Install"
 msgstr "Hrein uppsetning"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:104
+#: ../playback.rst:119
 msgid "See :ref:`preferences_reset_ref` for a clean install"
 msgstr "Sjá :ref:`preferences_reset_ref` fyrir hreina uppsetningu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:105
+#: ../playback.rst:120
 msgid ""
 "Check that the Playback Audio Device is set correctly for your sound output "
 "under Preferences in the Preview tab. Restart OpenShot after changing the "
@@ -359,12 +402,12 @@ msgstr ""
 ":ref:`preferences_preview_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:111
+#: ../playback.rst:126
 msgid "Audio Buffer Size"
 msgstr "Stærð hljóðbúnings"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:111
+#: ../playback.rst:126
 msgid ""
 "The audio buffer size is the amount of audio samples which must first be "
 "buffered in OpenShot before audio playback can begin. If this value is too "
@@ -386,12 +429,12 @@ msgstr ""
 "Gildisbil er 128 til 4096."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:117
+#: ../playback.rst:132
 msgid "Sample Rate"
 msgstr "Sýnatökutíðni"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:117
+#: ../playback.rst:132
 msgid ""
 "Ensure that the `Default Audio Sample Rate` and `Default Audio Channels` on "
 "the Preview tab of the Preferences window match your hardware. You can also "
@@ -404,12 +447,12 @@ msgstr ""
 "Windows Sound Control Panel). Sjá :ref:`preferences_preview_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:120
+#: ../playback.rst:135
 msgid "Volume"
 msgstr "Hljóðstyrkur"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:120
+#: ../playback.rst:135
 msgid ""
 "Ensure that the volume does not exceed 100% on overlapping clips (such as an"
 " audio track combined with a video track). Lower the volume on individual "
@@ -420,12 +463,12 @@ msgstr ""
 "einstökum klippum ef þörf krefur. Sjá :ref:`clip_volume_mixing_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:122
+#: ../playback.rst:137
 msgid "Headphones"
 msgstr "Heyrnartól"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:122
+#: ../playback.rst:137
 msgid ""
 "If you're using headphones, plug them in before starting OpenShot. Launching"
 " OpenShot with no speakers, headphones, or valid audio playback device can "
@@ -436,12 +479,12 @@ msgstr ""
 "því að OpenShot frjósi við spilun."
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:124
+#: ../playback.rst:139
 msgid "OS Updates"
 msgstr "Uppfærslur stýrikerfis"
 
 # Translated with gpt-4.1-mini
-#: ../doc/playback.rst:124
+#: ../playback.rst:139
 msgid ""
 "Update your operating system and any pending security updates. Some audio "
 "issues, especially audio device specific issues, can be resolved with an "
@@ -451,11 +494,11 @@ msgstr ""
 "hljóðvandamál, sérstaklega þau sem tengjast tilteknum hljóðtækjum, má leysa "
 "með uppfærslu stýrikerfis."
 
-#: ../doc/playback.rst:129
+#: ../playback.rst:144
 msgid "Smoother playback with optimized videos"
 msgstr "Mjúkari spilun með hagræddum myndböndum"
 
-#: ../doc/playback.rst:130
+#: ../playback.rst:145
 msgid ""
 "If your source videos are difficult to play smoothly, enable "
 ":menuselection:`File --> Auto-Optimize`. OpenShot identifies videos on your "
@@ -473,7 +516,7 @@ msgstr ""
 " núverandi verkefni og er vistuð með því. Þú getur haldið áfram að breyta á "
 "meðan afrit eru búin til; útflutningur notar enn upprunalegu skrárnar þínar."
 
-#: ../doc/playback.rst:137
+#: ../playback.rst:152
 msgid ""
 "See :ref:`optimize_ref` for the banner, progress indicators, and manual "
 "optimization options, or :ref:`preferences_optimize_ref` to adjust the "
@@ -482,3 +525,120 @@ msgstr ""
 "Sjá :ref:`optimize_ref` fyrir borða, framvindu vísbendingar og handvirkar "
 "hagræðingarvalkosti, eða :ref:`preferences_optimize_ref` til að stilla "
 "viðmiðunarmörk og sjálfgefna hegðun."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Many factors affect how smoothly the **real-time video preview** can "
+#~ "playback on your computer. This requires a fast, modern multi-threaded CPU, "
+#~ "lots of RAM (memory), and a modern GPU. We have listed many of the important"
+#~ " factors below."
+#~ msgstr ""
+#~ "Margir þættir hafa áhrif á hversu hnökralaust **rauntíma myndforskoðun** "
+#~ "spilar á tölvunni þinni. Þetta krefst hraðs, nútímalegs fjölþráða örgjörva, "
+#~ "mikils vinnsluminni (RAM) og nútímalegs skjákorts. Við höfum talið upp marga"
+#~ " mikilvæga þætti hér að neðan."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Your cache settings in the OpenShot Preferences are very important for "
+#~ "determining how many frames to processes in advance. A value too low or too "
+#~ "high can cause lag during the real-time video preview. The cache is also "
+#~ "related to the available RAM. The higher the cache values, the more RAM and "
+#~ "CPU is needed. We recommend experimenting with the Cache Preferences in "
+#~ "OpenShot if you are experiencing issues with smooth playback. This same "
+#~ "caching system also prepares frames ahead of time during export, speeding up"
+#~ " the final render. See :ref:`preferences_cache_ref`."
+#~ msgstr ""
+#~ "Stillingar skyndiminnis í OpenShot valkostum eru mjög mikilvægar til að "
+#~ "ákvarða hversu mörg rammar eru unnin fyrirfram. Of lágt eða of hátt gildi "
+#~ "getur valdið töfum í rauntíma myndforskoðun. Skyndiminnið tengist einnig "
+#~ "tiltæku vinnsluminni. Því hærri sem skyndiminnið er, því meira vinnsluminni "
+#~ "og örgjörvi þarf. Við mælum með að prófa skyndiminni valkostina í OpenShot "
+#~ "ef þú lendir í vandræðum með hnökralausa spilun. Sama skyndiminni kerfið "
+#~ "undirbýr einnig ramma fyrirfram við útflutning, sem hraðar endanlegri "
+#~ "úrvinnslu. Sjá :ref:`preferences_cache_ref`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The height x width of your preview dock (widget) is very important for "
+#~ "smooth real-time previews. The larger the window size, the more pixels must "
+#~ "be rendered per frame, and the more CPU and RAM are required. It is "
+#~ "recommended to keep reducing the preview window size until you achieve "
+#~ "smooth video playback. On a slower computer, the preview window size might "
+#~ "need to be very small for real-time previews (i.e. 320 x 240)."
+#~ msgstr ""
+#~ "Hæð x breidd forskoðunarglugga (viðmótsþáttar) er mjög mikilvæg fyrir "
+#~ "hnökralausa rauntíma forskoðun. Því stærri sem gluggastærðin er, því fleiri "
+#~ "pixlar þurfa að vera unnir á hverjum ramma, og því meira örgjörvi og "
+#~ "vinnsluminni þarf. Mælt er með að minnka stærð forskoðunargluggans þar til "
+#~ "hnökralaus myndspilun næst. Á hægari tölvu gæti þurft að hafa gluggann mjög "
+#~ "lítinn fyrir rauntíma forskoðun (t.d. 320 x 240)."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Your project profile determines which size (width x height) and frame rate "
+#~ "(FPS) are used during both playback and exporting. For example, if you are "
+#~ "using a FHD 1920x1080 sized profile, you can also choose a smaller profile "
+#~ "with the same aspect ratio (``16x9`` in this example), to improve the "
+#~ "preview speed on slower computers. See :ref:`profiles_ref` for more "
+#~ "information on available profiles."
+#~ msgstr ""
+#~ "Prófíll verkefnisins ákvarðar hvaða stærð (breidd x hæð) og rammastuðull "
+#~ "(FPS) eru notuð bæði við spilun og útflutning. Til dæmis, ef þú notar FHD "
+#~ "1920x1080 prófíl, getur þú einnig valið minni prófíl með sama hlutfalli "
+#~ "(``16x9`` í þessu dæmi), til að bæta forskoðunartíma á hægari tölvum. Sjá "
+#~ ":ref:`profiles_ref` fyrir frekari upplýsingar um fáanlega prófíla."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The FPS of your project is also very important, and a large factor for "
+#~ "smooth video playback. For example, a 60 FPS video must render twice the "
+#~ "number of frames, compared to a 30 FPS video. If you are experiencing slow "
+#~ "downs in real-time performance, it can be helpful to reduce your project's "
+#~ "FPS to a lower value, such as 30 or 24."
+#~ msgstr ""
+#~ "FPS verkefnisins þíns er einnig mjög mikilvægt og stór þáttur fyrir "
+#~ "hnökralausa myndspilun. Til dæmis þarf 60 FPS myndband að vinna tvöfalt "
+#~ "fleiri ramma en 30 FPS myndband. Ef þú lendir í hægagang í rauntíma "
+#~ "frammistöðu getur verið gagnlegt að lækka FPS verkefnisins í lægra gildi, "
+#~ "eins og 30 eða 24."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "It is very important to match your source assets FPS and Sample Rate with "
+#~ "your Project FPS and Project sample rate. If either rate does not match "
+#~ "exactly, it requires lots of additional CPU and RAM for OpenShot to "
+#~ "normalize the mismatching rates. This can lead to audio pops, mis-"
+#~ "alignments, duplicate frames, and extra lag in the real-time video preview. "
+#~ "You can right-click a file and choose :guilabel:`File Properties`, to "
+#~ "inspect the source asset rates, and ensure they match your Project settings "
+#~ "(shown at the top of OpenShot). See :ref:`file_properties_ref`."
+#~ msgstr ""
+#~ "Það er mjög mikilvægt að samræma FPS og sýnatíðni upprunalegra gagna við FPS"
+#~ " og sýnatíðni verkefnisins. Ef annað hvort gildi passar ekki nákvæmlega, "
+#~ "þarf OpenShot mikla viðbótar örgjörva og vinnsluminni til að samræma "
+#~ "ósamræmd gildi. Þetta getur valdið hljóðtruflunum, röngum samstillingum, "
+#~ "tvöföldum rammum og auknum töfum í rauntíma myndforskoðun. Þú getur "
+#~ "hægrismellt á skrá og valið :guilabel:`Skráareiginleikar` til að skoða tíðni"
+#~ " upprunalegra gagna og tryggja að þau passi við verkefnisstillingarnar þínar"
+#~ " (sýndar efst í OpenShot). Sjá :ref:`file_properties_ref`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "For example, if you are editing 4K 60 FPS source assets, this is likely "
+#~ "going to put a strain on your system. A common solution is using another "
+#~ "tool (such as FFmpeg) to create a copy (or proxy) of all your source assets,"
+#~ " at a lower resolution (and maybe even a lower FPS). It is recommended to "
+#~ "keep these proxy video files in their own folder, separate from the original"
+#~ " video files. Once you have completed your video editing with the proxy "
+#~ "files, simply copy/paste your `*.osp` project file back into the original "
+#~ "folder, and export the higher quality, original files."
+#~ msgstr ""
+#~ "Til dæmis, ef þú ert að klippa 4K 60 FPS upprunaleg gögn, mun það líklega "
+#~ "setja mikla álag á kerfið þitt. Algeng lausn er að nota annað tæki (eins og "
+#~ "FFmpeg) til að búa til afrit (eða proxy) af öllum upprunalegum gögnum þínum,"
+#~ " í lægri upplausn (og jafnvel lægri FPS). Mælt er með að halda þessum proxy "
+#~ "myndbands-skrám í sér möppu, aðskildri frá upprunalegu myndbands-skránum. "
+#~ "Þegar þú hefur lokið myndvinnslu með proxy skrám, einfaldlega afritaðu/límdu"
+#~ " `*.osp` verkefnisskrána aftur í upprunalegu möppuna og flytja út hærri "
+#~ "gæðaskrár, upprunalegu skrárnar."

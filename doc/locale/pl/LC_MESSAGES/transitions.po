@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,86 +18,86 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:23
+#: ../transitions.rst:23
 msgid "Transitions"
 msgstr "Przejścia"
 
-#: ../doc/transitions.rst:25
+#: ../transitions.rst:25
 msgid ""
 "A transition is used to gradually fade (also called a **cross dissolve** or "
-"**crossfade**) or wipe between two clip images. In OpenShot, transitions are"
-" represented by blue, rounded rectangles on the timeline. They are "
+"**crossfade**) or wipe between two clip images. In OpenShot, transitions are "
+"represented by blue, rounded rectangles on the timeline. They are "
 "automatically created when you overlap two clips, and can be added manually "
 "by dragging one onto the timeline from the **Transitions** panel. A "
 "transition must be placed on top of a clip (overlapping it), with the most "
 "common location being the beginning or end of a clip."
 msgstr ""
 "Przejście służy do stopniowego zanikania (nazywanego także **cross "
-"dissolve** lub **crossfade**) lub wycierania między dwoma obrazami klipów. W"
-" OpenShot przejścia są reprezentowane przez niebieskie, zaokrąglone "
+"dissolve** lub **crossfade**) lub wycierania między dwoma obrazami klipów. W "
+"OpenShot przejścia są reprezentowane przez niebieskie, zaokrąglone "
 "prostokąty na osi czasu. Są automatycznie tworzone, gdy nakładasz na siebie "
 "dwa klipy, a także można je dodać ręcznie, przeciągając je na oś czasu z "
-"panelu **Transitions**. Przejście musi być umieszczone na klipie (nakładając"
-" się na niego), najczęściej na początku lub na końcu klipu."
+"panelu **Transitions**. Przejście musi być umieszczone na klipie (nakładając "
+"się na niego), najczęściej na początku lub na końcu klipu."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:31
+#: ../transitions.rst:31
 msgid ""
 "NOTE: Transitions **do not** affect **audio**, so if you are intending to "
 "fade in/out the audio volume of a clip, you must adjust the ``volume`` clip "
 "property. See :ref:`clip_properties_ref`"
 msgstr ""
-"UWAGA: Przejścia **nie** wpływają na **dźwięk**, więc jeśli chcesz stopniowo"
-" zwiększać lub zmniejszać głośność klipu, musisz dostosować właściwość "
+"UWAGA: Przejścia **nie** wpływają na **dźwięk**, więc jeśli chcesz stopniowo "
+"zwiększać lub zmniejszać głośność klipu, musisz dostosować właściwość "
 "``volume`` klipu. Zobacz :ref:`clip_properties_ref`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:35
+#: ../transitions.rst:35
 msgid "Overview"
 msgstr "Przegląd"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:40
+#: ../transitions.rst:40
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:40
+#: ../transitions.rst:40
 msgid "Name"
 msgstr "Nazwa"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:40 ../doc/transitions.rst:106
+#: ../transitions.rst:40 ../transitions.rst:106
 msgid "Description"
 msgstr "Opis"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:42
+#: ../transitions.rst:42
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:42
+#: ../transitions.rst:42
 msgid "Clip 1"
 msgstr "Klip 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:42
+#: ../transitions.rst:42
 msgid "A video clip"
 msgstr "Klip wideo"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:43
+#: ../transitions.rst:43
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:43
+#: ../transitions.rst:43
 msgid "Transition"
 msgstr "Przejście"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:43
+#: ../transitions.rst:43
 msgid ""
 "A gradual fade transition between the 2 clip images, created automatically "
 "by overlapping the clips (does not affect the audio)"
@@ -106,30 +106,30 @@ msgstr ""
 "przez nakładanie klipów (nie wpływa na dźwięk)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:44
+#: ../transitions.rst:44
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:44
+#: ../transitions.rst:44
 msgid "Clip 2"
 msgstr "Klip 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:44
+#: ../transitions.rst:44
 msgid "An image clip"
 msgstr "Klip z obrazem"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:48
+#: ../transitions.rst:48
 msgid "Direction"
 msgstr "Kierunek"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:49
+#: ../transitions.rst:49
 msgid ""
-"Transitions adjust the alpha/transparency of the overlapping clip image "
-"(i.e. the clip under the transition), and can either fade from opaque to "
+"Transitions adjust the alpha/transparency of the overlapping clip image (i."
+"e. the clip under the transition), and can either fade from opaque to "
 "transparent, or transparent to opaque (does not affect the audio). Right "
 "click and choose :guilabel:`Reverse Transition` to change the direction of "
 "the fade. You can also manually adjust the **Brightness** curve, animating "
@@ -143,43 +143,42 @@ msgstr ""
 "wizualne zanikanie według własnego uznania."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:56
+#: ../transitions.rst:56
 msgid "Transparency"
 msgstr "Przezroczystość"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:57
+#: ../transitions.rst:57
 msgid ""
-"If transitions are used on images or videos that contain transparency (*i.e."
-" alpha channel*) this will result in the original clip disappearing abruptly"
-" (or popping out of existence), since OpenShot's transition system expects "
+"If transitions are used on images or videos that contain transparency (*i.e. "
+"alpha channel*) this will result in the original clip disappearing abruptly "
+"(or popping out of existence), since OpenShot's transition system expects "
 "the 2nd clip to fully cover up the first clip. For example, if the 2nd clip "
-"does not fully cover the first clip, a transition might not be the best tool"
-" to use. Instead, you should consider adjusting the ``alpha`` property of "
-"the first clip to make it fade out where needed, see "
-":ref:`clip_properties_ref` or :ref:`clip_presets_ref`. Alternatively, you "
-"can combine a transition and ``alpha`` fade when using transparent clips to "
-"more smoothly fade between then."
+"does not fully cover the first clip, a transition might not be the best tool "
+"to use. Instead, you should consider adjusting the ``alpha`` property of the "
+"first clip to make it fade out where needed, see :ref:`clip_properties_ref` "
+"or :ref:`clip_presets_ref`. Alternatively, you can combine a transition and "
+"``alpha`` fade when using transparent clips to more smoothly fade between "
+"then."
 msgstr ""
 "Jeśli przejścia są używane na obrazach lub filmach zawierających "
 "przezroczystość (*czyli kanał alfa*), spowoduje to nagłe zniknięcie "
 "oryginalnego klipu (lub jego „wyskoczenie” z istnienia), ponieważ system "
 "przejść OpenShot oczekuje, że drugi klip całkowicie zakryje pierwszy. Na "
 "przykład, jeśli drugi klip nie zakrywa w pełni pierwszego, przejście może "
-"nie być najlepszym narzędziem. Zamiast tego powinieneś rozważyć dostosowanie"
-" właściwości ``alpha`` pierwszego klipu, aby stopniowo go wygaszać tam, "
-"gdzie to potrzebne, zobacz :ref:`clip_properties_ref` lub "
-":ref:`clip_presets_ref`. Alternatywnie, możesz połączyć przejście i "
-"zanikanie ``alpha`` podczas używania przezroczystych klipów, aby płynniej "
-"przechodzić między nimi."
+"nie być najlepszym narzędziem. Zamiast tego powinieneś rozważyć dostosowanie "
+"właściwości ``alpha`` pierwszego klipu, aby stopniowo go wygaszać tam, gdzie "
+"to potrzebne, zobacz :ref:`clip_properties_ref` lub :ref:`clip_presets_ref`. "
+"Alternatywnie, możesz połączyć przejście i zanikanie ``alpha`` podczas "
+"używania przezroczystych klipów, aby płynniej przechodzić między nimi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:65
+#: ../transitions.rst:65
 msgid "Cutting & Slicing"
 msgstr "Cięcie i dzielenie"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:66
+#: ../transitions.rst:66
 msgid ""
 "OpenShot has many easy ways to adjust the start and end trim positions of a "
 "transition (otherwise known as cutting or trimming). The most common method "
@@ -192,20 +191,20 @@ msgstr ""
 "końca przycinania przejścia (znanego również jako cięcie lub przycinanie). "
 "Najczęstszą metodą jest po prostu chwycenie lewej (lub prawej) krawędzi "
 "przejścia i przeciągnięcie. Pełny przewodnik po dzieleniu i dostępnych "
-"skrótach klawiszowych znajdziesz w sekcjach :ref:`clips_cutting_slicing_ref`"
-" i :ref:`keyboard_shortcut_ref`."
+"skrótach klawiszowych znajdziesz w sekcjach :ref:`clips_cutting_slicing_ref` "
+"i :ref:`keyboard_shortcut_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:71
+#: ../transitions.rst:71
 msgid "Mask"
 msgstr "Maska"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:72
+#: ../transitions.rst:72
 msgid ""
 "In video editing, masks are powerful tools that allow you to selectively "
-"display specific areas of a video clip. Similar to masking in image editing,"
-" video masks define a region where changes will be applied while leaving "
+"display specific areas of a video clip. Similar to masking in image editing, "
+"video masks define a region where changes will be applied while leaving "
 "other parts of the video unaffected."
 msgstr ""
 "W montażu wideo maski to potężne narzędzia pozwalające selektywnie "
@@ -214,7 +213,7 @@ msgstr ""
 "pozostawiając inne części wideo bez zmian."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:76
+#: ../transitions.rst:76
 msgid ""
 "A mask can be thought of as a shape or path that outlines the area you want "
 "to target. Commonly used shapes include rectangles, circles, and freeform "
@@ -225,7 +224,7 @@ msgstr ""
 "ścieżki dowolnego kształtu. Obszar maskowany nazywany jest „obszarem maski”."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:79
+#: ../transitions.rst:79
 msgid ""
 "Masks can be animated, allowing you to change the shape or position over "
 "time. This enables dynamic effects like revealing hidden elements or "
@@ -236,21 +235,20 @@ msgid ""
 "custom image sequences, to create animated, complex masks."
 msgstr ""
 "Maski mogą być animowane, co pozwala zmieniać kształt lub pozycję w czasie. "
-"Umożliwia to dynamiczne efekty, takie jak odsłanianie ukrytych elementów lub"
-" przejścia między różnymi stanami wizualnymi. W OpenShot możesz "
-"przekształcić przejście w maskę, dostosowując krzywą klatki kluczowej "
-":guilabel:`Jasność`. Utrzymanie statycznej (niezmiennej) wartości jasności "
-"zachowa stałą lokalizację maski. Połącz to z niestandardowymi obrazami "
-"przejść lub nawet niestandardowymi sekwencjami obrazów, aby tworzyć "
-"animowane, złożone maski."
+"Umożliwia to dynamiczne efekty, takie jak odsłanianie ukrytych elementów lub "
+"przejścia między różnymi stanami wizualnymi. W OpenShot możesz przekształcić "
+"przejście w maskę, dostosowując krzywą klatki kluczowej :guilabel:`Jasność`. "
+"Utrzymanie statycznej (niezmiennej) wartości jasności zachowa stałą "
+"lokalizację maski. Połącz to z niestandardowymi obrazami przejść lub nawet "
+"niestandardowymi sekwencjami obrazów, aby tworzyć animowane, złożone maski."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:86
+#: ../transitions.rst:86
 msgid "Custom Transition"
 msgstr "Niestandardowe przejście"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:87
+#: ../transitions.rst:87
 msgid ""
 "Any greyscale image can be used as a transition (or mask), by adding it to "
 "your ``~/.openshot_qt/transitions/`` folder. Just be sure to name your file "
@@ -263,11 +261,11 @@ msgstr ""
 "niestandardowe przejście/maska pojawi się teraz na liście przejść."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:92
+#: ../transitions.rst:92
 msgid "Transition Properties"
 msgstr "Właściwości przejścia"
 
-#: ../doc/transitions.rst:93
+#: ../transitions.rst:93
 msgid ""
 "Below is a list of transition properties which can be edited, and in most "
 "cases, animated over time. To view a transition's properties, right click "
@@ -279,19 +277,19 @@ msgid ""
 msgstr ""
 "Poniżej znajduje się lista właściwości przejścia, które można edytować, a w "
 "większości przypadków animować w czasie. Aby wyświetlić właściwości "
-"przejścia, kliknij prawym przyciskiem myszy i wybierz "
-":guilabel:`Właściwości`. Pojawi się edytor właściwości, w którym możesz "
-"zmienić te właściwości. Przesuń głowicę odtwarzania do klatki kluczowej, aby"
-" dostosować tę część przejścia. Jeśli chcesz dodać zmianę między "
-"istniejącymi klatkami kluczowymi, pozostaw włączone "
-":ref:`auto_keyframes_ref` i edytuj w nowej pozycji. Gdy jest wyłączone, "
-"edycja między klatkami kluczowymi dostosowuje wcześniejszą."
+"przejścia, kliknij prawym przyciskiem myszy i wybierz :guilabel:"
+"`Właściwości`. Pojawi się edytor właściwości, w którym możesz zmienić te "
+"właściwości. Przesuń głowicę odtwarzania do klatki kluczowej, aby dostosować "
+"tę część przejścia. Jeśli chcesz dodać zmianę między istniejącymi klatkami "
+"kluczowymi, pozostaw włączone :ref:`auto_keyframes_ref` i edytuj w nowej "
+"pozycji. Gdy jest wyłączone, edycja między klatkami kluczowymi dostosowuje "
+"wcześniejszą."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:99
+#: ../transitions.rst:99
 msgid ""
-"NOTE: Transitions do not affect audio, so if you are intending to fade "
-"in/out the audio volume of a clip, you must adjust the ``volume`` clip "
+"NOTE: Transitions do not affect audio, so if you are intending to fade in/"
+"out the audio volume of a clip, you must adjust the ``volume`` clip "
 "property. See :ref:`clip_properties_ref`."
 msgstr ""
 "UWAGA: Przejścia nie wpływają na dźwięk, więc jeśli chcesz stopniowo "
@@ -299,86 +297,86 @@ msgstr ""
 "``volume`` klipu. Zobacz :ref:`clip_properties_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:106
+#: ../transitions.rst:106
 msgid "Transition Property Name"
 msgstr "Nazwa właściwości przejścia"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:106
+#: ../transitions.rst:106
 msgid "Type"
 msgstr "Typ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:108
+#: ../transitions.rst:108
 msgid "Brightness"
 msgstr "Jasność"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:108 ../doc/transitions.rst:109
+#: ../transitions.rst:108 ../transitions.rst:109
 msgid "Key-frame"
 msgstr "Klatka kluczowa"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:108
+#: ../transitions.rst:108
 msgid ""
-"Curve representing the brightness of the transition image, which affects the"
-" fade/wipe (-1 to 1)"
+"Curve representing the brightness of the transition image, which affects the "
+"fade/wipe (-1 to 1)"
 msgstr ""
-"Krzywa reprezentująca jasność obrazu przejścia, która wpływa na "
-"zanikanie/przesuwanie (-1 do 1)"
+"Krzywa reprezentująca jasność obrazu przejścia, która wpływa na zanikanie/"
+"przesuwanie (-1 do 1)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:109
+#: ../transitions.rst:109
 msgid "Contrast"
 msgstr "Kontrast"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:109
+#: ../transitions.rst:109
 msgid ""
 "Curve representing the contrast of the transition image, which affects the "
 "softness/hardness of the fade/wipe (0 to 20)"
 msgstr ""
-"Krzywa reprezentująca kontrast obrazu przejścia, która wpływa na "
-"miękkość/twardość zanikania/przesuwania (0 do 20)"
+"Krzywa reprezentująca kontrast obrazu przejścia, która wpływa na miękkość/"
+"twardość zanikania/przesuwania (0 do 20)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:110 ../doc/transitions.rst:125
+#: ../transitions.rst:110 ../transitions.rst:125
 msgid "Duration"
 msgstr "Czas trwania"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:110 ../doc/transitions.rst:111
-#: ../doc/transitions.rst:118 ../doc/transitions.rst:120
+#: ../transitions.rst:110 ../transitions.rst:111 ../transitions.rst:118
+#: ../transitions.rst:120
 msgid "Float"
 msgstr "Liczba zmiennoprzecinkowa"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:110
+#: ../transitions.rst:110
 msgid "The length of the transition (in seconds). Read-only property."
 msgstr "Długość przejścia (w sekundach). Właściwość tylko do odczytu."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:111 ../doc/transitions.rst:133
+#: ../transitions.rst:111 ../transitions.rst:133
 msgid "End"
 msgstr "Koniec"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:111
+#: ../transitions.rst:111
 msgid "The end trimming position of the transition (in seconds)."
 msgstr "Pozycja przycinania końca przejścia (w sekundach)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:112 ../doc/transitions.rst:141
+#: ../transitions.rst:112 ../transitions.rst:141
 msgid "ID"
 msgstr "ID"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:112 ../doc/transitions.rst:117
+#: ../transitions.rst:112 ../transitions.rst:117
 msgid "String"
 msgstr "Łańcuch znaków"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:112
+#: ../transitions.rst:112
 msgid ""
 "A randomly generated GUID (globally unique identifier) assigned to each "
 "transition. Read-only property."
@@ -386,42 +384,41 @@ msgstr ""
 "Losowo wygenerowany GUID (globalny unikalny identyfikator) przypisany do "
 "każdego przejścia. Właściwość tylko do odczytu."
 
-#: ../doc/transitions.rst:113
+#: ../transitions.rst:113
 msgid "Mask: Invert"
 msgstr "Maska: Odwróć"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:113 ../doc/transitions.rst:114
-#: ../doc/transitions.rst:119
+#: ../transitions.rst:113 ../transitions.rst:114 ../transitions.rst:119
 msgid "Bool"
 msgstr "Wartość logiczna"
 
-#: ../doc/transitions.rst:113
+#: ../transitions.rst:113
 msgid ""
 "Invert the mask source so light areas become dark and dark areas become "
 "light."
 msgstr ""
 "Odwróć źródło maski, tak aby jasne obszary stały się ciemne, a ciemne jasne."
 
-#: ../doc/transitions.rst:114
+#: ../transitions.rst:114
 msgid "Mask: Loop"
 msgstr "Maska: Pętla"
 
-#: ../doc/transitions.rst:114
+#: ../transitions.rst:114
 msgid ""
 "Loop an animated mask source when the transition is longer than the source."
 msgstr ""
 "Powtarzaj źródło animowanej maski, gdy przejście jest dłuższe niż źródło."
 
-#: ../doc/transitions.rst:115
+#: ../transitions.rst:115
 msgid "Mask: Source"
 msgstr "Maska: Źródło"
 
-#: ../doc/transitions.rst:115
+#: ../transitions.rst:115
 msgid "Reader"
 msgstr "Czytnik"
 
-#: ../doc/transitions.rst:115
+#: ../transitions.rst:115
 msgid ""
 "The image, image sequence, or video used as the transition's grayscale mask "
 "source."
@@ -429,26 +426,26 @@ msgstr ""
 "Obraz, sekwencja obrazów lub wideo używane jako źródło maski w odcieniach "
 "szarości dla przejścia."
 
-#: ../doc/transitions.rst:116
+#: ../transitions.rst:116
 msgid "Mask: Time Mode"
 msgstr "Maska: Tryb czasu"
 
-#: ../doc/transitions.rst:116
+#: ../transitions.rst:116
 msgid "Enum"
 msgstr "Wyliczenie"
 
-#: ../doc/transitions.rst:116
+#: ../transitions.rst:116
 msgid "Controls how OpenShot maps transition time to an animated mask source."
 msgstr ""
 "Kontroluje, jak OpenShot mapuje czas przejścia na animowane źródło maski."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:117
+#: ../transitions.rst:117
 msgid "Parent"
 msgstr "Nadrzędny"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:117
+#: ../transitions.rst:117
 msgid ""
 "The parent object to this transition, which makes many of these keyframe "
 "values initialize to the parent value."
@@ -457,22 +454,22 @@ msgstr ""
 "kluczowych jest inicjalizowanych wartością nadrzędną."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:118
+#: ../transitions.rst:118
 msgid "Position"
 msgstr "Pozycja"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:118
+#: ../transitions.rst:118
 msgid "The position of the transition on the timeline (in seconds)."
 msgstr "Pozycja przejścia na osi czasu (w sekundach)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:119
+#: ../transitions.rst:119
 msgid "Replace Image"
 msgstr "Zamień obraz"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:119
+#: ../transitions.rst:119
 msgid ""
 "For debugging a problem, this property displays the transition image "
 "(instead of becoming a transparency)."
@@ -481,50 +478,49 @@ msgstr ""
 "stawać się przezroczystością)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:120
+#: ../transitions.rst:120
 msgid "Start"
 msgstr "Początek"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:120
+#: ../transitions.rst:120
 msgid "The start trimming position of the transition (in seconds)."
 msgstr "Pozycja przycinania początku przejścia (w sekundach)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:121 ../doc/transitions.rst:159
+#: ../transitions.rst:121 ../transitions.rst:159
 msgid "Track"
 msgstr "Ścieżka"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:121
+#: ../transitions.rst:121
 msgid "Int"
 msgstr "Liczba całkowita"
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:121
+#: ../transitions.rst:121
 msgid ""
 "The layer which holds the transition (higher tracks are rendered on top of "
 "lower tracks)."
 msgstr ""
-"Warstwa, na której znajduje się przejście (wyższe ścieżki są renderowane nad"
-" niższymi)."
+"Warstwa, na której znajduje się przejście (wyższe ścieżki są renderowane nad "
+"niższymi)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:126
+#: ../transitions.rst:126
 msgid ""
 "The :guilabel:`Duration` property is a float value indicating the length of "
 "the transition in seconds. This is a Read-only property. This is calculated "
-"by: End - Start. To modify duration, you must edit the :guilabel:`Start` "
-"and/or :guilabel:`End` transition properties."
+"by: End - Start. To modify duration, you must edit the :guilabel:`Start` and/"
+"or :guilabel:`End` transition properties."
 msgstr ""
-"Właściwość :guilabel:`Czas trwania` to wartość zmiennoprzecinkowa wskazująca"
-" długość przejścia w sekundach. Jest to właściwość tylko do odczytu. "
+"Właściwość :guilabel:`Czas trwania` to wartość zmiennoprzecinkowa wskazująca "
+"długość przejścia w sekundach. Jest to właściwość tylko do odczytu. "
 "Obliczana jest jako: Koniec - Początek. Aby zmienić czas trwania, należy "
-"edytować właściwości przejścia :guilabel:`Początek` i/lub "
-":guilabel:`Koniec`."
+"edytować właściwości przejścia :guilabel:`Początek` i/lub :guilabel:`Koniec`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:129
+#: ../transitions.rst:129
 msgid ""
 "**Usage Example:** Inspect the duration of a transition to ensure it fits a "
 "specific time slot in the project."
@@ -533,30 +529,30 @@ msgstr ""
 "pasuje do określonego przedziału czasowego w projekcie."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:130
+#: ../transitions.rst:130
 msgid ""
 "**Tip:** Consider using the \"Duration\" property for transitions that need "
 "to match specific time intervals, such as dialogue or scenes."
 msgstr ""
-"**Wskazówka:** Rozważ użycie właściwości \"Czas trwania\" dla przejść, które"
-" muszą odpowiadać określonym przedziałom czasowym, takim jak dialogi lub "
+"**Wskazówka:** Rozważ użycie właściwości \"Czas trwania\" dla przejść, które "
+"muszą odpowiadać określonym przedziałom czasowym, takim jak dialogi lub "
 "sceny."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:134
+#: ../transitions.rst:134
 msgid ""
 "The :guilabel:`End` property defines the trimming point at the end of the "
-"transition in seconds, allowing you to control how much of the transition is"
-" visible in the timeline. Changing this property will impact the "
-":guilabel:`Duration` transition property."
+"transition in seconds, allowing you to control how much of the transition is "
+"visible in the timeline. Changing this property will impact the :guilabel:"
+"`Duration` transition property."
 msgstr ""
-"Właściwość :guilabel:`Koniec` definiuje punkt przycinania na końcu przejścia"
-" w sekundach, pozwalając kontrolować, ile przejścia jest widoczne na osi "
-"czasu. Zmiana tej właściwości wpłynie na właściwość :guilabel:`Czas trwania`"
-" przejścia."
+"Właściwość :guilabel:`Koniec` definiuje punkt przycinania na końcu przejścia "
+"w sekundach, pozwalając kontrolować, ile przejścia jest widoczne na osi "
+"czasu. Zmiana tej właściwości wpłynie na właściwość :guilabel:`Czas trwania` "
+"przejścia."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:137
+#: ../transitions.rst:137
 msgid ""
 "**Usage Example:** Trimming the end of a transition to align with another "
 "clip or trimming off unwanted sections of the transition."
@@ -565,49 +561,49 @@ msgstr ""
 "klipem lub usunięcie niechcianych fragmentów przejścia."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:138
+#: ../transitions.rst:138
 msgid ""
 "**Tip:** Combine the \"Start\" and \"End\" properties to precisely control "
 "the visible portion of the transition."
 msgstr ""
-"**Wskazówka:** Połącz właściwości \"Początek\" i \"Koniec\", aby precyzyjnie"
-" kontrolować widoczną część przejścia."
+"**Wskazówka:** Połącz właściwości \"Początek\" i \"Koniec\", aby precyzyjnie "
+"kontrolować widoczną część przejścia."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:142
+#: ../transitions.rst:142
 msgid ""
-"The :guilabel:`ID` property holds a randomly generated GUID (Globally Unique"
-" Identifier) assigned to each transition, ensuring its uniqueness. This is a"
-" Read-only property, and assigned by OpenShot when a transition is created."
+"The :guilabel:`ID` property holds a randomly generated GUID (Globally Unique "
+"Identifier) assigned to each transition, ensuring its uniqueness. This is a "
+"Read-only property, and assigned by OpenShot when a transition is created."
 msgstr ""
 "Właściwość :guilabel:`ID` zawiera losowo wygenerowany GUID (globalny "
 "unikalny identyfikator) przypisany do każdego przejścia, zapewniając jego "
-"unikalność. Jest to właściwość tylko do odczytu, przypisywana przez OpenShot"
-" podczas tworzenia przejścia."
+"unikalność. Jest to właściwość tylko do odczytu, przypisywana przez OpenShot "
+"podczas tworzenia przejścia."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:145
+#: ../transitions.rst:145
 msgid ""
-"**Usage Example:** Referencing specific transitions within custom scripts or"
-" automation tasks."
+"**Usage Example:** Referencing specific transitions within custom scripts or "
+"automation tasks."
 msgstr ""
 "**Przykład użycia:** Odwoływanie się do konkretnych przejść w "
 "niestandardowych skryptach lub zadaniach automatyzacji."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:146
+#: ../transitions.rst:146
 msgid ""
-"**Tip:** While typically managed behind the scenes, understanding transition"
-" IDs can aid in advanced project customization."
+"**Tip:** While typically managed behind the scenes, understanding transition "
+"IDs can aid in advanced project customization."
 msgstr ""
 "**Wskazówka:** Chociaż zazwyczaj zarządzane jest to w tle, zrozumienie "
 "identyfikatorów przejść może pomóc w zaawansowanej personalizacji projektu."
 
-#: ../doc/transitions.rst:149
+#: ../transitions.rst:149
 msgid "Mask Properties"
 msgstr "Właściwości maski"
 
-#: ../doc/transitions.rst:150
+#: ../transitions.rst:150
 msgid ""
 "The :guilabel:`Mask: Source`, :guilabel:`Mask: Time Mode`, :guilabel:`Mask: "
 "Loop`, and :guilabel:`Mask: Invert` properties control the grayscale mask "
@@ -615,14 +611,14 @@ msgid ""
 "use video or image sequences, with time mapping and looping options "
 "determining which source frame is used at each point in the transition."
 msgstr ""
-"Właściwości :guilabel:`Maska: Źródło`, :guilabel:`Maska: Tryb czasu`, "
-":guilabel:`Maska: Pętla` oraz :guilabel:`Maska: Odwróć` kontrolują maskę w "
+"Właściwości :guilabel:`Maska: Źródło`, :guilabel:`Maska: Tryb czasu`, :"
+"guilabel:`Maska: Pętla` oraz :guilabel:`Maska: Odwróć` kontrolują maskę w "
 "odcieniach szarości używaną przez przejście. Statyczne maski używają "
 "pojedynczego obrazu. Maski animowane mogą używać wideo lub sekwencji "
 "obrazów, a opcje mapowania czasu i pętli określają, która klatka źródłowa "
 "jest używana w danym momencie przejścia."
 
-#: ../doc/transitions.rst:155
+#: ../transitions.rst:155
 msgid ""
 "**Usage Example:** Use :guilabel:`Mask: Invert` when the visible and hidden "
 "areas of a custom mask are reversed."
@@ -630,7 +626,7 @@ msgstr ""
 "**Przykład użycia:** Użyj :guilabel:`Maska: Odwróć`, gdy widoczne i ukryte "
 "obszary niestandardowej maski są odwrócone."
 
-#: ../doc/transitions.rst:156
+#: ../transitions.rst:156
 msgid ""
 "**Tip:** When using an animated mask, trim the mask source carefully before "
 "enabling loop behavior."
@@ -639,7 +635,7 @@ msgstr ""
 "maski przed włączeniem trybu pętli."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:160
+#: ../transitions.rst:160
 msgid ""
 "The :guilabel:`Track` property is an integer indicating the layer on which "
 "the transition is placed. Transitions on higher tracks are rendered above "
@@ -650,7 +646,7 @@ msgstr ""
 "renderowane nad tymi na niższych."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:163
+#: ../transitions.rst:163
 msgid ""
 "**Usage Example:** Arranging transitions in different layers for creating "
 "visual depth and complexity."
@@ -659,7 +655,7 @@ msgstr ""
 "stworzenia głębi i złożoności wizualnej."
 
 # Translated with gpt-4.1-mini
-#: ../doc/transitions.rst:164
+#: ../transitions.rst:164
 msgid ""
 "**Tip:** Use higher tracks for elements that need to appear above others, "
 "like text overlays or graphics."
@@ -673,30 +669,31 @@ msgstr ""
 #~ "cases, animated over time. To view a transition's properties, right click "
 #~ "and choose :guilabel:`Properties`. The property editor will appear, where "
 #~ "you can change these properties. NOTE: Pay close attention to where the "
-#~ "play-head (i.e. red playback line) is. Key frames are automatically created "
-#~ "at the current playback position, to help create animations."
+#~ "play-head (i.e. red playback line) is. Key frames are automatically "
+#~ "created at the current playback position, to help create animations."
 #~ msgstr ""
-#~ "Poniżej znajduje się lista właściwości przejścia, które można edytować, a w "
-#~ "większości przypadków animować w czasie. Aby zobaczyć właściwości przejścia,"
-#~ " kliknij prawym przyciskiem i wybierz :guilabel:`Właściwości`. Pojawi się "
-#~ "edytor właściwości, w którym możesz je zmieniać. UWAGA: Zwróć szczególną "
-#~ "uwagę na pozycję głowicy odtwarzania (czerwona linia odtwarzania). Klatki "
-#~ "kluczowe są automatycznie tworzone na bieżącej pozycji odtwarzania, aby "
-#~ "ułatwić tworzenie animacji."
+#~ "Poniżej znajduje się lista właściwości przejścia, które można edytować, a "
+#~ "w większości przypadków animować w czasie. Aby zobaczyć właściwości "
+#~ "przejścia, kliknij prawym przyciskiem i wybierz :guilabel:`Właściwości`. "
+#~ "Pojawi się edytor właściwości, w którym możesz je zmieniać. UWAGA: Zwróć "
+#~ "szczególną uwagę na pozycję głowicy odtwarzania (czerwona linia "
+#~ "odtwarzania). Klatki kluczowe są automatycznie tworzone na bieżącej "
+#~ "pozycji odtwarzania, aby ułatwić tworzenie animacji."
 
 # Translated with gpt-4.1-mini
 #~ msgid ""
-#~ "A transition is used to gradually fade (or wipe) between two clip images. In"
-#~ " OpenShot, transitions are represented by blue, rounded rectangles on the "
-#~ "timeline. They are automatically created when you overlap two clips, and can"
-#~ " be added manually by dragging one onto the timeline from the "
+#~ "A transition is used to gradually fade (or wipe) between two clip images. "
+#~ "In OpenShot, transitions are represented by blue, rounded rectangles on "
+#~ "the timeline. They are automatically created when you overlap two clips, "
+#~ "and can be added manually by dragging one onto the timeline from the "
 #~ "**Transitions** panel. A transition must be placed on top of a clip "
-#~ "(overlapping it), with the most common location being the beginning or end "
-#~ "of a clip."
+#~ "(overlapping it), with the most common location being the beginning or "
+#~ "end of a clip."
 #~ msgstr ""
 #~ "Przejście służy do stopniowego zanikania (lub wycierania) między dwoma "
 #~ "obrazami klipów. W OpenShot przejścia są reprezentowane przez niebieskie, "
-#~ "zaokrąglone prostokąty na osi czasu. Tworzą się automatycznie, gdy nakładasz"
-#~ " na siebie dwa klipy, a także można je dodać ręcznie, przeciągając je na oś "
-#~ "czasu z panelu **Przejścia**. Przejście musi być umieszczone na klipie "
-#~ "(nakładając się na niego), najczęściej na początku lub na końcu klipu."
+#~ "zaokrąglone prostokąty na osi czasu. Tworzą się automatycznie, gdy "
+#~ "nakładasz na siebie dwa klipy, a także można je dodać ręcznie, "
+#~ "przeciągając je na oś czasu z panelu **Przejścia**. Przejście musi być "
+#~ "umieszczone na klipie (nakładając się na niego), najczęściej na początku "
+#~ "lub na końcu klipu."

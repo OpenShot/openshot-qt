@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/preferences.rst:23
+#: ../preferences.rst:23
 msgid "Preferences"
 msgstr "환경설정"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/preferences.rst:25
+#: ../preferences.rst:25
 msgid ""
 "The Preferences window contains many important settings and configuration "
 "options for OpenShot. They can be found in the top menu under "
@@ -36,7 +36,7 @@ msgstr ""
 "편집→환경설정` 에서 찾을 수 있습니다. 많은 설정은 변경 사항 적용 후 OpenShot을 재시작해야 합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:29
+#: ../preferences.rst:29
 msgid ""
 "NOTE: Some features such as `Animated Titles` and `external SVG editing` "
 "require setting the paths for **Blender** and **Inkscape** under the General"
@@ -48,149 +48,138 @@ msgstr ""
 "조정해야 할 수 있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:36
+#: ../preferences.rst:36
 msgid "General"
 msgstr "일반"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:40
+#: ../preferences.rst:40
 msgid ""
 "The General tab of the Preferences window allows you to modify the settings "
 "that apply to OpenShot as a whole."
 msgstr "환경 설정 창의 일반 탭에서는 OpenShot 전체에 적용되는 설정을 수정할 수 있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:46 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:191
-#: ../doc/preferences.rst:248 ../doc/preferences.rst:295
-#: ../doc/preferences.rst:325 ../doc/preferences.rst:381
-#: ../doc/preferences.rst:420
+#: ../preferences.rst:46 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:195 ../preferences.rst:252 ../preferences.rst:335
+#: ../preferences.rst:370 ../preferences.rst:464 ../preferences.rst:503
 msgid "Setting"
 msgstr "설정"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:47 ../doc/preferences.rst:50
-#: ../doc/preferences.rst:109 ../doc/preferences.rst:111
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:172
-#: ../doc/preferences.rst:192 ../doc/preferences.rst:248
-#: ../doc/preferences.rst:421
+#: ../preferences.rst:47 ../preferences.rst:50 ../preferences.rst:109
+#: ../preferences.rst:112 ../preferences.rst:171 ../preferences.rst:173
+#: ../preferences.rst:196 ../preferences.rst:252 ../preferences.rst:504
 msgid "Default"
 msgstr "기본값"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:48 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:193
-#: ../doc/preferences.rst:295 ../doc/preferences.rst:326
-#: ../doc/preferences.rst:381 ../doc/preferences.rst:401
-#: ../doc/preferences.rst:422
+#: ../preferences.rst:48 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:197 ../preferences.rst:335 ../preferences.rst:371
+#: ../preferences.rst:464 ../preferences.rst:484 ../preferences.rst:505
 msgid "Description"
 msgstr "설명"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:49
+#: ../preferences.rst:49
 msgid "Language"
 msgstr "언어"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:51
+#: ../preferences.rst:51
 msgid "Choose your preferred language for OpenShot menus and windows"
 msgstr "OpenShot 메뉴와 창에 사용할 기본 언어를 선택하세요"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:52
+#: ../preferences.rst:52
 msgid "Default Theme"
 msgstr "기본 테마"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:53
+#: ../preferences.rst:53
 msgid "Cosmic Dusk"
 msgstr "코스믹 더스크"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:54
-#, fuzzy
+#: ../preferences.rst:54
 msgid "Choose your theme for OpenShot"
-msgstr "OpenShot의 테마를 밝음, 어둠 또는 없음 중에서 선택하세요"
+msgstr "OpenShot 테마를 선택하세요"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:55
+#: ../preferences.rst:55
 msgid "User Interface Scale"
 msgstr "사용자 인터페이스 배율"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:56
+#: ../preferences.rst:56
 msgid "100%"
 msgstr "100%"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:57
+#: ../preferences.rst:57
 msgid ""
 "Choose a preset UI scaling factor for larger or smaller interface elements"
 msgstr "더 크거나 작은 인터페이스 요소를 위한 미리 설정된 UI 배율을 선택하세요"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:58
-#, fuzzy
+#: ../preferences.rst:58
 msgid "Default Profile"
-msgstr "기본 비디오 프로필"
+msgstr "기본 프로필"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:59
-#, fuzzy
+#: ../preferences.rst:59
 msgid "HD 720p 30 fps"
-msgstr "HD 720P 30 fps"
+msgstr "HD 720p 30 fps"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:60
-#, fuzzy
+#: ../preferences.rst:60
 msgid "Select the default profile for new projects and exports"
-msgstr "미리보기 및 내보내기 기본값에 사용할 프로필 선택"
+msgstr "새 프로젝트 및 내보내기의 기본 프로필을 선택하세요"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:61
+#: ../preferences.rst:61
 msgid "Blender Command (path)"
 msgstr "Blender 명령어 (경로)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:62
+#: ../preferences.rst:62
 msgid "blender"
 msgstr "블렌더"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:63
+#: ../preferences.rst:63
 msgid "The path to the binary for Blender (version 5.0+)"
 msgstr "Blender 실행 파일의 경로 (버전 5.0 이상)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:64
+#: ../preferences.rst:64
 msgid "Advanced Title Editor (path)"
 msgstr "고급 타이틀 편집기 (경로)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:65
+#: ../preferences.rst:65
 msgid "inkscape"
 msgstr "잉크스케이프"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:66
+#: ../preferences.rst:66
 msgid "The path to the binary for Inkscape"
 msgstr "Inkscape 실행 파일의 경로"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:69
+#: ../preferences.rst:69
 msgid "Themes"
 msgstr "테마"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:70
+#: ../preferences.rst:70
 msgid ""
 "OpenShot comes with 3 standard themes, which change the look and feel of the"
 " program."
 msgstr "OpenShot은 프로그램의 모양과 느낌을 변경하는 3가지 표준 테마를 제공합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:72
-#, fuzzy
+#: ../preferences.rst:72
 msgid ""
 "**Cosmic Dusk:** [Default Theme] A bluish theme with a more modern UI "
 "design, enhancing the visual aesthetics of the editor. This theme features "
@@ -198,12 +187,12 @@ msgid ""
 "feel. It combines modern aesthetics with functionality, offering a fresh and"
 " visually appealing workspace for video editing."
 msgstr ""
-"**Cosmic Dusk:** 보다 현대적인 UI 디자인의 푸른빛 테마로, 편집기의 시각적 미학을 향상시킵니다. 이 테마는 파란색과 "
-"보라색 음영을 특징으로 하여 인터페이스에 현대적이고 역동적인 느낌을 줍니다. 현대적인 미학과 기능성을 결합하여 신선하고 시각적으로 "
-"매력적인 비디오 편집 작업 공간을 제공합니다."
+"**Cosmic Dusk:** [기본 테마] 더 현대적인 UI 디자인의 푸른빛 테마로, 편집기의 시각적 미학을 향상시킵니다. 이 테마는 "
+"파란색과 보라색 음영을 특징으로 하여 인터페이스에 현대적이고 역동적인 느낌을 줍니다. 현대적인 미학과 기능성을 결합하여 신선하고 "
+"시각적으로 매력적인 비디오 편집 작업 공간을 제공합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:73
+#: ../preferences.rst:73
 msgid ""
 "**Humanity Dark:** A dark theme with dark gray tones, providing a modern and"
 " sleek look. This theme is designed for users who prefer working in low-"
@@ -216,7 +205,7 @@ msgstr ""
 "장시간 편집 세션에 적합합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:74
+#: ../preferences.rst:74
 msgid ""
 "**Retro:** A light theme that offers a classic and clean appearance. This "
 "theme uses light gray and white tones, making it ideal for users who prefer "
@@ -227,12 +216,12 @@ msgstr ""
 "인터페이스를 선호하는 사용자에게 적합합니다. 특히 밝은 환경에서 눈에 편안한 전통적인 모습을 제공합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:79
+#: ../preferences.rst:79
 msgid "Restoring Defaults"
 msgstr "기본값 복원"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:80
+#: ../preferences.rst:80
 msgid ""
 "In OpenShot, each preferences category (or tab) in the Preferences window "
 "has a **Restore Defaults** button that allows you to easily reset the values"
@@ -245,7 +234,7 @@ msgstr ""
 "경우에 특히 유용합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:84
+#: ../preferences.rst:84
 msgid ""
 "**Where to Find the Restore Defaults Button:** Each category or tab in the "
 "Preferences window has a **Restore Defaults** button located in the bottom "
@@ -258,7 +247,7 @@ msgstr ""
 "표시됩니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:89
+#: ../preferences.rst:89
 msgid ""
 "**How It Works:** Only the settings in the currently selected category will "
 "be restored to their default values. This selective restoration makes it "
@@ -268,7 +257,7 @@ msgstr ""
 "환경 설정만 쉽게 초기화할 수 있게 합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:93
+#: ../preferences.rst:93
 msgid ""
 "**Tip for Beginners:** - If you're not sure about a change you've made in a "
 "particular category, don’t hesitate to use the **Restore Defaults** button. "
@@ -279,102 +268,112 @@ msgstr ""
 " 영향을 주지 않고 해당 카테고리의 변경 사항을 쉽게 되돌리고 기본값으로 복원할 수 있는 간단한 방법입니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:99
+#: ../preferences.rst:99
 msgid "Timeline"
 msgstr "타임라인"
 
-#: ../doc/preferences.rst:103
+#: ../preferences.rst:103
 msgid ""
 "The Timeline tab controls default timeline behavior and clip/transition "
 "insertion defaults."
 msgstr "타임라인 탭은 기본 타임라인 동작과 클립/전환 삽입 기본값을 제어합니다."
 
-#: ../doc/preferences.rst:111 ../doc/preferences.rst:128
+#: ../preferences.rst:111
+msgid "Default Number of Tracks"
+msgstr "기본 트랙 수"
+
+#: ../preferences.rst:111
+msgid "5"
+msgstr "5"
+
+#: ../preferences.rst:111
+msgid "Number of tracks in a new project"
+msgstr "새 프로젝트의 트랙 수"
+
+#: ../preferences.rst:112 ../preferences.rst:129
 msgid "Track Size"
 msgstr "트랙 크기"
 
-#: ../doc/preferences.rst:111
+#: ../preferences.rst:112
 msgid "Theme-specific track sizing: Minimal, Compact, Default, or Relaxed"
 msgstr "테마별 트랙 크기 조정: 최소, 컴팩트, 기본 또는 여유"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail Style"
 msgstr "썸네일 스타일"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Entire Clip"
 msgstr "전체 클립"
 
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail density for the timeline"
 msgstr "타임라인의 썸네일 밀도"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Image Length (seconds)"
 msgstr "이미지 길이(초)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113 ../doc/preferences.rst:114
+#: ../preferences.rst:114 ../preferences.rst:115
 msgid "10.00"
 msgstr "10.00"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Default duration for still images added to the timeline"
 msgstr "타임라인에 추가된 정지 이미지의 기본 지속 시간"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
-#, fuzzy
+#: ../preferences.rst:115
 msgid "Transition Length (seconds)"
-msgstr "이미지 길이(초)"
+msgstr "전환 길이 (초)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
+#: ../preferences.rst:115
 msgid "Default duration for newly added transitions"
 msgstr "새로 추가된 전환의 기본 지속 시간"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Waveform Samples (per second)"
 msgstr "파형 샘플 (초당)"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "200"
 msgstr "200"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Detail stored for new peak/RMS timeline waveforms (20–400)"
 msgstr "새로운 피크/RMS 타임라인 파형에 저장되는 세부 정보 (20–400)"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Auto Keyframes on Startup"
 msgstr "시작 시 자동 키프레임"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:116 ../doc/preferences.rst:117
-#: ../doc/preferences.rst:250 ../doc/preferences.rst:433
-#: ../doc/preferences.rst:439
+#: ../preferences.rst:117 ../preferences.rst:118 ../preferences.rst:254
+#: ../preferences.rst:516 ../preferences.rst:522
 msgid "Enabled"
 msgstr "활성화됨"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Start OpenShot with automatic keyframing enabled"
 msgstr "OpenShot을 자동 키프레임 활성화 상태로 시작"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Auto-Transition (overlap clips)"
 msgstr "자동 전환 (클립 겹치기)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Automatically create transitions when clips overlap"
 msgstr "클립이 겹칠 때 자동으로 전환 생성"
 
-#: ../doc/preferences.rst:120
+#: ../preferences.rst:121
 msgid ""
 "**Auto Keyframes on Startup** chooses whether your edits automatically "
 "create keyframes when OpenShot opens. Turn it off if you prefer to place "
@@ -382,41 +381,41 @@ msgid ""
 " can still use the timeline's Auto Keyframes button to switch modes while "
 "editing without changing your startup preference."
 msgstr ""
-"**시작 시 자동 키프레임**\\ 은 OpenShot을 열 때 편집이 자동으로 키프레임을 생성할지 여부를 선택합니다. 직접 키프레임을 "
+"**시작 시 자동 키프레임** \\ 은 OpenShot을 열 때 편집이 자동으로 키프레임을 생성할지 여부를 선택합니다. 직접 키프레임을 "
 "배치하려면 이 기능을 끄세요. 변경 사항은 다음에 OpenShot을 열 때 적용됩니다. 시작 설정을 변경하지 않고도 편집 중에 타임라인의"
 " 자동 키프레임 버튼으로 모드를 전환할 수 있습니다."
 
-#: ../doc/preferences.rst:130
+#: ../preferences.rst:131
 msgid ""
 "Choose **Preferences → Timeline → Track Size** to control how many tracks "
 "fit vertically in the timeline:"
-msgstr "타임라인에 세로로 몇 개의 트랙이 들어갈지 제어하려면 **환경 설정 → 타임라인 → 트랙 크기**\\ 를 선택하세요:"
+msgstr "타임라인에 세로로 몇 개의 트랙이 들어갈지 제어하려면 **환경 설정 → 타임라인 → 트랙 크기** \\ 를 선택하세요:"
 
-#: ../doc/preferences.rst:133
+#: ../preferences.rst:134
 msgid ""
 "**Minimal:** Fit the most tracks on screen, useful for large projects with "
 "many video, audio, and overlay layers."
 msgstr "**최소:** 화면에 가장 많은 트랙을 맞추며, 비디오, 오디오, 오버레이 레이어가 많은 대형 프로젝트에 유용합니다."
 
-#: ../doc/preferences.rst:135
+#: ../preferences.rst:136
 msgid ""
 "**Compact:** Show more tracks while leaving a little more room for clip "
 "content and track controls than Minimal."
 msgstr "**컴팩트:** 최소보다 클립 내용과 트랙 컨트롤에 약간 더 공간을 남기면서 더 많은 트랙을 표시합니다."
 
-#: ../doc/preferences.rst:137
+#: ../preferences.rst:138
 msgid ""
 "**Default:** Use the theme's original track height, matching the layout "
 "before changing this preference."
 msgstr "**기본:** 이 환경 설정을 변경하기 전의 레이아웃과 일치하는 테마의 원래 트랙 높이를 사용합니다."
 
-#: ../doc/preferences.rst:139
+#: ../preferences.rst:140
 msgid ""
 "**Relaxed:** Give clips, thumbnails, and controls more vertical room when "
 "working with fewer tracks."
 msgstr "**여유:** 적은 수의 트랙 작업 시 클립, 썸네일, 컨트롤에 더 많은 세로 공간을 제공합니다."
 
-#: ../doc/preferences.rst:142
+#: ../preferences.rst:143
 msgid ""
 "Sizes are theme-specific; Cosmic Dusk offers the shortest Minimal tracks. "
 "Track gaps, clip and transition heights, and keyframe panel rows adapt with "
@@ -426,7 +425,7 @@ msgstr ""
 "크기는 테마별로 다릅니다; Cosmic Dusk는 가장 짧은 최소 트랙을 제공합니다. 트랙 간격, 클립 및 전환 높이, 키프레임 패널 "
 "행은 선택한 크기에 맞게 조정됩니다. 최소 및 컴팩트는 트랙 이름 옆에 트랙 컨트롤을 배치합니다."
 
-#: ../doc/preferences.rst:146
+#: ../preferences.rst:147
 msgid ""
 "Changes take effect immediately without restarting OpenShot. This is an "
 "application preference: it changes the timeline display, not your project's "
@@ -434,9 +433,9 @@ msgid ""
 "current theme's original sizing."
 msgstr ""
 "변경 사항은 OpenShot을 재시작하지 않고 즉시 적용됩니다. 이는 애플리케이션 환경 설정으로, 프로젝트의 클립이나 내보낸 비디오가 "
-"아닌 타임라인 표시만 변경합니다. 언제든지 **기본**\\ 을 선택하여 현재 테마의 원래 크기를 복원할 수 있습니다."
+"아닌 타임라인 표시만 변경합니다. 언제든지 **기본** \\ 을 선택하여 현재 테마의 원래 크기를 복원할 수 있습니다."
 
-#: ../doc/preferences.rst:151
+#: ../preferences.rst:152
 msgid ""
 "Try Minimal or Compact to compare layers with less vertical scrolling. Use "
 "Relaxed when you want larger thumbnails. Track Size changes vertical space; "
@@ -444,15 +443,15 @@ msgid ""
 "Style** separately controls how thumbnails are distributed along each clip."
 msgstr ""
 "세로 스크롤을 줄여 레이어를 비교하려면 최소 또는 컴팩트를 사용해 보세요. 더 큰 썸네일이 필요할 때는 여유를 사용하세요. 트랙 크기는 "
-"세로 공간을 변경하며, 타임라인 줌은 가로로 보이는 시간을 조절합니다. **썸네일 스타일**\\ 은 각 클립에 썸네일이 어떻게 배치되는지"
-" 별도로 제어합니다."
+"세로 공간을 변경하며, 타임라인 줌은 가로로 보이는 시간을 조절합니다. **썸네일 스타일** \\ 은 각 클립에 썸네일이 어떻게 "
+"배치되는지 별도로 제어합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:159
+#: ../preferences.rst:160
 msgid "Preview"
 msgstr "미리보기"
 
-#: ../doc/preferences.rst:163
+#: ../preferences.rst:164
 msgid ""
 "The Preview tab of the Preferences window controls real-time preview audio "
 "behavior, including device selection, sample rate, channels, buffering, and "
@@ -461,82 +460,84 @@ msgstr ""
 "환경 설정 창의 미리보기 탭은 장치 선택, 샘플 레이트, 채널, 버퍼링, 재생 볼륨 등 실시간 미리보기 오디오 동작을 제어합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Playback Audio Device"
 msgstr "재생 오디오 장치"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Audio output device used during preview playback"
 msgstr "미리보기 재생 중 사용되는 오디오 출력 장치"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
+#: ../preferences.rst:174
 msgid "Default Audio Sample Rate"
 msgstr "기본 오디오 샘플 속도"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "48000"
-msgstr "44100"
+msgstr "48000"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "Default preview sample rate"
-msgstr "기본 오디오 샘플 속도"
+msgstr "기본 미리보기 샘플 속도"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default Audio Channels"
 msgstr "기본 오디오 채널"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Stereo (2 Channel)"
 msgstr "스테레오 (2채널)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default preview channel layout"
 msgstr "기본 미리보기 채널 구성"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Playback Audio Buffer Size"
 msgstr "재생 오디오 버퍼 크기"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "512"
 msgstr "512"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Audio samples buffered before playback begins (128 to 4096)"
 msgstr "재생 시작 전 버퍼링되는 오디오 샘플 수 (128~4096)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Volume"
 msgstr "볼륨"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "75"
 msgstr "75"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Preview playback volume percentage"
 msgstr "미리보기 재생 볼륨 백분율"
 
-#: ../doc/preferences.rst:182
+#: ../preferences.rst:183
 msgid "Optimize"
 msgstr "최적화"
 
-#: ../doc/preferences.rst:184
+#: ../preferences.rst:-1
+msgid "Optimize preferences for creating smaller preview copies"
+msgstr "더 작은 미리보기 복사본 생성을 위한 최적화 환경 설정"
+
+#: ../preferences.rst:188
 msgid ""
 "The Optimize tab controls automatic suggestions and the smaller preview "
 "copies used for smoother editing. Original files and export quality stay "
@@ -544,29 +545,29 @@ msgid ""
 msgstr ""
 "최적화 탭은 자동 제안과 부드러운 편집을 위한 더 작은 미리보기 복사본을 제어합니다. 원본 파일과 내보내기 품질은 변경되지 않습니다."
 
-#: ../doc/preferences.rst:194
+#: ../preferences.rst:198
 msgid "Auto-Optimize"
 msgstr "자동 최적화"
 
-#: ../doc/preferences.rst:195
+#: ../preferences.rst:199
 msgid "Ask"
 msgstr "묻기"
 
-#: ../doc/preferences.rst:196
+#: ../preferences.rst:200
 msgid ""
 "Choose Ask, Always, or Never as the default for projects without a saved "
 "Auto-Optimize choice."
 msgstr "자동 최적화 선택이 저장되지 않은 프로젝트에 대해 기본값으로 묻기, 항상, 또는 절대 안 함을 선택하세요."
 
-#: ../doc/preferences.rst:197
+#: ../preferences.rst:201
 msgid "Auto-Optimize Threshold"
 msgstr "자동 최적화 임계값"
 
-#: ../doc/preferences.rst:198
+#: ../preferences.rst:202
 msgid "200 ms"
 msgstr "200 밀리초"
 
-#: ../doc/preferences.rst:199
+#: ../preferences.rst:203
 msgid ""
 "Videos qualify when their first thumbnail frame takes longer than this to "
 "generate. Lower values include more videos; higher values include fewer."
@@ -575,54 +576,54 @@ msgstr ""
 " 포함됩니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:200
+#: ../preferences.rst:204
 msgid "Concurrent Optimize Jobs"
 msgstr "동시 최적화 작업"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:201
+#: ../preferences.rst:205
 msgid "2"
 msgstr "2"
 
-#: ../doc/preferences.rst:202
+#: ../preferences.rst:206
 msgid "Number of videos OpenShot can optimize at the same time."
 msgstr "OpenShot이 동시에 최적화할 수 있는 비디오 수."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:203
+#: ../preferences.rst:207
 msgid "Optimized Preview Resolution"
 msgstr "최적화된 미리보기 해상도"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:204
+#: ../preferences.rst:208
 msgid "1280x720"
 msgstr "1280x720"
 
-#: ../doc/preferences.rst:205
+#: ../preferences.rst:209
 msgid "Maximum resolution used for optimized preview copies."
 msgstr "최적화된 미리보기 복사본에 사용되는 최대 해상도."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:206
+#: ../preferences.rst:210
 msgid "Thumbnail Preload Rate / second"
 msgstr "초당 썸네일 미리 로드 속도"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:207
+#: ../preferences.rst:211
 msgid "4"
 msgstr "4"
 
-#: ../doc/preferences.rst:208
+#: ../preferences.rst:212
 msgid ""
 "Number of thumbnail preview frames per second pre-generated while optimizing"
 " a video."
 msgstr "비디오 최적화 중에 초당 미리 생성되는 썸네일 미리보기 프레임 수."
 
-#: ../doc/preferences.rst:210
+#: ../preferences.rst:214
 msgid "The :guilabel:`Auto-Optimize` choices work as follows:"
 msgstr ":guilabel:`자동 최적화` 선택은 다음과 같이 작동합니다:"
 
-#: ../doc/preferences.rst:212
+#: ../preferences.rst:216
 msgid ""
 ":guilabel:`Ask`: show a banner when qualifying videos are found. Accepting "
 "enables automatic optimization for that project; dismissing remembers your "
@@ -631,18 +632,18 @@ msgstr ""
 ":guilabel:`묻기`: 대상 비디오가 발견되면 배너를 표시합니다. 수락하면 해당 프로젝트에 대해 자동 최적화가 활성화되고, 거부하면"
 " 결정이 기억됩니다."
 
-#: ../doc/preferences.rst:214
+#: ../preferences.rst:218
 msgid ""
 ":guilabel:`Always`: automatically optimize qualifying videos without a "
 "banner."
 msgstr ":guilabel:`항상`: 배너 없이 대상 비디오를 자동으로 최적화합니다."
 
-#: ../doc/preferences.rst:215
+#: ../preferences.rst:219
 msgid ""
 ":guilabel:`Never`: do not show the banner or start automatic optimization."
 msgstr ":guilabel:`절대 안 함`: 배너를 표시하지 않고 자동 최적화를 시작하지 않습니다."
 
-#: ../doc/preferences.rst:217
+#: ../preferences.rst:221
 msgid ""
 "These are defaults, not overrides of saved project choices. For example, "
 "selecting :guilabel:`Never` here does not turn off a project where you "
@@ -650,11 +651,11 @@ msgid ""
 "to change the current project's setting. Manual optimization remains "
 "available with every preference."
 msgstr ""
-"이것들은 기본값이며 저장된 프로젝트 선택을 덮어쓰지 않습니다. 예를 들어, 여기서 :guilabel:`절대 안 함`\\ 을 선택해도 이미"
-" :menuselection:`파일 --> 자동 최적화`\\ 를 활성화한 프로젝트가 꺼지지 않습니다. 현재 프로젝트 설정을 변경하려면 "
-"해당 메뉴 항목을 사용하세요. 수동 최적화는 모든 환경 설정에서 계속 사용할 수 있습니다."
+"이것들은 기본값이며 저장된 프로젝트 선택을 덮어쓰지 않습니다. 예를 들어, 여기서 :guilabel:`절대 안 함` \\ 을 선택해도 "
+"이미 :menuselection:`파일 --> 자동 최적화` \\ 를 활성화한 프로젝트가 꺼지지 않습니다. 현재 프로젝트 설정을 "
+"변경하려면 해당 메뉴 항목을 사용하세요. 수동 최적화는 모든 환경 설정에서 계속 사용할 수 있습니다."
 
-#: ../doc/preferences.rst:222
+#: ../preferences.rst:226
 msgid ""
 "The threshold is measured in milliseconds (**ms**). With the default **200 "
 "ms**, a video with a recorded time of 350 ms qualifies, while one with a "
@@ -662,11 +663,11 @@ msgid ""
 " without decoding videos again; it does not cancel jobs already queued or "
 "running."
 msgstr ""
-"임계값은 밀리초(**ms**) 단위로 측정됩니다. 기본값 **200 ms**\\ 에서는 350 ms 기록 시간이 있는 비디오는 대상이 "
+"임계값은 밀리초(**ms**) 단위로 측정됩니다. 기본값 **200 ms** \\ 에서는 350 ms 기록 시간이 있는 비디오는 대상이 "
 "되지만 50 ms인 비디오는 대상이 되지 않습니다. 임계값 변경은 비디오를 다시 디코딩하지 않고 기존 타이밍을 재평가하며, 이미 대기 "
 "중이거나 실행 중인 작업을 취소하지 않습니다."
 
-#: ../doc/preferences.rst:227
+#: ../preferences.rst:231
 msgid ""
 "The timing comes from normal thumbnail generation. Older projects without "
 "saved timings are checked in the background, one small thumbnail at a time, "
@@ -679,15 +680,15 @@ msgstr ""
 "타이밍은 일반 썸네일 생성에서 나옵니다. 저장된 타이밍이 없는 오래된 프로젝트는 자동 최적화가 묻기 또는 항상으로 설정되었거나 (파일 "
 "메뉴에서 활성화된 경우) 백그라운드에서 한 번에 작은 썸네일 하나씩 확인됩니다. 파일 열기, 썸네일 이미지 쓰기, 대기열 대기는 "
 "제외됩니다. 프로젝트 파일 정보와 함께 저장되며 소스 파일이 변경되지 않는 한 동일한 컴퓨터에서 재사용됩니다. 배너, 상태 표시기 및 "
-"수동 최적화 옵션은 :ref:`optimize_ref`\\ 를 참조하세요."
+"수동 최적화 옵션은 :ref:`optimize_ref` \\ 를 참조하세요."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:236
+#: ../preferences.rst:240
 msgid "Autosave"
 msgstr "자동 저장"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:240
+#: ../preferences.rst:244
 msgid ""
 "Autosave is a feature in OpenShot which automatically saves the current "
 "changes to your project after a specific number of minutes, helping to "
@@ -698,47 +699,47 @@ msgstr ""
 "오류로 인한 데이터 손실 위험이나 영향을 줄이는 데 도움을 줍니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:250
+#: ../preferences.rst:254
 msgid "Enable Autosave"
 msgstr "자동 저장 활성화"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "Autosave Interval (minutes)"
 msgstr "자동 저장 간격(분)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "History Limit (# of undo/redo)"
 msgstr "히스토리 제한(실행 취소/다시 실행 횟수)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "15"
 msgstr "15"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "Recovery Limit (# of project copies)"
 msgstr "복구 제한(프로젝트 복사본 수)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "30"
 msgstr "30"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:257
+#: ../preferences.rst:261
 msgid "Recovery"
 msgstr "복구"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:259
+#: ../preferences.rst:263
 msgid ""
 "**Before each save**, a compressed ``*.zip`` copy of the current project is "
 "saved in the recovery folder, to further reduce the risk of data loss. The "
@@ -749,28 +750,98 @@ msgstr ""
 " 폴더는 ``~/.openshot_qt/recovery/`` 또는 "
 "``C:\\Users\\USERNAME\\.openshot_qt\\recovery`` 에 위치합니다."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:263
+#: ../preferences.rst:267
 msgid ""
-"To recover a corrupt or broken ``*.osp`` project file, use the "
-":guilabel:`File->Recovery` menu on the main window after opening your "
-"project. If available, a list of matching project versions from the recovery"
-" folder are listed in chronological order (most recent one at the top). This"
-" will automatically rename your current project file to ``{project-"
-"name}-{time}-backup.osp``, and replace it with the recovery project file. "
-"You can repeat this process until you find the correct recovery project. "
-"NOTE: If for some unexpected reason the recovery process fails, you can "
-"always rename the \"-backup.osp\" file to the original project file name to "
-"restore it."
+"When a project cannot open, choose :guilabel:`Repair Project` or select a "
+"dated backup and choose :guilabel:`Restore Backup`. Both actions operate "
+"from the same dialog. If there are no matching backups, the list says "
+":guilabel:`No backups available` and Restore Backup is disabled."
 msgstr ""
-"손상되거나 깨진 ``*.osp`` 프로젝트 파일을 복구하려면 프로젝트를 연 후 메인 창의 :guilabel:` 파일->복구` 메뉴를 "
-"사용하세요. 가능하면 복구 폴더에서 일치하는 프로젝트 버전 목록이 시간순(최신이 위)으로 표시됩니다. 이 과정은 현재 프로젝트 파일 "
-"이름을 자동으로 ``{project-name}-{time}-backup.osp`` 로 변경하고 복구 프로젝트 파일로 교체합니다. 올바른 "
-"복구 프로젝트를 찾을 때까지 이 과정을 반복할 수 있습니다. 참고: 예상치 못한 이유로 복구 과정이 실패하면 \"-backup.osp\""
-" 파일 이름을 원래 프로젝트 파일 이름으로 변경하여 복원할 수 있습니다."
+"프로젝트를 열 수 없을 때 :guilabel:`프로젝트 복구` 를 선택하거나 날짜가 지정된 백업을 선택한 후 :guilabel:`백업 "
+"복원` 을 선택하세요. 두 작업 모두 동일한 대화 상자에서 실행됩니다. 일치하는 백업이 없으면 목록에 :guilabel:`사용 가능한 "
+"백업 없음` 이 표시되고 백업 복원이 비활성화됩니다."
+
+#: ../preferences.rst:272
+msgid ""
+"A failed attempt displays its error in this dialog. Repair is disabled after"
+" a failed repair; a failed backup is disabled while other backups remain "
+"selectable. Write failures keep the options available for retry. Cancel "
+"closes the dialog."
+msgstr ""
+"실패한 시도는 이 대화 상자에 오류를 표시합니다. 복구가 실패하면 복구가 비활성화되고, 백업이 실패하면 다른 백업이 선택 가능한 동안 "
+"해당 백업은 비활성화됩니다. 쓰기 실패 시에는 다시 시도할 수 있도록 옵션이 유지됩니다. 취소를 누르면 대화 상자가 닫힙니다."
+
+#: ../preferences.rst:276
+msgid ""
+"A successful attempt creates a **separate project** with an automatically "
+"chosen, unused filename beside the original and attempts to open it. There "
+"is no filename picker or success confirmation. Repairs show a modeless "
+"report of their changes, including omitted incomplete clips, while the user "
+"can continue editing. The report is resizable and scrolls vertically through"
+" long lists; Close stays outside the scrolling area."
+msgstr ""
+"성공한 시도는 원본 옆에 자동으로 선택된 사용되지 않은 파일 이름으로 **별도의 프로젝트** 를 생성하고 이를 열려고 시도합니다. 파일 "
+"이름 선택기나 성공 확인은 없습니다. 복구는 누락된 불완전한 클립을 포함한 변경 사항을 모델리스 보고서로 표시하며, 사용자는 계속 편집할"
+" 수 있습니다. 보고서는 크기 조절이 가능하며 긴 목록을 세로로 스크롤할 수 있고, 닫기 버튼은 스크롤 영역 밖에 위치합니다."
+
+#: ../preferences.rst:283
+msgid ""
+"Repairs can remove a UTF-8 byte-order mark, trailing commas outside strings,"
+" or incomplete clip records, and quote damaged keys in OpenShot 2.6.0 "
+"projects. They can also discard invalid waveform caches, which can be "
+"regenerated, and repair filename quote escaping when exactly one corrected "
+"path identifies an existing file. Missing or ambiguous files prevent "
+"filename repair."
+msgstr ""
+"복구는 UTF-8 바이트 순서 표시, 문자열 외부의 후행 쉼표, 불완전한 클립 기록을 제거하고 OpenShot 2.6.0 프로젝트에서 "
+"손상된 키에 따옴표를 추가할 수 있습니다. 또한 재생성 가능한 잘못된 파형 캐시를 삭제하고, 정확히 하나의 수정된 경로가 기존 파일을 "
+"식별할 때 파일 이름 따옴표 이스케이프를 복구할 수 있습니다. 누락되거나 모호한 파일은 파일 이름 복구를 방해합니다."
+
+#: ../preferences.rst:289
+msgid ""
+"For damaged undo/redo entries, repair retains the reachable recent actions "
+"in each stack, truncating at the damaged transaction without splitting "
+"transactions. If the history JSON is unreadable but the preceding current "
+"project fields are complete, repair discards history and the unreadable "
+"remainder of the file. The report explains this loss; current clips are not "
+"reconstructed from history."
+msgstr ""
+"손상된 실행 취소/다시 실행 항목의 경우, 복구는 각 스택에서 접근 가능한 최근 작업을 유지하며, 손상된 트랜잭션에서 자르되 트랜잭션을 "
+"분할하지 않습니다. 히스토리 JSON이 읽을 수 없지만 이전 현재 프로젝트 필드가 완전하면, 복구는 히스토리와 읽을 수 없는 파일 "
+"나머지를 버립니다. 보고서가 이 손실을 설명하며, 현재 클립은 히스토리에서 재구성되지 않습니다."
+
+#: ../preferences.rst:295
+msgid ""
+"This does not establish that omitted clips are unrecoverable by other means,"
+" or that all remaining edits and media will work. Check the timeline, relink"
+" missing media, and test playback and export. A project backup cannot "
+"restore deleted media. Recovery copies may also be incomplete, damaged, or "
+"missing recent changes."
+msgstr ""
+"이것이 누락된 클립이 다른 방법으로 복구 불가능하다는 것 또는 모든 남은 편집과 미디어가 정상 작동한다는 것을 보장하지는 않습니다. "
+"타임라인을 확인하고, 누락된 미디어를 다시 연결하며, 재생 및 내보내기를 테스트하세요. 프로젝트 백업은 삭제된 미디어를 복원할 수 "
+"없습니다. 복구 복사본도 불완전하거나 손상되었거나 최근 변경 사항이 누락될 수 있습니다."
+
+#: ../preferences.rst:300
+msgid ""
+"The :guilabel:`File->Recovery` menu uses the same backup matching and dates,"
+" and also chooses a separate filename automatically. Older archives identify"
+" projects by filename rather than their original folder; check the contents "
+"if different projects shared the same filename."
+msgstr ""
+":guilabel:`파일->복구` 메뉴는 동일한 백업 일치 및 날짜를 사용하며, 별도의 파일 이름도 자동으로 선택합니다. 이전 아카이브는"
+" 원래 폴더 대신 파일 이름으로 프로젝트를 식별하므로, 서로 다른 프로젝트가 동일한 파일 이름을 공유했다면 내용을 확인하세요."
+
+#: ../preferences.rst:305
+msgid ""
+"OpenShot 1.x pickle projects are no longer opened because that format can "
+"execute code. Modern JSON ``*.osp`` projects remain supported."
+msgstr ""
+"OpenShot 1.x pickle 프로젝트는 해당 형식이 코드를 실행할 수 있으므로 더 이상 열리지 않습니다. 최신 JSON "
+"``*.osp`` 프로젝트는 계속 지원됩니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:271
+#: ../preferences.rst:308
 msgid ""
 "To **manually** recover a corrupt or broken ``*.osp`` project file, please "
 "find the most recent copy in the recovery folder, and copy/paste the file "
@@ -782,78 +853,86 @@ msgid ""
 "recovering."
 msgstr ""
 "** 수동으로** 손상되거나 깨진 ``*.osp`` 프로젝트 파일을 복구하려면 복구 폴더에서 가장 최근 복사본을 찾아 원래 프로젝트 "
-"폴더(즉, 손상된 프로젝트가 있는 폴더)에 복사/붙여넣기 하세요. 복구 파일이 압축된(``*.zip``) 경우 먼저 ``*.osp``\\"
-" 를 추출한 후 프로젝트 폴더에 복사해야 합니다. 복구 파일 이름은 ``{time}-{project-name}`` 형식입니다. 또한 "
+"폴더(즉, 손상된 프로젝트가 있는 폴더)에 복사/붙여넣기 하세요. 복구 파일이 압축된(``*.zip``) 경우 먼저 ``*.osp`` "
+"\\ 를 추출한 후 프로젝트 폴더에 복사해야 합니다. 복구 파일 이름은 ``{time}-{project-name}`` 형식입니다. 또한 "
 "파일의 ** 수정 날짜** 를 사용하여 복구할 버전을 선택할 수 있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:281
+#: ../preferences.rst:318
 msgid "Cache"
 msgstr "캐시"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:285
+#: ../preferences.rst:322
 msgid ""
-"Cache settings can be adjusted to make real-time playback faster or less CPU"
-" intensive. The cache is used to store image and audio data for each frame "
-"of video requested. The more frames that are cached, the smoother the real-"
-"time playback will be. However, the more that needs to be cached requires "
-"more CPU to generate the cache. There is a balance, and the default settings"
-" provide a generally sane set of cache values, which should allow most "
-"computers to playback video and audio smoothly. See :ref:`playback_ref`."
+"The playback cache stores prepared video frames and audio so they can be "
+"reused. A larger cache can help absorb short slowdowns, but cannot make a "
+"demanding effect render faster. Start with the defaults and reduce the "
+"preview size or use optimized videos if playback cannot keep up. See "
+":ref:`playback_ref`."
 msgstr ""
-"캐시 설정은 실시간 재생을 더 빠르게 하거나 CPU 사용량을 줄이도록 조정할 수 있습니다. 캐시는 요청된 각 비디오 프레임의 이미지 및 "
-"오디오 데이터를 저장하는 데 사용됩니다. 캐시된 프레임이 많을수록 실시간 재생이 더 부드러워집니다. 그러나 캐시할 데이터가 많을수록 캐시"
-" 생성에 더 많은 CPU가 필요합니다. 균형이 필요하며 기본 설정은 대부분의 컴퓨터가 비디오와 오디오를 원활하게 재생할 수 있도록 적절한"
-" 캐시 값을 제공합니다. 자세한 내용은 :ref:`playback_ref` 를 참조하세요."
+"재생 캐시는 준비된 비디오 프레임과 오디오를 저장하여 재사용할 수 있게 합니다. 더 큰 캐시는 짧은 지연을 완화하는 데 도움이 되지만, "
+"고부하 효과 렌더링 속도를 빠르게 하지는 못합니다. 기본값으로 시작하고 재생이 따라가지 못하면 미리보기 크기를 줄이거나 최적화된 비디오를"
+" 사용하세요. 자세한 내용은 :ref:`playback_ref` 를 참조하세요."
+
+#: ../preferences.rst:326
+msgid ""
+"With Vulkan processing, cached video frames can stay in graphics memory "
+"(**VRAM**). CPU-rendered frames and audio use system **RAM**; integrated "
+"GPUs usually share system memory. :guilabel:`Cache Limit (MB)` is a budget "
+"for the playback cache, not a limit on OpenShot's total RAM or VRAM use. "
+"Decoding and effects also need working memory. Leave room for those "
+"operations and other applications, especially with 4K video or several "
+"layers."
+msgstr ""
+"Vulkan 처리 시, 캐시된 비디오 프레임은 그래픽 메모리(**VRAM**)에 유지될 수 있습니다. CPU 렌더링된 프레임과 오디오는 "
+"시스템 **RAM** 을 사용하며, 통합 GPU는 보통 시스템 메모리를 공유합니다. :guilabel:`캐시 제한 (MB)` 는 재생 "
+"캐시 예산이며 OpenShot의 전체 RAM 또는 VRAM 사용 한도가 아닙니다. 디코딩과 효과에도 작업 메모리가 필요합니다. 특히 4K"
+" 비디오나 여러 레이어를 사용할 때는 이러한 작업과 다른 애플리케이션을 위한 여유 공간을 남겨두세요."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid "Cache Mode"
 msgstr "캐시 모드"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid ""
-"Choose between Memory or Disk caching (memory caching is preferred). Disk "
-"caching writes image data to the hard disk for later retrieving, and works "
-"best with an SSD."
+"Memory keeps frames in RAM or GPU memory and is recommended for Vulkan. Disk"
+" saves frames to storage, requiring extra image transfers when using Vulkan;"
+" an SSD is preferable."
 msgstr ""
-"메모리 캐시 또는 디스크 캐시 중에서 선택하세요(메모리 캐시 권장). 디스크 캐시는 이미지 데이터를 하드 디스크에 저장하여 나중에 "
-"불러오며, SSD에서 가장 잘 작동합니다."
+"메모리는 프레임을 RAM 또는 GPU 메모리에 유지하며 Vulkan에 권장됩니다. 디스크는 프레임을 저장 장치에 저장하며 Vulkan "
+"사용 시 추가 이미지 전송이 필요하므로 SSD가 더 좋습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid "Cache Limit (MB)"
 msgstr "캐시 한도 (MB)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid ""
-"How many MB are set aside for cache related data. Larger numbers are not "
-"always better, since it takes more CPU to generate more frames to fill the "
-"cache."
+"Memory or disk-space budget for cached playback frames. This is not memory "
+"reserved in advance. Higher values do not always improve playback."
 msgstr ""
-"캐시 관련 데이터에 할당된 MB 수입니다. 더 큰 숫자가 항상 좋은 것은 아니며, 캐시를 채우기 위해 더 많은 프레임을 생성하려면 더 "
-"많은 CPU가 필요합니다."
+"캐시된 재생 프레임을 위한 메모리 또는 디스크 공간 예산입니다. 이는 미리 예약된 메모리가 아닙니다. 값이 높다고 해서 항상 재생이 "
+"개선되는 것은 아닙니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image Format (Disk Only)"
 msgstr "이미지 형식 (디스크 전용)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image format to store disk cache image data"
 msgstr "디스크 캐시 이미지 데이터를 저장할 이미지 형식"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid "Scale Factor (Disk Only)"
 msgstr "스케일 팩터 (디스크 전용)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid ""
 "Percentage (0.1 to 1.0) to reduce the size of disk based image files stored "
 "in the disk cache. Smaller numbers make writing and reading cached image "
@@ -863,209 +942,261 @@ msgstr ""
 " 쓰기가 더 빨라집니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid "Image Quality (Disk Only)"
 msgstr "이미지 품질 (디스크 전용)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid ""
 "Quality of the image files used in disk cache. The higher compression can "
 "cause more slowness, but results in smaller file sizes."
 msgstr "디스크 캐시에 사용되는 이미지 파일의 품질입니다. 압축률이 높으면 느려질 수 있지만 파일 크기는 작아집니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid "Cache Pre-roll: Min Frames:"
 msgstr "캐시 프리롤: 최소 프레임:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid ""
-"Minimum # of frames that must be cached before playback begins. The larger "
-"the #, the larger the wait before playback begins."
-msgstr "재생이 시작되기 전에 캐시되어야 하는 최소 프레임 수입니다. 숫자가 클수록 재생 시작 전 대기 시간이 길어집니다."
+"Starting buffer target before playback. OpenShot adjusts buffering to "
+"playback conditions and available cache space."
+msgstr "재생 전에 시작 버퍼 목표입니다. OpenShot은 재생 조건과 사용 가능한 캐시 공간에 맞게 버퍼링을 조정합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid "Cache Pre-roll: Max Frames:"
 msgstr "캐시 프리롤: 최대 프레임 수:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid ""
-"Maximum # of frames that can be cached during playback (in front of the "
-"playhead). The larger the #, the more CPU is required to cache ahead - vs "
-"display the already cached frames."
-msgstr ""
-"재생 중에 캐시할 수 있는 최대 프레임 수(플레이헤드 앞). 숫자가 클수록 미리 캐시하는 데 더 많은 CPU가 필요하며, 이미 캐시된 "
-"프레임을 표시하는 것과 대비됩니다."
+"Upper limit for the pre-roll target, not the total number of frames cached "
+"ahead. Larger buffers can mean a longer wait before playback."
+msgstr "프리롤 목표의 상한선이며, 미리 캐시된 총 프레임 수가 아닙니다. 버퍼가 클수록 재생 전 대기 시간이 길어질 수 있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid "Cache Ahead (Percent):"
 msgstr "앞으로 캐시 (백분율):"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid ""
-"Between 0.0 and 1.0. This represents how much % we cache ahead of the "
-"playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
-"playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+"Fraction of cache capacity used to prepare frames in the playback direction."
+" For example, 0.7 requests up to 70% ahead; it does not guarantee that the "
+"remaining 30% stays cached behind."
 msgstr ""
-"0.0과 1.0 사이의 값입니다. 플레이헤드 앞을 얼마나 캐시할지 백분율로 나타냅니다. 예를 들어, 0.5는 플레이헤드 뒤 50%와 앞 "
-"50%를 캐시하며, 0.8은 뒤 20%와 앞 80%를 캐시합니다."
+"재생 방향으로 프레임을 준비하는 데 사용되는 캐시 용량의 비율입니다. 예를 들어 0.7은 최대 70%까지 앞쪽을 요청하며, 나머지 "
+"30%가 뒤쪽에 캐시로 유지된다는 보장은 아닙니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
+#: ../preferences.rst:345
 msgid "Cache Max Frames:"
 msgstr "최대 캐시 프레임 수:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
-#, fuzzy
+#: ../preferences.rst:345
 msgid ""
-"This is an override on the total allowed frames that can be cached by our "
-"caching thread. It defaults to 900 frames, but even if you give a huge "
-"amount of RAM to OpenShot's cache size, this will override the max # of "
-"frames cached. The reason is... sometimes when the preview window is very "
-"small, and the cache size is set very high, OpenShot might calculate that we"
-" can cache 30,000 frames, or something silly which will take a huge amount "
-"of CPU, lagging the system. This setting is designed to clamp the upper "
-"limit of the cache to something reasonable... even on systems that give "
-"OpenShot huge amounts of RAM to work with."
+"Maximum number of frames the playback caching thread prepares, even when the"
+" memory budget could hold more."
+msgstr "메모리 예산이 더 많아도 재생 캐싱 스레드가 준비하는 최대 프레임 수입니다."
+
+#: ../preferences.rst:348
+msgid ""
+"The default memory budget is **768 MB**, with **900** max frames. The memory"
+" budget, frame-count limit, preview size, and remaining video all affect how"
+" far ahead OpenShot can cache. Increasing only the memory budget may not "
+"lengthen the cached region. Larger previews need more memory per frame in "
+"both CPU and Vulkan modes."
 msgstr ""
-"이 설정은 캐싱 스레드가 캐시할 수 있는 총 프레임 수를 재정의합니다. 기본값은 600프레임이지만, OpenShot 캐시 크기에 많은 "
-"RAM을 할당해도 이 설정이 최대 캐시 프레임 수를 제한합니다. 이유는 미리보기 창이 매우 작고 캐시 크기가 매우 클 때, "
-"OpenShot이 30,000프레임 등 과도한 수치를 계산하여 많은 CPU를 사용해 시스템이 느려질 수 있기 때문입니다. 이 설정은 "
-"OpenShot에 많은 RAM이 할당된 시스템에서도 캐시의 상한을 합리적으로 제한하도록 설계되었습니다."
+"기본 메모리 예산은 **768 MB** 이고 최대 프레임 수는 **900** 입니다. 메모리 예산, 프레임 수 제한, 미리보기 크기 및 "
+"남은 비디오가 모두 OpenShot이 미리 캐시할 수 있는 범위에 영향을 줍니다. 메모리 예산만 늘린다고 해서 캐시 영역이 반드시 "
+"늘어나지는 않습니다. 더 큰 미리보기는 CPU 및 Vulkan 모드 모두에서 프레임당 더 많은 메모리가 필요합니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:308
-msgid ""
-"OpenShot's default cache settings now target a balanced preview experience: "
-"roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
-" and **900** max frames. In practice, this improves scrubbing and seek "
-"behavior while reducing stale preview frames on slower systems."
-msgstr ""
-"OpenShot의 기본 캐시 설정은 이제 균형 잡힌 미리보기 경험을 목표로 합니다: 재생 헤드 뒤와 앞을 각각 약 **50%**, "
-"**768 MB** 캐시 메모리, 최대 **900** 프레임. 실제로 이는 느린 시스템에서 스크러빙 및 탐색 동작을 개선하고 오래된 "
-"미리보기 프레임을 줄입니다."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:314
+#: ../preferences.rst:355
 msgid "Performance"
 msgstr "성능"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:317
+#: ../preferences.rst:358
 msgid ""
-"Please keep in mind that GPU hardware acceleration is experimental at the "
-"moment. OpenShot supports both decoding and encoding acceleration. For more "
-"information take a look at our `Github HW-ACCEL Doc "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"NOTE: On systems with older graphics cards, hardware acceleration may not "
-"always be faster than CPU encoding."
+"Use :guilabel:`Automatic (Vulkan)` for supported GPU video processing, or "
+"choose :guilabel:`CPU compatibility mode` for CPU video processing. "
+"Availability depends on your graphics hardware, driver, and OpenShot build. "
+"Restart OpenShot after changing either :guilabel:`GPU processing` or "
+":guilabel:`Preferred GPU`."
 msgstr ""
-"GPU 하드웨어 가속은 현재 실험 단계임을 유의하세요. OpenShot은 디코딩과 인코딩 가속을 모두 지원합니다. 자세한 내용은 "
-"`Github HW-ACCEL 문서 "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_ 를 "
-"참고하세요. 참고: 구형 그래픽 카드가 장착된 시스템에서는 하드웨어 가속이 항상 CPU 인코딩보다 빠르지 않을 수 있습니다."
+":guilabel:`자동 (Vulkan)` 을 사용하여 지원되는 GPU 비디오 처리를 하거나, CPU 비디오 처리를 위해 "
+":guilabel:`CPU 호환 모드` 를 선택하세요. 사용 가능 여부는 그래픽 하드웨어, 드라이버 및 OpenShot 빌드에 따라 "
+"다릅니다. :guilabel:`GPU 처리` 또는 :guilabel:`선호 GPU` 를 변경한 후에는 OpenShot을 재시작하세요."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:327
-msgid "Hardware Decoder Mode"
-msgstr "하드웨어 디코더 모드"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:328
+#: ../preferences.rst:363
 msgid ""
-"Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
-"the selected decoder mode."
-msgstr "사용할 하드웨어 디코딩 백엔드를 선택하세요. 선택한 디코더 모드를 확인하려면 :guilabel:`Test` 를 사용하세요."
+"Reading video, applying effects, and encoding an export are separate steps. "
+"Accelerating one does not guarantee that the others use the GPU. Export "
+"encoding is selected separately; see :ref:`export_hardware_accel_ref`."
+msgstr ""
+"비디오 읽기, 효과 적용, 내보내기 인코딩은 별개의 단계입니다. 한 단계를 가속화한다고 해서 다른 단계가 GPU를 사용하는 것은 "
+"아닙니다. 내보내기 인코딩은 별도로 선택하며, 자세한 내용은 :ref:`export_hardware_accel_ref` 를 참조하세요."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:329
-msgid "Hardware Decoder Graphics Card"
-msgstr "하드웨어 디코더 그래픽 카드"
+#: ../preferences.rst:372
+msgid "GPU processing"
+msgstr "GPU 처리"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:330
-msgid "Choose which GPU device is used for hardware decoding."
-msgstr "하드웨어 디코딩에 사용할 GPU 장치를 선택하세요."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:331
-msgid "Hardware Encoder Graphics Card"
-msgstr "하드웨어 인코더 그래픽 카드"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:332
-msgid "Choose which GPU device is used for hardware encoding."
-msgstr "하드웨어 인코딩에 사용할 GPU 장치를 선택하세요."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:333
-msgid "OMP Threads"
-msgstr "OMP 스레드"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:334
+#: ../preferences.rst:373
 msgid ""
-"Number of OpenMP worker threads used by performance-sensitive processing."
-msgstr "성능에 민감한 처리에 사용되는 OpenMP 작업자 스레드 수."
+"Automatic (Vulkan) enables supported GPU video processing. CPU compatibility"
+" mode uses CPU video processing. Restart after changing this setting."
+msgstr ""
+"자동 (Vulkan)은 지원되는 GPU 비디오 처리를 활성화합니다. CPU 호환 모드는 CPU 비디오 처리를 사용합니다. 이 설정을 "
+"변경한 후에는 재시작하세요."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:335
-msgid "FFmpeg Threads"
-msgstr "FFmpeg 스레드"
+#: ../preferences.rst:374
+msgid "Preferred GPU"
+msgstr "선호 GPU"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:336
-msgid "Number of FFmpeg threads used for decoding/encoding."
-msgstr "디코딩/인코딩에 사용되는 FFmpeg 스레드 수."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:337
-msgid "Hardware Decoder Max Width (0 = Default)"
-msgstr "하드웨어 디코더 최대 너비 (0 = 기본값)"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:338
+#: ../preferences.rst:375
 msgid ""
-"Optional maximum width for hardware decoding. Use ``0`` for no explicit "
-"limit."
-msgstr "하드웨어 디코딩에 대한 선택적 최대 너비입니다. 명시적 제한이 없으려면 ``0`` 을 사용하세요."
+"Leave Automatic (recommended) selected to try available GPUs, or select a "
+"specific GPU for Vulkan video processing. Restart after changing this "
+"setting."
+msgstr ""
+"사용 가능한 GPU를 자동으로 시도하려면 자동(권장)을 선택하거나 Vulkan 비디오 처리를 위해 특정 GPU를 선택하세요. 이 설정을 "
+"변경한 후에는 재시작하세요."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:339
-msgid "Hardware Decoder Max Height (0 = Default)"
-msgstr "하드웨어 디코더 최대 높이 (0 = 기본값)"
+#: ../preferences.rst:376
+msgid "CPU Processing Threads"
+msgstr "CPU 처리 스레드"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:340
+#: ../preferences.rst:377
 msgid ""
-"Optional maximum height for hardware decoding. Use ``0`` for no explicit "
-"limit."
-msgstr "하드웨어 디코딩에 대한 선택적 최대 높이입니다. 명시적 제한이 없으려면 ``0`` 을 사용하세요."
+"Number of CPU workers used for effects and other processing. More threads "
+"are not always faster."
+msgstr "효과 및 기타 처리를 위해 사용되는 CPU 작업자 수입니다. 스레드가 많다고 항상 더 빠른 것은 아닙니다."
+
+#: ../preferences.rst:378
+msgid "CPU Video Codec Threads"
+msgstr "CPU 비디오 코덱 스레드"
+
+#: ../preferences.rst:379
+msgid "Number of CPU workers used by video codecs for decoding and encoding."
+msgstr "비디오 코덱이 디코딩 및 인코딩에 사용하는 CPU 작업자 수입니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:341
+#: ../preferences.rst:380
 msgid "Use Blender GPU rendering for Animated Titles"
 msgstr "애니메이션 타이틀에 Blender GPU 렌더링 사용"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:342
+#: ../preferences.rst:381
 msgid "Enable GPU rendering for Blender-based animated titles."
 msgstr "Blender 기반 애니메이션 타이틀에 GPU 렌더링을 활성화합니다."
 
+#: ../preferences.rst:386
+msgid "Choosing a GPU"
+msgstr "GPU 선택하기"
+
+#: ../preferences.rst:388
+msgid ""
+"**Recommended:** leave :guilabel:`GPU processing` on :guilabel:`Automatic "
+"(Vulkan)` and :guilabel:`Preferred GPU` on :guilabel:`Automatic "
+"(recommended)`."
+msgstr ""
+"**권장:** :guilabel:`GPU 처리` 를 :guilabel:`자동 (Vulkan)` 으로, :guilabel:`선호 GPU` "
+"를 :guilabel:`자동 (권장)` 으로 설정하세요."
+
+#: ../preferences.rst:391
+msgid ""
+"OpenShot tries discrete GPUs before integrated GPUs and uses the first one "
+"that works."
+msgstr "OpenShot은 통합 GPU보다 별도의 GPU를 먼저 시도하며, 작동하는 첫 번째 GPU를 사용합니다."
+
+#: ../preferences.rst:392
+msgid "If no compatible GPU is available, OpenShot uses the CPU."
+msgstr "호환 가능한 GPU가 없으면 OpenShot은 CPU를 사용합니다."
+
+#: ../preferences.rst:393
+msgid ""
+"To use a particular GPU, select its name under :guilabel:`Preferred GPU`. If"
+" it cannot be used, OpenShot uses the CPU instead."
+msgstr ""
+"특정 GPU를 사용하려면 :guilabel:`선호 GPU` 에서 해당 이름을 선택하세요. 사용할 수 없으면 OpenShot은 대신 "
+"CPU를 사용합니다."
+
+#: ../preferences.rst:395
+msgid "**Restart OpenShot after changing either setting.**"
+msgstr "**설정을 변경한 후에는 OpenShot을 다시 시작하세요.**"
+
+#: ../preferences.rst:397
+msgid ""
+"Open :ref:`gpu_inspector_ref` to see the selected GPU and its activity. "
+"OpenShot uses one GPU for video processing; it does not combine GPUs. For "
+"laptops with more than one GPU, see :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"선택된 GPU와 활동 상태를 보려면 :ref:`gpu_inspector_ref` 를 열어보세요. OpenShot은 비디오 처리에 하나의 "
+"GPU만 사용하며, GPU를 결합하지 않습니다. GPU가 여러 개인 노트북은 :ref:`gpu_hybrid_graphics_ref` 를 "
+"참조하세요."
+
+#: ../preferences.rst:403
+msgid "When the CPU Is Used"
+msgstr "CPU가 사용될 때"
+
+#: ../preferences.rst:405
+msgid ""
+"OpenShot can use the GPU for some tasks and the CPU for others. For example,"
+" a video may need CPU decoding while its effects still run on the GPU. **An "
+"amber indicator does not mean GPU acceleration is off.**"
+msgstr ""
+"OpenShot은 일부 작업에 GPU를, 다른 작업에 CPU를 사용할 수 있습니다. 예를 들어, 비디오는 CPU 디코딩이 필요하지만 "
+"효과는 GPU에서 실행될 수 있습니다. **호박색 표시가 GPU 가속이 꺼졌다는 뜻은 아닙니다.**"
+
+#: ../preferences.rst:408
+msgid ""
+"OpenShot falls back to CPU processing when a format or driver needs it. If "
+"playback becomes unstable, try :guilabel:`CPU compatibility mode` and "
+"restart. After a graphics-driver reset, restart OpenShot before trying GPU "
+"processing again. See :ref:`gpu_playback_problems_ref`."
+msgstr ""
+"형식이나 드라이버가 필요할 때 OpenShot은 CPU 처리로 전환합니다. 재생이 불안정하면 :guilabel:`CPU 호환 모드` 를 "
+"시도하고 다시 시작하세요. 그래픽 드라이버가 재설정된 후에는 GPU 처리를 다시 시도하기 전에 OpenShot을 재시작하세요. 자세한 "
+"내용은 :ref:`gpu_playback_problems_ref` 를 참조하세요."
+
+#: ../preferences.rst:415
+msgid "Intel GPUs"
+msgstr "Intel GPU"
+
+#: ../preferences.rst:417
+msgid ""
+"Intel graphics can still accelerate supported effects, preview, and exports."
+" To avoid known decoding problems, OpenShot reads these videos using the "
+"CPU:"
+msgstr ""
+"Intel 그래픽은 여전히 지원되는 효과, 미리보기 및 내보내기를 가속할 수 있습니다. 알려진 디코딩 문제를 피하기 위해 "
+"OpenShot은 다음 비디오를 CPU로 읽습니다:"
+
+#: ../preferences.rst:420
+msgid "**AV1 videos** on Intel GPUs."
+msgstr "**Intel GPU에서의 AV1 비디오**."
+
+#: ../preferences.rst:421
+msgid "**Certain H.264 videos**, including some GoPro recordings."
+msgstr "**일부 GoPro 녹화를 포함한 특정 H.264 비디오**."
+
+#: ../preferences.rst:423
+msgid ""
+"These safeguards are enabled by default on Windows and Linux. Leave them "
+"enabled for normal editing; updating your driver does not turn them off. If "
+"you see green or corrupted video, follow :ref:`gpu_intel_windows_ref`."
+msgstr ""
+"이 보호 기능은 Windows와 Linux에서 기본적으로 활성화되어 있습니다. 정상적인 편집을 위해 활성 상태로 두세요; 드라이버를 "
+"업데이트해도 비활성화되지 않습니다. 녹색 또는 손상된 비디오가 보이면 :ref:`gpu_intel_windows_ref` 를 따르세요."
+
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:347
+#: ../preferences.rst:430
 msgid "Keyboard"
 msgstr "키보드"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:350
+#: ../preferences.rst:433
 msgid ""
 "This section allows you to view and customize hotkeys for various actions in"
 " the application. Here, you can assign and manage multiple shortcuts for the"
@@ -1075,7 +1206,7 @@ msgstr ""
 "수 있으며, 필요 시 기본 단축키로 복원할 수 있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:353
+#: ../preferences.rst:436
 msgid ""
 "**Assign Multiple Shortcuts**: You can assign multiple keyboard shortcuts to"
 " the same action by separating them with a pipe (``|``) delimiter. This "
@@ -1086,7 +1217,7 @@ msgstr ""
 " 동작에 필요한 만큼 단축키를 구성할 수 있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:356
+#: ../preferences.rst:439
 msgid ""
 "**Immediate Application**: No restart is required after adjusting keyboard "
 "shortcuts. Changes are applied immediately, so you can start using your "
@@ -1096,7 +1227,7 @@ msgstr ""
 "있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:359
+#: ../preferences.rst:442
 msgid ""
 "**Restore Default Shortcuts**: If needed, you can reset all keyboard "
 "shortcuts to their default settings by clicking on the :guilabel:`Restore "
@@ -1107,7 +1238,7 @@ msgstr ""
 "키보드 단축키를 기본 설정으로 재설정할 수 있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:362
+#: ../preferences.rst:445
 msgid ""
 "**Unique Shortcuts**: Each keyboard shortcut must be unique. If there are "
 "any duplicate shortcuts, they will be highlighted in **red** and will not "
@@ -1117,19 +1248,19 @@ msgstr ""
 "작동하지 않습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:366
+#: ../preferences.rst:449
 msgid ""
 "For more detailed information on how to use and customize keyboard "
 "shortcuts, see :ref:`keyboard_shortcut_ref`."
 msgstr "키보드 단축키 사용 및 사용자 지정에 대한 자세한 내용은 :ref:`keyboard_shortcut_ref` 를 참조하세요."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:369
+#: ../preferences.rst:452
 msgid "Location"
 msgstr "위치"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:373
+#: ../preferences.rst:456
 msgid ""
 "Default file path locations for saving/opening projects, importing files, "
 "and exporting videos can be configured here. This can save you time by "
@@ -1140,44 +1271,44 @@ msgstr ""
 "대화상자가 가장 적절한 시작 폴더로 기본 설정되어 시간을 절약할 수 있습니다(아래 옵션 참조)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "File Import"
 msgstr "파일 가져오기"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "Default folder to choose when importing a file"
 msgstr "파일 가져오기 시 기본 선택 폴더"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Save or Open Project"
 msgstr "프로젝트 저장 또는 열기"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Default folder to choose when saving or opening a project file"
 msgstr "프로젝트 파일 저장 또는 열기 시 기본 선택 폴더"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Video Export"
 msgstr "비디오 내보내기"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Default folder to choose when exporting a video"
 msgstr "비디오 내보내기 시 기본 선택 폴더"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Unsaved Project Assets Folder"
 msgstr "저장되지 않은 프로젝트 자산 폴더"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Folder for assets created before a project is saved (restart required)"
 msgstr "프로젝트가 저장되기 전에 생성된 자산을 위한 폴더 (재시작 필요)"
 
-#: ../doc/preferences.rst:389
+#: ../preferences.rst:472
 msgid ""
 "On Linux, the unsaved assets folder defaults to ``~/Videos/.openshot-tmp`` "
 "when ``~/Videos`` exists and the hidden child folder is writable. Otherwise,"
@@ -1195,71 +1326,69 @@ msgstr ""
 "프로젝트나 충돌 복구에 필요한 미디어가 포함될 수 있으므로, 일반적인 일회성 캐시 데이터처럼 폴더를 삭제하지 마십시오."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:401
+#: ../preferences.rst:484
 msgid "Values"
 msgstr "값"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid "**Recent Folder**"
 msgstr "** 최근 폴더**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid ""
 "The last folder used for this same operation. Project folders, Import "
 "folders, and Export folders are tracked separately."
 msgstr "이와 동일한 작업에 마지막으로 사용된 폴더입니다. 프로젝트 폴더, 가져오기 폴더, 내보내기 폴더는 별도로 추적됩니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid "**Project Folder**"
 msgstr "** 프로젝트 폴더**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid ""
 "The current project folder (or the user's home folder, if the project is not"
 " yet saved)"
 msgstr "현재 프로젝트 폴더(프로젝트가 아직 저장되지 않은 경우 사용자의 홈 폴더)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:410
+#: ../preferences.rst:493
 msgid "Advanced"
 msgstr "고급"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:414
+#: ../preferences.rst:497
 msgid "The Advanced tab includes ComfyUI integration and debugging options."
 msgstr "고급 탭에는 ComfyUI 통합 및 디버깅 옵션이 포함되어 있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:423
+#: ../preferences.rst:506
 msgid "Comfy UI URL"
 msgstr "Comfy UI URL"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:424
+#: ../preferences.rst:507
 msgid "``http://127.0.0.1:8188``"
 msgstr "``http://127.0.0.1:8188``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:425
+#: ../preferences.rst:508
 msgid "URL of your local or remote ComfyUI server"
 msgstr "로컬 또는 원격 ComfyUI 서버의 URL"
 
-#: ../doc/preferences.rst:426
+#: ../preferences.rst:509
 msgid "User Interface Debug Logging"
 msgstr "사용자 인터페이스 디버그 로깅"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:427 ../doc/preferences.rst:430
-#: ../doc/preferences.rst:436
-#, fuzzy
+#: ../preferences.rst:510 ../preferences.rst:513 ../preferences.rst:519
 msgid "Disabled"
-msgstr "활성화됨"
+msgstr "비활성화됨"
 
-#: ../doc/preferences.rst:428
+#: ../preferences.rst:511
 msgid ""
 "Record interface and project details in ``openshot-qt.log``. The matching "
 "``--debug-ui`` (or ``--debug``) argument enables these details for one "
@@ -1269,11 +1398,11 @@ msgstr ""
 "``--debug``) 인수는 터미널 출력 포함하여 한 번의 실행에 대해 이 세부 정보를 활성화합니다. :ref:`logging_ref`"
 " 를 참조하십시오."
 
-#: ../doc/preferences.rst:429
+#: ../preferences.rst:512
 msgid "Video & Audio Engine Debug Logging"
 msgstr "비디오 및 오디오 엔진 디버그 로깅"
 
-#: ../doc/preferences.rst:431
+#: ../preferences.rst:514
 msgid ""
 "Record video and audio processing details in ``libopenshot.log``. The "
 "matching ``--debug-engine`` argument enables these details for one launch, "
@@ -1285,56 +1414,56 @@ msgstr ""
 ":ref:`logging_ref` 를 참조하십시오."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:432
+#: ../preferences.rst:515
 msgid "Send Anonymous Metrics and Errors"
 msgstr "익명 메트릭 및 오류 전송"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:434
+#: ../preferences.rst:517
 msgid "Send anonymous telemetry and error reports"
 msgstr "익명 원격 측정 및 오류 보고서 전송"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:435
+#: ../preferences.rst:518
 msgid "Show Playback Performance (FPS)"
 msgstr "재생 성능(FPS) 표시"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:437
+#: ../preferences.rst:520
 msgid "Display live FPS in preview playback"
 msgstr "미리보기 재생 중 실시간 FPS 표시"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:438
+#: ../preferences.rst:521
 msgid "Show Export Dialog when Finished"
 msgstr "내보내기 완료 시 대화상자 표시"
 
-#: ../doc/preferences.rst:440
+#: ../preferences.rst:523
 msgid ""
 "Display the Export Video window when export completes, with a summary of the"
 " result. See :ref:`export_complete_ref`."
 msgstr ""
-"내보내기가 완료되면 결과 요약과 함께 내보내기 비디오 창을 표시합니다. :ref:`export_complete_ref`\\ 를 "
+"내보내기가 완료되면 결과 요약과 함께 내보내기 비디오 창을 표시합니다. :ref:`export_complete_ref` \\ 를 "
 "참조하세요."
 
-#: ../doc/preferences.rst:441
+#: ../preferences.rst:524
 msgid "Celebrate Exports"
 msgstr "내보내기 축하하기"
 
-#: ../doc/preferences.rst:442
+#: ../preferences.rst:525
 msgid "First Export"
 msgstr "첫 번째 내보내기"
 
-#: ../doc/preferences.rst:443
+#: ../preferences.rst:526
 msgid ""
 "Show a burst of confetti when an export succeeds: on the ``First Export`` "
 "only, on ``Every Export``, or ``Never``"
 msgstr ""
-"내보내기가 성공할 때 폭죽을 보여줍니다: ``첫 번째 내보내기``\\ 에서만, ``모든 내보내기``\\ 에서, 또는 ``절대`` 표시하지"
-" 않음"
+"내보내기가 성공할 때 폭죽을 보여줍니다: ``첫 번째 내보내기`` \\ 에서만, ``모든 내보내기`` \\ 에서, 또는 ``절대`` "
+"표시하지 않음"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:445
+#: ../preferences.rst:528
 msgid ""
 "The ComfyUI **Check** button updates an inline status icon: green checkmark "
 "for success, red icon for failure. If OpenShot cannot reach this server, AI "
@@ -1346,12 +1475,12 @@ msgstr ""
 ":ref:`ai_ref` 를 참조하세요."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:452
+#: ../preferences.rst:535
 msgid "Reset (Default Values)"
 msgstr "재설정 (기본값)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:454
+#: ../preferences.rst:537
 msgid ""
 "To reset **all** preferences to their default values, please delete the "
 "``openshot.settings`` file and re-launch OpenShot. The settings file can be "
@@ -1366,7 +1495,7 @@ msgstr ""
 " 다시 실행하면 기본값으로 누락된 ``openshot.settings`` 파일이 생성됩니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:459
+#: ../preferences.rst:542
 msgid ""
 "Optionally, you can delete the entire ``.openshot_qt/`` folder and re-launch"
 " OpenShot. However, please make a **backup** of any customized folders: "
@@ -1380,7 +1509,7 @@ msgstr ""
 " 복사본이 포함되어 있습니다."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:464
+#: ../preferences.rst:547
 msgid ""
 "Deleting the ``.openshot_qt/`` folder is the quickest method to restore "
 "OpenShot preferences and settings to their Default values (i.e. also called "
@@ -1394,6 +1523,188 @@ msgstr ""
 "생성합니다. OpenShot의 ** 클린 설치** 에 대한 자세한 내용은 ` 단계별 가이드 "
 "<https://github.com/OpenShot/openshot-qt/wiki/Clean-Installation-of-"
 "OpenShot>`_ 를 참조하세요."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "To recover a corrupt or broken ``*.osp`` project file, use the "
+#~ ":guilabel:`File->Recovery` menu on the main window after opening your "
+#~ "project. If available, a list of matching project versions from the recovery"
+#~ " folder are listed in chronological order (most recent one at the top). This"
+#~ " will automatically rename your current project file to ``{project-"
+#~ "name}-{time}-backup.osp``, and replace it with the recovery project file. "
+#~ "You can repeat this process until you find the correct recovery project. "
+#~ "NOTE: If for some unexpected reason the recovery process fails, you can "
+#~ "always rename the \"-backup.osp\" file to the original project file name to "
+#~ "restore it."
+#~ msgstr ""
+#~ "손상되거나 깨진 ``*.osp`` 프로젝트 파일을 복구하려면 프로젝트를 연 후 메인 창의 :guilabel:` 파일->복구` 메뉴를 "
+#~ "사용하세요. 가능하면 복구 폴더에서 일치하는 프로젝트 버전 목록이 시간순(최신이 위)으로 표시됩니다. 이 과정은 현재 프로젝트 파일 "
+#~ "이름을 자동으로 ``{project-name}-{time}-backup.osp`` 로 변경하고 복구 프로젝트 파일로 교체합니다. 올바른 "
+#~ "복구 프로젝트를 찾을 때까지 이 과정을 반복할 수 있습니다. 참고: 예상치 못한 이유로 복구 과정이 실패하면 \"-backup.osp\""
+#~ " 파일 이름을 원래 프로젝트 파일 이름으로 변경하여 복원할 수 있습니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Cache settings can be adjusted to make real-time playback faster or less CPU"
+#~ " intensive. The cache is used to store image and audio data for each frame "
+#~ "of video requested. The more frames that are cached, the smoother the real-"
+#~ "time playback will be. However, the more that needs to be cached requires "
+#~ "more CPU to generate the cache. There is a balance, and the default settings"
+#~ " provide a generally sane set of cache values, which should allow most "
+#~ "computers to playback video and audio smoothly. See :ref:`playback_ref`."
+#~ msgstr ""
+#~ "캐시 설정은 실시간 재생을 더 빠르게 하거나 CPU 사용량을 줄이도록 조정할 수 있습니다. 캐시는 요청된 각 비디오 프레임의 이미지 및 "
+#~ "오디오 데이터를 저장하는 데 사용됩니다. 캐시된 프레임이 많을수록 실시간 재생이 더 부드러워집니다. 그러나 캐시할 데이터가 많을수록 캐시"
+#~ " 생성에 더 많은 CPU가 필요합니다. 균형이 필요하며 기본 설정은 대부분의 컴퓨터가 비디오와 오디오를 원활하게 재생할 수 있도록 적절한"
+#~ " 캐시 값을 제공합니다. 자세한 내용은 :ref:`playback_ref` 를 참조하세요."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Choose between Memory or Disk caching (memory caching is preferred). Disk "
+#~ "caching writes image data to the hard disk for later retrieving, and works "
+#~ "best with an SSD."
+#~ msgstr ""
+#~ "메모리 캐시 또는 디스크 캐시 중에서 선택하세요(메모리 캐시 권장). 디스크 캐시는 이미지 데이터를 하드 디스크에 저장하여 나중에 "
+#~ "불러오며, SSD에서 가장 잘 작동합니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "How many MB are set aside for cache related data. Larger numbers are not "
+#~ "always better, since it takes more CPU to generate more frames to fill the "
+#~ "cache."
+#~ msgstr ""
+#~ "캐시 관련 데이터에 할당된 MB 수입니다. 더 큰 숫자가 항상 좋은 것은 아니며, 캐시를 채우기 위해 더 많은 프레임을 생성하려면 더 "
+#~ "많은 CPU가 필요합니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Minimum # of frames that must be cached before playback begins. The larger "
+#~ "the #, the larger the wait before playback begins."
+#~ msgstr "재생이 시작되기 전에 캐시되어야 하는 최소 프레임 수입니다. 숫자가 클수록 재생 시작 전 대기 시간이 길어집니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Maximum # of frames that can be cached during playback (in front of the "
+#~ "playhead). The larger the #, the more CPU is required to cache ahead - vs "
+#~ "display the already cached frames."
+#~ msgstr ""
+#~ "재생 중에 캐시할 수 있는 최대 프레임 수(플레이헤드 앞). 숫자가 클수록 미리 캐시하는 데 더 많은 CPU가 필요하며, 이미 캐시된 "
+#~ "프레임을 표시하는 것과 대비됩니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Between 0.0 and 1.0. This represents how much % we cache ahead of the "
+#~ "playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
+#~ "playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+#~ msgstr ""
+#~ "0.0과 1.0 사이의 값입니다. 플레이헤드 앞을 얼마나 캐시할지 백분율로 나타냅니다. 예를 들어, 0.5는 플레이헤드 뒤 50%와 앞 "
+#~ "50%를 캐시하며, 0.8은 뒤 20%와 앞 80%를 캐시합니다."
+
+# Translated with gpt-4.1-mini
+#, fuzzy
+#~ msgid ""
+#~ "This is an override on the total allowed frames that can be cached by our "
+#~ "caching thread. It defaults to 900 frames, but even if you give a huge "
+#~ "amount of RAM to OpenShot's cache size, this will override the max # of "
+#~ "frames cached. The reason is... sometimes when the preview window is very "
+#~ "small, and the cache size is set very high, OpenShot might calculate that we"
+#~ " can cache 30,000 frames, or something silly which will take a huge amount "
+#~ "of CPU, lagging the system. This setting is designed to clamp the upper "
+#~ "limit of the cache to something reasonable... even on systems that give "
+#~ "OpenShot huge amounts of RAM to work with."
+#~ msgstr ""
+#~ "이 설정은 캐싱 스레드가 캐시할 수 있는 총 프레임 수를 재정의합니다. 기본값은 600프레임이지만, OpenShot 캐시 크기에 많은 "
+#~ "RAM을 할당해도 이 설정이 최대 캐시 프레임 수를 제한합니다. 이유는 미리보기 창이 매우 작고 캐시 크기가 매우 클 때, "
+#~ "OpenShot이 30,000프레임 등 과도한 수치를 계산하여 많은 CPU를 사용해 시스템이 느려질 수 있기 때문입니다. 이 설정은 "
+#~ "OpenShot에 많은 RAM이 할당된 시스템에서도 캐시의 상한을 합리적으로 제한하도록 설계되었습니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot's default cache settings now target a balanced preview experience: "
+#~ "roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
+#~ " and **900** max frames. In practice, this improves scrubbing and seek "
+#~ "behavior while reducing stale preview frames on slower systems."
+#~ msgstr ""
+#~ "OpenShot의 기본 캐시 설정은 이제 균형 잡힌 미리보기 경험을 목표로 합니다: 재생 헤드 뒤와 앞을 각각 약 **50%**, "
+#~ "**768 MB** 캐시 메모리, 최대 **900** 프레임. 실제로 이는 느린 시스템에서 스크러빙 및 탐색 동작을 개선하고 오래된 "
+#~ "미리보기 프레임을 줄입니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please keep in mind that GPU hardware acceleration is experimental at the "
+#~ "moment. OpenShot supports both decoding and encoding acceleration. For more "
+#~ "information take a look at our `Github HW-ACCEL Doc "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "NOTE: On systems with older graphics cards, hardware acceleration may not "
+#~ "always be faster than CPU encoding."
+#~ msgstr ""
+#~ "GPU 하드웨어 가속은 현재 실험 단계임을 유의하세요. OpenShot은 디코딩과 인코딩 가속을 모두 지원합니다. 자세한 내용은 "
+#~ "`Github HW-ACCEL 문서 "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_ 를 "
+#~ "참고하세요. 참고: 구형 그래픽 카드가 장착된 시스템에서는 하드웨어 가속이 항상 CPU 인코딩보다 빠르지 않을 수 있습니다."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Mode"
+#~ msgstr "하드웨어 디코더 모드"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
+#~ "the selected decoder mode."
+#~ msgstr "사용할 하드웨어 디코딩 백엔드를 선택하세요. 선택한 디코더 모드를 확인하려면 :guilabel:`Test` 를 사용하세요."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Graphics Card"
+#~ msgstr "하드웨어 디코더 그래픽 카드"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware decoding."
+#~ msgstr "하드웨어 디코딩에 사용할 GPU 장치를 선택하세요."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Encoder Graphics Card"
+#~ msgstr "하드웨어 인코더 그래픽 카드"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware encoding."
+#~ msgstr "하드웨어 인코딩에 사용할 GPU 장치를 선택하세요."
+
+# Translated with gpt-4.1-mini
+#~ msgid "OMP Threads"
+#~ msgstr "OMP 스레드"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Number of OpenMP worker threads used by performance-sensitive processing."
+#~ msgstr "성능에 민감한 처리에 사용되는 OpenMP 작업자 스레드 수."
+
+# Translated with gpt-4.1-mini
+#~ msgid "FFmpeg Threads"
+#~ msgstr "FFmpeg 스레드"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Number of FFmpeg threads used for decoding/encoding."
+#~ msgstr "디코딩/인코딩에 사용되는 FFmpeg 스레드 수."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Width (0 = Default)"
+#~ msgstr "하드웨어 디코더 최대 너비 (0 = 기본값)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum width for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr "하드웨어 디코딩에 대한 선택적 최대 너비입니다. 명시적 제한이 없으려면 ``0`` 을 사용하세요."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Height (0 = Default)"
+#~ msgstr "하드웨어 디코더 최대 높이 (0 = 기본값)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum height for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr "하드웨어 디코딩에 대한 선택적 최대 높이입니다. 명시적 제한이 없으려면 ``0`` 을 사용하세요."
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:23
+#: ../preferences.rst:23
 msgid "Preferences"
 msgstr "Tùy chọn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:25
+#: ../preferences.rst:25
 msgid ""
 "The Preferences window contains many important settings and configuration "
 "options for OpenShot. They can be found in the top menu under "
@@ -38,7 +38,7 @@ msgstr ""
 "được áp dụng."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:29
+#: ../preferences.rst:29
 msgid ""
 "NOTE: Some features such as `Animated Titles` and `external SVG editing` "
 "require setting the paths for **Blender** and **Inkscape** under the General"
@@ -51,12 +51,12 @@ msgstr ""
 "cài đặt âm thanh trong tab Xem trước."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:36
+#: ../preferences.rst:36
 msgid "General"
 msgstr "Chung"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:40
+#: ../preferences.rst:40
 msgid ""
 "The General tab of the Preferences window allows you to modify the settings "
 "that apply to OpenShot as a whole."
@@ -65,70 +65,63 @@ msgstr ""
 "cho toàn bộ OpenShot."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:46 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:191
-#: ../doc/preferences.rst:248 ../doc/preferences.rst:295
-#: ../doc/preferences.rst:325 ../doc/preferences.rst:381
-#: ../doc/preferences.rst:420
+#: ../preferences.rst:46 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:195 ../preferences.rst:252 ../preferences.rst:335
+#: ../preferences.rst:370 ../preferences.rst:464 ../preferences.rst:503
 msgid "Setting"
 msgstr "Thiết lập"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:47 ../doc/preferences.rst:50
-#: ../doc/preferences.rst:109 ../doc/preferences.rst:111
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:172
-#: ../doc/preferences.rst:192 ../doc/preferences.rst:248
-#: ../doc/preferences.rst:421
+#: ../preferences.rst:47 ../preferences.rst:50 ../preferences.rst:109
+#: ../preferences.rst:112 ../preferences.rst:171 ../preferences.rst:173
+#: ../preferences.rst:196 ../preferences.rst:252 ../preferences.rst:504
 msgid "Default"
 msgstr "Mặc định"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:48 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:193
-#: ../doc/preferences.rst:295 ../doc/preferences.rst:326
-#: ../doc/preferences.rst:381 ../doc/preferences.rst:401
-#: ../doc/preferences.rst:422
+#: ../preferences.rst:48 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:197 ../preferences.rst:335 ../preferences.rst:371
+#: ../preferences.rst:464 ../preferences.rst:484 ../preferences.rst:505
 msgid "Description"
 msgstr "Mô tả"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:49
+#: ../preferences.rst:49
 msgid "Language"
 msgstr "Ngôn ngữ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:51
+#: ../preferences.rst:51
 msgid "Choose your preferred language for OpenShot menus and windows"
 msgstr "Chọn ngôn ngữ ưa thích cho menu và cửa sổ của OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:52
+#: ../preferences.rst:52
 msgid "Default Theme"
 msgstr "Giao diện Mặc định"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:53
+#: ../preferences.rst:53
 msgid "Cosmic Dusk"
 msgstr "Hoàng Hôn Vũ Trụ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:54
-#, fuzzy
+#: ../preferences.rst:54
 msgid "Choose your theme for OpenShot"
-msgstr "Chọn giao diện cho OpenShot, bao gồm Sáng, Tối hoặc Không"
+msgstr "Chọn chủ đề cho OpenShot của bạn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:55
+#: ../preferences.rst:55
 msgid "User Interface Scale"
 msgstr "Tỷ lệ giao diện người dùng"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:56
+#: ../preferences.rst:56
 msgid "100%"
 msgstr "100%"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:57
+#: ../preferences.rst:57
 msgid ""
 "Choose a preset UI scaling factor for larger or smaller interface elements"
 msgstr ""
@@ -136,60 +129,57 @@ msgstr ""
 " giao diện"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:58
-#, fuzzy
+#: ../preferences.rst:58
 msgid "Default Profile"
-msgstr "Hồ sơ Video Mặc định"
+msgstr "Hồ sơ Mặc định"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:59
-#, fuzzy
+#: ../preferences.rst:59
 msgid "HD 720p 30 fps"
-msgstr "HD 720P 30 fps"
+msgstr "HD 720p 30 fps"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:60
-#, fuzzy
+#: ../preferences.rst:60
 msgid "Select the default profile for new projects and exports"
-msgstr "Chọn hồ sơ cho mặc định Xem trước và Xuất"
+msgstr "Chọn hồ sơ mặc định cho dự án và xuất mới"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:61
+#: ../preferences.rst:61
 msgid "Blender Command (path)"
 msgstr "Lệnh Blender (đường dẫn)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:62
+#: ../preferences.rst:62
 msgid "blender"
 msgstr "blender"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:63
+#: ../preferences.rst:63
 msgid "The path to the binary for Blender (version 5.0+)"
 msgstr "Đường dẫn đến tệp thực thi của Blender (phiên bản 5.0 trở lên)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:64
+#: ../preferences.rst:64
 msgid "Advanced Title Editor (path)"
 msgstr "Trình chỉnh sửa Tiêu đề Nâng cao (đường dẫn)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:65
+#: ../preferences.rst:65
 msgid "inkscape"
 msgstr "inkscape"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:66
+#: ../preferences.rst:66
 msgid "The path to the binary for Inkscape"
 msgstr "Đường dẫn đến tệp thực thi của Inkscape"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:69
+#: ../preferences.rst:69
 msgid "Themes"
 msgstr "Giao diện"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:70
+#: ../preferences.rst:70
 msgid ""
 "OpenShot comes with 3 standard themes, which change the look and feel of the"
 " program."
@@ -198,8 +188,7 @@ msgstr ""
 "của chương trình."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:72
-#, fuzzy
+#: ../preferences.rst:72
 msgid ""
 "**Cosmic Dusk:** [Default Theme] A bluish theme with a more modern UI "
 "design, enhancing the visual aesthetics of the editor. This theme features "
@@ -207,14 +196,14 @@ msgid ""
 "feel. It combines modern aesthetics with functionality, offering a fresh and"
 " visually appealing workspace for video editing."
 msgstr ""
-"**Cosmic Dusk:** Giao diện màu xanh lam với thiết kế UI hiện đại hơn, nâng "
-"cao thẩm mỹ hình ảnh của trình chỉnh sửa. Giao diện này có các sắc thái xanh"
-" và tím, mang lại cảm giác đương đại và năng động. Nó kết hợp thẩm mỹ hiện "
-"đại với tính năng, tạo ra không gian làm việc tươi mới và hấp dẫn cho chỉnh "
-"sửa video."
+"**Cosmic Dusk:** [Chủ đề Mặc định] Một chủ đề màu xanh lam với thiết kế giao"
+" diện người dùng hiện đại hơn, nâng cao thẩm mỹ hình ảnh của trình chỉnh "
+"sửa. Chủ đề này có các sắc thái xanh và tím, mang lại giao diện hiện đại và "
+"năng động. Nó kết hợp thẩm mỹ hiện đại với chức năng, cung cấp không gian "
+"làm việc tươi mới và hấp dẫn cho chỉnh sửa video."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:73
+#: ../preferences.rst:73
 msgid ""
 "**Humanity Dark:** A dark theme with dark gray tones, providing a modern and"
 " sleek look. This theme is designed for users who prefer working in low-"
@@ -229,7 +218,7 @@ msgstr ""
 "phiên chỉnh sửa kéo dài."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:74
+#: ../preferences.rst:74
 msgid ""
 "**Retro:** A light theme that offers a classic and clean appearance. This "
 "theme uses light gray and white tones, making it ideal for users who prefer "
@@ -242,12 +231,12 @@ msgstr ""
 "mắt, đặc biệt trong môi trường có ánh sáng tốt."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:79
+#: ../preferences.rst:79
 msgid "Restoring Defaults"
 msgstr "Khôi phục Mặc định"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:80
+#: ../preferences.rst:80
 msgid ""
 "In OpenShot, each preferences category (or tab) in the Preferences window "
 "has a **Restore Defaults** button that allows you to easily reset the values"
@@ -262,7 +251,7 @@ msgstr ""
 "chỉnh khác."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:84
+#: ../preferences.rst:84
 msgid ""
 "**Where to Find the Restore Defaults Button:** Each category or tab in the "
 "Preferences window has a **Restore Defaults** button located in the bottom "
@@ -276,7 +265,7 @@ msgstr ""
 "nút sẽ hiển thị **Khôi phục Mặc định: Bàn phím**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:89
+#: ../preferences.rst:89
 msgid ""
 "**How It Works:** Only the settings in the currently selected category will "
 "be restored to their default values. This selective restoration makes it "
@@ -287,7 +276,7 @@ msgstr ""
 "lại một số tùy chọn mà không ảnh hưởng đến các phần khác."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:93
+#: ../preferences.rst:93
 msgid ""
 "**Tip for Beginners:** - If you're not sure about a change you've made in a "
 "particular category, don’t hesitate to use the **Restore Defaults** button. "
@@ -300,11 +289,11 @@ msgstr ""
 "danh mục đó mà không ảnh hưởng đến toàn bộ cấu hình của bạn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:99
+#: ../preferences.rst:99
 msgid "Timeline"
 msgstr "Dòng Thời Gian"
 
-#: ../doc/preferences.rst:103
+#: ../preferences.rst:103
 msgid ""
 "The Timeline tab controls default timeline behavior and clip/transition "
 "insertion defaults."
@@ -312,95 +301,105 @@ msgstr ""
 "Tab Dòng thời gian điều khiển hành vi mặc định của dòng thời gian và các mặc"
 " định chèn clip/chuyển tiếp."
 
-#: ../doc/preferences.rst:111 ../doc/preferences.rst:128
+#: ../preferences.rst:111
+msgid "Default Number of Tracks"
+msgstr "Số Lượng Track Mặc định"
+
+#: ../preferences.rst:111
+msgid "5"
+msgstr "5"
+
+#: ../preferences.rst:111
+msgid "Number of tracks in a new project"
+msgstr "Số lượng track trong dự án mới"
+
+#: ../preferences.rst:112 ../preferences.rst:129
 msgid "Track Size"
 msgstr "Kích thước đường dẫn"
 
-#: ../doc/preferences.rst:111
+#: ../preferences.rst:112
 msgid "Theme-specific track sizing: Minimal, Compact, Default, or Relaxed"
 msgstr ""
 "Kích thước đường dẫn theo chủ đề: Tối thiểu, Gọn gàng, Mặc định hoặc Thoải "
 "mái"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail Style"
 msgstr "Kiểu Ảnh Thu Nhỏ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Entire Clip"
 msgstr "Toàn Bộ Clip"
 
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail density for the timeline"
 msgstr "Mật độ hình thu nhỏ cho dòng thời gian"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Image Length (seconds)"
 msgstr "Độ dài Hình ảnh (giây)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113 ../doc/preferences.rst:114
+#: ../preferences.rst:114 ../preferences.rst:115
 msgid "10.00"
 msgstr "10.00"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Default duration for still images added to the timeline"
 msgstr "Thời lượng mặc định cho hình ảnh tĩnh được thêm vào dòng thời gian"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
-#, fuzzy
+#: ../preferences.rst:115
 msgid "Transition Length (seconds)"
-msgstr "Độ dài Hình ảnh (giây)"
+msgstr "Độ dài Chuyển cảnh (giây)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
+#: ../preferences.rst:115
 msgid "Default duration for newly added transitions"
 msgstr "Thời lượng mặc định cho các chuyển tiếp mới được thêm"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Waveform Samples (per second)"
 msgstr "Mẫu dạng sóng (mỗi giây)"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "200"
 msgstr "200"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Detail stored for new peak/RMS timeline waveforms (20–400)"
 msgstr ""
 "Chi tiết lưu trữ cho dạng sóng đỉnh/RMS mới trên dòng thời gian (20–400)"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Auto Keyframes on Startup"
 msgstr "Tự động tạo khung chính khi khởi động"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:116 ../doc/preferences.rst:117
-#: ../doc/preferences.rst:250 ../doc/preferences.rst:433
-#: ../doc/preferences.rst:439
+#: ../preferences.rst:117 ../preferences.rst:118 ../preferences.rst:254
+#: ../preferences.rst:516 ../preferences.rst:522
 msgid "Enabled"
 msgstr "Đã bật"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Start OpenShot with automatic keyframing enabled"
 msgstr "Khởi động OpenShot với tính năng tự động tạo khung chính được bật"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Auto-Transition (overlap clips)"
 msgstr "Chuyển tiếp Tự động (chồng clip)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Automatically create transitions when clips overlap"
 msgstr "Tự động tạo chuyển tiếp khi các clip chồng lên nhau"
 
-#: ../doc/preferences.rst:120
+#: ../preferences.rst:121
 msgid ""
 "**Auto Keyframes on Startup** chooses whether your edits automatically "
 "create keyframes when OpenShot opens. Turn it off if you prefer to place "
@@ -414,7 +413,7 @@ msgstr ""
 "có thể sử dụng nút Tự động tạo khung chính trên dòng thời gian để chuyển chế"
 " độ khi chỉnh sửa mà không thay đổi tùy chọn khởi động."
 
-#: ../doc/preferences.rst:130
+#: ../preferences.rst:131
 msgid ""
 "Choose **Preferences → Timeline → Track Size** to control how many tracks "
 "fit vertically in the timeline:"
@@ -422,7 +421,7 @@ msgstr ""
 "Chọn **Tùy chọn → Dòng thời gian → Kích thước đường dẫn** để điều chỉnh số "
 "lượng đường dẫn vừa hiển thị theo chiều dọc trên dòng thời gian:"
 
-#: ../doc/preferences.rst:133
+#: ../preferences.rst:134
 msgid ""
 "**Minimal:** Fit the most tracks on screen, useful for large projects with "
 "many video, audio, and overlay layers."
@@ -430,7 +429,7 @@ msgstr ""
 "**Tối thiểu:** Hiển thị nhiều đường dẫn nhất trên màn hình, hữu ích cho các "
 "dự án lớn với nhiều lớp video, âm thanh và lớp phủ."
 
-#: ../doc/preferences.rst:135
+#: ../preferences.rst:136
 msgid ""
 "**Compact:** Show more tracks while leaving a little more room for clip "
 "content and track controls than Minimal."
@@ -438,7 +437,7 @@ msgstr ""
 "**Gọn gàng:** Hiển thị nhiều đường dẫn hơn trong khi vẫn để lại nhiều không "
 "gian hơn cho nội dung clip và điều khiển đường dẫn so với Tối thiểu."
 
-#: ../doc/preferences.rst:137
+#: ../preferences.rst:138
 msgid ""
 "**Default:** Use the theme's original track height, matching the layout "
 "before changing this preference."
@@ -446,7 +445,7 @@ msgstr ""
 "**Mặc định:** Sử dụng chiều cao đường dẫn gốc của chủ đề, phù hợp với bố cục"
 " trước khi thay đổi tùy chọn này."
 
-#: ../doc/preferences.rst:139
+#: ../preferences.rst:140
 msgid ""
 "**Relaxed:** Give clips, thumbnails, and controls more vertical room when "
 "working with fewer tracks."
@@ -454,7 +453,7 @@ msgstr ""
 "**Thoải mái:** Cung cấp nhiều không gian theo chiều dọc hơn cho clip, hình "
 "thu nhỏ và điều khiển khi làm việc với ít đường dẫn hơn."
 
-#: ../doc/preferences.rst:142
+#: ../preferences.rst:143
 msgid ""
 "Sizes are theme-specific; Cosmic Dusk offers the shortest Minimal tracks. "
 "Track gaps, clip and transition heights, and keyframe panel rows adapt with "
@@ -466,7 +465,7 @@ msgstr ""
 "cùng các hàng bảng khung chính sẽ điều chỉnh theo kích thước đã chọn. Tối "
 "thiểu và Gọn gàng đặt điều khiển đường dẫn bên cạnh tên đường dẫn."
 
-#: ../doc/preferences.rst:146
+#: ../preferences.rst:147
 msgid ""
 "Changes take effect immediately without restarting OpenShot. This is an "
 "application preference: it changes the timeline display, not your project's "
@@ -478,7 +477,7 @@ msgstr ""
 "đến clip dự án hoặc video xuất ra. Chọn **Mặc định** bất cứ lúc nào để khôi "
 "phục kích thước gốc của chủ đề hiện tại."
 
-#: ../doc/preferences.rst:151
+#: ../preferences.rst:152
 msgid ""
 "Try Minimal or Compact to compare layers with less vertical scrolling. Use "
 "Relaxed when you want larger thumbnails. Track Size changes vertical space; "
@@ -492,11 +491,11 @@ msgstr ""
 " bố hình thu nhỏ dọc theo mỗi clip."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:159
+#: ../preferences.rst:160
 msgid "Preview"
 msgstr "Xem trước"
 
-#: ../doc/preferences.rst:163
+#: ../preferences.rst:164
 msgid ""
 "The Preview tab of the Preferences window controls real-time preview audio "
 "behavior, including device selection, sample rate, channels, buffering, and "
@@ -507,82 +506,84 @@ msgstr ""
 "phát."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Playback Audio Device"
 msgstr "Thiết bị Âm thanh Phát lại"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Audio output device used during preview playback"
 msgstr "Thiết bị xuất âm thanh sử dụng trong khi phát xem trước"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
+#: ../preferences.rst:174
 msgid "Default Audio Sample Rate"
 msgstr "Tần số Mẫu Âm thanh Mặc định"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "48000"
-msgstr "44100"
+msgstr "48000"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "Default preview sample rate"
-msgstr "Tần số Mẫu Âm thanh Mặc định"
+msgstr "Tốc độ mẫu xem trước mặc định"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default Audio Channels"
 msgstr "Kênh Âm thanh Mặc định"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Stereo (2 Channel)"
 msgstr "Âm thanh nổi (2 kênh)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default preview channel layout"
 msgstr "Bố cục kênh xem trước mặc định"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Playback Audio Buffer Size"
 msgstr "Kích thước Bộ đệm Âm thanh Phát lại"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "512"
 msgstr "512"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Audio samples buffered before playback begins (128 to 4096)"
 msgstr "Số mẫu âm thanh được đệm trước khi bắt đầu phát (128 đến 4096)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Volume"
 msgstr "Âm lượng"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "75"
 msgstr "75"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Preview playback volume percentage"
 msgstr "Phần trăm âm lượng phát xem trước"
 
-#: ../doc/preferences.rst:182
+#: ../preferences.rst:183
 msgid "Optimize"
 msgstr "Tối ưu hóa"
 
-#: ../doc/preferences.rst:184
+#: ../preferences.rst:-1
+msgid "Optimize preferences for creating smaller preview copies"
+msgstr "Tối ưu hóa tùy chọn để tạo bản sao xem trước nhỏ hơn"
+
+#: ../preferences.rst:188
 msgid ""
 "The Optimize tab controls automatic suggestions and the smaller preview "
 "copies used for smoother editing. Original files and export quality stay "
@@ -591,15 +592,15 @@ msgstr ""
 "Tab Tối ưu hóa điều khiển các đề xuất tự động và các bản sao xem trước nhỏ "
 "hơn dùng để chỉnh sửa mượt mà hơn. Tệp gốc và chất lượng xuất giữ nguyên."
 
-#: ../doc/preferences.rst:194
+#: ../preferences.rst:198
 msgid "Auto-Optimize"
 msgstr "Tự động tối ưu hóa"
 
-#: ../doc/preferences.rst:195
+#: ../preferences.rst:199
 msgid "Ask"
 msgstr "Hỏi"
 
-#: ../doc/preferences.rst:196
+#: ../preferences.rst:200
 msgid ""
 "Choose Ask, Always, or Never as the default for projects without a saved "
 "Auto-Optimize choice."
@@ -607,15 +608,15 @@ msgstr ""
 "Chọn Hỏi, Luôn luôn hoặc Không bao giờ làm mặc định cho các dự án chưa lưu "
 "lựa chọn Tự động tối ưu hóa."
 
-#: ../doc/preferences.rst:197
+#: ../preferences.rst:201
 msgid "Auto-Optimize Threshold"
 msgstr "Ngưỡng Tự động tối ưu hóa"
 
-#: ../doc/preferences.rst:198
+#: ../preferences.rst:202
 msgid "200 ms"
 msgstr "200 ms"
 
-#: ../doc/preferences.rst:199
+#: ../preferences.rst:203
 msgid ""
 "Videos qualify when their first thumbnail frame takes longer than this to "
 "generate. Lower values include more videos; higher values include fewer."
@@ -625,44 +626,44 @@ msgstr ""
 "bao gồm ít video hơn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:200
+#: ../preferences.rst:204
 msgid "Concurrent Optimize Jobs"
 msgstr "Công việc Tối ưu Đồng thời"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:201
+#: ../preferences.rst:205
 msgid "2"
 msgstr "2"
 
-#: ../doc/preferences.rst:202
+#: ../preferences.rst:206
 msgid "Number of videos OpenShot can optimize at the same time."
 msgstr "Số lượng video mà OpenShot có thể tối ưu hóa cùng lúc."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:203
+#: ../preferences.rst:207
 msgid "Optimized Preview Resolution"
 msgstr "Độ phân giải Xem trước Tối ưu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:204
+#: ../preferences.rst:208
 msgid "1280x720"
 msgstr "1280x720"
 
-#: ../doc/preferences.rst:205
+#: ../preferences.rst:209
 msgid "Maximum resolution used for optimized preview copies."
 msgstr "Độ phân giải tối đa dùng cho các bản sao xem trước đã tối ưu hóa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:206
+#: ../preferences.rst:210
 msgid "Thumbnail Preload Rate / second"
 msgstr "Tốc độ Tải trước Hình thu nhỏ / giây"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:207
+#: ../preferences.rst:211
 msgid "4"
 msgstr "4"
 
-#: ../doc/preferences.rst:208
+#: ../preferences.rst:212
 msgid ""
 "Number of thumbnail preview frames per second pre-generated while optimizing"
 " a video."
@@ -670,11 +671,11 @@ msgstr ""
 "Số khung hình xem trước thu nhỏ mỗi giây được tạo trước khi tối ưu hóa "
 "video."
 
-#: ../doc/preferences.rst:210
+#: ../preferences.rst:214
 msgid "The :guilabel:`Auto-Optimize` choices work as follows:"
 msgstr "Các lựa chọn :guilabel:`Tự động tối ưu hóa` hoạt động như sau:"
 
-#: ../doc/preferences.rst:212
+#: ../preferences.rst:216
 msgid ""
 ":guilabel:`Ask`: show a banner when qualifying videos are found. Accepting "
 "enables automatic optimization for that project; dismissing remembers your "
@@ -684,7 +685,7 @@ msgstr ""
 "nhận sẽ bật tối ưu hóa tự động cho dự án đó; từ chối sẽ ghi nhớ quyết định "
 "của bạn."
 
-#: ../doc/preferences.rst:214
+#: ../preferences.rst:218
 msgid ""
 ":guilabel:`Always`: automatically optimize qualifying videos without a "
 "banner."
@@ -692,14 +693,14 @@ msgstr ""
 ":guilabel:`Luôn luôn`: tự động tối ưu hóa các video đủ điều kiện mà không "
 "hiển thị thông báo."
 
-#: ../doc/preferences.rst:215
+#: ../preferences.rst:219
 msgid ""
 ":guilabel:`Never`: do not show the banner or start automatic optimization."
 msgstr ""
 ":guilabel:`Không bao giờ`: không hiển thị thông báo hoặc bắt đầu tối ưu hóa "
 "tự động."
 
-#: ../doc/preferences.rst:217
+#: ../preferences.rst:221
 msgid ""
 "These are defaults, not overrides of saved project choices. For example, "
 "selecting :guilabel:`Never` here does not turn off a project where you "
@@ -712,7 +713,7 @@ msgstr ""
 ":menuselection:`File --> Tự động tối ưu hóa`. Dùng mục menu đó để thay đổi "
 "cài đặt dự án hiện tại. Tối ưu hóa thủ công vẫn có sẵn với mọi tùy chọn."
 
-#: ../doc/preferences.rst:222
+#: ../preferences.rst:226
 msgid ""
 "The threshold is measured in milliseconds (**ms**). With the default **200 "
 "ms**, a video with a recorded time of 350 ms qualifies, while one with a "
@@ -725,7 +726,7 @@ msgstr ""
 " ngưỡng sẽ đánh giá lại thời gian hiện có mà không giải mã lại video; nó "
 "không hủy các công việc đã xếp hàng hoặc đang chạy."
 
-#: ../doc/preferences.rst:227
+#: ../preferences.rst:231
 msgid ""
 "The timing comes from normal thumbnail generation. Older projects without "
 "saved timings are checked in the background, one small thumbnail at a time, "
@@ -744,12 +745,12 @@ msgstr ""
 "thái và tùy chọn tối ưu hóa thủ công."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:236
+#: ../preferences.rst:240
 msgid "Autosave"
 msgstr "Tự động lưu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:240
+#: ../preferences.rst:244
 msgid ""
 "Autosave is a feature in OpenShot which automatically saves the current "
 "changes to your project after a specific number of minutes, helping to "
@@ -761,47 +762,47 @@ msgstr ""
 " mất dữ liệu trong trường hợp sự cố, treo máy hoặc lỗi người dùng."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:250
+#: ../preferences.rst:254
 msgid "Enable Autosave"
 msgstr "Bật Tự động lưu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "Autosave Interval (minutes)"
 msgstr "Khoảng thời gian Tự động lưu (phút)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "History Limit (# of undo/redo)"
 msgstr "Giới hạn Lịch sử (số lần hoàn tác/làm lại)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "15"
 msgstr "15"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "Recovery Limit (# of project copies)"
 msgstr "Giới hạn Phục hồi (số bản sao dự án)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "30"
 msgstr "30"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:257
+#: ../preferences.rst:261
 msgid "Recovery"
 msgstr "Phục hồi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:259
+#: ../preferences.rst:263
 msgid ""
 "**Before each save**, a compressed ``*.zip`` copy of the current project is "
 "saved in the recovery folder, to further reduce the risk of data loss. The "
@@ -813,32 +814,116 @@ msgstr ""
 "hồi nằm tại ``~/.openshot_qt/recovery/`` hoặc "
 "``C:\\Users\\USERNAME\\.openshot_qt\\recovery``."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:263
+#: ../preferences.rst:267
 msgid ""
-"To recover a corrupt or broken ``*.osp`` project file, use the "
-":guilabel:`File->Recovery` menu on the main window after opening your "
-"project. If available, a list of matching project versions from the recovery"
-" folder are listed in chronological order (most recent one at the top). This"
-" will automatically rename your current project file to ``{project-"
-"name}-{time}-backup.osp``, and replace it with the recovery project file. "
-"You can repeat this process until you find the correct recovery project. "
-"NOTE: If for some unexpected reason the recovery process fails, you can "
-"always rename the \"-backup.osp\" file to the original project file name to "
-"restore it."
+"When a project cannot open, choose :guilabel:`Repair Project` or select a "
+"dated backup and choose :guilabel:`Restore Backup`. Both actions operate "
+"from the same dialog. If there are no matching backups, the list says "
+":guilabel:`No backups available` and Restore Backup is disabled."
 msgstr ""
-"Để phục hồi một tệp dự án ``*.osp`` bị hỏng hoặc lỗi, hãy sử dụng menu "
-":guilabel:`File->Recovery` trên cửa sổ chính sau khi mở dự án của bạn. Nếu "
-"có, danh sách các phiên bản dự án phù hợp từ thư mục phục hồi sẽ được liệt "
-"kê theo thứ tự thời gian (phiên bản mới nhất ở trên cùng). Điều này sẽ tự "
-"động đổi tên tệp dự án hiện tại của bạn thành ``{project-"
-"name}-{time}-backup.osp``, và thay thế nó bằng tệp dự án phục hồi. Bạn có "
-"thể lặp lại quá trình này cho đến khi tìm thấy dự án phục hồi đúng. LƯU Ý: "
-"Nếu vì lý do bất ngờ nào đó quá trình phục hồi thất bại, bạn luôn có thể đổi"
-" tên tệp \"-backup.osp\" thành tên tệp dự án gốc để khôi phục."
+"Khi một dự án không thể mở, chọn :guilabel:`Sửa Dự Án` hoặc chọn bản sao lưu"
+" có ngày và chọn :guilabel:`Khôi phục Sao Lưu`. Cả hai hành động đều thực "
+"hiện từ cùng một hộp thoại. Nếu không có bản sao lưu phù hợp, danh sách sẽ "
+"hiển thị :guilabel:`Không có bản sao lưu` và Khôi phục Sao Lưu bị vô hiệu "
+"hóa."
+
+#: ../preferences.rst:272
+msgid ""
+"A failed attempt displays its error in this dialog. Repair is disabled after"
+" a failed repair; a failed backup is disabled while other backups remain "
+"selectable. Write failures keep the options available for retry. Cancel "
+"closes the dialog."
+msgstr ""
+"Một lần thử không thành công sẽ hiển thị lỗi trong hộp thoại này. Sửa chữa "
+"bị vô hiệu hóa sau khi sửa chữa thất bại; sao lưu thất bại bị vô hiệu hóa "
+"trong khi các bản sao lưu khác vẫn có thể chọn. Lỗi ghi giữ các tùy chọn để "
+"thử lại. Hủy đóng hộp thoại."
+
+#: ../preferences.rst:276
+msgid ""
+"A successful attempt creates a **separate project** with an automatically "
+"chosen, unused filename beside the original and attempts to open it. There "
+"is no filename picker or success confirmation. Repairs show a modeless "
+"report of their changes, including omitted incomplete clips, while the user "
+"can continue editing. The report is resizable and scrolls vertically through"
+" long lists; Close stays outside the scrolling area."
+msgstr ""
+"Một lần thử thành công tạo một **dự án riêng biệt** với tên tệp không dùng "
+"được chọn tự động bên cạnh bản gốc và cố gắng mở nó. Không có trình chọn tên"
+" tệp hoặc xác nhận thành công. Các sửa chữa hiển thị báo cáo không mô hình "
+"về các thay đổi của chúng, bao gồm các clip chưa hoàn chỉnh bị bỏ qua, trong"
+" khi người dùng có thể tiếp tục chỉnh sửa. Báo cáo có thể thay đổi kích "
+"thước và cuộn dọc qua danh sách dài; Đóng nằm ngoài khu vực cuộn."
+
+#: ../preferences.rst:283
+msgid ""
+"Repairs can remove a UTF-8 byte-order mark, trailing commas outside strings,"
+" or incomplete clip records, and quote damaged keys in OpenShot 2.6.0 "
+"projects. They can also discard invalid waveform caches, which can be "
+"regenerated, and repair filename quote escaping when exactly one corrected "
+"path identifies an existing file. Missing or ambiguous files prevent "
+"filename repair."
+msgstr ""
+"Sửa chữa có thể loại bỏ dấu hiệu thứ tự byte UTF-8, dấu phẩy cuối ngoài "
+"chuỗi, hoặc bản ghi clip chưa hoàn chỉnh, và trích dẫn các khóa bị hỏng "
+"trong dự án OpenShot 2.6.0. Chúng cũng có thể loại bỏ bộ nhớ đệm dạng sóng "
+"không hợp lệ, có thể tái tạo lại, và sửa chữa thoát trích dẫn tên tệp khi "
+"đúng một đường dẫn được sửa xác định một tệp tồn tại. Thiếu hoặc tệp không "
+"rõ ràng ngăn chặn sửa chữa tên tệp."
+
+#: ../preferences.rst:289
+msgid ""
+"For damaged undo/redo entries, repair retains the reachable recent actions "
+"in each stack, truncating at the damaged transaction without splitting "
+"transactions. If the history JSON is unreadable but the preceding current "
+"project fields are complete, repair discards history and the unreadable "
+"remainder of the file. The report explains this loss; current clips are not "
+"reconstructed from history."
+msgstr ""
+"Đối với các mục hoàn tác/làm lại bị hỏng, sửa chữa giữ lại các hành động gần"
+" đây có thể truy cập trong mỗi ngăn xếp, cắt ngắn tại giao dịch bị hỏng mà "
+"không chia nhỏ giao dịch. Nếu JSON lịch sử không đọc được nhưng các trường "
+"dự án hiện tại trước đó đầy đủ, sửa chữa sẽ loại bỏ lịch sử và phần còn lại "
+"không đọc được của tệp. Báo cáo giải thích sự mất mát này; các clip hiện tại"
+" không được tái tạo từ lịch sử."
+
+#: ../preferences.rst:295
+msgid ""
+"This does not establish that omitted clips are unrecoverable by other means,"
+" or that all remaining edits and media will work. Check the timeline, relink"
+" missing media, and test playback and export. A project backup cannot "
+"restore deleted media. Recovery copies may also be incomplete, damaged, or "
+"missing recent changes."
+msgstr ""
+"Điều này không xác nhận rằng các đoạn clip bị bỏ qua không thể khôi phục "
+"bằng các phương pháp khác, hoặc rằng tất cả các chỉnh sửa và phương tiện còn"
+" lại sẽ hoạt động. Kiểm tra dòng thời gian, liên kết lại phương tiện bị "
+"thiếu và thử phát lại cũng như xuất file. Bản sao lưu dự án không thể khôi "
+"phục phương tiện đã bị xóa. Các bản sao phục hồi cũng có thể không đầy đủ, "
+"bị hỏng hoặc thiếu các thay đổi gần đây."
+
+#: ../preferences.rst:300
+msgid ""
+"The :guilabel:`File->Recovery` menu uses the same backup matching and dates,"
+" and also chooses a separate filename automatically. Older archives identify"
+" projects by filename rather than their original folder; check the contents "
+"if different projects shared the same filename."
+msgstr ""
+"Menu :guilabel:`File->Recovery` sử dụng cùng phương pháp đối chiếu và ngày "
+"tháng của bản sao lưu, đồng thời tự động chọn tên tệp riêng biệt. Các kho "
+"lưu trữ cũ hơn xác định dự án theo tên tệp thay vì thư mục gốc của chúng; "
+"hãy kiểm tra nội dung nếu các dự án khác nhau dùng chung tên tệp."
+
+#: ../preferences.rst:305
+msgid ""
+"OpenShot 1.x pickle projects are no longer opened because that format can "
+"execute code. Modern JSON ``*.osp`` projects remain supported."
+msgstr ""
+"Các dự án OpenShot 1.x định dạng pickle không còn được mở vì định dạng đó có"
+" thể thực thi mã. Các dự án JSON ``*.osp`` hiện đại vẫn được hỗ trợ."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:271
+#: ../preferences.rst:308
 msgid ""
 "To **manually** recover a corrupt or broken ``*.osp`` project file, please "
 "find the most recent copy in the recovery folder, and copy/paste the file "
@@ -858,79 +943,88 @@ msgstr ""
 " để chọn phiên bản bạn muốn phục hồi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:281
+#: ../preferences.rst:318
 msgid "Cache"
 msgstr "Bộ nhớ đệm"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:285
+#: ../preferences.rst:322
 msgid ""
-"Cache settings can be adjusted to make real-time playback faster or less CPU"
-" intensive. The cache is used to store image and audio data for each frame "
-"of video requested. The more frames that are cached, the smoother the real-"
-"time playback will be. However, the more that needs to be cached requires "
-"more CPU to generate the cache. There is a balance, and the default settings"
-" provide a generally sane set of cache values, which should allow most "
-"computers to playback video and audio smoothly. See :ref:`playback_ref`."
+"The playback cache stores prepared video frames and audio so they can be "
+"reused. A larger cache can help absorb short slowdowns, but cannot make a "
+"demanding effect render faster. Start with the defaults and reduce the "
+"preview size or use optimized videos if playback cannot keep up. See "
+":ref:`playback_ref`."
 msgstr ""
-"Cài đặt bộ nhớ đệm có thể được điều chỉnh để làm cho phát lại thời gian thực"
-" nhanh hơn hoặc ít tốn CPU hơn. Bộ nhớ đệm được sử dụng để lưu trữ dữ liệu "
-"hình ảnh và âm thanh cho mỗi khung hình video được yêu cầu. Càng nhiều khung"
-" hình được lưu trong bộ nhớ đệm, phát lại thời gian thực càng mượt mà. Tuy "
-"nhiên, càng nhiều dữ liệu cần lưu trong bộ nhớ đệm thì càng tốn CPU để tạo "
-"bộ nhớ đệm. Có một sự cân bằng, và các cài đặt mặc định cung cấp một bộ giá "
-"trị bộ nhớ đệm hợp lý, cho phép hầu hết các máy tính phát lại video và âm "
-"thanh mượt mà. Xem :ref:`playback_ref`."
+"Bộ nhớ đệm phát lại lưu trữ các khung hình video và âm thanh đã chuẩn bị để "
+"có thể tái sử dụng. Bộ nhớ đệm lớn hơn có thể giúp giảm thiểu các gián đoạn "
+"ngắn, nhưng không thể làm cho hiệu ứng nặng được kết xuất nhanh hơn. Bắt đầu"
+" với các thiết lập mặc định và giảm kích thước xem trước hoặc sử dụng video "
+"tối ưu nếu phát lại không kịp. Xem :ref:`playback_ref`."
+
+#: ../preferences.rst:326
+msgid ""
+"With Vulkan processing, cached video frames can stay in graphics memory "
+"(**VRAM**). CPU-rendered frames and audio use system **RAM**; integrated "
+"GPUs usually share system memory. :guilabel:`Cache Limit (MB)` is a budget "
+"for the playback cache, not a limit on OpenShot's total RAM or VRAM use. "
+"Decoding and effects also need working memory. Leave room for those "
+"operations and other applications, especially with 4K video or several "
+"layers."
+msgstr ""
+"Với xử lý Vulkan, các khung hình video được lưu trong bộ nhớ đệm có thể giữ "
+"lại trong bộ nhớ đồ họa (**VRAM**). Các khung hình và âm thanh được kết xuất"
+" bằng CPU sử dụng bộ nhớ hệ thống **RAM**; GPU tích hợp thường chia sẻ bộ "
+"nhớ hệ thống. :guilabel:`Cache Limit (MB)` là ngân sách cho bộ nhớ đệm phát "
+"lại, không phải giới hạn tổng RAM hoặc VRAM của OpenShot. Giải mã và hiệu "
+"ứng cũng cần bộ nhớ làm việc. Dành chỗ cho các hoạt động đó và các ứng dụng "
+"khác, đặc biệt với video 4K hoặc nhiều lớp."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid "Cache Mode"
 msgstr "Chế độ Bộ nhớ đệm"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid ""
-"Choose between Memory or Disk caching (memory caching is preferred). Disk "
-"caching writes image data to the hard disk for later retrieving, and works "
-"best with an SSD."
+"Memory keeps frames in RAM or GPU memory and is recommended for Vulkan. Disk"
+" saves frames to storage, requiring extra image transfers when using Vulkan;"
+" an SSD is preferable."
 msgstr ""
-"Chọn giữa bộ nhớ đệm trong Bộ nhớ hoặc Ổ đĩa (ưu tiên bộ nhớ đệm trong Bộ "
-"nhớ). Bộ nhớ đệm trên ổ đĩa ghi dữ liệu hình ảnh vào ổ cứng để truy xuất "
-"sau, và hoạt động tốt nhất với SSD."
+"Bộ nhớ giữ các khung hình trong RAM hoặc bộ nhớ GPU và được khuyến nghị cho "
+"Vulkan. Đĩa lưu các khung hình vào bộ nhớ lưu trữ, cần thêm việc chuyển hình"
+" ảnh khi sử dụng Vulkan; nên dùng SSD."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid "Cache Limit (MB)"
 msgstr "Giới hạn Bộ nhớ đệm (MB)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid ""
-"How many MB are set aside for cache related data. Larger numbers are not "
-"always better, since it takes more CPU to generate more frames to fill the "
-"cache."
+"Memory or disk-space budget for cached playback frames. This is not memory "
+"reserved in advance. Higher values do not always improve playback."
 msgstr ""
-"Số MB được dành riêng cho dữ liệu liên quan đến bộ nhớ đệm. Số lớn hơn không"
-" phải lúc nào cũng tốt hơn, vì cần nhiều CPU hơn để tạo nhiều khung hình hơn"
-" để lấp đầy bộ nhớ đệm."
+"Ngân sách bộ nhớ hoặc dung lượng đĩa cho các khung hình phát lại được lưu "
+"trong bộ nhớ đệm. Đây không phải là bộ nhớ được giữ trước. Giá trị cao hơn "
+"không phải lúc nào cũng cải thiện phát lại."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image Format (Disk Only)"
 msgstr "Định dạng Hình ảnh (Chỉ Ổ đĩa)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image format to store disk cache image data"
 msgstr "Định dạng hình ảnh để lưu dữ liệu hình ảnh bộ nhớ đệm trên ổ đĩa"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid "Scale Factor (Disk Only)"
 msgstr "Hệ số Tỷ lệ (Chỉ Ổ đĩa)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid ""
 "Percentage (0.1 to 1.0) to reduce the size of disk based image files stored "
 "in the disk cache. Smaller numbers make writing and reading cached image "
@@ -941,12 +1035,12 @@ msgstr ""
 "hình ảnh bộ nhớ đệm nhanh hơn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid "Image Quality (Disk Only)"
 msgstr "Chất lượng Hình ảnh (Chỉ Ổ đĩa)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid ""
 "Quality of the image files used in disk cache. The higher compression can "
 "cause more slowness, but results in smaller file sizes."
@@ -955,217 +1049,272 @@ msgstr ""
 " hơn có thể gây chậm hơn, nhưng cho kết quả kích thước tệp nhỏ hơn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid "Cache Pre-roll: Min Frames:"
 msgstr "Bộ đệm Khởi động trước: Số khung hình tối thiểu:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid ""
-"Minimum # of frames that must be cached before playback begins. The larger "
-"the #, the larger the wait before playback begins."
+"Starting buffer target before playback. OpenShot adjusts buffering to "
+"playback conditions and available cache space."
 msgstr ""
-"Số khung hình tối thiểu phải được lưu trong bộ nhớ đệm trước khi phát bắt "
-"đầu. Số càng lớn, thời gian chờ trước khi phát càng lâu."
+"Mục tiêu bộ đệm bắt đầu trước khi phát lại. OpenShot điều chỉnh bộ đệm theo "
+"điều kiện phát lại và dung lượng bộ nhớ đệm có sẵn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid "Cache Pre-roll: Max Frames:"
 msgstr "Bộ đệm Khởi động trước: Số khung hình tối đa:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid ""
-"Maximum # of frames that can be cached during playback (in front of the "
-"playhead). The larger the #, the more CPU is required to cache ahead - vs "
-"display the already cached frames."
+"Upper limit for the pre-roll target, not the total number of frames cached "
+"ahead. Larger buffers can mean a longer wait before playback."
 msgstr ""
-"Số khung hình tối đa có thể được lưu trong bộ nhớ đệm khi phát lại (phía "
-"trước đầu phát). Số lượng càng lớn, CPU càng cần nhiều để lưu bộ nhớ đệm "
-"trước - so với việc hiển thị các khung đã được lưu trong bộ nhớ đệm."
+"Giới hạn trên cho mục tiêu pre-roll, không phải tổng số khung hình được lưu "
+"trước. Bộ đệm lớn hơn có thể dẫn đến thời gian chờ lâu hơn trước khi phát "
+"lại."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid "Cache Ahead (Percent):"
 msgstr "Bộ nhớ đệm trước (Phần trăm):"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid ""
-"Between 0.0 and 1.0. This represents how much % we cache ahead of the "
-"playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
-"playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+"Fraction of cache capacity used to prepare frames in the playback direction."
+" For example, 0.7 requests up to 70% ahead; it does not guarantee that the "
+"remaining 30% stays cached behind."
 msgstr ""
-"Giá trị từ 0.0 đến 1.0. Đây là phần trăm bộ nhớ đệm phía trước đầu phát. Ví "
-"dụ, 0.5 sẽ lưu 50% phía sau và 50% phía trước đầu phát. 0.8 sẽ lưu 20% phía "
-"sau và 80% phía trước đầu phát."
+"Phần trăm dung lượng bộ nhớ đệm được dùng để chuẩn bị các khung hình theo "
+"hướng phát lại. Ví dụ, 0.7 yêu cầu lên đến 70% phía trước; không đảm bảo 30%"
+" còn lại được lưu trong bộ nhớ đệm phía sau."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
+#: ../preferences.rst:345
 msgid "Cache Max Frames:"
 msgstr "Số khung hình bộ nhớ đệm tối đa:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
-#, fuzzy
+#: ../preferences.rst:345
 msgid ""
-"This is an override on the total allowed frames that can be cached by our "
-"caching thread. It defaults to 900 frames, but even if you give a huge "
-"amount of RAM to OpenShot's cache size, this will override the max # of "
-"frames cached. The reason is... sometimes when the preview window is very "
-"small, and the cache size is set very high, OpenShot might calculate that we"
-" can cache 30,000 frames, or something silly which will take a huge amount "
-"of CPU, lagging the system. This setting is designed to clamp the upper "
-"limit of the cache to something reasonable... even on systems that give "
-"OpenShot huge amounts of RAM to work with."
+"Maximum number of frames the playback caching thread prepares, even when the"
+" memory budget could hold more."
 msgstr ""
-"Đây là thiết lập ghi đè số khung hình tối đa được phép lưu trong bộ nhớ đệm "
-"bởi luồng bộ nhớ đệm của chúng tôi. Mặc định là 600 khung hình, nhưng ngay "
-"cả khi bạn cấp một lượng RAM lớn cho bộ nhớ đệm của OpenShot, thiết lập này "
-"sẽ ghi đè số khung hình tối đa được lưu. Lý do là... đôi khi khi cửa sổ xem "
-"trước rất nhỏ và kích thước bộ nhớ đệm được đặt rất cao, OpenShot có thể "
-"tính toán rằng chúng ta có thể lưu 30.000 khung hình, hoặc một con số vô lý "
-"khiến CPU bị quá tải, làm chậm hệ thống. Thiết lập này nhằm giới hạn mức "
-"trên của bộ nhớ đệm ở mức hợp lý... ngay cả trên các hệ thống cấp nhiều RAM "
-"cho OpenShot."
+"Số khung hình tối đa mà luồng bộ nhớ đệm phát lại chuẩn bị, ngay cả khi ngân"
+" sách bộ nhớ có thể chứa nhiều hơn."
+
+#: ../preferences.rst:348
+msgid ""
+"The default memory budget is **768 MB**, with **900** max frames. The memory"
+" budget, frame-count limit, preview size, and remaining video all affect how"
+" far ahead OpenShot can cache. Increasing only the memory budget may not "
+"lengthen the cached region. Larger previews need more memory per frame in "
+"both CPU and Vulkan modes."
+msgstr ""
+"Ngân sách bộ nhớ mặc định là **768 MB**, với tối đa **900** khung hình. Ngân"
+" sách bộ nhớ, giới hạn số khung hình, kích thước xem trước và video còn lại "
+"đều ảnh hưởng đến phạm vi bộ nhớ đệm trước của OpenShot. Chỉ tăng ngân sách "
+"bộ nhớ có thể không làm dài vùng bộ nhớ đệm. Xem trước lớn hơn cần nhiều bộ "
+"nhớ hơn cho mỗi khung hình ở cả chế độ CPU và Vulkan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:308
-msgid ""
-"OpenShot's default cache settings now target a balanced preview experience: "
-"roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
-" and **900** max frames. In practice, this improves scrubbing and seek "
-"behavior while reducing stale preview frames on slower systems."
-msgstr ""
-"Cài đặt bộ nhớ đệm mặc định của OpenShot hiện hướng tới trải nghiệm xem "
-"trước cân bằng: khoảng **50% phía sau / 50% phía trước** vị trí phát, bộ nhớ"
-" đệm **768 MB**, và tối đa **900** khung hình. Thực tế, điều này cải thiện "
-"việc tua và tìm kiếm đồng thời giảm các khung hình xem trước lỗi thời trên "
-"hệ thống chậm hơn."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:314
+#: ../preferences.rst:355
 msgid "Performance"
 msgstr "Hiệu suất"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:317
+#: ../preferences.rst:358
 msgid ""
-"Please keep in mind that GPU hardware acceleration is experimental at the "
-"moment. OpenShot supports both decoding and encoding acceleration. For more "
-"information take a look at our `Github HW-ACCEL Doc "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"NOTE: On systems with older graphics cards, hardware acceleration may not "
-"always be faster than CPU encoding."
+"Use :guilabel:`Automatic (Vulkan)` for supported GPU video processing, or "
+"choose :guilabel:`CPU compatibility mode` for CPU video processing. "
+"Availability depends on your graphics hardware, driver, and OpenShot build. "
+"Restart OpenShot after changing either :guilabel:`GPU processing` or "
+":guilabel:`Preferred GPU`."
 msgstr ""
-"Xin lưu ý rằng tăng tốc phần cứng GPU hiện đang trong giai đoạn thử nghiệm. "
-"OpenShot hỗ trợ cả tăng tốc giải mã và mã hóa. Để biết thêm thông tin, hãy "
-"xem tài liệu `Github HW-ACCEL Doc "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"LƯU Ý: Trên các hệ thống có card đồ họa cũ hơn, tăng tốc phần cứng có thể "
-"không luôn nhanh hơn mã hóa bằng CPU."
+"Sử dụng :guilabel:`Automatic (Vulkan)` cho xử lý video GPU được hỗ trợ, hoặc"
+" chọn :guilabel:`CPU compatibility mode` cho xử lý video CPU. Khả năng sử "
+"dụng phụ thuộc vào phần cứng đồ họa, trình điều khiển và bản dựng OpenShot "
+"của bạn. Khởi động lại OpenShot sau khi thay đổi :guilabel:`GPU processing` "
+"hoặc :guilabel:`Preferred GPU`."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:327
-msgid "Hardware Decoder Mode"
-msgstr "Chế Độ Giải Mã Phần Cứng"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:328
+#: ../preferences.rst:363
 msgid ""
-"Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
-"the selected decoder mode."
+"Reading video, applying effects, and encoding an export are separate steps. "
+"Accelerating one does not guarantee that the others use the GPU. Export "
+"encoding is selected separately; see :ref:`export_hardware_accel_ref`."
 msgstr ""
-"Chọn backend giải mã phần cứng để sử dụng. Dùng :guilabel:`Test` để kiểm tra"
-" chế độ giải mã đã chọn."
+"Đọc video, áp dụng hiệu ứng và mã hóa xuất file là các bước riêng biệt. Tăng"
+" tốc một bước không đảm bảo các bước khác sử dụng GPU. Mã hóa xuất file được"
+" chọn riêng; xem :ref:`export_hardware_accel_ref`."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:329
-msgid "Hardware Decoder Graphics Card"
-msgstr "Card Đồ Họa Giải Mã Phần Cứng"
+#: ../preferences.rst:372
+msgid "GPU processing"
+msgstr "Xử lý GPU"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:330
-msgid "Choose which GPU device is used for hardware decoding."
-msgstr "Chọn thiết bị GPU được sử dụng cho giải mã phần cứng."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:331
-msgid "Hardware Encoder Graphics Card"
-msgstr "Card Đồ Họa Mã Hóa Phần Cứng"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:332
-msgid "Choose which GPU device is used for hardware encoding."
-msgstr "Chọn thiết bị GPU được sử dụng cho mã hóa phần cứng."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:333
-msgid "OMP Threads"
-msgstr "Luồng OMP"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:334
+#: ../preferences.rst:373
 msgid ""
-"Number of OpenMP worker threads used by performance-sensitive processing."
+"Automatic (Vulkan) enables supported GPU video processing. CPU compatibility"
+" mode uses CPU video processing. Restart after changing this setting."
 msgstr ""
-"Số luồng công nhân OpenMP được sử dụng cho xử lý nhạy cảm với hiệu suất."
+"Automatic (Vulkan) kích hoạt xử lý video GPU được hỗ trợ. Chế độ tương thích"
+" CPU sử dụng xử lý video CPU. Khởi động lại sau khi thay đổi thiết lập này."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:335
-msgid "FFmpeg Threads"
-msgstr "Luồng FFmpeg"
+#: ../preferences.rst:374
+msgid "Preferred GPU"
+msgstr "GPU Ưu Tiên"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:336
-msgid "Number of FFmpeg threads used for decoding/encoding."
-msgstr "Số luồng FFmpeg được sử dụng để giải mã/mã hóa."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:337
-msgid "Hardware Decoder Max Width (0 = Default)"
-msgstr "Chiều Rộng Tối Đa Giải Mã Phần Cứng (0 = Mặc định)"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:338
+#: ../preferences.rst:375
 msgid ""
-"Optional maximum width for hardware decoding. Use ``0`` for no explicit "
-"limit."
+"Leave Automatic (recommended) selected to try available GPUs, or select a "
+"specific GPU for Vulkan video processing. Restart after changing this "
+"setting."
 msgstr ""
-"Chiều rộng tối đa tùy chọn cho giải mã phần cứng. Dùng ``0`` để không giới "
-"hạn rõ ràng."
+"Giữ chọn Automatic (khuyến nghị) để thử các GPU có sẵn, hoặc chọn một GPU cụ"
+" thể cho xử lý video Vulkan. Khởi động lại sau khi thay đổi thiết lập này."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:339
-msgid "Hardware Decoder Max Height (0 = Default)"
-msgstr "Chiều Cao Tối Đa Giải Mã Phần Cứng (0 = Mặc định)"
+#: ../preferences.rst:376
+msgid "CPU Processing Threads"
+msgstr "Luồng Xử Lý CPU"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:340
+#: ../preferences.rst:377
 msgid ""
-"Optional maximum height for hardware decoding. Use ``0`` for no explicit "
-"limit."
+"Number of CPU workers used for effects and other processing. More threads "
+"are not always faster."
 msgstr ""
-"Chiều cao tối đa tùy chọn cho giải mã phần cứng. Dùng ``0`` để không giới "
-"hạn rõ ràng."
+"Số lượng luồng CPU được sử dụng cho hiệu ứng và xử lý khác. Nhiều luồng "
+"không phải lúc nào cũng nhanh hơn."
+
+#: ../preferences.rst:378
+msgid "CPU Video Codec Threads"
+msgstr "Luồng Codec Video CPU"
+
+#: ../preferences.rst:379
+msgid "Number of CPU workers used by video codecs for decoding and encoding."
+msgstr "Số lượng luồng CPU được codec video sử dụng để giải mã và mã hóa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:341
+#: ../preferences.rst:380
 msgid "Use Blender GPU rendering for Animated Titles"
 msgstr "Sử dụng kết xuất GPU Blender cho Tiêu đề Động"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:342
+#: ../preferences.rst:381
 msgid "Enable GPU rendering for Blender-based animated titles."
 msgstr "Bật kết xuất GPU cho tiêu đề động dựa trên Blender."
 
+#: ../preferences.rst:386
+msgid "Choosing a GPU"
+msgstr "Chọn GPU"
+
+#: ../preferences.rst:388
+msgid ""
+"**Recommended:** leave :guilabel:`GPU processing` on :guilabel:`Automatic "
+"(Vulkan)` and :guilabel:`Preferred GPU` on :guilabel:`Automatic "
+"(recommended)`."
+msgstr ""
+"**Khuyến nghị:** giữ :guilabel:`GPU processing` ở :guilabel:`Automatic "
+"(Vulkan)` và :guilabel:`Preferred GPU` ở :guilabel:`Automatic "
+"(recommended)`."
+
+#: ../preferences.rst:391
+msgid ""
+"OpenShot tries discrete GPUs before integrated GPUs and uses the first one "
+"that works."
+msgstr ""
+"OpenShot thử các GPU rời trước các GPU tích hợp và sử dụng GPU đầu tiên hoạt"
+" động."
+
+#: ../preferences.rst:392
+msgid "If no compatible GPU is available, OpenShot uses the CPU."
+msgstr "Nếu không có GPU tương thích, OpenShot sẽ sử dụng CPU."
+
+#: ../preferences.rst:393
+msgid ""
+"To use a particular GPU, select its name under :guilabel:`Preferred GPU`. If"
+" it cannot be used, OpenShot uses the CPU instead."
+msgstr ""
+"Để sử dụng một GPU cụ thể, chọn tên của nó trong :guilabel:`Preferred GPU`. "
+"Nếu không thể sử dụng, OpenShot sẽ dùng CPU thay thế."
+
+#: ../preferences.rst:395
+msgid "**Restart OpenShot after changing either setting.**"
+msgstr "**Khởi động lại OpenShot sau khi thay đổi bất kỳ thiết lập nào.**"
+
+#: ../preferences.rst:397
+msgid ""
+"Open :ref:`gpu_inspector_ref` to see the selected GPU and its activity. "
+"OpenShot uses one GPU for video processing; it does not combine GPUs. For "
+"laptops with more than one GPU, see :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"Mở :ref:`gpu_inspector_ref` để xem GPU được chọn và hoạt động của nó. "
+"OpenShot sử dụng một GPU cho xử lý video; không kết hợp nhiều GPU. Đối với "
+"laptop có hơn một GPU, xem :ref:`gpu_hybrid_graphics_ref`."
+
+#: ../preferences.rst:403
+msgid "When the CPU Is Used"
+msgstr "Khi CPU Được Sử Dụng"
+
+#: ../preferences.rst:405
+msgid ""
+"OpenShot can use the GPU for some tasks and the CPU for others. For example,"
+" a video may need CPU decoding while its effects still run on the GPU. **An "
+"amber indicator does not mean GPU acceleration is off.**"
+msgstr ""
+"OpenShot có thể sử dụng GPU cho một số tác vụ và CPU cho các tác vụ khác. Ví"
+" dụ, một video có thể cần giải mã bằng CPU trong khi hiệu ứng vẫn chạy trên "
+"GPU. **Chỉ báo màu vàng không có nghĩa là tăng tốc GPU bị tắt.**"
+
+#: ../preferences.rst:408
+msgid ""
+"OpenShot falls back to CPU processing when a format or driver needs it. If "
+"playback becomes unstable, try :guilabel:`CPU compatibility mode` and "
+"restart. After a graphics-driver reset, restart OpenShot before trying GPU "
+"processing again. See :ref:`gpu_playback_problems_ref`."
+msgstr ""
+"OpenShot chuyển sang xử lý CPU khi định dạng hoặc trình điều khiển yêu cầu. "
+"Nếu phát lại không ổn định, thử :guilabel:`CPU compatibility mode` và khởi "
+"động lại. Sau khi đặt lại trình điều khiển đồ họa, khởi động lại OpenShot "
+"trước khi thử xử lý GPU lại. Xem :ref:`gpu_playback_problems_ref`."
+
+#: ../preferences.rst:415
+msgid "Intel GPUs"
+msgstr "GPU Intel"
+
+#: ../preferences.rst:417
+msgid ""
+"Intel graphics can still accelerate supported effects, preview, and exports."
+" To avoid known decoding problems, OpenShot reads these videos using the "
+"CPU:"
+msgstr ""
+"Đồ họa Intel vẫn có thể tăng tốc các hiệu ứng, xem trước và xuất file được "
+"hỗ trợ. Để tránh các vấn đề giải mã đã biết, OpenShot đọc các video này bằng"
+" CPU:"
+
+#: ../preferences.rst:420
+msgid "**AV1 videos** on Intel GPUs."
+msgstr "**Video AV1** trên GPU Intel."
+
+#: ../preferences.rst:421
+msgid "**Certain H.264 videos**, including some GoPro recordings."
+msgstr "**Một số video H.264 nhất định**, bao gồm một số bản ghi GoPro."
+
+#: ../preferences.rst:423
+msgid ""
+"These safeguards are enabled by default on Windows and Linux. Leave them "
+"enabled for normal editing; updating your driver does not turn them off. If "
+"you see green or corrupted video, follow :ref:`gpu_intel_windows_ref`."
+msgstr ""
+"Các biện pháp bảo vệ này được bật mặc định trên Windows và Linux. Giữ nguyên"
+" chúng khi chỉnh sửa bình thường; việc cập nhật trình điều khiển không tắt "
+"chúng. Nếu bạn thấy video bị xanh hoặc bị hỏng, hãy làm theo "
+":ref:`gpu_intel_windows_ref`."
+
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:347
+#: ../preferences.rst:430
 msgid "Keyboard"
 msgstr "Bàn phím"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:350
+#: ../preferences.rst:433
 msgid ""
 "This section allows you to view and customize hotkeys for various actions in"
 " the application. Here, you can assign and manage multiple shortcuts for the"
@@ -1176,7 +1325,7 @@ msgstr ""
 " hành động và khôi phục phím tắt mặc định nếu cần."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:353
+#: ../preferences.rst:436
 msgid ""
 "**Assign Multiple Shortcuts**: You can assign multiple keyboard shortcuts to"
 " the same action by separating them with a pipe (``|``) delimiter. This "
@@ -1189,7 +1338,7 @@ msgstr ""
 "cầu."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:356
+#: ../preferences.rst:439
 msgid ""
 "**Immediate Application**: No restart is required after adjusting keyboard "
 "shortcuts. Changes are applied immediately, so you can start using your "
@@ -1200,7 +1349,7 @@ msgstr ""
 "mới ngay lập tức."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:359
+#: ../preferences.rst:442
 msgid ""
 "**Restore Default Shortcuts**: If needed, you can reset all keyboard "
 "shortcuts to their default settings by clicking on the :guilabel:`Restore "
@@ -1212,7 +1361,7 @@ msgstr ""
 "phím` ở góc dưới bên trái của màn hình Tùy chọn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:362
+#: ../preferences.rst:445
 msgid ""
 "**Unique Shortcuts**: Each keyboard shortcut must be unique. If there are "
 "any duplicate shortcuts, they will be highlighted in **red** and will not "
@@ -1223,7 +1372,7 @@ msgstr ""
 "được giải quyết."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:366
+#: ../preferences.rst:449
 msgid ""
 "For more detailed information on how to use and customize keyboard "
 "shortcuts, see :ref:`keyboard_shortcut_ref`."
@@ -1232,12 +1381,12 @@ msgstr ""
 ":ref:`keyboard_shortcut_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:369
+#: ../preferences.rst:452
 msgid "Location"
 msgstr "Vị trí"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:373
+#: ../preferences.rst:456
 msgid ""
 "Default file path locations for saving/opening projects, importing files, "
 "and exporting videos can be configured here. This can save you time by "
@@ -1250,46 +1399,46 @@ msgstr ""
 "bên dưới)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "File Import"
 msgstr "Nhập Tệp"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "Default folder to choose when importing a file"
 msgstr "Thư mục mặc định để chọn khi nhập tệp"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Save or Open Project"
 msgstr "Lưu hoặc Mở Dự Án"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Default folder to choose when saving or opening a project file"
 msgstr "Thư mục mặc định để chọn khi lưu hoặc mở tệp dự án"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Video Export"
 msgstr "Xuất Video"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Default folder to choose when exporting a video"
 msgstr "Thư mục mặc định để chọn khi xuất video"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Unsaved Project Assets Folder"
 msgstr "Thư mục Tài sản Dự án Chưa lưu"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Folder for assets created before a project is saved (restart required)"
 msgstr ""
 "Thư mục cho các tài sản được tạo trước khi dự án được lưu (cần khởi động "
 "lại)"
 
-#: ../doc/preferences.rst:389
+#: ../preferences.rst:472
 msgid ""
 "On Linux, the unsaved assets folder defaults to ``~/Videos/.openshot-tmp`` "
 "when ``~/Videos`` exists and the hidden child folder is writable. Otherwise,"
@@ -1310,17 +1459,17 @@ msgstr ""
 " vậy không xóa thư mục này như dữ liệu bộ nhớ đệm dùng một lần thông thường."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:401
+#: ../preferences.rst:484
 msgid "Values"
 msgstr "Giá trị"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid "**Recent Folder**"
 msgstr "**Thư Mục Gần Đây**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid ""
 "The last folder used for this same operation. Project folders, Import "
 "folders, and Export folders are tracked separately."
@@ -1329,12 +1478,12 @@ msgstr ""
 " nhập và thư mục xuất được theo dõi riêng biệt."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid "**Project Folder**"
 msgstr "**Thư Mục Dự Án**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid ""
 "The current project folder (or the user's home folder, if the project is not"
 " yet saved)"
@@ -1343,42 +1492,40 @@ msgstr ""
 "được lưu)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:410
+#: ../preferences.rst:493
 msgid "Advanced"
 msgstr "Nâng Cao"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:414
+#: ../preferences.rst:497
 msgid "The Advanced tab includes ComfyUI integration and debugging options."
 msgstr "Tab Nâng Cao bao gồm tích hợp ComfyUI và các tùy chọn gỡ lỗi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:423
+#: ../preferences.rst:506
 msgid "Comfy UI URL"
 msgstr "URL Comfy UI"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:424
+#: ../preferences.rst:507
 msgid "``http://127.0.0.1:8188``"
 msgstr "``http://127.0.0.1:8188``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:425
+#: ../preferences.rst:508
 msgid "URL of your local or remote ComfyUI server"
 msgstr "URL của máy chủ ComfyUI cục bộ hoặc từ xa của bạn"
 
-#: ../doc/preferences.rst:426
+#: ../preferences.rst:509
 msgid "User Interface Debug Logging"
 msgstr "Ghi nhật ký Gỡ lỗi Giao diện Người dùng"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:427 ../doc/preferences.rst:430
-#: ../doc/preferences.rst:436
-#, fuzzy
+#: ../preferences.rst:510 ../preferences.rst:513 ../preferences.rst:519
 msgid "Disabled"
-msgstr "Đã bật"
+msgstr "Đã tắt"
 
-#: ../doc/preferences.rst:428
+#: ../preferences.rst:511
 msgid ""
 "Record interface and project details in ``openshot-qt.log``. The matching "
 "``--debug-ui`` (or ``--debug``) argument enables these details for one "
@@ -1388,11 +1535,11 @@ msgstr ""
 " ứng ``--debug-ui`` (hoặc ``--debug``) cho phép ghi các chi tiết này trong "
 "một lần khởi chạy, bao gồm cả đầu ra trên terminal. Xem :ref:`logging_ref`."
 
-#: ../doc/preferences.rst:429
+#: ../preferences.rst:512
 msgid "Video & Audio Engine Debug Logging"
 msgstr "Ghi nhật ký Gỡ lỗi Bộ máy Video & Âm thanh"
 
-#: ../doc/preferences.rst:431
+#: ../preferences.rst:514
 msgid ""
 "Record video and audio processing details in ``libopenshot.log``. The "
 "matching ``--debug-engine`` argument enables these details for one launch, "
@@ -1405,31 +1552,31 @@ msgstr ""
 "khi hoàn thành. Xem :ref:`logging_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:432
+#: ../preferences.rst:515
 msgid "Send Anonymous Metrics and Errors"
 msgstr "Gửi Số Liệu và Lỗi Ẩn Danh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:434
+#: ../preferences.rst:517
 msgid "Send anonymous telemetry and error reports"
 msgstr "Gửi báo cáo lỗi và dữ liệu thu thập ẩn danh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:435
+#: ../preferences.rst:518
 msgid "Show Playback Performance (FPS)"
 msgstr "Hiển Thị Hiệu Suất Phát (FPS)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:437
+#: ../preferences.rst:520
 msgid "Display live FPS in preview playback"
 msgstr "Hiển thị FPS trực tiếp khi phát xem trước"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:438
+#: ../preferences.rst:521
 msgid "Show Export Dialog when Finished"
 msgstr "Hiển thị hộp thoại Xuất khi hoàn thành"
 
-#: ../doc/preferences.rst:440
+#: ../preferences.rst:523
 msgid ""
 "Display the Export Video window when export completes, with a summary of the"
 " result. See :ref:`export_complete_ref`."
@@ -1437,15 +1584,15 @@ msgstr ""
 "Hiển thị cửa sổ Xuất Video khi xuất xong, kèm tóm tắt kết quả. Xem "
 ":ref:`export_complete_ref`."
 
-#: ../doc/preferences.rst:441
+#: ../preferences.rst:524
 msgid "Celebrate Exports"
 msgstr "Chúc mừng xuất video"
 
-#: ../doc/preferences.rst:442
+#: ../preferences.rst:525
 msgid "First Export"
 msgstr "Lần Xuất Đầu Tiên"
 
-#: ../doc/preferences.rst:443
+#: ../preferences.rst:526
 msgid ""
 "Show a burst of confetti when an export succeeds: on the ``First Export`` "
 "only, on ``Every Export``, or ``Never``"
@@ -1454,7 +1601,7 @@ msgstr ""
 "trong ``Mỗi Lần Xuất``, hoặc ``Không Bao Giờ``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:445
+#: ../preferences.rst:528
 msgid ""
 "The ComfyUI **Check** button updates an inline status icon: green checkmark "
 "for success, red icon for failure. If OpenShot cannot reach this server, AI "
@@ -1468,12 +1615,12 @@ msgstr ""
 "làm việc."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:452
+#: ../preferences.rst:535
 msgid "Reset (Default Values)"
 msgstr "Đặt Lại (Giá Trị Mặc Định)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:454
+#: ../preferences.rst:537
 msgid ""
 "To reset **all** preferences to their default values, please delete the "
 "``openshot.settings`` file and re-launch OpenShot. The settings file can be "
@@ -1490,7 +1637,7 @@ msgstr ""
 "mặc định."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:459
+#: ../preferences.rst:542
 msgid ""
 "Optionally, you can delete the entire ``.openshot_qt/`` folder and re-launch"
 " OpenShot. However, please make a **backup** of any customized folders: "
@@ -1505,7 +1652,7 @@ msgstr ""
 " của bạn (các tệp ``*.osp``)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:464
+#: ../preferences.rst:547
 msgid ""
 "Deleting the ``.openshot_qt/`` folder is the quickest method to restore "
 "OpenShot preferences and settings to their Default values (i.e. also called "
@@ -1521,6 +1668,218 @@ msgstr ""
 "bước <https://github.com/OpenShot/openshot-qt/wiki/Clean-Installation-of-"
 "OpenShot>`_ của chúng tôi để biết thêm thông tin về **cài đặt sạch** của "
 "OpenShot."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "To recover a corrupt or broken ``*.osp`` project file, use the "
+#~ ":guilabel:`File->Recovery` menu on the main window after opening your "
+#~ "project. If available, a list of matching project versions from the recovery"
+#~ " folder are listed in chronological order (most recent one at the top). This"
+#~ " will automatically rename your current project file to ``{project-"
+#~ "name}-{time}-backup.osp``, and replace it with the recovery project file. "
+#~ "You can repeat this process until you find the correct recovery project. "
+#~ "NOTE: If for some unexpected reason the recovery process fails, you can "
+#~ "always rename the \"-backup.osp\" file to the original project file name to "
+#~ "restore it."
+#~ msgstr ""
+#~ "Để phục hồi một tệp dự án ``*.osp`` bị hỏng hoặc lỗi, hãy sử dụng menu "
+#~ ":guilabel:`File->Recovery` trên cửa sổ chính sau khi mở dự án của bạn. Nếu "
+#~ "có, danh sách các phiên bản dự án phù hợp từ thư mục phục hồi sẽ được liệt "
+#~ "kê theo thứ tự thời gian (phiên bản mới nhất ở trên cùng). Điều này sẽ tự "
+#~ "động đổi tên tệp dự án hiện tại của bạn thành ``{project-"
+#~ "name}-{time}-backup.osp``, và thay thế nó bằng tệp dự án phục hồi. Bạn có "
+#~ "thể lặp lại quá trình này cho đến khi tìm thấy dự án phục hồi đúng. LƯU Ý: "
+#~ "Nếu vì lý do bất ngờ nào đó quá trình phục hồi thất bại, bạn luôn có thể đổi"
+#~ " tên tệp \"-backup.osp\" thành tên tệp dự án gốc để khôi phục."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Cache settings can be adjusted to make real-time playback faster or less CPU"
+#~ " intensive. The cache is used to store image and audio data for each frame "
+#~ "of video requested. The more frames that are cached, the smoother the real-"
+#~ "time playback will be. However, the more that needs to be cached requires "
+#~ "more CPU to generate the cache. There is a balance, and the default settings"
+#~ " provide a generally sane set of cache values, which should allow most "
+#~ "computers to playback video and audio smoothly. See :ref:`playback_ref`."
+#~ msgstr ""
+#~ "Cài đặt bộ nhớ đệm có thể được điều chỉnh để làm cho phát lại thời gian thực"
+#~ " nhanh hơn hoặc ít tốn CPU hơn. Bộ nhớ đệm được sử dụng để lưu trữ dữ liệu "
+#~ "hình ảnh và âm thanh cho mỗi khung hình video được yêu cầu. Càng nhiều khung"
+#~ " hình được lưu trong bộ nhớ đệm, phát lại thời gian thực càng mượt mà. Tuy "
+#~ "nhiên, càng nhiều dữ liệu cần lưu trong bộ nhớ đệm thì càng tốn CPU để tạo "
+#~ "bộ nhớ đệm. Có một sự cân bằng, và các cài đặt mặc định cung cấp một bộ giá "
+#~ "trị bộ nhớ đệm hợp lý, cho phép hầu hết các máy tính phát lại video và âm "
+#~ "thanh mượt mà. Xem :ref:`playback_ref`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Choose between Memory or Disk caching (memory caching is preferred). Disk "
+#~ "caching writes image data to the hard disk for later retrieving, and works "
+#~ "best with an SSD."
+#~ msgstr ""
+#~ "Chọn giữa bộ nhớ đệm trong Bộ nhớ hoặc Ổ đĩa (ưu tiên bộ nhớ đệm trong Bộ "
+#~ "nhớ). Bộ nhớ đệm trên ổ đĩa ghi dữ liệu hình ảnh vào ổ cứng để truy xuất "
+#~ "sau, và hoạt động tốt nhất với SSD."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "How many MB are set aside for cache related data. Larger numbers are not "
+#~ "always better, since it takes more CPU to generate more frames to fill the "
+#~ "cache."
+#~ msgstr ""
+#~ "Số MB được dành riêng cho dữ liệu liên quan đến bộ nhớ đệm. Số lớn hơn không"
+#~ " phải lúc nào cũng tốt hơn, vì cần nhiều CPU hơn để tạo nhiều khung hình hơn"
+#~ " để lấp đầy bộ nhớ đệm."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Minimum # of frames that must be cached before playback begins. The larger "
+#~ "the #, the larger the wait before playback begins."
+#~ msgstr ""
+#~ "Số khung hình tối thiểu phải được lưu trong bộ nhớ đệm trước khi phát bắt "
+#~ "đầu. Số càng lớn, thời gian chờ trước khi phát càng lâu."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Maximum # of frames that can be cached during playback (in front of the "
+#~ "playhead). The larger the #, the more CPU is required to cache ahead - vs "
+#~ "display the already cached frames."
+#~ msgstr ""
+#~ "Số khung hình tối đa có thể được lưu trong bộ nhớ đệm khi phát lại (phía "
+#~ "trước đầu phát). Số lượng càng lớn, CPU càng cần nhiều để lưu bộ nhớ đệm "
+#~ "trước - so với việc hiển thị các khung đã được lưu trong bộ nhớ đệm."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Between 0.0 and 1.0. This represents how much % we cache ahead of the "
+#~ "playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
+#~ "playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+#~ msgstr ""
+#~ "Giá trị từ 0.0 đến 1.0. Đây là phần trăm bộ nhớ đệm phía trước đầu phát. Ví "
+#~ "dụ, 0.5 sẽ lưu 50% phía sau và 50% phía trước đầu phát. 0.8 sẽ lưu 20% phía "
+#~ "sau và 80% phía trước đầu phát."
+
+# Translated with gpt-4.1-mini
+#, fuzzy
+#~ msgid ""
+#~ "This is an override on the total allowed frames that can be cached by our "
+#~ "caching thread. It defaults to 900 frames, but even if you give a huge "
+#~ "amount of RAM to OpenShot's cache size, this will override the max # of "
+#~ "frames cached. The reason is... sometimes when the preview window is very "
+#~ "small, and the cache size is set very high, OpenShot might calculate that we"
+#~ " can cache 30,000 frames, or something silly which will take a huge amount "
+#~ "of CPU, lagging the system. This setting is designed to clamp the upper "
+#~ "limit of the cache to something reasonable... even on systems that give "
+#~ "OpenShot huge amounts of RAM to work with."
+#~ msgstr ""
+#~ "Đây là thiết lập ghi đè số khung hình tối đa được phép lưu trong bộ nhớ đệm "
+#~ "bởi luồng bộ nhớ đệm của chúng tôi. Mặc định là 600 khung hình, nhưng ngay "
+#~ "cả khi bạn cấp một lượng RAM lớn cho bộ nhớ đệm của OpenShot, thiết lập này "
+#~ "sẽ ghi đè số khung hình tối đa được lưu. Lý do là... đôi khi khi cửa sổ xem "
+#~ "trước rất nhỏ và kích thước bộ nhớ đệm được đặt rất cao, OpenShot có thể "
+#~ "tính toán rằng chúng ta có thể lưu 30.000 khung hình, hoặc một con số vô lý "
+#~ "khiến CPU bị quá tải, làm chậm hệ thống. Thiết lập này nhằm giới hạn mức "
+#~ "trên của bộ nhớ đệm ở mức hợp lý... ngay cả trên các hệ thống cấp nhiều RAM "
+#~ "cho OpenShot."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot's default cache settings now target a balanced preview experience: "
+#~ "roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
+#~ " and **900** max frames. In practice, this improves scrubbing and seek "
+#~ "behavior while reducing stale preview frames on slower systems."
+#~ msgstr ""
+#~ "Cài đặt bộ nhớ đệm mặc định của OpenShot hiện hướng tới trải nghiệm xem "
+#~ "trước cân bằng: khoảng **50% phía sau / 50% phía trước** vị trí phát, bộ nhớ"
+#~ " đệm **768 MB**, và tối đa **900** khung hình. Thực tế, điều này cải thiện "
+#~ "việc tua và tìm kiếm đồng thời giảm các khung hình xem trước lỗi thời trên "
+#~ "hệ thống chậm hơn."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please keep in mind that GPU hardware acceleration is experimental at the "
+#~ "moment. OpenShot supports both decoding and encoding acceleration. For more "
+#~ "information take a look at our `Github HW-ACCEL Doc "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "NOTE: On systems with older graphics cards, hardware acceleration may not "
+#~ "always be faster than CPU encoding."
+#~ msgstr ""
+#~ "Xin lưu ý rằng tăng tốc phần cứng GPU hiện đang trong giai đoạn thử nghiệm. "
+#~ "OpenShot hỗ trợ cả tăng tốc giải mã và mã hóa. Để biết thêm thông tin, hãy "
+#~ "xem tài liệu `Github HW-ACCEL Doc "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "LƯU Ý: Trên các hệ thống có card đồ họa cũ hơn, tăng tốc phần cứng có thể "
+#~ "không luôn nhanh hơn mã hóa bằng CPU."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Mode"
+#~ msgstr "Chế Độ Giải Mã Phần Cứng"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
+#~ "the selected decoder mode."
+#~ msgstr ""
+#~ "Chọn backend giải mã phần cứng để sử dụng. Dùng :guilabel:`Test` để kiểm tra"
+#~ " chế độ giải mã đã chọn."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Graphics Card"
+#~ msgstr "Card Đồ Họa Giải Mã Phần Cứng"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware decoding."
+#~ msgstr "Chọn thiết bị GPU được sử dụng cho giải mã phần cứng."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Encoder Graphics Card"
+#~ msgstr "Card Đồ Họa Mã Hóa Phần Cứng"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware encoding."
+#~ msgstr "Chọn thiết bị GPU được sử dụng cho mã hóa phần cứng."
+
+# Translated with gpt-4.1-mini
+#~ msgid "OMP Threads"
+#~ msgstr "Luồng OMP"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Number of OpenMP worker threads used by performance-sensitive processing."
+#~ msgstr ""
+#~ "Số luồng công nhân OpenMP được sử dụng cho xử lý nhạy cảm với hiệu suất."
+
+# Translated with gpt-4.1-mini
+#~ msgid "FFmpeg Threads"
+#~ msgstr "Luồng FFmpeg"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Number of FFmpeg threads used for decoding/encoding."
+#~ msgstr "Số luồng FFmpeg được sử dụng để giải mã/mã hóa."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Width (0 = Default)"
+#~ msgstr "Chiều Rộng Tối Đa Giải Mã Phần Cứng (0 = Mặc định)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum width for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr ""
+#~ "Chiều rộng tối đa tùy chọn cho giải mã phần cứng. Dùng ``0`` để không giới "
+#~ "hạn rõ ràng."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Height (0 = Default)"
+#~ msgstr "Chiều Cao Tối Đa Giải Mã Phần Cứng (0 = Mặc định)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum height for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr ""
+#~ "Chiều cao tối đa tùy chọn cho giải mã phần cứng. Dùng ``0`` để không giới "
+#~ "hạn rõ ràng."
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

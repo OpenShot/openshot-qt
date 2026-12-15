@@ -7,7 +7,7 @@
 
  @section LICENSE
 
- Copyright (c) 2008-2018 OpenShot Studios, LLC
+ Copyright (c) 2008-2026 OpenShot Studios, LLC
  (http://www.openshotstudios.com). This file is part of
  OpenShot Video Editor (http://www.openshot.org), an open-source project
  dedicated to delivering high quality video editing and animation solutions
@@ -39,8 +39,8 @@ from operator import itemgetter
 import openshot
 from qt_api import pyqtSlot, Qt, QCoreApplication, QTimer, pyqtSignal, QPointF
 from qt_api import modifiers_has
-from qt_api import QCursor, QKeySequence, QIcon
-from qt_api import QDialog
+from qt_api import QCursor, QIcon
+from qt_api import QDialog, QMessageBox
 
 from classes import info, updates
 from classes.app import get_app
@@ -67,7 +67,7 @@ from classes.effect_init import effect_options
 from classes.logger import log
 from classes.query import File, Clip, Transition, Track, Effect
 from classes.clipboard import ClipboardManager
-from classes.direct_text import copied_text_keyframes, copied_text_style
+from classes.direct_text import copied_text_keyframes, copied_text_style, save_text_asset
 from classes.thumbnail import GetThumbPath
 from classes.waveform_cache import sample_count, is_reference
 from classes.waveform import (
@@ -397,6 +397,11 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                     obj.data.pop("id", None)
                     obj.id = None
                     self._assign_new_effect_ids(obj.data)
+                    if isinstance(obj, Clip) and obj.data.get("direct_text"):
+                        # A pasted text clip owns its words independently of the source.
+                        # Keep its reader and style curves, including animated overrides.
+                        asset = save_text_asset(obj.data["direct_text"])
+                        obj.data["file_id"] = asset.id
                     obj.data["position"] = obj.data.get("position", 0.0) + position_diff
                     old_layer = obj.data.get("layer", 0)
                     try:
@@ -457,6 +462,15 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                 copied_object = [copied_object]
 
             if isinstance(copied_object, list):
+                # Validate every record before creating layers or inserting anything.
+                from classes.project_recovery import clip_problem
+                for item in copied_object:
+                    problem = (clip_problem(item.data) if isinstance(item, (Clip, Transition))
+                               else "clipboard item is not a clip or transition")
+                    if problem:
+                        QMessageBox.warning(self, get_app()._tr("Cannot Paste Clips"),
+                            get_app()._tr("No clips were pasted. The clipboard contains an incomplete item:") + "\n" + problem)
+                        return
                 adjust_positions_and_layers(copied_object, position, layer_id)
                 inserted_new_items = True
 
@@ -976,12 +990,10 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             transition_data["start"] = 0.0
             transition_data["end"] = duration
             brightness, contrast = self._build_transition_default_keyframes(duration, 1.0, -1.0, 3.0)
-            mode = "static"
         else:
             transition_data["start"] = start
             transition_data["end"] = end
             brightness, contrast = self._build_transition_default_keyframes(duration, 0.0, 0.0, 0.0)
-            mode = "animated"
 
         transition_data["duration"] = max(
             0.0,
@@ -1615,7 +1627,11 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             (_("From Right"),     MenuAnimate.FOCUS_WIPE_IN_RIGHT),
             (_("From Top"),       MenuAnimate.FOCUS_WIPE_IN_TOP),
         ]))
+        if hasattr(openshot, "Distort"):
+            _motion_act(In_Menu, _("Lens Resolve In"), MenuAnimate.LENS_RESOLVE_IN)
         _motion_act(In_Menu, _("Pop In"),    MenuAnimate.POP_IN)
+        if hasattr(openshot, "Distort"):
+            _motion_act(In_Menu, _("Ribbon In"), MenuAnimate.RIBBON_IN)
         In_Menu.addMenu(_motion_sub(_("Slide In"), [
             (_("From Bottom"), MenuAnimate.SLIDE_IN_BOTTOM),
             (_("From Left"),   MenuAnimate.SLIDE_IN_LEFT),
@@ -1623,6 +1639,8 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             (_("From Top"),    MenuAnimate.SLIDE_IN_TOP),
         ]))
         _motion_act(In_Menu, _("Spiral In"), MenuAnimate.SPIRAL_IN)
+        if hasattr(openshot, "Distort"):
+            _motion_act(In_Menu, _("Wave In"), MenuAnimate.WAVE_IN)
         In_Menu.addMenu(_motion_sub(_("Wipe In"), [
             (_("Circle Expand"),  MenuAnimate.WIPE_IN_CIRCLE_EXPAND),
             (_("Circle Shrink"),  MenuAnimate.WIPE_IN_CIRCLE_SHRINK),
@@ -1657,7 +1675,11 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             (_("To Right"),       MenuAnimate.FOCUS_WIPE_OUT_RIGHT),
             (_("To Top"),         MenuAnimate.FOCUS_WIPE_OUT_TOP),
         ]))
+        if hasattr(openshot, "Distort"):
+            _motion_act(Out_Menu, _("Lens Resolve Out"), MenuAnimate.LENS_RESOLVE_OUT)
         _motion_act(Out_Menu, _("Pop Out"),   MenuAnimate.POP_OUT)
+        if hasattr(openshot, "Distort"):
+            _motion_act(Out_Menu, _("Ribbon Out"), MenuAnimate.RIBBON_OUT)
         Out_Menu.addMenu(_motion_sub(_("Slide Out"), [
             (_("To Bottom"), MenuAnimate.SLIDE_OUT_BOTTOM),
             (_("To Left"),   MenuAnimate.SLIDE_OUT_LEFT),
@@ -1665,6 +1687,8 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             (_("To Top"),    MenuAnimate.SLIDE_OUT_TOP),
         ]))
         _motion_act(Out_Menu, _("Spiral Out"), MenuAnimate.SPIRAL_OUT)
+        if hasattr(openshot, "Distort"):
+            _motion_act(Out_Menu, _("Wave Out"), MenuAnimate.WAVE_OUT)
         Out_Menu.addMenu(_motion_sub(_("Wipe Out"), [
             (_("Circle Expand"),  MenuAnimate.WIPE_OUT_CIRCLE_EXPAND),
             (_("Circle Shrink"),  MenuAnimate.WIPE_OUT_CIRCLE_SHRINK),
@@ -1687,6 +1711,7 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             (_("Shake Y"),     MenuAnimate.SHAKE_Y),
             (_("Swing"),       MenuAnimate.SWING),
             (_("Tada"),        MenuAnimate.TADA),
+            *([(_("Wave Pass"), MenuAnimate.WAVE_PASS)] if hasattr(openshot, "Distort") else []),
             (_("Wobble"),      MenuAnimate.WOBBLE),
         ]))
 
@@ -2846,6 +2871,9 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                              'location_y': clip.data['location_y'],
                              'time': clip.data['time'],
                              'volume': clip.data['volume'],
+                             **{key: clip.data[key]
+                                for key in ('origin_x', 'origin_y', 'has_audio', 'has_video')
+                                if key in clip.data},
                              **copied_text_keyframes(clip.data)}
             elif action == MenuCopy.KEYFRAMES_ALPHA:
                 clip.data = {'alpha': clip.data['alpha']}
@@ -4365,6 +4393,19 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             return
         # Get access to timeline scope and set scale to zoom slider value (passed in)
         self.run_js(JS_SCOPE_SELECTOR + ".movePlayheadToFrame(%s);" % (str(position_frames)))
+
+    def reset_new_project_view(self):
+        """Return the timeline to the first frame of a new project."""
+        if ViewClass == TimelineWidget:
+            self.end_properties_layout_change()
+            self._track_panel_enabled.clear()
+            self._panel_manual_properties.clear()
+            self._clear_panel_selection(None)
+            self.current_frame = 1
+            self._last_playhead_seek_state = None
+            self.set_scroll_left(0.0)
+            self.window.TimelineScrolled.emit(list(self.scrollbar_position))
+            self.changed(None)
 
     @pyqtSlot()
     def centerOnPlayhead(self):

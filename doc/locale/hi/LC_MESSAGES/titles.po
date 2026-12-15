@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,55 +20,51 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:23
+#: ../titles.rst:23
 msgid "Text & Titles"
 msgstr "पाठ और शीर्षक"
 
-#: ../doc/titles.rst:25
+#: ../titles.rst:25
 msgid ""
-"Adding text overlays, lower thirds, and titles is an important aspect of "
-"video editing, and OpenShot comes with an easy-to-use Title Editor. Use the "
-"Title menu (located in the main menu of OpenShot) to launch the Title "
-"Editor. You can also use the keyboard shortcut :kbd:`Ctrl+T`."
+"For most headings, labels, and lower thirds, **edit text directly in the "
+"preview**. This is the recommended way to add text: type your words, adjust "
+"their style, and position them over your video."
 msgstr ""
-"टेक्स्ट ओवरले, लोअर थर्ड्स, और टाइटल जोड़ना वीडियो संपादन का एक महत्वपूर्ण "
-"पहलू है, और OpenShot एक उपयोग में आसान टाइटल एडिटर के साथ आता है। टाइटल "
-"एडिटर लॉन्च करने के लिए टाइटल मेनू (जो OpenShot के मुख्य मेनू में स्थित है) "
-"का उपयोग करें। आप कीबोर्ड शॉर्टकट :kbd:`Ctrl+T` का भी उपयोग कर सकते हैं।"
+"अधिकांश शीर्षकों, लेबलों, और लोअर थर्ड्स के लिए, **प्रीव्यू में सीधे टेक्स्ट"
+" संपादित करें**। यह टेक्स्ट जोड़ने का अनुशंसित तरीका है: अपने शब्द टाइप "
+"करें, उनकी शैली समायोजित करें, और उन्हें अपने वीडियो पर स्थित करें।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/titles.rst:29
+#: ../titles.rst:28
 msgid ""
-"Titles are simply vector image files with transparent backgrounds "
-"(``*.svg``). OpenShot comes with many easy-to-use templates, but you can "
-"also create your own or import new templates into OpenShot. These templates "
-"allow you to quickly change the text, font, size, color, and background "
-"color. You can also launch an advanced, external SVG editor for further "
-"customizations (if needed). Once the title is added to your project, drag "
-"and drop the title on a Track above a video clip. The transparent background"
-" will allow the video below to appear behind the text."
+"For timed subtitles or dialogue, use the :ref:`Caption effect "
+"<caption_effect_ref>`, which supports SRT and VTT captions and an editor for"
+" their timing. For more graphical designs, use :ref:`title templates "
+"<title_editor_ref>`: customizable layouts with text, shapes, and artwork. "
+"See :ref:`animated_titles_ref` for Blender-based 3D titles."
 msgstr ""
-"शीर्षक केवल पारदर्शी पृष्ठभूमि वाले वेक्टर छवि फ़ाइलें (``*.svg``) हैं। "
-"OpenShot के साथ कई उपयोग में आसान टेम्पलेट आते हैं, लेकिन आप अपने स्वयं के "
-"टेम्पलेट भी बना सकते हैं या नए टेम्पलेट OpenShot में आयात कर सकते हैं। ये "
-"टेम्पलेट आपको जल्दी से पाठ, फ़ॉन्ट, आकार, रंग, और पृष्ठभूमि का रंग बदलने की "
-"अनुमति देते हैं। आप आगे की कस्टमाइज़ेशन के लिए एक उन्नत, बाहरी SVG संपादक भी"
-" लॉन्च कर सकते हैं (यदि आवश्यक हो)। एक बार शीर्षक आपके प्रोजेक्ट में जोड़ "
-"दिया गया, तो शीर्षक को वीडियो क्लिप के ऊपर किसी ट्रैक पर ड्रैग और ड्रॉप "
-"करें। पारदर्शी पृष्ठभूमि वीडियो को पाठ के पीछे दिखने देगी।"
+"समयबद्ध उपशीर्षक या संवाद के लिए, :ref:`Caption effect <caption_effect_ref>`"
+" का उपयोग करें, जो SRT और VTT कैप्शन का समर्थन करता है और उनके समय निर्धारण "
+"के लिए एक संपादक प्रदान करता है। अधिक ग्राफिकल डिज़ाइनों के लिए, :ref:`title"
+" templates <title_editor_ref>` का उपयोग करें: टेक्स्ट, आकृतियाँ, और कला के "
+"साथ अनुकूलन योग्य लेआउट। Blender-आधारित 3D शीर्षकों के लिए "
+":ref:`animated_titles_ref` देखें।"
 
-#: ../doc/titles.rst:38
+#: ../titles.rst:35
 msgid "Edit text directly in the preview"
 msgstr "पूर्वावलोकन में सीधे टेक्स्ट संपादित करें"
 
-#: ../doc/titles.rst:40
+#: ../titles.rst:37
 msgid ""
 "The quickest way to add text is to type it straight onto the video preview."
 msgstr ""
 "टेक्स्ट जोड़ने का सबसे तेज़ तरीका है इसे सीधे वीडियो पूर्वावलोकन पर टाइप "
 "करना।"
 
-#: ../doc/titles.rst:42
+#: ../titles.rst:-1
+msgid "Timeline toolbar with the Tt Add Text button"
+msgstr "Timeline टूलबार जिसमें Tt Add Text बटन है"
+
+#: ../titles.rst:42
 msgid ""
 "Click **Tt** in the **Timeline** toolbar, choose **Title → Text**, or press "
 ":kbd:`Shift+T`. A text clip is added at the playhead, above the clips "
@@ -80,11 +76,11 @@ msgstr ""
 "मौजूद क्लिप्स के ऊपर होता है, और उसका प्लेसहोल्डर टेक्स्ट चयनित होता है, "
 "जिसे टाइप करके बदला जा सकता है।"
 
-#: ../doc/titles.rst:45
+#: ../titles.rst:45
 msgid "Type your text. Press :kbd:`Shift+Enter` for a new line."
 msgstr "अपना टेक्स्ट टाइप करें। नई लाइन के लिए :kbd:`Shift+Enter` दबाएं।"
 
-#: ../doc/titles.rst:46
+#: ../titles.rst:46
 msgid ""
 "Press :kbd:`Enter`, or click outside the text, to finish. Clicking anywhere "
 "else (the preview, the timeline, another dock), moving the playhead, or "
@@ -102,84 +98,97 @@ msgstr ""
 "जा सकता है। अभी जो टेक्स्ट जोड़ा है उसे हटाने के लिए :kbd:`Escape` दबाएं (या"
 " मौजूदा टेक्स्ट संपादित करते समय इस संपादन सत्र को छोड़ने के लिए)।"
 
-#: ../doc/titles.rst:53
+#: ../titles.rst:53
 msgid ""
 "To edit an existing text, double-click it in the preview, select its clip "
 "and press :kbd:`Enter`, or right-click the clip and choose **Text → Edit "
-"Text**. All of its text is selected, so typing replaces it. Starting "
-"playback or seeking ends editing without keeping unfinished changes, so "
-"press :kbd:`Enter` first to keep them."
+"Text**. All of its text is selected, so typing replaces it."
 msgstr ""
-"मौजूदा टेक्स्ट संपादित करने के लिए, इसे पूर्वावलोकन में डबल-क्लिक करें, उसका"
-" क्लिप चुनें और :kbd:`Enter` दबाएं, या क्लिप पर राइट-क्लिक करें और **Text → "
-"Edit Text** चुनें। इसका सारा टेक्स्ट चयनित होता है, इसलिए टाइप करने से वह "
-"बदल जाता है। प्लेबैक शुरू करना या खोज करना संपादन समाप्त करता है बिना अधूरे "
-"बदलावों को रखे, इसलिए उन्हें रखने के लिए पहले :kbd:`Enter` दबाएं।"
+"मौजूदा टेक्स्ट संपादित करने के लिए, प्रीव्यू में उस पर डबल-क्लिक करें, उसका "
+"क्लिप चुनें और :kbd:`Enter` दबाएं, या क्लिप पर राइट-क्लिक करें और **Text → "
+"Edit Text** चुनें। इसका सारा टेक्स्ट चयनित हो जाएगा, इसलिए टाइप करने से वह "
+"बदल जाएगा।"
 
-#: ../doc/titles.rst:61
+#: ../titles.rst:-1
+msgid ""
+"Editing a text clip directly in the Video Preview with the floating style "
+"bar visible"
+msgstr ""
+"फ्लोटिंग स्टाइल बार के साथ वीडियो प्रीव्यू में सीधे एक टेक्स्ट क्लिप संपादित"
+" करना"
+
+#: ../titles.rst:63
 msgid "Text style bar"
 msgstr "टेक्स्ट स्टाइल बार"
 
-#: ../doc/titles.rst:63
+#: ../titles.rst:65
 msgid "While you type, a small style bar floats over the video preview:"
 msgstr ""
 "जब आप टाइप करते हैं, एक छोटा स्टाइल बार वीडियो पूर्वावलोकन के ऊपर तैरता है:"
 
-#: ../doc/titles.rst:69
+#: ../titles.rst:-1
+msgid ""
+"Text style bar with font, size, bold, italic, color, alignment, and More "
+"controls"
+msgstr ""
+"टेक्स्ट स्टाइल बार जिसमें फ़ॉन्ट, आकार, बोल्ड, इटैलिक, रंग, संरेखण, और अन्य "
+"नियंत्रण शामिल हैं"
+
+#: ../titles.rst:74
 msgid "Control"
 msgstr "नियंत्रण"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:69 ../doc/titles.rst:165 ../doc/titles.rst:184
-#: ../doc/titles.rst:306 ../doc/titles.rst:325
+#: ../titles.rst:74 ../titles.rst:179 ../titles.rst:198 ../titles.rst:320
+#: ../titles.rst:339
 msgid "Description"
 msgstr "विवरण"
 
-#: ../doc/titles.rst:71
+#: ../titles.rst:76
 msgid "Font"
 msgstr "फ़ॉन्ट"
 
-#: ../doc/titles.rst:71
+#: ../titles.rst:76
 msgid "The font family, from the fonts installed on your computer"
 msgstr "आपके कंप्यूटर पर इंस्टॉल किए गए फ़ॉन्ट्स में से फ़ॉन्ट परिवार"
 
-#: ../doc/titles.rst:72
+#: ../titles.rst:77
 msgid "Size"
 msgstr "आकार"
 
-#: ../doc/titles.rst:72
+#: ../titles.rst:77
 msgid "The font size, in project pixels"
 msgstr "परियोजना पिक्सेल में फ़ॉन्ट का आकार"
 
-#: ../doc/titles.rst:73
+#: ../titles.rst:78
 msgid "Bold / Italic"
 msgstr "बोल्ड / इटैलिक"
 
-#: ../doc/titles.rst:73
+#: ../titles.rst:78
 msgid "Toggle bold and italic for the whole text"
 msgstr "पूरे टेक्स्ट के लिए बोल्ड और इटैलिक चालू या बंद करें"
 
-#: ../doc/titles.rst:74
+#: ../titles.rst:79
 msgid "Color"
 msgstr "रंग"
 
-#: ../doc/titles.rst:74
+#: ../titles.rst:79
 msgid "The text color (choose a transparent color to show only the outline)"
 msgstr "टेक्स्ट का रंग (केवल आउटलाइन दिखाने के लिए पारदर्शी रंग चुनें)"
 
-#: ../doc/titles.rst:75
+#: ../titles.rst:80
 msgid "Alignment"
 msgstr "संरेखण"
 
-#: ../doc/titles.rst:75
+#: ../titles.rst:80
 msgid "Align lines left, center or right inside the text box"
 msgstr "टेक्स्ट बॉक्स के अंदर लाइनों को बाएं, केंद्र या दाएं संरेखित करें"
 
-#: ../doc/titles.rst:76
+#: ../titles.rst:81
 msgid "More (…)"
 msgstr "अधिक (…)"
 
-#: ../doc/titles.rst:76
+#: ../titles.rst:81
 msgid ""
 "Open **Edit Style** for background, padding, rounded corners, outline, "
 "border, box width, and letter and line spacing"
@@ -187,7 +196,7 @@ msgstr ""
 "पृष्ठभूमि, पैडिंग, गोल कोने, आउटलाइन, बॉर्डर, बॉक्स की चौड़ाई, और अक्षर तथा "
 "पंक्ति की दूरी के लिए **Edit Style** खोलें"
 
-#: ../doc/titles.rst:80
+#: ../titles.rst:85
 msgid ""
 "The style bar sits at the **top** of the video preview. If that would cover "
 "the text you are editing, it jumps to the **bottom** of the preview instead,"
@@ -203,11 +212,11 @@ msgstr ""
 " पूर्वावलोकन का आकार कभी नहीं बदलता। स्टाइल बार से किए गए बदलाव तुरंत वीडियो"
 " पर दिखते हैं।"
 
-#: ../doc/titles.rst:89
+#: ../titles.rst:94
 msgid "Edit Style"
 msgstr "स्टाइल संपादित करें"
 
-#: ../doc/titles.rst:91
+#: ../titles.rst:96
 msgid ""
 "**Edit Style** has every text setting in one place. **Text** holds the "
 "words. **Font** has the style bar controls, the text outline (color and "
@@ -232,7 +241,14 @@ msgstr ""
 "**Restore Defaults** टेक्स्ट को छोड़कर सब कुछ डिफ़ॉल्ट स्टाइल पर वापस लाता "
 "है।"
 
-#: ../doc/titles.rst:100
+#: ../titles.rst:-1
+msgid ""
+"Edit Style dialog with text, font, outline, spacing, and background controls"
+msgstr ""
+"Edit Style संवाद जिसमें टेक्स्ट, फ़ॉन्ट, आउटलाइन, रिक्ति, और पृष्ठभूमि "
+"नियंत्रण शामिल हैं"
+
+#: ../titles.rst:108
 msgid ""
 "**Line spacing** sets the distance between lines as a multiple of the normal"
 " distance: 1.0 is normal, 1.5 adds half a line of space, and values below "
@@ -252,7 +268,7 @@ msgstr ""
 "टेक्स्ट रंग की अपारदर्शिता 0 सेट करें: केवल आउटलाइन बनाई जाती है, और वीडियो "
 "अक्षरों के माध्यम से दिखता है।"
 
-#: ../doc/titles.rst:107
+#: ../titles.rst:115
 msgid ""
 "Select several text clips (or several texts in Project Files) and choose "
 "**Edit Style…** to change their style together. The text box is grayed out, "
@@ -264,7 +280,7 @@ msgstr ""
 "क्योंकि प्रत्येक टेक्स्ट अपने शब्द रखता है, और केवल आपके द्वारा बदली गई "
 "सेटिंग्स सभी पर लागू होती हैं।"
 
-#: ../doc/titles.rst:111
+#: ../titles.rst:119
 msgid ""
 "To reset text clips without opening the dialog, right-click them and choose "
 "**Text → Reset Style**. Their font, size, colors and outlines return to the "
@@ -276,7 +292,7 @@ msgstr ""
 " पर लौट आते हैं, उन क्लिप्स पर कोई भी रंग या आउटलाइन कीफ़्रेम हटाए जाते हैं,"
 " और उनके शब्द रखे जाते हैं।"
 
-#: ../doc/titles.rst:115
+#: ../titles.rst:123
 msgid ""
 "To give other text clips the same look, right-click a text clip and choose "
 "**Copy → Text Style**, then select the other text clips, right-click and "
@@ -294,7 +310,7 @@ msgstr ""
 "को अन्य प्रकार के क्लिप्स पर चिपकाने से कुछ नहीं बदलता। **Copy → Keyframes →"
 " All** में टेक्स्ट क्लिप के अपने टेक्स्ट कीफ़्रेम भी शामिल होते हैं।"
 
-#: ../doc/titles.rst:122
+#: ../titles.rst:130
 msgid ""
 "A new text starts with the style you used last (font, size, colors, outline,"
 " border and spacing), so a series of titles stays consistent. Without a "
@@ -305,11 +321,11 @@ msgstr ""
 "सुसंगत रहती है। बिना पिछले टेक्स्ट के, यह आपके कंप्यूटर पर इंस्टॉल किए गए "
 "मानक फ़ॉन्ट का उपयोग करता है।"
 
-#: ../doc/titles.rst:127
+#: ../titles.rst:135
 msgid "Project Files and Properties"
 msgstr "प्रोजेक्ट फाइल्स और गुण"
 
-#: ../doc/titles.rst:129
+#: ../titles.rst:137
 msgid ""
 "Each text also appears in **Project Files**, with a thumbnail on black. Drag"
 " it onto the timeline like an image to use it again. Right-click it and "
@@ -324,7 +340,7 @@ msgstr ""
 " टाइप करने के लिए तैयार, और **Apply** इसे एक नया, स्वतंत्र पाठ के रूप में "
 "जोड़ता है।"
 
-#: ../doc/titles.rst:134
+#: ../titles.rst:142
 msgid ""
 "The words, font, size, spacing, alignment, box width, padding and default "
 "colors belong to the text in Project Files, so editing them updates every "
@@ -340,7 +356,7 @@ msgstr ""
 "(जैसे **Text Box Width** और **Text Background Padding**), और वहाँ किए गए "
 "परिवर्तन वीडियो पर तुरंत दिखते हैं (यहाँ तक कि जब आप टाइप कर रहे होते हैं)।"
 
-#: ../doc/titles.rst:140
+#: ../titles.rst:148
 msgid ""
 "Text color, background, outline and border colors, outline and border "
 "widths, and corner radius can be animated on each clip with keyframes in "
@@ -359,7 +375,7 @@ msgstr ""
 "लिए, क्लिप के स्केल को एनिमेट करें। Undo और Redo सभी टेक्स्ट परिवर्तनों के "
 "लिए काम करते हैं।"
 
-#: ../doc/titles.rst:146
+#: ../titles.rst:154
 msgid ""
 "Text is saved in the project file and drawn by OpenShot's video library, so "
 "it needs no image files. Fonts come from your computer: to see the same text"
@@ -371,7 +387,7 @@ msgstr ""
 "फ़ॉन्ट आपके कंप्यूटर से आते हैं: दूसरे कंप्यूटर पर वही पाठ देखने के लिए, "
 "वहाँ वही फ़ॉन्ट इंस्टॉल करें। एक शैली पाठ की सभी पंक्तियों पर लागू होती है।"
 
-#: ../doc/titles.rst:150
+#: ../titles.rst:158
 msgid ""
 "Text can also be added and styled from the command line; see "
 ":ref:`cli_text_ref`."
@@ -379,71 +395,86 @@ msgstr ""
 "पाठ कमांड लाइन से भी जोड़ा और स्टाइल किया जा सकता है; देखें "
 ":ref:`cli_text_ref`\\ ।"
 
-#: ../doc/titles.rst:152
+#: ../titles.rst:163
+msgid "Title Editor"
+msgstr "शीर्षक संपादक"
+
+#: ../titles.rst:165
 msgid ""
-"The **Title** editor (SVG templates and animated titles) and **Captions** "
-"(timed subtitles) remain available for more elaborate designs."
+"Use :guilabel:`Title → Title` or press :kbd:`Ctrl+T` to open the Title "
+"Editor. Title templates are vector image files with transparent backgrounds "
+"(``*.svg``). Choose a template and change its text, font, size, and colors. "
+"For more customization, open it in an external SVG editor such as Inkscape. "
+"You can also create or import your own templates."
 msgstr ""
-"**Title** संपादक (SVG टेम्पलेट्स और एनिमेटेड टाइटल) और **Captions** (समयबद्ध"
-" उपशीर्षक) अधिक जटिल डिज़ाइनों के लिए उपलब्ध रहते हैं।"
+":guilabel:`Title → Title` का उपयोग करें या Title Editor खोलने के लिए "
+":kbd:`Ctrl+T` दबाएं। शीर्षक टेम्पलेट पारदर्शी पृष्ठभूमि वाले वेक्टर इमेज "
+"फ़ाइलें होती हैं (``*.svg``)। एक टेम्पलेट चुनें और उसका टेक्स्ट, फ़ॉन्ट, "
+"आकार, और रंग बदलें। अधिक अनुकूलन के लिए, इसे Inkscape जैसे बाहरी SVG संपादक "
+"में खोलें। आप अपने स्वयं के टेम्पलेट भी बना या आयात कर सकते हैं।"
+
+#: ../titles.rst:170
+msgid ""
+"Once the title is added to your project, drag it onto a track above a video "
+"clip. Its transparent background allows the video below to appear behind the"
+" design."
+msgstr ""
+"एक बार शीर्षक आपके प्रोजेक्ट में जोड़ दिया जाए, तो इसे वीडियो क्लिप के ऊपर "
+"किसी ट्रैक पर खींचें। इसकी पारदर्शी पृष्ठभूमि डिज़ाइन के पीछे वीडियो को "
+"दिखने देती है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:157
-msgid "Overview"
-msgstr "समीक्षा"
-
-# Translated with gpt-4.1-mini
-#: ../doc/titles.rst:165 ../doc/titles.rst:306
+#: ../titles.rst:179 ../titles.rst:320
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:165 ../doc/titles.rst:306
+#: ../titles.rst:179 ../titles.rst:320
 msgid "Name"
 msgstr "नाम"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167 ../doc/titles.rst:308
+#: ../titles.rst:181 ../titles.rst:322
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167 ../doc/titles.rst:308
+#: ../titles.rst:181 ../titles.rst:322
 msgid "Choose a Template"
 msgstr "एक टेम्पलेट चुनें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167
+#: ../titles.rst:181
 msgid "Choose from any available vector title template"
 msgstr "किसी भी उपलब्ध वेक्टर शीर्षक टेम्पलेट में से चुनें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "Preview Title"
 msgstr "शीर्षक पूर्वावलोकन"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "Preview your title as you make changes"
 msgstr "जैसे-जैसे आप परिवर्तन करते हैं, अपने शीर्षक का पूर्वावलोकन करें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169 ../doc/titles.rst:310
+#: ../titles.rst:183 ../titles.rst:324
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169 ../doc/titles.rst:310
+#: ../titles.rst:183 ../titles.rst:324
 msgid "Title Properties"
 msgstr "शीर्षक गुण"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169
+#: ../titles.rst:183
 msgid ""
 "Change the text, font, size, colors, or edit in an advanced, external SVG "
 "image editor (such as Inkscape)"
@@ -452,27 +483,27 @@ msgstr ""
 " में संपादित करें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170 ../doc/titles.rst:311
+#: ../titles.rst:184 ../titles.rst:325
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170
+#: ../titles.rst:184
 msgid "Save"
 msgstr "सहेजें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170
+#: ../titles.rst:184
 msgid "Save and add the title to your project"
 msgstr "सहेजें और शीर्षक को अपने प्रोजेक्ट में जोड़ें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:174
+#: ../titles.rst:188
 msgid "Title Templates"
 msgstr "शीर्षक टेम्पलेट"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:176
+#: ../titles.rst:190
 msgid ""
 "OpenShot includes a variety of vector title templates that can be used to "
 "enhance your video projects. Below is a table listing the available titles "
@@ -483,264 +514,261 @@ msgstr ""
 "और उनके विवरणों की एक तालिका दी गई है:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:183
+#: ../titles.rst:197
 msgid "Title Name"
 msgstr "शीर्षक नाम"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:185
+#: ../titles.rst:199
 msgid "Bar 1"
 msgstr "बार 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:186
+#: ../titles.rst:200
 msgid "A simple bar with text centered."
 msgstr "एक सरल बार जिसमें पाठ केंद्रित है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:187
+#: ../titles.rst:201
 msgid "Bar 2"
 msgstr "बार 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:188
+#: ../titles.rst:202
 msgid "A simple bar, centered, with 2 lines of text."
 msgstr "एक सरल बार, केंद्रित, जिसमें 2 पंक्तियाँ पाठ हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:189
+#: ../titles.rst:203
 msgid "Bar 3"
 msgstr "बार 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:190
+#: ../titles.rst:204
 msgid "Another variation of a simple bar with text, for lower 3rds."
 msgstr "पाठ के साथ एक सरल बार का एक और संस्करण, लोअर थर्ड्स के लिए।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:191
+#: ../titles.rst:205
 msgid "Box"
 msgstr "बॉक्स"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:192
-#, fuzzy
+#: ../titles.rst:206
 msgid "A simple boxed title layout for centered text."
-msgstr "एक सरल बार जिसमें पाठ केंद्रित है।"
+msgstr "केंद्रित टेक्स्ट के लिए एक सरल बॉक्स्ड शीर्षक लेआउट।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:193
+#: ../titles.rst:207
 msgid "Bubbles 1"
 msgstr "बबल्स 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:194
+#: ../titles.rst:208
 msgid "A title with bubble graphics for a playful look."
 msgstr "खेलपूर्ण दिखावट के लिए बबल ग्राफिक्स वाला शीर्षक।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:195
+#: ../titles.rst:209
 msgid "Bubbles 2"
 msgstr "बबल्स 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:196
+#: ../titles.rst:210
 msgid "A different bubble design for a fun and creative title."
 msgstr "मज़ेदार और रचनात्मक शीर्षक के लिए एक अलग बबल डिज़ाइन।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:197
+#: ../titles.rst:211
 msgid "Camera Border"
 msgstr "कैमरा बॉर्डर"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:198
+#: ../titles.rst:212
 msgid "A border that mimics a camera viewfinder with centered text."
 msgstr ""
 "एक बॉर्डर जो कैमरा व्यूफ़ाइंडर की नकल करता है, जिसमें केंद्रित पाठ होता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:199
+#: ../titles.rst:213
 msgid "Cloud 1"
 msgstr "क्लाउड 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:200
+#: ../titles.rst:214
 msgid "A title with a playful cloud graphic and text."
 msgstr "खेलपूर्ण बादल ग्राफिक और पाठ वाला शीर्षक।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:201
+#: ../titles.rst:215
 msgid "Cloud 2"
 msgstr "क्लाउड 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:202
+#: ../titles.rst:216
 msgid "Another playful cloud design with 3 clouds and text."
 msgstr "3 बादलों और पाठ के साथ एक और खेलपूर्ण बादल डिज़ाइन।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:203
+#: ../titles.rst:217
 msgid "Creative Commons 1"
 msgstr "क्रिएटिव कॉमन्स 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:204
+#: ../titles.rst:218
 msgid "Contains text and icons for Creative Commons attribution."
 msgstr "क्रिएटिव कॉमन्स श्रेय के लिए पाठ और आइकन शामिल हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:205
+#: ../titles.rst:219
 msgid "Creative Commons 2"
 msgstr "क्रिएटिव कॉमन्स 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:206
+#: ../titles.rst:220
 msgid ""
 "Another Creative Commons design with different styling plus website text."
 msgstr ""
 "एक और क्रिएटिव कॉमन्स डिज़ाइन जिसमें अलग शैली और वेबसाइट पाठ शामिल है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:207
+#: ../titles.rst:221
 msgid "Film Rating 1"
 msgstr "फिल्म रेटिंग 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:208
+#: ../titles.rst:222
 msgid "Displays a film rating for all audiences."
 msgstr "सभी दर्शकों के लिए फिल्म रेटिंग दिखाता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:209
+#: ../titles.rst:223
 msgid "Film Rating 2"
 msgstr "फिल्म रेटिंग 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:210
+#: ../titles.rst:224
 msgid "Displays a film rating of \"R\" restricted."
 msgstr "फिल्म रेटिंग \"R\" प्रतिबंधित दिखाता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:211
+#: ../titles.rst:225
 msgid "Film Rating 3"
 msgstr "फिल्म रेटिंग 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:212
+#: ../titles.rst:226
 msgid "Displays a film rating of \"G\" for general audiences."
 msgstr "सामान्य दर्शकों के लिए फिल्म रेटिंग \"G\" दिखाता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:213
+#: ../titles.rst:227
 msgid "Film Rating 4"
 msgstr "फिल्म रेटिंग 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:214
+#: ../titles.rst:228
 msgid "Displays a film rating of \"PG-13\", parents strongly cautioned."
 msgstr ""
 "फिल्म रेटिंग \"PG-13\" दिखाता है, माता-पिता को कड़ाई से सावधान किया गया है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:215
-#, fuzzy
+#: ../titles.rst:229
 msgid "Flare"
-msgstr "चमक"
+msgstr "फ्लेयर"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:216
-#, fuzzy
+#: ../titles.rst:230
 msgid "A title with a bright flare effect for a cinematic look."
-msgstr "नाटकीय दिखावट के लिए धुंआ प्रभाव के साथ एक शीर्षक।"
+msgstr "सिनेमाई लुक के लिए एक चमकीले फ्लेयर प्रभाव वाला शीर्षक।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:217
+#: ../titles.rst:231
 msgid "Flames"
 msgstr "लपटें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:218
+#: ../titles.rst:232
 msgid "A title with flame graphics for a fiery effect."
 msgstr "आग की लपटों के ग्राफिक्स के साथ एक शीर्षक।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:219
+#: ../titles.rst:233
 msgid "Footer 1"
 msgstr "फूटर 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:220
+#: ../titles.rst:234
 msgid "A footer bar for lower thirds (left aligned)."
 msgstr "लोअर थर्ड्स के लिए एक फूटर बार (बाएं संरेखित)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:221
+#: ../titles.rst:235
 msgid "Footer 2"
 msgstr "फूटर 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:222
+#: ../titles.rst:236
 msgid "A footer bar for lower thirds (center aligned)."
 msgstr "लोअर थर्ड्स के लिए एक फूटर बार (केंद्र संरेखित)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:223
+#: ../titles.rst:237
 msgid "Footer 3"
 msgstr "फूटर 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:224
+#: ../titles.rst:238
 msgid "A footer bar for lower thirds (right aligned)."
 msgstr "लोअर थर्ड्स के लिए एक फूटर बार (दाएं संरेखित)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:225
+#: ../titles.rst:239
 msgid "Gold 1"
 msgstr "गोल्ड 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:226
+#: ../titles.rst:240
 msgid "A title with a gold color scheme, centered with one line of text."
 msgstr "एक स्वर्ण रंग योजना वाला शीर्षक, एक पंक्ति के पाठ के साथ केंद्रित।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:227
+#: ../titles.rst:241
 msgid "Gold 2"
 msgstr "गोल्ड 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:228
+#: ../titles.rst:242
 msgid "Another gold-themed title, centered with two lines of text."
 msgstr "एक और स्वर्ण-थीम वाला शीर्षक, दो पंक्तियों के पाठ के साथ केंद्रित।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:229
+#: ../titles.rst:243
 msgid "Gold Bottom"
 msgstr "गोल्ड बॉटम"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:230
+#: ../titles.rst:244
 msgid "Gold title positioned at the bottom of the screen."
 msgstr "स्क्रीन के नीचे स्थित स्वर्ण शीर्षक।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:231
+#: ../titles.rst:245
 msgid "Gold Top"
 msgstr "गोल्ड टॉप"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:232
+#: ../titles.rst:246
 msgid "Gold title positioned at the top of the screen."
 msgstr "स्क्रीन के ऊपर स्थित स्वर्ण शीर्षक।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:233
+#: ../titles.rst:247
 msgid "Gray Box 1"
 msgstr "ग्रे बॉक्स 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:234
+#: ../titles.rst:248
 msgid ""
 "A simple gray box for highlighting text (one line of text, top-left "
 "aligned)."
@@ -749,12 +777,12 @@ msgstr ""
 "संरेखित)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:235
+#: ../titles.rst:249
 msgid "Gray Box 2"
 msgstr "ग्रे बॉक्स 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:236
+#: ../titles.rst:250
 msgid ""
 "A simple gray box for highlighting text (two lins of text, top-left "
 "aligned)."
@@ -763,12 +791,12 @@ msgstr ""
 "संरेखित)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:237
+#: ../titles.rst:251
 msgid "Gray Box 3"
 msgstr "ग्रे बॉक्स 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:238
+#: ../titles.rst:252
 msgid ""
 "A simple gray box for highlighting text (one line of text, bottom-right "
 "aligned)."
@@ -777,12 +805,12 @@ msgstr ""
 "संरेखित)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:239
+#: ../titles.rst:253
 msgid "Gray Box 4"
 msgstr "ग्रे बॉक्स 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:240
+#: ../titles.rst:254
 msgid ""
 "A simple gray box for highlighting text (two lines of text, bottom-right "
 "aligned)."
@@ -791,239 +819,239 @@ msgstr ""
 " संरेखित)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:241
+#: ../titles.rst:255
 msgid "Header 1"
 msgstr "हेडर 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:242
+#: ../titles.rst:256
 msgid "A header bar for titles or section headers (top-left aligned)."
 msgstr "शीर्षक या अनुभाग हेडर के लिए एक हेडर बार (ऊपर-बाएं संरेखित)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:243
+#: ../titles.rst:257
 msgid "Header 2"
 msgstr "हेडर 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:244
+#: ../titles.rst:258
 msgid "A header bar for titles or section headers (center aligned)."
 msgstr "शीर्षक या अनुभाग हेडर के लिए एक हेडर बार (केंद्र में संरेखित)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:245
+#: ../titles.rst:259
 msgid "Header 3"
 msgstr "हेडर 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:246
+#: ../titles.rst:260
 msgid "A header bar for titles or section headers (top-right aligned)."
 msgstr "शीर्षक या अनुभाग हेडर के लिए एक हेडर बार (ऊपर-दाएं संरेखित)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:247
+#: ../titles.rst:261
 msgid "OpenShot"
 msgstr "OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:248
+#: ../titles.rst:262
 msgid "A title featuring OpenShot branding."
 msgstr "OpenShot ब्रांडिंग वाला एक शीर्षक।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:249
+#: ../titles.rst:263
 msgid "Oval 1"
 msgstr "ओवल 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:250
+#: ../titles.rst:264
 msgid "An oval shape for highlighting or decorative purposes, text centered."
 msgstr "हाइलाइट या सजावटी उद्देश्यों के लिए एक अंडाकार आकृति, पाठ केंद्रित।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:251
+#: ../titles.rst:265
 msgid "Oval 2"
 msgstr "ओवल 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:252
+#: ../titles.rst:266
 msgid "Another oval design with a different style, text centered."
 msgstr "एक अलग शैली के साथ एक और अंडाकार डिज़ाइन, पाठ केंद्रित।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:253
+#: ../titles.rst:267
 msgid "Oval 3"
 msgstr "ओवल 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:254
+#: ../titles.rst:268
 msgid ""
 "Another oval design with two-lines of text, one at the top, one at the "
 "bottom."
 msgstr "एक और अंडाकार डिज़ाइन जिसमें दो पंक्तियाँ हैं, एक ऊपर और एक नीचे।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:255
+#: ../titles.rst:269
 msgid "Oval 4"
 msgstr "ओवल 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:256
+#: ../titles.rst:270
 msgid "Yet another oval design, with text centered plus refection."
 msgstr "एक और अंडाकार डिज़ाइन, जिसमें पाठ केंद्रित है और परावर्तन भी है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:257
+#: ../titles.rst:271
 msgid "Post it"
 msgstr "पोस्ट-इट"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:258
+#: ../titles.rst:272
 msgid "Mimics a sticky note for annotations or reminders."
 msgstr "टिप्पणियों या अनुस्मारकों के लिए एक स्टिकी नोट की नकल करता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:259
+#: ../titles.rst:273
 msgid "Ribbon 1"
 msgstr "रिबन 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:260
+#: ../titles.rst:274
 msgid "A ribbon graphic with text."
 msgstr "पाठ के साथ एक रिबन ग्राफिक।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:261
+#: ../titles.rst:275
 msgid "Ribbon 2"
 msgstr "रिबन 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:262
+#: ../titles.rst:276
 msgid "Another ribbon design with text."
 msgstr "पाठ के साथ एक और रिबन डिज़ाइन।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:263
+#: ../titles.rst:277
 msgid "Ribbon 3"
 msgstr "रिबन 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:264
+#: ../titles.rst:278
 msgid "A third variation of a ribbon design with text."
 msgstr "पाठ के साथ रिबन डिज़ाइन का तीसरा संस्करण।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:265
+#: ../titles.rst:279
 msgid "Smoke 1"
 msgstr "स्मोक 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:266
+#: ../titles.rst:280
 msgid "A title with smoke effects for a dramatic look."
 msgstr "नाटकीय दिखावट के लिए धुंआ प्रभाव के साथ एक शीर्षक।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:267
+#: ../titles.rst:281
 msgid "Smoke 2"
 msgstr "स्मोक 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:268
+#: ../titles.rst:282
 msgid "Another smoke design with a different style."
 msgstr "एक अलग शैली के साथ एक और स्मोक डिज़ाइन।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:269
+#: ../titles.rst:283
 msgid "Smoke 3"
 msgstr "स्मोक 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:270
+#: ../titles.rst:284
 msgid "A third variation of smoke effects."
 msgstr "धुंआ प्रभाव का तीसरा संस्करण।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:271
+#: ../titles.rst:285
 msgid "Solid Color"
 msgstr "ठोस रंग"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:272
+#: ../titles.rst:286
 msgid "A full-screen color background for various uses."
 msgstr "विभिन्न उपयोगों के लिए पूर्ण-स्क्रीन रंग पृष्ठभूमि।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:273
+#: ../titles.rst:287
 msgid "Standard 1"
 msgstr "स्टैंडर्ड 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:274
+#: ../titles.rst:288
 msgid "A standard title design for general purposes (two lines centered)."
 msgstr ""
 "सामान्य उद्देश्यों के लिए एक मानक शीर्षक डिज़ाइन (दो पंक्तियाँ केंद्रित)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:275
+#: ../titles.rst:289
 msgid "Standard 2"
 msgstr "स्टैंडर्ड 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:276
+#: ../titles.rst:290
 msgid ""
 "Another standard title with a different style (one line of text plus "
 "reflection)."
 msgstr "एक अलग शैली के साथ एक और मानक शीर्षक (एक पंक्ति पाठ और परावर्तन)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:277
+#: ../titles.rst:291
 msgid "Standard 3"
 msgstr "स्टैंडर्ड 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:278
+#: ../titles.rst:292
 msgid "A third variation of a standard title (three lines of text)."
 msgstr "एक मानक शीर्षक का तीसरा संस्करण (तीन पंक्तियाँ पाठ)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:279
+#: ../titles.rst:293
 msgid "Standard 4"
 msgstr "स्टैंडर्ड 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:280
+#: ../titles.rst:294
 msgid "Yet another standard title design (four lines of text)."
 msgstr "एक और मानक शीर्षक डिज़ाइन (चार पंक्तियाँ पाठ)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:281
+#: ../titles.rst:295
 msgid "Sunset"
 msgstr "सूर्यास्त"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:282
+#: ../titles.rst:296
 msgid "A title with sunset gradient for a warm, end-of-day theme."
 msgstr "गर्म, दिन के अंत के विषय के लिए सूर्यास्त ग्रेडिएंट के साथ एक शीर्षक।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:283
+#: ../titles.rst:297
 msgid "TV Rating"
 msgstr "टीवी रेटिंग"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:284
+#: ../titles.rst:298
 msgid ""
 "Displays TV ratings badge such as \"G\" and \"PG\" (for the corner of the "
 "screen)."
 msgstr "स्क्रीन के कोने के लिए \"G\" और \"PG\" जैसे टीवी रेटिंग बैज दिखाता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:288
+#: ../titles.rst:302
 msgid "Custom Title Templates"
 msgstr "कस्टम शीर्षक टेम्पलेट्स"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:289
+#: ../titles.rst:303
 msgid ""
 "OpenShot can use any vector SVG image file as a custom title template in the"
 " :guilabel:`Title Editor` dialog. Just add an SVG image file to your "
@@ -1040,7 +1068,7 @@ msgstr ""
 "Title** या **Duplicate Title** भी चुन सकते हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:293
+#: ../titles.rst:307
 msgid ""
 "Note: These SVG templates are only used by the :guilabel:`Title Editor` "
 "dialog, and not :guilabel:`Animated Title` dialog."
@@ -1049,12 +1077,12 @@ msgstr ""
 " जाते हैं, और :guilabel:`Animated Title` संवाद में नहीं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:298
+#: ../titles.rst:312
 msgid "3D Animated Titles"
 msgstr "3D एनिमेटेड शीर्षक"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:299
+#: ../titles.rst:313
 msgid ""
 "Adding a 3D animated title is just as easy, using our **Animated Title** "
 "dialog. Use the Title menu (located in the main menu of OpenShot) to launch "
@@ -1069,32 +1097,32 @@ msgstr ""
 "कॉन्फ़िगर होना आवश्यक है। देखें :ref:`blender_install_ref`।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:308
+#: ../titles.rst:322
 msgid "Choose from any available 3D title templates"
 msgstr "किसी भी उपलब्ध 3D शीर्षक टेम्पलेट में से चुनें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:310
+#: ../titles.rst:324
 msgid "Change the text, colors, and advanced properties"
 msgstr "पाठ, रंग, और उन्नत गुण बदलें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:311
+#: ../titles.rst:325
 msgid "Render"
 msgstr "रेंडर करें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:311
+#: ../titles.rst:325
 msgid "Render the 3D animation, and add it to your project"
 msgstr "3D एनिमेशन रेंडर करें, और इसे अपने प्रोजेक्ट में जोड़ें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:315
+#: ../titles.rst:329
 msgid "3D Animated Templates"
 msgstr "3D एनिमेटेड टेम्पलेट्स"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:317
+#: ../titles.rst:331
 msgid ""
 "OpenShot includes a variety of 3D animated templates that can be used to add"
 " dynamic and engaging elements to your video projects. Below is a table "
@@ -1105,27 +1133,27 @@ msgstr ""
 "हैं। नीचे उपलब्ध टेम्पलेट्स और उनके विवरणों की एक तालिका है:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:324
+#: ../titles.rst:338
 msgid "Template Name"
 msgstr "टेम्पलेट नाम"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:326
+#: ../titles.rst:340
 msgid "Blinds (Two Titles)"
 msgstr "ब्लाइंड्स (दो शीर्षक)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:327
+#: ../titles.rst:341
 msgid "An animation featuring a blinds effect."
 msgstr "ब्लाइंड्स प्रभाव वाली एक एनिमेशन।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:328
+#: ../titles.rst:342
 msgid "Blur"
 msgstr "ब्लर"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:329
+#: ../titles.rst:343
 msgid ""
 "A template that blurs text in and out, providing a smooth transition effect."
 msgstr ""
@@ -1133,23 +1161,23 @@ msgstr ""
 "है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:330
+#: ../titles.rst:344
 msgid "Color Tiles"
 msgstr "रंगीन टाइल्स"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:331
+#: ../titles.rst:345
 msgid ""
 "An animation with changing colors, suitable for vibrant and dynamic titles."
 msgstr "रंग बदलने वाली एक एनिमेशन, जीवंत और गतिशील शीर्षकों के लिए उपयुक्त।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:332
+#: ../titles.rst:346
 msgid "Dissolving Text"
 msgstr "घुलता हुआ पाठ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:333
+#: ../titles.rst:347
 msgid ""
 "A dissolve effect that turns any text into particles which get blown away by"
 " the wind."
@@ -1158,111 +1186,111 @@ msgstr ""
 "जाते हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:334
+#: ../titles.rst:348
 msgid "World Map"
 msgstr "विश्व मानचित्र"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:335
+#: ../titles.rst:349
 msgid "A template featuring a rotating Earth between 2 locations."
 msgstr "दो स्थानों के बीच घूमती पृथ्वी को दर्शाने वाला टेम्पलेट।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:336
+#: ../titles.rst:350
 msgid "Exploding Text"
 msgstr "फटता हुआ टेक्स्ट"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:337
+#: ../titles.rst:351
 msgid ""
 "An animation where the title explode into pieces, adding dramatic impact."
 msgstr ""
 "एक एनीमेशन जिसमें शीर्षक टुकड़ों में फटता है, जो नाटकीय प्रभाव जोड़ता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:338
+#: ../titles.rst:352
 msgid "Fly Towards Camera"
 msgstr "कैमरे की ओर उड़ान"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:339
+#: ../titles.rst:353
 msgid "A fly-by animation with a single title zooming past the screen."
 msgstr ""
 "एक फ्लाई-बाय एनीमेशन जिसमें एक शीर्षक स्क्रीन के सामने ज़ूम करता हुआ गुजरता "
 "है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:340
+#: ../titles.rst:354
 msgid "Fly Towards Camera (Two Titles)"
 msgstr "कैमरे की ओर उड़ान (दो शीर्षक)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:341
+#: ../titles.rst:355
 msgid "Similar to Fly By 1, but with two titles flying by."
 msgstr "फ्लाई बाय 1 के समान, लेकिन दो शीर्षक उड़ते हुए गुजरते हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:342
+#: ../titles.rst:356
 msgid "Glare"
 msgstr "चमक"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:343
+#: ../titles.rst:357
 msgid "An animation with a glare effect, adding a bright, reflective look."
 msgstr ""
 "एक एनीमेशन जिसमें चमक प्रभाव होता है, जो एक उज्ज्वल, परावर्तक रूप जोड़ता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:344
+#: ../titles.rst:358
 msgid "Glass Slider"
 msgstr "ग्लास स्लाइडर"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:345
+#: ../titles.rst:359
 msgid "A sliding glass effect, providing a modern and sleek transition."
 msgstr ""
 "एक स्लाइडिंग ग्लास प्रभाव, जो एक आधुनिक और चिकना संक्रमण प्रदान करता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:346
+#: ../titles.rst:360
 msgid "Lens Flare"
 msgstr "लेंस फ्लेयर"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:347
+#: ../titles.rst:361
 msgid "An animation featuring a lens flare, adding a cinematic touch."
 msgstr ""
 "एक एनीमेशन जिसमें लेंस फ्लेयर होता है, जो एक सिनेमाई स्पर्श जोड़ता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:348
+#: ../titles.rst:362
 msgid "Magic Wand"
 msgstr "मैजिक वांड"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:349
+#: ../titles.rst:363
 msgid "A whimsical magic wand effect, ideal for magical or fantasy themes."
 msgstr "एक मनमोहक मैजिक वांड प्रभाव, जादुई या फैंटेसी थीम के लिए आदर्श।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:350
+#: ../titles.rst:364
 msgid "Neon Curves"
 msgstr "नियोन कर्व्स"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:351
+#: ../titles.rst:365
 msgid "An animation with neon curves, creating a futuristic and vibrant look."
 msgstr ""
 "एक एनीमेशन जिसमें नियोन कर्व्स होते हैं, जो एक भविष्यवादी और जीवंत रूप बनाते"
 " हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:352
+#: ../titles.rst:366
 msgid "Picture Frames (4 pictures)"
 msgstr "चित्र फ्रेम (4 चित्र)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:353
+#: ../titles.rst:367
 msgid ""
 "A template featuring four picture frames, suitable for showcasing images or "
 "video clips."
@@ -1271,33 +1299,33 @@ msgstr ""
 "प्रदर्शित करने के लिए उपयुक्त है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:354
+#: ../titles.rst:368
 msgid "Rotate 360"
 msgstr "360 डिग्री घुमाएं"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:355
+#: ../titles.rst:369
 msgid "A 360-degree rotation effect, providing a dynamic title animation."
 msgstr ""
 "एक 360-डिग्री घुमाव प्रभाव, जो एक गतिशील शीर्षक एनीमेशन प्रदान करता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:356
+#: ../titles.rst:370
 msgid "Slide Left to Right"
 msgstr "बाएं से दाएं स्लाइड करें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:357
+#: ../titles.rst:371
 msgid "A sliding effect where titles move from left to right."
 msgstr "एक स्लाइडिंग प्रभाव जिसमें शीर्षक बाएं से दाएं चलते हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:358
+#: ../titles.rst:372
 msgid "Snow"
 msgstr "बर्फ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:359
+#: ../titles.rst:373
 msgid ""
 "An animation with falling snow particles, perfect for winter or holiday "
 "themes."
@@ -1306,36 +1334,36 @@ msgstr ""
 " थीम के लिए उपयुक्त है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:360
+#: ../titles.rst:374
 msgid "Space Movie Intro"
 msgstr "स्पेस मूवी इंट्रो"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:361
+#: ../titles.rst:375
 msgid "A cinematic space-themed intro, ideal for epic or sci-fi projects."
 msgstr ""
 "एक सिनेमाई अंतरिक्ष-थीम वाला इंट्रो, महाकाव्य या साइंस-फिक्शन परियोजनाओं के "
 "लिए आदर्श।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:362
+#: ../titles.rst:376
 msgid "Wireframe Text"
 msgstr "वायरफ्रेम टेक्स्ट"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:363
+#: ../titles.rst:377
 msgid "An animation with wireframe text, adding a technical or digital look."
 msgstr ""
 "एक एनीमेशन जिसमें वायरफ्रेम टेक्स्ट होता है, जो एक तकनीकी या डिजिटल रूप "
 "जोड़ता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:364
+#: ../titles.rst:378
 msgid "Zoom to Clapboard"
 msgstr "क्लैपबोर्ड की ओर ज़ूम करें"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:365
+#: ../titles.rst:379
 msgid ""
 "A zoom title with a clapboard, perfect for film or video production themes."
 msgstr ""
@@ -1343,12 +1371,12 @@ msgstr ""
 "उपयुक्त।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:368
+#: ../titles.rst:382
 msgid "Importing Text"
 msgstr "टेक्स्ट आयात करना"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:370
+#: ../titles.rst:384
 msgid ""
 "You can generate text & titles in many different programs, such as Blender, "
 "Inkscape, Krita, Gimp, etc... Before you can import text into OpenShot, you "
@@ -1361,7 +1389,7 @@ msgstr ""
 "जिसमें **पारदर्शी पृष्ठभूमि** और **अल्फा** चैनल हो।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:374
+#: ../titles.rst:388
 msgid ""
 "The ``SVG`` format is a great choice for vector graphics (curves, shapes, "
 "text effects and paths), however it is **not** always 100% compatible with "
@@ -1379,7 +1407,7 @@ msgstr ""
 "इमेजेज़ को ढकने से रोकने के लिए पारदर्शी पृष्ठभूमि और अल्फा चैनल आवश्यक हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:379
+#: ../titles.rst:393
 msgid ""
 "For information on importing animated sequences into OpenShot, please see "
 ":ref:`animation_image_seq_ref`."
@@ -1388,12 +1416,12 @@ msgstr ""
 ":ref:`animation_image_seq_ref` देखें।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:382
+#: ../titles.rst:396
 msgid "Installing Inkscape"
 msgstr "Inkscape स्थापित करना"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:384
+#: ../titles.rst:398
 msgid ""
 "The :guilabel:`Advanced Editor` feature in the :guilabel:`Title Editor` "
 "dialog requires the latest version of Inkscape "
@@ -1408,12 +1436,12 @@ msgstr ""
 "देखें।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:391
+#: ../titles.rst:405
 msgid "Installing Blender"
 msgstr "Blender स्थापित करना"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:393
+#: ../titles.rst:407
 msgid ""
 "The :guilabel:`Animated Title` feature in OpenShot requires the latest "
 "version of Blender (https://www.blender.org/download/) be installed and the "
@@ -1430,7 +1458,7 @@ msgstr ""
 "Editor के साथ संगत नहीं हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:399
+#: ../titles.rst:413
 msgid ""
 "For a detailed guide on how to install these dependencies, see `Blender & "
 "Inkscape Guide <https://github.com/OpenShot/openshot-qt/wiki/Blender-and-"
@@ -1439,6 +1467,61 @@ msgstr ""
 "इन निर्भरताओं को स्थापित करने के लिए विस्तृत मार्गदर्शिका के लिए, `Blender &"
 " Inkscape Guide <https://github.com/OpenShot/openshot-qt/wiki/Blender-and-"
 "Inkscape-Guide>`_ देखें।"
+
+#~ msgid ""
+#~ "Adding text overlays, lower thirds, and titles is an important aspect of "
+#~ "video editing, and OpenShot comes with an easy-to-use Title Editor. Use the "
+#~ "Title menu (located in the main menu of OpenShot) to launch the Title "
+#~ "Editor. You can also use the keyboard shortcut :kbd:`Ctrl+T`."
+#~ msgstr ""
+#~ "टेक्स्ट ओवरले, लोअर थर्ड्स, और टाइटल जोड़ना वीडियो संपादन का एक महत्वपूर्ण "
+#~ "पहलू है, और OpenShot एक उपयोग में आसान टाइटल एडिटर के साथ आता है। टाइटल "
+#~ "एडिटर लॉन्च करने के लिए टाइटल मेनू (जो OpenShot के मुख्य मेनू में स्थित है) "
+#~ "का उपयोग करें। आप कीबोर्ड शॉर्टकट :kbd:`Ctrl+T` का भी उपयोग कर सकते हैं।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Titles are simply vector image files with transparent backgrounds "
+#~ "(``*.svg``). OpenShot comes with many easy-to-use templates, but you can "
+#~ "also create your own or import new templates into OpenShot. These templates "
+#~ "allow you to quickly change the text, font, size, color, and background "
+#~ "color. You can also launch an advanced, external SVG editor for further "
+#~ "customizations (if needed). Once the title is added to your project, drag "
+#~ "and drop the title on a Track above a video clip. The transparent background"
+#~ " will allow the video below to appear behind the text."
+#~ msgstr ""
+#~ "शीर्षक केवल पारदर्शी पृष्ठभूमि वाले वेक्टर छवि फ़ाइलें (``*.svg``) हैं। "
+#~ "OpenShot के साथ कई उपयोग में आसान टेम्पलेट आते हैं, लेकिन आप अपने स्वयं के "
+#~ "टेम्पलेट भी बना सकते हैं या नए टेम्पलेट OpenShot में आयात कर सकते हैं। ये "
+#~ "टेम्पलेट आपको जल्दी से पाठ, फ़ॉन्ट, आकार, रंग, और पृष्ठभूमि का रंग बदलने की "
+#~ "अनुमति देते हैं। आप आगे की कस्टमाइज़ेशन के लिए एक उन्नत, बाहरी SVG संपादक भी"
+#~ " लॉन्च कर सकते हैं (यदि आवश्यक हो)। एक बार शीर्षक आपके प्रोजेक्ट में जोड़ "
+#~ "दिया गया, तो शीर्षक को वीडियो क्लिप के ऊपर किसी ट्रैक पर ड्रैग और ड्रॉप "
+#~ "करें। पारदर्शी पृष्ठभूमि वीडियो को पाठ के पीछे दिखने देगी।"
+
+#~ msgid ""
+#~ "To edit an existing text, double-click it in the preview, select its clip "
+#~ "and press :kbd:`Enter`, or right-click the clip and choose **Text → Edit "
+#~ "Text**. All of its text is selected, so typing replaces it. Starting "
+#~ "playback or seeking ends editing without keeping unfinished changes, so "
+#~ "press :kbd:`Enter` first to keep them."
+#~ msgstr ""
+#~ "मौजूदा टेक्स्ट संपादित करने के लिए, इसे पूर्वावलोकन में डबल-क्लिक करें, उसका"
+#~ " क्लिप चुनें और :kbd:`Enter` दबाएं, या क्लिप पर राइट-क्लिक करें और **Text → "
+#~ "Edit Text** चुनें। इसका सारा टेक्स्ट चयनित होता है, इसलिए टाइप करने से वह "
+#~ "बदल जाता है। प्लेबैक शुरू करना या खोज करना संपादन समाप्त करता है बिना अधूरे "
+#~ "बदलावों को रखे, इसलिए उन्हें रखने के लिए पहले :kbd:`Enter` दबाएं।"
+
+#~ msgid ""
+#~ "The **Title** editor (SVG templates and animated titles) and **Captions** "
+#~ "(timed subtitles) remain available for more elaborate designs."
+#~ msgstr ""
+#~ "**Title** संपादक (SVG टेम्पलेट्स और एनिमेटेड टाइटल) और **Captions** (समयबद्ध"
+#~ " उपशीर्षक) अधिक जटिल डिज़ाइनों के लिए उपलब्ध रहते हैं।"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Overview"
+#~ msgstr "समीक्षा"
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

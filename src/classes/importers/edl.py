@@ -25,7 +25,9 @@ You should have received a copy of the GNU General Public License
 along with OpenShot Library.  If not, see <http://www.gnu.org/licenses/>.
 """
 
+import io
 import json
+import locale
 import os
 import re
 from operator import itemgetter
@@ -284,6 +286,16 @@ def create_clip(context, track):
     clip.save()
 
 
+def _read_edl_text(path):
+    """Prefer UTF-8 exports while retaining the previous locale encoding."""
+    with open(path, "rb") as handle:
+        data = handle.read()
+    try:
+        return data.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        return data.decode(locale.getpreferredencoding(False))
+
+
 def import_edl():
     """Import EDL File"""
     app = get_app()
@@ -303,6 +315,8 @@ def import_edl():
         _("Edit Decision List (*.edl)"),
     )[0]
     if os.path.exists(file_path):
+        # Finish decoding before adding a track or importing any clips.
+        contents = _read_edl_text(file_path)
         context = {"audio_ctx": []}
         current_clip_index = ""
         edl_folder = os.path.dirname(os.path.abspath(file_path))
@@ -319,7 +333,7 @@ def import_edl():
         track.save()
 
         # Open EDL file
-        with open(file_path, "r") as f:
+        with io.StringIO(contents, newline=None) as f:
             # Loop through each line, and compare against regex expressions
             for line in f:
                 # Detect title

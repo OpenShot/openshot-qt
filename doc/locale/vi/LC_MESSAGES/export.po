@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,48 +18,134 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:21
+#: ../export.rst:21
 msgid "Export"
 msgstr "Xuất"
 
-# Translated with gpt-4.1-mini
-#: ../doc/export.rst:23
+#: ../export.rst:23
 msgid ""
 "Exporting converts your OpenShot project (clips, effects, animations, "
 "titles) into a single video output file (using a process called ``video "
 "encoding``). By using the default settings, the exported video will be "
 "compatible with most media players (such as VLC) and websites (such as "
-"YouTube, Vimeo, Facebook) and creates a ``MP4 (h.264 + AAC)`` formatted "
-"video file. See :ref:`profiles_mp4_h264_ref`."
+"YouTube, Vimeo, Facebook) and creates a MP4 file with H.264 video and AAC "
+"audio. See :ref:`profiles_mp4_h264_ref`."
 msgstr ""
-"Xuất sẽ chuyển đổi dự án OpenShot của bạn (các clip, hiệu ứng, hoạt ảnh, "
-"tiêu đề) thành một tệp video đầu ra duy nhất (sử dụng quy trình gọi là ``mã "
-"hóa video``). Bằng cách sử dụng các thiết lập mặc định, video xuất ra sẽ "
-"tương thích với hầu hết các trình phát media (như VLC) và các trang web (như"
-" YouTube, Vimeo, Facebook) và tạo ra tệp video định dạng ``MP4 (h.264 + "
-"AAC)``. Xem :ref:`profiles_mp4_h264_ref`."
+"Xuất file chuyển đổi dự án OpenShot của bạn (clip, hiệu ứng, hoạt hình, tiêu"
+" đề) thành một tệp video đầu ra duy nhất (bằng quy trình gọi là ``video "
+"encoding``). Bằng cách sử dụng cài đặt mặc định, video xuất ra sẽ tương "
+"thích với hầu hết trình phát đa phương tiện (như VLC) và các trang web (như "
+"YouTube, Vimeo, Facebook) và tạo ra tệp MP4 với video H.264 và âm thanh AAC."
+" Xem :ref:`profiles_mp4_h264_ref`."
 
-# Translated with gpt-4.1-mini
-#: ../doc/export.rst:28
+#: ../export.rst:28
 msgid ""
 "Click on the :guilabel:`Export Video` icon at the top of the screen (or use "
-"the :guilabel:`File→Export Video` menu). The default values will work fine, "
-"so just click the :guilabel:`Export Video` button to render your new video. "
-"You can also create your own custom export profiles, see "
+":guilabel:`File → Export Project → Export Video`). The default values will "
+"work fine, so just click the :guilabel:`Export Video` button to render your "
+"new video. You can also create your own custom export profiles, see "
 ":ref:`profiles_ref`."
 msgstr ""
-"Nhấp vào biểu tượng :guilabel:`Xuất Video` ở đầu màn hình (hoặc sử dụng menu"
-" :guilabel:`Tệp→Xuất Video`). Các giá trị mặc định sẽ hoạt động tốt, vì vậy "
-"chỉ cần nhấp vào nút :guilabel:`Xuất Video` để tạo video mới của bạn. Bạn "
-"cũng có thể tạo các hồ sơ xuất tùy chỉnh riêng, xem :ref:`profiles_ref`."
+"Nhấp vào biểu tượng :guilabel:`Xuất Video` ở đầu màn hình (hoặc sử dụng "
+":guilabel:`Tệp → Xuất Dự án → Xuất Video`). Các giá trị mặc định sẽ hoạt "
+"động tốt, vì vậy chỉ cần nhấp nút :guilabel:`Xuất Video` để tạo video mới "
+"của bạn. Bạn cũng có thể tạo các cấu hình xuất tùy chỉnh riêng, xem "
+":ref:`profiles_ref`."
+
+#: ../export.rst:33
+msgid "Choosing an Output Format"
+msgstr "Chọn Định dạng Đầu ra"
+
+#: ../export.rst:35
+msgid ""
+"The :guilabel:`Target` chooses the file format and codecs. A container such "
+"as MP4 can hold different video codecs, so check both when sharing files. "
+"Available choices depend on the codecs included in your OpenShot build."
+msgstr ""
+":guilabel:`Mục tiêu` chọn định dạng tệp và codec. Một container như MP4 có "
+"thể chứa các codec video khác nhau, vì vậy hãy kiểm tra cả hai khi chia sẻ "
+"tệp. Các lựa chọn có sẵn phụ thuộc vào codec được bao gồm trong bản dựng "
+"OpenShot của bạn."
+
+#: ../export.rst:38
+msgid "Common output choices"
+msgstr "Các lựa chọn đầu ra phổ biến"
+
+#: ../export.rst:42
+msgid "Format / Codec"
+msgstr "Định dạng / Codec"
+
+#: ../export.rst:43
+msgid "Typical Use"
+msgstr "Sử dụng điển hình"
+
+#: ../export.rst:44
+msgid "MP4 / H.264"
+msgstr "MP4 / H.264"
+
+#: ../export.rst:45
+msgid "General sharing and broad playback compatibility."
+msgstr "Chia sẻ chung và tương thích phát lại rộng rãi."
+
+#: ../export.rst:46
+msgid "MP4 / H.265 (HEVC) or AV1"
+msgstr "MP4 / H.265 (HEVC) hoặc AV1"
+
+#: ../export.rst:47
+msgid ""
+"Smaller files, with playback support depending on the receiving device or "
+"app."
+msgstr ""
+"Tệp nhỏ hơn, với hỗ trợ phát lại tùy thuộc vào thiết bị hoặc ứng dụng nhận."
+
+#: ../export.rst:48
+msgid "MOV / ProRes 422"
+msgstr "MOV / ProRes 422"
+
+#: ../export.rst:49
+msgid "Passing rendered video to another editor; files are usually larger."
+msgstr ""
+"Chuyển video đã kết xuất sang trình chỉnh sửa khác; tệp thường lớn hơn."
+
+#: ../export.rst:50
+msgid "WebM / VP8 or VP9"
+msgstr "WebM / VP8 hoặc VP9"
+
+#: ../export.rst:51
+msgid "Web video where WebM playback is supported."
+msgstr "Video web nơi hỗ trợ phát lại WebM."
+
+#: ../export.rst:52
+msgid "Animated GIF"
+msgstr "GIF động"
+
+#: ../export.rst:53
+msgid "Short looping animations without audio."
+msgstr "Hoạt hình lặp ngắn không có âm thanh."
+
+#: ../export.rst:55
+msgid ""
+"For sound alone, select an audio target such as **MP3**, or choose "
+":guilabel:`Advanced → Advanced Options → Export To → Audio Only` with a "
+"compatible format and audio codec. For numbered still frames, choose "
+":guilabel:`Image Sequence` and set :guilabel:`Image Format`, for example "
+"``-%05d.png``. Use a separate destination folder to keep the exported images"
+" together. See :ref:`preset_list_ref` for more presets."
+msgstr ""
+"Chỉ xuất âm thanh, chọn mục tiêu âm thanh như **MP3**, hoặc chọn "
+":guilabel:`Nâng cao → Tùy chọn nâng cao → Xuất sang → Chỉ âm thanh` với định"
+" dạng và codec âm thanh tương thích. Đối với các khung hình tĩnh đánh số, "
+"chọn :guilabel:`Chuỗi hình ảnh` và đặt :guilabel:`Định dạng hình ảnh`, ví dụ"
+" ``-%05d.png``. Sử dụng thư mục đích riêng để giữ các hình ảnh xuất ra cùng "
+"nhau. Xem :ref:`preset_list_ref` để biết thêm các cấu hình sẵn có."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:33
+#: ../export.rst:61
 msgid "Simple Mode"
 msgstr "Chế Độ Đơn Giản"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:35
+#: ../export.rst:63
 msgid ""
 "While video encoding is very complicated, with dozens of interrelated "
 "settings and options, OpenShot makes it easy, with sensible defaults, and "
@@ -72,23 +158,23 @@ msgstr ""
 "mặc định."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:45
+#: ../export.rst:73
 msgid "Simple Setting"
 msgstr "Thiết Lập Đơn Giản"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:45 ../doc/export.rst:69 ../doc/export.rst:96
-#: ../doc/export.rst:117 ../doc/export.rst:131 ../doc/export.rst:147
+#: ../export.rst:73 ../export.rst:97 ../export.rst:125 ../export.rst:147
+#: ../export.rst:162 ../export.rst:179
 msgid "Description"
 msgstr "Mô Tả"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:47 ../doc/export.rst:79 ../doc/export.rst:98
+#: ../export.rst:75 ../export.rst:107 ../export.rst:127
 msgid "Profile"
 msgstr "Hồ Sơ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:47
+#: ../export.rst:75
 msgid ""
 "Common presets (combinations of presets and video profiles grouped by "
 "category, for example: **Web**)"
@@ -97,12 +183,12 @@ msgstr ""
 "theo danh mục, ví dụ: **Web**)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:48 ../doc/export.rst:192
+#: ../export.rst:76 ../export.rst:231
 msgid "Target"
 msgstr "Mục Tiêu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:48
+#: ../export.rst:76
 msgid ""
 "Target presets related to the current profile (collections of common "
 "formats, codecs, and quality settings, see :ref:`preset_list_ref`)"
@@ -111,12 +197,12 @@ msgstr ""
 "dạng, codec và thiết lập chất lượng phổ biến, xem :ref:`preset_list_ref`)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:49 ../doc/export.rst:193
+#: ../export.rst:77 ../export.rst:232
 msgid "Video Profile"
 msgstr "Hồ Sơ Video"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:49
+#: ../export.rst:77
 msgid ""
 "Video profiles related to the current target (collections of common size, "
 "frame rate, and aspect ratios, see :ref:`profile_list_ref` or create your "
@@ -127,12 +213,12 @@ msgstr ""
 "hoặc tạo hồ sơ riêng của bạn :ref:`profiles_ref`)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:50
+#: ../export.rst:78
 msgid "Quality"
 msgstr "Chất Lượng"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:50
+#: ../export.rst:78
 msgid ""
 "Quality settings (low, med, high), which relate to various video and audio "
 "bitrates."
@@ -141,12 +227,12 @@ msgstr ""
 "video và âm thanh khác nhau."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:54
+#: ../export.rst:82
 msgid "Advanced Mode"
 msgstr "Chế Độ Nâng Cao"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:56
+#: ../export.rst:84
 msgid ""
 "Most users will never need to switch to the `Advanced` tab, but if you need "
 "to customize any of the video encoding settings, for example, custom "
@@ -159,22 +245,22 @@ msgstr ""
 "dành cho bạn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:61
+#: ../export.rst:89
 msgid "Advanced Options"
 msgstr "Tùy Chọn Nâng Cao"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:69
+#: ../export.rst:97
 msgid "Advanced Setting"
 msgstr "Thiết Lập Nâng Cao"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:71
+#: ../export.rst:99
 msgid "Export To"
 msgstr "Xuất Đến"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:71
+#: ../export.rst:99
 msgid ""
 "Export both `video & audio`, `only audio`, `only video`, or an `image "
 "sequence`"
@@ -183,22 +269,22 @@ msgstr ""
 "hình ảnh`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:72
+#: ../export.rst:100
 msgid "Start Frame"
 msgstr "Khung Bắt Đầu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:72
+#: ../export.rst:100
 msgid "The first frame to export (default is 1)"
 msgstr "Khung đầu tiên để xuất (mặc định là 1)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:73
+#: ../export.rst:101
 msgid "End Frame"
 msgstr "Khung Kết Thúc"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:73
+#: ../export.rst:101
 msgid ""
 "The final frame to export (default is the last frame in your project to "
 "contain a clip)"
@@ -207,26 +293,25 @@ msgstr ""
 "chứa clip)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:74
+#: ../export.rst:102
 msgid "Start at First Clip"
 msgstr "Bắt Đầu Tại Clip Đầu Tiên"
 
-# Translated with gpt-4.1-mini
-#: ../doc/export.rst:74
+#: ../export.rst:102
 msgid ""
-"This checkbox will toggle the **Start Frame** between `0.0` and the `start` "
-"of the first clip/transition position."
+"Sets Start Frame to the first clip or transition, skipping any empty lead-"
+"in."
 msgstr ""
-"Hộp kiểm này sẽ chuyển đổi **Khung Bắt Đầu** giữa `0.0` và vị trí `bắt đầu` "
-"của clip/chuyển tiếp đầu tiên."
+"Đặt Khung bắt đầu là clip hoặc chuyển tiếp đầu tiên, bỏ qua phần dẫn đầu "
+"trống."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:75
+#: ../export.rst:103
 msgid "End at Last Clip"
 msgstr "Kết Thúc Tại Clip Cuối Cùng"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:75
+#: ../export.rst:103
 msgid ""
 "This checkbox will toggle the **End Frame** between the `end` of the "
 "furthest clip/transition and the full `project duration`. The project "
@@ -241,7 +326,7 @@ msgstr ""
 " cạnh phải của track."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:81
+#: ../export.rst:109
 msgid ""
 "A video profile is a collection of common video settings (*size, frame rate,"
 " aspect ratio*). Profiles are used during editing, previewing, and exporting"
@@ -256,7 +341,7 @@ msgstr ""
 "định** sử dụng cùng hồ sơ với dự án."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:85
+#: ../export.rst:113
 msgid ""
 "*NOTE: It is important to choose a **Profile** with the same **aspect "
 "ratio** used when editing your project. If you are exporting at a "
@@ -271,13 +356,17 @@ msgstr ""
 "hoặc gây ra các vấn đề khác làm thay đổi video xuất ra, khiến nó hiển thị "
 "khác với :guilabel:`Xem Trước` trong OpenShot.*"
 
+#: ../export.rst:-1
+msgid "Advanced export profile settings"
+msgstr "Cài đặt cấu hình xuất nâng cao"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:96
+#: ../export.rst:125
 msgid "Profile Setting"
 msgstr "Thiết Lập Hồ Sơ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:98
+#: ../export.rst:127
 msgid ""
 "The video profile to use during export (collection of size, frame rate, and "
 "aspect ratios, see :ref:`profile_list_ref`)"
@@ -286,32 +375,32 @@ msgstr ""
 "khung hình và tỷ lệ khung hình, xem :ref:`profile_list_ref`)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:99
+#: ../export.rst:128
 msgid "Width"
 msgstr "Chiều Rộng"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:99
+#: ../export.rst:128
 msgid "The width of the video export (in pixels)"
 msgstr "Chiều rộng của video xuất (tính bằng pixel)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:100
+#: ../export.rst:129
 msgid "Height"
 msgstr "Chiều Cao"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:100
+#: ../export.rst:129
 msgid "The height of the video export (in pixels)"
 msgstr "Chiều cao của video xuất (tính bằng pixel)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:101
+#: ../export.rst:130
 msgid "Aspect Ratio"
 msgstr "Tỷ Lệ Khung Hình"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:101
+#: ../export.rst:130
 msgid ""
 "The aspect ratio of the final exported video. 1920×1080 reduces to 16:9. "
 "This also takes into account the pixel ratio, for example 2:1 rectangular "
@@ -322,12 +411,12 @@ msgstr ""
 "đến tỷ lệ khung hình."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:102
+#: ../export.rst:131
 msgid "Pixel Ratio"
 msgstr "Tỷ Lệ Pixel"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:102
+#: ../export.rst:131
 msgid ""
 "The ratio representing pixel shape. Most video profiles use a 1:1 square "
 "pixel shape, but others will use rectangular pixels."
@@ -336,22 +425,22 @@ msgstr ""
 "1:1, nhưng một số khác sẽ dùng pixel hình chữ nhật."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:103
+#: ../export.rst:132
 msgid "Frame Rate"
 msgstr "Tốc Độ Khung Hình"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:103
+#: ../export.rst:132
 msgid "The frequency that the frames will be displayed at."
 msgstr "Tần số hiển thị các khung hình."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:104
+#: ../export.rst:133
 msgid "Interlaced"
 msgstr "Dòng Ngang"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:104
+#: ../export.rst:133
 msgid ""
 "Is this format used on alternating scan lines (i.e. broadcast and analog "
 "formats)"
@@ -360,12 +449,12 @@ msgstr ""
 "sóng và analog)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:105
+#: ../export.rst:134
 msgid "Spherical"
 msgstr "Hình Cầu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:105
+#: ../export.rst:134
 msgid ""
 "When enabled, injects spherical 360° metadata (SV3D atom) into the exported "
 "file so compatible players immediately recognize it as a 360° video."
@@ -374,22 +463,26 @@ msgstr ""
 "trình phát tương thích nhận diện ngay đó là video 360°."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:109
+#: ../export.rst:138
 msgid "Image Sequence Settings"
 msgstr "Cài Đặt Chuỗi Ảnh"
 
+#: ../export.rst:-1
+msgid "Advanced export image sequence settings"
+msgstr "Cài đặt chuỗi hình ảnh xuất nâng cao"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:117
+#: ../export.rst:147
 msgid "Image Setting Name"
 msgstr "Tên Cài Đặt Ảnh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:119
+#: ../export.rst:149
 msgid "Image Format"
 msgstr "Định Dạng Ảnh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:119
+#: ../export.rst:149
 msgid ""
 "The string format that represents the output file name in a sequence of "
 "images. For example, %05d.png would pad a number with 5 digits: 00001.png, "
@@ -399,34 +492,38 @@ msgstr ""
 " sẽ đệm số với 5 chữ số: 00001.png, 00002.png."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:123
+#: ../export.rst:153
 msgid "Video Settings"
 msgstr "Cài Đặt Video"
 
+#: ../export.rst:-1
+msgid "Advanced export video encoding settings"
+msgstr "Cài đặt mã hóa video xuất nâng cao"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:131
+#: ../export.rst:162
 msgid "Video Setting Name"
 msgstr "Tên Cài Đặt Video"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:133
+#: ../export.rst:164
 msgid "Video Format"
 msgstr "Định Dạng Video"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:133
+#: ../export.rst:164
 msgid ""
 "The name of the container format (``mp4``, ``mov``, ``avi``, ``webm``, "
 "etc...)"
 msgstr "Tên định dạng container (``mp4``, ``mov``, ``avi``, ``webm``, v.v...)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:134
+#: ../export.rst:165
 msgid "Video Codec"
 msgstr "Bộ Mã Hóa Video"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:134
+#: ../export.rst:165
 msgid ""
 "The name of the video codec used during video encoding (``libx264``, "
 "``mpeg4``, ``libaom-av1``, etc...)"
@@ -435,12 +532,12 @@ msgstr ""
 "``mpeg4``, ``libaom-av1``, v.v...)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:135 ../doc/export.rst:152
+#: ../export.rst:166 ../export.rst:184
 msgid "Bit Rate / Quality"
 msgstr "Tốc Độ Bit / Chất Lượng"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:135
+#: ../export.rst:166
 msgid ""
 "The bitrate to use for video encoding. Accepts the following formats: ``5 "
 "Mb/s``, ``96 kb/s``, ``23 crf``, etc..."
@@ -449,22 +546,26 @@ msgstr ""
 "Mb/s``, ``96 kb/s``, ``23 crf``, v.v..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:139
+#: ../export.rst:170
 msgid "Audio Settings"
 msgstr "Cài Đặt Âm Thanh"
 
+#: ../export.rst:-1
+msgid "Advanced export audio encoding settings"
+msgstr "Cài đặt mã hóa âm thanh xuất nâng cao"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:147
+#: ../export.rst:179
 msgid "Audio Setting Name"
 msgstr "Tên Cài Đặt Âm Thanh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:149
+#: ../export.rst:181
 msgid "Audio Codec"
 msgstr "Bộ Mã Hóa Âm Thanh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:149
+#: ../export.rst:181
 msgid ""
 "The name of the audio codec used during audio encoding (``aac``, ``mp2``, "
 "``libmp3lame``, etc...)"
@@ -473,12 +574,12 @@ msgstr ""
 "(``aac``, ``mp2``, ``libmp3lame``, v.v...)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:150
+#: ../export.rst:182
 msgid "Sample Rate"
 msgstr "Tần Số Mẫu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:150
+#: ../export.rst:182
 msgid ""
 "The number of audio samples per second. Common values are ``44100`` and "
 "``48000``."
@@ -486,12 +587,12 @@ msgstr ""
 "Số mẫu âm thanh mỗi giây. Các giá trị phổ biến là ``44100`` và ``48000``."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:151
+#: ../export.rst:183
 msgid "Channel Layout"
 msgstr "Bố Cục Kênh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:151
+#: ../export.rst:183
 msgid ""
 "The number and layout of audio channels (``Stereo``, ``Mono``, ``Surround``,"
 " etc...)"
@@ -500,7 +601,7 @@ msgstr ""
 "v.v...)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:152
+#: ../export.rst:184
 msgid ""
 "The bitrate to use for audio encoding. Accepts the following formats: ``96 "
 "kb/s``, ``128 kb/s``, ``192 kb/s``, etc..."
@@ -508,11 +609,11 @@ msgstr ""
 "Tốc độ bit sử dụng cho mã hóa âm thanh. Chấp nhận các định dạng sau: ``96 "
 "kb/s``, ``128 kb/s``, ``192 kb/s``, v.v..."
 
-#: ../doc/export.rst:158
+#: ../export.rst:190
 msgid "Export Complete"
 msgstr "Xuất Khẩu Hoàn Thành"
 
-#: ../doc/export.rst:160
+#: ../export.rst:192
 msgid ""
 "When an export finishes, a :guilabel:`Complete` tab opens in the Export "
 "window (unless :guilabel:`Show Export Dialog when Finished` is turned off in"
@@ -526,7 +627,24 @@ msgstr ""
 "nút sao chép đường dẫn, cùng với tóm tắt về xuất khẩu: định dạng, độ phân "
 "giải, chất lượng, kích thước tệp, thời lượng và thời gian xuất đã mất."
 
-#: ../doc/export.rst:165
+#: ../export.rst:197
+msgid ""
+"For video exports, the GPU summary reports full, partial, or no acceleration"
+" for the file just exported. A partially accelerated export can still "
+"benefit from GPU effects even when the CPU encodes the file. The indicators "
+"show reading, processing, image transfers, and encoding; see "
+":ref:`gpu_inspector_ref`."
+msgstr ""
+"Đối với xuất video, tóm tắt GPU báo cáo tăng tốc đầy đủ, một phần hoặc không"
+" có cho tệp vừa xuất. Xuất tăng tốc một phần vẫn có thể tận dụng hiệu ứng "
+"GPU ngay cả khi CPU mã hóa tệp. Các chỉ báo hiển thị đọc, xử lý, chuyển hình"
+" ảnh và mã hóa; xem :ref:`gpu_inspector_ref`."
+
+#: ../export.rst:-1
+msgid "Export Complete tab with file details and GPU acceleration summary"
+msgstr "Tab Xuất Hoàn tất với chi tiết tệp và tóm tắt tăng tốc GPU"
+
+#: ../export.rst:204
 msgid ""
 ":guilabel:`Watch Video` opens the exported file in your default video player"
 " (:guilabel:`Play Audio` for audio-only exports)."
@@ -534,7 +652,7 @@ msgstr ""
 ":guilabel:`Xem Video` mở tệp xuất trong trình phát video mặc định của bạn "
 "(:guilabel:`Phát Âm Thanh` cho các xuất chỉ âm thanh)."
 
-#: ../doc/export.rst:167
+#: ../export.rst:206
 msgid ""
 ":guilabel:`Open Containing Folder` opens your file manager with the exported"
 " file selected."
@@ -542,17 +660,18 @@ msgstr ""
 ":guilabel:`Mở Thư Mục Chứa` mở trình quản lý tệp của bạn với tệp xuất được "
 "chọn."
 
-#: ../doc/export.rst:169
+#: ../export.rst:208
 msgid ""
-"The `Simple` and `Advanced` tabs are still available, but read-only, so you "
-"can review exactly which settings were used. Click :guilabel:`Done` to close"
-" the window."
+"Return to the `Simple` or `Advanced` tab to adjust settings and export "
+"again, or click :guilabel:`Done` to close the window. The Complete tab's GPU"
+" summary describes the finished export, even if you change the next export's"
+" settings."
 msgstr ""
-"Các tab `Đơn Giản` và `Nâng Cao` vẫn có sẵn, nhưng chỉ đọc, để bạn có thể "
-"xem chính xác các thiết lập đã sử dụng. Nhấn :guilabel:`Xong` để đóng cửa "
-"sổ."
+"Quay lại tab `Đơn giản` hoặc `Nâng cao` để điều chỉnh cài đặt và xuất lại, "
+"hoặc nhấp :guilabel:`Xong` để đóng cửa sổ. Tóm tắt GPU của tab Hoàn tất mô "
+"tả xuất xong, ngay cả khi bạn thay đổi cài đặt xuất tiếp theo."
 
-#: ../doc/export.rst:172
+#: ../export.rst:211
 msgid ""
 "If an export fails, an :guilabel:`Export Failed` tab explains what went "
 "wrong. :guilabel:`Copy Error Details` copies the error and export settings "
@@ -564,7 +683,7 @@ msgstr ""
 " (hữu ích khi báo cáo sự cố), và :guilabel:`Thử Lại` mở lại cửa sổ Xuất với "
 "các thiết lập giống nhau."
 
-#: ../doc/export.rst:176
+#: ../export.rst:215
 msgid ""
 "A successful export also fires a burst of confetti. Use the "
 ":guilabel:`Celebrate Exports` preference to show it on the first export only"
@@ -574,11 +693,11 @@ msgstr ""
 " :guilabel:`Chúc Mừng Xuất Khẩu` để hiển thị nó chỉ trong lần xuất đầu tiên "
 "(mặc định), trong mỗi lần xuất, hoặc không bao giờ."
 
-#: ../doc/export.rst:182
+#: ../export.rst:221
 msgid "Social Media Quick Reference"
 msgstr "Tham Khảo Nhanh Mạng Xã Hội"
 
-#: ../doc/export.rst:184
+#: ../export.rst:223
 msgid ""
 "The table below shows the recommended :guilabel:`Target` and "
 ":guilabel:`Video Profile` settings for common social media platforms. Select"
@@ -588,240 +707,382 @@ msgstr ""
 "sơ Video` được khuyến nghị cho các nền tảng mạng xã hội phổ biến. Chọn các "
 "thiết lập này trong tab **Đơn giản** của hộp thoại Xuất."
 
-#: ../doc/export.rst:191
+#: ../export.rst:230
 msgid "Platform"
 msgstr "Nền tảng"
 
-#: ../doc/export.rst:194
+#: ../export.rst:233
 msgid "Notes"
 msgstr "Ghi chú"
 
-#: ../doc/export.rst:195
+#: ../export.rst:234
 msgid "YouTube (landscape)"
 msgstr "YouTube (chế độ ngang)"
 
-#: ../doc/export.rst:196
+#: ../export.rst:235
 msgid "``YouTube``"
 msgstr "``YouTube``"
 
-#: ../doc/export.rst:197 ../doc/export.rst:213 ../doc/export.rst:221
-#: ../doc/export.rst:225 ../doc/export.rst:229 ../doc/export.rst:233
+#: ../export.rst:236 ../export.rst:252 ../export.rst:260 ../export.rst:264
+#: ../export.rst:268 ../export.rst:272
 msgid "``FHD 1080p 30 fps``"
 msgstr "``FHD 1080p 30 fps``"
 
-#: ../doc/export.rst:198
+#: ../export.rst:237
 msgid "Use ``YouTube (4K)`` for 4K"
 msgstr "Sử dụng ``YouTube (4K)`` cho 4K"
 
-#: ../doc/export.rst:199
+#: ../export.rst:238
 msgid "YouTube Shorts (vertical)"
 msgstr "YouTube Shorts (chế độ dọc)"
 
-#: ../doc/export.rst:200
+#: ../export.rst:239
 msgid "``YouTube Shorts``"
 msgstr "``YouTube Shorts``"
 
-#: ../doc/export.rst:201 ../doc/export.rst:205 ../doc/export.rst:209
-#: ../doc/export.rst:217
+#: ../export.rst:240 ../export.rst:244 ../export.rst:248 ../export.rst:256
 msgid "``FHD Vertical 1080p 30 fps``"
 msgstr "``FHD Dọc 1080p 30 fps``"
 
-#: ../doc/export.rst:202 ../doc/export.rst:206 ../doc/export.rst:210
-#: ../doc/export.rst:218
+#: ../export.rst:241 ../export.rst:245 ../export.rst:249 ../export.rst:257
 msgid "Up to 60 fps"
 msgstr "Tối đa 60 fps"
 
-#: ../doc/export.rst:203
+#: ../export.rst:242
 msgid "TikTok (vertical)"
 msgstr "TikTok (chế độ dọc)"
 
-#: ../doc/export.rst:204
+#: ../export.rst:243
 msgid "``TikTok``"
 msgstr "``TikTok``"
 
-#: ../doc/export.rst:207
+#: ../export.rst:246
 msgid "Instagram Reels (vertical)"
 msgstr "Instagram Reels (chế độ dọc)"
 
-#: ../doc/export.rst:208
+#: ../export.rst:247
 msgid "``Instagram Reels``"
 msgstr "``Instagram Reels``"
 
-#: ../doc/export.rst:211
+#: ../export.rst:250
 msgid "Instagram (landscape/square)"
 msgstr "Instagram (chế độ ngang/hình vuông)"
 
-#: ../doc/export.rst:212
+#: ../export.rst:251
 msgid "``Instagram``"
 msgstr "``Instagram``"
 
-#: ../doc/export.rst:214
+#: ../export.rst:253
 msgid "Square (1:1) also available"
 msgstr "Cũng có sẵn chế độ Hình vuông (1:1)"
 
-#: ../doc/export.rst:215
+#: ../export.rst:254
 msgid "Snapchat (vertical)"
 msgstr "Snapchat (chế độ dọc)"
 
-#: ../doc/export.rst:216
+#: ../export.rst:255
 msgid "``Snapchat``"
 msgstr "``Snapchat``"
 
-#: ../doc/export.rst:219
+#: ../export.rst:258
 msgid "Facebook"
 msgstr "Facebook"
 
-#: ../doc/export.rst:220
+#: ../export.rst:259
 msgid "``Facebook``"
 msgstr "``Facebook``"
 
-#: ../doc/export.rst:222
+#: ../export.rst:261
 msgid "Square and vertical also available"
 msgstr "Cũng có sẵn chế độ Hình vuông và dọc"
 
-#: ../doc/export.rst:223
+#: ../export.rst:262
 msgid "LinkedIn (landscape)"
 msgstr "LinkedIn (chế độ ngang)"
 
-#: ../doc/export.rst:224
+#: ../export.rst:263
 msgid "``LinkedIn``"
 msgstr "``LinkedIn``"
 
-#: ../doc/export.rst:226
+#: ../export.rst:265
 msgid "Square and 4:5 portrait also available"
 msgstr "Cũng có sẵn chế độ Hình vuông và chân dung 4:5"
 
-#: ../doc/export.rst:227
+#: ../export.rst:266
 msgid "Twitter / X"
 msgstr "Twitter / X"
 
-#: ../doc/export.rst:228
+#: ../export.rst:267
 msgid "``Twitter / X``"
 msgstr "``Twitter / X``"
 
-#: ../doc/export.rst:230
+#: ../export.rst:269
 msgid "Vertical also available"
 msgstr "Cũng có sẵn chế độ dọc"
 
-#: ../doc/export.rst:231
+#: ../export.rst:270
 msgid "Vimeo"
 msgstr "Vimeo"
 
-#: ../doc/export.rst:232
+#: ../export.rst:271
 msgid "``Vimeo``"
 msgstr "``Vimeo``"
 
-#: ../doc/export.rst:234
+#: ../export.rst:273
 msgid "Use High quality setting"
 msgstr "Sử dụng thiết lập Chất lượng cao"
 
-#: ../doc/export.rst:239
+#: ../export.rst:278
 msgid "Hardware-Accelerated Export"
 msgstr "Xuất với Tăng tốc Phần cứng"
 
-#: ../doc/export.rst:241
+#: ../export.rst:280
 msgid ""
-"OpenShot supports GPU-accelerated video encoding on supported hardware, "
-"dramatically reducing export times. Hardware-accelerated targets are shown "
-"with a badge in the :guilabel:`Target` dropdown. Select the appropriate "
-"target for your hardware:"
+"GPU video encoding can reduce export time, depending on your hardware, "
+"settings, and effects. Check the :guilabel:`Target` dropdown before "
+"exporting: new exports can default to an available GPU encoder, while saved "
+"export settings are preserved. CPU and GPU choices can share a name such as "
+":guilabel:`MP4 (H.264)`; use their badges and hover over a choice for "
+"encoder details."
 msgstr ""
-"OpenShot hỗ trợ mã hóa video tăng tốc GPU trên phần cứng được hỗ trợ, giảm "
-"đáng kể thời gian xuất. Các mục tiêu tăng tốc phần cứng được hiển thị với "
-"huy hiệu trong menu thả xuống :guilabel:`Mục tiêu`. Chọn mục tiêu phù hợp "
-"với phần cứng của bạn:"
+"Mã hóa video GPU có thể giảm thời gian xuất, tùy thuộc vào phần cứng, cài "
+"đặt và hiệu ứng của bạn. Kiểm tra menu thả xuống :guilabel:`Mục tiêu` trước "
+"khi xuất: các xuất mới có thể mặc định bộ mã hóa GPU có sẵn, trong khi cài "
+"đặt xuất đã lưu được giữ nguyên. Lựa chọn CPU và GPU có thể cùng tên như "
+":guilabel:`MP4 (H.264)`; sử dụng huy hiệu của chúng và di chuột qua lựa chọn"
+" để xem chi tiết bộ mã hóa."
 
-#: ../doc/export.rst:249
-msgid "Target (Export Dialog)"
-msgstr "Mục tiêu (Hộp thoại Xuất)"
+#: ../export.rst:285
+msgid ""
+"CPU decoding does not prevent GPU export encoding. This also applies to "
+"videos covered by :ref:`Intel's compatibility safeguards "
+"<gpu_intel_compatibility_ref>`. Check the completion summary to see which "
+"tasks used your GPU."
+msgstr ""
+"Giải mã CPU không ngăn mã hóa xuất GPU. Điều này cũng áp dụng cho video được"
+" bảo vệ bởi :ref:`biện pháp tương thích của Intel "
+"<gpu_intel_compatibility_ref>`. Kiểm tra tóm tắt hoàn thành để xem tác vụ "
+"nào đã sử dụng GPU của bạn."
 
-#: ../doc/export.rst:249
-msgid "Badge"
-msgstr "Huy hiệu"
+#: ../export.rst:293
+msgid "GPU label"
+msgstr "Nhãn GPU"
 
-#: ../doc/export.rst:249
+#: ../export.rst:293
+msgid "Technology"
+msgstr "Công nghệ"
+
+#: ../export.rst:293
 msgid "Requires"
 msgstr "Yêu cầu"
 
-#: ../doc/export.rst:251
-msgid "``MP4 (h.264 nv)``"
-msgstr "``MP4 (h.264 nv)``"
+#: ../export.rst:295
+msgid "Cross-platform"
+msgstr "Đa nền tảng"
 
-#: ../doc/export.rst:251
+#: ../export.rst:295
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: ../export.rst:295
+msgid "GPU and driver with Vulkan video encoding support"
+msgstr "GPU và trình điều khiển hỗ trợ mã hóa video Vulkan"
+
+#: ../export.rst:296
+msgid "NVIDIA"
+msgstr "NVIDIA"
+
+#: ../export.rst:296
 msgid "NVENC"
 msgstr "NVENC"
 
-#: ../doc/export.rst:251
-msgid "NVIDIA GPU (Kepler or newer)"
-msgstr "GPU NVIDIA (Kepler hoặc mới hơn)"
+#: ../export.rst:296
+msgid "Supported NVIDIA hardware encoder"
+msgstr "Bộ mã hóa phần cứng NVIDIA được hỗ trợ"
 
-#: ../doc/export.rst:252
-msgid "``MP4 (h.264 va)``"
-msgstr "``MP4 (h.264 va)``"
+#: ../export.rst:297
+msgid "Intel"
+msgstr "Intel"
 
-#: ../doc/export.rst:252 ../doc/export.rst:256
-msgid "VA-API"
-msgstr "VA-API"
-
-#: ../doc/export.rst:252
-msgid "Linux with AMD or Intel GPU (VAAPI driver)"
-msgstr "Linux với GPU AMD hoặc Intel (trình điều khiển VAAPI)"
-
-#: ../doc/export.rst:253
-msgid "``MP4 (h.264 qsv)``"
-msgstr "``MP4 (h.264 qsv)``"
-
-#: ../doc/export.rst:253
+#: ../export.rst:297
 msgid "QSV"
 msgstr "QSV"
 
-#: ../doc/export.rst:253
-msgid "Intel GPU with Quick Sync Video"
-msgstr "GPU Intel với Quick Sync Video"
+#: ../export.rst:297
+msgid "Intel Quick Sync Video support"
+msgstr "Hỗ trợ Intel Quick Sync Video"
 
-#: ../doc/export.rst:254
-msgid "``MP4 (h.264 videotoolbox)``"
-msgstr "``MP4 (h.264 videotoolbox)``"
+#: ../export.rst:298
+msgid "AMD"
+msgstr "AMD"
 
-#: ../doc/export.rst:254
+#: ../export.rst:298
+msgid "AMF"
+msgstr "AMF"
+
+#: ../export.rst:298
+msgid "Supported AMD hardware encoder"
+msgstr "Bộ mã hóa phần cứng AMD được hỗ trợ"
+
+#: ../export.rst:299
+msgid "Apple"
+msgstr "Apple"
+
+#: ../export.rst:299
 msgid "VideoToolbox"
 msgstr "VideoToolbox"
 
-#: ../doc/export.rst:254
-msgid "macOS with Apple or Intel GPU"
-msgstr "macOS với GPU Apple hoặc Intel"
+#: ../export.rst:299
+msgid "Supported macOS hardware encoder"
+msgstr "Bộ mã hóa phần cứng macOS được hỗ trợ"
 
-#: ../doc/export.rst:255
-msgid "``MP4 (h.264 dx)``"
-msgstr "``MP4 (h.264 dx)``"
+#: ../export.rst:300
+msgid "Linux"
+msgstr "Linux"
 
-#: ../doc/export.rst:255
+#: ../export.rst:300
+msgid "VA-API"
+msgstr "VA-API"
+
+#: ../export.rst:300
+msgid "Supported GPU and VA-API driver on Linux"
+msgstr "GPU và trình điều khiển VA-API được hỗ trợ trên Linux"
+
+#: ../export.rst:301
+msgid "Windows"
+msgstr "Windows"
+
+#: ../export.rst:301
 msgid "DirectX"
 msgstr "DirectX"
 
-#: ../doc/export.rst:255
-msgid "Windows with DirectX-compatible GPU"
-msgstr "Windows với GPU tương thích DirectX"
+#: ../export.rst:301
+msgid "Supported Windows hardware encoder"
+msgstr "Bộ mã hóa phần cứng Windows được hỗ trợ"
 
-#: ../doc/export.rst:256
-msgid "``MP4 (HEVC va)``"
-msgstr "``MP4 (HEVC va)``"
-
-#: ../doc/export.rst:256
-msgid "Linux VA-API — produces smaller HEVC files"
-msgstr "Linux VA-API — tạo ra các tệp HEVC nhỏ hơn"
-
-#: ../doc/export.rst:259
+#: ../export.rst:304
 msgid ""
-"MKV variants (``MKV (h.264 nv)``, ``MKV (h.264 va)``, etc.) are also "
-"available for each accelerator. If none of these targets appear or export "
-"fails, your system either lacks the required driver or the hardware encoder "
-"is not supported — fall back to the standard ``MP4 (h.264 + AAC)`` target, "
-"which uses the CPU-based ``libx264`` encoder and works on all systems."
+"Available choices depend on the OpenShot build, GPU, driver, and codec. "
+"Vulkan effect processing does not require Vulkan video encoding support. If "
+"hardware encoding is unavailable or fails, choose :guilabel:`MP4 (H.264)` "
+"with the **CPU** badge. This uses the software encoder and can still work "
+"with GPU video processing enabled."
 msgstr ""
-"Các biến thể MKV (``MKV (h.264 nv)``, ``MKV (h.264 va)``, v.v.) cũng có sẵn "
-"cho mỗi bộ tăng tốc. Nếu không có mục tiêu nào trong số này xuất hiện hoặc "
-"xuất bị lỗi, hệ thống của bạn có thể thiếu trình điều khiển cần thiết hoặc "
-"bộ mã hóa phần cứng không được hỗ trợ — hãy quay lại mục tiêu chuẩn ``MP4 "
-"(h.264 + AAC)``, sử dụng bộ mã hóa ``libx264`` dựa trên CPU và hoạt động "
-"trên tất cả các hệ thống."
+"Các lựa chọn có sẵn phụ thuộc vào bản dựng OpenShot, GPU, trình điều khiển "
+"và codec. Xử lý hiệu ứng Vulkan không yêu cầu hỗ trợ mã hóa video Vulkan. "
+"Nếu mã hóa phần cứng không khả dụng hoặc thất bại, chọn :guilabel:`MP4 "
+"(H.264)` với huy hiệu **CPU**. Điều này sử dụng bộ mã hóa phần mềm và vẫn có"
+" thể hoạt động với xử lý video GPU được bật."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Exporting converts your OpenShot project (clips, effects, animations, "
+#~ "titles) into a single video output file (using a process called ``video "
+#~ "encoding``). By using the default settings, the exported video will be "
+#~ "compatible with most media players (such as VLC) and websites (such as "
+#~ "YouTube, Vimeo, Facebook) and creates a ``MP4 (h.264 + AAC)`` formatted "
+#~ "video file. See :ref:`profiles_mp4_h264_ref`."
+#~ msgstr ""
+#~ "Xuất sẽ chuyển đổi dự án OpenShot của bạn (các clip, hiệu ứng, hoạt ảnh, "
+#~ "tiêu đề) thành một tệp video đầu ra duy nhất (sử dụng quy trình gọi là ``mã "
+#~ "hóa video``). Bằng cách sử dụng các thiết lập mặc định, video xuất ra sẽ "
+#~ "tương thích với hầu hết các trình phát media (như VLC) và các trang web (như"
+#~ " YouTube, Vimeo, Facebook) và tạo ra tệp video định dạng ``MP4 (h.264 + "
+#~ "AAC)``. Xem :ref:`profiles_mp4_h264_ref`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Click on the :guilabel:`Export Video` icon at the top of the screen (or use "
+#~ "the :guilabel:`File→Export Video` menu). The default values will work fine, "
+#~ "so just click the :guilabel:`Export Video` button to render your new video. "
+#~ "You can also create your own custom export profiles, see "
+#~ ":ref:`profiles_ref`."
+#~ msgstr ""
+#~ "Nhấp vào biểu tượng :guilabel:`Xuất Video` ở đầu màn hình (hoặc sử dụng menu"
+#~ " :guilabel:`Tệp→Xuất Video`). Các giá trị mặc định sẽ hoạt động tốt, vì vậy "
+#~ "chỉ cần nhấp vào nút :guilabel:`Xuất Video` để tạo video mới của bạn. Bạn "
+#~ "cũng có thể tạo các hồ sơ xuất tùy chỉnh riêng, xem :ref:`profiles_ref`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "This checkbox will toggle the **Start Frame** between `0.0` and the `start` "
+#~ "of the first clip/transition position."
+#~ msgstr ""
+#~ "Hộp kiểm này sẽ chuyển đổi **Khung Bắt Đầu** giữa `0.0` và vị trí `bắt đầu` "
+#~ "của clip/chuyển tiếp đầu tiên."
+
+#~ msgid ""
+#~ "The `Simple` and `Advanced` tabs are still available, but read-only, so you "
+#~ "can review exactly which settings were used. Click :guilabel:`Done` to close"
+#~ " the window."
+#~ msgstr ""
+#~ "Các tab `Đơn Giản` và `Nâng Cao` vẫn có sẵn, nhưng chỉ đọc, để bạn có thể "
+#~ "xem chính xác các thiết lập đã sử dụng. Nhấn :guilabel:`Xong` để đóng cửa "
+#~ "sổ."
+
+#~ msgid ""
+#~ "OpenShot supports GPU-accelerated video encoding on supported hardware, "
+#~ "dramatically reducing export times. Hardware-accelerated targets are shown "
+#~ "with a badge in the :guilabel:`Target` dropdown. Select the appropriate "
+#~ "target for your hardware:"
+#~ msgstr ""
+#~ "OpenShot hỗ trợ mã hóa video tăng tốc GPU trên phần cứng được hỗ trợ, giảm "
+#~ "đáng kể thời gian xuất. Các mục tiêu tăng tốc phần cứng được hiển thị với "
+#~ "huy hiệu trong menu thả xuống :guilabel:`Mục tiêu`. Chọn mục tiêu phù hợp "
+#~ "với phần cứng của bạn:"
+
+#~ msgid "Target (Export Dialog)"
+#~ msgstr "Mục tiêu (Hộp thoại Xuất)"
+
+#~ msgid "Badge"
+#~ msgstr "Huy hiệu"
+
+#~ msgid "``MP4 (h.264 nv)``"
+#~ msgstr "``MP4 (h.264 nv)``"
+
+#~ msgid "NVIDIA GPU (Kepler or newer)"
+#~ msgstr "GPU NVIDIA (Kepler hoặc mới hơn)"
+
+#~ msgid "``MP4 (h.264 va)``"
+#~ msgstr "``MP4 (h.264 va)``"
+
+#~ msgid "Linux with AMD or Intel GPU (VAAPI driver)"
+#~ msgstr "Linux với GPU AMD hoặc Intel (trình điều khiển VAAPI)"
+
+#~ msgid "``MP4 (h.264 qsv)``"
+#~ msgstr "``MP4 (h.264 qsv)``"
+
+#~ msgid "Intel GPU with Quick Sync Video"
+#~ msgstr "GPU Intel với Quick Sync Video"
+
+#~ msgid "``MP4 (h.264 videotoolbox)``"
+#~ msgstr "``MP4 (h.264 videotoolbox)``"
+
+#~ msgid "macOS with Apple or Intel GPU"
+#~ msgstr "macOS với GPU Apple hoặc Intel"
+
+#~ msgid "``MP4 (h.264 dx)``"
+#~ msgstr "``MP4 (h.264 dx)``"
+
+#~ msgid "Windows with DirectX-compatible GPU"
+#~ msgstr "Windows với GPU tương thích DirectX"
+
+#~ msgid "``MP4 (HEVC va)``"
+#~ msgstr "``MP4 (HEVC va)``"
+
+#~ msgid "Linux VA-API — produces smaller HEVC files"
+#~ msgstr "Linux VA-API — tạo ra các tệp HEVC nhỏ hơn"
+
+#~ msgid ""
+#~ "MKV variants (``MKV (h.264 nv)``, ``MKV (h.264 va)``, etc.) are also "
+#~ "available for each accelerator. If none of these targets appear or export "
+#~ "fails, your system either lacks the required driver or the hardware encoder "
+#~ "is not supported — fall back to the standard ``MP4 (h.264 + AAC)`` target, "
+#~ "which uses the CPU-based ``libx264`` encoder and works on all systems."
+#~ msgstr ""
+#~ "Các biến thể MKV (``MKV (h.264 nv)``, ``MKV (h.264 va)``, v.v.) cũng có sẵn "
+#~ "cho mỗi bộ tăng tốc. Nếu không có mục tiêu nào trong số này xuất hiện hoặc "
+#~ "xuất bị lỗi, hệ thống của bạn có thể thiếu trình điều khiển cần thiết hoặc "
+#~ "bộ mã hóa phần cứng không được hỗ trợ — hãy quay lại mục tiêu chuẩn ``MP4 "
+#~ "(h.264 + AAC)``, sử dụng bộ mã hóa ``libx264`` dựa trên CPU và hoạt động "
+#~ "trên tất cả các hệ thống."

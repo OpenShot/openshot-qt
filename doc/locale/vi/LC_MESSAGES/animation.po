@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:23
+#: ../animation.rst:23
 msgid "Animation"
 msgstr "Hoạt hình"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:25
+#: ../animation.rst:25
 msgid ""
 "OpenShot has been designed specifically with animation in mind. The powerful"
 " curve-based animation framework can handle most jobs with ease, and is "
@@ -40,63 +40,63 @@ msgstr ""
 "công việc khó khăn là nội suy các giá trị ở giữa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:30
+#: ../animation.rst:30
 msgid "Overview"
 msgstr "Tổng quan"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:206
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:206
 msgid "Name"
 msgstr "Tên"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:71 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:71 ../animation.rst:206
 msgid "Description"
 msgstr "Mô tả"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40 ../doc/animation.rst:41 ../doc/animation.rst:189
+#: ../animation.rst:40 ../animation.rst:41 ../animation.rst:208
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40
+#: ../animation.rst:40
 msgid "Green Property"
 msgstr "Thuộc tính màu xanh lá"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40
+#: ../animation.rst:40
 msgid "When the play-head is on a key frame, the property appears green"
 msgstr ""
 "Khi đầu phát đang ở trên một khung chính, thuộc tính sẽ hiển thị màu xanh lá"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:41
+#: ../animation.rst:41
 msgid "Blue Property"
 msgstr "Thuộc tính màu xanh dương"
 
-#: ../doc/animation.rst:41
+#: ../animation.rst:41
 msgid "When the play-head is between key frames, the property appears blue"
 msgstr ""
 "Khi đầu phát nằm giữa các khung hình chính, thuộc tính sẽ hiển thị màu xanh "
 "dương"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:42 ../doc/animation.rst:190
+#: ../animation.rst:42 ../animation.rst:209
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:42
+#: ../animation.rst:42
 msgid "Value Slider"
 msgstr "Thanh trượt giá trị"
 
-#: ../doc/animation.rst:42
+#: ../animation.rst:42
 msgid ""
 "Drag to adjust a property. With Auto Keyframes on, this also records the "
 "value at the playhead."
@@ -105,31 +105,31 @@ msgstr ""
 " cũng ghi lại giá trị tại đầu phát."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "Play-head"
 msgstr "Đầu phát"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "Position the play-head over a clip where you need a key frame"
 msgstr "Đặt đầu phát trên một clip tại vị trí bạn cần khung chính"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid "Key frame Markers"
 msgstr "Các dấu khung chính"
 
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid ""
 "Colorful icons line the bottom of the clip for every keyframe "
 "(`circle=Bézier`, `diamond=linear`, `square=constant`). Each icon matches "
@@ -154,11 +154,11 @@ msgstr ""
 "sẽ di chuyển đến vị trí mới của khung hình chính khi bạn kết thúc kéo."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:48
+#: ../animation.rst:48
 msgid "Key Frames"
 msgstr "Khung chính"
 
-#: ../doc/animation.rst:49
+#: ../animation.rst:49
 msgid ""
 "A keyframe remembers a property's value at a particular moment. For example,"
 " to make a clip gradually grow larger, you can set its scale at the "
@@ -170,7 +170,7 @@ msgstr ""
 "nó ở đầu và chọn tỷ lệ lớn hơn gần cuối. OpenShot sẽ tính toán sự thay đổi "
 "giữa hai khung hình chính đó trong quá trình phát."
 
-#: ../doc/animation.rst:53
+#: ../animation.rst:53
 msgid ""
 "With :ref:`auto_keyframes_ref` on (the default), move the playhead to the "
 "moment you want to change and adjust a property in the Properties dock. "
@@ -183,7 +183,7 @@ msgstr ""
 "chuyển đến thời điểm khác và điều chỉnh giá trị lần nữa để xây dựng hoạt "
 "hình của bạn."
 
-#: ../doc/animation.rst:57
+#: ../animation.rst:57
 msgid ""
 "A property turns green when the playhead is on one of its keyframes. Small "
 "markers along the bottom of the clip show where its keyframes are. Their "
@@ -196,7 +196,7 @@ msgstr ""
 " giữa các khung hình: ``circle=Bézier, diamond=linear, square=constant``."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:61
+#: ../animation.rst:61
 msgid ""
 "Use the :guilabel:`Next Marker` and :guilabel:`Previous Marker` toolbar "
 "buttons to step through the selected item's keyframes. They follow whichever"
@@ -209,7 +209,7 @@ msgstr ""
 "hướng cũng dừng lại ở đầu và cuối clip cha của nó."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:65
+#: ../animation.rst:65
 msgid ""
 "To adjust the **interpolation mode**, right click on the small graph icon "
 "next to a property value."
@@ -218,17 +218,17 @@ msgstr ""
 "bên cạnh giá trị thuộc tính."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:71
+#: ../animation.rst:71
 msgid "Key-frame Interpolation"
 msgstr "Nội suy khung chính"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:73
+#: ../animation.rst:73
 msgid "Bézier"
 msgstr "Bézier"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:73
+#: ../animation.rst:73
 msgid ""
 "Interpolated values use a quadratic curve, and ease-in and ease-out. Icon: "
 ":guilabel:`Circle`."
@@ -237,12 +237,12 @@ msgstr ""
 "nhàng. Biểu tượng: :guilabel:`Circle`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:74
+#: ../animation.rst:74
 msgid "Linear"
 msgstr "Tuyến tính"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:74
+#: ../animation.rst:74
 msgid ""
 "Interpolated values are calculated linear (each step value is equal). Icon: "
 ":guilabel:`Diamond`."
@@ -251,12 +251,12 @@ msgstr ""
 " tượng: :guilabel:`Diamond`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:75
+#: ../animation.rst:75
 msgid "Constant"
 msgstr "Hằng số"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:75
+#: ../animation.rst:75
 msgid ""
 "Interpolated values stay the same until the next key frame, and jump to the "
 "new value. Icon: :guilabel:`Square`."
@@ -265,32 +265,31 @@ msgstr ""
 "giá trị mới. Biểu tượng: :guilabel:`Square`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:78
-#, fuzzy
+#: ../animation.rst:78
 msgid ""
 "For more info on creating key frames for location, rotation, scale, shear, "
 "and origin, see :ref:`clip_transform_ref`."
 msgstr ""
-"Để biết thêm thông tin về cách tạo khung chính cho vị trí, xoay, tỷ lệ, cắt "
-"nghiêng và vị trí, xem :ref:`clip_transform_ref`."
+"Để biết thêm thông tin về cách tạo khung khóa cho vị trí, xoay, tỷ lệ, cắt "
+"xiên và gốc, xem :ref:`clip_transform_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:79
+#: ../animation.rst:79
 msgid "For more info on preset animations, see :ref:`clip_presets_ref`."
 msgstr ""
 "Để biết thêm thông tin về các hoạt hình có sẵn, xem :ref:`clip_presets_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:80
+#: ../animation.rst:80
 msgid "For a full list of key frames, see :ref:`clip_properties_ref`."
 msgstr ""
 "Để xem danh sách đầy đủ các khung chính, xem :ref:`clip_properties_ref`."
 
-#: ../doc/animation.rst:85
+#: ../animation.rst:85
 msgid "Auto Keyframes"
 msgstr "Khung hình chính tự động"
 
-#: ../doc/animation.rst:86
+#: ../animation.rst:86
 msgid ""
 "Auto Keyframes helps you animate as you edit. Leave it on to record changes "
 "at the playhead as you move, resize, or adjust a clip. You can turn it on or"
@@ -304,7 +303,7 @@ msgstr ""
 "trên thanh công cụ dòng thời gian. Cài đặt này cũng áp dụng cho các chỉnh "
 "sửa trong bảng Thuộc tính và các tay cầm biến đổi trong bản xem trước."
 
-#: ../doc/animation.rst:90
+#: ../animation.rst:90
 msgid ""
 "Auto Keyframes starts enabled. If you prefer to place keyframes yourself, "
 "turn off **Auto Keyframes on Startup** in **Preferences → Timeline**. "
@@ -316,7 +315,7 @@ msgstr ""
 "chọn → Dòng thời gian**. OpenShot sẽ khởi động với tính năng này tắt lần "
 "tới, và bạn vẫn có thể bật lại khi cần."
 
-#: ../doc/animation.rst:94
+#: ../animation.rst:94
 msgid ""
 "Turn Auto Keyframes off when you want to adjust existing values without "
 "adding more keyframes. For example, if you have not animated a clip's size, "
@@ -328,7 +327,7 @@ msgstr ""
 "thước đoạn phim, bạn có thể thay đổi kích thước trong khi xem bất kỳ phần "
 "nào của đoạn phim và giữ kích thước đó trong suốt quá trình phát."
 
-#: ../doc/animation.rst:98
+#: ../animation.rst:98
 msgid ""
 "If a property is already animated, your edit changes its keyframe at the "
 "playhead, or the nearest one to the left. Suppose a clip grows from small to"
@@ -345,7 +344,7 @@ msgstr ""
 " trước khi chỉnh sửa. Tắt Khung hình chính tự động không xóa hoạt hình của "
 "bạn."
 
-#: ../doc/animation.rst:103
+#: ../animation.rst:103
 msgid ""
 "Auto Keyframes only records on clips under the playhead. When the playhead "
 "is before or after a clip, editing it changes its nearest keyframe instead, "
@@ -361,7 +360,7 @@ msgstr ""
 "tuân theo quy tắc này riêng: các đoạn phim dưới đầu phát được tạo khung hình"
 " chính tại đầu phát, các đoạn khác thay đổi mà không tạo hoạt hình."
 
-#: ../doc/animation.rst:108
+#: ../animation.rst:108
 msgid ""
 "While editing between keyframes, the preview shows the animation at the "
 "playhead. The Properties dock may show the earlier keyframe you are "
@@ -374,7 +373,7 @@ msgstr ""
 "trong bản xem trước. Di chuột qua giá trị số để kiểm tra bạn đang chỉnh sửa "
 "khung hình nào."
 
-#: ../doc/animation.rst:112
+#: ../animation.rst:112
 msgid ""
 "You can also build an animation by placing keyframes yourself, with Auto "
 "Keyframes off:"
@@ -382,11 +381,11 @@ msgstr ""
 "Bạn cũng có thể tạo hoạt hình bằng cách tự đặt các khung hình chính, khi "
 "Khung hình chính tự động tắt:"
 
-#: ../doc/animation.rst:114
+#: ../animation.rst:114
 msgid "Move the playhead to where you want the animation to begin."
 msgstr "Di chuyển đầu phát đến nơi bạn muốn hoạt hình bắt đầu."
 
-#: ../doc/animation.rst:115
+#: ../animation.rst:115
 msgid ""
 "Insert a keyframe using the keyframe panel or the Properties context menu. "
 "This remembers the current value."
@@ -394,17 +393,17 @@ msgstr ""
 "Chèn một khung hình chính bằng cách sử dụng bảng khung hình chính hoặc menu "
 "ngữ cảnh Thuộc tính. Điều này ghi nhớ giá trị hiện tại."
 
-#: ../doc/animation.rst:116
+#: ../animation.rst:116
 msgid "Move to another moment and insert another keyframe."
 msgstr "Di chuyển đến thời điểm khác và chèn thêm một khung hình chính nữa."
 
-#: ../doc/animation.rst:117
+#: ../animation.rst:117
 msgid "Adjust its value. OpenShot animates between the two keyframes."
 msgstr ""
 "Điều chỉnh giá trị của nó. OpenShot sẽ tạo hoạt hình giữa hai khung hình "
 "chính."
 
-#: ../doc/animation.rst:119
+#: ../animation.rst:119
 msgid ""
 "Repeat these steps to add more changes to the animation. See "
 ":ref:`split_clip_ref` for preparing shorter segments with their own starting"
@@ -414,13 +413,59 @@ msgstr ""
 ":ref:`split_clip_ref` để chuẩn bị các đoạn ngắn hơn với khung hình chính bắt"
 " đầu riêng."
 
+#: ../animation.rst:123
+msgid "Animating in the preview"
+msgstr "Tạo hoạt ảnh trong bản xem trước"
+
+#: ../animation.rst:124
+msgid ""
+"With Auto Keyframes on, you can record movements during playback. Select a "
+"clip and use its Transform handles, or select a :ref:`Distort effect "
+"<distort_ref>` and drag its grid points. Start playback, then drag to record"
+" your changes at the moving playhead. Keyframe icons appear on the clip as "
+"you work."
+msgstr ""
+"Khi Bật Khung Khóa Tự Động, bạn có thể ghi lại chuyển động trong khi phát "
+"lại. Chọn một clip và sử dụng các tay cầm Biến đổi của nó, hoặc chọn một "
+":ref:`Hiệu ứng Biến dạng <distort_ref>` và kéo các điểm lưới. Bắt đầu phát, "
+"sau đó kéo để ghi lại thay đổi của bạn tại vị trí đầu phát đang di chuyển. "
+"Biểu tượng khung khóa xuất hiện trên clip khi bạn làm việc."
+
+#: ../animation.rst:129
+msgid ""
+"Stop playback to review the result and adjust its timing. With Distort, you "
+"can select several grid points with a rectangle, or hold :kbd:`Ctrl` or "
+":kbd:`Shift` and click points to change the selection, then animate them "
+"together. To return points to their normal positions, right-click the "
+"preview and choose :guilabel:`Reset Selected Points`, or clear the selection"
+" and choose :guilabel:`Reset All Points`."
+msgstr ""
+"Dừng phát để xem lại kết quả và điều chỉnh thời gian. Với Biến dạng, bạn có "
+"thể chọn nhiều điểm lưới bằng hình chữ nhật, hoặc giữ :kbd:`Ctrl` hoặc "
+":kbd:`Shift` và nhấp vào các điểm để thay đổi lựa chọn, sau đó tạo hoạt ảnh "
+"cho chúng cùng nhau. Để trả các điểm về vị trí ban đầu, nhấp chuột phải vào "
+"bản xem trước và chọn :guilabel:`Đặt lại các điểm đã chọn`, hoặc xóa lựa "
+"chọn và chọn :guilabel:`Đặt lại tất cả các điểm`."
+
+#: ../animation.rst:136
+msgid ""
+"For a quick starting point, the clip's :guilabel:`Motion` menu includes "
+":guilabel:`Lens Resolve`, :guilabel:`Ribbon`, and :guilabel:`Wave` entrance "
+"and exit animations, plus :guilabel:`Emphasis → Wave Pass` for a brief "
+"ripple at the playhead. See :ref:`clip_presets_ref`."
+msgstr ""
+"Để bắt đầu nhanh, menu :guilabel:`Chuyển động` của clip bao gồm các hoạt ảnh"
+" vào và ra :guilabel:`Lens Resolve`, :guilabel:`Ribbon`, và "
+":guilabel:`Wave`, cùng với :guilabel:`Nhấn mạnh → Wave Pass` cho một gợn "
+"sóng ngắn tại đầu phát. Xem :ref:`clip_presets_ref`."
+
 # Main-window terminology review, 2026-09-26.
-#: ../doc/animation.rst:123
+#: ../animation.rst:142
 msgid "Timing"
 msgstr "Đổi tốc độ"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/animation.rst:124
+#: ../animation.rst:143
 msgid ""
 "Changing how fast a clip plays is done with the :guilabel:`Time` property "
 "and the :guilabel:`Timing` tool."
@@ -428,7 +473,7 @@ msgstr ""
 "Thay đổi tốc độ phát của một clip được thực hiện bằng thuộc tính "
 ":guilabel:`Time` và công cụ :guilabel:`Đổi tốc độ`."
 
-#: ../doc/animation.rst:126
+#: ../animation.rst:145
 msgid ""
 "The :guilabel:`Speed` menu offers presets such as normal, fast, slow, "
 "freeze, reverse, and repeat. See details in :ref:`clip_time_ref`."
@@ -438,7 +483,7 @@ msgstr ""
 ":ref:`clip_time_ref`."
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/animation.rst:127
+#: ../animation.rst:146
 msgid ""
 "The :guilabel:`Timing` tool lets you drag a clip’s edges to speed it up or "
 "slow it down. OpenShot adds the needed Time keyframes and **scales your "
@@ -451,11 +496,11 @@ msgstr ""
 "phát nhanh hơn, clip dài hơn phát chậm hơn. Xem thêm: :ref:`clip_time_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:132
+#: ../animation.rst:151
 msgid "Repeating"
 msgstr "Lặp lại"
 
-#: ../doc/animation.rst:133
+#: ../animation.rst:152
 msgid ""
 "To play a clip multiple times, use :guilabel:`Right-Click → Speed → Repeat`."
 msgstr ""
@@ -463,18 +508,18 @@ msgstr ""
 "Lặp lại`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:135
+#: ../animation.rst:154
 msgid ":guilabel:`Loop` repeats in one direction (forward or reverse)."
 msgstr ":guilabel:`Loop` lặp lại theo một hướng (tiến hoặc lùi)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:136
+#: ../animation.rst:155
 msgid ""
 ":guilabel:`Ping-Pong` alternates direction (forward then backward, etc.)."
 msgstr ":guilabel:`Ping-Pong` thay đổi hướng (tiến rồi lùi, v.v.)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:137
+#: ../animation.rst:156
 msgid ""
 ":guilabel:`Custom` can add a short pause between passes, speed up or slow "
 "down each pass, including keyframes."
@@ -483,7 +528,7 @@ msgstr ""
 " giảm tốc mỗi lần phát, bao gồm cả khung chính."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:139
+#: ../animation.rst:158
 msgid ""
 "OpenShot writes the :guilabel:`Time` curve for you, and you can edit those "
 "keyframes just like any other. See more: :ref:`clip_time_repeat_ref`."
@@ -493,12 +538,12 @@ msgstr ""
 ":ref:`clip_time_repeat_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:143
+#: ../animation.rst:162
 msgid "Bézier Presets"
 msgstr "Thiết lập sẵn Bézier"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:144
+#: ../animation.rst:163
 msgid ""
 "When using a Bézier curve for animation, OpenShot includes more than 20 "
 "curve presets (which affect the shape of the curve). For example, **Ease-"
@@ -514,7 +559,7 @@ msgstr ""
 "thực tế vượt quá giá trị mong đợi rồi quay lại (tạo hiệu ứng bật lại)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:149
+#: ../animation.rst:168
 msgid ""
 "To choose a curve preset, right click on the small graph icon next to a key "
 "frame."
@@ -522,11 +567,11 @@ msgstr ""
 "Để chọn mẫu đường cong, nhấp chuột phải vào biểu tượng đồ thị nhỏ bên cạnh "
 "khung khóa."
 
-#: ../doc/animation.rst:156
+#: ../animation.rst:175
 msgid "Ken Burns Effect"
 msgstr "Hiệu ứng Ken Burns"
 
-#: ../doc/animation.rst:157
+#: ../animation.rst:176
 msgid ""
 "The **Ken Burns effect** is a pan-and-zoom animation technique — named after"
 " documentary filmmaker Ken Burns — that brings still images or video clips "
@@ -546,12 +591,12 @@ msgstr ""
 "diện. Xem :ref:`clip_presets_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:166
+#: ../animation.rst:185
 msgid "Image Sequences"
 msgstr "Chuỗi Hình Ảnh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:167
+#: ../animation.rst:186
 msgid ""
 "If you have a sequence of similarly named images (such as, cat001.png, "
 "cat002.png, cat003.png, etc...), you can simply drag and drop one of them "
@@ -568,7 +613,7 @@ msgstr ""
 " chúng."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:172
+#: ../animation.rst:191
 msgid ""
 "**NOTE:** Be sure your image sequence starts at 0 or 1, or you will likely "
 "receive an error when importing it into OpenShot. For example, if your "
@@ -583,7 +628,7 @@ msgstr ""
 " lại các hình ảnh để bắt đầu từ 1."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:178
+#: ../animation.rst:197
 msgid ""
 "To adjust the frame rate of the animation, right click and choose **File "
 "Properties** in the **Project Files** panel, and adjust the frame rate. Once"
@@ -595,12 +640,12 @@ msgstr ""
 "thời gian."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:189
+#: ../animation.rst:208
 msgid "File Properties"
 msgstr "Thuộc tính Tệp"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:189
+#: ../animation.rst:208
 msgid ""
 "Select an image sequence in the **Project Files** panel, right click and "
 "choose **File Properties**"
@@ -609,12 +654,12 @@ msgstr ""
 "**Thuộc tính Tệp**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:190
+#: ../animation.rst:209
 msgid "Frame Rate"
 msgstr "Tốc Độ Khung Hình"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:190
+#: ../animation.rst:209
 msgid ""
 "Adjust the frame rate of the animation. Typically, hand-drawn animations use"
 " 12 frames per second."

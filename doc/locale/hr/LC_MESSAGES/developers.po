@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:21
+#: ../developers.rst:21
 msgid "Developers"
 msgstr "Programeri"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:23
+#: ../developers.rst:23
 msgid ""
 "If you are a programmer (or want to become a programmer), and are interested"
 " in developing new features, fixing bugs, or improving the user interface "
@@ -35,64 +35,62 @@ msgstr ""
 "OpenShot, sljedeći odjeljci objasnit će kako započeti i uključiti se!"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:28
+#: ../developers.rst:28
 msgid "The Big Picture"
 msgstr "Šira slika"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:29
+#: ../developers.rst:29
 msgid ""
-"OpenShot Video Editor has 3 main components, a Python & PyQt user interface "
+"OpenShot Video Editor has 3 main components, a Python and Qt user interface "
 "(:openshot-github:`openshot-qt`), a C++ audio library (:openshot-"
 "github:`libopenshot-audio`) and a C++ video library (:openshot-"
-"github:`libopenshot`). If you are not familiar with Python, PyQt, or C++, "
+"github:`libopenshot`). If you are not familiar with Python, Qt, or C++, "
 "those would be great topics to research and learn more about at this point."
 msgstr ""
-"OpenShot Video Editor ima 3 glavne komponente: Python & PyQt korisničko "
+"OpenShot Video Editor ima 3 glavne komponente: Python i Qt korisničko "
 "sučelje (:openshot-github:`openshot-qt`), C++ audio biblioteku (:openshot-"
 "github:`libopenshot-audio`) i C++ video biblioteku (:openshot-"
-"github:`libopenshot`). Ako niste upoznati s Pythonom, PyQt-om ili C++, ovo "
-"su izvrsne teme za istraživanje i učenje u ovom trenutku."
+"github:`libopenshot`). Ako niste upoznati s Pythonom, Qt-om ili C++, ovo su "
+"izvrsne teme za istraživanje i dodatno učenje."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:35
+#: ../developers.rst:35
 msgid ""
-"However, many bugs can be fixed and new features added with only Python "
-"knowledge, since the C++ components are not involved in the user interface "
-"at all. Python is an amazing language, and is super fun to learn, and is the"
-" only prerequisite skill needed to become an OpenShot developer!"
+"Many interface changes need only Python. Video processing, effects, text "
+"rendering, and playback also use the C++ libraries, so changes to those "
+"features may require work in more than one repository."
 msgstr ""
-"Međutim, mnoge se pogreške mogu ispraviti i nove značajke dodati samo s "
-"poznavanjem Pythona, budući da C++ komponente uopće nisu uključene u "
-"korisničko sučelje. Python je izvanredan jezik, vrlo zabavan za učenje i "
-"jedina je preduvjetna vještina potrebna za postati OpenShot programer!"
+"Mnoge promjene sučelja zahtijevaju samo Python. Obrada videa, efekti, prikaz"
+" teksta i reprodukcija također koriste C++ biblioteke, pa promjene tih "
+"značajki mogu zahtijevati rad u više od jednog spremišta."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:42
+#: ../developers.rst:38
 msgid ""
-"The instructions that follow are for Ubuntu Linux, which is the easiest "
-"environment to configure for OpenShot development. If you are using another "
-"OS, I suggest running a virtual machine with Ubuntu LTS before continuing "
-"any further."
+"In ``openshot-qt``, window and dialog code is under ``src/windows``, shared "
+"application logic is under ``src/classes``, and tests are under "
+"``src/tests``. Import Qt classes through ``qt_api`` rather than directly "
+"from PyQt or PySide, so changes work with all supported bindings."
 msgstr ""
-"Upute koje slijede namijenjene su za Ubuntu Linux, koji je najjednostavnije "
-"okruženje za konfiguraciju razvoja OpenShota. Ako koristite drugi operativni"
-" sustav, preporučujem pokretanje virtualnog stroja s Ubuntu LTS prije "
-"nastavka."
+"U ``openshot-qt``, kod za prozore i dijaloge nalazi se u ``src/windows``, "
+"zajednička logika aplikacije u ``src/classes``, a testovi u ``src/tests``. "
+"Uvozite Qt klase preko ``qt_api`` umjesto direktno iz PyQt ili PySide, kako "
+"bi promjene radile sa svim podržanim vezama."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:47
+#: ../developers.rst:42
 msgid ""
-"If you must use a Windows or Mac system for development, start by referring "
-"to the build notes in the ``libopenshot`` wiki. Building the library with "
-"all of its dependencies is the most challenging part of the process."
+"The examples below use Ubuntu 24.04 LTS with Qt5/PyQt5. For platform-"
+"specific dependencies and build options, see:"
 msgstr ""
-"Ako morate koristiti Windows ili Mac sustav za razvoj, započnite pregledom "
-"bilješki o izgradnji u ``libopenshot`` wikiju. Izgradnja biblioteke sa svim "
-"njezinim ovisnostima najzahtjevniji je dio procesa."
+"Primjeri u nastavku koriste Ubuntu 24.04 LTS s Qt5/PyQt5. Za ovisnosti "
+"specifične za platformu i opcije izgradnje, pogledajte:"
+
+#: ../developers.rst:44
+msgid ""
+":libopenshot-wiki:`Linux Build Instructions <Linux-Build-Instructions>`"
+msgstr ""
+":libopenshot-wiki:`Linux Build Instructions <Linux-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:51
+#: ../developers.rst:45
 msgid ""
 ":libopenshot-wiki:`Windows Build Instructions <Windows-Build-Instructions>`"
 msgstr ""
@@ -100,18 +98,18 @@ msgstr ""
 "Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:52
+#: ../developers.rst:46
 msgid ":libopenshot-wiki:`Mac Build Instructions <Mac-Build-Instructions>`"
 msgstr ""
 ":libopenshot-wiki:`Upute za izgradnju na Macu <Mac-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:55
+#: ../developers.rst:49
 msgid "Getting the Latest Source Code"
 msgstr "Preuzimanje najnovijeg izvornog koda"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:56
+#: ../developers.rst:50
 msgid ""
 "Before we can fix any bugs or add any features, we need to get the source "
 "code onto your computer."
@@ -119,91 +117,129 @@ msgstr ""
 "Prije nego što možemo ispraviti pogreške ili dodati značajke, moramo "
 "preuzeti izvorni kod na vaš računalni sustav."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:59
-msgid "Use git to clone our 3 repositories:"
-msgstr "Koristite git za kloniranje naša 3 spremišta:"
+#: ../developers.rst:53
+msgid ""
+"Clone the ``develop`` branch of each repository into the same parent "
+"directory:"
+msgstr ""
+"Klonirajte ``develop`` granu svakog spremišta u isti roditeljski direktorij:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:68
+#: ../developers.rst:62
 msgid "Configuring your Development Environment"
 msgstr "Konfiguriranje vašeg razvojog okruženja"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:69
+#: ../developers.rst:63
 msgid ""
-"In order to actually compile or run OpenShot, we need to install some "
-"dependencies on your system. The easiest way to accomplish this is with our "
-"`Daily PPA <https://www.openshot.org/ppa/>`_. A PPA is an unofficial Ubuntu "
-"repository, which has our software packages available to download and "
-"install."
+"Install the compiler, native-library dependencies, and Python runtime "
+"packages. The following is a Qt5 starting point, including Wayland screen-"
+"capture dependencies. Package requirements for supported Ubuntu releases are"
+" maintained in the `OpenShot packaging repository "
+"<https://git.launchpad.net/openshot-packaging/tree/>`_ under each "
+"component's ``debian/control`` and ``debian/rules``. Automated build "
+"examples are also available in the source repositories' "
+"``.github/workflows`` and ``.gitlab-ci.yml`` files."
 msgstr ""
-"Da bismo mogli kompajlirati ili pokrenuti OpenShot, potrebno je instalirati "
-"neke ovisnosti na vaš sustav. Najlakši način za to je korištenje našeg "
-"`Daily PPA <https://www.openshot.org/ppa/>`_. PPA je neslužbeni Ubuntu "
-"repozitorij koji sadrži naše softverske pakete dostupne za preuzimanje i "
-"instalaciju."
+"Instalirajte prevoditelj, ovisnosti nativnih biblioteka i Python runtime "
+"pakete. Slijedi početna točka za Qt5, uključujući ovisnosti za snimanje "
+"zaslona na Waylandu. Zahtjevi paketa za podržane Ubuntu verzije održavaju se"
+" u `OpenShot packaging repository <https://git.launchpad.net/openshot-"
+"packaging/tree/>`_ unutar ``debian/control`` i ``debian/rules`` za svaki "
+"komponentu. Primjeri automatizirane izgradnje dostupni su i u "
+"``.github/workflows`` i ``.gitlab-ci.yml`` datotekama izvornog koda."
 
-#: ../doc/developers.rst:110
+#: ../developers.rst:83
+msgid ""
+"This source-build recipe does not need Debian package-building tools such as"
+" ``debhelper`` or ``dh-python``, or the packaged OpenShot libraries: the "
+"following steps build those libraries from source. Optional FFmpeg encoders "
+"depend on how FFmpeg itself was built; installing an encoder's development "
+"package does not enable it in an already-built FFmpeg library."
+msgstr ""
+"Ovaj recept za izgradnju iz izvornog koda ne zahtijeva Debian alate za "
+"izradu paketa poput ``debhelper`` ili ``dh-python``, niti pakirane OpenShot "
+"biblioteke: sljedeći koraci grade te biblioteke iz izvornog koda. Opcionalni"
+" FFmpeg enkoderi ovise o načinu na koji je FFmpeg sam izgrađen; instalacija "
+"razvojnih paketa enkodera ne omogućuje ga u već izgrađenoj FFmpeg "
+"biblioteci."
+
+#: ../developers.rst:88
 msgid ""
 "OpenShot supports PyQt5, PyQt6, and PySide6. libopenshot must be built "
 "against the correct Qt version for the binding you are using (Qt5: PyQt5, "
-"Qt6: PyQt6 or PySide6)."
+"Qt6: PyQt6 or PySide6). Select the Python binding with "
+"``OPENSHOT_QT_API=pyqt5``, ``pyqt6``, or ``pyside6``. Use ``-DUSE_QT6=OFF`` "
+"for Qt5 or ``-DUSE_QT6=ON`` for Qt6 when configuring libopenshot. Use the "
+"same Python interpreter to build the native bindings and launch OpenShot."
 msgstr ""
 "OpenShot podržava PyQt5, PyQt6 i PySide6. libopenshot mora biti izgrađen za "
 "ispravnu verziju Qt-a za vezu koju koristite (Qt5: PyQt5, Qt6: PyQt6 ili "
-"PySide6)."
+"PySide6). Odaberite Python vezu s ``OPENSHOT_QT_API=pyqt5``, ``pyqt6`` ili "
+"``pyside6``. Koristite ``-DUSE_QT6=OFF`` za Qt5 ili ``-DUSE_QT6=ON`` za Qt6 "
+"prilikom konfiguracije libopenshot. Koristite isti Python interpreter za "
+"izgradnju nativnih veza i pokretanje OpenShot-a."
 
-#: ../doc/developers.rst:114
-msgid "For PySide6 (Qt6) bindings, install these packages:"
-msgstr "Za PySide6 (Qt6) veze, instalirajte ove pakete:"
-
-#: ../doc/developers.rst:127
-msgid "For PyQt6, install these packages:"
-msgstr "Za PyQt6, instalirajte ove pakete:"
-
-#: ../doc/developers.rst:137
+#: ../developers.rst:95
 msgid ""
-"The PyQt6 runtime must provide ``QtCore``, ``QtGui``, ``QtWidgets``, "
-"``QtSvg``, ``QtStateMachine``, and ``uic``. Some distributions split these "
-"modules into separate packages. In particular, Ubuntu 24.04's "
-"``python3-pyqt6`` package does not include ``QtStateMachine``. On that "
-"release, use the PySide6 packages above or install the complete PyQt6 wheel "
-"in a Python virtual environment:"
+"For Qt6 development, use a complete PyQt6 or PySide6 environment and build "
+"libopenshot against its matching Qt6 development libraries. Required Python "
+"modules include ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, and "
+"``QtStateMachine``, plus ``uic`` for PyQt or ``QtUiTools`` for PySide. Avoid"
+" mixing Qt libraries from different installations."
 msgstr ""
-"PyQt6 runtime mora pružiti ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, "
-"``QtStateMachine`` i ``uic``. Neke distribucije dijele ove module u zasebne "
-"pakete. Konkretno, paket ``python3-pyqt6`` za Ubuntu 24.04 ne uključuje "
-"``QtStateMachine``. Na toj verziji koristite gore navedene PySide6 pakete "
-"ili instalirajte kompletan PyQt6 wheel u Python virtualnom okruženju:"
+"Za razvoj s Qt6 koristite kompletno PyQt6 ili PySide6 okruženje i izgradite "
+"libopenshot protiv odgovarajućih Qt6 razvojnih biblioteka. Potrebni Python "
+"moduli uključuju ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg`` i "
+"``QtStateMachine``, plus ``uic`` za PyQt ili ``QtUiTools`` za PySide. "
+"Izbjegavajte miješanje Qt biblioteka iz različitih instalacija."
 
-#: ../doc/developers.rst:149
+#: ../developers.rst:100
 msgid ""
-"Verify the selected Qt binding and its required modules before launching "
-"OpenShot:"
+"On **Ubuntu 26.04 or newer**, the following commands can also be used for "
+"Qt6 development. Install the Qt6 development libraries, then choose one "
+"Python binding:"
 msgstr ""
-"Provjerite odabranu Qt vezu i potrebne module prije pokretanja OpenShot-a:"
+"Na **Ubuntu 26.04 ili novijem**, sljedeće naredbe također se mogu koristiti "
+"za razvoj s Qt6. Instalirajte Qt6 razvojne biblioteke, zatim odaberite jednu"
+" Python vezu:"
+
+#: ../developers.rst:107
+msgid "For **PyQt6**:"
+msgstr "Za **PyQt6**:"
+
+#: ../developers.rst:113
+msgid "For **PySide6**:"
+msgstr "Za **PySide6**:"
+
+#: ../developers.rst:121
+msgid ""
+"When following the build steps below, use a separate Qt6 build directory and"
+" installation prefix, replace ``-DUSE_QT6=OFF`` with ``-DUSE_QT6=ON``, and "
+"select ``OPENSHOT_QT_API=pyqt6`` or ``pyside6`` when launching. The main "
+"examples below continue to use Qt5/PyQt5."
+msgstr ""
+"Prateći korake izgradnje u nastavku, koristite zaseban direktorij za "
+"izgradnju Qt6 i prefiks instalacije, zamijenite ``-DUSE_QT6=OFF`` s "
+"``-DUSE_QT6=ON`` i odaberite ``OPENSHOT_QT_API=pyqt6`` ili ``pyside6`` "
+"prilikom pokretanja. Glavni primjeri u nastavku i dalje koriste Qt5/PyQt5."
+
+#: ../developers.rst:125
+msgid ""
+"The build commands below run from the parent directory containing all three "
+"checkouts. Install the libraries into a private prefix so development builds"
+" do not replace your system libraries:"
+msgstr ""
+"Naredbe za izgradnju u nastavku pokreću se iz roditeljskog direktorija koji "
+"sadrži sva tri klona. Instalirajte biblioteke u privatni prefiks kako "
+"razvojne izrade ne bi zamijenile vaše sistemske biblioteke:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:157
-msgid ""
-"At this point, you should have all 3 OpenShot components source code cloned "
-"into local folders, the OpenShot daily PPA installed, and all of the "
-"required development and runtime dependencies installed. This is a great "
-"start, and we are now ready to start compiling some code!"
-msgstr ""
-"U ovom trenutku trebali biste imati kloniran izvorni kod svih 3 OpenShot "
-"komponenti u lokalne mape, instaliran OpenShot dnevni PPA i sve potrebne "
-"razvojne i runtime ovisnosti. To je izvrstan početak i sada smo spremni za "
-"kompajliranje koda!"
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:162
+#: ../developers.rst:133
 msgid "libopenshot-audio (Build Instructions)"
 msgstr "libopenshot-audio (Upute za izgradnju)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:163
+#: ../developers.rst:134
 msgid ""
 "This library is required for audio playback and audio effects. It is based "
 "on the JUCE audio framework. Here are the commands to build it:"
@@ -211,32 +247,21 @@ msgstr ""
 "Ova biblioteka je potrebna za reprodukciju zvuka i audio efekte. Temelji se "
 "na JUCE audio okviru. Evo naredbi za izgradnju:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:176
+#: ../developers.rst:145
 msgid ""
-"Essentially, we are switching to the ``libopenshot-audio/build`` folder, "
-"then running ``cmake ..`` on the parent folder. This finds dependencies and "
-"creates all the needed Makefiles used to compile this library. Then ``make``"
-" uses those Makefiles to compile this library, and ``make install`` installs"
-" them in the location we specified. If ``CMAKE_INSTALL_PREFIX`` isn't set, "
-"the files will install to ``/usr/local/`` (by default) and ``make install`` "
-"will require administrative privileges to run."
+"The private installation does not require administrator permissions. Adjust "
+"the parallel build count for your computer."
 msgstr ""
-"U osnovi, prelazimo u mapu ``libopenshot-audio/build``, zatim pokrećemo "
-"``cmake ..`` u roditeljskoj mapi. To pronalazi ovisnosti i stvara sve "
-"potrebne Makefile-ove za kompajliranje ove biblioteke. Zatim ``make`` "
-"koristi te Makefile-ove za kompajliranje biblioteke, a ``make install`` ih "
-"instalira na mjesto koje smo naveli. Ako ``CMAKE_INSTALL_PREFIX`` nije "
-"postavljen, datoteke će se instalirati u ``/usr/local/`` (zadano) i za "
-"pokretanje ``make install`` bit će potrebne administratorske ovlasti."
+"Privatna instalacija ne zahtijeva administratorske ovlasti. Prilagodite broj"
+" paralelnih izrada za vaše računalo."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:184
+#: ../developers.rst:148
 msgid "libopenshot (Build Instructions)"
 msgstr "libopenshot (Upute za izgradnju)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:185
+#: ../developers.rst:149
 msgid ""
 "This library is required for video decoding, encoding, animation, and just "
 "about everything else. It does all the heavy lifting of video editing and "
@@ -246,41 +271,110 @@ msgstr ""
 " ostalo vezano uz video. Obavlja sav teški posao video uređivanja i "
 "reprodukcije. Evo naredbi za izgradnju:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:197
+#: ../developers.rst:163
 msgid ""
-"Essentially, we are switching to the ``libopenshot/build`` folder, then "
-"running ``cmake ..`` on the parent folder. This finds dependencies and "
-"creates all the needed Makefiles used to compile this library. Then ``make``"
-" uses those Makefiles to compile this library. Because we provided the "
-"location of our compiled ``libopenshot-audio`` installation, that version of"
-" the library will be used instead of the system version (if any)."
+"``CMAKE_PREFIX_PATH`` selects the audio library installed above. Python "
+"bindings are installed under ``$OPENSHOT_DEV_PREFIX/python``. If you use "
+"another Python interpreter, replace ``/usr/bin/python3`` accordingly."
 msgstr ""
-"U osnovi, prelazimo u mapu ``libopenshot/build``, zatim pokrećemo ``cmake "
-"..`` u roditeljskoj mapi. To pronalazi ovisnosti i stvara sve potrebne "
-"Makefile-ove za kompajliranje ove biblioteke. Zatim ``make`` koristi te "
-"Makefile-ove za kompajliranje biblioteke. Budući da smo naveli lokaciju naše"
-" kompajlirane ``libopenshot-audio`` instalacije, ta će se verzija biblioteke"
-" koristiti umjesto sistemske (ako postoji)."
+"``CMAKE_PREFIX_PATH`` odabire audio biblioteku instaliranu gore. Python veze"
+" instalirane su pod ``$OPENSHOT_DEV_PREFIX/python``. Ako koristite drugi "
+"Python interpreter, zamijenite ``/usr/bin/python3`` prema potrebi."
+
+#: ../developers.rst:167
+msgid "Vulkan Development"
+msgstr "Vulkan razvoj"
+
+#: ../developers.rst:169
+msgid ""
+"The packaging rules enable GPU frame processing with FFmpeg 6.1 or newer, "
+"Vulkan development files version 1.3.275 or newer, and ``glslangValidator``."
+" Ubuntu 24.04 provides this baseline. Stock Ubuntu 22.04 packages are older;"
+" use the CPU build above or supply a newer compatible dependency stack."
+msgstr ""
+"Pravila pakiranja omogućuju GPU obradu okvira s FFmpeg 6.1 ili novijim, "
+"Vulkan razvojne datoteke verzije 1.3.275 ili novije, i ``glslangValidator``."
+" Ubuntu 24.04 pruža ovu osnovu. Standardni Ubuntu 22.04 paketi su stariji; "
+"koristite CPU izgradnju gore ili osigurajte noviji kompatibilni skup "
+"ovisnosti."
+
+#: ../developers.rst:173
+msgid ""
+"To include GPU frame processing on Ubuntu 24.04, install Vulkan headers and "
+"the shader compiler, then enable it in the same build:"
+msgstr ""
+"Za uključivanje GPU obrade okvira na Ubuntu 24.04, instalirajte Vulkan "
+"zaglavlja i kompajler shader-a, zatim ga omogućite u istoj izgradnji:"
+
+#: ../developers.rst:183
+msgid ""
+"Running this path also requires a compatible GPU and driver. Hardware "
+"decoding and encoding depend on the FFmpeg build as well. Check "
+":ref:`gpu_inspector_ref` for actual activity; compiling Vulkan support alone"
+" does not mean every processing stage uses the GPU."
+msgstr ""
+"Pokretanje ovog puta također zahtijeva kompatibilnu GPU i upravljački "
+"program. Hardversko dekodiranje i kodiranje također ovise o FFmpeg "
+"izgradnji. Provjerite :ref:`gpu_inspector_ref` za stvarnu aktivnost; samo "
+"kompajliranje Vulkan podrške ne znači da svaka faza obrade koristi GPU."
+
+#: ../developers.rst:188
+msgid "GPU Compatibility Testing"
+msgstr "Testiranje kompatibilnosti GPU-a"
+
+#: ../developers.rst:190
+msgid ""
+"See :ref:`gpu_automatic_selection_ref` and "
+":ref:`gpu_intel_compatibility_ref` for user-facing behavior."
+msgstr ""
+"Pogledajte :ref:`gpu_automatic_selection_ref` i "
+":ref:`gpu_intel_compatibility_ref` za ponašanje prema korisniku."
+
+#: ../developers.rst:192
+msgid ""
+"``ENABLE_INTEL_VULKAN_WORKAROUNDS`` defaults to ``ON`` in libopenshot. For "
+"controlled driver tests, ``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` disables "
+"the safeguards; ``=1`` enables them regardless of the build default. Rules "
+"apply to Intel Vulkan decoding outside macOS, based on codec and stream "
+"parameters rather than driver version. Disabling them can cause incorrect "
+"pictures or crashes; remove the override afterward."
+msgstr ""
+"``ENABLE_INTEL_VULKAN_WORKAROUNDS`` je prema zadanim postavkama ``ON`` u "
+"libopenshot. Za kontrolirane testove upravljača, "
+"``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` onemogućuje zaštite; ``=1`` ih "
+"omogućuje bez obzira na zadanu postavku izrade. Pravila se primjenjuju na "
+"Intel Vulkan dekodiranje izvan macOS-a, temeljem parametara kodeka i toka, a"
+" ne verzije upravljača. Onemogućavanje može uzrokovati netočne slike ili "
+"padove; nakon toga uklonite ovu zamjenu."
+
+#: ../developers.rst:196
+msgid ""
+"``OPENSHOT_RENDER_BACKEND`` and ``OPENSHOT_VULKAN_DEVICE`` override saved "
+"preferences. Set them before launch and restart between comparisons."
+msgstr ""
+"``OPENSHOT_RENDER_BACKEND`` i ``OPENSHOT_VULKAN_DEVICE`` nadjačavaju "
+"spremljene postavke. Postavite ih prije pokretanja i ponovno pokrenite "
+"između usporedbi."
+
+#: ../developers.rst:198
+msgid ""
+"Collect :guilabel:`Copy Version Info`, driver and FFmpeg versions, a media "
+"sample, and Inspector results. Compare default settings with CPU mode. Run "
+"libopenshot's reader recovery tests, which also work without a physical GPU,"
+" alongside GPU-enabled tests."
+msgstr ""
+"Prikupite :guilabel:`Kopiraj informacije o verziji`, verzije upravljača i "
+"FFmpeg-a, uzorak medija i rezultate Inspektora. Usporedite zadane postavke s"
+" CPU načinom rada. Pokrenite testove oporavka čitača libopenshot-a, koji "
+"rade i bez fizičke GPU, zajedno s testovima s omogućenim GPU-om."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:204
-msgid ""
-"We don't install our ``libopenshot`` after building, because we don't need "
-"to. For testing purposes, we can tell OpenShot to use ``libopenshot`` right "
-"from our ``build`` directory."
-msgstr ""
-"Nakon izgradnje ne instaliramo naš ``libopenshot``, jer to nije potrebno. Za"
-" potrebe testiranja možemo reći OpenShotu da koristi ``libopenshot`` izravno"
-" iz naše ``build`` mape."
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:208
+#: ../developers.rst:203
 msgid "Language Bindings"
 msgstr "Poveznice za jezike"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:209
+#: ../developers.rst:204
 msgid ""
 "The ``libopenshot`` API is available in several languages through SWIG "
 "bindings.  Python is used by the OpenShot user interface, and we also "
@@ -297,25 +391,26 @@ msgstr ""
 "uređivati video u okruženju koje preferirate."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:215
+#: ../developers.rst:210
 msgid "openshot-qt (Launch Instructions)"
 msgstr "openshot-qt (Upute za pokretanje)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:216
+#: ../developers.rst:211
 msgid ""
-"This is our main PyQt Python application. Because it is written in Python, "
-"it does not require any compiling to run. To launch OpenShot from the source"
-" code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
+"This is our main Python/Qt application. Python and UI-file changes do not "
+"require compiling the application; native-library changes require rebuilding"
+" and reinstalling the affected library. To launch OpenShot from the source "
+"code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
 "libraries, use the following commands:"
 msgstr ""
-"Ovo je naša glavna PyQt Python aplikacija. Budući da je napisana u Pythonu, "
-"nije potrebna nikakva kompilacija za pokretanje. Za pokretanje OpenShota iz "
-"izvornog koda s našim novokomponiranim ``libopenshot-audio`` i "
-"``libopenshot`` bibliotekama, koristite sljedeće naredbe:"
+"Ovo je naša glavna Python/Qt aplikacija. Promjene u Pythonu i UI datotekama "
+"ne zahtijevaju kompilaciju aplikacije; promjene u nativnim bibliotekama "
+"zahtijevaju ponovno izgradnju i ponovno instaliranje pogođene biblioteke. Za"
+" pokretanje OpenShota iz izvornog koda s našim novopronađenim ``libopenshot-"
+"audio`` i ``libopenshot`` bibliotekama, koristite sljedeće naredbe:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:227
+#: ../developers.rst:225
 msgid ""
 "This should launch the OpenShot user interface. Any changes you have made to"
 " the source code files (``*.py`` Python files, ``*.ui`` PyQt UI files, "
@@ -329,24 +424,87 @@ msgstr ""
 "``libopenshot-audio`` i ``libopenshot``, a ako je nešto pošlo po zlu u "
 "prethodnim koracima, OpenShot se vjerojatno neće pokrenuti."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:233
+#: ../developers.rst:231
 msgid ""
-"If OpenShot launches at this point, congratulations! You now have a working "
-"local version of OpenShot, which is running off your local source code. Try "
-"making some changes to the source code and re-launch OpenShot... you should "
-"now see your changes!"
+"If you prefer to run without installing libopenshot, its build-tree Python "
+"bindings are under ``libopenshot/build/bindings/python``. Set ``PYTHONPATH``"
+" to that directory and make the matching native libraries available to the "
+"loader. Check ``openshot.__file__`` to confirm which build Python actually "
+"imported."
 msgstr ""
-"Ako se OpenShot u ovom trenutku pokrene, čestitamo! Sada imate radnu lokalnu"
-" verziju OpenShota koja se izvodi iz vašeg lokalnog izvornog koda. Pokušajte"
-" napraviti neke promjene u izvornom kodu i ponovno pokrenuti OpenShot... "
-"sada biste trebali vidjeti svoje promjene!"
+"Ako želite pokretati bez instalacije libopenshot-a, njegove Python veze u "
+"stablu izgradnje nalaze se u ``libopenshot/build/bindings/python``. "
+"Postavite ``PYTHONPATH`` na taj direktorij i učinite odgovarajuće nativne "
+"biblioteke dostupnima učitaču. Provjerite ``openshot.__file__`` da potvrdite"
+" koju je verziju Python zapravo uvezao."
 
-#: ../doc/developers.rst:241
+#: ../developers.rst:236
+msgid "Testing Changes"
+msgstr "Testiranje promjena"
+
+#: ../developers.rst:238
+msgid ""
+"From the ``openshot-qt`` checkout, using the same interpreter and library "
+"environment as the launch command:"
+msgstr ""
+"Iz ``openshot-qt`` izvornog koda, koristeći isti interpreter i okruženje "
+"biblioteka kao i naredbu za pokretanje:"
+
+#: ../developers.rst:244
+msgid ""
+"For a focused change, run the relevant test module instead, for example "
+"``PYTHONPATH=\"src:$PYTHONPATH\" /usr/bin/python3 -m unittest "
+"tests.test_agent_cli.HelpTests``. Some tests need native libraries, optional"
+" dependencies, or a working GPU. Offscreen tests do not replace checking "
+"changed interactions in the editor. For engine changes, also run the "
+"libopenshot tests:"
+msgstr ""
+"Za usredotočenu promjenu, pokrenite odgovarajući testni modul, na primjer "
+"``PYTHONPATH=\"src:$PYTHONPATH\" /usr/bin/python3 -m unittest "
+"tests.test_agent_cli.HelpTests``. Neki testovi zahtijevaju nativne "
+"biblioteke, opcionalne ovisnosti ili funkcionalnu GPU. Offscreen testovi ne "
+"zamjenjuju provjeru promijenjenih interakcija u uređivaču. Za promjene u "
+"motoru, također pokrenite libopenshot testove:"
+
+#: ../developers.rst:253
+msgid ""
+"Catch2 must be available when configuring libopenshot to build its tests. "
+"For GPU changes, compare CPU and Vulkan results and check transfers with GPU"
+" Inspector where applicable."
+msgstr ""
+"Catch2 mora biti dostupan prilikom konfiguriranja libopenshot-a za izgradnju"
+" njegovih testova. Za promjene na GPU-u, usporedite rezultate CPU-a i "
+"Vulkana te provjerite prijenose pomoću GPU Inspektora gdje je primjenjivo."
+
+#: ../developers.rst:257
+msgid "Building the User Guide"
+msgstr "Izrada korisničkog vodiča"
+
+#: ../developers.rst:259
+msgid ""
+"Documentation-only changes do not need the video libraries. From ``openshot-"
+"qt``, install Sphinx and the theme dependencies in a Python environment, "
+"then build the English guide:"
+msgstr ""
+"Promjene koje se odnose samo na dokumentaciju ne zahtijevaju video "
+"biblioteke. Iz ``openshot-qt`` instalirajte Sphinx i ovisnosti teme u Python"
+" okruženju, zatim izgradite engleski vodič:"
+
+#: ../developers.rst:267
+msgid ""
+"Open ``doc/_build/html/index.html`` to review the result. Keep user-facing "
+"instructions clear and concise; translation updates and localized builds are"
+" described in ``doc/README.md``."
+msgstr ""
+"Otvorite ``doc/_build/html/index.html`` za pregled rezultata. Upute za "
+"korisnike držite jasnima i sažetima; ažuriranja prijevoda i lokalizirane "
+"izrade opisane su u ``doc/README.md``."
+
+#: ../developers.rst:273
 msgid "Command-Line Launch Options"
 msgstr "Opcije pokretanja iz naredbenog retka"
 
-#: ../doc/developers.rst:243
+#: ../developers.rst:275
 msgid ""
 "For editing, animation, batch changes, and exports from a terminal or "
 "script, see :ref:`cli_ref`. Start with ``openshot-qt --cli intro`` (or "
@@ -358,7 +516,22 @@ msgstr ""
 "(ili ``python3 src/launch.py --cli intro`` iz izvornog koda). Stavite "
 "``--cli`` prvo, a zatim naredbu za uređivanje i njezine opcije."
 
-#: ../doc/developers.rst:248
+#: ../developers.rst:280
+msgid ""
+"The CLI supports shared GUI/headless sessions, graceful ``session close``, "
+"portable copies with ``project collect``, and runtime-checked export encoder"
+" selection. For review, choose timeline summaries, zoomed waveform views, "
+"contact sheets, exact frame previews, or rendered video as appropriate; the "
+"CLI guide covers timing conventions and examples."
+msgstr ""
+"CLI podržava zajedničke GUI/headless sesije, uredno ``session close``, "
+"prijenosne kopije s ``project collect`` i odabir enkodera za izvoz provjeren"
+" u vrijeme izvođenja. Za pregled odaberite sažetke vremenske linije, uvećane"
+" prikaze valnog oblika, kontaktne listove, točne prikaze okvira ili "
+"renderirani video prema potrebi; CLI vodič pokriva konvencije vremenskog "
+"određivanja i primjere."
+
+#: ../developers.rst:286
 msgid ""
 "The launch options below work with the installed OpenShot application, "
 "including ``openshot-qt-cmd.exe`` on Windows for visible terminal output. "
@@ -374,32 +547,32 @@ msgstr ""
 "src/launch.py`` umjesto naziva aplikacije. Stavite opcije prije bilo kojih "
 "putanja do datoteka koje želite da OpenShot otvori."
 
-#: ../doc/developers.rst:255
+#: ../developers.rst:293
 msgid "OpenShot command-line options"
 msgstr "OpenShot opcije naredbenog retka"
 
-#: ../doc/developers.rst:259
+#: ../developers.rst:297
 msgid "Option"
 msgstr "Opcija"
 
-#: ../doc/developers.rst:260
+#: ../developers.rst:298
 msgid "What it does"
 msgstr "Što radi"
 
-#: ../doc/developers.rst:261
+#: ../developers.rst:299
 msgid "``--cli``"
 msgstr "``--cli``"
 
-#: ../doc/developers.rst:262
+#: ../developers.rst:300
 msgid "Enter the :ref:`cli_ref`. Use ``--cli help`` for editing commands."
 msgstr ""
 "Uđite u :ref:`cli_ref`. Koristite ``--cli help`` za naredbe uređivanja."
 
-#: ../doc/developers.rst:263
+#: ../developers.rst:301
 msgid "``-h``, ``--help``"
 msgstr "``-h``, ``--help``"
 
-#: ../doc/developers.rst:264
+#: ../developers.rst:302
 msgid ""
 "Show application launch options and exit. Use ``--cli help`` for editing "
 "commands."
@@ -407,19 +580,19 @@ msgstr ""
 "Prikaži opcije pokretanja aplikacije i izađi. Koristite ``--cli help`` za "
 "naredbe uređivanja."
 
-#: ../doc/developers.rst:265
+#: ../developers.rst:303
 msgid "``-V``, ``--version``"
 msgstr "``-V``, ``--version``"
 
-#: ../doc/developers.rst:266
+#: ../developers.rst:304
 msgid "Print the OpenShot version and exit."
 msgstr "Ispiši verziju OpenShota i izađi."
 
-#: ../doc/developers.rst:267
+#: ../developers.rst:305
 msgid "``-l CODE``, ``--lang CODE``"
 msgstr "``-l CODE``, ``--lang CODE``"
 
-#: ../doc/developers.rst:268
+#: ../developers.rst:306
 msgid ""
 "Use the chosen interface language for this launch. The code must be one of "
 "those shown by ``--list-languages``."
@@ -427,19 +600,19 @@ msgstr ""
 "Koristi odabrani jezik sučelja za ovo pokretanje. Kod mora biti jedan od "
 "onih prikazanih naredbom ``--list-languages``."
 
-#: ../doc/developers.rst:270
+#: ../developers.rst:308
 msgid "``--list-languages``"
 msgstr "``--list-languages``"
 
-#: ../doc/developers.rst:271
+#: ../developers.rst:309
 msgid "List supported language codes and exit."
 msgstr "Prikaži popis podržanih jezičnih kodova i izađi."
 
-#: ../doc/developers.rst:272
+#: ../developers.rst:310
 msgid "``--path FOLDER``"
 msgstr "``--path FOLDER``"
 
-#: ../doc/developers.rst:273
+#: ../developers.rst:311
 msgid ""
 "Add a folder to the Python module search path. You can repeat this option to"
 " add more than one folder."
@@ -447,11 +620,11 @@ msgstr ""
 "Dodaj mapu u putanju pretraživanja Python modula. Ovu opciju možete ponoviti"
 " za dodavanje više mapa."
 
-#: ../doc/developers.rst:275
+#: ../developers.rst:313
 msgid "``--feedback-preview``"
 msgstr "``--feedback-preview``"
 
-#: ../doc/developers.rst:276
+#: ../developers.rst:314
 msgid ""
 "Show the feedback notice on launch without marking the invitation as shown "
 "in saved settings."
@@ -459,79 +632,79 @@ msgstr ""
 "Prikaži obavijest o povratnoj informaciji pri pokretanju bez označavanja "
 "poziva kao prikazanog u spremljenim postavkama."
 
-#: ../doc/developers.rst:278
+#: ../developers.rst:316
 msgid "``--update-preview``"
 msgstr "``--update-preview``"
 
-#: ../doc/developers.rst:279
+#: ../developers.rst:317
 msgid ""
 "Show the update notice on launch. Both preview options can be used together."
 msgstr ""
 "Prikaži obavijest o ažuriranju pri pokretanju. Obje opcije pregleda mogu se "
 "koristiti zajedno."
 
-#: ../doc/developers.rst:280
+#: ../developers.rst:318
 msgid "``--test-models``"
 msgstr "``--test-models``"
 
-#: ../doc/developers.rst:281
+#: ../developers.rst:319
 msgid ""
 "Enable Qt's data model tester for development (requires Qt 5.11 or later)."
 msgstr ""
 "Omogući Qt-ov tester podataka modela za razvoj (zahtijeva Qt 5.11 ili "
 "noviji)."
 
-#: ../doc/developers.rst:282
+#: ../developers.rst:320
 msgid "``-d``, ``--debug``, ``--debug-ui``"
 msgstr "``-d``, ``--debug``, ``--debug-ui``"
 
-#: ../doc/developers.rst:283
+#: ../developers.rst:321
 msgid "Add detailed interface messages to its log file and the terminal."
 msgstr "Dodaj detaljne poruke sučelja u datoteku dnevnika i terminal."
 
-#: ../doc/developers.rst:284
+#: ../developers.rst:322
 msgid "``--debug-engine``"
 msgstr "``--debug-engine``"
 
-#: ../doc/developers.rst:285
+#: ../developers.rst:323
 msgid ""
 "Add detailed video and audio engine messages to its log file and the "
 "terminal."
 msgstr ""
 "Dodaj detaljne poruke video i audio motora u datoteku dnevnika i terminal."
 
-#: ../doc/developers.rst:286
+#: ../developers.rst:324
 msgid "``--log-level LEVEL``"
 msgstr "``--log-level LEVEL``"
 
-#: ../doc/developers.rst:287
+#: ../developers.rst:325
 msgid ""
 "Set the logging level for both parts of OpenShot, in files and the terminal."
 msgstr ""
 "Postavi razinu zapisivanja za oba dijela OpenShota, u datotekama i "
 "terminalu."
 
-#: ../doc/developers.rst:288
+#: ../developers.rst:326
 msgid "``--log-file-level LEVEL``"
 msgstr "``--log-file-level LEVEL``"
 
-#: ../doc/developers.rst:289
+#: ../developers.rst:327
 msgid "Set the logging level in both log files."
 msgstr "Postavi razinu zapisivanja u obje datoteke dnevnika."
 
-#: ../doc/developers.rst:290
+#: ../developers.rst:328
 msgid "``--log-console-level LEVEL``"
 msgstr "``--log-console-level LEVEL``"
 
-#: ../doc/developers.rst:291
+#: ../developers.rst:329
 msgid "Set the logging level in the terminal for both parts of OpenShot."
 msgstr "Postavi razinu zapisivanja u terminalu za oba dijela OpenShota."
 
-#: ../doc/developers.rst:292
+#: ../developers.rst:330
 msgid "``--debug-file``"
 msgstr "``--debug-file``"
 
-#: ../doc/developers.rst:293
+#: ../developers.rst:331
 msgid ""
 "Add detailed interface messages to its log file only. This older option is "
 "accepted but is not shown by ``--help``."
@@ -539,11 +712,11 @@ msgstr ""
 "Dodaj detaljne poruke sučelja samo u datoteku dnevnika. Ova starija opcija "
 "je prihvaćena, ali nije prikazana naredbom ``--help``."
 
-#: ../doc/developers.rst:295
+#: ../developers.rst:333
 msgid "``--debug-console``"
 msgstr "``--debug-console``"
 
-#: ../doc/developers.rst:296
+#: ../developers.rst:334
 msgid ""
 "Add detailed interface messages to the terminal only. This older option is "
 "accepted but is not shown by ``--help``."
@@ -551,11 +724,11 @@ msgstr ""
 "Dodaj detaljne poruke sučelja samo u terminal. Ova starija opcija je "
 "prihvaćena, ali nije prikazana naredbom ``--help``."
 
-#: ../doc/developers.rst:298
+#: ../developers.rst:336
 msgid "``PROJECT.osp`` or media file paths"
 msgstr "``PROJECT.osp`` ili putanje do medijskih datoteka"
 
-#: ../doc/developers.rst:299
+#: ../developers.rst:337
 msgid ""
 "Open a project when the first file path ends in ``.osp``. Otherwise, start a"
 " new project and import the supplied media files."
@@ -563,7 +736,7 @@ msgstr ""
 "Otvori projekt ako prva putanja datoteke završava s ``.osp``. Inače, započni"
 " novi projekt i uvezi navedene medijske datoteke."
 
-#: ../doc/developers.rst:302
+#: ../developers.rst:340
 msgid ""
 "For ``LEVEL``, use ``debug``, ``info``, ``warning``, ``error``, "
 "``critical``, or ``off``. See :ref:`logging_ref` for log file locations, "
@@ -574,12 +747,12 @@ msgstr ""
 " dnevnika, primjere i više o odabiru opcija zapisivanja."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:307
+#: ../developers.rst:345
 msgid "GitHub Issues"
 msgstr "GitHub Problemi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:308
+#: ../developers.rst:346
 msgid ""
 "Now that you have successfully compiled and launched OpenShot Video Editor "
 "from source code, be sure to check out our list of bug reports on GitHub: "
@@ -593,28 +766,228 @@ msgstr ""
 "suradnike <https://forms.gle/CRqkS5tLMJE1V36V8>`_ i predstavite se!"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:314
+#: ../developers.rst:352
 msgid "Share your Changes"
 msgstr "Podijelite svoje promjene"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:315
+#: ../developers.rst:353
 msgid ""
-"Once you have fixed a bug or added an amazing new feature, be sure to share "
-"it with the OpenShot team. Ideally, we can merge this into our main source "
-"code branch. The easiest way to share your changes is by creating a fork of "
-"our repo, pushing your changes back to GitHub, and creating a `Pull "
-"Request`_. A Pull Request lets the OpenShot team know you have changes ready"
-" to be merged. Then we can review things, give feedback, and hopefully merge"
-" your changes into the main branch."
+"Create a descriptive branch from ``develop`` in your fork, make your "
+"changes, and include relevant tests and documentation. See `CONTRIBUTING.md "
+"<https://github.com/OpenShot/openshot-qt/blob/develop/CONTRIBUTING.md>`_ for"
+" the contribution workflow. The easiest way to share your changes is by "
+"creating a fork of our repo, pushing your changes back to GitHub, and "
+"creating a `Pull Request`_. A Pull Request lets the OpenShot team know you "
+"have changes ready to be merged. Target the ``develop`` branch, explain what"
+" changed and why, link related issues, and address any failing checks."
 msgstr ""
-"Kada ispravite grešku ili dodate sjajnu novu značajku, svakako je podijelite"
-" s OpenShot timom. Idealno bi bilo da to spojimo u naš glavni izvorni kod. "
-"Najlakši način za dijeljenje vaših promjena je stvaranje forka našeg "
-"repozitorija, slanje vaših promjena natrag na GitHub i stvaranje `Pull "
-"Request`_. Pull Request obavještava OpenShot tim da imate promjene spremne "
-"za spajanje. Tada možemo pregledati, dati povratne informacije i nadamo se "
-"spojiti vaše promjene u glavni ogranak."
+"Napravite opisnu granu iz ``develop`` u svom forku, izvršite svoje promjene "
+"i uključite relevantne testove i dokumentaciju. Pogledajte `CONTRIBUTING.md "
+"<https://github.com/OpenShot/openshot-qt/blob/develop/CONTRIBUTING.md>`_ za "
+"tijek doprinosa. Najlakši način za dijeljenje vaših promjena je stvaranje "
+"forka našeg repozitorija, slanje promjena natrag na GitHub i stvaranje `Pull"
+" Request`_. Pull Request obavještava OpenShot tim da imate promjene spremne "
+"za spajanje. Ciljajte na granu ``develop``, objasnite što je promijenjeno i "
+"zašto, povežite povezane probleme i riješite sve neuspjele provjere."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot Video Editor has 3 main components, a Python & PyQt user interface "
+#~ "(:openshot-github:`openshot-qt`), a C++ audio library (:openshot-"
+#~ "github:`libopenshot-audio`) and a C++ video library (:openshot-"
+#~ "github:`libopenshot`). If you are not familiar with Python, PyQt, or C++, "
+#~ "those would be great topics to research and learn more about at this point."
+#~ msgstr ""
+#~ "OpenShot Video Editor ima 3 glavne komponente: Python & PyQt korisničko "
+#~ "sučelje (:openshot-github:`openshot-qt`), C++ audio biblioteku (:openshot-"
+#~ "github:`libopenshot-audio`) i C++ video biblioteku (:openshot-"
+#~ "github:`libopenshot`). Ako niste upoznati s Pythonom, PyQt-om ili C++, ovo "
+#~ "su izvrsne teme za istraživanje i učenje u ovom trenutku."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "However, many bugs can be fixed and new features added with only Python "
+#~ "knowledge, since the C++ components are not involved in the user interface "
+#~ "at all. Python is an amazing language, and is super fun to learn, and is the"
+#~ " only prerequisite skill needed to become an OpenShot developer!"
+#~ msgstr ""
+#~ "Međutim, mnoge se pogreške mogu ispraviti i nove značajke dodati samo s "
+#~ "poznavanjem Pythona, budući da C++ komponente uopće nisu uključene u "
+#~ "korisničko sučelje. Python je izvanredan jezik, vrlo zabavan za učenje i "
+#~ "jedina je preduvjetna vještina potrebna za postati OpenShot programer!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The instructions that follow are for Ubuntu Linux, which is the easiest "
+#~ "environment to configure for OpenShot development. If you are using another "
+#~ "OS, I suggest running a virtual machine with Ubuntu LTS before continuing "
+#~ "any further."
+#~ msgstr ""
+#~ "Upute koje slijede namijenjene su za Ubuntu Linux, koji je najjednostavnije "
+#~ "okruženje za konfiguraciju razvoja OpenShota. Ako koristite drugi operativni"
+#~ " sustav, preporučujem pokretanje virtualnog stroja s Ubuntu LTS prije "
+#~ "nastavka."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you must use a Windows or Mac system for development, start by referring "
+#~ "to the build notes in the ``libopenshot`` wiki. Building the library with "
+#~ "all of its dependencies is the most challenging part of the process."
+#~ msgstr ""
+#~ "Ako morate koristiti Windows ili Mac sustav za razvoj, započnite pregledom "
+#~ "bilješki o izgradnji u ``libopenshot`` wikiju. Izgradnja biblioteke sa svim "
+#~ "njezinim ovisnostima najzahtjevniji je dio procesa."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Use git to clone our 3 repositories:"
+#~ msgstr "Koristite git za kloniranje naša 3 spremišta:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "In order to actually compile or run OpenShot, we need to install some "
+#~ "dependencies on your system. The easiest way to accomplish this is with our "
+#~ "`Daily PPA <https://www.openshot.org/ppa/>`_. A PPA is an unofficial Ubuntu "
+#~ "repository, which has our software packages available to download and "
+#~ "install."
+#~ msgstr ""
+#~ "Da bismo mogli kompajlirati ili pokrenuti OpenShot, potrebno je instalirati "
+#~ "neke ovisnosti na vaš sustav. Najlakši način za to je korištenje našeg "
+#~ "`Daily PPA <https://www.openshot.org/ppa/>`_. PPA je neslužbeni Ubuntu "
+#~ "repozitorij koji sadrži naše softverske pakete dostupne za preuzimanje i "
+#~ "instalaciju."
+
+#~ msgid ""
+#~ "OpenShot supports PyQt5, PyQt6, and PySide6. libopenshot must be built "
+#~ "against the correct Qt version for the binding you are using (Qt5: PyQt5, "
+#~ "Qt6: PyQt6 or PySide6)."
+#~ msgstr ""
+#~ "OpenShot podržava PyQt5, PyQt6 i PySide6. libopenshot mora biti izgrađen za "
+#~ "ispravnu verziju Qt-a za vezu koju koristite (Qt5: PyQt5, Qt6: PyQt6 ili "
+#~ "PySide6)."
+
+#~ msgid "For PySide6 (Qt6) bindings, install these packages:"
+#~ msgstr "Za PySide6 (Qt6) veze, instalirajte ove pakete:"
+
+#~ msgid "For PyQt6, install these packages:"
+#~ msgstr "Za PyQt6, instalirajte ove pakete:"
+
+#~ msgid ""
+#~ "The PyQt6 runtime must provide ``QtCore``, ``QtGui``, ``QtWidgets``, "
+#~ "``QtSvg``, ``QtStateMachine``, and ``uic``. Some distributions split these "
+#~ "modules into separate packages. In particular, Ubuntu 24.04's "
+#~ "``python3-pyqt6`` package does not include ``QtStateMachine``. On that "
+#~ "release, use the PySide6 packages above or install the complete PyQt6 wheel "
+#~ "in a Python virtual environment:"
+#~ msgstr ""
+#~ "PyQt6 runtime mora pružiti ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, "
+#~ "``QtStateMachine`` i ``uic``. Neke distribucije dijele ove module u zasebne "
+#~ "pakete. Konkretno, paket ``python3-pyqt6`` za Ubuntu 24.04 ne uključuje "
+#~ "``QtStateMachine``. Na toj verziji koristite gore navedene PySide6 pakete "
+#~ "ili instalirajte kompletan PyQt6 wheel u Python virtualnom okruženju:"
+
+#~ msgid ""
+#~ "Verify the selected Qt binding and its required modules before launching "
+#~ "OpenShot:"
+#~ msgstr ""
+#~ "Provjerite odabranu Qt vezu i potrebne module prije pokretanja OpenShot-a:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "At this point, you should have all 3 OpenShot components source code cloned "
+#~ "into local folders, the OpenShot daily PPA installed, and all of the "
+#~ "required development and runtime dependencies installed. This is a great "
+#~ "start, and we are now ready to start compiling some code!"
+#~ msgstr ""
+#~ "U ovom trenutku trebali biste imati kloniran izvorni kod svih 3 OpenShot "
+#~ "komponenti u lokalne mape, instaliran OpenShot dnevni PPA i sve potrebne "
+#~ "razvojne i runtime ovisnosti. To je izvrstan početak i sada smo spremni za "
+#~ "kompajliranje koda!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Essentially, we are switching to the ``libopenshot-audio/build`` folder, "
+#~ "then running ``cmake ..`` on the parent folder. This finds dependencies and "
+#~ "creates all the needed Makefiles used to compile this library. Then ``make``"
+#~ " uses those Makefiles to compile this library, and ``make install`` installs"
+#~ " them in the location we specified. If ``CMAKE_INSTALL_PREFIX`` isn't set, "
+#~ "the files will install to ``/usr/local/`` (by default) and ``make install`` "
+#~ "will require administrative privileges to run."
+#~ msgstr ""
+#~ "U osnovi, prelazimo u mapu ``libopenshot-audio/build``, zatim pokrećemo "
+#~ "``cmake ..`` u roditeljskoj mapi. To pronalazi ovisnosti i stvara sve "
+#~ "potrebne Makefile-ove za kompajliranje ove biblioteke. Zatim ``make`` "
+#~ "koristi te Makefile-ove za kompajliranje biblioteke, a ``make install`` ih "
+#~ "instalira na mjesto koje smo naveli. Ako ``CMAKE_INSTALL_PREFIX`` nije "
+#~ "postavljen, datoteke će se instalirati u ``/usr/local/`` (zadano) i za "
+#~ "pokretanje ``make install`` bit će potrebne administratorske ovlasti."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Essentially, we are switching to the ``libopenshot/build`` folder, then "
+#~ "running ``cmake ..`` on the parent folder. This finds dependencies and "
+#~ "creates all the needed Makefiles used to compile this library. Then ``make``"
+#~ " uses those Makefiles to compile this library. Because we provided the "
+#~ "location of our compiled ``libopenshot-audio`` installation, that version of"
+#~ " the library will be used instead of the system version (if any)."
+#~ msgstr ""
+#~ "U osnovi, prelazimo u mapu ``libopenshot/build``, zatim pokrećemo ``cmake "
+#~ "..`` u roditeljskoj mapi. To pronalazi ovisnosti i stvara sve potrebne "
+#~ "Makefile-ove za kompajliranje ove biblioteke. Zatim ``make`` koristi te "
+#~ "Makefile-ove za kompajliranje biblioteke. Budući da smo naveli lokaciju naše"
+#~ " kompajlirane ``libopenshot-audio`` instalacije, ta će se verzija biblioteke"
+#~ " koristiti umjesto sistemske (ako postoji)."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "We don't install our ``libopenshot`` after building, because we don't need "
+#~ "to. For testing purposes, we can tell OpenShot to use ``libopenshot`` right "
+#~ "from our ``build`` directory."
+#~ msgstr ""
+#~ "Nakon izgradnje ne instaliramo naš ``libopenshot``, jer to nije potrebno. Za"
+#~ " potrebe testiranja možemo reći OpenShotu da koristi ``libopenshot`` izravno"
+#~ " iz naše ``build`` mape."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "This is our main PyQt Python application. Because it is written in Python, "
+#~ "it does not require any compiling to run. To launch OpenShot from the source"
+#~ " code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
+#~ "libraries, use the following commands:"
+#~ msgstr ""
+#~ "Ovo je naša glavna PyQt Python aplikacija. Budući da je napisana u Pythonu, "
+#~ "nije potrebna nikakva kompilacija za pokretanje. Za pokretanje OpenShota iz "
+#~ "izvornog koda s našim novokomponiranim ``libopenshot-audio`` i "
+#~ "``libopenshot`` bibliotekama, koristite sljedeće naredbe:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If OpenShot launches at this point, congratulations! You now have a working "
+#~ "local version of OpenShot, which is running off your local source code. Try "
+#~ "making some changes to the source code and re-launch OpenShot... you should "
+#~ "now see your changes!"
+#~ msgstr ""
+#~ "Ako se OpenShot u ovom trenutku pokrene, čestitamo! Sada imate radnu lokalnu"
+#~ " verziju OpenShota koja se izvodi iz vašeg lokalnog izvornog koda. Pokušajte"
+#~ " napraviti neke promjene u izvornom kodu i ponovno pokrenuti OpenShot... "
+#~ "sada biste trebali vidjeti svoje promjene!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Once you have fixed a bug or added an amazing new feature, be sure to share "
+#~ "it with the OpenShot team. Ideally, we can merge this into our main source "
+#~ "code branch. The easiest way to share your changes is by creating a fork of "
+#~ "our repo, pushing your changes back to GitHub, and creating a `Pull "
+#~ "Request`_. A Pull Request lets the OpenShot team know you have changes ready"
+#~ " to be merged. Then we can review things, give feedback, and hopefully merge"
+#~ " your changes into the main branch."
+#~ msgstr ""
+#~ "Kada ispravite grešku ili dodate sjajnu novu značajku, svakako je podijelite"
+#~ " s OpenShot timom. Idealno bi bilo da to spojimo u naš glavni izvorni kod. "
+#~ "Najlakši način za dijeljenje vaših promjena je stvaranje forka našeg "
+#~ "repozitorija, slanje vaših promjena natrag na GitHub i stvaranje `Pull "
+#~ "Request`_. Pull Request obavještava OpenShot tim da imate promjene spremne "
+#~ "za spajanje. Tada možemo pregledati, dati povratne informacije i nadamo se "
+#~ "spojiti vaše promjene u glavni ogranak."
 
 #~ msgid "Command-Line Options"
 #~ msgstr "Opcije naredbenog retka"

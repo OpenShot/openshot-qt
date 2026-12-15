@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,49 +18,134 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:21
+#: ../export.rst:21
 msgid "Export"
 msgstr "রপ্তানি"
 
-# Translated with gpt-4.1-mini
-#: ../doc/export.rst:23
+#: ../export.rst:23
 msgid ""
 "Exporting converts your OpenShot project (clips, effects, animations, "
 "titles) into a single video output file (using a process called ``video "
 "encoding``). By using the default settings, the exported video will be "
 "compatible with most media players (such as VLC) and websites (such as "
-"YouTube, Vimeo, Facebook) and creates a ``MP4 (h.264 + AAC)`` formatted "
-"video file. See :ref:`profiles_mp4_h264_ref`."
+"YouTube, Vimeo, Facebook) and creates a MP4 file with H.264 video and AAC "
+"audio. See :ref:`profiles_mp4_h264_ref`."
 msgstr ""
-"রপ্তানি আপনার OpenShot প্রকল্প (ক্লিপ, ইফেক্ট, অ্যানিমেশন, শিরোনাম) একটি একক"
-" ভিডিও আউটপুট ফাইলে রূপান্তর করে (যা ``ভিডিও এনকোডিং`` নামে পরিচিত একটি "
-"প্রক্রিয়া ব্যবহার করে)। ডিফল্ট সেটিংস ব্যবহার করলে, রপ্তানিকৃত ভিডিওটি "
-"বেশিরভাগ মিডিয়া প্লেয়ার (যেমন VLC) এবং ওয়েবসাইট (যেমন YouTube, Vimeo, "
-"Facebook) এর সাথে সামঞ্জস্যপূর্ণ হবে এবং একটি ``MP4 (h.264 + AAC)`` "
-"ফরম্যাটের ভিডিও ফাইল তৈরি করবে। দেখুন :ref:`profiles_mp4_h264_ref`।"
+"রপ্তানি আপনার OpenShot প্রকল্প (ক্লিপ, ইফেক্ট, অ্যানিমেশন, শিরোনাম) কে একটি "
+"একক ভিডিও আউটপুট ফাইলে রূপান্তর করে (যা ``video encoding`` নামে পরিচিত একটি "
+"প্রক্রিয়া ব্যবহার করে)। ডিফল্ট সেটিংস ব্যবহার করলে, রপ্তানি করা ভিডিওটি "
+"অধিকাংশ মিডিয়া প্লেয়ার (যেমন VLC) এবং ওয়েবসাইট (যেমন YouTube, Vimeo, "
+"Facebook) এর সাথে সামঞ্জস্যপূর্ণ হবে এবং H.264 ভিডিও এবং AAC অডিও সহ একটি "
+"MP4 ফাইল তৈরি করবে। দেখুন :ref:`profiles_mp4_h264_ref`।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/export.rst:28
+#: ../export.rst:28
 msgid ""
 "Click on the :guilabel:`Export Video` icon at the top of the screen (or use "
-"the :guilabel:`File→Export Video` menu). The default values will work fine, "
-"so just click the :guilabel:`Export Video` button to render your new video. "
-"You can also create your own custom export profiles, see "
+":guilabel:`File → Export Project → Export Video`). The default values will "
+"work fine, so just click the :guilabel:`Export Video` button to render your "
+"new video. You can also create your own custom export profiles, see "
 ":ref:`profiles_ref`."
 msgstr ""
-"স্ক্রিনের উপরের দিকে :guilabel:`Export Video` আইকনে ক্লিক করুন (অথবা "
-":guilabel:`File→Export Video` মেনু ব্যবহার করুন)। ডিফল্ট মানগুলি ঠিক কাজ "
-"করবে, তাই শুধু :guilabel:`Export Video` বোতামে ক্লিক করে আপনার নতুন ভিডিও "
-"রেন্ডার করুন। আপনি আপনার নিজস্ব কাস্টম রপ্তানি প্রোফাইলও তৈরি করতে পারেন, "
-"দেখুন :ref:`profiles_ref`।"
+"স্ক্রিনের উপরের দিকে :guilabel:`Export Video` আইকনে ক্লিক করুন (অথবা ব্যবহার"
+" করুন :guilabel:`File → Export Project → Export Video`)। ডিফল্ট মানগুলি "
+"ঠিকমতো কাজ করবে, তাই শুধু :guilabel:`Export Video` বোতামে ক্লিক করুন আপনার "
+"নতুন ভিডিও রেন্ডার করার জন্য। আপনি আপনার নিজস্ব কাস্টম এক্সপোর্ট প্রোফাইলও "
+"তৈরি করতে পারেন, দেখুন :ref:`profiles_ref`।"
+
+#: ../export.rst:33
+msgid "Choosing an Output Format"
+msgstr "আউটপুট ফরম্যাট নির্বাচন"
+
+#: ../export.rst:35
+msgid ""
+"The :guilabel:`Target` chooses the file format and codecs. A container such "
+"as MP4 can hold different video codecs, so check both when sharing files. "
+"Available choices depend on the codecs included in your OpenShot build."
+msgstr ""
+":guilabel:`Target` ফাইল ফরম্যাট এবং কোডেক নির্বাচন করে। MP4 এর মতো একটি "
+"কন্টেইনার বিভিন্ন ভিডিও কোডেক ধারণ করতে পারে, তাই ফাইল শেয়ার করার সময় "
+"উভয়ই পরীক্ষা করুন। উপলব্ধ বিকল্পগুলি আপনার OpenShot বিল্ডে অন্তর্ভুক্ত "
+"কোডেকগুলির উপর নির্ভর করে।"
+
+#: ../export.rst:38
+msgid "Common output choices"
+msgstr "সাধারণ আউটপুট বিকল্পসমূহ"
+
+#: ../export.rst:42
+msgid "Format / Codec"
+msgstr "ফরম্যাট / কোডেক"
+
+#: ../export.rst:43
+msgid "Typical Use"
+msgstr "সাধারণ ব্যবহার"
+
+#: ../export.rst:44
+msgid "MP4 / H.264"
+msgstr "MP4 / H.264"
+
+#: ../export.rst:45
+msgid "General sharing and broad playback compatibility."
+msgstr "সাধারণ শেয়ারিং এবং বিস্তৃত প্লেব্যাক সামঞ্জস্য।"
+
+#: ../export.rst:46
+msgid "MP4 / H.265 (HEVC) or AV1"
+msgstr "MP4 / H.265 (HEVC) অথবা AV1"
+
+#: ../export.rst:47
+msgid ""
+"Smaller files, with playback support depending on the receiving device or "
+"app."
+msgstr ""
+"ছোট ফাইল, প্লেব্যাক সমর্থন গ্রহণকারী ডিভাইস বা অ্যাপের উপর নির্ভর করে।"
+
+#: ../export.rst:48
+msgid "MOV / ProRes 422"
+msgstr "MOV / ProRes 422"
+
+#: ../export.rst:49
+msgid "Passing rendered video to another editor; files are usually larger."
+msgstr "রেন্ডার করা ভিডিও অন্য সম্পাদককে দেওয়া; ফাইলগুলি সাধারণত বড় হয়।"
+
+#: ../export.rst:50
+msgid "WebM / VP8 or VP9"
+msgstr "WebM / VP8 অথবা VP9"
+
+#: ../export.rst:51
+msgid "Web video where WebM playback is supported."
+msgstr "ওয়েব ভিডিও যেখানে WebM প্লেব্যাক সমর্থিত।"
+
+#: ../export.rst:52
+msgid "Animated GIF"
+msgstr "অ্যানিমেটেড GIF"
+
+#: ../export.rst:53
+msgid "Short looping animations without audio."
+msgstr "অডিও ছাড়া ছোট লুপিং অ্যানিমেশন।"
+
+#: ../export.rst:55
+msgid ""
+"For sound alone, select an audio target such as **MP3**, or choose "
+":guilabel:`Advanced → Advanced Options → Export To → Audio Only` with a "
+"compatible format and audio codec. For numbered still frames, choose "
+":guilabel:`Image Sequence` and set :guilabel:`Image Format`, for example "
+"``-%05d.png``. Use a separate destination folder to keep the exported images"
+" together. See :ref:`preset_list_ref` for more presets."
+msgstr ""
+"শুধুমাত্র শব্দের জন্য, একটি অডিও টার্গেট নির্বাচন করুন যেমন **MP3**, অথবা "
+":guilabel:`Advanced → Advanced Options → Export To → Audio Only` নির্বাচন "
+"করুন একটি সামঞ্জস্যপূর্ণ ফরম্যাট এবং অডিও কোডেক সহ। নম্বরযুক্ত স্থির ফ্রেমের"
+" জন্য, :guilabel:`Image Sequence` নির্বাচন করুন এবং :guilabel:`Image Format`"
+" সেট করুন, উদাহরণস্বরূপ ``-%05d.png``। রপ্তানি করা ছবিগুলো একসাথে রাখতে একটি"
+" আলাদা গন্তব্য ফোল্ডার ব্যবহার করুন। আরও প্রিসেটের জন্য দেখুন "
+":ref:`preset_list_ref`।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:33
+#: ../export.rst:61
 msgid "Simple Mode"
 msgstr "সরল মোড"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:35
+#: ../export.rst:63
 msgid ""
 "While video encoding is very complicated, with dozens of interrelated "
 "settings and options, OpenShot makes it easy, with sensible defaults, and "
@@ -73,23 +158,23 @@ msgstr ""
 "ভিউ।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:45
+#: ../export.rst:73
 msgid "Simple Setting"
 msgstr "সরল সেটিং"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:45 ../doc/export.rst:69 ../doc/export.rst:96
-#: ../doc/export.rst:117 ../doc/export.rst:131 ../doc/export.rst:147
+#: ../export.rst:73 ../export.rst:97 ../export.rst:125 ../export.rst:147
+#: ../export.rst:162 ../export.rst:179
 msgid "Description"
 msgstr "বর্ণনা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:47 ../doc/export.rst:79 ../doc/export.rst:98
+#: ../export.rst:75 ../export.rst:107 ../export.rst:127
 msgid "Profile"
 msgstr "প্রোফাইল"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:47
+#: ../export.rst:75
 msgid ""
 "Common presets (combinations of presets and video profiles grouped by "
 "category, for example: **Web**)"
@@ -98,12 +183,12 @@ msgstr ""
 "সংমিশ্রণ, উদাহরণস্বরূপ: **ওয়েব**)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:48 ../doc/export.rst:192
+#: ../export.rst:76 ../export.rst:231
 msgid "Target"
 msgstr "লক্ষ্য"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:48
+#: ../export.rst:76
 msgid ""
 "Target presets related to the current profile (collections of common "
 "formats, codecs, and quality settings, see :ref:`preset_list_ref`)"
@@ -112,12 +197,12 @@ msgstr ""
 "গুণগত মানের সেটিংসের সংগ্রহ, দেখুন :ref:`preset_list_ref`)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:49 ../doc/export.rst:193
+#: ../export.rst:77 ../export.rst:232
 msgid "Video Profile"
 msgstr "ভিডিও প্রোফাইল"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:49
+#: ../export.rst:77
 msgid ""
 "Video profiles related to the current target (collections of common size, "
 "frame rate, and aspect ratios, see :ref:`profile_list_ref` or create your "
@@ -128,12 +213,12 @@ msgstr ""
 "তৈরি করুন :ref:`profiles_ref`)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:50
+#: ../export.rst:78
 msgid "Quality"
 msgstr "গুণগত মান"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:50
+#: ../export.rst:78
 msgid ""
 "Quality settings (low, med, high), which relate to various video and audio "
 "bitrates."
@@ -142,12 +227,12 @@ msgstr ""
 "সাথে সম্পর্কিত।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:54
+#: ../export.rst:82
 msgid "Advanced Mode"
 msgstr "উন্নত মোড"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:56
+#: ../export.rst:84
 msgid ""
 "Most users will never need to switch to the `Advanced` tab, but if you need "
 "to customize any of the video encoding settings, for example, custom "
@@ -160,22 +245,22 @@ msgstr ""
 "ট্যাবটি আপনার জন্য।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:61
+#: ../export.rst:89
 msgid "Advanced Options"
 msgstr "উন্নত বিকল্পসমূহ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:69
+#: ../export.rst:97
 msgid "Advanced Setting"
 msgstr "উন্নত সেটিং"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:71
+#: ../export.rst:99
 msgid "Export To"
 msgstr "রপ্তানি গন্তব্য"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:71
+#: ../export.rst:99
 msgid ""
 "Export both `video & audio`, `only audio`, `only video`, or an `image "
 "sequence`"
@@ -184,22 +269,22 @@ msgstr ""
 "সিকোয়েন্স` রপ্তানি করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:72
+#: ../export.rst:100
 msgid "Start Frame"
 msgstr "শুরু ফ্রেম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:72
+#: ../export.rst:100
 msgid "The first frame to export (default is 1)"
 msgstr "রপ্তানি করার প্রথম ফ্রেম (ডিফল্ট ১)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:73
+#: ../export.rst:101
 msgid "End Frame"
 msgstr "শেষ ফ্রেম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:73
+#: ../export.rst:101
 msgid ""
 "The final frame to export (default is the last frame in your project to "
 "contain a clip)"
@@ -207,26 +292,24 @@ msgstr ""
 "রপ্তানি করার শেষ ফ্রেম (ডিফল্ট হল আপনার প্রকল্পের সর্বশেষ ক্লিপযুক্ত ফ্রেম)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:74
+#: ../export.rst:102
 msgid "Start at First Clip"
 msgstr "প্রথম ক্লিপ থেকে শুরু করুন"
 
-# Translated with gpt-4.1-mini
-#: ../doc/export.rst:74
+#: ../export.rst:102
 msgid ""
-"This checkbox will toggle the **Start Frame** between `0.0` and the `start` "
-"of the first clip/transition position."
+"Sets Start Frame to the first clip or transition, skipping any empty lead-"
+"in."
 msgstr ""
-"এই চেকবক্সটি **শুরু ফ্রেম** কে `0.0` এবং প্রথম ক্লিপ/ট্রানজিশনের `শুরু` "
-"অবস্থানের মধ্যে টগল করবে।"
+"শুরু ফ্রেম সেট করে প্রথম ক্লিপ বা ট্রানজিশনে, কোনো খালি লিড-ইন এড়িয়ে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:75
+#: ../export.rst:103
 msgid "End at Last Clip"
 msgstr "শেষ ক্লিপে শেষ করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:75
+#: ../export.rst:103
 msgid ""
 "This checkbox will toggle the **End Frame** between the `end` of the "
 "furthest clip/transition and the full `project duration`. The project "
@@ -240,7 +323,7 @@ msgstr ""
 "আগে আপনাকে টাইমলাইনে জুম আউট করতে হবে (:guilabel:`Ctrl+Scroll Wheel`)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:81
+#: ../export.rst:109
 msgid ""
 "A video profile is a collection of common video settings (*size, frame rate,"
 " aspect ratio*). Profiles are used during editing, previewing, and exporting"
@@ -254,7 +337,7 @@ msgstr ""
 ":guilabel:`Export Dialog` ডিফল্টভাবে প্রকল্পে ব্যবহৃত একই প্রোফাইলে থাকবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:85
+#: ../export.rst:113
 msgid ""
 "*NOTE: It is important to choose a **Profile** with the same **aspect "
 "ratio** used when editing your project. If you are exporting at a "
@@ -269,13 +352,17 @@ msgstr ""
 "যোগ করতে পারে, অথবা অন্য কোনো সমস্যা সৃষ্টি করতে পারে যা রপ্তানিকৃত ভিডিওকে "
 "OpenShot এর ভিতরের :guilabel:`Preview` থেকে আলাদা দেখাবে।*"
 
+#: ../export.rst:-1
+msgid "Advanced export profile settings"
+msgstr "উন্নত রপ্তানি প্রোফাইল সেটিংস"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:96
+#: ../export.rst:125
 msgid "Profile Setting"
 msgstr "প্রোফাইল সেটিং"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:98
+#: ../export.rst:127
 msgid ""
 "The video profile to use during export (collection of size, frame rate, and "
 "aspect ratios, see :ref:`profile_list_ref`)"
@@ -284,32 +371,32 @@ msgstr ""
 "অনুপাতের সংগ্রহ, দেখুন :ref:`profile_list_ref`)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:99
+#: ../export.rst:128
 msgid "Width"
 msgstr "প্রস্থ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:99
+#: ../export.rst:128
 msgid "The width of the video export (in pixels)"
 msgstr "ভিডিও রপ্তানির প্রস্থ (পিক্সেলে)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:100
+#: ../export.rst:129
 msgid "Height"
 msgstr "উচ্চতা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:100
+#: ../export.rst:129
 msgid "The height of the video export (in pixels)"
 msgstr "ভিডিও রপ্তানির উচ্চতা (পিক্সেলে)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:101
+#: ../export.rst:130
 msgid "Aspect Ratio"
 msgstr "দৃষ্টিকোণ অনুপাত"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:101
+#: ../export.rst:130
 msgid ""
 "The aspect ratio of the final exported video. 1920×1080 reduces to 16:9. "
 "This also takes into account the pixel ratio, for example 2:1 rectangular "
@@ -320,12 +407,12 @@ msgstr ""
 "দৃষ্টিকোণ অনুপাতকে প্রভাবিত করবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:102
+#: ../export.rst:131
 msgid "Pixel Ratio"
 msgstr "পিক্সেল অনুপাত"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:102
+#: ../export.rst:131
 msgid ""
 "The ratio representing pixel shape. Most video profiles use a 1:1 square "
 "pixel shape, but others will use rectangular pixels."
@@ -334,22 +421,22 @@ msgstr ""
 "পিক্সেল ব্যবহার করে, কিন্তু অন্যরা আয়তাকার পিক্সেল ব্যবহার করবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:103
+#: ../export.rst:132
 msgid "Frame Rate"
 msgstr "ফ্রেম রেট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:103
+#: ../export.rst:132
 msgid "The frequency that the frames will be displayed at."
 msgstr "যে ফ্রিকোয়েন্সিতে ফ্রেমগুলি প্রদর্শিত হবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:104
+#: ../export.rst:133
 msgid "Interlaced"
 msgstr "ইন্টারলেসড"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:104
+#: ../export.rst:133
 msgid ""
 "Is this format used on alternating scan lines (i.e. broadcast and analog "
 "formats)"
@@ -358,12 +445,12 @@ msgstr ""
 "অ্যানালগ ফরম্যাট)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:105
+#: ../export.rst:134
 msgid "Spherical"
 msgstr "স্ফেরিক্যাল"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:105
+#: ../export.rst:134
 msgid ""
 "When enabled, injects spherical 360° metadata (SV3D atom) into the exported "
 "file so compatible players immediately recognize it as a 360° video."
@@ -372,22 +459,26 @@ msgstr ""
 "যাতে সামঞ্জস্যপূর্ণ প্লেয়ারগুলি তা অবিলম্বে ৩৬০° ভিডিও হিসেবে চিনতে পারে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:109
+#: ../export.rst:138
 msgid "Image Sequence Settings"
 msgstr "ইমেজ সিকোয়েন্স সেটিংস"
 
+#: ../export.rst:-1
+msgid "Advanced export image sequence settings"
+msgstr "উন্নত রপ্তানি ইমেজ সিকোয়েন্স সেটিংস"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:117
+#: ../export.rst:147
 msgid "Image Setting Name"
 msgstr "ইমেজ সেটিং নাম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:119
+#: ../export.rst:149
 msgid "Image Format"
 msgstr "ইমেজ ফরম্যাট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:119
+#: ../export.rst:149
 msgid ""
 "The string format that represents the output file name in a sequence of "
 "images. For example, %05d.png would pad a number with 5 digits: 00001.png, "
@@ -398,34 +489,38 @@ msgstr ""
 "00002.png।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:123
+#: ../export.rst:153
 msgid "Video Settings"
 msgstr "ভিডিও সেটিংস"
 
+#: ../export.rst:-1
+msgid "Advanced export video encoding settings"
+msgstr "উন্নত রপ্তানি ভিডিও এনকোডিং সেটিংস"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:131
+#: ../export.rst:162
 msgid "Video Setting Name"
 msgstr "ভিডিও সেটিং নাম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:133
+#: ../export.rst:164
 msgid "Video Format"
 msgstr "ভিডিও ফরম্যাট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:133
+#: ../export.rst:164
 msgid ""
 "The name of the container format (``mp4``, ``mov``, ``avi``, ``webm``, "
 "etc...)"
 msgstr "কন্টেইনার ফরম্যাটের নাম (``mp4``, ``mov``, ``avi``, ``webm`` ইত্যাদি)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:134
+#: ../export.rst:165
 msgid "Video Codec"
 msgstr "ভিডিও কোডেক"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:134
+#: ../export.rst:165
 msgid ""
 "The name of the video codec used during video encoding (``libx264``, "
 "``mpeg4``, ``libaom-av1``, etc...)"
@@ -434,12 +529,12 @@ msgstr ""
 "``libaom-av1`` ইত্যাদি)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:135 ../doc/export.rst:152
+#: ../export.rst:166 ../export.rst:184
 msgid "Bit Rate / Quality"
 msgstr "বিট রেট / গুণমান"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:135
+#: ../export.rst:166
 msgid ""
 "The bitrate to use for video encoding. Accepts the following formats: ``5 "
 "Mb/s``, ``96 kb/s``, ``23 crf``, etc..."
@@ -448,22 +543,26 @@ msgstr ""
 "Mb/s``, ``96 kb/s``, ``23 crf`` ইত্যাদি।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:139
+#: ../export.rst:170
 msgid "Audio Settings"
 msgstr "অডিও সেটিংস"
 
+#: ../export.rst:-1
+msgid "Advanced export audio encoding settings"
+msgstr "উন্নত রপ্তানি অডিও এনকোডিং সেটিংস"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:147
+#: ../export.rst:179
 msgid "Audio Setting Name"
 msgstr "অডিও সেটিং নাম"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:149
+#: ../export.rst:181
 msgid "Audio Codec"
 msgstr "অডিও কোডেক"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:149
+#: ../export.rst:181
 msgid ""
 "The name of the audio codec used during audio encoding (``aac``, ``mp2``, "
 "``libmp3lame``, etc...)"
@@ -472,12 +571,12 @@ msgstr ""
 "``libmp3lame`` ইত্যাদি)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:150
+#: ../export.rst:182
 msgid "Sample Rate"
 msgstr "স্যাম্পল রেট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:150
+#: ../export.rst:182
 msgid ""
 "The number of audio samples per second. Common values are ``44100`` and "
 "``48000``."
@@ -486,12 +585,12 @@ msgstr ""
 "``48000``।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:151
+#: ../export.rst:183
 msgid "Channel Layout"
 msgstr "চ্যানেল বিন্যাস"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:151
+#: ../export.rst:183
 msgid ""
 "The number and layout of audio channels (``Stereo``, ``Mono``, ``Surround``,"
 " etc...)"
@@ -500,7 +599,7 @@ msgstr ""
 "ইত্যাদি)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:152
+#: ../export.rst:184
 msgid ""
 "The bitrate to use for audio encoding. Accepts the following formats: ``96 "
 "kb/s``, ``128 kb/s``, ``192 kb/s``, etc..."
@@ -508,11 +607,11 @@ msgstr ""
 "অডিও এনকোডিংয়ের জন্য ব্যবহৃত বিটরেট। নিম্নলিখিত ফরম্যাট গ্রহণ করে: ``96 "
 "kb/s``, ``128 kb/s``, ``192 kb/s`` ইত্যাদি।"
 
-#: ../doc/export.rst:158
+#: ../export.rst:190
 msgid "Export Complete"
 msgstr "রপ্তানি সম্পন্ন"
 
-#: ../doc/export.rst:160
+#: ../export.rst:192
 msgid ""
 "When an export finishes, a :guilabel:`Complete` tab opens in the Export "
 "window (unless :guilabel:`Show Export Dialog when Finished` is turned off in"
@@ -527,7 +626,25 @@ msgstr ""
 "ফরম্যাট, রেজোলিউশন, গুণমান, ফাইলের আকার, সময়কাল, এবং রপ্তানি কতক্ষণ "
 "নিয়েছে।"
 
-#: ../doc/export.rst:165
+#: ../export.rst:197
+msgid ""
+"For video exports, the GPU summary reports full, partial, or no acceleration"
+" for the file just exported. A partially accelerated export can still "
+"benefit from GPU effects even when the CPU encodes the file. The indicators "
+"show reading, processing, image transfers, and encoding; see "
+":ref:`gpu_inspector_ref`."
+msgstr ""
+"ভিডিও রপ্তানির জন্য, GPU সারাংশ রিপোর্ট করে সম্পূর্ণ, আংশিক, বা কোনো "
+"ত্বরান্বিতকরণ নেই রপ্তানি করা ফাইলের জন্য। আংশিক ত্বরান্বিত রপ্তানি CPU ফাইল"
+" এনকোড করার সময়ও GPU ইফেক্ট থেকে উপকৃত হতে পারে। সূচকগুলি পড়া, "
+"প্রক্রিয়াকরণ, ইমেজ স্থানান্তর, এবং এনকোডিং দেখায়; দেখুন "
+":ref:`gpu_inspector_ref`।"
+
+#: ../export.rst:-1
+msgid "Export Complete tab with file details and GPU acceleration summary"
+msgstr "রপ্তানি সম্পন্ন ট্যাব ফাইলের বিবরণ এবং GPU ত্বরান্বিতকরণ সারাংশ সহ"
+
+#: ../export.rst:204
 msgid ""
 ":guilabel:`Watch Video` opens the exported file in your default video player"
 " (:guilabel:`Play Audio` for audio-only exports)."
@@ -535,7 +652,7 @@ msgstr ""
 ":guilabel:`Watch Video` রপ্তানি করা ফাইলটি আপনার ডিফল্ট ভিডিও প্লেয়ারে খুলে"
 " (:guilabel:`Play Audio` শুধুমাত্র অডিও রপ্তানির জন্য)।"
 
-#: ../doc/export.rst:167
+#: ../export.rst:206
 msgid ""
 ":guilabel:`Open Containing Folder` opens your file manager with the exported"
 " file selected."
@@ -543,17 +660,19 @@ msgstr ""
 ":guilabel:`Open Containing Folder` আপনার ফাইল ম্যানেজার খুলে রপ্তানি করা "
 "ফাইলটি নির্বাচিত অবস্থায় দেখায়।"
 
-#: ../doc/export.rst:169
+#: ../export.rst:208
 msgid ""
-"The `Simple` and `Advanced` tabs are still available, but read-only, so you "
-"can review exactly which settings were used. Click :guilabel:`Done` to close"
-" the window."
+"Return to the `Simple` or `Advanced` tab to adjust settings and export "
+"again, or click :guilabel:`Done` to close the window. The Complete tab's GPU"
+" summary describes the finished export, even if you change the next export's"
+" settings."
 msgstr ""
-"`Simple` এবং `Advanced` ট্যাবগুলি এখনও উপলব্ধ আছে, কিন্তু শুধুমাত্র-পড়ার "
-"জন্য, তাই আপনি ঠিক কোন সেটিংস ব্যবহার হয়েছে তা পর্যালোচনা করতে পারেন। "
-"উইন্ডো বন্ধ করতে :guilabel:`Done` ক্লিক করুন।"
+"`Simple` অথবা `Advanced` ট্যাবে ফিরে যান সেটিংস সামঞ্জস্য করতে এবং পুনরায় "
+"রপ্তানি করতে, অথবা উইন্ডো বন্ধ করতে :guilabel:`Done` ক্লিক করুন। Complete "
+"ট্যাবের GPU সারাংশ শেষ হওয়া রপ্তানির বর্ণনা দেয়, এমনকি আপনি পরবর্তী "
+"রপ্তানির সেটিংস পরিবর্তন করলেও।"
 
-#: ../doc/export.rst:172
+#: ../export.rst:211
 msgid ""
 "If an export fails, an :guilabel:`Export Failed` tab explains what went "
 "wrong. :guilabel:`Copy Error Details` copies the error and export settings "
@@ -565,7 +684,7 @@ msgstr ""
 "কপি করে (সমস্যা রিপোর্ট করার সময় সহায়ক), এবং :guilabel:`Try Again` একই "
 "সেটিংস নিয়ে রপ্তানি উইন্ডো পুনরায় খুলে।"
 
-#: ../doc/export.rst:176
+#: ../export.rst:215
 msgid ""
 "A successful export also fires a burst of confetti. Use the "
 ":guilabel:`Celebrate Exports` preference to show it on the first export only"
@@ -575,11 +694,11 @@ msgstr ""
 "দেখানোর জন্য (ডিফল্ট), প্রতিটি রপ্তানায়, অথবা কখনোই না দেখানোর জন্য "
 ":guilabel:`Celebrate Exports` পছন্দ ব্যবহার করুন।"
 
-#: ../doc/export.rst:182
+#: ../export.rst:221
 msgid "Social Media Quick Reference"
 msgstr "সোশ্যাল মিডিয়া দ্রুত রেফারেন্স"
 
-#: ../doc/export.rst:184
+#: ../export.rst:223
 msgid ""
 "The table below shows the recommended :guilabel:`Target` and "
 ":guilabel:`Video Profile` settings for common social media platforms. Select"
@@ -589,240 +708,383 @@ msgstr ""
 ":guilabel:`Target` এবং :guilabel:`Video Profile` সেটিংস দেখায়। এগুলি Export"
 " ডায়ালগের **Simple** ট্যাবে নির্বাচন করুন।"
 
-#: ../doc/export.rst:191
+#: ../export.rst:230
 msgid "Platform"
 msgstr "প্ল্যাটফর্ম"
 
-#: ../doc/export.rst:194
+#: ../export.rst:233
 msgid "Notes"
 msgstr "নোটস"
 
-#: ../doc/export.rst:195
+#: ../export.rst:234
 msgid "YouTube (landscape)"
 msgstr "YouTube (ল্যান্ডস্কেপ)"
 
-#: ../doc/export.rst:196
+#: ../export.rst:235
 msgid "``YouTube``"
 msgstr "``YouTube``"
 
-#: ../doc/export.rst:197 ../doc/export.rst:213 ../doc/export.rst:221
-#: ../doc/export.rst:225 ../doc/export.rst:229 ../doc/export.rst:233
+#: ../export.rst:236 ../export.rst:252 ../export.rst:260 ../export.rst:264
+#: ../export.rst:268 ../export.rst:272
 msgid "``FHD 1080p 30 fps``"
 msgstr "``FHD 1080p 30 fps``"
 
-#: ../doc/export.rst:198
+#: ../export.rst:237
 msgid "Use ``YouTube (4K)`` for 4K"
 msgstr "4K এর জন্য ``YouTube (4K)`` ব্যবহার করুন"
 
-#: ../doc/export.rst:199
+#: ../export.rst:238
 msgid "YouTube Shorts (vertical)"
 msgstr "YouTube Shorts (ভার্টিকাল)"
 
-#: ../doc/export.rst:200
+#: ../export.rst:239
 msgid "``YouTube Shorts``"
 msgstr "``YouTube Shorts``"
 
-#: ../doc/export.rst:201 ../doc/export.rst:205 ../doc/export.rst:209
-#: ../doc/export.rst:217
+#: ../export.rst:240 ../export.rst:244 ../export.rst:248 ../export.rst:256
 msgid "``FHD Vertical 1080p 30 fps``"
 msgstr "``FHD Vertical 1080p 30 fps``"
 
-#: ../doc/export.rst:202 ../doc/export.rst:206 ../doc/export.rst:210
-#: ../doc/export.rst:218
+#: ../export.rst:241 ../export.rst:245 ../export.rst:249 ../export.rst:257
 msgid "Up to 60 fps"
 msgstr "৬০ fps পর্যন্ত"
 
-#: ../doc/export.rst:203
+#: ../export.rst:242
 msgid "TikTok (vertical)"
 msgstr "TikTok (ভার্টিকাল)"
 
-#: ../doc/export.rst:204
+#: ../export.rst:243
 msgid "``TikTok``"
 msgstr "``TikTok``"
 
-#: ../doc/export.rst:207
+#: ../export.rst:246
 msgid "Instagram Reels (vertical)"
 msgstr "Instagram Reels (ভার্টিকাল)"
 
-#: ../doc/export.rst:208
+#: ../export.rst:247
 msgid "``Instagram Reels``"
 msgstr "``Instagram Reels``"
 
-#: ../doc/export.rst:211
+#: ../export.rst:250
 msgid "Instagram (landscape/square)"
 msgstr "Instagram (ল্যান্ডস্কেপ/স্কয়ার)"
 
-#: ../doc/export.rst:212
+#: ../export.rst:251
 msgid "``Instagram``"
 msgstr "``Instagram``"
 
-#: ../doc/export.rst:214
+#: ../export.rst:253
 msgid "Square (1:1) also available"
 msgstr "স্কয়ার (১:১) ও উপলব্ধ"
 
-#: ../doc/export.rst:215
+#: ../export.rst:254
 msgid "Snapchat (vertical)"
 msgstr "Snapchat (ভার্টিকাল)"
 
-#: ../doc/export.rst:216
+#: ../export.rst:255
 msgid "``Snapchat``"
 msgstr "``Snapchat``"
 
-#: ../doc/export.rst:219
+#: ../export.rst:258
 msgid "Facebook"
 msgstr "Facebook"
 
-#: ../doc/export.rst:220
+#: ../export.rst:259
 msgid "``Facebook``"
 msgstr "``Facebook``"
 
-#: ../doc/export.rst:222
+#: ../export.rst:261
 msgid "Square and vertical also available"
 msgstr "স্কয়ার এবং ভার্টিকালও উপলব্ধ"
 
-#: ../doc/export.rst:223
+#: ../export.rst:262
 msgid "LinkedIn (landscape)"
 msgstr "LinkedIn (ল্যান্ডস্কেপ)"
 
-#: ../doc/export.rst:224
+#: ../export.rst:263
 msgid "``LinkedIn``"
 msgstr "``LinkedIn``"
 
-#: ../doc/export.rst:226
+#: ../export.rst:265
 msgid "Square and 4:5 portrait also available"
 msgstr "স্কয়ার এবং ৪:৫ পোর্ট্রেটও উপলব্ধ"
 
-#: ../doc/export.rst:227
+#: ../export.rst:266
 msgid "Twitter / X"
 msgstr "Twitter / X"
 
-#: ../doc/export.rst:228
+#: ../export.rst:267
 msgid "``Twitter / X``"
 msgstr "``Twitter / X``"
 
-#: ../doc/export.rst:230
+#: ../export.rst:269
 msgid "Vertical also available"
 msgstr "ভার্টিকালও উপলব্ধ"
 
-#: ../doc/export.rst:231
+#: ../export.rst:270
 msgid "Vimeo"
 msgstr "Vimeo"
 
-#: ../doc/export.rst:232
+#: ../export.rst:271
 msgid "``Vimeo``"
 msgstr "``Vimeo``"
 
-#: ../doc/export.rst:234
+#: ../export.rst:273
 msgid "Use High quality setting"
 msgstr "উচ্চ মানের সেটিং ব্যবহার করুন"
 
-#: ../doc/export.rst:239
+#: ../export.rst:278
 msgid "Hardware-Accelerated Export"
 msgstr "হার্ডওয়্যার-অ্যাক্সেলারেটেড এক্সপোর্ট"
 
-#: ../doc/export.rst:241
+#: ../export.rst:280
 msgid ""
-"OpenShot supports GPU-accelerated video encoding on supported hardware, "
-"dramatically reducing export times. Hardware-accelerated targets are shown "
-"with a badge in the :guilabel:`Target` dropdown. Select the appropriate "
-"target for your hardware:"
+"GPU video encoding can reduce export time, depending on your hardware, "
+"settings, and effects. Check the :guilabel:`Target` dropdown before "
+"exporting: new exports can default to an available GPU encoder, while saved "
+"export settings are preserved. CPU and GPU choices can share a name such as "
+":guilabel:`MP4 (H.264)`; use their badges and hover over a choice for "
+"encoder details."
 msgstr ""
-"OpenShot সমর্থিত হার্ডওয়্যারে GPU-অ্যাক্সেলারেটেড ভিডিও এনকোডিং সমর্থন করে,"
-" যা এক্সপোর্ট সময় উল্লেখযোগ্যভাবে কমায়। হার্ডওয়্যার-অ্যাক্সেলারেটেড "
-"টার্গেটগুলি :guilabel:`Target` ড্রপডাউনে ব্যাজ সহ প্রদর্শিত হয়। আপনার "
-"হার্ডওয়্যারের জন্য উপযুক্ত টার্গেট নির্বাচন করুন:"
+"GPU ভিডিও এনকোডিং রপ্তানি সময় কমাতে পারে, আপনার হার্ডওয়্যার, সেটিংস, এবং "
+"ইফেক্টের উপর নির্ভর করে। রপ্তানি করার আগে :guilabel:`Target` ড্রপডাউন "
+"পরীক্ষা করুন: নতুন রপ্তানিগুলো উপলব্ধ GPU এনকোডারে ডিফল্ট হতে পারে, যখন "
+"সংরক্ষিত রপ্তানি সেটিংস সংরক্ষিত থাকে। CPU এবং GPU বিকল্প একই নাম ভাগ করতে "
+"পারে যেমন :guilabel:`MP4 (H.264)`; এনকোডার বিবরণের জন্য তাদের ব্যাজ এবং একটি"
+" বিকল্পের উপর হোভার করুন।"
 
-#: ../doc/export.rst:249
-msgid "Target (Export Dialog)"
-msgstr "টার্গেট (এক্সপোর্ট ডায়ালগ)"
+#: ../export.rst:285
+msgid ""
+"CPU decoding does not prevent GPU export encoding. This also applies to "
+"videos covered by :ref:`Intel's compatibility safeguards "
+"<gpu_intel_compatibility_ref>`. Check the completion summary to see which "
+"tasks used your GPU."
+msgstr ""
+"CPU ডিকোডিং GPU রপ্তানি এনকোডিংকে বাধা দেয় না। এটি :ref:`Intel এর সামঞ্জস্য"
+" সুরক্ষা <gpu_intel_compatibility_ref>` দ্বারা আচ্ছাদিত ভিডিওগুলোর ক্ষেত্রেও"
+" প্রযোজ্য। কোন কাজগুলো আপনার GPU ব্যবহার করেছে তা দেখতে সম্পন্ন সারাংশ "
+"পরীক্ষা করুন।"
 
-#: ../doc/export.rst:249
-msgid "Badge"
-msgstr "ব্যাজ"
+#: ../export.rst:293
+msgid "GPU label"
+msgstr "GPU লেবেল"
 
-#: ../doc/export.rst:249
+#: ../export.rst:293
+msgid "Technology"
+msgstr "প্রযুক্তি"
+
+#: ../export.rst:293
 msgid "Requires"
 msgstr "প্রয়োজন"
 
-#: ../doc/export.rst:251
-msgid "``MP4 (h.264 nv)``"
-msgstr "``MP4 (h.264 nv)``"
+#: ../export.rst:295
+msgid "Cross-platform"
+msgstr "ক্রস-প্ল্যাটফর্ম"
 
-#: ../doc/export.rst:251
+#: ../export.rst:295
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: ../export.rst:295
+msgid "GPU and driver with Vulkan video encoding support"
+msgstr "Vulkan ভিডিও এনকোডিং সমর্থনসহ GPU এবং ড্রাইভার"
+
+#: ../export.rst:296
+msgid "NVIDIA"
+msgstr "NVIDIA"
+
+#: ../export.rst:296
 msgid "NVENC"
 msgstr "NVENC"
 
-#: ../doc/export.rst:251
-msgid "NVIDIA GPU (Kepler or newer)"
-msgstr "NVIDIA GPU (Kepler বা নতুন)"
+#: ../export.rst:296
+msgid "Supported NVIDIA hardware encoder"
+msgstr "সমর্থিত NVIDIA হার্ডওয়্যার এনকোডার"
 
-#: ../doc/export.rst:252
-msgid "``MP4 (h.264 va)``"
-msgstr "``MP4 (h.264 va)``"
+#: ../export.rst:297
+msgid "Intel"
+msgstr "Intel"
 
-#: ../doc/export.rst:252 ../doc/export.rst:256
-msgid "VA-API"
-msgstr "VA-API"
-
-#: ../doc/export.rst:252
-msgid "Linux with AMD or Intel GPU (VAAPI driver)"
-msgstr "AMD বা Intel GPU সহ Linux (VAAPI ড্রাইভার)"
-
-#: ../doc/export.rst:253
-msgid "``MP4 (h.264 qsv)``"
-msgstr "``MP4 (h.264 qsv)``"
-
-#: ../doc/export.rst:253
+#: ../export.rst:297
 msgid "QSV"
 msgstr "QSV"
 
-#: ../doc/export.rst:253
-msgid "Intel GPU with Quick Sync Video"
-msgstr "Quick Sync Video সহ Intel GPU"
+#: ../export.rst:297
+msgid "Intel Quick Sync Video support"
+msgstr "Intel Quick Sync ভিডিও সমর্থন"
 
-#: ../doc/export.rst:254
-msgid "``MP4 (h.264 videotoolbox)``"
-msgstr "``MP4 (h.264 videotoolbox)``"
+#: ../export.rst:298
+msgid "AMD"
+msgstr "AMD"
 
-#: ../doc/export.rst:254
+#: ../export.rst:298
+msgid "AMF"
+msgstr "AMF"
+
+#: ../export.rst:298
+msgid "Supported AMD hardware encoder"
+msgstr "সমর্থিত AMD হার্ডওয়্যার এনকোডার"
+
+#: ../export.rst:299
+msgid "Apple"
+msgstr "Apple"
+
+#: ../export.rst:299
 msgid "VideoToolbox"
 msgstr "VideoToolbox"
 
-#: ../doc/export.rst:254
-msgid "macOS with Apple or Intel GPU"
-msgstr "Apple বা Intel GPU সহ macOS"
+#: ../export.rst:299
+msgid "Supported macOS hardware encoder"
+msgstr "সমর্থিত macOS হার্ডওয়্যার এনকোডার"
 
-#: ../doc/export.rst:255
-msgid "``MP4 (h.264 dx)``"
-msgstr "``MP4 (h.264 dx)``"
+#: ../export.rst:300
+msgid "Linux"
+msgstr "Linux"
 
-#: ../doc/export.rst:255
+#: ../export.rst:300
+msgid "VA-API"
+msgstr "VA-API"
+
+#: ../export.rst:300
+msgid "Supported GPU and VA-API driver on Linux"
+msgstr "Linux এ সমর্থিত GPU এবং VA-API ড্রাইভার"
+
+#: ../export.rst:301
+msgid "Windows"
+msgstr "Windows"
+
+#: ../export.rst:301
 msgid "DirectX"
 msgstr "DirectX"
 
-#: ../doc/export.rst:255
-msgid "Windows with DirectX-compatible GPU"
-msgstr "DirectX-সঙ্গত GPU সহ Windows"
+#: ../export.rst:301
+msgid "Supported Windows hardware encoder"
+msgstr "সমর্থিত Windows হার্ডওয়্যার এনকোডার"
 
-#: ../doc/export.rst:256
-msgid "``MP4 (HEVC va)``"
-msgstr "``MP4 (HEVC va)``"
-
-#: ../doc/export.rst:256
-msgid "Linux VA-API — produces smaller HEVC files"
-msgstr "Linux VA-API — ছোট HEVC ফাইল তৈরি করে"
-
-#: ../doc/export.rst:259
+#: ../export.rst:304
 msgid ""
-"MKV variants (``MKV (h.264 nv)``, ``MKV (h.264 va)``, etc.) are also "
-"available for each accelerator. If none of these targets appear or export "
-"fails, your system either lacks the required driver or the hardware encoder "
-"is not supported — fall back to the standard ``MP4 (h.264 + AAC)`` target, "
-"which uses the CPU-based ``libx264`` encoder and works on all systems."
+"Available choices depend on the OpenShot build, GPU, driver, and codec. "
+"Vulkan effect processing does not require Vulkan video encoding support. If "
+"hardware encoding is unavailable or fails, choose :guilabel:`MP4 (H.264)` "
+"with the **CPU** badge. This uses the software encoder and can still work "
+"with GPU video processing enabled."
 msgstr ""
-"প্রতিটি অ্যাক্সেলারের জন্য MKV ভ্যারিয়েন্ট (যেমন ``MKV (h.264 nv)``, ``MKV "
-"(h.264 va)`` ইত্যাদি) ও উপলব্ধ। যদি এই টার্গেটগুলির কোনোটিই না দেখা যায় বা "
-"এক্সপোর্ট ব্যর্থ হয়, তাহলে আপনার সিস্টেমে প্রয়োজনীয় ড্রাইভার নেই বা "
-"হার্ডওয়্যার এনকোডার সমর্থিত নয় — স্ট্যান্ডার্ড ``MP4 (h.264 + AAC)`` "
-"টার্গেটে ফিরে যান, যা CPU-ভিত্তিক ``libx264`` এনকোডার ব্যবহার করে এবং সব "
-"সিস্টেমে কাজ করে।"
+"উপলব্ধ বিকল্পগুলি OpenShot বিল্ড, GPU, ড্রাইভার, এবং কোডেকের উপর নির্ভর করে।"
+" Vulkan ইফেক্ট প্রক্রিয়াকরণ Vulkan ভিডিও এনকোডিং সমর্থন প্রয়োজন হয় না। "
+"যদি হার্ডওয়্যার এনকোডিং উপলব্ধ না থাকে বা ব্যর্থ হয়, তাহলে :guilabel:`MP4 "
+"(H.264)` নির্বাচন করুন **CPU** ব্যাজ সহ। এটি সফটওয়্যার এনকোডার ব্যবহার করে "
+"এবং GPU ভিডিও প্রক্রিয়াকরণ সক্রিয় থাকলেও কাজ করতে পারে।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Exporting converts your OpenShot project (clips, effects, animations, "
+#~ "titles) into a single video output file (using a process called ``video "
+#~ "encoding``). By using the default settings, the exported video will be "
+#~ "compatible with most media players (such as VLC) and websites (such as "
+#~ "YouTube, Vimeo, Facebook) and creates a ``MP4 (h.264 + AAC)`` formatted "
+#~ "video file. See :ref:`profiles_mp4_h264_ref`."
+#~ msgstr ""
+#~ "রপ্তানি আপনার OpenShot প্রকল্প (ক্লিপ, ইফেক্ট, অ্যানিমেশন, শিরোনাম) একটি একক"
+#~ " ভিডিও আউটপুট ফাইলে রূপান্তর করে (যা ``ভিডিও এনকোডিং`` নামে পরিচিত একটি "
+#~ "প্রক্রিয়া ব্যবহার করে)। ডিফল্ট সেটিংস ব্যবহার করলে, রপ্তানিকৃত ভিডিওটি "
+#~ "বেশিরভাগ মিডিয়া প্লেয়ার (যেমন VLC) এবং ওয়েবসাইট (যেমন YouTube, Vimeo, "
+#~ "Facebook) এর সাথে সামঞ্জস্যপূর্ণ হবে এবং একটি ``MP4 (h.264 + AAC)`` "
+#~ "ফরম্যাটের ভিডিও ফাইল তৈরি করবে। দেখুন :ref:`profiles_mp4_h264_ref`।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Click on the :guilabel:`Export Video` icon at the top of the screen (or use "
+#~ "the :guilabel:`File→Export Video` menu). The default values will work fine, "
+#~ "so just click the :guilabel:`Export Video` button to render your new video. "
+#~ "You can also create your own custom export profiles, see "
+#~ ":ref:`profiles_ref`."
+#~ msgstr ""
+#~ "স্ক্রিনের উপরের দিকে :guilabel:`Export Video` আইকনে ক্লিক করুন (অথবা "
+#~ ":guilabel:`File→Export Video` মেনু ব্যবহার করুন)। ডিফল্ট মানগুলি ঠিক কাজ "
+#~ "করবে, তাই শুধু :guilabel:`Export Video` বোতামে ক্লিক করে আপনার নতুন ভিডিও "
+#~ "রেন্ডার করুন। আপনি আপনার নিজস্ব কাস্টম রপ্তানি প্রোফাইলও তৈরি করতে পারেন, "
+#~ "দেখুন :ref:`profiles_ref`।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "This checkbox will toggle the **Start Frame** between `0.0` and the `start` "
+#~ "of the first clip/transition position."
+#~ msgstr ""
+#~ "এই চেকবক্সটি **শুরু ফ্রেম** কে `0.0` এবং প্রথম ক্লিপ/ট্রানজিশনের `শুরু` "
+#~ "অবস্থানের মধ্যে টগল করবে।"
+
+#~ msgid ""
+#~ "The `Simple` and `Advanced` tabs are still available, but read-only, so you "
+#~ "can review exactly which settings were used. Click :guilabel:`Done` to close"
+#~ " the window."
+#~ msgstr ""
+#~ "`Simple` এবং `Advanced` ট্যাবগুলি এখনও উপলব্ধ আছে, কিন্তু শুধুমাত্র-পড়ার "
+#~ "জন্য, তাই আপনি ঠিক কোন সেটিংস ব্যবহার হয়েছে তা পর্যালোচনা করতে পারেন। "
+#~ "উইন্ডো বন্ধ করতে :guilabel:`Done` ক্লিক করুন।"
+
+#~ msgid ""
+#~ "OpenShot supports GPU-accelerated video encoding on supported hardware, "
+#~ "dramatically reducing export times. Hardware-accelerated targets are shown "
+#~ "with a badge in the :guilabel:`Target` dropdown. Select the appropriate "
+#~ "target for your hardware:"
+#~ msgstr ""
+#~ "OpenShot সমর্থিত হার্ডওয়্যারে GPU-অ্যাক্সেলারেটেড ভিডিও এনকোডিং সমর্থন করে,"
+#~ " যা এক্সপোর্ট সময় উল্লেখযোগ্যভাবে কমায়। হার্ডওয়্যার-অ্যাক্সেলারেটেড "
+#~ "টার্গেটগুলি :guilabel:`Target` ড্রপডাউনে ব্যাজ সহ প্রদর্শিত হয়। আপনার "
+#~ "হার্ডওয়্যারের জন্য উপযুক্ত টার্গেট নির্বাচন করুন:"
+
+#~ msgid "Target (Export Dialog)"
+#~ msgstr "টার্গেট (এক্সপোর্ট ডায়ালগ)"
+
+#~ msgid "Badge"
+#~ msgstr "ব্যাজ"
+
+#~ msgid "``MP4 (h.264 nv)``"
+#~ msgstr "``MP4 (h.264 nv)``"
+
+#~ msgid "NVIDIA GPU (Kepler or newer)"
+#~ msgstr "NVIDIA GPU (Kepler বা নতুন)"
+
+#~ msgid "``MP4 (h.264 va)``"
+#~ msgstr "``MP4 (h.264 va)``"
+
+#~ msgid "Linux with AMD or Intel GPU (VAAPI driver)"
+#~ msgstr "AMD বা Intel GPU সহ Linux (VAAPI ড্রাইভার)"
+
+#~ msgid "``MP4 (h.264 qsv)``"
+#~ msgstr "``MP4 (h.264 qsv)``"
+
+#~ msgid "Intel GPU with Quick Sync Video"
+#~ msgstr "Quick Sync Video সহ Intel GPU"
+
+#~ msgid "``MP4 (h.264 videotoolbox)``"
+#~ msgstr "``MP4 (h.264 videotoolbox)``"
+
+#~ msgid "macOS with Apple or Intel GPU"
+#~ msgstr "Apple বা Intel GPU সহ macOS"
+
+#~ msgid "``MP4 (h.264 dx)``"
+#~ msgstr "``MP4 (h.264 dx)``"
+
+#~ msgid "Windows with DirectX-compatible GPU"
+#~ msgstr "DirectX-সঙ্গত GPU সহ Windows"
+
+#~ msgid "``MP4 (HEVC va)``"
+#~ msgstr "``MP4 (HEVC va)``"
+
+#~ msgid "Linux VA-API — produces smaller HEVC files"
+#~ msgstr "Linux VA-API — ছোট HEVC ফাইল তৈরি করে"
+
+#~ msgid ""
+#~ "MKV variants (``MKV (h.264 nv)``, ``MKV (h.264 va)``, etc.) are also "
+#~ "available for each accelerator. If none of these targets appear or export "
+#~ "fails, your system either lacks the required driver or the hardware encoder "
+#~ "is not supported — fall back to the standard ``MP4 (h.264 + AAC)`` target, "
+#~ "which uses the CPU-based ``libx264`` encoder and works on all systems."
+#~ msgstr ""
+#~ "প্রতিটি অ্যাক্সেলারের জন্য MKV ভ্যারিয়েন্ট (যেমন ``MKV (h.264 nv)``, ``MKV "
+#~ "(h.264 va)`` ইত্যাদি) ও উপলব্ধ। যদি এই টার্গেটগুলির কোনোটিই না দেখা যায় বা "
+#~ "এক্সপোর্ট ব্যর্থ হয়, তাহলে আপনার সিস্টেমে প্রয়োজনীয় ড্রাইভার নেই বা "
+#~ "হার্ডওয়্যার এনকোডার সমর্থিত নয় — স্ট্যান্ডার্ড ``MP4 (h.264 + AAC)`` "
+#~ "টার্গেটে ফিরে যান, যা CPU-ভিত্তিক ``libx264`` এনকোডার ব্যবহার করে এবং সব "
+#~ "সিস্টেমে কাজ করে।"

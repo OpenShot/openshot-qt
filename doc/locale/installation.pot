@@ -6,9 +6,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: OpenShot Video Editor 4.1\n"
+"Project-Id-Version: OpenShot Video Editor 4.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -16,183 +16,227 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../doc/installation.rst:22
+#: ../installation.rst:22
 msgid "Installation"
 msgstr ""
 
-#: ../doc/installation.rst:24
+#: ../installation.rst:24
 msgid "The latest official **stable** version of OpenShot Video Editor for Linux, Mac, Chrome OS, and Windows can be downloaded from the official download page at https://www.openshot.org/download/. You can find our latest **unstable** versions (i.e. daily builds) at https://www.openshot.org/download#daily (these versions are updated very frequently, and often contain many improvements not yet released in our stable build)."
 msgstr ""
 
-#: ../doc/installation.rst:32
+#: ../installation.rst:32
 msgid "Clean Install"
 msgstr ""
 
-#: ../doc/installation.rst:34
-msgid "If you are upgrading from a previous version of OpenShot or are experiencing a crash or error message after launching OpenShot, please see :ref:`preferences_reset_ref` for instructions on clearing the previous ``openshot.settings`` file (for a clean install with **default preferences**)."
+#: ../installation.rst:34
+msgid "Upgrading normally preserves your preferences. If OpenShot fails to launch or you want to start with **default preferences**, see :ref:`preferences_reset_ref`. A reset is not required for a normal upgrade."
 msgstr ""
 
-#: ../doc/installation.rst:39
+#: ../installation.rst:38
+msgid "Windows (Microsoft Store)"
+msgstr ""
+
+#: ../installation.rst:40
+msgid "On Windows 10 or 11, open the official `OpenShot Microsoft Store listing <https://apps.microsoft.com/detail/9P6R2PMH4C04>`_, complete the purchase, and install OpenShot. Launch it from the Start menu. The Store handles updates automatically."
+msgstr ""
+
+#: ../installation.rst:44
+msgid "The Store purchase supports OpenShot development. The free installer below provides the same editing features."
+msgstr ""
+
+#: ../installation.rst:47
 msgid "Windows (Installer)"
 msgstr ""
 
-#: ../doc/installation.rst:41
-msgid "Download the Windows installer from the `official download page <https://www.openshot.org/download/>`_ (the download page contains both 64-bit and 32-bit versions), double click it, and follow the directions on screen. Once completed, OpenShot will be installed and available in your Start menu."
+#: ../installation.rst:49
+msgid "Download the Windows installer from the `official download page <https://www.openshot.org/download/>`_ (the download page contains both 64-bit and 32-bit versions), double click it, and follow the directions on screen. Once completed, OpenShot will be installed and available in your Start menu. To update, download and run a newer installer."
 msgstr ""
 
-#: ../doc/installation.rst:50
+#: ../installation.rst:54
+msgid "GPU acceleration also requires compatible graphics drivers. Start with the recommended :ref:`automatic GPU settings <gpu_automatic_selection_ref>`. Intel users should review :ref:`gpu_intel_compatibility_ref`; multi-GPU laptops may also need the checks in :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+
+#: ../installation.rst:62
 msgid "Windows (Portable)"
 msgstr ""
 
-#: ../doc/installation.rst:52
-msgid "If you need to install OpenShot on Windows without Administrator permissions, we also support a portable installation process. Download the Windows installer from the `official download page <https://www.openshot.org/download/>`_, open the command prompt, and type the following commands:"
+#: ../installation.rst:64
+msgid "If you need to install OpenShot on Windows without Administrator permissions, we also support a portable installation process. Download the Windows installer from the `official download page <https://www.openshot.org/download/>`_, open the command prompt, and type the following commands. Replace ``OpenShot-installer.exe`` with the name of the downloaded file:"
 msgstr ""
 
-#: ../doc/installation.rst:67
-#: ../doc/installation.rst:189
+#: ../installation.rst:74
+msgid "Choose any writable destination folder, including a USB drive. The installer creates an empty ``portable`` file beside ``openshot-qt.exe``. On Windows, OpenShot uses this file to keep settings, recovery files, caches, and other user data in a ``.openshot_qt`` folder within that installation. Each portable copy has its own user data, and updating it preserves this folder. You can also create the empty ``portable`` file manually before launching OpenShot."
+msgstr ""
+
+#: ../installation.rst:81
+msgid "Existing settings in your home folder are not copied automatically. Project media and optional external tools still need to be available on the computer where you run OpenShot. Other platforms retain their normal user-data locations."
+msgstr ""
+
+#: ../installation.rst:88
+#: ../installation.rst:231
 msgid "Mac"
 msgstr ""
 
-#: ../doc/installation.rst:69
+#: ../installation.rst:90
 msgid "Download the DMG file from the `official download page <https://www.openshot.org/download/>`_, double click it, and then drag the OpenShot application icon into your **Applications** shortcut. This is very similar to how most Mac applications are installed. Now launch OpenShot from `Launchpad` or `Applications` in Finder."
 msgstr ""
 
-#: ../doc/installation.rst:74
-msgid "The current Mac download is built for Intel Macs. On an Apple Silicon Mac, you can run this Intel version using Rosetta. A native Apple Silicon version is not currently available."
+#: ../installation.rst:95
+msgid "The current Mac download is built for Intel Macs. On an Apple Silicon Mac, you can run this Intel version using Rosetta. A native Apple Silicon version is planned for a future release."
 msgstr ""
 
-#: ../doc/installation.rst:81
+#: ../installation.rst:102
+msgid "Linux (Snap)"
+msgstr ""
+
+#: ../installation.rst:104
+msgid "Install the official ``openshot-qt`` package from the `Snap Store <https://snapcraft.io/openshot-qt>`_, or run the command below. If your distribution does not include Snap support, first follow the `snapd setup instructions <https://snapcraft.io/docs/installing-snapd/>`_."
+msgstr ""
+
+#: ../installation.rst:112
+msgid "Launch OpenShot from your applications menu. Snap handles updates automatically."
+msgstr ""
+
+#: ../installation.rst:114
+msgid "If external drives, microphone recording, or webcam capture are unavailable, enable the corresponding permissions in your software manager. You can also grant the permissions you need in a terminal:"
+msgstr ""
+
+#: ../installation.rst:124
 msgid "Linux (AppImage)"
 msgstr ""
 
-#: ../doc/installation.rst:83
-msgid "Most Linux distributions have a version of OpenShot in their software repositories, which can be installed using your package manager / software store. However, these packaged versions are often very outdated (be sure to check the version number: :guilabel:`Help→About OpenShot`). For this reason, we recommend installing an AppImage from the `official download page <https://www.openshot.org/download/>`_."
+#: ../installation.rst:126
+msgid "Most Linux distributions have a version of OpenShot in their software repositories, which can be installed using your package manager / software store. These versions can differ from the current OpenShot release; check :guilabel:`Help→About OpenShot`. For a portable version you can run without installing, download an AppImage from the `official download page <https://www.openshot.org/download/>`_. To update, download a newer AppImage."
 msgstr ""
 
-#: ../doc/installation.rst:89
+#: ../installation.rst:132
 msgid "Once downloaded, right click on the AppImage, choose Properties, and mark the file as **Executable**. Finally, double click the AppImage to launch OpenShot. If double clicking does not launch OpenShot, you can also right click on the AppImage, and choose `Execute` or `Run`. For a detailed guide on installing our AppImage and creating a launcher for it, see our `AppImage Installation Guide <https://github.com/OpenShot/openshot-qt/wiki/AppImage-Installation>`_."
 msgstr ""
 
-#: ../doc/installation.rst:98
+#: ../installation.rst:141
 msgid "Unable to Launch AppImage?"
 msgstr ""
 
-#: ../doc/installation.rst:99
-msgid "Please verify that the ``libfuse2`` library is installed, which is required to mount and read an AppImage. On newer versions of Ubuntu (i.e. 22.04+), ``libfuse2`` is not installed by default. You can install it with the following command:"
+#: ../installation.rst:142
+msgid "If an AppImage reports a missing FUSE library, install the FUSE 2 compatibility library. On Ubuntu 24.04 and newer:"
 msgstr ""
 
-#: ../doc/installation.rst:108
+#: ../installation.rst:149
+msgid "On Ubuntu 22.04, use ``sudo apt install libfuse2``. For other distributions, see the `AppImage FUSE instructions <https://docs.appimage.org/user-guide/troubleshooting/fuse.html>`_."
+msgstr ""
+
+#: ../installation.rst:153
 msgid "Install AppImage Launcher"
 msgstr ""
 
-#: ../doc/installation.rst:109
-msgid "If you plan on using OpenShot often, you will probably want an integrated launcher for our AppImage. We recommend using AppImageLauncher, which is the officially supported way to launch (and manage) AppImage files on your Linux desktop. If you are on a Debian-based distro (Ubuntu, Mint, etc...), there is an official AppImageLauncher PPA:"
+#: ../installation.rst:154
+msgid "If you plan on using OpenShot often, you will probably want an integrated launcher for our AppImage. `AppImageLauncher <https://github.com/TheAssassin/AppImageLauncher>`_ is an optional tool for adding AppImages to your applications menu. Follow its installation instructions for your distribution."
 msgstr ""
 
-#: ../doc/installation.rst:120
+#: ../installation.rst:158
 msgid "For command-line editing and automation, see :ref:`cli_ref`. If AppImageLauncher shows integration dialogs when using ``--cli``, follow the environment-variable instructions in :ref:`cli_appimage_ref`."
 msgstr ""
 
-#: ../doc/installation.rst:125
+#: ../installation.rst:163
 msgid "Linux (PPA)"
 msgstr ""
 
-#: ../doc/installation.rst:127
-msgid "For Debian-based Linux distributions (Ubuntu, Mint, etc...), we also have a PPA (Personal Package Archive), which adds our official OpenShot software repository to your package manager, making it possible to install our latest version, without relying on our AppImages."
+#: ../installation.rst:165
+msgid "For supported Ubuntu versions and compatible derivatives such as Linux Mint, we also have a PPA (Personal Package Archive), which adds our official OpenShot software repository to your package manager. Check the `PPA's available packages <https://launchpad.net/~openshot.developers/+archive/ubuntu/ppa>`_ for your Ubuntu version; package versions may differ from the AppImage and Snap releases."
 msgstr ""
 
-#: ../doc/installation.rst:132
+#: ../installation.rst:171
 msgid "Stable PPA (Contains only official releases)"
 msgstr ""
 
-#: ../doc/installation.rst:141
+#: ../installation.rst:180
 msgid "Daily PPA (Highly experimental and unstable, for testers)"
 msgstr ""
 
-#: ../doc/installation.rst:150
+#: ../installation.rst:189
 msgid "Chrome OS (Chromebook)"
 msgstr ""
 
-#: ../doc/installation.rst:152
+#: ../installation.rst:191
 msgid "Chrome OS supports Linux apps, but this feature is off by default. You can turn it on in *Settings*. Once Linux is enabled, you can install and run OpenShot Linux AppImages on any *x86-based* Chromebook. The command below will download our AppImage and configure your system to run OpenShot successfully."
 msgstr ""
 
-#: ../doc/installation.rst:157
+#: ../installation.rst:196
 msgid "Navigate to *chrome://os-settings/crostini* (Copy/Paste)"
 msgstr ""
 
-#: ../doc/installation.rst:158
-msgid "Under \"Linux (Beta)\" select \"Turn On\". Default values are fine."
+#: ../installation.rst:197
+msgid "Under :guilabel:`Linux development environment`, select :guilabel:`Set up`."
 msgstr ""
 
-#: ../doc/installation.rst:160
-msgid "When the Terminal appears (i.e. black window), Copy/Paste the following command:"
+#: ../installation.rst:198
+msgid "When the Terminal appears, run:"
 msgstr ""
 
-#: ../doc/installation.rst:160
-msgid "``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
-msgstr ""
-
-#: ../doc/installation.rst:163
+#: ../installation.rst:205
 msgid "Previous Versions"
 msgstr ""
 
-#: ../doc/installation.rst:165
+#: ../installation.rst:207
 msgid "To download old versions of OpenShot Video Editor, you can visit https://github.com/OpenShot/openshot-qt/tags. Click on the version number you need, and scroll to the bottom, under the release notes. You will find download links for each operating system. Download the appropriate version for your computer, and follow the installation instructions above."
 msgstr ""
 
-#: ../doc/installation.rst:170
+#: ../installation.rst:212
 msgid "NOTE: Projects (\\*.osp) made with newer versions of OpenShot Video Editor might not support older versions."
 msgstr ""
 
-#: ../doc/installation.rst:173
+#: ../installation.rst:215
 msgid "Uninstall"
 msgstr ""
 
-#: ../doc/installation.rst:175
-msgid "To fully uninstall OpenShot from your system, you must **manually delete** the ``.openshot_qt`` folder: ``~/.openshot_qt/`` or ``C:\\Users\\USERNAME\\.openshot_qt\\``, which contains all settings and files used by OpenShot. Be sure to **backup** any recovery files of your existing projects first (\\*.osp files). Please see :ref:`preferences_reset_ref` for instructions on clearing the previous ``openshot.settings`` file (for a clean install with **default preferences**)."
+#: ../installation.rst:217
+msgid "Remove OpenShot using the method you used to install it. You do not need to delete your projects or media. Preferences and recovery files may remain after uninstalling. If you also want to remove those, first back up any recovery files you need, then see :ref:`preferences_reset_ref` for the settings folder location."
 msgstr ""
 
-#: ../doc/installation.rst:182
+#: ../installation.rst:222
 msgid "Windows"
 msgstr ""
 
-#: ../doc/installation.rst:184
-msgid "Open **Control Panel** from the Start menu"
+#: ../installation.rst:224
+msgid "Open **Settings** from the Start menu"
 msgstr ""
 
-#: ../doc/installation.rst:185
-msgid "Click on **Programs and Features**"
+#: ../installation.rst:225
+msgid "Go to **Apps** and find OpenShot Video Editor"
 msgstr ""
 
-#: ../doc/installation.rst:186
-msgid "Select OpenShot Video Editor, then click **Uninstall**"
+#: ../installation.rst:226
+msgid "Choose **Uninstall** (works for both the Store version and the regular installer)"
 msgstr ""
 
-#: ../doc/installation.rst:191
+#: ../installation.rst:228
+msgid "For a portable installation, delete the folder where you installed OpenShot."
+msgstr ""
+
+#: ../installation.rst:233
 msgid "Open **Finder** and go to **Applications**"
 msgstr ""
 
-#: ../doc/installation.rst:192
+#: ../installation.rst:234
 msgid "Drag the OpenShot Video Editor icon to the **Trash** in the Dock"
 msgstr ""
 
-#: ../doc/installation.rst:193
+#: ../installation.rst:235
 msgid "Right-click **Trash** and choose **Empty Trash**"
 msgstr ""
 
-#: ../doc/installation.rst:196
-msgid "Ubuntu (Linux)"
+#: ../installation.rst:238
+msgid "Linux"
 msgstr ""
 
-#: ../doc/installation.rst:198
-msgid "Open up **Files**"
+#: ../installation.rst:240
+msgid "**Snap:** remove it in your software manager, or run ``sudo snap remove openshot-qt``."
 msgstr ""
 
-#: ../doc/installation.rst:199
-msgid "Locate the ``*.AppImage`` and delete the file"
+#: ../installation.rst:241
+msgid "**AppImage:** delete the ``*.AppImage`` file. If you used AppImageLauncher, choose **Remove AppImage from System**."
 msgstr ""
 
-#: ../doc/installation.rst:200
-msgid "OR click Activities, Right-click on OpenShot Video Editor icon, and choose **Remove AppImage from System**"
+#: ../installation.rst:242
+msgid "**PPA or distribution package:** remove OpenShot in your package manager, or run ``sudo apt remove openshot-qt`` on Ubuntu."
 msgstr ""

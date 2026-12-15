@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:22
+#: ../installation.rst:22
 msgid "Installation"
 msgstr "Встановлення"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:24
+#: ../installation.rst:24
 msgid ""
 "The latest official **stable** version of OpenShot Video Editor for Linux, "
 "Mac, Chrome OS, and Windows can be downloaded from the official download "
@@ -41,72 +41,134 @@ msgstr ""
 "часто містять багато покращень, які ще не випущені у стабільній збірці)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:32
+#: ../installation.rst:32
 msgid "Clean Install"
 msgstr "Чисте встановлення"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:34
+#: ../installation.rst:34
 msgid ""
-"If you are upgrading from a previous version of OpenShot or are experiencing"
-" a crash or error message after launching OpenShot, please see "
-":ref:`preferences_reset_ref` for instructions on clearing the previous "
-"``openshot.settings`` file (for a clean install with **default "
-"preferences**)."
+"Upgrading normally preserves your preferences. If OpenShot fails to launch "
+"or you want to start with **default preferences**, see "
+":ref:`preferences_reset_ref`. A reset is not required for a normal upgrade."
 msgstr ""
-"Якщо ви оновлюєтеся з попередньої версії OpenShot або стикаєтеся з аварійним"
-" завершенням роботи чи повідомленням про помилку після запуску OpenShot, "
-"будь ласка, дивіться :ref:`preferences_reset_ref` для інструкцій щодо "
-"очищення попереднього файлу ``openshot.settings`` (для чистого встановлення "
-"з **стандартними налаштуваннями**)."
+"Оновлення зазвичай зберігає ваші налаштування. Якщо OpenShot не запускається"
+" або ви хочете почати з **налаштувань за замовчуванням**, див. "
+":ref:`preferences_reset_ref`. Скидання не потрібне для звичайного оновлення."
+
+#: ../installation.rst:38
+msgid "Windows (Microsoft Store)"
+msgstr "Windows (Microsoft Store)"
+
+#: ../installation.rst:40
+msgid ""
+"On Windows 10 or 11, open the official `OpenShot Microsoft Store listing "
+"<https://apps.microsoft.com/detail/9P6R2PMH4C04>`_, complete the purchase, "
+"and install OpenShot. Launch it from the Start menu. The Store handles "
+"updates automatically."
+msgstr ""
+"У Windows 10 або 11 відкрийте офіційну сторінку `OpenShot у Microsoft Store "
+"<https://apps.microsoft.com/detail/9P6R2PMH4C04>`_, завершіть покупку та "
+"встановіть OpenShot. Запустіть його з меню Пуск. Магазин автоматично керує "
+"оновленнями."
+
+#: ../installation.rst:44
+msgid ""
+"The Store purchase supports OpenShot development. The free installer below "
+"provides the same editing features."
+msgstr ""
+"Покупка в Магазині підтримує розвиток OpenShot. Безкоштовний інсталятор "
+"нижче надає ті ж функції редагування."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:39
+#: ../installation.rst:47
 msgid "Windows (Installer)"
 msgstr "Windows (Інсталятор)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:41
+#: ../installation.rst:49
 msgid ""
 "Download the Windows installer from the `official download page "
 "<https://www.openshot.org/download/>`_ (the download page contains both "
 "64-bit and 32-bit versions), double click it, and follow the directions on "
 "screen. Once completed, OpenShot will be installed and available in your "
-"Start menu."
+"Start menu. To update, download and run a newer installer."
 msgstr ""
-"Завантажте інсталятор Windows зі `сторінки офіційного завантаження "
-"<https://www.openshot.org/download/>`_ (на сторінці завантаження є версії як"
-" для 64-біт, так і для 32-біт), двічі клацніть його та дотримуйтесь "
-"інструкцій на екрані. Після завершення OpenShot буде встановлено і доступний"
-" у меню «Пуск»."
+"Завантажте інсталятор для Windows з `офіційної сторінки завантаження "
+"<https://www.openshot.org/download/>`_ (сторінка містить версії для 64- та "
+"32-біт), двічі клацніть його та дотримуйтесь інструкцій на екрані. Після "
+"завершення OpenShot буде встановлено і доступний у меню Пуск. Для оновлення "
+"завантажте та запустіть новішу версію інсталятора."
+
+#: ../installation.rst:54
+msgid ""
+"GPU acceleration also requires compatible graphics drivers. Start with the "
+"recommended :ref:`automatic GPU settings <gpu_automatic_selection_ref>`. "
+"Intel users should review :ref:`gpu_intel_compatibility_ref`; multi-GPU "
+"laptops may also need the checks in :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"Апаратне прискорення GPU також вимагає сумісних драйверів графіки. Почніть "
+"із рекомендованих :ref:`автоматичних налаштувань GPU "
+"<gpu_automatic_selection_ref>`. Користувачам Intel слід ознайомитися з "
+":ref:`gpu_intel_compatibility_ref`; ноутбуки з кількома GPU можуть також "
+"потребувати перевірок у :ref:`gpu_hybrid_graphics_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:50
+#: ../installation.rst:62
 msgid "Windows (Portable)"
 msgstr "Windows (Портативна версія)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:52
+#: ../installation.rst:64
 msgid ""
 "If you need to install OpenShot on Windows without Administrator "
 "permissions, we also support a portable installation process. Download the "
 "Windows installer from the `official download page "
 "<https://www.openshot.org/download/>`_, open the command prompt, and type "
-"the following commands:"
+"the following commands. Replace ``OpenShot-installer.exe`` with the name of "
+"the downloaded file:"
 msgstr ""
-"Якщо вам потрібно встановити OpenShot на Windows без прав адміністратора, ми"
-" також підтримуємо портативний спосіб встановлення. Завантажте інсталятор "
-"Windows зі `сторінки офіційного завантаження "
+"Якщо потрібно встановити OpenShot на Windows без прав адміністратора, ми "
+"також підтримуємо портативний спосіб встановлення. Завантажте інсталятор "
+"Windows з `офіційної сторінки завантаження "
 "<https://www.openshot.org/download/>`_, відкрийте командний рядок і введіть "
-"наступні команди:"
+"наступні команди. Замініть ``OpenShot-installer.exe`` на ім’я завантаженого "
+"файлу:"
+
+#: ../installation.rst:74
+msgid ""
+"Choose any writable destination folder, including a USB drive. The installer"
+" creates an empty ``portable`` file beside ``openshot-qt.exe``. On Windows, "
+"OpenShot uses this file to keep settings, recovery files, caches, and other "
+"user data in a ``.openshot_qt`` folder within that installation. Each "
+"portable copy has its own user data, and updating it preserves this folder. "
+"You can also create the empty ``portable`` file manually before launching "
+"OpenShot."
+msgstr ""
+"Виберіть будь-яку папку з правом запису, включно з USB-накопичувачем. "
+"Інсталятор створює порожній файл ``portable`` поруч із ``openshot-qt.exe``. "
+"У Windows OpenShot використовує цей файл для збереження налаштувань, файлів "
+"відновлення, кешів та інших даних користувача у папці ``.openshot_qt`` "
+"всередині цієї установки. Кожна портативна копія має власні дані "
+"користувача, а оновлення зберігає цю папку. Ви також можете створити "
+"порожній файл ``portable`` вручну перед запуском OpenShot."
+
+#: ../installation.rst:81
+msgid ""
+"Existing settings in your home folder are not copied automatically. Project "
+"media and optional external tools still need to be available on the computer"
+" where you run OpenShot. Other platforms retain their normal user-data "
+"locations."
+msgstr ""
+"Існуючі налаштування у вашій домашній папці не копіюються автоматично. "
+"Медіафайли проекту та додаткові зовнішні інструменти все ще повинні бути "
+"доступні на комп’ютері, де ви запускаєте OpenShot. Інші платформи зберігають"
+" свої звичайні розташування користувацьких даних."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:67 ../doc/installation.rst:189
+#: ../installation.rst:88 ../installation.rst:231
 msgid "Mac"
 msgstr "Mac"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:69
+#: ../installation.rst:90
 msgid ""
 "Download the DMG file from the `official download page "
 "<https://www.openshot.org/download/>`_, double click it, and then drag the "
@@ -120,40 +182,74 @@ msgstr ""
 " на спосіб встановлення більшості програм для Mac. Тепер запустіть OpenShot "
 "через `Launchpad` або `Applications` у Finder."
 
-#: ../doc/installation.rst:74
+#: ../installation.rst:95
 msgid ""
 "The current Mac download is built for Intel Macs. On an Apple Silicon Mac, "
 "you can run this Intel version using Rosetta. A native Apple Silicon version"
-" is not currently available."
+" is planned for a future release."
 msgstr ""
 "Поточна версія для Mac створена для Intel Mac. На Apple Silicon Mac ви "
-"можете запускати цю Intel-версію за допомогою Rosetta. Нативна версія для "
-"Apple Silicon наразі недоступна."
+"можете запускати цю Intel-версію за допомогою Rosetta. Рідна версія для "
+"Apple Silicon планується у майбутньому випуску."
+
+#: ../installation.rst:102
+msgid "Linux (Snap)"
+msgstr "Linux (Snap)"
+
+#: ../installation.rst:104
+msgid ""
+"Install the official ``openshot-qt`` package from the `Snap Store "
+"<https://snapcraft.io/openshot-qt>`_, or run the command below. If your "
+"distribution does not include Snap support, first follow the `snapd setup "
+"instructions <https://snapcraft.io/docs/installing-snapd/>`_."
+msgstr ""
+"Встановіть офіційний пакет ``openshot-qt`` з `Snap Store "
+"<https://snapcraft.io/openshot-qt>`_, або виконайте команду нижче. Якщо ваша"
+" дистрибуція не підтримує Snap, спочатку дотримуйтесь `інструкцій з "
+"налаштування snapd <https://snapcraft.io/docs/installing-snapd/>`_."
+
+#: ../installation.rst:112
+msgid ""
+"Launch OpenShot from your applications menu. Snap handles updates "
+"automatically."
+msgstr ""
+"Запустіть OpenShot із меню програм. Snap автоматично керує оновленнями."
+
+#: ../installation.rst:114
+msgid ""
+"If external drives, microphone recording, or webcam capture are unavailable,"
+" enable the corresponding permissions in your software manager. You can also"
+" grant the permissions you need in a terminal:"
+msgstr ""
+"Якщо зовнішні диски, запис з мікрофона або захоплення з вебкамери "
+"недоступні, увімкніть відповідні дозволи у вашому менеджері програмного "
+"забезпечення. Ви також можете надати потрібні дозволи через термінал:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:81
+#: ../installation.rst:124
 msgid "Linux (AppImage)"
 msgstr "Linux (AppImage)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:83
+#: ../installation.rst:126
 msgid ""
 "Most Linux distributions have a version of OpenShot in their software "
 "repositories, which can be installed using your package manager / software "
-"store. However, these packaged versions are often very outdated (be sure to "
-"check the version number: :guilabel:`Help→About OpenShot`). For this reason,"
-" we recommend installing an AppImage from the `official download page "
-"<https://www.openshot.org/download/>`_."
+"store. These versions can differ from the current OpenShot release; check "
+":guilabel:`Help→About OpenShot`. For a portable version you can run without "
+"installing, download an AppImage from the `official download page "
+"<https://www.openshot.org/download/>`_. To update, download a newer "
+"AppImage."
 msgstr ""
 "Більшість дистрибутивів Linux мають версію OpenShot у своїх репозиторіях "
-"програмного забезпечення, яку можна встановити за допомогою менеджера "
-"пакетів або магазину програм. Однак ці пакети часто дуже застарілі "
-"(обов’язково перевірте номер версії: :guilabel:`Довідка→Про OpenShot`). З "
-"цієї причини ми рекомендуємо встановлювати AppImage зі `сторінки офіційного "
-"завантаження <https://www.openshot.org/download/>`_."
+"програмного забезпечення, яку можна встановити через менеджер пакетів або "
+"магазин програм. Ці версії можуть відрізнятися від поточного випуску "
+"OpenShot; перевірте :guilabel:`Довідка→Про OpenShot`. Для портативної "
+"версії, яку можна запускати без встановлення, завантажте AppImage з "
+"`офіційної сторінки завантаження <https://www.openshot.org/download/>`_. Для"
+" оновлення завантажте новішу версію AppImage."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:89
+#: ../installation.rst:132
 msgid ""
 "Once downloaded, right click on the AppImage, choose Properties, and mark "
 "the file as **Executable**. Finally, double click the AppImage to launch "
@@ -172,45 +268,48 @@ msgstr ""
 "<https://github.com/OpenShot/openshot-qt/wiki/AppImage-Installation>`_."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:98
+#: ../installation.rst:141
 msgid "Unable to Launch AppImage?"
 msgstr "Не вдається запустити AppImage?"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:99
+#: ../installation.rst:142
 msgid ""
-"Please verify that the ``libfuse2`` library is installed, which is required "
-"to mount and read an AppImage. On newer versions of Ubuntu (i.e. 22.04+), "
-"``libfuse2`` is not installed by default. You can install it with the "
-"following command:"
+"If an AppImage reports a missing FUSE library, install the FUSE 2 "
+"compatibility library. On Ubuntu 24.04 and newer:"
 msgstr ""
-"Будь ласка, переконайтеся, що бібліотека ``libfuse2`` встановлена, вона "
-"потрібна для монтування та читання AppImage. У новіших версіях Ubuntu "
-"(наприклад, 22.04+) ``libfuse2`` не встановлена за замовчуванням. Ви можете "
-"встановити її за допомогою наступної команди:"
+"Якщо AppImage повідомляє про відсутність бібліотеки FUSE, встановіть сумісну"
+" бібліотеку FUSE 2. На Ubuntu 24.04 і новіших версіях:"
+
+#: ../installation.rst:149
+msgid ""
+"On Ubuntu 22.04, use ``sudo apt install libfuse2``. For other distributions,"
+" see the `AppImage FUSE instructions <https://docs.appimage.org/user-"
+"guide/troubleshooting/fuse.html>`_."
+msgstr ""
+"На Ubuntu 22.04 використовуйте ``sudo apt install libfuse2``. Для інших "
+"дистрибутивів дивіться `інструкції AppImage FUSE "
+"<https://docs.appimage.org/user-guide/troubleshooting/fuse.html>`_."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:108
+#: ../installation.rst:153
 msgid "Install AppImage Launcher"
 msgstr "Встановити AppImage Launcher"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:109
+#: ../installation.rst:154
 msgid ""
 "If you plan on using OpenShot often, you will probably want an integrated "
-"launcher for our AppImage. We recommend using AppImageLauncher, which is the"
-" officially supported way to launch (and manage) AppImage files on your "
-"Linux desktop. If you are on a Debian-based distro (Ubuntu, Mint, etc...), "
-"there is an official AppImageLauncher PPA:"
+"launcher for our AppImage. `AppImageLauncher "
+"<https://github.com/TheAssassin/AppImageLauncher>`_ is an optional tool for "
+"adding AppImages to your applications menu. Follow its installation "
+"instructions for your distribution."
 msgstr ""
-"Якщо ви плануєте часто користуватися OpenShot, вам, ймовірно, знадобиться "
-"інтегрований запуск для нашого AppImage. Ми рекомендуємо використовувати "
-"AppImageLauncher, який є офіційно підтримуваним способом запуску (та "
-"керування) файлів AppImage на вашому робочому столі Linux. Якщо ви "
-"використовуєте дистрибутив на базі Debian (Ubuntu, Mint тощо), існує "
-"офіційний PPA для AppImageLauncher:"
+"Якщо ви плануєте часто використовувати OpenShot, вам, ймовірно, знадобиться "
+"інтегрований лаунчер для нашого AppImage. `AppImageLauncher "
+"<https://github.com/TheAssassin/AppImageLauncher>`_ — це додатковий "
+"інструмент для додавання AppImage у меню програм. Дотримуйтесь інструкцій з "
+"встановлення для вашого дистрибутива."
 
-#: ../doc/installation.rst:120
+#: ../installation.rst:158
 msgid ""
 "For command-line editing and automation, see :ref:`cli_ref`. If "
 "AppImageLauncher shows integration dialogs when using ``--cli``, follow the "
@@ -221,41 +320,44 @@ msgstr ""
 " дотримуйтесь інструкцій щодо змінних середовища в :ref:`cli_appimage_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:125
+#: ../installation.rst:163
 msgid "Linux (PPA)"
 msgstr "Linux (PPA)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:127
+#: ../installation.rst:165
 msgid ""
-"For Debian-based Linux distributions (Ubuntu, Mint, etc...), we also have a "
-"PPA (Personal Package Archive), which adds our official OpenShot software "
-"repository to your package manager, making it possible to install our latest"
-" version, without relying on our AppImages."
+"For supported Ubuntu versions and compatible derivatives such as Linux Mint,"
+" we also have a PPA (Personal Package Archive), which adds our official "
+"OpenShot software repository to your package manager. Check the `PPA's "
+"available packages "
+"<https://launchpad.net/~openshot.developers/+archive/ubuntu/ppa>`_ for your "
+"Ubuntu version; package versions may differ from the AppImage and Snap "
+"releases."
 msgstr ""
-"Для дистрибутивів Linux на базі Debian (Ubuntu, Mint тощо) ми також маємо "
-"PPA (особистий архів пакетів), який додає наш офіційний репозиторій OpenShot"
-" до вашого менеджера пакетів, що дозволяє встановлювати нашу останню версію "
-"без використання AppImage."
+"Для підтримуваних версій Ubuntu та сумісних похідних, таких як Linux Mint, "
+"ми також маємо PPA (Personal Package Archive), який додає офіційний "
+"репозиторій OpenShot у ваш менеджер пакетів. Перевірте `доступні пакети PPA "
+"<https://launchpad.net/~openshot.developers/+archive/ubuntu/ppa>`_ для вашої"
+" версії Ubuntu; версії пакетів можуть відрізнятися від AppImage та Snap."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:132
+#: ../installation.rst:171
 msgid "Stable PPA (Contains only official releases)"
 msgstr "Стабільний PPA (містить лише офіційні релізи)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:141
+#: ../installation.rst:180
 msgid "Daily PPA (Highly experimental and unstable, for testers)"
 msgstr ""
 "Щоденний PPA (дуже експериментальний і нестабільний, для тестувальників)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:150
+#: ../installation.rst:189
 msgid "Chrome OS (Chromebook)"
 msgstr "Chrome OS (Chromebook)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:152
+#: ../installation.rst:191
 msgid ""
 "Chrome OS supports Linux apps, but this feature is off by default. You can "
 "turn it on in *Settings*. Once Linux is enabled, you can install and run "
@@ -270,39 +372,28 @@ msgstr ""
 "вашу систему для успішного запуску OpenShot."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:157
+#: ../installation.rst:196
 msgid "Navigate to *chrome://os-settings/crostini* (Copy/Paste)"
 msgstr "Перейдіть до *chrome://os-settings/crostini* (копіювати/вставити)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:158
-msgid "Under \"Linux (Beta)\" select \"Turn On\". Default values are fine."
-msgstr ""
-"У розділі «Linux (Beta)» виберіть «Увімкнути». Значення за замовчуванням "
-"підходять."
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:160
+#: ../installation.rst:197
 msgid ""
-"When the Terminal appears (i.e. black window), Copy/Paste the following "
-"command:"
+"Under :guilabel:`Linux development environment`, select :guilabel:`Set up`."
 msgstr ""
-"Коли з’явиться Терминал (чорне вікно), скопіюйте/вставте наступну команду:"
+"У розділі :guilabel:`Linux development environment` виберіть :guilabel:`Set "
+"up`."
+
+#: ../installation.rst:198
+msgid "When the Terminal appears, run:"
+msgstr "Коли з’явиться термінал, виконайте:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:160
-msgid ""
-"``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
-msgstr ""
-"``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:163
+#: ../installation.rst:205
 msgid "Previous Versions"
 msgstr "Попередні версії"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:165
+#: ../installation.rst:207
 msgid ""
 "To download old versions of OpenShot Video Editor, you can visit "
 "https://github.com/OpenShot/openshot-qt/tags. Click on the version number "
@@ -318,7 +409,7 @@ msgstr ""
 "інструкцій з встановлення."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:170
+#: ../installation.rst:212
 msgid ""
 "NOTE: Projects (\\*.osp) made with newer versions of OpenShot Video Editor "
 "might not support older versions."
@@ -327,86 +418,267 @@ msgstr ""
 "Editor, можуть не підтримуватися старішими версіями."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:173
+#: ../installation.rst:215
 msgid "Uninstall"
 msgstr "Видалити"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:175
+#: ../installation.rst:217
 msgid ""
-"To fully uninstall OpenShot from your system, you must **manually delete** "
-"the ``.openshot_qt`` folder: ``~/.openshot_qt/`` or "
-"``C:\\Users\\USERNAME\\.openshot_qt\\``, which contains all settings and "
-"files used by OpenShot. Be sure to **backup** any recovery files of your "
-"existing projects first (\\*.osp files). Please see "
-":ref:`preferences_reset_ref` for instructions on clearing the previous "
-"``openshot.settings`` file (for a clean install with **default "
-"preferences**)."
+"Remove OpenShot using the method you used to install it. You do not need to "
+"delete your projects or media. Preferences and recovery files may remain "
+"after uninstalling. If you also want to remove those, first back up any "
+"recovery files you need, then see :ref:`preferences_reset_ref` for the "
+"settings folder location."
 msgstr ""
-"Щоб повністю видалити OpenShot із вашої системи, потрібно **вручну "
-"видалити** папку ``.openshot_qt``: ``~/.openshot_qt/`` або "
-"``C:\\Users\\USERNAME\\.openshot_qt\\``, яка містить усі налаштування та "
-"файли, що використовуються OpenShot. Обов’язково **створіть резервну копію**"
-" будь-яких файлів відновлення ваших існуючих проєктів (файли \\*.osp). Будь "
-"ласка, дивіться :ref:`preferences_reset_ref` для інструкцій щодо очищення "
-"попереднього файлу ``openshot.settings`` (для чистої інсталяції з "
-"**налаштуваннями за замовчуванням**)."
+"Видаліть OpenShot тим способом, яким ви його встановлювали. Вам не потрібно "
+"видаляти ваші проекти чи медіафайли. Після видалення можуть залишитися файли"
+" налаштувань і відновлення. Якщо ви хочете їх також видалити, спочатку "
+"зробіть резервну копію потрібних файлів відновлення, а потім дивіться "
+":ref:`preferences_reset_ref` для розташування папки налаштувань."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:182
+#: ../installation.rst:222
 msgid "Windows"
 msgstr "Windows"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:184
-msgid "Open **Control Panel** from the Start menu"
-msgstr "Відкрийте **Панель керування** через меню Пуск"
+#: ../installation.rst:224
+msgid "Open **Settings** from the Start menu"
+msgstr "Відкрийте **Налаштування** через меню Пуск"
+
+#: ../installation.rst:225
+msgid "Go to **Apps** and find OpenShot Video Editor"
+msgstr "Перейдіть до **Програми** та знайдіть OpenShot Video Editor"
+
+#: ../installation.rst:226
+msgid ""
+"Choose **Uninstall** (works for both the Store version and the regular "
+"installer)"
+msgstr ""
+"Виберіть **Видалити** (працює як для версії зі Store, так і для звичайного "
+"інсталятора)"
+
+#: ../installation.rst:228
+msgid ""
+"For a portable installation, delete the folder where you installed OpenShot."
+msgstr ""
+"Для портативної інсталяції видаліть папку, куди ви встановили OpenShot."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:185
-msgid "Click on **Programs and Features**"
-msgstr "Клацніть на **Програми та компоненти**"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:186
-msgid "Select OpenShot Video Editor, then click **Uninstall**"
-msgstr "Виберіть OpenShot Video Editor, потім натисніть **Видалити**"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:191
+#: ../installation.rst:233
 msgid "Open **Finder** and go to **Applications**"
 msgstr "Відкрийте **Finder** і перейдіть до **Програми**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:192
+#: ../installation.rst:234
 msgid "Drag the OpenShot Video Editor icon to the **Trash** in the Dock"
 msgstr "Перетягніть іконку OpenShot Video Editor у **Кошик** на Dock"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:193
+#: ../installation.rst:235
 msgid "Right-click **Trash** and choose **Empty Trash**"
 msgstr "Клацніть правою кнопкою на **Кошик** і виберіть **Очистити кошик**"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:196
-msgid "Ubuntu (Linux)"
-msgstr "Ubuntu (Linux)"
+#: ../installation.rst:238
+msgid "Linux"
+msgstr "Linux"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:198
-msgid "Open up **Files**"
-msgstr "Відкрийте **Файли**"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:199
-msgid "Locate the ``*.AppImage`` and delete the file"
-msgstr "Знайдіть файл ``*.AppImage`` і видаліть його"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:200
+#: ../installation.rst:240
 msgid ""
-"OR click Activities, Right-click on OpenShot Video Editor icon, and choose "
-"**Remove AppImage from System**"
+"**Snap:** remove it in your software manager, or run ``sudo snap remove "
+"openshot-qt``."
 msgstr ""
-"АБО натисніть Activities, клацніть правою кнопкою на іконці OpenShot Video "
-"Editor і виберіть **Видалити AppImage із системи**"
+"**Snap:** видаліть через менеджер програм або виконайте ``sudo snap remove "
+"openshot-qt``."
+
+#: ../installation.rst:241
+msgid ""
+"**AppImage:** delete the ``*.AppImage`` file. If you used AppImageLauncher, "
+"choose **Remove AppImage from System**."
+msgstr ""
+"**AppImage:** видаліть файл ``*.AppImage``. Якщо ви використовували "
+"AppImageLauncher, виберіть **Remove AppImage from System**."
+
+#: ../installation.rst:242
+msgid ""
+"**PPA or distribution package:** remove OpenShot in your package manager, or"
+" run ``sudo apt remove openshot-qt`` on Ubuntu."
+msgstr ""
+"**PPA або пакет дистрибутива:** видаліть OpenShot через менеджер пакетів або"
+" виконайте ``sudo apt remove openshot-qt`` на Ubuntu."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you are upgrading from a previous version of OpenShot or are experiencing"
+#~ " a crash or error message after launching OpenShot, please see "
+#~ ":ref:`preferences_reset_ref` for instructions on clearing the previous "
+#~ "``openshot.settings`` file (for a clean install with **default "
+#~ "preferences**)."
+#~ msgstr ""
+#~ "Якщо ви оновлюєтеся з попередньої версії OpenShot або стикаєтеся з аварійним"
+#~ " завершенням роботи чи повідомленням про помилку після запуску OpenShot, "
+#~ "будь ласка, дивіться :ref:`preferences_reset_ref` для інструкцій щодо "
+#~ "очищення попереднього файлу ``openshot.settings`` (для чистого встановлення "
+#~ "з **стандартними налаштуваннями**)."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Download the Windows installer from the `official download page "
+#~ "<https://www.openshot.org/download/>`_ (the download page contains both "
+#~ "64-bit and 32-bit versions), double click it, and follow the directions on "
+#~ "screen. Once completed, OpenShot will be installed and available in your "
+#~ "Start menu."
+#~ msgstr ""
+#~ "Завантажте інсталятор Windows зі `сторінки офіційного завантаження "
+#~ "<https://www.openshot.org/download/>`_ (на сторінці завантаження є версії як"
+#~ " для 64-біт, так і для 32-біт), двічі клацніть його та дотримуйтесь "
+#~ "інструкцій на екрані. Після завершення OpenShot буде встановлено і доступний"
+#~ " у меню «Пуск»."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you need to install OpenShot on Windows without Administrator "
+#~ "permissions, we also support a portable installation process. Download the "
+#~ "Windows installer from the `official download page "
+#~ "<https://www.openshot.org/download/>`_, open the command prompt, and type "
+#~ "the following commands:"
+#~ msgstr ""
+#~ "Якщо вам потрібно встановити OpenShot на Windows без прав адміністратора, ми"
+#~ " також підтримуємо портативний спосіб встановлення. Завантажте інсталятор "
+#~ "Windows зі `сторінки офіційного завантаження "
+#~ "<https://www.openshot.org/download/>`_, відкрийте командний рядок і введіть "
+#~ "наступні команди:"
+
+#~ msgid ""
+#~ "The current Mac download is built for Intel Macs. On an Apple Silicon Mac, "
+#~ "you can run this Intel version using Rosetta. A native Apple Silicon version"
+#~ " is not currently available."
+#~ msgstr ""
+#~ "Поточна версія для Mac створена для Intel Mac. На Apple Silicon Mac ви "
+#~ "можете запускати цю Intel-версію за допомогою Rosetta. Нативна версія для "
+#~ "Apple Silicon наразі недоступна."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Most Linux distributions have a version of OpenShot in their software "
+#~ "repositories, which can be installed using your package manager / software "
+#~ "store. However, these packaged versions are often very outdated (be sure to "
+#~ "check the version number: :guilabel:`Help→About OpenShot`). For this reason,"
+#~ " we recommend installing an AppImage from the `official download page "
+#~ "<https://www.openshot.org/download/>`_."
+#~ msgstr ""
+#~ "Більшість дистрибутивів Linux мають версію OpenShot у своїх репозиторіях "
+#~ "програмного забезпечення, яку можна встановити за допомогою менеджера "
+#~ "пакетів або магазину програм. Однак ці пакети часто дуже застарілі "
+#~ "(обов’язково перевірте номер версії: :guilabel:`Довідка→Про OpenShot`). З "
+#~ "цієї причини ми рекомендуємо встановлювати AppImage зі `сторінки офіційного "
+#~ "завантаження <https://www.openshot.org/download/>`_."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please verify that the ``libfuse2`` library is installed, which is required "
+#~ "to mount and read an AppImage. On newer versions of Ubuntu (i.e. 22.04+), "
+#~ "``libfuse2`` is not installed by default. You can install it with the "
+#~ "following command:"
+#~ msgstr ""
+#~ "Будь ласка, переконайтеся, що бібліотека ``libfuse2`` встановлена, вона "
+#~ "потрібна для монтування та читання AppImage. У новіших версіях Ubuntu "
+#~ "(наприклад, 22.04+) ``libfuse2`` не встановлена за замовчуванням. Ви можете "
+#~ "встановити її за допомогою наступної команди:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you plan on using OpenShot often, you will probably want an integrated "
+#~ "launcher for our AppImage. We recommend using AppImageLauncher, which is the"
+#~ " officially supported way to launch (and manage) AppImage files on your "
+#~ "Linux desktop. If you are on a Debian-based distro (Ubuntu, Mint, etc...), "
+#~ "there is an official AppImageLauncher PPA:"
+#~ msgstr ""
+#~ "Якщо ви плануєте часто користуватися OpenShot, вам, ймовірно, знадобиться "
+#~ "інтегрований запуск для нашого AppImage. Ми рекомендуємо використовувати "
+#~ "AppImageLauncher, який є офіційно підтримуваним способом запуску (та "
+#~ "керування) файлів AppImage на вашому робочому столі Linux. Якщо ви "
+#~ "використовуєте дистрибутив на базі Debian (Ubuntu, Mint тощо), існує "
+#~ "офіційний PPA для AppImageLauncher:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "For Debian-based Linux distributions (Ubuntu, Mint, etc...), we also have a "
+#~ "PPA (Personal Package Archive), which adds our official OpenShot software "
+#~ "repository to your package manager, making it possible to install our latest"
+#~ " version, without relying on our AppImages."
+#~ msgstr ""
+#~ "Для дистрибутивів Linux на базі Debian (Ubuntu, Mint тощо) ми також маємо "
+#~ "PPA (особистий архів пакетів), який додає наш офіційний репозиторій OpenShot"
+#~ " до вашого менеджера пакетів, що дозволяє встановлювати нашу останню версію "
+#~ "без використання AppImage."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Under \"Linux (Beta)\" select \"Turn On\". Default values are fine."
+#~ msgstr ""
+#~ "У розділі «Linux (Beta)» виберіть «Увімкнути». Значення за замовчуванням "
+#~ "підходять."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "When the Terminal appears (i.e. black window), Copy/Paste the following "
+#~ "command:"
+#~ msgstr ""
+#~ "Коли з’явиться Терминал (чорне вікно), скопіюйте/вставте наступну команду:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
+#~ msgstr ""
+#~ "``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "To fully uninstall OpenShot from your system, you must **manually delete** "
+#~ "the ``.openshot_qt`` folder: ``~/.openshot_qt/`` or "
+#~ "``C:\\Users\\USERNAME\\.openshot_qt\\``, which contains all settings and "
+#~ "files used by OpenShot. Be sure to **backup** any recovery files of your "
+#~ "existing projects first (\\*.osp files). Please see "
+#~ ":ref:`preferences_reset_ref` for instructions on clearing the previous "
+#~ "``openshot.settings`` file (for a clean install with **default "
+#~ "preferences**)."
+#~ msgstr ""
+#~ "Щоб повністю видалити OpenShot із вашої системи, потрібно **вручну "
+#~ "видалити** папку ``.openshot_qt``: ``~/.openshot_qt/`` або "
+#~ "``C:\\Users\\USERNAME\\.openshot_qt\\``, яка містить усі налаштування та "
+#~ "файли, що використовуються OpenShot. Обов’язково **створіть резервну копію**"
+#~ " будь-яких файлів відновлення ваших існуючих проєктів (файли \\*.osp). Будь "
+#~ "ласка, дивіться :ref:`preferences_reset_ref` для інструкцій щодо очищення "
+#~ "попереднього файлу ``openshot.settings`` (для чистої інсталяції з "
+#~ "**налаштуваннями за замовчуванням**)."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Open **Control Panel** from the Start menu"
+#~ msgstr "Відкрийте **Панель керування** через меню Пуск"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Click on **Programs and Features**"
+#~ msgstr "Клацніть на **Програми та компоненти**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Select OpenShot Video Editor, then click **Uninstall**"
+#~ msgstr "Виберіть OpenShot Video Editor, потім натисніть **Видалити**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Ubuntu (Linux)"
+#~ msgstr "Ubuntu (Linux)"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Open up **Files**"
+#~ msgstr "Відкрийте **Файли**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Locate the ``*.AppImage`` and delete the file"
+#~ msgstr "Знайдіть файл ``*.AppImage`` і видаліть його"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OR click Activities, Right-click on OpenShot Video Editor icon, and choose "
+#~ "**Remove AppImage from System**"
+#~ msgstr ""
+#~ "АБО натисніть Activities, клацніть правою кнопкою на іконці OpenShot Video "
+#~ "Editor і виберіть **Видалити AppImage із системи**"

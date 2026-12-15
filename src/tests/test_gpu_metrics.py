@@ -60,6 +60,31 @@ class GpuMetricTests(unittest.TestCase):
         self.assertEqual(diagnostics.previews[7]['native_draws'], 0)
         native.ResetGpuMetrics.assert_called_with(False)
 
+    def test_active_gpu_name_shows_in_indicator_tooltip_and_inspector(self):
+        native = SimpleNamespace(GpuMetricsSnapshot=Mock(return_value=json.dumps({})))
+        diagnostics = SimpleNamespace(snapshot=lambda: dict(previews=[], selected='Example GPU'))
+        measurements = GpuMeasurements(native, diagnostics)
+        self.assertEqual(measurements.snapshot()['device'], 'Example GPU')
+        self.assertEqual(measurements.snapshot(True)['device'], 'Example GPU')
+        widget = GpuSegments()
+        widget.set_snapshot(measurements.snapshot())
+        self.assertEqual(widget.toolTip().splitlines()[1], 'GPU: Example GPU')
+        widget.close()
+        dock = GpuMetricsDock(measurements, lambda text: text)
+        try:
+            self.assertEqual(dock.device.text(), 'Example GPU')
+            self.assertFalse(dock.device.isHidden())
+            # Before Vulkan picks a device there is no name to show.
+            diagnostics.snapshot = lambda: dict(previews=[], selected='')
+            dock.refresh()
+            self.assertTrue(dock.device.isHidden())
+            widget = GpuSegments()
+            widget.set_snapshot(measurements.snapshot())
+            self.assertNotIn('GPU:', widget.toolTip())
+            widget.close()
+        finally:
+            dock.close()
+
     def test_inspector_updates_live_encoding_without_timeline_playback(self):
         measurements = Mock()
         measurements.snapshot.return_value = {"encode_gpu": 12, "uploads": 12}

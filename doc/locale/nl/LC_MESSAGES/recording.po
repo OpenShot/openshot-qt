@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: 2026-08-30 16:50-0500\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../doc/recording.rst:23
+#: ../recording.rst:23
 msgid "Recording"
 msgstr "Opname"
 
-#: ../doc/recording.rst:25
+#: ../recording.rst:25
 msgid ""
 "OpenShot can record a microphone, the desktop, and a webcam directly into "
 "the current project. You can enable one source or combine several in a "
@@ -36,7 +36,7 @@ msgstr ""
 " microfoonvolume aan te passen, een webcam bij te snijden of de schermopname"
 " afzonderlijk te bewerken."
 
-#: ../doc/recording.rst:29
+#: ../recording.rst:29
 msgid ""
 "Open the dedicated layout with :guilabel:`View → Recording View`, or show "
 "only the dock with :guilabel:`View → Docks → Recording`."
@@ -44,26 +44,26 @@ msgstr ""
 "Open de speciale lay-out met :guilabel:`Beeld → Opnameweergave`, of toon "
 "alleen het dock met :guilabel:`Beeld → Docks → Opname`."
 
-#: ../doc/recording.rst:-1
+#: ../recording.rst:-1
 msgid "OpenShot Recording View with the microphone source selected by default"
 msgstr "OpenShot Opnameweergave met standaard de microfoonbron geselecteerd"
 
-#: ../doc/recording.rst:36
+#: ../recording.rst:36
 msgid "Quick Start"
 msgstr "Snelle Start"
 
-#: ../doc/recording.rst:38
+#: ../recording.rst:38
 msgid ""
 "Move the timeline playhead to the point where the recording should begin."
 msgstr ""
 "Verplaats de afspeelkop op de tijdlijn naar het punt waar de opname moet "
 "beginnen."
 
-#: ../doc/recording.rst:39
+#: ../recording.rst:39
 msgid "Open :guilabel:`View → Recording View`."
 msgstr "Open :guilabel:`Beeld → Opnameweergave`."
 
-#: ../doc/recording.rst:40
+#: ../recording.rst:40
 msgid ""
 "Enable :guilabel:`Mic`, :guilabel:`Screen`, :guilabel:`Webcam`, or any "
 "combination of them."
@@ -71,7 +71,7 @@ msgstr ""
 "Schakel :guilabel:`Mic`, :guilabel:`Scherm`, :guilabel:`Webcam` in, of een "
 "combinatie daarvan."
 
-#: ../doc/recording.rst:41
+#: ../recording.rst:41
 msgid ""
 "Select the destination :guilabel:`Track`. Multiple sources use adjacent "
 "tracks automatically. Select :guilabel:`No Track` to add completed "
@@ -85,7 +85,7 @@ msgstr ""
 " previews of clips op de tijdlijn te maken. Kies of de "
 "tijdlijn-:guilabel:`Preview` moet afspelen tijdens Mic- of Webcam-opname."
 
-#: ../doc/recording.rst:44
+#: ../recording.rst:44
 msgid ""
 "Open each source's :guilabel:`Advanced` section and verify its device and "
 "quality options."
@@ -93,7 +93,7 @@ msgstr ""
 "Open de :guilabel:`Geavanceerd` sectie van elke bron en controleer de "
 "apparaat- en kwaliteitsopties."
 
-#: ../doc/recording.rst:45
+#: ../recording.rst:45
 msgid ""
 "Click :guilabel:`Start Recording`. Perform the narration or action you want "
 "to capture."
@@ -101,7 +101,7 @@ msgstr ""
 "Klik op :guilabel:`Start Opname`. Voer de vertelling of actie uit die je "
 "wilt vastleggen."
 
-#: ../doc/recording.rst:46
+#: ../recording.rst:46
 msgid ""
 "Click :guilabel:`Stop Recording`, either in the dock or from the recording "
 "status control."
@@ -109,7 +109,7 @@ msgstr ""
 "Klik op :guilabel:`Stop Opname`, in het dock of via de opname-"
 "statusbediening."
 
-#: ../doc/recording.rst:47
+#: ../recording.rst:47
 msgid ""
 "Wait briefly while OpenShot finishes the files. They are imported into "
 ":guilabel:`Project Files` and, unless :guilabel:`No Track` is selected, "
@@ -119,11 +119,11 @@ msgstr ""
 ":guilabel:`Projectbestanden` en, tenzij :guilabel:`Geen Track` is "
 "geselecteerd, op de tijdlijn geplaatst."
 
-#: ../doc/recording.rst:51
+#: ../recording.rst:51
 msgid "Quick Audio Commentary"
 msgstr "Snelle Audio Commentaar"
 
-#: ../doc/recording.rst:53
+#: ../recording.rst:53
 msgid ""
 "To begin commentary at an existing clip, right-click the clip and choose "
 ":guilabel:`Audio → Record`. OpenShot moves the playhead to the clip's first "
@@ -142,11 +142,11 @@ msgstr ""
 "blijft het algemene toegangspunt voor scherm-, webcam-, microfoon- en "
 "gecombineerde opnamesessies."
 
-#: ../doc/recording.rst:60
+#: ../recording.rst:60
 msgid "Recording Sources"
 msgstr "Opnamebronnen"
 
-#: ../doc/recording.rst:62
+#: ../recording.rst:62
 msgid ""
 "The source cards at the top of the dock can be enabled independently. An "
 "unavailable card indicates that the required device, operating-system "
@@ -157,76 +157,76 @@ msgstr ""
 "service van het besturingssysteem of een libopenshot-functie niet is "
 "gedetecteerd."
 
-#: ../doc/recording.rst:65
+#: ../recording.rst:65
 msgid "Recorded sources and outputs"
 msgstr "Opgenomen bronnen en uitvoer"
 
-#: ../doc/recording.rst:69 ../doc/recording.rst:107
+#: ../recording.rst:69 ../recording.rst:107
 msgid "Source"
 msgstr "Bron"
 
-#: ../doc/recording.rst:70
+#: ../recording.rst:70
 msgid "Recorded File"
 msgstr "Opgenomen Bestand"
 
-#: ../doc/recording.rst:71
+#: ../recording.rst:71
 msgid "Audio"
 msgstr "Audio"
 
-#: ../doc/recording.rst:72
+#: ../recording.rst:72
 msgid "Typical Use"
 msgstr "Typisch Gebruik"
 
-#: ../doc/recording.rst:73 ../doc/recording.rst:111 ../doc/recording.rst:272
+#: ../recording.rst:73 ../recording.rst:111 ../recording.rst:272
 msgid "Mic"
 msgstr "Mic"
 
-#: ../doc/recording.rst:74
+#: ../recording.rst:74
 msgid "``Mic-<timestamp>``"
 msgstr "``Mic-<timestamp>``"
 
-#: ../doc/recording.rst:75
+#: ../recording.rst:75
 msgid "Microphone only"
 msgstr "Alleen microfoon"
 
-#: ../doc/recording.rst:76
+#: ../recording.rst:76
 msgid "Narration, voice-over, commentary, or interviews."
 msgstr "Vertelling, voice-over, commentaar of interviews."
 
-#: ../doc/recording.rst:77 ../doc/recording.rst:110 ../doc/recording.rst:194
-#: ../doc/recording.rst:275
+#: ../recording.rst:77 ../recording.rst:110 ../recording.rst:194
+#: ../recording.rst:275
 msgid "Screen"
 msgstr "Scherm"
 
-#: ../doc/recording.rst:78
+#: ../recording.rst:78
 msgid "``Screen-<timestamp>.mp4``"
 msgstr "``Screen-<timestamp>.mp4``"
 
-#: ../doc/recording.rst:79
+#: ../recording.rst:79
 msgid "Optional system audio"
 msgstr "Optionele systeemgeluid"
 
-#: ../doc/recording.rst:80
+#: ../recording.rst:80
 msgid "Tutorials, demonstrations, presentations, or games."
 msgstr "Tutorials, demonstraties, presentaties of games."
 
-#: ../doc/recording.rst:81 ../doc/recording.rst:109
+#: ../recording.rst:81 ../recording.rst:109
 msgid "Webcam"
 msgstr "Webcam"
 
-#: ../doc/recording.rst:82
+#: ../recording.rst:82
 msgid "``Webcam-<timestamp>.mp4``"
 msgstr "``Webcam-<timestamp>.mp4``"
 
-#: ../doc/recording.rst:83
+#: ../recording.rst:83
 msgid "No audio"
 msgstr "Geen audio"
 
-#: ../doc/recording.rst:84
+#: ../recording.rst:84
 msgid "Presenter video or a picture-in-picture camera."
 msgstr "Presentatorvideo of een picture-in-picture camera."
 
-#: ../doc/recording.rst:86
+#: ../recording.rst:86
 msgid ""
 "When Mic and Screen are enabled together, microphone audio is kept in its "
 "own file while system audio is embedded in the screen video. This separation"
@@ -241,11 +241,11 @@ msgstr ""
 "tijdens het bewerken. Webcamvideo heeft geen audio, om een dubbele "
 "microfoontrack en echo te voorkomen."
 
-#: ../doc/recording.rst:91
+#: ../recording.rst:91
 msgid "Live Feedback and Timeline Placement"
 msgstr "Live Feedback en Tijdlijnplaatsing"
 
-#: ../doc/recording.rst:93
+#: ../recording.rst:93
 msgid ""
 "The microphone meter responds before and during recording, which helps "
 "confirm that the selected input is working. During recording, OpenShot draws"
@@ -257,7 +257,7 @@ msgstr ""
 "tijdelijke clip en live microfoongolfvorm op de tijdlijn. De voltooide "
 "bestanden vervangen deze previews nadat de opname stopt."
 
-#: ../doc/recording.rst:97
+#: ../recording.rst:97
 msgid ""
 "Select :guilabel:`No Track` in the Track list when you want to capture media"
 " without adding live objects or completed clips to the timeline. The "
@@ -272,7 +272,7 @@ msgstr ""
 " de tijdlijn toe te voegen. Dit is handig bij het opnemen van meerdere takes"
 " voordat je kiest welke je wilt bewerken."
 
-#: ../doc/recording.rst:101
+#: ../recording.rst:101
 msgid ""
 "All enabled sources start at the same timeline position. OpenShot stacks "
 "them in a useful compositing order:"
@@ -280,27 +280,27 @@ msgstr ""
 "Alle ingeschakelde bronnen starten op dezelfde positie in de tijdlijn. "
 "OpenShot stapelt ze in een nuttige compositievolgorde:"
 
-#: ../doc/recording.rst:103
+#: ../recording.rst:103
 msgid "Default source stack"
 msgstr "Standaard bronstapel"
 
-#: ../doc/recording.rst:107
+#: ../recording.rst:107
 msgid "Placement"
 msgstr "Plaatsing"
 
-#: ../doc/recording.rst:109
+#: ../recording.rst:109
 msgid "Highest assigned track, so a corner camera appears on top."
 msgstr "Hoogst toegewezen track, zodat een camerahoek bovenaan verschijnt."
 
-#: ../doc/recording.rst:110
+#: ../recording.rst:110
 msgid "Below the webcam and above microphone audio."
 msgstr "Onder de webcam en boven het microfoongeluid."
 
-#: ../doc/recording.rst:111
+#: ../recording.rst:111
 msgid "Lowest assigned track because it contains audio only."
 msgstr "Laagst toegewezen track omdat deze alleen audio bevat."
 
-#: ../doc/recording.rst:114
+#: ../recording.rst:114
 msgid ""
 "If there are not enough tracks below the selected track, OpenShot creates or"
 " selects additional tracks as needed. Recordings are also added to "
@@ -312,11 +312,11 @@ msgstr ""
 "toegevoegd aan :guilabel:`Projectbestanden`, zodat ze opnieuw gebruikt "
 "kunnen worden, zelfs als je hun eerste tijdlijnclips verwijdert."
 
-#: ../doc/recording.rst:119
+#: ../recording.rst:119
 msgid "Timeline Preview During Recording"
 msgstr "Tijdlijnvoorbeeld tijdens opname"
 
-#: ../doc/recording.rst:121
+#: ../recording.rst:121
 msgid ""
 "The :guilabel:`Preview` control beside :guilabel:`Track` can play the "
 "project from the current playhead while a Mic, Webcam, or combined Mic + "
@@ -330,49 +330,49 @@ msgstr ""
 " voice-overs, commentaar en reactievideo's. Het stoppen van de opname stopt "
 "ook de tijdlijnweergave als de recorder deze gestart heeft."
 
-#: ../doc/recording.rst:125
+#: ../recording.rst:125
 msgid "Preview options"
 msgstr "Voorbeeldopties"
 
-#: ../doc/recording.rst:129 ../doc/recording.rst:152 ../doc/recording.rst:192
-#: ../doc/recording.rst:242
+#: ../recording.rst:129 ../recording.rst:152 ../recording.rst:192
+#: ../recording.rst:242
 msgid "Option"
 msgstr "Optie"
 
-#: ../doc/recording.rst:129
+#: ../recording.rst:129
 msgid "Behavior"
 msgstr "Gedrag"
 
-#: ../doc/recording.rst:131
+#: ../recording.rst:131
 msgid "Off"
 msgstr "Uit"
 
-#: ../doc/recording.rst:131
+#: ../recording.rst:131
 msgid "Records without starting timeline playback."
 msgstr "Neemt op zonder de tijdlijnweergave te starten."
 
-#: ../doc/recording.rst:132
+#: ../recording.rst:132
 msgid "Full"
 msgstr "Volledig"
 
-#: ../doc/recording.rst:132
+#: ../recording.rst:132
 msgid "Plays the timeline using the normal preview resolution."
 msgstr "Speelt de tijdlijn af met de normale voorbeeldresolutie."
 
-#: ../doc/recording.rst:133
+#: ../recording.rst:133
 msgid "Half"
 msgstr "Half"
 
-#: ../doc/recording.rst:133
+#: ../recording.rst:133
 msgid "Reduces preview rendering resolution to improve recording performance."
 msgstr ""
 "Vermindert de voorbeeldresolutie om de opnameprestaties te verbeteren."
 
-#: ../doc/recording.rst:134
+#: ../recording.rst:134
 msgid "Quarter"
 msgstr "Kwart"
 
-#: ../doc/recording.rst:134
+#: ../recording.rst:134
 msgid ""
 "Uses the lowest preview resolution for demanding projects or slower "
 "computers."
@@ -380,7 +380,7 @@ msgstr ""
 "Gebruikt de laagste voorbeeldresolutie voor veeleisende projecten of "
 "langzamere computers."
 
-#: ../doc/recording.rst:137
+#: ../recording.rst:137
 msgid ""
 "Preview resolution changes only the temporary OpenShot preview. It does not "
 "reduce the resolution or quality of the recorded Mic or Webcam files. Use "
@@ -397,11 +397,11 @@ msgstr ""
 ":guilabel:`Uit` en uitgeschakeld; het deselecteren van Scherm herstelt de "
 "vorige keuze."
 
-#: ../doc/recording.rst:143
+#: ../recording.rst:143
 msgid "Microphone Recording"
 msgstr "Microfoonopname"
 
-#: ../doc/recording.rst:145
+#: ../recording.rst:145
 msgid ""
 "Enable :guilabel:`Mic` to record narration as a separate audio file. Use the"
 " Mono/Stereo control beside the level meter for the common channel choice, "
@@ -412,69 +412,69 @@ msgstr ""
 "gebruikelijke kanaalkeuze en open :guilabel:`Geavanceerd` voor alle "
 "instellingen."
 
-#: ../doc/recording.rst:148
+#: ../recording.rst:148
 msgid "Microphone options"
 msgstr "Microfoonopties"
 
-#: ../doc/recording.rst:152
+#: ../recording.rst:152
 msgid "Typical Default"
 msgstr "Typische standaard"
 
-#: ../doc/recording.rst:152 ../doc/recording.rst:175 ../doc/recording.rst:192
-#: ../doc/recording.rst:242
+#: ../recording.rst:152 ../recording.rst:175 ../recording.rst:192
+#: ../recording.rst:242
 msgid "Description"
 msgstr "Beschrijving"
 
-#: ../doc/recording.rst:154 ../doc/recording.rst:244
+#: ../recording.rst:154 ../recording.rst:244
 msgid "Input"
 msgstr "Invoer"
 
-#: ../doc/recording.rst:154
+#: ../recording.rst:154
 msgid "System input"
 msgstr "Systeeminvoer"
 
-#: ../doc/recording.rst:154
+#: ../recording.rst:154
 msgid "Selects the microphone or audio-input device."
 msgstr "Selecteert de microfoon of audio-invoerapparaat."
 
-#: ../doc/recording.rst:155
+#: ../recording.rst:155
 msgid "Format"
 msgstr "Formaat"
 
-#: ../doc/recording.rst:155
+#: ../recording.rst:155
 msgid "FLAC"
 msgstr "FLAC"
 
-#: ../doc/recording.rst:155
+#: ../recording.rst:155
 msgid ""
 "Chooses WAV, FLAC, or MP3. FLAC is lossless with smaller files than WAV."
 msgstr ""
 "Kiest WAV, FLAC of MP3. FLAC is verliesvrij met kleinere bestanden dan WAV."
 
-#: ../doc/recording.rst:156
+#: ../recording.rst:156
 msgid "Sample Rate"
 msgstr "Bemonsteringsfrequentie"
 
-#: ../doc/recording.rst:156
+#: ../recording.rst:156
 msgid "48000 Hz"
 msgstr "48000 Hz"
 
-#: ../doc/recording.rst:156
+#: ../recording.rst:156
 msgid ""
 "Sets the recording sample rate. Match the device and project when possible."
 msgstr ""
 "Stelt de opnamebemonsteringsfrequentie in. Stem het apparaat en project af "
 "indien mogelijk."
 
-#: ../doc/recording.rst:157
+#: ../recording.rst:157
 msgid "Channels"
 msgstr "Kanalen"
 
-#: ../doc/recording.rst:157
+#: ../recording.rst:157
 msgid "Mono"
 msgstr "Mono"
 
-#: ../doc/recording.rst:157
+#: ../recording.rst:157
 msgid ""
 "Records one or two input channels. Mono is usually best for one microphone."
 msgstr ""
@@ -482,7 +482,7 @@ msgstr ""
 "microfoon."
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/recording.rst:160
+#: ../recording.rst:160
 msgid ""
 "Aim for a healthy meter response without clipping. A quiet waveform should "
 "remain visually quiet; OpenShot no longer normalizes every newly generated "
@@ -500,35 +500,35 @@ msgstr ""
 "Tijdbalk → Golfvormmonsters (per seconde)`. Zie :ref:`clip_presets_ref` voor"
 " golfvormweergave en audiovolume-instellingen na opname."
 
-#: ../doc/recording.rst:167
+#: ../recording.rst:167
 msgid "Screen Recording"
 msgstr "Schermopname"
 
-#: ../doc/recording.rst:169
+#: ../recording.rst:169
 msgid "Enable :guilabel:`Screen`, then choose a capture mode:"
 msgstr "Schakel :guilabel:`Scherm` in en kies vervolgens een opname-modus:"
 
-#: ../doc/recording.rst:171
+#: ../recording.rst:171
 msgid "Screen capture modes"
 msgstr "Schermopnamemodi"
 
-#: ../doc/recording.rst:175
+#: ../recording.rst:175
 msgid "Mode"
 msgstr "Modus"
 
-#: ../doc/recording.rst:177
+#: ../recording.rst:177
 msgid "Full Screen"
 msgstr "Volledig scherm"
 
-#: ../doc/recording.rst:177
+#: ../recording.rst:177
 msgid "Captures the selected display or combined desktop area."
 msgstr "Neemt het geselecteerde scherm of gecombineerde bureaubladgebied op."
 
-#: ../doc/recording.rst:178
+#: ../recording.rst:178
 msgid "Window"
 msgstr "Venster"
 
-#: ../doc/recording.rst:178
+#: ../recording.rst:178
 msgid ""
 "Click a window to capture its bounds. Availability and exact behavior depend"
 " on the platform."
@@ -536,11 +536,11 @@ msgstr ""
 "Klik op een venster om de grenzen ervan op te nemen. Beschikbaarheid en "
 "exact gedrag zijn afhankelijk van het platform."
 
-#: ../doc/recording.rst:179
+#: ../recording.rst:179
 msgid "Region"
 msgstr "Regio"
 
-#: ../doc/recording.rst:179
+#: ../recording.rst:179
 msgid ""
 "Drag or select a rectangular desktop area. Availability depends on the "
 "platform."
@@ -548,7 +548,7 @@ msgstr ""
 "Sleep of selecteer een rechthoekig bureaubladgebied. Beschikbaarheid hangt "
 "af van het platform."
 
-#: ../doc/recording.rst:182
+#: ../recording.rst:182
 msgid ""
 "On Wayland desktops, the operating system's sharing portal asks which screen"
 " or window to share when recording starts. The numeric window and region "
@@ -559,100 +559,100 @@ msgstr ""
 "numerieke venster- en regieregelaars zijn verborgen omdat de selectie bij "
 "dat portaal hoort."
 
-#: ../doc/recording.rst:186
+#: ../recording.rst:186
 msgid "Screen Advanced Options"
 msgstr "Geavanceerde schermopties"
 
-#: ../doc/recording.rst:188
+#: ../recording.rst:188
 msgid "Screen options"
 msgstr "Schermopties"
 
-#: ../doc/recording.rst:192
+#: ../recording.rst:192
 msgid "Default"
 msgstr "Standaard"
 
-#: ../doc/recording.rst:194
+#: ../recording.rst:194
 msgid "Primary display"
 msgstr "Primaire weergave"
 
-#: ../doc/recording.rst:194
+#: ../recording.rst:194
 msgid "Selects a display or the complete desktop when supported."
 msgstr "Selecteert een scherm of het volledige bureaublad indien ondersteund."
 
-#: ../doc/recording.rst:195
+#: ../recording.rst:195
 msgid "Offset"
 msgstr "Verschuiving"
 
-#: ../doc/recording.rst:195 ../doc/recording.rst:196
+#: ../recording.rst:195 ../recording.rst:196
 msgid "Selected bounds"
 msgstr "Geselecteerde grenzen"
 
-#: ../doc/recording.rst:195
+#: ../recording.rst:195
 msgid "Sets the capture area's X and Y desktop coordinates."
 msgstr ""
 "Stelt de X- en Y-coördinaten van het opnamegebied op het bureaublad in."
 
-#: ../doc/recording.rst:196 ../doc/recording.rst:248
+#: ../recording.rst:196 ../recording.rst:248
 msgid "Size"
 msgstr "Grootte"
 
-#: ../doc/recording.rst:196
+#: ../recording.rst:196
 msgid ""
 "Sets capture width and height. OpenShot uses encoder-safe even dimensions."
 msgstr ""
 "Stelt de breedte en hoogte van de opname in. OpenShot gebruikt encoder-"
 "veilige even dimensies."
 
-#: ../doc/recording.rst:197
+#: ../recording.rst:197
 msgid "FPS"
 msgstr "FPS"
 
-#: ../doc/recording.rst:197
+#: ../recording.rst:197
 msgid "30"
 msgstr "30"
 
-#: ../doc/recording.rst:197
+#: ../recording.rst:197
 msgid "Sets the screen recording frame rate: 15, 24, 30, or 60 FPS."
 msgstr ""
 "Stelt het aantal frames per seconde in voor schermopname: 15, 24, 30 of 60 "
 "FPS."
 
-#: ../doc/recording.rst:198 ../doc/recording.rst:211
+#: ../recording.rst:198 ../recording.rst:211
 msgid "System Audio"
 msgstr "Systeemgeluid"
 
-#: ../doc/recording.rst:198 ../doc/recording.rst:199
+#: ../recording.rst:198 ../recording.rst:199
 msgid "On"
 msgstr "Aan"
 
-#: ../doc/recording.rst:198
+#: ../recording.rst:198
 msgid "Embeds computer playback audio in the screen MP4 when supported."
 msgstr ""
 "Voegt computerweergave-audio toe aan de scherm-MP4 wanneer ondersteund."
 
-#: ../doc/recording.rst:199
+#: ../recording.rst:199
 msgid "Cursor"
 msgstr "Cursor"
 
-#: ../doc/recording.rst:199
+#: ../recording.rst:199
 msgid "Includes the mouse pointer in the screen recording."
 msgstr "Neemt de muisaanwijzer op in de schermopname."
 
-#: ../doc/recording.rst:200
+#: ../recording.rst:200
 msgid "Hide OpenShot"
 msgstr "Verberg OpenShot"
 
-#: ../doc/recording.rst:200
+#: ../recording.rst:200
 msgid "No"
 msgstr "Nee"
 
-#: ../doc/recording.rst:200
+#: ../recording.rst:200
 msgid ""
 "Temporarily hides OpenShot during selection and recording when enabled."
 msgstr ""
 "Verbergt OpenShot tijdelijk tijdens selectie en opname wanneer ingeschakeld."
 
-#: ../doc/recording.rst:205
+#: ../recording.rst:205
 msgid ""
 "On some Windows systems using high-DPI display scaling, the mouse pointer "
 "may be displaced or missing from screen recordings made on a scaled display."
@@ -670,7 +670,7 @@ msgstr ""
 "nog steeds normaal opgenomen, en het instellen van :guilabel:`Cursor` op "
 ":guilabel:`Uit` voorkomt de getroffen aanwijzer-overlay."
 
-#: ../doc/recording.rst:213
+#: ../recording.rst:213
 msgid ""
 ":guilabel:`System Audio` is enabled by default on supported capture "
 "backends. It records sound playing through the computer—such as a game, "
@@ -684,7 +684,7 @@ msgstr ""
 "de microfoonbron niet. Schakel beide bronnen in als je systeemgeluid en "
 "commentaar op onafhankelijk bewerkbare clips wilt."
 
-#: ../doc/recording.rst:217
+#: ../recording.rst:217
 msgid ""
 "If the control is disabled, the active platform or libopenshot build does "
 "not provide system-audio capture. OpenShot forces the option Off rather than"
@@ -697,7 +697,7 @@ msgstr ""
 "instellingen van het besturingssysteem en audio-routeringsconfiguratie "
 "kunnen ook invloed hebben op de opname."
 
-#: ../doc/recording.rst:223
+#: ../recording.rst:223
 msgid ""
 "System Audio recording is not currently available on macOS. Screen video, "
 "microphone, and webcam recording remain available, but the :guilabel:`System"
@@ -707,7 +707,7 @@ msgstr ""
 "microfoon en webcamopname blijven beschikbaar, maar de optie "
 ":guilabel:`Systeemgeluid` is uitgeschakeld en geforceerd op :guilabel:`Uit`."
 
-#: ../doc/recording.rst:228
+#: ../recording.rst:228
 msgid ""
 "Avoid playing captured system audio through speakers while also recording a "
 "microphone unless that sound is intentional. Headphones reduce echo and "
@@ -718,11 +718,11 @@ msgstr ""
 "verminderen echo en voorkomen dat de microfoon de luidsprekers een tweede "
 "keer opneemt."
 
-#: ../doc/recording.rst:232
+#: ../recording.rst:232
 msgid "Webcam Recording"
 msgstr "Webcamopname"
 
-#: ../doc/recording.rst:234
+#: ../recording.rst:234
 msgid ""
 "Enable :guilabel:`Webcam` to record a camera as a silent video clip. A live "
 "preview helps verify framing before you start. When Screen is also enabled, "
@@ -735,55 +735,55 @@ msgstr ""
 "afgeronde camera van 30% in de rechterbenedenhoek. Wanneer alleen de webcam "
 "wordt opgenomen, is de standaardgrootte volledig."
 
-#: ../doc/recording.rst:238
+#: ../recording.rst:238
 msgid "Webcam options"
 msgstr "Webcamopties"
 
-#: ../doc/recording.rst:244
+#: ../recording.rst:244
 msgid "Selects an available webcam or video-capture device."
 msgstr "Selecteert een beschikbare webcam of video-opnameapparaat."
 
-#: ../doc/recording.rst:245
+#: ../recording.rst:245
 msgid "Resolution"
 msgstr "Resolutie"
 
-#: ../doc/recording.rst:245
+#: ../recording.rst:245
 msgid "Selects a resolution reported by the camera."
 msgstr "Selecteert een resolutie die door de camera wordt gerapporteerd."
 
-#: ../doc/recording.rst:246
+#: ../recording.rst:246
 msgid "Record FPS"
 msgstr "Opname FPS"
 
-#: ../doc/recording.rst:246
+#: ../recording.rst:246
 msgid "Selects a frame rate supported at the chosen resolution."
 msgstr ""
 "Selecteert een framesnelheid die wordt ondersteund bij de gekozen resolutie."
 
-#: ../doc/recording.rst:247
+#: ../recording.rst:247
 msgid "Layout"
 msgstr "Indeling"
 
-#: ../doc/recording.rst:247
+#: ../recording.rst:247
 msgid ""
 "Chooses Bottom/Top Left/Right, Left, Right, Center, or Full Size placement."
 msgstr ""
 "Kiest plaatsing onder/boven links/rechts, links, rechts, midden of volledige"
 " grootte."
 
-#: ../doc/recording.rst:248
+#: ../recording.rst:248
 msgid "Sets a corner camera to 20%, 30%, or 40% of the project frame."
 msgstr "Stelt een hoekcamera in op 20%, 30% of 40% van het projectkader."
 
-#: ../doc/recording.rst:249
+#: ../recording.rst:249
 msgid "Corners"
 msgstr "Hoeken"
 
-#: ../doc/recording.rst:249
+#: ../recording.rst:249
 msgid "Uses Rectangle, Rounded, or Oval camera corners."
 msgstr "Gebruikt rechthoekige, afgeronde of ovale camerahoeken."
 
-#: ../doc/recording.rst:252
+#: ../recording.rst:252
 msgid ""
 "Layout choices are applied as ordinary clip properties. After recording, use"
 " :guilabel:`Gravity`, :guilabel:`Scale X`, :guilabel:`Scale Y`, "
@@ -795,11 +795,11 @@ msgstr ""
 ":guilabel:`Margin` en :guilabel:`Corner Radius` om het resultaat te "
 "verfijnen. Zie :ref:`clip_properties_ref`."
 
-#: ../doc/recording.rst:257
+#: ../recording.rst:257
 msgid "Combining Sources"
 msgstr "Bronnen combineren"
 
-#: ../doc/recording.rst:259
+#: ../recording.rst:259
 msgid ""
 "The Recording View keeps all enabled source controls together while leaving "
 "the preview and timeline visible."
@@ -807,86 +807,86 @@ msgstr ""
 "De opnameweergave houdt alle ingeschakelde bronbedieningen bij elkaar "
 "terwijl de preview en tijdlijn zichtbaar blijven."
 
-#: ../doc/recording.rst:-1
+#: ../recording.rst:-1
 msgid ""
 "OpenShot Recording View with microphone, screen, and webcam sources selected"
 msgstr ""
 "OpenShot-opnameweergave met geselecteerde microfoon-, scherm- en "
 "webcambronnen"
 
-#: ../doc/recording.rst:264
+#: ../recording.rst:264
 msgid "Useful recording combinations"
 msgstr "Nuttige opnamecombinaties"
 
-#: ../doc/recording.rst:268
+#: ../recording.rst:268
 msgid "Workflow"
 msgstr "Werkstroom"
 
-#: ../doc/recording.rst:269
+#: ../recording.rst:269
 msgid "Enable"
 msgstr "Inschakelen"
 
-#: ../doc/recording.rst:270
+#: ../recording.rst:270
 msgid "Result"
 msgstr "Resultaat"
 
-#: ../doc/recording.rst:271
+#: ../recording.rst:271
 msgid "Voice-over"
 msgstr "Voice-over"
 
-#: ../doc/recording.rst:273
+#: ../recording.rst:273
 msgid "One editable narration file."
 msgstr "Één bewerkbaar vertelbestand."
 
-#: ../doc/recording.rst:274
+#: ../recording.rst:274
 msgid "Silent tutorial"
 msgstr "Stille tutorial"
 
-#: ../doc/recording.rst:276
+#: ../recording.rst:276
 msgid "Screen MP4; turn System Audio Off if silence is desired."
 msgstr "Scherm MP4; zet Systeemgeluid uit als stilte gewenst is."
 
-#: ../doc/recording.rst:277
+#: ../recording.rst:277
 msgid "Game commentary"
 msgstr "Spelcommentaar"
 
-#: ../doc/recording.rst:278
+#: ../recording.rst:278
 msgid "Mic + Screen"
 msgstr "Mic + Scherm"
 
-#: ../doc/recording.rst:279
+#: ../recording.rst:279
 msgid "Separate mic clip plus screen video with game audio."
 msgstr "Gescheiden microfoonclip plus schermvideo met spelgeluid."
 
-#: ../doc/recording.rst:280
+#: ../recording.rst:280
 msgid "Presenter camera"
 msgstr "Presentatorcamera"
 
-#: ../doc/recording.rst:281
+#: ../recording.rst:281
 msgid "Mic + Webcam"
 msgstr "Mic + Webcam"
 
-#: ../doc/recording.rst:282
+#: ../recording.rst:282
 msgid "Separate voice and silent camera video."
 msgstr "Gescheiden stem en stille cameravideo."
 
-#: ../doc/recording.rst:283
+#: ../recording.rst:283
 msgid "Tutorial with camera"
 msgstr "Tutorial met camera"
 
-#: ../doc/recording.rst:284
+#: ../recording.rst:284
 msgid "Mic + Screen + Webcam"
 msgstr "Mic + Scherm + Webcam"
 
-#: ../doc/recording.rst:285
+#: ../recording.rst:285
 msgid "Three synchronized clips with webcam above the screen."
 msgstr "Drie gesynchroniseerde clips met webcam boven het scherm."
 
-#: ../doc/recording.rst:288
+#: ../recording.rst:288
 msgid "Where Recordings Are Saved"
 msgstr "Waar opnames worden opgeslagen"
 
-#: ../doc/recording.rst:290
+#: ../recording.rst:290
 msgid ""
 "Recordings are saved in the project's assets folder under ``recordings``. If"
 " the project has not been saved yet, OpenShot uses its user-data location. "
@@ -899,7 +899,7 @@ msgstr ""
 "tijdstempel; een andere numerieke achtervoegsel voorkomt overschrijven van "
 "een bestand dat in dezelfde seconde is gemaakt."
 
-#: ../doc/recording.rst:294
+#: ../recording.rst:294
 msgid ""
 "Save the project before a long or important session so its recording "
 "destination is predictable. Do not move or rename recorded files outside "
@@ -909,11 +909,11 @@ msgstr ""
 "opnamebestemming voorspelbaar is. Verplaats of hernoem opgenomen bestanden "
 "niet buiten OpenShot terwijl het project ze gebruikt."
 
-#: ../doc/recording.rst:298
+#: ../recording.rst:298
 msgid "Permissions and Platform Behavior"
 msgstr "Toestemmingen en platformgedrag"
 
-#: ../doc/recording.rst:300
+#: ../recording.rst:300
 msgid ""
 "Screen and camera capture depend on operating-system services, hardware, and"
 " build support. The controls in the dock adapt to the available backend."
@@ -922,7 +922,7 @@ msgstr ""
 " hardware en build-ondersteuning. De bedieningselementen in het dock passen "
 "zich aan aan de beschikbare backend."
 
-#: ../doc/recording.rst:303
+#: ../recording.rst:303
 msgid ""
 "**Linux/X11:** Full-screen, window, and numeric region capture are available"
 " when the X11 capture backend is built."
@@ -930,7 +930,7 @@ msgstr ""
 "**Linux/X11:** Volledig scherm, venster en numerieke regio-opname zijn "
 "beschikbaar wanneer de X11 capture-backend is gebouwd."
 
-#: ../doc/recording.rst:304
+#: ../recording.rst:304
 msgid ""
 "**Linux/Wayland:** The desktop sharing portal chooses the capture source "
 "after recording starts."
@@ -938,7 +938,7 @@ msgstr ""
 "**Linux/Wayland:** Het desktopdeelportaal kiest de opnamebron nadat de "
 "opname is gestart."
 
-#: ../doc/recording.rst:305
+#: ../recording.rst:305
 msgid ""
 "**Windows:** Desktop capture uses the available Windows screen backend; "
 "camera devices use Windows capture services."
@@ -946,7 +946,7 @@ msgstr ""
 "**Windows:** Desktopopname gebruikt de beschikbare Windows-schermbackend; "
 "cameratoestellen gebruiken Windows-opnamediensten."
 
-#: ../doc/recording.rst:306
+#: ../recording.rst:306
 msgid ""
 "**macOS:** Screen capture uses the supported macOS backend, with window and "
 "region choices represented as cropped screen bounds when required. System "
@@ -958,7 +958,7 @@ msgstr ""
 "indien nodig. Systeemgeluidsopname wordt momenteel niet ondersteund; "
 "microfoonopname blijft beschikbaar als een aparte geluidsbron."
 
-#: ../doc/recording.rst:310
+#: ../recording.rst:310
 msgid ""
 "The first recording may trigger Screen Recording, Microphone, Camera, or "
 "desktop-sharing permission prompts. Approve the requested source, then "
@@ -972,27 +972,67 @@ msgstr ""
 "uitgeschakelde bronkaart of optie is beter dan een opname die stilzwijgend "
 "een niet-ondersteunde bron weglaat."
 
-#: ../doc/recording.rst:315
+#: ../recording.rst:315
+msgid "Recording Performance and GPU Acceleration"
+msgstr "Opnameprestaties en GPU-versnelling"
+
+#: ../recording.rst:317
+msgid ""
+"Screen and webcam recording automatically use a supported H.264 hardware "
+"encoder when available, including Vulkan or other GPU encoders. Otherwise, "
+"OpenShot uses CPU encoding. Availability depends on your OpenShot build, "
+"graphics hardware, and driver. The Export window's encoder setting does not "
+"select the recording encoder."
+msgstr ""
+"Scherm- en webcamopnames gebruiken automatisch een ondersteunde H.264 "
+"hardware-encoder wanneer beschikbaar, inclusief Vulkan of andere GPU-"
+"encoders. Anders gebruikt OpenShot CPU-encoding. Beschikbaarheid hangt af "
+"van uw OpenShot-build, grafische hardware en driver. De encoderinstelling in"
+" het exportvenster selecteert niet de opname-encoder."
+
+#: ../recording.rst:321
+msgid ""
+"Intel's decoding safeguards for imported videos do not prevent supported GPU"
+" recording. See :ref:`gpu_intel_compatibility_ref`."
+msgstr ""
+"De decodeerbeveiligingen van Intel voor geïmporteerde video's voorkomen geen"
+" ondersteunde GPU-opname. Zie :ref:`gpu_intel_compatibility_ref`."
+
+#: ../recording.rst:324
+msgid ""
+"Timeline preview during recording uses your :ref:`GPU processing preference "
+"<preferences_performance_ref>`. If recording is choppy, try "
+":guilabel:`Half`, :guilabel:`Quarter`, or :guilabel:`Off` for the timeline "
+"Preview, or reduce the capture resolution or FPS. GPU video acceleration "
+"does not accelerate microphone audio processing."
+msgstr ""
+"De tijdlijnvoorbeeld tijdens opname gebruikt uw :ref:`GPU-"
+"verwerkingsvoorkeur <preferences_performance_ref>`. Als de opname haperend "
+"is, probeer dan :guilabel:`Half`, :guilabel:`Quarter` of :guilabel:`Uit` "
+"voor de tijdlijnvoorbeeld, of verlaag de opname-resolutie of FPS. GPU-"
+"videoversnelling versnelt de microfoonaudiobewerking niet."
+
+#: ../recording.rst:329
 msgid "Troubleshooting Recording"
 msgstr "Problemen oplossen bij opnemen"
 
-#: ../doc/recording.rst:317
+#: ../recording.rst:331
 msgid "Common recording problems"
 msgstr "Veelvoorkomende opnameproblemen"
 
-#: ../doc/recording.rst:321
+#: ../recording.rst:335
 msgid "Problem"
 msgstr "Probleem"
 
-#: ../doc/recording.rst:321
+#: ../recording.rst:335
 msgid "What to Check"
 msgstr "Wat te controleren"
 
-#: ../doc/recording.rst:323
+#: ../recording.rst:337
 msgid "Mic meter does not move"
 msgstr "Microfoonmeter beweegt niet"
 
-#: ../doc/recording.rst:323
+#: ../recording.rst:337
 msgid ""
 "Select the correct Input, verify OS microphone permission, and check "
 "mute/gain."
@@ -1000,21 +1040,21 @@ msgstr ""
 "Selecteer de juiste invoer, controleer de microfoontoestemming van het "
 "besturingssysteem en controleer dempen/versterking."
 
-#: ../doc/recording.rst:324
+#: ../recording.rst:338
 msgid "Mic clips or distorts"
 msgstr "Microfoon knipt of vervormt"
 
-#: ../doc/recording.rst:324
+#: ../recording.rst:338
 msgid "Lower hardware/input gain and keep peaks below full scale."
 msgstr ""
 "Verlaag de hardware-/invoerversterking en houd pieken onder volledige "
 "schaal."
 
-#: ../doc/recording.rst:325
+#: ../recording.rst:339
 msgid "Mic is very quiet"
 msgstr "Microfoon is erg stil"
 
-#: ../doc/recording.rst:325
+#: ../recording.rst:339
 msgid ""
 "Raise input gain near the device; timeline waveform height does not change "
 "audio."
@@ -1022,11 +1062,11 @@ msgstr ""
 "Verhoog de invoerversterking bij het apparaat; de hoogte van de golfvorm op "
 "de tijdlijn verandert het geluid niet."
 
-#: ../doc/recording.rst:326
+#: ../recording.rst:340
 msgid "System Audio is disabled"
 msgstr "Systeemgeluid is uitgeschakeld"
 
-#: ../doc/recording.rst:326
+#: ../recording.rst:340
 msgid ""
 "The active screen backend/build does not support it; check platform audio "
 "routing."
@@ -1034,11 +1074,11 @@ msgstr ""
 "De actieve schermbackend/build ondersteunt dit niet; controleer de "
 "audiorouting van het platform."
 
-#: ../doc/recording.rst:327
+#: ../recording.rst:341
 msgid "System Audio is silent"
 msgstr "Systeemgeluid is stil"
 
-#: ../doc/recording.rst:327
+#: ../recording.rst:341
 msgid ""
 "Play audio before testing, verify the output device, and inspect OS "
 "privacy/routing."
@@ -1046,32 +1086,32 @@ msgstr ""
 "Speel audio af vóór het testen, controleer het uitvoerapparaat en inspecteer"
 " de privacy/routing van het besturingssysteem."
 
-#: ../doc/recording.rst:328
+#: ../recording.rst:342
 msgid "Voice contains game echo"
 msgstr "Stem bevat game-echo"
 
-#: ../doc/recording.rst:328
+#: ../recording.rst:342
 msgid "Use headphones so the mic does not capture speaker playback."
 msgstr ""
 "Gebruik een koptelefoon zodat de microfoon de luidsprekerweergave niet "
 "opvangt."
 
-#: ../doc/recording.rst:329
+#: ../recording.rst:343
 msgid "Screen source is incorrect"
 msgstr "Schermbron is onjuist"
 
-#: ../doc/recording.rst:329
+#: ../recording.rst:343
 msgid ""
 "Re-select Full Screen/Window/Region; on Wayland, choose again in the portal."
 msgstr ""
 "Selecteer Volledig scherm/Venster/Regio opnieuw; kies op Wayland opnieuw in "
 "het portaal."
 
-#: ../doc/recording.rst:330
+#: ../recording.rst:344
 msgid "Cursor missing on Windows"
 msgstr "Cursor ontbreekt op Windows"
 
-#: ../doc/recording.rst:330
+#: ../recording.rst:344
 msgid ""
 "High-DPI scaling can affect the pointer overlay; try the target display at "
 "100%."
@@ -1079,33 +1119,33 @@ msgstr ""
 "High-DPI-scaling kan de aanwijzeroverlay beïnvloeden; probeer het doelscherm"
 " op 100%."
 
-#: ../doc/recording.rst:331
+#: ../recording.rst:345
 msgid "Webcam is unavailable"
 msgstr "Webcam is niet beschikbaar"
 
-#: ../doc/recording.rst:331
+#: ../recording.rst:345
 msgid ""
 "Check camera permission, close other camera apps, and reconnect the device."
 msgstr ""
 "Controleer cameratoestemming, sluit andere camera-apps en sluit het apparaat"
 " opnieuw aan."
 
-#: ../doc/recording.rst:332
+#: ../recording.rst:346
 msgid "Recording is choppy"
 msgstr "Opname is haperend"
 
-#: ../doc/recording.rst:332
+#: ../recording.rst:346
 msgid ""
 "Lower screen/camera FPS or resolution and close CPU-intensive applications."
 msgstr ""
 "Verlaag scherm-/camera-FPS of resolutie en sluit CPU-intensieve "
 "toepassingen."
 
-#: ../doc/recording.rst:333
+#: ../recording.rst:347
 msgid "Clips appear on wrong track"
 msgstr "Clips verschijnen op de verkeerde track"
 
-#: ../doc/recording.rst:333
+#: ../recording.rst:347
 msgid ""
 "Choose the top destination Track before recording, then move clips if "
 "needed."
@@ -1113,11 +1153,11 @@ msgstr ""
 "Kies de bovenste bestemmingsspoor vóór het opnemen, verplaats clips indien "
 "nodig."
 
-#: ../doc/recording.rst:337
+#: ../recording.rst:351
 msgid "After Recording"
 msgstr "Na het opnemen"
 
-#: ../doc/recording.rst:339
+#: ../recording.rst:353
 msgid ""
 "Recorded clips behave like imported media. You can trim, slice, move, mute, "
 "fade, add effects, and adjust volume or layout with the standard editing "
@@ -1128,24 +1168,24 @@ msgstr ""
 "out aanpassen met de standaard bewerkingstools. Nuttige volgende onderwerpen"
 " zijn:"
 
-#: ../doc/recording.rst:342
+#: ../recording.rst:356
 msgid ":ref:`clips_cutting_slicing_ref` for trimming and slicing."
 msgstr ":ref:`clips_cutting_slicing_ref` voor trimmen en snijden."
 
-#: ../doc/recording.rst:343
+#: ../recording.rst:357
 msgid ""
 ":ref:`clip_presets_ref` for waveform, volume, fade, and other clip actions."
 msgstr ""
 ":ref:`clip_presets_ref` voor golfvorm, volume, vervagen en andere "
 "clipacties."
 
-#: ../doc/recording.rst:344
+#: ../recording.rst:358
 msgid ""
 ":ref:`clip_properties_ref` for webcam placement and detailed adjustments."
 msgstr ""
 ":ref:`clip_properties_ref` voor webcamplaatsing en gedetailleerde "
 "aanpassingen."
 
-#: ../doc/recording.rst:345
+#: ../recording.rst:359
 msgid ":ref:`playback_ref` for playback and audio troubleshooting."
 msgstr ":ref:`playback_ref` voor afspelen en audioproblemen oplossen."

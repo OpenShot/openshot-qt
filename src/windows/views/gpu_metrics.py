@@ -1,9 +1,11 @@
 # SPDX-FileCopyrightText: 2026 OpenShot Studios, LLC
 # SPDX-License-Identifier: GPL-3.0-or-later
 """One four-segment visualization for live preview and frozen export reports."""
+import textwrap
+
 from qt_api import (Qt, QWidget, QPainter, QColor, QRectF, QTimer, QVBoxLayout, QGridLayout,
                     QHBoxLayout, QLabel, QPushButton, QDockWidget, QFrame, QScrollArea, QPalette, QMainWindow)
-from classes.gpu_metrics import stages
+from classes.gpu_metrics import N_, stages
 
 
 class GpuSegments(QWidget):
@@ -26,10 +28,11 @@ class GpuSegments(QWidget):
             summary = _('GPU measurements are unavailable.')
         else:
             summary = ' · '.join('%s %s' % pair for pair in zip(labels, values))
-        text = '\n'.join((
-            _('GPU acceleration'), summary,
-            _('Green: GPU · Amber: CPU involved · Gray: not measured'),
-        ))
+        lines = [_('GPU acceleration'), summary,
+                 _('Green: GPU · Amber: CPU involved · Gray: not measured')]
+        if self.raw.get('device'):
+            lines.insert(1, _('GPU: %s') % self.raw['device'])
+        text = '\n'.join(lines)
         if self.raw.get('upload_failures'):
             text += '\n' + _('Some GPU work could not be completed.')
         self.setToolTip(text)
@@ -113,13 +116,14 @@ class GpuStageRow(QWidget):
         else:
             self.caption.setText('%s / %s %s' % (row['gpu'], row['total'], _(row['unit'])))
         self.bar.set_percent(row['percent'])
-        self.setToolTip('%s: %s' % (_(row['label']), self.caption.text()))
+        self.setToolTip(textwrap.fill('%s: %s' % (_(row['label']), self.caption.text()), width=48))
 
 
 class GpuMetricsDock(QDockWidget):
     def __init__(self, measurements, translate, parent=None):
         super().__init__(translate('GPU Inspector'), parent)
         self.setObjectName('dockGpuInspector')
+        self.setToolTip(translate('GPU Inspector'))
         self.measurements, self.translate = measurements, translate
         surface = QWidget(self)
         surface.setObjectName('dockGpuInspectorContents')
@@ -127,17 +131,25 @@ class GpuMetricsDock(QDockWidget):
         outer = QVBoxLayout(surface)
         outer.setContentsMargins(0, 0, 0, 0)
         panel = QWidget(surface)
+        self.panel = panel
         panel.setObjectName('gpuMetricsPanel')
         outer.addWidget(panel)
         layout = QVBoxLayout(panel)
         layout.setContentsMargins(20, 18, 20, 20)
         layout.setSpacing(15)
+        self.device = QLabel(panel)
+        self.device.setWordWrap(True)
+        self.device.setTextFormat(Qt.PlainText)
+        self.device.setStyleSheet('font-weight: 600;')
+        self.device.setToolTip(translate('The GPU that OpenShot uses through Vulkan'))
+        layout.addWidget(self.device)
         top = QHBoxLayout()
         subtitle = QLabel(translate('Observed GPU work'), panel)
         subtitle.setStyleSheet('color: palette(mid); font-size: 11px;')
         top.addWidget(subtitle)
         top.addStretch()
         reset = QPushButton(translate('Reset'), panel)
+        reset.setToolTip(translate('Reset measurements'))
         reset.clicked.connect(self.reset)
         top.addWidget(reset)
         layout.addLayout(top)
@@ -154,20 +166,26 @@ class GpuMetricsDock(QDockWidget):
         divider.setFrameShape(QFrame.HLine)
         layout.addWidget(divider)
         transfer_title = QLabel(translate('CPU transfers'), panel)
+        transfer_title.setToolTip(translate('Memory transfers'))
         layout.addWidget(transfer_title)
         # Two columns, so translated captions fit a narrow dock.
         transfers = QGridLayout()
         transfers.setHorizontalSpacing(15)
         self.transfer_values = {}
-        for index, (key, title) in enumerate([('readbacks', 'Readbacks'), ('uploads', 'Uploads'),
-                                              ('upload_failures', 'Upload failures'),
-                                              ('image_sources', 'Image requests')]):
+        for index, (key, title, hint) in enumerate([
+                ('readbacks', N_('Readbacks'), N_('Images copied from GPU to RAM')),
+                ('uploads', N_('Uploads'), N_('Images copied from RAM to GPU')),
+                ('upload_failures', N_('Upload failures'), N_('Images that could not upload to GPU')),
+                ('image_sources', N_('Image requests'), N_('Frames requested from still images'))]):
             column = QVBoxLayout()
             number = QLabel('—', panel)
             number.setStyleSheet('font-size: 19px; font-weight: 600;')
             caption = QLabel(translate(title), panel)
             caption.setWordWrap(True)
             caption.setStyleSheet('color: palette(mid); font-size: 11px;')
+            tooltip = textwrap.fill(translate(hint), width=48)
+            number.setToolTip(tooltip)
+            caption.setToolTip(tooltip)
             column.addWidget(number)
             column.addWidget(caption)
             transfers.addLayout(column, index // 2, index % 2)
@@ -240,6 +258,8 @@ class GpuMetricsDock(QDockWidget):
         available = raw.get('native_available', True)
         self.notice.setText(self.translate('Native work counters are unavailable in the loaded library. Rebuild libopenshot and restart OpenShot. Display measurements remain available.'))
         self.notice.setVisible(not available)
+        self.device.setText(raw.get('device') or '')
+        self.device.setVisible(bool(raw.get('device')))
         for widget, row in zip(self.stage_rows, stages(raw)):
             widget.set_stage(row)
         self.encode_row.set_stage(stages(raw, exporting=True)[3])
@@ -257,7 +277,10 @@ class GpuMetricsDock(QDockWidget):
         self.details.setText(self.translate('Image sources are expected CPU-origin work, not GPU decode failures.') if available else '')
         if reasons:
             self.details.setText(self.details.text() + '\n' + self.translate('Readback causes'))
-        self.setToolTip(self.translate('Green bar = GPU path; amber = CPU path. Copy-free shows GPU work without readback. Counts exclude repeated cached work.'))
+        self.panel.setToolTip('\n'.join(textwrap.fill(self.translate(line), width=48) for line in (
+            'Green: GPU · Amber: CPU involved',
+            'Copy-free: no GPU-to-CPU transfer.',
+        )))
         # Never narrower than the content, which wraps instead of scrolling sideways.
         self.scroll.setMinimumWidth(self.scroll.widget().minimumSizeHint().width()
                                     + self.scroll.verticalScrollBar().sizeHint().width())
@@ -276,18 +299,21 @@ class GpuPreviewSegments(GpuSegments):
 
     def refresh(self):
         self.set_snapshot(self.measurements.snapshot())
-        self.setAccessibleDescription(self.toolTip() + '\n' + self.translate('Click to open GPU Inspector.'))
+        self.setAccessibleDescription(self.toolTip() + '\n' + self.translate('Click to toggle GPU Inspector.'))
 
     def mouseReleaseEvent(self, event):
         if event.button() == Qt.LeftButton:
-            # A new dock narrows the timeline; keep its visible range in place.
+            # Opening or closing a dock resizes the timeline; preserve its range.
             begin_layout = getattr(getattr(self.window, 'timeline', None), 'begin_properties_layout_change', None)
             if begin_layout:
                 begin_layout()
             dock = getattr(self.window, 'gpuMetricsDock', None)
-            if dock is None:
-                dock = self.window.gpuMetricsDock = GpuMetricsDock(self.measurements, self.translate, self.window)
-            dock.ensure_attached()
-            dock.show()
-            dock.raise_()
+            if dock is not None and not dock.isHidden():
+                dock.hide()
+            else:
+                if dock is None:
+                    dock = self.window.gpuMetricsDock = GpuMetricsDock(self.measurements, self.translate, self.window)
+                dock.ensure_attached()
+                dock.show()
+                dock.raise_()
         super().mouseReleaseEvent(event)

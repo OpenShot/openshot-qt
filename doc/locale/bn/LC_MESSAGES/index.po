@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,24 +18,24 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/index.rst:21
+#: ../index.rst:21
 msgid "OpenShot User Guide"
 msgstr "OpenShot ব্যবহারকারী গাইড"
 
-#: ../doc/index.rst:23
+#: ../index.rst:23
 msgid ""
 "OpenShot Video Editor is a free, award-winning, open-source video editor, "
 "available on Linux, Mac, Chrome OS, and Windows. OpenShot can create "
 "stunning videos, films, and animations with an easy-to-use interface and "
 "rich set of features."
 msgstr ""
-"OpenShot Video Editor একটি বিনামূল্যের, পুরস্কারপ্রাপ্ত, ওপেন-সোর্স ভিডিও "
-"সম্পাদক, যা Linux, Mac, Chrome OS, এবং Windows-এ উপলব্ধ। OpenShot সহজে "
-"ব্যবহারযোগ্য ইন্টারফেস এবং বৈশিষ্ট্যের সমৃদ্ধ সেটের মাধ্যমে চমৎকার ভিডিও, "
-"চলচ্চিত্র, এবং অ্যানিমেশন তৈরি করতে পারে।"
+"OpenShot Video Editor একটি বিনামূল্যের, পুরস্কারপ্রাপ্ত, ওপেন-সোর্স ভিডিও সম্পাদক, "
+"যা Linux, Mac, Chrome OS, এবং Windows-এ উপলব্ধ। OpenShot সহজে ব্যবহারযোগ্য "
+"ইন্টারফেস এবং বৈশিষ্ট্যের সমৃদ্ধ সেটের মাধ্যমে চমৎকার ভিডিও, চলচ্চিত্র, এবং "
+"অ্যানিমেশন তৈরি করতে পারে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/index.rst:30
+#: ../index.rst:30
 msgid "Table of Contents:"
 msgstr "বিষয়বস্তু সূচি:"
 
@@ -46,7 +46,7 @@ msgstr "বিষয়বস্তু সূচি:"
 #~ "stunning videos, films, and animations with an easy-to-use interface and "
 #~ "rich set of features."
 #~ msgstr ""
-#~ "OpenShot Video Editor একটি পুরস্কারপ্রাপ্ত, ওপেন-সোর্স ভিডিও সম্পাদক, যা "
-#~ "Linux, Mac, Chrome OS, এবং Windows-এ উপলব্ধ। OpenShot সহজে ব্যবহারযোগ্য "
-#~ "ইন্টারফেস এবং বৈশিষ্ট্যের সমৃদ্ধ সেটের মাধ্যমে চমৎকার ভিডিও, চলচ্চিত্র, এবং "
-#~ "অ্যানিমেশন তৈরি করতে পারে।"
+#~ "OpenShot Video Editor একটি পুরস্কারপ্রাপ্ত, ওপেন-সোর্স ভিডিও সম্পাদক, যা Linux, "
+#~ "Mac, Chrome OS, এবং Windows-এ উপলব্ধ। OpenShot সহজে ব্যবহারযোগ্য ইন্টারফেস "
+#~ "এবং বৈশিষ্ট্যের সমৃদ্ধ সেটের মাধ্যমে চমৎকার ভিডিও, চলচ্চিত্র, এবং অ্যানিমেশন তৈরি "
+#~ "করতে পারে।"

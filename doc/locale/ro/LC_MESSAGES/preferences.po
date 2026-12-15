@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:23
+#: ../preferences.rst:23
 msgid "Preferences"
 msgstr "Preferințe"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:25
+#: ../preferences.rst:25
 msgid ""
 "The Preferences window contains many important settings and configuration "
 "options for OpenShot. They can be found in the top menu under "
@@ -38,7 +38,7 @@ msgstr ""
 "după aplicarea modificărilor."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:29
+#: ../preferences.rst:29
 msgid ""
 "NOTE: Some features such as `Animated Titles` and `external SVG editing` "
 "require setting the paths for **Blender** and **Inkscape** under the General"
@@ -51,12 +51,12 @@ msgstr ""
 "fi necesar să ajustați setările audio în fila Previzualizare."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:36
+#: ../preferences.rst:36
 msgid "General"
 msgstr "General"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:40
+#: ../preferences.rst:40
 msgid ""
 "The General tab of the Preferences window allows you to modify the settings "
 "that apply to OpenShot as a whole."
@@ -65,70 +65,63 @@ msgstr ""
 " se aplică întregului OpenShot."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:46 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:191
-#: ../doc/preferences.rst:248 ../doc/preferences.rst:295
-#: ../doc/preferences.rst:325 ../doc/preferences.rst:381
-#: ../doc/preferences.rst:420
+#: ../preferences.rst:46 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:195 ../preferences.rst:252 ../preferences.rst:335
+#: ../preferences.rst:370 ../preferences.rst:464 ../preferences.rst:503
 msgid "Setting"
 msgstr "Setare"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:47 ../doc/preferences.rst:50
-#: ../doc/preferences.rst:109 ../doc/preferences.rst:111
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:172
-#: ../doc/preferences.rst:192 ../doc/preferences.rst:248
-#: ../doc/preferences.rst:421
+#: ../preferences.rst:47 ../preferences.rst:50 ../preferences.rst:109
+#: ../preferences.rst:112 ../preferences.rst:171 ../preferences.rst:173
+#: ../preferences.rst:196 ../preferences.rst:252 ../preferences.rst:504
 msgid "Default"
 msgstr "Implicit"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:48 ../doc/preferences.rst:109
-#: ../doc/preferences.rst:170 ../doc/preferences.rst:193
-#: ../doc/preferences.rst:295 ../doc/preferences.rst:326
-#: ../doc/preferences.rst:381 ../doc/preferences.rst:401
-#: ../doc/preferences.rst:422
+#: ../preferences.rst:48 ../preferences.rst:109 ../preferences.rst:171
+#: ../preferences.rst:197 ../preferences.rst:335 ../preferences.rst:371
+#: ../preferences.rst:464 ../preferences.rst:484 ../preferences.rst:505
 msgid "Description"
 msgstr "Descriere"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:49
+#: ../preferences.rst:49
 msgid "Language"
 msgstr "Limbă"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:51
+#: ../preferences.rst:51
 msgid "Choose your preferred language for OpenShot menus and windows"
 msgstr "Alegeți limba preferată pentru meniurile și ferestrele OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:52
+#: ../preferences.rst:52
 msgid "Default Theme"
 msgstr "Temă implicită"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:53
+#: ../preferences.rst:53
 msgid "Cosmic Dusk"
 msgstr "Amurg Cosmic"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:54
-#, fuzzy
+#: ../preferences.rst:54
 msgid "Choose your theme for OpenShot"
-msgstr "Alegeți tema pentru OpenShot: Luminoasă, Întunecată sau Niciuna"
+msgstr "Alege tema pentru OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:55
+#: ../preferences.rst:55
 msgid "User Interface Scale"
 msgstr "Scara interfață utilizator"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:56
+#: ../preferences.rst:56
 msgid "100%"
 msgstr "100%"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:57
+#: ../preferences.rst:57
 msgid ""
 "Choose a preset UI scaling factor for larger or smaller interface elements"
 msgstr ""
@@ -136,61 +129,57 @@ msgstr ""
 "mari sau mai mici"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:58
-#, fuzzy
+#: ../preferences.rst:58
 msgid "Default Profile"
-msgstr "Profil Video Implicit"
+msgstr "Profil implicit"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:59
-#, fuzzy
+#: ../preferences.rst:59
 msgid "HD 720p 30 fps"
-msgstr "HD 720P 30 fps"
+msgstr "HD 720p 30 fps"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:60
-#, fuzzy
+#: ../preferences.rst:60
 msgid "Select the default profile for new projects and exports"
-msgstr ""
-"Selectați profilul pentru valorile implicite de Previzualizare și Export"
+msgstr "Selectează profilul implicit pentru proiecte noi și exporturi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:61
+#: ../preferences.rst:61
 msgid "Blender Command (path)"
 msgstr "Comanda Blender (cale)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:62
+#: ../preferences.rst:62
 msgid "blender"
 msgstr "blender"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:63
+#: ../preferences.rst:63
 msgid "The path to the binary for Blender (version 5.0+)"
 msgstr "Calea către fișierul executabil pentru Blender (versiunea 5.0+)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:64
+#: ../preferences.rst:64
 msgid "Advanced Title Editor (path)"
 msgstr "Editor avansat de titluri (cale)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:65
+#: ../preferences.rst:65
 msgid "inkscape"
 msgstr "inkscape"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:66
+#: ../preferences.rst:66
 msgid "The path to the binary for Inkscape"
 msgstr "Calea către fișierul executabil pentru Inkscape"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:69
+#: ../preferences.rst:69
 msgid "Themes"
 msgstr "Teme"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:70
+#: ../preferences.rst:70
 msgid ""
 "OpenShot comes with 3 standard themes, which change the look and feel of the"
 " program."
@@ -199,8 +188,7 @@ msgstr ""
 "programului."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:72
-#, fuzzy
+#: ../preferences.rst:72
 msgid ""
 "**Cosmic Dusk:** [Default Theme] A bluish theme with a more modern UI "
 "design, enhancing the visual aesthetics of the editor. This theme features "
@@ -208,14 +196,14 @@ msgid ""
 "feel. It combines modern aesthetics with functionality, offering a fresh and"
 " visually appealing workspace for video editing."
 msgstr ""
-"**Cosmic Dusk:** O temă cu nuanțe albăstrui și un design UI mai modern, care"
-" îmbunătățește estetica vizuală a editorului. Această temă include tonuri de"
-" albastru și violet, oferind interfeței un aspect contemporan și dinamic. "
-"Combină estetica modernă cu funcționalitatea, oferind un spațiu de lucru "
-"proaspăt și atractiv pentru editarea video."
+"**Cosmic Dusk:** [Tema implicită] O temă cu nuanțe albastre și un design UI "
+"mai modern, care îmbunătățește estetica vizuală a editorului. Această temă "
+"prezintă tonuri de albastru și violet, oferind interfeței un aspect "
+"contemporan și dinamic. Combină estetica modernă cu funcționalitatea, "
+"oferind un spațiu de lucru proaspăt și atractiv pentru editarea video."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:73
+#: ../preferences.rst:73
 msgid ""
 "**Humanity Dark:** A dark theme with dark gray tones, providing a modern and"
 " sleek look. This theme is designed for users who prefer working in low-"
@@ -230,7 +218,7 @@ msgstr ""
 " oboseala ochilor, fiind potrivit pentru sesiuni prelungite de editare."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:74
+#: ../preferences.rst:74
 msgid ""
 "**Retro:** A light theme that offers a classic and clean appearance. This "
 "theme uses light gray and white tones, making it ideal for users who prefer "
@@ -244,12 +232,12 @@ msgstr ""
 "iluminate."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:79
+#: ../preferences.rst:79
 msgid "Restoring Defaults"
 msgstr "Restabilirea setărilor implicite"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:80
+#: ../preferences.rst:80
 msgid ""
 "In OpenShot, each preferences category (or tab) in the Preferences window "
 "has a **Restore Defaults** button that allows you to easily reset the values"
@@ -265,7 +253,7 @@ msgstr ""
 "setărilor personalizate."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:84
+#: ../preferences.rst:84
 msgid ""
 "**Where to Find the Restore Defaults Button:** Each category or tab in the "
 "Preferences window has a **Restore Defaults** button located in the bottom "
@@ -280,7 +268,7 @@ msgstr ""
 " „Tastatură”, butonul va afișa **Restabilește implicit: Tastatură**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:89
+#: ../preferences.rst:89
 msgid ""
 "**How It Works:** Only the settings in the currently selected category will "
 "be restored to their default values. This selective restoration makes it "
@@ -291,7 +279,7 @@ msgstr ""
 "facilitează resetarea anumitor preferințe fără a afecta altele."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:93
+#: ../preferences.rst:93
 msgid ""
 "**Tip for Beginners:** - If you're not sure about a change you've made in a "
 "particular category, don’t hesitate to use the **Restore Defaults** button. "
@@ -305,11 +293,11 @@ msgstr ""
 "generală."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:99
+#: ../preferences.rst:99
 msgid "Timeline"
 msgstr "Cronologie"
 
-#: ../doc/preferences.rst:103
+#: ../preferences.rst:103
 msgid ""
 "The Timeline tab controls default timeline behavior and clip/transition "
 "insertion defaults."
@@ -317,96 +305,106 @@ msgstr ""
 "Fila Cronologică controlează comportamentul implicit al acesteia și valorile"
 " implicite pentru inserarea clipurilor/tranzițiilor."
 
-#: ../doc/preferences.rst:111 ../doc/preferences.rst:128
+#: ../preferences.rst:111
+msgid "Default Number of Tracks"
+msgstr "Numărul implicit de piste"
+
+#: ../preferences.rst:111
+msgid "5"
+msgstr "5"
+
+#: ../preferences.rst:111
+msgid "Number of tracks in a new project"
+msgstr "Numărul de piste într-un proiect nou"
+
+#: ../preferences.rst:112 ../preferences.rst:129
 msgid "Track Size"
 msgstr "Dimensiunea pistei"
 
-#: ../doc/preferences.rst:111
+#: ../preferences.rst:112
 msgid "Theme-specific track sizing: Minimal, Compact, Default, or Relaxed"
 msgstr ""
 "Dimensiunea pistei specifică temei: Minimală, Compactă, Implicită sau "
 "Relaxată"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail Style"
 msgstr "Stil miniatură"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Entire Clip"
 msgstr "Întregul clip"
 
-#: ../doc/preferences.rst:112
+#: ../preferences.rst:113
 msgid "Thumbnail density for the timeline"
 msgstr "Densitatea miniaturilor pentru fila cronologică"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Image Length (seconds)"
 msgstr "Durata imaginii (secunde)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113 ../doc/preferences.rst:114
+#: ../preferences.rst:114 ../preferences.rst:115
 msgid "10.00"
 msgstr "10.00"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:113
+#: ../preferences.rst:114
 msgid "Default duration for still images added to the timeline"
 msgstr "Durata implicită pentru imaginile statice adăugate în cronologie"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
-#, fuzzy
+#: ../preferences.rst:115
 msgid "Transition Length (seconds)"
-msgstr "Durata imaginii (secunde)"
+msgstr "Durata tranziției (secunde)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:114
+#: ../preferences.rst:115
 msgid "Default duration for newly added transitions"
 msgstr "Durata implicită pentru tranzițiile nou adăugate"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Waveform Samples (per second)"
 msgstr "Eșantioane de formă de undă (pe secundă)"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "200"
 msgstr "200"
 
-#: ../doc/preferences.rst:115
+#: ../preferences.rst:116
 msgid "Detail stored for new peak/RMS timeline waveforms (20–400)"
 msgstr ""
 "Detaliu stocat pentru noile forme de undă peak/RMS din fila cronologică "
 "(20–400)"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Auto Keyframes on Startup"
 msgstr "Chei automate la pornire"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:116 ../doc/preferences.rst:117
-#: ../doc/preferences.rst:250 ../doc/preferences.rst:433
-#: ../doc/preferences.rst:439
+#: ../preferences.rst:117 ../preferences.rst:118 ../preferences.rst:254
+#: ../preferences.rst:516 ../preferences.rst:522
 msgid "Enabled"
 msgstr "Activat"
 
-#: ../doc/preferences.rst:116
+#: ../preferences.rst:117
 msgid "Start OpenShot with automatic keyframing enabled"
 msgstr "Pornește OpenShot cu crearea automată a cheilor activată"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Auto-Transition (overlap clips)"
 msgstr "Tranziție automată (suprapunere clipuri)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:117
+#: ../preferences.rst:118
 msgid "Automatically create transitions when clips overlap"
 msgstr "Creează automat tranziții când clipurile se suprapun"
 
-#: ../doc/preferences.rst:120
+#: ../preferences.rst:121
 msgid ""
 "**Auto Keyframes on Startup** chooses whether your edits automatically "
 "create keyframes when OpenShot opens. Turn it off if you prefer to place "
@@ -421,7 +419,7 @@ msgstr ""
 " automate din cronologie pentru a schimba modurile în timpul editării fără a"
 " modifica preferința de pornire."
 
-#: ../doc/preferences.rst:130
+#: ../preferences.rst:131
 msgid ""
 "Choose **Preferences → Timeline → Track Size** to control how many tracks "
 "fit vertically in the timeline:"
@@ -429,7 +427,7 @@ msgstr ""
 "Alege **Preferințe → Cronologie → Dimensiunea pistei** pentru a controla "
 "câte piste încap vertical în cronologie:"
 
-#: ../doc/preferences.rst:133
+#: ../preferences.rst:134
 msgid ""
 "**Minimal:** Fit the most tracks on screen, useful for large projects with "
 "many video, audio, and overlay layers."
@@ -437,7 +435,7 @@ msgstr ""
 "**Minimal:** Încap cele mai multe piste pe ecran, util pentru proiecte mari "
 "cu multe straturi video, audio și suprapuneri."
 
-#: ../doc/preferences.rst:135
+#: ../preferences.rst:136
 msgid ""
 "**Compact:** Show more tracks while leaving a little more room for clip "
 "content and track controls than Minimal."
@@ -445,7 +443,7 @@ msgstr ""
 "**Compact:** Afișează mai multe piste, lăsând puțin mai mult spațiu pentru "
 "conținutul clipurilor și controalele pistei decât Minimal."
 
-#: ../doc/preferences.rst:137
+#: ../preferences.rst:138
 msgid ""
 "**Default:** Use the theme's original track height, matching the layout "
 "before changing this preference."
@@ -453,7 +451,7 @@ msgstr ""
 "**Implicit:** Folosește înălțimea originală a pistei din temă, corespunzând "
 "aspectului înainte de a schimba această preferință."
 
-#: ../doc/preferences.rst:139
+#: ../preferences.rst:140
 msgid ""
 "**Relaxed:** Give clips, thumbnails, and controls more vertical room when "
 "working with fewer tracks."
@@ -461,7 +459,7 @@ msgstr ""
 "**Relaxat:** Oferă clipurilor, miniaturilor și controalelor mai mult spațiu "
 "vertical când lucrezi cu mai puține piste."
 
-#: ../doc/preferences.rst:142
+#: ../preferences.rst:143
 msgid ""
 "Sizes are theme-specific; Cosmic Dusk offers the shortest Minimal tracks. "
 "Track gaps, clip and transition heights, and keyframe panel rows adapt with "
@@ -474,7 +472,7 @@ msgstr ""
 "selectată. Minimal și Compact plasează controalele pistei lângă numele "
 "pistei."
 
-#: ../doc/preferences.rst:146
+#: ../preferences.rst:147
 msgid ""
 "Changes take effect immediately without restarting OpenShot. This is an "
 "application preference: it changes the timeline display, not your project's "
@@ -486,7 +484,7 @@ msgstr ""
 "proiectului sau videoclipul exportat. Selectează **Implicit** oricând pentru"
 " a restaura dimensiunile originale ale temei curente."
 
-#: ../doc/preferences.rst:151
+#: ../preferences.rst:152
 msgid ""
 "Try Minimal or Compact to compare layers with less vertical scrolling. Use "
 "Relaxed when you want larger thumbnails. Track Size changes vertical space; "
@@ -500,11 +498,11 @@ msgstr ""
 "cum sunt distribuite miniaturile pe fiecare clip."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:159
+#: ../preferences.rst:160
 msgid "Preview"
 msgstr "Previzualizare"
 
-#: ../doc/preferences.rst:163
+#: ../preferences.rst:164
 msgid ""
 "The Preview tab of the Preferences window controls real-time preview audio "
 "behavior, including device selection, sample rate, channels, buffering, and "
@@ -515,85 +513,89 @@ msgstr ""
 "rata de eșantionare, canalele, bufferizarea și volumul redării."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Playback Audio Device"
 msgstr "Dispozitiv audio pentru redare"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:172
+#: ../preferences.rst:173
 msgid "Audio output device used during preview playback"
 msgstr ""
 "Dispozitivul de ieșire audio folosit în timpul redării previzualizării"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
+#: ../preferences.rst:174
 msgid "Default Audio Sample Rate"
 msgstr "Rata de eșantionare audio implicită"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "48000"
-msgstr "44100"
+msgstr "48000"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:173
-#, fuzzy
+#: ../preferences.rst:174
 msgid "Default preview sample rate"
-msgstr "Rata de eșantionare audio implicită"
+msgstr "Rata implicită de eșantionare pentru previzualizare"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default Audio Channels"
 msgstr "Canale audio implicite"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Stereo (2 Channel)"
 msgstr "Stereo (2 canale)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:174
+#: ../preferences.rst:175
 msgid "Default preview channel layout"
 msgstr "Configurația implicită a canalelor pentru previzualizare"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Playback Audio Buffer Size"
 msgstr "Dimensiunea buffer-ului audio pentru redare"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "512"
 msgstr "512"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:175
+#: ../preferences.rst:176
 msgid "Audio samples buffered before playback begins (128 to 4096)"
 msgstr ""
 "Eșantioane audio stocate în buffer înainte de începerea redării (128 până la"
 " 4096)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Volume"
 msgstr "Volum"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "75"
 msgstr "75"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:176
+#: ../preferences.rst:177
 msgid "Preview playback volume percentage"
 msgstr "Procentajul volumului de redare a previzualizării"
 
-#: ../doc/preferences.rst:182
+#: ../preferences.rst:183
 msgid "Optimize"
 msgstr "Optimizează"
 
-#: ../doc/preferences.rst:184
+#: ../preferences.rst:-1
+msgid "Optimize preferences for creating smaller preview copies"
+msgstr ""
+"Optimizează preferințele pentru crearea de copii mai mici pentru "
+"previzualizare"
+
+#: ../preferences.rst:188
 msgid ""
 "The Optimize tab controls automatic suggestions and the smaller preview "
 "copies used for smoother editing. Original files and export quality stay "
@@ -603,15 +605,15 @@ msgstr ""
 "previzualizare folosite pentru o editare mai fluidă. Fișierele originale și "
 "calitatea exportului rămân neschimbate."
 
-#: ../doc/preferences.rst:194
+#: ../preferences.rst:198
 msgid "Auto-Optimize"
 msgstr "Optimizare automată"
 
-#: ../doc/preferences.rst:195
+#: ../preferences.rst:199
 msgid "Ask"
 msgstr "Întreabă"
 
-#: ../doc/preferences.rst:196
+#: ../preferences.rst:200
 msgid ""
 "Choose Ask, Always, or Never as the default for projects without a saved "
 "Auto-Optimize choice."
@@ -619,15 +621,15 @@ msgstr ""
 "Alege Întreabă, Întotdeauna sau Niciodată ca implicit pentru proiectele fără"
 " o alegere salvată de Optimizare automată."
 
-#: ../doc/preferences.rst:197
+#: ../preferences.rst:201
 msgid "Auto-Optimize Threshold"
 msgstr "Pragul pentru Optimizare automată"
 
-#: ../doc/preferences.rst:198
+#: ../preferences.rst:202
 msgid "200 ms"
 msgstr "200 ms"
 
-#: ../doc/preferences.rst:199
+#: ../preferences.rst:203
 msgid ""
 "Videos qualify when their first thumbnail frame takes longer than this to "
 "generate. Lower values include more videos; higher values include fewer."
@@ -637,45 +639,45 @@ msgstr ""
 "videoclipuri; valorile mai mari includ mai puține."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:200
+#: ../preferences.rst:204
 msgid "Concurrent Optimize Jobs"
 msgstr "Joburi de optimizare concurente"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:201
+#: ../preferences.rst:205
 msgid "2"
 msgstr "2"
 
-#: ../doc/preferences.rst:202
+#: ../preferences.rst:206
 msgid "Number of videos OpenShot can optimize at the same time."
 msgstr "Numărul de videoclipuri pe care OpenShot le poate optimiza simultan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:203
+#: ../preferences.rst:207
 msgid "Optimized Preview Resolution"
 msgstr "Rezoluție previzualizare optimizată"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:204
+#: ../preferences.rst:208
 msgid "1280x720"
 msgstr "1280x720"
 
-#: ../doc/preferences.rst:205
+#: ../preferences.rst:209
 msgid "Maximum resolution used for optimized preview copies."
 msgstr ""
 "Rezoluția maximă folosită pentru copiile de previzualizare optimizate."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:206
+#: ../preferences.rst:210
 msgid "Thumbnail Preload Rate / second"
 msgstr "Rată de preîncărcare a miniaturilor / secundă"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:207
+#: ../preferences.rst:211
 msgid "4"
 msgstr "4"
 
-#: ../doc/preferences.rst:208
+#: ../preferences.rst:212
 msgid ""
 "Number of thumbnail preview frames per second pre-generated while optimizing"
 " a video."
@@ -683,11 +685,11 @@ msgstr ""
 "Numărul de cadre miniatură pe secundă pre-generate în timpul optimizării "
 "unui videoclip."
 
-#: ../doc/preferences.rst:210
+#: ../preferences.rst:214
 msgid "The :guilabel:`Auto-Optimize` choices work as follows:"
 msgstr "Opțiunile :guilabel:`Optimizare automată` funcționează astfel:"
 
-#: ../doc/preferences.rst:212
+#: ../preferences.rst:216
 msgid ""
 ":guilabel:`Ask`: show a banner when qualifying videos are found. Accepting "
 "enables automatic optimization for that project; dismissing remembers your "
@@ -697,7 +699,7 @@ msgstr ""
 "eligibile. Acceptarea activează optimizarea automată pentru acel proiect; "
 "respingerea reține decizia ta."
 
-#: ../doc/preferences.rst:214
+#: ../preferences.rst:218
 msgid ""
 ":guilabel:`Always`: automatically optimize qualifying videos without a "
 "banner."
@@ -705,13 +707,13 @@ msgstr ""
 ":guilabel:`Întotdeauna`: optimizează automat videoclipurile eligibile fără "
 "banner."
 
-#: ../doc/preferences.rst:215
+#: ../preferences.rst:219
 msgid ""
 ":guilabel:`Never`: do not show the banner or start automatic optimization."
 msgstr ""
 ":guilabel:`Niciodată`: nu afișa bannerul și nu porni optimizarea automată."
 
-#: ../doc/preferences.rst:217
+#: ../preferences.rst:221
 msgid ""
 "These are defaults, not overrides of saved project choices. For example, "
 "selecting :guilabel:`Never` here does not turn off a project where you "
@@ -726,7 +728,7 @@ msgstr ""
 "setarea proiectului curent. Optimizarea manuală rămâne disponibilă "
 "indiferent de preferință."
 
-#: ../doc/preferences.rst:222
+#: ../preferences.rst:226
 msgid ""
 "The threshold is measured in milliseconds (**ms**). With the default **200 "
 "ms**, a video with a recorded time of 350 ms qualifies, while one with a "
@@ -740,7 +742,7 @@ msgstr ""
 "decoda din nou videoclipurile; nu anulează sarcinile deja în coadă sau în "
 "execuție."
 
-#: ../doc/preferences.rst:227
+#: ../preferences.rst:231
 msgid ""
 "The timing comes from normal thumbnail generation. Older projects without "
 "saved timings are checked in the background, one small thumbnail at a time, "
@@ -760,12 +762,12 @@ msgstr ""
 " indicatori de stare și opțiuni de optimizare manuală."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:236
+#: ../preferences.rst:240
 msgid "Autosave"
 msgstr "Salvare automată"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:240
+#: ../preferences.rst:244
 msgid ""
 "Autosave is a feature in OpenShot which automatically saves the current "
 "changes to your project after a specific number of minutes, helping to "
@@ -778,47 +780,47 @@ msgstr ""
 "înghețare sau eroare a utilizatorului."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:250
+#: ../preferences.rst:254
 msgid "Enable Autosave"
 msgstr "Activează salvarea automată"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "Autosave Interval (minutes)"
 msgstr "Interval salvare automată (minute)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:251
+#: ../preferences.rst:255
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "History Limit (# of undo/redo)"
 msgstr "Limită istoric (număr de anulări/refaceri)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:252
+#: ../preferences.rst:256
 msgid "15"
 msgstr "15"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "Recovery Limit (# of project copies)"
 msgstr "Limită recuperare (număr de copii ale proiectului)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:253
+#: ../preferences.rst:257
 msgid "30"
 msgstr "30"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:257
+#: ../preferences.rst:261
 msgid "Recovery"
 msgstr "Recuperare"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:259
+#: ../preferences.rst:263
 msgid ""
 "**Before each save**, a compressed ``*.zip`` copy of the current project is "
 "saved in the recovery folder, to further reduce the risk of data loss. The "
@@ -831,33 +833,122 @@ msgstr ""
 "``~/.openshot_qt/recovery/`` sau "
 "``C:\\Users\\USERNAME\\.openshot_qt\\recovery``."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:263
+#: ../preferences.rst:267
 msgid ""
-"To recover a corrupt or broken ``*.osp`` project file, use the "
-":guilabel:`File->Recovery` menu on the main window after opening your "
-"project. If available, a list of matching project versions from the recovery"
-" folder are listed in chronological order (most recent one at the top). This"
-" will automatically rename your current project file to ``{project-"
-"name}-{time}-backup.osp``, and replace it with the recovery project file. "
-"You can repeat this process until you find the correct recovery project. "
-"NOTE: If for some unexpected reason the recovery process fails, you can "
-"always rename the \"-backup.osp\" file to the original project file name to "
-"restore it."
+"When a project cannot open, choose :guilabel:`Repair Project` or select a "
+"dated backup and choose :guilabel:`Restore Backup`. Both actions operate "
+"from the same dialog. If there are no matching backups, the list says "
+":guilabel:`No backups available` and Restore Backup is disabled."
 msgstr ""
-"Pentru a recupera un fișier de proiect ``*.osp`` corupt sau deteriorat, "
-"folosiți meniul :guilabel:`Fișier->Recuperare` din fereastra principală după"
-" ce deschideți proiectul. Dacă este disponibil, o listă cu versiunile "
-"proiectului din folderul de recuperare este afișată în ordine cronologică "
-"(cea mai recentă în partea de sus). Acest proces va redenumi automat "
-"fișierul proiectului curent în ``{project-name}-{time}-backup.osp`` și îl va"
-" înlocui cu fișierul de recuperare. Puteți repeta acest proces până găsiți "
-"proiectul corect de recuperare. NOTĂ: Dacă dintr-un motiv neașteptat "
-"procesul de recuperare eșuează, puteți oricând să redenumiți fișierul "
-"\"-backup.osp\" în numele original al proiectului pentru a-l restaura."
+"Când un proiect nu poate fi deschis, alege :guilabel:`Repară proiectul` sau "
+"selectează o copie de rezervă datată și alege :guilabel:`Restaurează copia "
+"de rezervă`. Ambele acțiuni se efectuează din același dialog. Dacă nu există"
+" copii de rezervă corespunzătoare, lista afișează :guilabel:`Nu există copii"
+" de rezervă disponibile` și opțiunea Restaurează copia de rezervă este "
+"dezactivată."
+
+#: ../preferences.rst:272
+msgid ""
+"A failed attempt displays its error in this dialog. Repair is disabled after"
+" a failed repair; a failed backup is disabled while other backups remain "
+"selectable. Write failures keep the options available for retry. Cancel "
+"closes the dialog."
+msgstr ""
+"O încercare eșuată afișează eroarea în acest dialog. Repararea este "
+"dezactivată după o reparație eșuată; o copie de rezervă eșuată este "
+"dezactivată în timp ce alte copii de rezervă rămân selectabile. Eșecurile la"
+" scriere păstrează opțiunile disponibile pentru reîncercare. Anulează "
+"închide dialogul."
+
+#: ../preferences.rst:276
+msgid ""
+"A successful attempt creates a **separate project** with an automatically "
+"chosen, unused filename beside the original and attempts to open it. There "
+"is no filename picker or success confirmation. Repairs show a modeless "
+"report of their changes, including omitted incomplete clips, while the user "
+"can continue editing. The report is resizable and scrolls vertically through"
+" long lists; Close stays outside the scrolling area."
+msgstr ""
+"O încercare reușită creează un **proiect separat** cu un nume de fișier ales"
+" automat, neutilizat, lângă original și încearcă să-l deschidă. Nu există "
+"selector de nume de fișier sau confirmare a succesului. Reparațiile afișează"
+" un raport modeless al modificărilor, inclusiv clipuri incomplete omise, în "
+"timp ce utilizatorul poate continua editarea. Raportul este redimensionabil "
+"și derulează vertical prin liste lungi; Închide rămâne în afara zonei de "
+"derulare."
+
+#: ../preferences.rst:283
+msgid ""
+"Repairs can remove a UTF-8 byte-order mark, trailing commas outside strings,"
+" or incomplete clip records, and quote damaged keys in OpenShot 2.6.0 "
+"projects. They can also discard invalid waveform caches, which can be "
+"regenerated, and repair filename quote escaping when exactly one corrected "
+"path identifies an existing file. Missing or ambiguous files prevent "
+"filename repair."
+msgstr ""
+"Reparațiile pot elimina marca de ordine a octeților UTF-8, virgulele finale "
+"în afara șirurilor sau înregistrările incomplete ale clipurilor și pot pune "
+"ghilimele la cheile deteriorate în proiectele OpenShot 2.6.0. De asemenea, "
+"pot elimina cache-uri de formă de undă invalide, care pot fi regenerate, și "
+"pot repara escaparea ghilimelelor din numele fișierelor când exact o cale "
+"corectată identifică un fișier existent. Fișierele lipsă sau ambigue "
+"împiedică repararea numelui fișierului."
+
+#: ../preferences.rst:289
+msgid ""
+"For damaged undo/redo entries, repair retains the reachable recent actions "
+"in each stack, truncating at the damaged transaction without splitting "
+"transactions. If the history JSON is unreadable but the preceding current "
+"project fields are complete, repair discards history and the unreadable "
+"remainder of the file. The report explains this loss; current clips are not "
+"reconstructed from history."
+msgstr ""
+"Pentru intrările deteriorate de anulare/refacere, reparația păstrează "
+"acțiunile recente accesibile în fiecare stivă, trunchiind la tranzacția "
+"deteriorată fără a împărți tranzacțiile. Dacă istoricul JSON este ilizibil, "
+"dar câmpurile proiectului curent precedente sunt complete, reparația elimină"
+" istoricul și restul ilizibil al fișierului. Raportul explică această "
+"pierdere; clipurile curente nu sunt reconstruite din istoric."
+
+#: ../preferences.rst:295
+msgid ""
+"This does not establish that omitted clips are unrecoverable by other means,"
+" or that all remaining edits and media will work. Check the timeline, relink"
+" missing media, and test playback and export. A project backup cannot "
+"restore deleted media. Recovery copies may also be incomplete, damaged, or "
+"missing recent changes."
+msgstr ""
+"Acest lucru nu garantează că clipurile omise nu pot fi recuperate prin alte "
+"mijloace sau că toate editările și materialele rămase vor funcționa. "
+"Verificați cronologia, reconectați media lipsă și testați redarea și "
+"exportul. O copie de rezervă a proiectului nu poate restaura media ștearsă. "
+"Copiile de recuperare pot fi, de asemenea, incomplete, deteriorate sau pot "
+"lipsi modificările recente."
+
+#: ../preferences.rst:300
+msgid ""
+"The :guilabel:`File->Recovery` menu uses the same backup matching and dates,"
+" and also chooses a separate filename automatically. Older archives identify"
+" projects by filename rather than their original folder; check the contents "
+"if different projects shared the same filename."
+msgstr ""
+"Meniul :guilabel:`File->Recovery` folosește aceleași criterii de potrivire "
+"și date pentru backup și alege automat un nume de fișier separat. Arhivele "
+"mai vechi identifică proiectele după numele fișierului, nu după folderul "
+"original; verificați conținutul dacă proiecte diferite au folosit același "
+"nume de fișier."
+
+#: ../preferences.rst:305
+msgid ""
+"OpenShot 1.x pickle projects are no longer opened because that format can "
+"execute code. Modern JSON ``*.osp`` projects remain supported."
+msgstr ""
+"Proiectele OpenShot 1.x în format pickle nu mai pot fi deschise deoarece "
+"acest format poate executa cod. Proiectele moderne JSON ``*.osp`` rămân "
+"suportate."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:271
+#: ../preferences.rst:308
 msgid ""
 "To **manually** recover a corrupt or broken ``*.osp`` project file, please "
 "find the most recent copy in the recovery folder, and copy/paste the file "
@@ -878,80 +969,90 @@ msgstr ""
 " fișierului pentru a selecta versiunea pe care doriți să o recuperați."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:281
+#: ../preferences.rst:318
 msgid "Cache"
 msgstr "Cache"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:285
+#: ../preferences.rst:322
 msgid ""
-"Cache settings can be adjusted to make real-time playback faster or less CPU"
-" intensive. The cache is used to store image and audio data for each frame "
-"of video requested. The more frames that are cached, the smoother the real-"
-"time playback will be. However, the more that needs to be cached requires "
-"more CPU to generate the cache. There is a balance, and the default settings"
-" provide a generally sane set of cache values, which should allow most "
-"computers to playback video and audio smoothly. See :ref:`playback_ref`."
+"The playback cache stores prepared video frames and audio so they can be "
+"reused. A larger cache can help absorb short slowdowns, but cannot make a "
+"demanding effect render faster. Start with the defaults and reduce the "
+"preview size or use optimized videos if playback cannot keep up. See "
+":ref:`playback_ref`."
 msgstr ""
-"Setările cache-ului pot fi ajustate pentru a face redarea în timp real mai "
-"rapidă sau mai puțin intensivă pentru CPU. Cache-ul este folosit pentru a "
-"stoca datele de imagine și audio pentru fiecare cadru video solicitat. Cu "
-"cât sunt stocate mai multe cadre în cache, cu atât redarea în timp real va "
-"fi mai fluidă. Totuși, cu cât se stochează mai multe cadre, cu atât este "
-"nevoie de mai mult CPU pentru a genera cache-ul. Există un echilibru, iar "
-"setările implicite oferă un set rezonabil de valori pentru cache, care ar "
-"trebui să permită majorității calculatoarelor să redea video și audio "
-"fluent. Vezi :ref:`playback_ref`."
+"Cache-ul de redare stochează cadre video și audio pregătite pentru a putea "
+"fi reutilizate. Un cache mai mare poate ajuta la absorbirea încetinirilor "
+"scurte, dar nu poate accelera redarea unui efect solicitant. Începeți cu "
+"setările implicite și reduceți dimensiunea previzualizării sau folosiți "
+"videoclipuri optimizate dacă redarea nu ține pasul. Consultați "
+":ref:`playback_ref`."
+
+#: ../preferences.rst:326
+msgid ""
+"With Vulkan processing, cached video frames can stay in graphics memory "
+"(**VRAM**). CPU-rendered frames and audio use system **RAM**; integrated "
+"GPUs usually share system memory. :guilabel:`Cache Limit (MB)` is a budget "
+"for the playback cache, not a limit on OpenShot's total RAM or VRAM use. "
+"Decoding and effects also need working memory. Leave room for those "
+"operations and other applications, especially with 4K video or several "
+"layers."
+msgstr ""
+"Cu procesarea Vulkan, cadrele video din cache pot rămâne în memoria grafică "
+"(**VRAM**). Cadrele și audio redat de CPU folosesc memoria sistemului "
+"(**RAM**); GPU-urile integrate de obicei împart memoria sistemului. "
+":guilabel:`Cache Limit (MB)` este un buget pentru cache-ul de redare, nu o "
+"limită pentru utilizarea totală a RAM-ului sau VRAM-ului de către OpenShot. "
+"Decodarea și efectele necesită, de asemenea, memorie de lucru. Lăsați spațiu"
+" pentru aceste operațiuni și pentru alte aplicații, mai ales la videoclipuri"
+" 4K sau cu mai multe straturi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid "Cache Mode"
 msgstr "Mod Cache"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:297
+#: ../preferences.rst:337
 msgid ""
-"Choose between Memory or Disk caching (memory caching is preferred). Disk "
-"caching writes image data to the hard disk for later retrieving, and works "
-"best with an SSD."
+"Memory keeps frames in RAM or GPU memory and is recommended for Vulkan. Disk"
+" saves frames to storage, requiring extra image transfers when using Vulkan;"
+" an SSD is preferable."
 msgstr ""
-"Alegeți între cache în memorie sau pe disc (cache-ul în memorie este "
-"preferat). Cache-ul pe disc scrie datele de imagine pe hard disk pentru "
-"recuperare ulterioară și funcționează cel mai bine cu un SSD."
+"Memoria păstrează cadrele în RAM sau în memoria GPU și este recomandată "
+"pentru Vulkan. Disk salvează cadrele pe stocare, necesitând transferuri "
+"suplimentare de imagini când se folosește Vulkan; un SSD este preferabil."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid "Cache Limit (MB)"
 msgstr "Limită Cache (MB)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:298
+#: ../preferences.rst:338
 msgid ""
-"How many MB are set aside for cache related data. Larger numbers are not "
-"always better, since it takes more CPU to generate more frames to fill the "
-"cache."
+"Memory or disk-space budget for cached playback frames. This is not memory "
+"reserved in advance. Higher values do not always improve playback."
 msgstr ""
-"Câți MB sunt alocați pentru datele legate de cache. Numerele mai mari nu "
-"sunt întotdeauna mai bune, deoarece este nevoie de mai mult CPU pentru a "
-"genera mai multe cadre pentru a umple cache-ul."
+"Bugetul de memorie sau spațiu pe disc pentru cadrele din cache-ul de redare."
+" Aceasta nu este memorie rezervată în avans. Valori mai mari nu îmbunătățesc"
+" întotdeauna redarea."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image Format (Disk Only)"
 msgstr "Format imagine (doar pe disc)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:299
+#: ../preferences.rst:339
 msgid "Image format to store disk cache image data"
 msgstr "Formatul imaginii pentru stocarea datelor cache pe disc"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid "Scale Factor (Disk Only)"
 msgstr "Factor de scalare (doar pe disc)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:300
+#: ../preferences.rst:340
 msgid ""
 "Percentage (0.1 to 1.0) to reduce the size of disk based image files stored "
 "in the disk cache. Smaller numbers make writing and reading cached image "
@@ -962,12 +1063,12 @@ msgstr ""
 "citirea fișierelor cache mai rapidă."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid "Image Quality (Disk Only)"
 msgstr "Calitatea imaginii (doar pe disc)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:301
+#: ../preferences.rst:341
 msgid ""
 "Quality of the image files used in disk cache. The higher compression can "
 "cause more slowness, but results in smaller file sizes."
@@ -976,222 +1077,282 @@ msgstr ""
 "mare poate cauza încetiniri, dar rezultă în fișiere de dimensiuni mai mici."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid "Cache Pre-roll: Min Frames:"
 msgstr "Pre-roll Cache: Cadre minime:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:302
+#: ../preferences.rst:342
 msgid ""
-"Minimum # of frames that must be cached before playback begins. The larger "
-"the #, the larger the wait before playback begins."
+"Starting buffer target before playback. OpenShot adjusts buffering to "
+"playback conditions and available cache space."
 msgstr ""
-"Numărul minim de cadre care trebuie stocate în cache înainte de începerea "
-"redării. Cu cât numărul este mai mare, cu atât așteptarea înainte de redare "
-"este mai lungă."
+"Ținta tamponului inițial înainte de redare. OpenShot ajustează tamponarea în"
+" funcție de condițiile de redare și spațiul disponibil în cache."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid "Cache Pre-roll: Max Frames:"
 msgstr "Pre-redare Cache: Cadre Maxime:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:303
+#: ../preferences.rst:343
 msgid ""
-"Maximum # of frames that can be cached during playback (in front of the "
-"playhead). The larger the #, the more CPU is required to cache ahead - vs "
-"display the already cached frames."
+"Upper limit for the pre-roll target, not the total number of frames cached "
+"ahead. Larger buffers can mean a longer wait before playback."
 msgstr ""
-"Numărul maxim de cadre care pot fi stocate în cache în timpul redării (în "
-"fața indicatorului de redare). Cu cât numărul este mai mare, cu atât este "
-"necesară mai multă CPU pentru a stoca în cache înainte - față de afișarea "
-"cadrelor deja stocate în cache."
+"Limita superioară pentru ținta pre-roll, nu numărul total de cadre stocate "
+"în cache înainte. Tampoanele mai mari pot însemna o așteptare mai lungă "
+"înainte de redare."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid "Cache Ahead (Percent):"
 msgstr "Stocare în cache înainte (procent):"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:304
+#: ../preferences.rst:344
 msgid ""
-"Between 0.0 and 1.0. This represents how much % we cache ahead of the "
-"playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
-"playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+"Fraction of cache capacity used to prepare frames in the playback direction."
+" For example, 0.7 requests up to 70% ahead; it does not guarantee that the "
+"remaining 30% stays cached behind."
 msgstr ""
-"Între 0.0 și 1.0. Aceasta reprezintă procentul pe care îl stocăm în cache "
-"înaintea indicatorului de redare. De exemplu, 0.5 ar stoca în cache 50% în "
-"spate și 50% înaintea indicatorului de redare. 0.8 ar stoca în cache 20% în "
-"spate și 80% înaintea indicatorului de redare."
+"Fracțiunea din capacitatea cache-ului folosită pentru pregătirea cadrelor în"
+" direcția redării. De exemplu, 0.7 solicită până la 70% înainte; nu "
+"garantează că restul de 30% rămâne în cache în spate."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
+#: ../preferences.rst:345
 msgid "Cache Max Frames:"
 msgstr "Număr maxim de cadre în cache:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:305
-#, fuzzy
+#: ../preferences.rst:345
 msgid ""
-"This is an override on the total allowed frames that can be cached by our "
-"caching thread. It defaults to 900 frames, but even if you give a huge "
-"amount of RAM to OpenShot's cache size, this will override the max # of "
-"frames cached. The reason is... sometimes when the preview window is very "
-"small, and the cache size is set very high, OpenShot might calculate that we"
-" can cache 30,000 frames, or something silly which will take a huge amount "
-"of CPU, lagging the system. This setting is designed to clamp the upper "
-"limit of the cache to something reasonable... even on systems that give "
-"OpenShot huge amounts of RAM to work with."
+"Maximum number of frames the playback caching thread prepares, even when the"
+" memory budget could hold more."
 msgstr ""
-"Aceasta este o suprascriere a numărului total permis de cadre care pot fi "
-"stocate în cache de către firul nostru de cache. Implicit este setat la 600 "
-"de cadre, dar chiar dacă aloci o cantitate mare de RAM pentru dimensiunea "
-"cache-ului OpenShot, aceasta va suprascrie numărul maxim de cadre stocate în"
-" cache. Motivul este... uneori, când fereastra de previzualizare este foarte"
-" mică și dimensiunea cache-ului este setată foarte mare, OpenShot poate "
-"calcula că putem stoca în cache 30.000 de cadre sau ceva absurd, ceea ce va "
-"consuma o cantitate mare de CPU, încetinind sistemul. Această setare este "
-"concepută pentru a limita limita superioară a cache-ului la ceva "
-"rezonabil... chiar și pe sisteme care oferă OpenShot cantități mari de RAM."
+"Numărul maxim de cadre pe care firul de cache de redare îl pregătește, chiar"
+" dacă bugetul de memorie ar putea susține mai multe."
+
+#: ../preferences.rst:348
+msgid ""
+"The default memory budget is **768 MB**, with **900** max frames. The memory"
+" budget, frame-count limit, preview size, and remaining video all affect how"
+" far ahead OpenShot can cache. Increasing only the memory budget may not "
+"lengthen the cached region. Larger previews need more memory per frame in "
+"both CPU and Vulkan modes."
+msgstr ""
+"Bugetul implicit de memorie este de **768 MB**, cu un maxim de **900** "
+"cadre. Bugetul de memorie, limita numărului de cadre, dimensiunea "
+"previzualizării și videoclipul rămas afectează cât de mult poate OpenShot să"
+" stocheze în cache înainte. Creșterea doar a bugetului de memorie poate să "
+"nu extindă regiunea cache-ului. Previziunile mai mari necesită mai multă "
+"memorie per cadru atât în modul CPU, cât și în modul Vulkan."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:308
-msgid ""
-"OpenShot's default cache settings now target a balanced preview experience: "
-"roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
-" and **900** max frames. In practice, this improves scrubbing and seek "
-"behavior while reducing stale preview frames on slower systems."
-msgstr ""
-"Setările implicite ale cache-ului OpenShot vizează acum o experiență "
-"echilibrată de previzualizare: aproximativ **50% în spate / 50% înainte** "
-"față de capul de redare, **768 MB** memorie cache și **900** cadre maxime. "
-"În practică, aceasta îmbunătățește derularea și căutarea, reducând cadrele "
-"învechite în previzualizare pe sisteme mai lente."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:314
+#: ../preferences.rst:355
 msgid "Performance"
 msgstr "Performanță"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:317
+#: ../preferences.rst:358
 msgid ""
-"Please keep in mind that GPU hardware acceleration is experimental at the "
-"moment. OpenShot supports both decoding and encoding acceleration. For more "
-"information take a look at our `Github HW-ACCEL Doc "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"NOTE: On systems with older graphics cards, hardware acceleration may not "
-"always be faster than CPU encoding."
+"Use :guilabel:`Automatic (Vulkan)` for supported GPU video processing, or "
+"choose :guilabel:`CPU compatibility mode` for CPU video processing. "
+"Availability depends on your graphics hardware, driver, and OpenShot build. "
+"Restart OpenShot after changing either :guilabel:`GPU processing` or "
+":guilabel:`Preferred GPU`."
 msgstr ""
-"Te rugăm să reții că accelerarea hardware GPU este momentan experimentală. "
-"OpenShot suportă atât accelerarea decodării, cât și a codării. Pentru mai "
-"multe informații, consultă documentația noastră `Github HW-ACCEL Doc "
-"<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
-"NOTĂ: Pe sistemele cu plăci grafice mai vechi, accelerarea hardware poate să"
-" nu fie întotdeauna mai rapidă decât codarea CPU."
+"Folosiți :guilabel:`Automatic (Vulkan)` pentru procesarea video GPU "
+"suportată sau alegeți :guilabel:`CPU compatibility mode` pentru procesarea "
+"video pe CPU. Disponibilitatea depinde de hardware-ul grafic, driver și "
+"versiunea OpenShot. Reporniti OpenShot după ce modificați :guilabel:`GPU "
+"processing` sau :guilabel:`Preferred GPU`."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:327
-msgid "Hardware Decoder Mode"
-msgstr "Mod decodor hardware"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:328
+#: ../preferences.rst:363
 msgid ""
-"Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
-"the selected decoder mode."
+"Reading video, applying effects, and encoding an export are separate steps. "
+"Accelerating one does not guarantee that the others use the GPU. Export "
+"encoding is selected separately; see :ref:`export_hardware_accel_ref`."
 msgstr ""
-"Selectați backend-ul de decodare hardware de utilizat. Folosiți "
-":guilabel:`Test` pentru a verifica modul decodor selectat."
+"Citirea videoclipului, aplicarea efectelor și codarea exportului sunt pași "
+"separați. Accelerarea unuia nu garantează că celelalte folosesc GPU-ul. "
+"Codarea exportului se selectează separat; consultați "
+":ref:`export_hardware_accel_ref`."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:329
-msgid "Hardware Decoder Graphics Card"
-msgstr "Placă grafică pentru decodor hardware"
+#: ../preferences.rst:372
+msgid "GPU processing"
+msgstr "Procesare GPU"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:330
-msgid "Choose which GPU device is used for hardware decoding."
-msgstr "Alegeți ce dispozitiv GPU este folosit pentru decodarea hardware."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:331
-msgid "Hardware Encoder Graphics Card"
-msgstr "Placă grafică pentru encoder hardware"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:332
-msgid "Choose which GPU device is used for hardware encoding."
-msgstr "Alegeți ce dispozitiv GPU este folosit pentru encodarea hardware."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:333
-msgid "OMP Threads"
-msgstr "Fire OMP"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:334
+#: ../preferences.rst:373
 msgid ""
-"Number of OpenMP worker threads used by performance-sensitive processing."
+"Automatic (Vulkan) enables supported GPU video processing. CPU compatibility"
+" mode uses CPU video processing. Restart after changing this setting."
 msgstr ""
-"Numărul de fire de lucru OpenMP utilizate pentru procesarea sensibilă la "
-"performanță."
+"Automatic (Vulkan) activează procesarea video GPU suportată. Modul de "
+"compatibilitate CPU folosește procesarea video pe CPU. Repornire după "
+"modificarea acestei setări."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:335
-msgid "FFmpeg Threads"
-msgstr "Fire FFmpeg"
+#: ../preferences.rst:374
+msgid "Preferred GPU"
+msgstr "GPU preferat"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:336
-msgid "Number of FFmpeg threads used for decoding/encoding."
-msgstr "Numărul de fire FFmpeg utilizate pentru decodare/encodare."
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:337
-msgid "Hardware Decoder Max Width (0 = Default)"
-msgstr "Lățimea maximă a decodorului hardware (0 = implicit)"
-
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:338
+#: ../preferences.rst:375
 msgid ""
-"Optional maximum width for hardware decoding. Use ``0`` for no explicit "
-"limit."
+"Leave Automatic (recommended) selected to try available GPUs, or select a "
+"specific GPU for Vulkan video processing. Restart after changing this "
+"setting."
 msgstr ""
-"Lățimea maximă opțională pentru decodarea hardware. Folosiți ``0`` pentru "
-"fără limită explicită."
+"Lăsați selectat Automatic (recomandat) pentru a încerca GPU-urile "
+"disponibile sau selectați un GPU specific pentru procesarea video Vulkan. "
+"Repornire după modificarea acestei setări."
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:339
-msgid "Hardware Decoder Max Height (0 = Default)"
-msgstr "Înălțimea maximă a decodorului hardware (0 = implicit)"
+#: ../preferences.rst:376
+msgid "CPU Processing Threads"
+msgstr "Fire de procesare CPU"
 
-# Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:340
+#: ../preferences.rst:377
 msgid ""
-"Optional maximum height for hardware decoding. Use ``0`` for no explicit "
-"limit."
+"Number of CPU workers used for effects and other processing. More threads "
+"are not always faster."
 msgstr ""
-"Înălțimea maximă opțională pentru decodarea hardware. Folosiți ``0`` pentru "
-"fără limită explicită."
+"Numărul de lucrători CPU folosiți pentru efecte și alte procese. Mai multe "
+"fire nu sunt întotdeauna mai rapide."
+
+#: ../preferences.rst:378
+msgid "CPU Video Codec Threads"
+msgstr "Fire CPU pentru codec video"
+
+#: ../preferences.rst:379
+msgid "Number of CPU workers used by video codecs for decoding and encoding."
+msgstr ""
+"Numărul de lucrători CPU folosiți de codecurile video pentru decodare și "
+"codare."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:341
+#: ../preferences.rst:380
 msgid "Use Blender GPU rendering for Animated Titles"
 msgstr "Folosește redarea GPU Blender pentru titluri animate"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:342
+#: ../preferences.rst:381
 msgid "Enable GPU rendering for Blender-based animated titles."
 msgstr "Activează redarea GPU pentru titlurile animate bazate pe Blender."
 
+#: ../preferences.rst:386
+msgid "Choosing a GPU"
+msgstr "Alegerea unui GPU"
+
+#: ../preferences.rst:388
+msgid ""
+"**Recommended:** leave :guilabel:`GPU processing` on :guilabel:`Automatic "
+"(Vulkan)` and :guilabel:`Preferred GPU` on :guilabel:`Automatic "
+"(recommended)`."
+msgstr ""
+"**Recomandat:** lăsați :guilabel:`GPU processing` pe :guilabel:`Automatic "
+"(Vulkan)` și :guilabel:`Preferred GPU` pe :guilabel:`Automatic "
+"(recommended)`."
+
+#: ../preferences.rst:391
+msgid ""
+"OpenShot tries discrete GPUs before integrated GPUs and uses the first one "
+"that works."
+msgstr ""
+"OpenShot încearcă GPU-urile discrete înaintea celor integrate și folosește "
+"primul care funcționează."
+
+#: ../preferences.rst:392
+msgid "If no compatible GPU is available, OpenShot uses the CPU."
+msgstr ""
+"Dacă nu este disponibil niciun GPU compatibil, OpenShot folosește CPU-ul."
+
+#: ../preferences.rst:393
+msgid ""
+"To use a particular GPU, select its name under :guilabel:`Preferred GPU`. If"
+" it cannot be used, OpenShot uses the CPU instead."
+msgstr ""
+"Pentru a folosi un GPU anume, selectați numele său în :guilabel:`Preferred "
+"GPU`. Dacă nu poate fi folosit, OpenShot folosește CPU-ul."
+
+#: ../preferences.rst:395
+msgid "**Restart OpenShot after changing either setting.**"
+msgstr "**Reporniti OpenShot după modificarea oricărei setări.**"
+
+#: ../preferences.rst:397
+msgid ""
+"Open :ref:`gpu_inspector_ref` to see the selected GPU and its activity. "
+"OpenShot uses one GPU for video processing; it does not combine GPUs. For "
+"laptops with more than one GPU, see :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"Deschideți :ref:`gpu_inspector_ref` pentru a vedea GPU-ul selectat și "
+"activitatea acestuia. OpenShot folosește un singur GPU pentru procesarea "
+"video; nu combină GPU-urile. Pentru laptopuri cu mai multe GPU-uri, "
+"consultați :ref:`gpu_hybrid_graphics_ref`."
+
+#: ../preferences.rst:403
+msgid "When the CPU Is Used"
+msgstr "Când este folosit CPU-ul"
+
+#: ../preferences.rst:405
+msgid ""
+"OpenShot can use the GPU for some tasks and the CPU for others. For example,"
+" a video may need CPU decoding while its effects still run on the GPU. **An "
+"amber indicator does not mean GPU acceleration is off.**"
+msgstr ""
+"OpenShot poate folosi GPU-ul pentru unele sarcini și CPU-ul pentru altele. "
+"De exemplu, un videoclip poate necesita decodare pe CPU în timp ce efectele "
+"rulează pe GPU. **Un indicator portocaliu nu înseamnă că accelerarea GPU "
+"este oprită.**"
+
+#: ../preferences.rst:408
+msgid ""
+"OpenShot falls back to CPU processing when a format or driver needs it. If "
+"playback becomes unstable, try :guilabel:`CPU compatibility mode` and "
+"restart. After a graphics-driver reset, restart OpenShot before trying GPU "
+"processing again. See :ref:`gpu_playback_problems_ref`."
+msgstr ""
+"OpenShot revine la procesarea pe CPU când un format sau driver o cere. Dacă "
+"redarea devine instabilă, încercați :guilabel:`CPU compatibility mode` și "
+"reporniți. După resetarea driverului grafic, reporniți OpenShot înainte de a"
+" încerca din nou procesarea GPU. Consultați "
+":ref:`gpu_playback_problems_ref`."
+
+#: ../preferences.rst:415
+msgid "Intel GPUs"
+msgstr "GPU-uri Intel"
+
+#: ../preferences.rst:417
+msgid ""
+"Intel graphics can still accelerate supported effects, preview, and exports."
+" To avoid known decoding problems, OpenShot reads these videos using the "
+"CPU:"
+msgstr ""
+"Grafica Intel poate accelera în continuare efectele suportate, "
+"previzualizarea și exporturile. Pentru a evita problemele cunoscute de "
+"decodare, OpenShot citește aceste videoclipuri folosind CPU-ul:"
+
+#: ../preferences.rst:420
+msgid "**AV1 videos** on Intel GPUs."
+msgstr "**Videoclipuri AV1** pe GPU-urile Intel."
+
+#: ../preferences.rst:421
+msgid "**Certain H.264 videos**, including some GoPro recordings."
+msgstr "**Anumite videoclipuri H.264**, inclusiv unele înregistrări GoPro."
+
+#: ../preferences.rst:423
+msgid ""
+"These safeguards are enabled by default on Windows and Linux. Leave them "
+"enabled for normal editing; updating your driver does not turn them off. If "
+"you see green or corrupted video, follow :ref:`gpu_intel_windows_ref`."
+msgstr ""
+"Aceste măsuri de siguranță sunt activate implicit pe Windows și Linux. "
+"Lăsați-le activate pentru editare normală; actualizarea driverului nu le "
+"dezactivează. Dacă vedeți video verde sau corupt, urmați "
+":ref:`gpu_intel_windows_ref`."
+
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:347
+#: ../preferences.rst:430
 msgid "Keyboard"
 msgstr "Tastatură"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:350
+#: ../preferences.rst:433
 msgid ""
 "This section allows you to view and customize hotkeys for various actions in"
 " the application. Here, you can assign and manage multiple shortcuts for the"
@@ -1203,7 +1364,7 @@ msgstr ""
 "scurtăturile implicite dacă este necesar."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:353
+#: ../preferences.rst:436
 msgid ""
 "**Assign Multiple Shortcuts**: You can assign multiple keyboard shortcuts to"
 " the same action by separating them with a pipe (``|``) delimiter. This "
@@ -1216,7 +1377,7 @@ msgstr ""
 "pentru fiecare acțiune."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:356
+#: ../preferences.rst:439
 msgid ""
 "**Immediate Application**: No restart is required after adjusting keyboard "
 "shortcuts. Changes are applied immediately, so you can start using your "
@@ -1227,7 +1388,7 @@ msgstr ""
 " poți începe să folosești scurtăturile actualizate imediat."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:359
+#: ../preferences.rst:442
 msgid ""
 "**Restore Default Shortcuts**: If needed, you can reset all keyboard "
 "shortcuts to their default settings by clicking on the :guilabel:`Restore "
@@ -1240,7 +1401,7 @@ msgstr ""
 "ecranului Preferințe."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:362
+#: ../preferences.rst:445
 msgid ""
 "**Unique Shortcuts**: Each keyboard shortcut must be unique. If there are "
 "any duplicate shortcuts, they will be highlighted in **red** and will not "
@@ -1251,7 +1412,7 @@ msgstr ""
 "nu vor funcționa până când conflictul nu este rezolvat."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:366
+#: ../preferences.rst:449
 msgid ""
 "For more detailed information on how to use and customize keyboard "
 "shortcuts, see :ref:`keyboard_shortcut_ref`."
@@ -1260,12 +1421,12 @@ msgstr ""
 "scurtăturile de tastatură, vezi :ref:`keyboard_shortcut_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:369
+#: ../preferences.rst:452
 msgid "Location"
 msgstr "Locație"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:373
+#: ../preferences.rst:456
 msgid ""
 "Default file path locations for saving/opening projects, importing files, "
 "and exporting videos can be configured here. This can save you time by "
@@ -1279,47 +1440,47 @@ msgstr ""
 "descrise mai jos)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "File Import"
 msgstr "Import fișier"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:383
+#: ../preferences.rst:466
 msgid "Default folder to choose when importing a file"
 msgstr "Folderul implicit de ales la importul unui fișier"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Save or Open Project"
 msgstr "Salvează sau deschide proiectul"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:384
+#: ../preferences.rst:467
 msgid "Default folder to choose when saving or opening a project file"
 msgstr ""
 "Folderul implicit de ales la salvarea sau deschiderea unui fișier de proiect"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Video Export"
 msgstr "Export video"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:385
+#: ../preferences.rst:468
 msgid "Default folder to choose when exporting a video"
 msgstr "Folderul implicit de ales la exportul unui videoclip"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Unsaved Project Assets Folder"
 msgstr "Folder pentru activele proiectului nesalvat"
 
-#: ../doc/preferences.rst:386
+#: ../preferences.rst:469
 msgid "Folder for assets created before a project is saved (restart required)"
 msgstr ""
 "Folder pentru active create înainte ca un proiect să fie salvat (este "
 "necesară repornirea)"
 
-#: ../doc/preferences.rst:389
+#: ../preferences.rst:472
 msgid ""
 "On Linux, the unsaved assets folder defaults to ``~/Videos/.openshot-tmp`` "
 "when ``~/Videos`` exists and the hidden child folder is writable. Otherwise,"
@@ -1340,17 +1501,17 @@ msgstr ""
 "deci nu șterge folderul ca pe un cache obișnuit de unică folosință."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:401
+#: ../preferences.rst:484
 msgid "Values"
 msgstr "Valori"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid "**Recent Folder**"
 msgstr "**Folder recent**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:403
+#: ../preferences.rst:486
 msgid ""
 "The last folder used for this same operation. Project folders, Import "
 "folders, and Export folders are tracked separately."
@@ -1359,12 +1520,12 @@ msgstr ""
 "import și export sunt urmărite separat."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid "**Project Folder**"
 msgstr "**Folder proiect**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:404
+#: ../preferences.rst:487
 msgid ""
 "The current project folder (or the user's home folder, if the project is not"
 " yet saved)"
@@ -1373,42 +1534,40 @@ msgstr ""
 "proiectul nu a fost încă salvat)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:410
+#: ../preferences.rst:493
 msgid "Advanced"
 msgstr "Avansat"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:414
+#: ../preferences.rst:497
 msgid "The Advanced tab includes ComfyUI integration and debugging options."
 msgstr "Fila Avansat include integrarea ComfyUI și opțiuni de depanare."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:423
+#: ../preferences.rst:506
 msgid "Comfy UI URL"
 msgstr "URL Comfy UI"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:424
+#: ../preferences.rst:507
 msgid "``http://127.0.0.1:8188``"
 msgstr "``http://127.0.0.1:8188``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:425
+#: ../preferences.rst:508
 msgid "URL of your local or remote ComfyUI server"
 msgstr "URL-ul serverului ComfyUI local sau la distanță"
 
-#: ../doc/preferences.rst:426
+#: ../preferences.rst:509
 msgid "User Interface Debug Logging"
 msgstr "Înregistrare debug a interfeței utilizator"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:427 ../doc/preferences.rst:430
-#: ../doc/preferences.rst:436
-#, fuzzy
+#: ../preferences.rst:510 ../preferences.rst:513 ../preferences.rst:519
 msgid "Disabled"
-msgstr "Activat"
+msgstr "Dezactivat"
 
-#: ../doc/preferences.rst:428
+#: ../preferences.rst:511
 msgid ""
 "Record interface and project details in ``openshot-qt.log``. The matching "
 "``--debug-ui`` (or ``--debug``) argument enables these details for one "
@@ -1419,11 +1578,11 @@ msgstr ""
 "detalii pentru o singură lansare, inclusiv ieșirea în terminal. Vezi "
 ":ref:`logging_ref`."
 
-#: ../doc/preferences.rst:429
+#: ../preferences.rst:512
 msgid "Video & Audio Engine Debug Logging"
 msgstr "Înregistrare debug a motorului video și audio"
 
-#: ../doc/preferences.rst:431
+#: ../preferences.rst:514
 msgid ""
 "Record video and audio processing details in ``libopenshot.log``. The "
 "matching ``--debug-engine`` argument enables these details for one launch, "
@@ -1437,31 +1596,31 @@ msgstr ""
 ":ref:`logging_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:432
+#: ../preferences.rst:515
 msgid "Send Anonymous Metrics and Errors"
 msgstr "Trimite metrici și erori anonime"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:434
+#: ../preferences.rst:517
 msgid "Send anonymous telemetry and error reports"
 msgstr "Trimite telemetrie și rapoarte de erori anonime"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:435
+#: ../preferences.rst:518
 msgid "Show Playback Performance (FPS)"
 msgstr "Afișează performanța redării (FPS)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:437
+#: ../preferences.rst:520
 msgid "Display live FPS in preview playback"
 msgstr "Afișează FPS în timp real în redarea previzualizării"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:438
+#: ../preferences.rst:521
 msgid "Show Export Dialog when Finished"
 msgstr "Afișează dialogul de export la finalizare"
 
-#: ../doc/preferences.rst:440
+#: ../preferences.rst:523
 msgid ""
 "Display the Export Video window when export completes, with a summary of the"
 " result. See :ref:`export_complete_ref`."
@@ -1469,15 +1628,15 @@ msgstr ""
 "Afișează fereastra Export Video când exportul se finalizează, cu un rezumat "
 "al rezultatului. Vezi :ref:`export_complete_ref`."
 
-#: ../doc/preferences.rst:441
+#: ../preferences.rst:524
 msgid "Celebrate Exports"
 msgstr "Sărbătorește exporturile"
 
-#: ../doc/preferences.rst:442
+#: ../preferences.rst:525
 msgid "First Export"
 msgstr "Prima exportare"
 
-#: ../doc/preferences.rst:443
+#: ../preferences.rst:526
 msgid ""
 "Show a burst of confetti when an export succeeds: on the ``First Export`` "
 "only, on ``Every Export``, or ``Never``"
@@ -1486,7 +1645,7 @@ msgstr ""
 "exportare``, la ``Fiecare exportare`` sau ``Niciodată``"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:445
+#: ../preferences.rst:528
 msgid ""
 "The ComfyUI **Check** button updates an inline status icon: green checkmark "
 "for success, red icon for failure. If OpenShot cannot reach this server, AI "
@@ -1500,12 +1659,12 @@ msgstr ""
 "opțiuni de flux de lucru."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:452
+#: ../preferences.rst:535
 msgid "Reset (Default Values)"
 msgstr "Resetare (valori implicite)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:454
+#: ../preferences.rst:537
 msgid ""
 "To reset **all** preferences to their default values, please delete the "
 "``openshot.settings`` file and re-launch OpenShot. The settings file can be "
@@ -1522,7 +1681,7 @@ msgstr ""
 "implicite."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:459
+#: ../preferences.rst:542
 msgid ""
 "Optionally, you can delete the entire ``.openshot_qt/`` folder and re-launch"
 " OpenShot. However, please make a **backup** of any customized folders: "
@@ -1538,7 +1697,7 @@ msgstr ""
 "``*.osp``)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/preferences.rst:464
+#: ../preferences.rst:547
 msgid ""
 "Deleting the ``.openshot_qt/`` folder is the quickest method to restore "
 "OpenShot preferences and settings to their Default values (i.e. also called "
@@ -1554,6 +1713,225 @@ msgstr ""
 "ghidul nostru `pas cu pas <https://github.com/OpenShot/openshot-"
 "qt/wiki/Clean-Installation-of-OpenShot>`_ pentru mai multe informații despre"
 " **instalările curate** ale OpenShot."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "To recover a corrupt or broken ``*.osp`` project file, use the "
+#~ ":guilabel:`File->Recovery` menu on the main window after opening your "
+#~ "project. If available, a list of matching project versions from the recovery"
+#~ " folder are listed in chronological order (most recent one at the top). This"
+#~ " will automatically rename your current project file to ``{project-"
+#~ "name}-{time}-backup.osp``, and replace it with the recovery project file. "
+#~ "You can repeat this process until you find the correct recovery project. "
+#~ "NOTE: If for some unexpected reason the recovery process fails, you can "
+#~ "always rename the \"-backup.osp\" file to the original project file name to "
+#~ "restore it."
+#~ msgstr ""
+#~ "Pentru a recupera un fișier de proiect ``*.osp`` corupt sau deteriorat, "
+#~ "folosiți meniul :guilabel:`Fișier->Recuperare` din fereastra principală după"
+#~ " ce deschideți proiectul. Dacă este disponibil, o listă cu versiunile "
+#~ "proiectului din folderul de recuperare este afișată în ordine cronologică "
+#~ "(cea mai recentă în partea de sus). Acest proces va redenumi automat "
+#~ "fișierul proiectului curent în ``{project-name}-{time}-backup.osp`` și îl va"
+#~ " înlocui cu fișierul de recuperare. Puteți repeta acest proces până găsiți "
+#~ "proiectul corect de recuperare. NOTĂ: Dacă dintr-un motiv neașteptat "
+#~ "procesul de recuperare eșuează, puteți oricând să redenumiți fișierul "
+#~ "\"-backup.osp\" în numele original al proiectului pentru a-l restaura."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Cache settings can be adjusted to make real-time playback faster or less CPU"
+#~ " intensive. The cache is used to store image and audio data for each frame "
+#~ "of video requested. The more frames that are cached, the smoother the real-"
+#~ "time playback will be. However, the more that needs to be cached requires "
+#~ "more CPU to generate the cache. There is a balance, and the default settings"
+#~ " provide a generally sane set of cache values, which should allow most "
+#~ "computers to playback video and audio smoothly. See :ref:`playback_ref`."
+#~ msgstr ""
+#~ "Setările cache-ului pot fi ajustate pentru a face redarea în timp real mai "
+#~ "rapidă sau mai puțin intensivă pentru CPU. Cache-ul este folosit pentru a "
+#~ "stoca datele de imagine și audio pentru fiecare cadru video solicitat. Cu "
+#~ "cât sunt stocate mai multe cadre în cache, cu atât redarea în timp real va "
+#~ "fi mai fluidă. Totuși, cu cât se stochează mai multe cadre, cu atât este "
+#~ "nevoie de mai mult CPU pentru a genera cache-ul. Există un echilibru, iar "
+#~ "setările implicite oferă un set rezonabil de valori pentru cache, care ar "
+#~ "trebui să permită majorității calculatoarelor să redea video și audio "
+#~ "fluent. Vezi :ref:`playback_ref`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Choose between Memory or Disk caching (memory caching is preferred). Disk "
+#~ "caching writes image data to the hard disk for later retrieving, and works "
+#~ "best with an SSD."
+#~ msgstr ""
+#~ "Alegeți între cache în memorie sau pe disc (cache-ul în memorie este "
+#~ "preferat). Cache-ul pe disc scrie datele de imagine pe hard disk pentru "
+#~ "recuperare ulterioară și funcționează cel mai bine cu un SSD."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "How many MB are set aside for cache related data. Larger numbers are not "
+#~ "always better, since it takes more CPU to generate more frames to fill the "
+#~ "cache."
+#~ msgstr ""
+#~ "Câți MB sunt alocați pentru datele legate de cache. Numerele mai mari nu "
+#~ "sunt întotdeauna mai bune, deoarece este nevoie de mai mult CPU pentru a "
+#~ "genera mai multe cadre pentru a umple cache-ul."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Minimum # of frames that must be cached before playback begins. The larger "
+#~ "the #, the larger the wait before playback begins."
+#~ msgstr ""
+#~ "Numărul minim de cadre care trebuie stocate în cache înainte de începerea "
+#~ "redării. Cu cât numărul este mai mare, cu atât așteptarea înainte de redare "
+#~ "este mai lungă."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Maximum # of frames that can be cached during playback (in front of the "
+#~ "playhead). The larger the #, the more CPU is required to cache ahead - vs "
+#~ "display the already cached frames."
+#~ msgstr ""
+#~ "Numărul maxim de cadre care pot fi stocate în cache în timpul redării (în "
+#~ "fața indicatorului de redare). Cu cât numărul este mai mare, cu atât este "
+#~ "necesară mai multă CPU pentru a stoca în cache înainte - față de afișarea "
+#~ "cadrelor deja stocate în cache."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Between 0.0 and 1.0. This represents how much % we cache ahead of the "
+#~ "playhead. For example, 0.5 would cache 50% behind and 50% ahead of the "
+#~ "playhead. 0.8 would cache 20% behind and 80% ahead of the playhead."
+#~ msgstr ""
+#~ "Între 0.0 și 1.0. Aceasta reprezintă procentul pe care îl stocăm în cache "
+#~ "înaintea indicatorului de redare. De exemplu, 0.5 ar stoca în cache 50% în "
+#~ "spate și 50% înaintea indicatorului de redare. 0.8 ar stoca în cache 20% în "
+#~ "spate și 80% înaintea indicatorului de redare."
+
+# Translated with gpt-4.1-mini
+#, fuzzy
+#~ msgid ""
+#~ "This is an override on the total allowed frames that can be cached by our "
+#~ "caching thread. It defaults to 900 frames, but even if you give a huge "
+#~ "amount of RAM to OpenShot's cache size, this will override the max # of "
+#~ "frames cached. The reason is... sometimes when the preview window is very "
+#~ "small, and the cache size is set very high, OpenShot might calculate that we"
+#~ " can cache 30,000 frames, or something silly which will take a huge amount "
+#~ "of CPU, lagging the system. This setting is designed to clamp the upper "
+#~ "limit of the cache to something reasonable... even on systems that give "
+#~ "OpenShot huge amounts of RAM to work with."
+#~ msgstr ""
+#~ "Aceasta este o suprascriere a numărului total permis de cadre care pot fi "
+#~ "stocate în cache de către firul nostru de cache. Implicit este setat la 600 "
+#~ "de cadre, dar chiar dacă aloci o cantitate mare de RAM pentru dimensiunea "
+#~ "cache-ului OpenShot, aceasta va suprascrie numărul maxim de cadre stocate în"
+#~ " cache. Motivul este... uneori, când fereastra de previzualizare este foarte"
+#~ " mică și dimensiunea cache-ului este setată foarte mare, OpenShot poate "
+#~ "calcula că putem stoca în cache 30.000 de cadre sau ceva absurd, ceea ce va "
+#~ "consuma o cantitate mare de CPU, încetinind sistemul. Această setare este "
+#~ "concepută pentru a limita limita superioară a cache-ului la ceva "
+#~ "rezonabil... chiar și pe sisteme care oferă OpenShot cantități mari de RAM."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot's default cache settings now target a balanced preview experience: "
+#~ "roughly **50% behind / 50% ahead** of the playhead, **768 MB** cache memory,"
+#~ " and **900** max frames. In practice, this improves scrubbing and seek "
+#~ "behavior while reducing stale preview frames on slower systems."
+#~ msgstr ""
+#~ "Setările implicite ale cache-ului OpenShot vizează acum o experiență "
+#~ "echilibrată de previzualizare: aproximativ **50% în spate / 50% înainte** "
+#~ "față de capul de redare, **768 MB** memorie cache și **900** cadre maxime. "
+#~ "În practică, aceasta îmbunătățește derularea și căutarea, reducând cadrele "
+#~ "învechite în previzualizare pe sisteme mai lente."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please keep in mind that GPU hardware acceleration is experimental at the "
+#~ "moment. OpenShot supports both decoding and encoding acceleration. For more "
+#~ "information take a look at our `Github HW-ACCEL Doc "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "NOTE: On systems with older graphics cards, hardware acceleration may not "
+#~ "always be faster than CPU encoding."
+#~ msgstr ""
+#~ "Te rugăm să reții că accelerarea hardware GPU este momentan experimentală. "
+#~ "OpenShot suportă atât accelerarea decodării, cât și a codării. Pentru mai "
+#~ "multe informații, consultă documentația noastră `Github HW-ACCEL Doc "
+#~ "<https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md>`_. "
+#~ "NOTĂ: Pe sistemele cu plăci grafice mai vechi, accelerarea hardware poate să"
+#~ " nu fie întotdeauna mai rapidă decât codarea CPU."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Mode"
+#~ msgstr "Mod decodor hardware"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Select the hardware decoding backend to use. Use :guilabel:`Test` to verify "
+#~ "the selected decoder mode."
+#~ msgstr ""
+#~ "Selectați backend-ul de decodare hardware de utilizat. Folosiți "
+#~ ":guilabel:`Test` pentru a verifica modul decodor selectat."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Graphics Card"
+#~ msgstr "Placă grafică pentru decodor hardware"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware decoding."
+#~ msgstr "Alegeți ce dispozitiv GPU este folosit pentru decodarea hardware."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Encoder Graphics Card"
+#~ msgstr "Placă grafică pentru encoder hardware"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Choose which GPU device is used for hardware encoding."
+#~ msgstr "Alegeți ce dispozitiv GPU este folosit pentru encodarea hardware."
+
+# Translated with gpt-4.1-mini
+#~ msgid "OMP Threads"
+#~ msgstr "Fire OMP"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Number of OpenMP worker threads used by performance-sensitive processing."
+#~ msgstr ""
+#~ "Numărul de fire de lucru OpenMP utilizate pentru procesarea sensibilă la "
+#~ "performanță."
+
+# Translated with gpt-4.1-mini
+#~ msgid "FFmpeg Threads"
+#~ msgstr "Fire FFmpeg"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Number of FFmpeg threads used for decoding/encoding."
+#~ msgstr "Numărul de fire FFmpeg utilizate pentru decodare/encodare."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Width (0 = Default)"
+#~ msgstr "Lățimea maximă a decodorului hardware (0 = implicit)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum width for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr ""
+#~ "Lățimea maximă opțională pentru decodarea hardware. Folosiți ``0`` pentru "
+#~ "fără limită explicită."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Hardware Decoder Max Height (0 = Default)"
+#~ msgstr "Înălțimea maximă a decodorului hardware (0 = implicit)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Optional maximum height for hardware decoding. Use ``0`` for no explicit "
+#~ "limit."
+#~ msgstr ""
+#~ "Înălțimea maximă opțională pentru decodarea hardware. Folosiți ``0`` pentru "
+#~ "fără limită explicită."
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

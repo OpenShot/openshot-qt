@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:21
+#: ../developers.rst:21
 msgid "Developers"
 msgstr "Forritarar"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:23
+#: ../developers.rst:23
 msgid ""
 "If you are a programmer (or want to become a programmer), and are interested"
 " in developing new features, fixing bugs, or improving the user interface "
@@ -35,63 +35,62 @@ msgstr ""
 "kaflar útskýra hvernig á að byrja og taka þátt!"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:28
+#: ../developers.rst:28
 msgid "The Big Picture"
 msgstr "Heildarsýn"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:29
+#: ../developers.rst:29
 msgid ""
-"OpenShot Video Editor has 3 main components, a Python & PyQt user interface "
+"OpenShot Video Editor has 3 main components, a Python and Qt user interface "
 "(:openshot-github:`openshot-qt`), a C++ audio library (:openshot-"
 "github:`libopenshot-audio`) and a C++ video library (:openshot-"
-"github:`libopenshot`). If you are not familiar with Python, PyQt, or C++, "
+"github:`libopenshot`). If you are not familiar with Python, Qt, or C++, "
 "those would be great topics to research and learn more about at this point."
 msgstr ""
-"OpenShot Video Editor hefur þrjá aðalhluta, Python & PyQt notendaviðmót "
+"OpenShot Video Editor hefur þrjá aðalhluta, Python og Qt notendaviðmót "
 "(:openshot-github:`openshot-qt`), C++ hljóðbókasafn (:openshot-"
 "github:`libopenshot-audio`) og C++ myndbókasafn (:openshot-"
-"github:`libopenshot`). Ef þú þekkir ekki Python, PyQt eða C++, væri gott að "
-"kynna þér þau efni núna."
+"github:`libopenshot`). Ef þú þekkir ekki Python, Qt eða C++, væri gott að "
+"kynna þér þessi efni og læra meira um þau á þessum tímapunkti."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:35
+#: ../developers.rst:35
 msgid ""
-"However, many bugs can be fixed and new features added with only Python "
-"knowledge, since the C++ components are not involved in the user interface "
-"at all. Python is an amazing language, and is super fun to learn, and is the"
-" only prerequisite skill needed to become an OpenShot developer!"
+"Many interface changes need only Python. Video processing, effects, text "
+"rendering, and playback also use the C++ libraries, so changes to those "
+"features may require work in more than one repository."
 msgstr ""
-"Margir villur má laga og nýja eiginleika bæta við með aðeins Python "
-"þekkingu, þar sem C++ hlutarnir taka ekki þátt í notendaviðmótinu. Python er"
-" frábært tungumál, mjög skemmtilegt að læra og eina forsendan til að verða "
-"OpenShot forritari!"
+"Margir breytingar á viðmóti þurfa aðeins Python. Myndvinnsla, áhrif, "
+"textateikning og spilun nota einnig C++ bókasöfn, svo breytingar á þessum "
+"eiginleikum geta krafist vinnu í fleiri en einu geymslu."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:42
+#: ../developers.rst:38
 msgid ""
-"The instructions that follow are for Ubuntu Linux, which is the easiest "
-"environment to configure for OpenShot development. If you are using another "
-"OS, I suggest running a virtual machine with Ubuntu LTS before continuing "
-"any further."
+"In ``openshot-qt``, window and dialog code is under ``src/windows``, shared "
+"application logic is under ``src/classes``, and tests are under "
+"``src/tests``. Import Qt classes through ``qt_api`` rather than directly "
+"from PyQt or PySide, so changes work with all supported bindings."
 msgstr ""
-"Leiðbeiningarnar hér á eftir eru fyrir Ubuntu Linux, sem er auðveldasta "
-"umhverfið til að stilla fyrir OpenShot þróun. Ef þú notar annað stýrikerfi, "
-"mæli ég með að keyra sýndarvél með Ubuntu LTS áður en þú heldur áfram."
+"Í ``openshot-qt`` er glugga- og samtalskóði undir ``src/windows``, "
+"sameiginleg forritalógík undir ``src/classes`` og prófanir undir "
+"``src/tests``. Flytjið inn Qt-flokka í gegnum ``qt_api`` frekar en beint frá"
+" PyQt eða PySide, svo breytingar virki með öllum studdum bindingum."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:47
+#: ../developers.rst:42
 msgid ""
-"If you must use a Windows or Mac system for development, start by referring "
-"to the build notes in the ``libopenshot`` wiki. Building the library with "
-"all of its dependencies is the most challenging part of the process."
+"The examples below use Ubuntu 24.04 LTS with Qt5/PyQt5. For platform-"
+"specific dependencies and build options, see:"
 msgstr ""
-"Ef þú þarft að nota Windows eða Mac kerfi til þróunar, byrjaðu á að skoða "
-"byggingarleiðbeiningar í ``libopenshot`` wiki. Að byggja bókasafnið með "
-"öllum háðum hlutum er erfiðasti hluti ferlisins."
+"Dæmin hér að neðan nota Ubuntu 24.04 LTS með Qt5/PyQt5. Fyrir kerfisbundnar "
+"háðir og byggingarvalkosti, sjá:"
+
+#: ../developers.rst:44
+msgid ""
+":libopenshot-wiki:`Linux Build Instructions <Linux-Build-Instructions>`"
+msgstr ""
+":libopenshot-wiki:`Linux Build Instructions <Linux-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:51
+#: ../developers.rst:45
 msgid ""
 ":libopenshot-wiki:`Windows Build Instructions <Windows-Build-Instructions>`"
 msgstr ""
@@ -99,18 +98,18 @@ msgstr ""
 "Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:52
+#: ../developers.rst:46
 msgid ":libopenshot-wiki:`Mac Build Instructions <Mac-Build-Instructions>`"
 msgstr ""
 ":libopenshot-wiki:`Mac byggingarleiðbeiningar <Mac-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:55
+#: ../developers.rst:49
 msgid "Getting the Latest Source Code"
 msgstr "Sækja nýjustu kóðann"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:56
+#: ../developers.rst:50
 msgid ""
 "Before we can fix any bugs or add any features, we need to get the source "
 "code onto your computer."
@@ -118,91 +117,126 @@ msgstr ""
 "Áður en við getum lagað villur eða bætt við eiginleikum þurfum við að fá "
 "kóðann á tölvuna þína."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:59
-msgid "Use git to clone our 3 repositories:"
-msgstr "Notaðu git til að klóna þrjú geymslurnar okkar:"
+#: ../developers.rst:53
+msgid ""
+"Clone the ``develop`` branch of each repository into the same parent "
+"directory:"
+msgstr "Afritaðu ``develop`` grein hvers geymslu í sama foreldramöppu:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:68
+#: ../developers.rst:62
 msgid "Configuring your Development Environment"
 msgstr "Stilla þróunarumhverfið þitt"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:69
+#: ../developers.rst:63
 msgid ""
-"In order to actually compile or run OpenShot, we need to install some "
-"dependencies on your system. The easiest way to accomplish this is with our "
-"`Daily PPA <https://www.openshot.org/ppa/>`_. A PPA is an unofficial Ubuntu "
-"repository, which has our software packages available to download and "
-"install."
+"Install the compiler, native-library dependencies, and Python runtime "
+"packages. The following is a Qt5 starting point, including Wayland screen-"
+"capture dependencies. Package requirements for supported Ubuntu releases are"
+" maintained in the `OpenShot packaging repository "
+"<https://git.launchpad.net/openshot-packaging/tree/>`_ under each "
+"component's ``debian/control`` and ``debian/rules``. Automated build "
+"examples are also available in the source repositories' "
+"``.github/workflows`` and ``.gitlab-ci.yml`` files."
 msgstr ""
-"Til að geta þýtt eða keyrt OpenShot þurfum við að setja upp nokkrar háðar "
-"bókasöfn á kerfið þitt. Auðveldasta leiðin er með `Daily PPA "
-"<https://www.openshot.org/ppa/>`_. PPA er óopinbert Ubuntu geymslusvæði með "
-"hugbúnaðarpökkum okkar til niðurhals og uppsetningar."
+"Settu upp þýðanda, innfæddar bókasafnaháðir og Python keyrslupakka. "
+"Eftirfarandi er upphafspunktur fyrir Qt5, þar með talið Wayland "
+"skjámyndatökuháðir. Pakkakröfur fyrir studdar Ubuntu útgáfur eru viðhaldið í"
+" `OpenShot pakkageymslunni <https://git.launchpad.net/openshot-"
+"packaging/tree/>`_ undir ``debian/control`` og ``debian/rules`` hvers "
+"þáttar. Sjálfvirk byggingardæmi eru einnig í boði í ``.github/workflows`` og"
+" ``.gitlab-ci.yml`` skrám upprunageymslanna."
 
-#: ../doc/developers.rst:110
+#: ../developers.rst:83
+msgid ""
+"This source-build recipe does not need Debian package-building tools such as"
+" ``debhelper`` or ``dh-python``, or the packaged OpenShot libraries: the "
+"following steps build those libraries from source. Optional FFmpeg encoders "
+"depend on how FFmpeg itself was built; installing an encoder's development "
+"package does not enable it in an already-built FFmpeg library."
+msgstr ""
+"Þessi leiðbeining fyrir byggingu úr kóða þarf ekki Debian pakkabyggingartól "
+"eins og ``debhelper`` eða ``dh-python``, né pakkabundin OpenShot bókasöfn: "
+"eftirfarandi skref byggja þessi bókasöfn úr kóða. Valfrjálsir FFmpeg kóðarar"
+" ráðast af því hvernig FFmpeg sjálft var byggt; uppsetning þróunarpakka "
+"fyrir kóðara virkjar hann ekki í þegar byggðu FFmpeg bókasafni."
+
+#: ../developers.rst:88
 msgid ""
 "OpenShot supports PyQt5, PyQt6, and PySide6. libopenshot must be built "
 "against the correct Qt version for the binding you are using (Qt5: PyQt5, "
-"Qt6: PyQt6 or PySide6)."
+"Qt6: PyQt6 or PySide6). Select the Python binding with "
+"``OPENSHOT_QT_API=pyqt5``, ``pyqt6``, or ``pyside6``. Use ``-DUSE_QT6=OFF`` "
+"for Qt5 or ``-DUSE_QT6=ON`` for Qt6 when configuring libopenshot. Use the "
+"same Python interpreter to build the native bindings and launch OpenShot."
 msgstr ""
-"OpenShot styður PyQt5, PyQt6 og PySide6. libopenshot verður að byggja á "
-"réttum Qt útgáfu fyrir bindinguna sem þú notar (Qt5: PyQt5, Qt6: PyQt6 eða "
-"PySide6)."
+"OpenShot styður PyQt5, PyQt6 og PySide6. libopenshot verður að byggja með "
+"réttri Qt útgáfu fyrir bindinguna sem þú notar (Qt5: PyQt5, Qt6: PyQt6 eða "
+"PySide6). Veldu Python bindinguna með ``OPENSHOT_QT_API=pyqt5``, ``pyqt6`` "
+"eða ``pyside6``. Notaðu ``-DUSE_QT6=OFF`` fyrir Qt5 eða ``-DUSE_QT6=ON`` "
+"fyrir Qt6 þegar libopenshot er stillt. Notaðu sama Python túlkarann til að "
+"byggja innfæddar bindingar og ræsa OpenShot."
 
-#: ../doc/developers.rst:114
-msgid "For PySide6 (Qt6) bindings, install these packages:"
-msgstr "Fyrir PySide6 (Qt6) bindingar, settu upp þessi pakkar:"
-
-#: ../doc/developers.rst:127
-msgid "For PyQt6, install these packages:"
-msgstr "Fyrir PyQt6, settu upp þessa pakka:"
-
-#: ../doc/developers.rst:137
+#: ../developers.rst:95
 msgid ""
-"The PyQt6 runtime must provide ``QtCore``, ``QtGui``, ``QtWidgets``, "
-"``QtSvg``, ``QtStateMachine``, and ``uic``. Some distributions split these "
-"modules into separate packages. In particular, Ubuntu 24.04's "
-"``python3-pyqt6`` package does not include ``QtStateMachine``. On that "
-"release, use the PySide6 packages above or install the complete PyQt6 wheel "
-"in a Python virtual environment:"
+"For Qt6 development, use a complete PyQt6 or PySide6 environment and build "
+"libopenshot against its matching Qt6 development libraries. Required Python "
+"modules include ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, and "
+"``QtStateMachine``, plus ``uic`` for PyQt or ``QtUiTools`` for PySide. Avoid"
+" mixing Qt libraries from different installations."
 msgstr ""
-"PyQt6 keyrslutíminn verður að veita ``QtCore``, ``QtGui``, ``QtWidgets``, "
-"``QtSvg``, ``QtStateMachine`` og ``uic``. Sum dreifikerfi skipta þessum "
-"einingum í aðskilda pakka. Sérstaklega inniheldur ``python3-pyqt6`` pakkinn "
-"í Ubuntu 24.04 ekki ``QtStateMachine``. Í þeirri útgáfu, notaðu PySide6 "
-"pakkana hér að ofan eða settu upp fullkomna PyQt6 hjólið í Python "
-"sýndarumhverfi:"
+"Fyrir Qt6 þróun, notaðu fullkomið PyQt6 eða PySide6 umhverfi og byggðu "
+"libopenshot með samhæfum Qt6 þróunarbókasöfnum. Nauðsynleg Python einingar "
+"eru ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg`` og ``QtStateMachine``, "
+"auk ``uic`` fyrir PyQt eða ``QtUiTools`` fyrir PySide. Forðastu að blanda Qt"
+" bókasöfnum úr mismunandi uppsetningum."
 
-#: ../doc/developers.rst:149
+#: ../developers.rst:100
 msgid ""
-"Verify the selected Qt binding and its required modules before launching "
-"OpenShot:"
+"On **Ubuntu 26.04 or newer**, the following commands can also be used for "
+"Qt6 development. Install the Qt6 development libraries, then choose one "
+"Python binding:"
 msgstr ""
-"Staðfestu valda Qt bindingu og nauðsynlega eininga áður en OpenShot er ræst:"
+"Á **Ubuntu 26.04 eða nýrri** má einnig nota eftirfarandi skipanir fyrir Qt6 "
+"þróun. Settu upp Qt6 þróunarbókasöfnin og veldu síðan eina Python bindingu:"
+
+#: ../developers.rst:107
+msgid "For **PyQt6**:"
+msgstr "Fyrir **PyQt6**:"
+
+#: ../developers.rst:113
+msgid "For **PySide6**:"
+msgstr "Fyrir **PySide6**:"
+
+#: ../developers.rst:121
+msgid ""
+"When following the build steps below, use a separate Qt6 build directory and"
+" installation prefix, replace ``-DUSE_QT6=OFF`` with ``-DUSE_QT6=ON``, and "
+"select ``OPENSHOT_QT_API=pyqt6`` or ``pyside6`` when launching. The main "
+"examples below continue to use Qt5/PyQt5."
+msgstr ""
+"Þegar þú fylgir byggingarskrefunum hér að neðan, notaðu sérskilda Qt6 "
+"byggingarmöppu og uppsetningarforlið, skiptu út ``-DUSE_QT6=OFF`` fyrir "
+"``-DUSE_QT6=ON`` og veldu ``OPENSHOT_QT_API=pyqt6`` eða ``pyside6`` við "
+"ræsinguna. Aðal dæmin hér að neðan halda áfram að nota Qt5/PyQt5."
+
+#: ../developers.rst:125
+msgid ""
+"The build commands below run from the parent directory containing all three "
+"checkouts. Install the libraries into a private prefix so development builds"
+" do not replace your system libraries:"
+msgstr ""
+"Byggingarskipanirnar hér að neðan eru keyrðar úr foreldramöppu sem "
+"inniheldur öll þrjú afritin. Settu bókasöfnin upp í einkaaðgang svo "
+"þróunarbyggingar skipti ekki út kerfisbókasöfnum þínum:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:157
-msgid ""
-"At this point, you should have all 3 OpenShot components source code cloned "
-"into local folders, the OpenShot daily PPA installed, and all of the "
-"required development and runtime dependencies installed. This is a great "
-"start, and we are now ready to start compiling some code!"
-msgstr ""
-"Nú ættir þú að hafa klónað alla þrjá OpenShot hluta í möppur á tölvunni "
-"þinni, sett upp OpenShot daglega PPA og allar nauðsynlegar háðar bókasöfn "
-"fyrir þróun og keyrslu. Þetta er frábær byrjun og við erum tilbúin að byrja "
-"að þýða kóða!"
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:162
+#: ../developers.rst:133
 msgid "libopenshot-audio (Build Instructions)"
 msgstr "libopenshot-audio (Byggingarleiðbeiningar)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:163
+#: ../developers.rst:134
 msgid ""
 "This library is required for audio playback and audio effects. It is based "
 "on the JUCE audio framework. Here are the commands to build it:"
@@ -210,31 +244,21 @@ msgstr ""
 "Þetta bókasafn er nauðsynlegt fyrir hljóðspilun og hljóðáhrif. Það byggir á "
 "JUCE hljóðrammanum. Hér eru skipanirnar til að byggja það:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:176
+#: ../developers.rst:145
 msgid ""
-"Essentially, we are switching to the ``libopenshot-audio/build`` folder, "
-"then running ``cmake ..`` on the parent folder. This finds dependencies and "
-"creates all the needed Makefiles used to compile this library. Then ``make``"
-" uses those Makefiles to compile this library, and ``make install`` installs"
-" them in the location we specified. If ``CMAKE_INSTALL_PREFIX`` isn't set, "
-"the files will install to ``/usr/local/`` (by default) and ``make install`` "
-"will require administrative privileges to run."
+"The private installation does not require administrator permissions. Adjust "
+"the parallel build count for your computer."
 msgstr ""
-"Í raun skiptum við yfir í ``libopenshot-audio/build`` möppuna og keyrum "
-"``cmake ..`` á yfirmöppunni. Þetta finnur háðar skrár og býr til Makefile "
-"skrár sem þarf til að þýða bókasafnið. Síðan notar ``make`` þessar Makefile "
-"skrár til að þýða bókasafnið og ``make install`` setur það upp á tilgreindan"
-" stað. Ef ``CMAKE_INSTALL_PREFIX`` er ekki stillt, verður uppsetningin í "
-"``/usr/local/`` (sjálfgefið) og ``make install`` krefst stjórnandaheimilda."
+"Einkauppsetningin krefst ekki stjórnandaheimilda. Stilltu fjölda samhliða "
+"bygginga eftir tölvunni þinni."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:184
+#: ../developers.rst:148
 msgid "libopenshot (Build Instructions)"
 msgstr "libopenshot (Byggingarleiðbeiningar)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:185
+#: ../developers.rst:149
 msgid ""
 "This library is required for video decoding, encoding, animation, and just "
 "about everything else. It does all the heavy lifting of video editing and "
@@ -244,41 +268,109 @@ msgstr ""
 " og nánast allt annað. Það sér um alla þunga vinnu við myndbandsklippingu og"
 " spilun. Hér eru skipanirnar til að byggja það:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:197
+#: ../developers.rst:163
 msgid ""
-"Essentially, we are switching to the ``libopenshot/build`` folder, then "
-"running ``cmake ..`` on the parent folder. This finds dependencies and "
-"creates all the needed Makefiles used to compile this library. Then ``make``"
-" uses those Makefiles to compile this library. Because we provided the "
-"location of our compiled ``libopenshot-audio`` installation, that version of"
-" the library will be used instead of the system version (if any)."
+"``CMAKE_PREFIX_PATH`` selects the audio library installed above. Python "
+"bindings are installed under ``$OPENSHOT_DEV_PREFIX/python``. If you use "
+"another Python interpreter, replace ``/usr/bin/python3`` accordingly."
 msgstr ""
-"Í raun skiptum við yfir í ``libopenshot/build`` möppuna og keyrum ``cmake "
-"..`` á yfirmöppunni. Þetta finnur háðar skrár og býr til Makefile skrár sem "
-"þarf til að þýða bókasafnið. Síðan notar ``make`` þessar Makefile skrár til "
-"að þýða bókasafnið. Þar sem við tilgreindum staðsetningu fyrir þýdda "
-"``libopenshot-audio`` uppsetningu, verður sú útgáfa notuð í stað "
-"kerfisútgáfunnar (ef hún er til)."
+"``CMAKE_PREFIX_PATH`` velur hljóðbókasafnið sem sett var upp hér að ofan. "
+"Python bindingar eru settir upp undir ``$OPENSHOT_DEV_PREFIX/python``. Ef þú"
+" notar annan Python túlka, skiptu þá út ``/usr/bin/python3`` í samræmi við "
+"það."
+
+#: ../developers.rst:167
+msgid "Vulkan Development"
+msgstr "Vulkan Þróun"
+
+#: ../developers.rst:169
+msgid ""
+"The packaging rules enable GPU frame processing with FFmpeg 6.1 or newer, "
+"Vulkan development files version 1.3.275 or newer, and ``glslangValidator``."
+" Ubuntu 24.04 provides this baseline. Stock Ubuntu 22.04 packages are older;"
+" use the CPU build above or supply a newer compatible dependency stack."
+msgstr ""
+"Pökkunarreglur gera kleift að vinna myndramma með GPU með FFmpeg 6.1 eða "
+"nýrri, Vulkan þróunarskrám útgáfu 1.3.275 eða nýrri, og "
+"``glslangValidator``. Ubuntu 24.04 veitir þessa grunnlínu. Venjulegir Ubuntu"
+" 22.04 pakkar eru eldri; notaðu CPU bygginguna hér að ofan eða settu upp "
+"nýrri samhæfan háðastakk."
+
+#: ../developers.rst:173
+msgid ""
+"To include GPU frame processing on Ubuntu 24.04, install Vulkan headers and "
+"the shader compiler, then enable it in the same build:"
+msgstr ""
+"Til að innifela GPU myndvinnslu á Ubuntu 24.04, settu upp Vulkan hausaskrár "
+"og skuggaþýðanda, og virkjaðu það síðan í sömu byggingu:"
+
+#: ../developers.rst:183
+msgid ""
+"Running this path also requires a compatible GPU and driver. Hardware "
+"decoding and encoding depend on the FFmpeg build as well. Check "
+":ref:`gpu_inspector_ref` for actual activity; compiling Vulkan support alone"
+" does not mean every processing stage uses the GPU."
+msgstr ""
+"Að keyra þessa leið krefst einnig samhæfs GPU og stýrikerfis. Hraðkóðun og "
+"afkóðun háð vélbúnaði fer einnig eftir FFmpeg byggingunni. Skoðaðu "
+":ref:`gpu_inspector_ref` fyrir raunverulega virkni; að þýða Vulkan stuðning "
+"eitt og sér þýðir ekki að hver vinnslustig noti GPU."
+
+#: ../developers.rst:188
+msgid "GPU Compatibility Testing"
+msgstr "Prófun á samhæfni GPU"
+
+#: ../developers.rst:190
+msgid ""
+"See :ref:`gpu_automatic_selection_ref` and "
+":ref:`gpu_intel_compatibility_ref` for user-facing behavior."
+msgstr ""
+"Sjá :ref:`gpu_automatic_selection_ref` og :ref:`gpu_intel_compatibility_ref`"
+" fyrir hegðun sem notandi sér."
+
+#: ../developers.rst:192
+msgid ""
+"``ENABLE_INTEL_VULKAN_WORKAROUNDS`` defaults to ``ON`` in libopenshot. For "
+"controlled driver tests, ``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` disables "
+"the safeguards; ``=1`` enables them regardless of the build default. Rules "
+"apply to Intel Vulkan decoding outside macOS, based on codec and stream "
+"parameters rather than driver version. Disabling them can cause incorrect "
+"pictures or crashes; remove the override afterward."
+msgstr ""
+"``ENABLE_INTEL_VULKAN_WORKAROUNDS`` er sjálfgefið ``ON`` í libopenshot. "
+"Fyrir stýrðar drifraprófanir, ``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` "
+"slökkvar á öryggisráðstöfunum; ``=1`` virkjar þær óháð sjálfgefnu "
+"byggingargildi. Reglur gilda um Intel Vulkan afkóðun utan macOS, byggt á "
+"merkjamynd og straumstillingum frekar en drifraútgáfu. Að slökkva á þeim "
+"getur valdið röngum myndum eða hruni; fjarlægðu yfirskriftina eftir á."
+
+#: ../developers.rst:196
+msgid ""
+"``OPENSHOT_RENDER_BACKEND`` and ``OPENSHOT_VULKAN_DEVICE`` override saved "
+"preferences. Set them before launch and restart between comparisons."
+msgstr ""
+"``OPENSHOT_RENDER_BACKEND`` og ``OPENSHOT_VULKAN_DEVICE`` sigrast á vistaðar"
+" stillingar. Stilltu þau fyrir ræsinguna og endurræstu á milli samanburða."
+
+#: ../developers.rst:198
+msgid ""
+"Collect :guilabel:`Copy Version Info`, driver and FFmpeg versions, a media "
+"sample, and Inspector results. Compare default settings with CPU mode. Run "
+"libopenshot's reader recovery tests, which also work without a physical GPU,"
+" alongside GPU-enabled tests."
+msgstr ""
+"Safnaðu :guilabel:`Afrita útgáfuupplýsingar`, drifra- og FFmpeg-útgáfum, "
+"fjölmiðlasýni og niðurstöðum úr Inspector. Berðu saman sjálfgefna stillingu "
+"við CPU-ham. Keyrðu endurheimtartilraunir lesara libopenshot, sem virka "
+"einnig án raunverulegs GPU, ásamt GPU-virkjum prófum."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:204
-msgid ""
-"We don't install our ``libopenshot`` after building, because we don't need "
-"to. For testing purposes, we can tell OpenShot to use ``libopenshot`` right "
-"from our ``build`` directory."
-msgstr ""
-"Við setjum ekki upp ``libopenshot`` eftir þýðingu því það er ekki "
-"nauðsynlegt. Fyrir prófanir getum við látið OpenShot nota ``libopenshot`` "
-"beint úr ``build`` möppunni okkar."
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:208
+#: ../developers.rst:203
 msgid "Language Bindings"
 msgstr "Tungumálatengingar"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:209
+#: ../developers.rst:204
 msgid ""
 "The ``libopenshot`` API is available in several languages through SWIG "
 "bindings.  Python is used by the OpenShot user interface, and we also "
@@ -295,25 +387,26 @@ msgstr ""
 "getur klippt myndbönd úr því umhverfi sem þér hentar best."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:215
+#: ../developers.rst:210
 msgid "openshot-qt (Launch Instructions)"
 msgstr "openshot-qt (Ræsingarleiðbeiningar)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:216
+#: ../developers.rst:211
 msgid ""
-"This is our main PyQt Python application. Because it is written in Python, "
-"it does not require any compiling to run. To launch OpenShot from the source"
-" code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
+"This is our main Python/Qt application. Python and UI-file changes do not "
+"require compiling the application; native-library changes require rebuilding"
+" and reinstalling the affected library. To launch OpenShot from the source "
+"code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
 "libraries, use the following commands:"
 msgstr ""
-"Þetta er aðal PyQt Python forritið okkar. Þar sem það er skrifað í Python "
-"þarf það ekki að þýða til að keyra. Til að ræsa OpenShot úr kóðanum með "
-"nýbyggðu ``libopenshot-audio`` og ``libopenshot`` bókasöfnum, notaðu "
-"eftirfarandi skipanir:"
+"Þetta er aðal Python/Qt forritið okkar. Breytingar á Python og UI-skrám "
+"krefjast ekki þýðingar á forritinu; breytingar á innfæddum bókasöfnum "
+"krefjast endurbyggingar og enduruppsetningar á viðkomandi bókasafni. Til að "
+"ræsa OpenShot úr uppsprettukóðanum með nýbyggðum ``libopenshot-audio`` og "
+"``libopenshot`` bókasöfnum, notaðu eftirfarandi skipanir:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:227
+#: ../developers.rst:225
 msgid ""
 "This should launch the OpenShot user interface. Any changes you have made to"
 " the source code files (``*.py`` Python files, ``*.ui`` PyQt UI files, "
@@ -327,24 +420,87 @@ msgstr ""
 "``libopenshot`` bókasafna, og ef eitthvað fór úrskeiðis í skrefunum hér að "
 "ofan, mun OpenShot líklega ekki ræsa."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:233
+#: ../developers.rst:231
 msgid ""
-"If OpenShot launches at this point, congratulations! You now have a working "
-"local version of OpenShot, which is running off your local source code. Try "
-"making some changes to the source code and re-launch OpenShot... you should "
-"now see your changes!"
+"If you prefer to run without installing libopenshot, its build-tree Python "
+"bindings are under ``libopenshot/build/bindings/python``. Set ``PYTHONPATH``"
+" to that directory and make the matching native libraries available to the "
+"loader. Check ``openshot.__file__`` to confirm which build Python actually "
+"imported."
 msgstr ""
-"Ef OpenShot ræsist núna, til hamingju! Þú ert með virka staðbundna útgáfu af"
-" OpenShot sem keyrir af þínum staðbundna upprunakóða. Prófaðu að gera "
-"nokkrar breytingar á upprunakóðanum og ræstu OpenShot aftur... þú ættir nú "
-"að sjá breytingarnar þínar!"
+"Ef þú vilt frekar keyra án þess að setja upp libopenshot, eru Python-"
+"tengingar þess í byggingatré undir ``libopenshot/build/bindings/python``. "
+"Stilltu ``PYTHONPATH`` á þann möppu og gerðu viðeigandi innfædd bókasöfn "
+"aðgengileg fyrir hleðslutækið. Athugaðu ``openshot.__file__`` til að "
+"staðfesta hvaða byggingu Python raunverulega flutti inn."
 
-#: ../doc/developers.rst:241
+#: ../developers.rst:236
+msgid "Testing Changes"
+msgstr "Prófun á breytingum"
+
+#: ../developers.rst:238
+msgid ""
+"From the ``openshot-qt`` checkout, using the same interpreter and library "
+"environment as the launch command:"
+msgstr ""
+"Frá ``openshot-qt`` útgáfunni, með sama túlki og bókasafnaráði og "
+"ræsingarskipuninni:"
+
+#: ../developers.rst:244
+msgid ""
+"For a focused change, run the relevant test module instead, for example "
+"``PYTHONPATH=\"src:$PYTHONPATH\" /usr/bin/python3 -m unittest "
+"tests.test_agent_cli.HelpTests``. Some tests need native libraries, optional"
+" dependencies, or a working GPU. Offscreen tests do not replace checking "
+"changed interactions in the editor. For engine changes, also run the "
+"libopenshot tests:"
+msgstr ""
+"Fyrir markvissa breytingu, keyrðu viðeigandi prófunarmódel í staðinn, til "
+"dæmis ``PYTHONPATH=\"src:$PYTHONPATH\" /usr/bin/python3 -m unittest "
+"tests.test_agent_cli.HelpTests``. Sum próf þurfa innfædd bókasöfn, "
+"valfrjálsar háðir eða virkan GPU. Offscreen próf skipta ekki um að athuga "
+"breytt samskipti í ritlinum. Fyrir vélabreytingar, keyrðu einnig libopenshot"
+" prófin:"
+
+#: ../developers.rst:253
+msgid ""
+"Catch2 must be available when configuring libopenshot to build its tests. "
+"For GPU changes, compare CPU and Vulkan results and check transfers with GPU"
+" Inspector where applicable."
+msgstr ""
+"Catch2 verður að vera tiltækt þegar libopenshot er stillt til að byggja "
+"prófin sín. Fyrir GPU-breytingar, berðu saman niðurstöður CPU og Vulkan og "
+"athugaðu flutninga með GPU Inspector þar sem við á."
+
+#: ../developers.rst:257
+msgid "Building the User Guide"
+msgstr "Að byggja notendahandbókina"
+
+#: ../developers.rst:259
+msgid ""
+"Documentation-only changes do not need the video libraries. From ``openshot-"
+"qt``, install Sphinx and the theme dependencies in a Python environment, "
+"then build the English guide:"
+msgstr ""
+"Breytingar sem snúa aðeins að skjölum þurfa ekki myndbókasöfnin. Frá "
+"``openshot-qt``, settu upp Sphinx og þemafyrirkomulag í Python umhverfi, og "
+"byggðu svo ensku handbókina:"
+
+#: ../developers.rst:267
+msgid ""
+"Open ``doc/_build/html/index.html`` to review the result. Keep user-facing "
+"instructions clear and concise; translation updates and localized builds are"
+" described in ``doc/README.md``."
+msgstr ""
+"Opnaðu ``doc/_build/html/index.html`` til að skoða niðurstöðuna. Haltu "
+"leiðbeiningum fyrir notendur skýrum og hnitmiðuðum; þýðingauppfærslur og "
+"staðbundnar byggingar eru lýstar í ``doc/README.md``."
+
+#: ../developers.rst:273
 msgid "Command-Line Launch Options"
 msgstr "Skipanalínuræsivalmöguleikar"
 
-#: ../doc/developers.rst:243
+#: ../developers.rst:275
 msgid ""
 "For editing, animation, batch changes, and exports from a terminal or "
 "script, see :ref:`cli_ref`. Start with ``openshot-qt --cli intro`` (or "
@@ -356,7 +512,22 @@ msgstr ""
 "--cli intro`` (eða ``python3 src/launch.py --cli intro`` úr uppruna). Settu "
 "``--cli`` fyrst, fylgt eftir með ritvinnsluskipuninni og valkostum hennar."
 
-#: ../doc/developers.rst:248
+#: ../developers.rst:280
+msgid ""
+"The CLI supports shared GUI/headless sessions, graceful ``session close``, "
+"portable copies with ``project collect``, and runtime-checked export encoder"
+" selection. For review, choose timeline summaries, zoomed waveform views, "
+"contact sheets, exact frame previews, or rendered video as appropriate; the "
+"CLI guide covers timing conventions and examples."
+msgstr ""
+"CLI styður sameiginlegar GUI/hauslausar lotur, snyrtilega ``session close``,"
+" flytjanlegar afrit með ``project collect``, og keyrslutímastýrða val á "
+"útflutningskóðara. Fyrir yfirferð, veldu tímalínu yfirlit, stækkaða "
+"bylgjulaga sýn, snertiblöð, nákvæmar ramma forsýningar eða myndband með "
+"útfærslu eftir hentugleika; CLI handbókin fjallar um tímasetningarreglur og "
+"dæmi."
+
+#: ../developers.rst:286
 msgid ""
 "The launch options below work with the installed OpenShot application, "
 "including ``openshot-qt-cmd.exe`` on Windows for visible terminal output. "
@@ -372,32 +543,32 @@ msgstr ""
 "``python3 src/launch.py`` í stað forritanafnsins. Settu valkosti á undan "
 "öllum skráarleiðum sem þú vilt að OpenShot opni."
 
-#: ../doc/developers.rst:255
+#: ../developers.rst:293
 msgid "OpenShot command-line options"
 msgstr "Skipanalínuvalkostir OpenShot"
 
-#: ../doc/developers.rst:259
+#: ../developers.rst:297
 msgid "Option"
 msgstr "Valmöguleiki"
 
-#: ../doc/developers.rst:260
+#: ../developers.rst:298
 msgid "What it does"
 msgstr "Hvað það gerir"
 
-#: ../doc/developers.rst:261
+#: ../developers.rst:299
 msgid "``--cli``"
 msgstr "``--cli``"
 
-#: ../doc/developers.rst:262
+#: ../developers.rst:300
 msgid "Enter the :ref:`cli_ref`. Use ``--cli help`` for editing commands."
 msgstr ""
 "Farðu í :ref:`cli_ref`. Notaðu ``--cli help`` fyrir ritvinnsluskipanir."
 
-#: ../doc/developers.rst:263
+#: ../developers.rst:301
 msgid "``-h``, ``--help``"
 msgstr "``-h``, ``--help``"
 
-#: ../doc/developers.rst:264
+#: ../developers.rst:302
 msgid ""
 "Show application launch options and exit. Use ``--cli help`` for editing "
 "commands."
@@ -405,19 +576,19 @@ msgstr ""
 "Sýna ræsivalkosti forritsins og hætta. Notaðu ``--cli help`` fyrir "
 "ritvinnsluskipanir."
 
-#: ../doc/developers.rst:265
+#: ../developers.rst:303
 msgid "``-V``, ``--version``"
 msgstr "``-V``, ``--version``"
 
-#: ../doc/developers.rst:266
+#: ../developers.rst:304
 msgid "Print the OpenShot version and exit."
 msgstr "Prenta út útgáfu OpenShot og hætta."
 
-#: ../doc/developers.rst:267
+#: ../developers.rst:305
 msgid "``-l CODE``, ``--lang CODE``"
 msgstr "``-l CODE``, ``--lang CODE``"
 
-#: ../doc/developers.rst:268
+#: ../developers.rst:306
 msgid ""
 "Use the chosen interface language for this launch. The code must be one of "
 "those shown by ``--list-languages``."
@@ -425,19 +596,19 @@ msgstr ""
 "Notaðu valið viðmótsmál fyrir þessa keyrslu. Kóðinn verður að vera einn af "
 "þeim sem sýndir eru með ``--list-languages``."
 
-#: ../doc/developers.rst:270
+#: ../developers.rst:308
 msgid "``--list-languages``"
 msgstr "``--list-languages``"
 
-#: ../doc/developers.rst:271
+#: ../developers.rst:309
 msgid "List supported language codes and exit."
 msgstr "Skrá yfir studda málkóða og hætta."
 
-#: ../doc/developers.rst:272
+#: ../developers.rst:310
 msgid "``--path FOLDER``"
 msgstr "``--path FOLDER``"
 
-#: ../doc/developers.rst:273
+#: ../developers.rst:311
 msgid ""
 "Add a folder to the Python module search path. You can repeat this option to"
 " add more than one folder."
@@ -445,11 +616,11 @@ msgstr ""
 "Bæta möppu við leitarslóð Python eininga. Þú getur endurtekið þennan valkost"
 " til að bæta við fleiri möppum."
 
-#: ../doc/developers.rst:275
+#: ../developers.rst:313
 msgid "``--feedback-preview``"
 msgstr "``--feedback-preview``"
 
-#: ../doc/developers.rst:276
+#: ../developers.rst:314
 msgid ""
 "Show the feedback notice on launch without marking the invitation as shown "
 "in saved settings."
@@ -457,39 +628,39 @@ msgstr ""
 "Sýna ábendingu um endurgjöf við ræsinguna án þess að merkja boð um sýningu í"
 " vistaðar stillingar."
 
-#: ../doc/developers.rst:278
+#: ../developers.rst:316
 msgid "``--update-preview``"
 msgstr "``--update-preview``"
 
-#: ../doc/developers.rst:279
+#: ../developers.rst:317
 msgid ""
 "Show the update notice on launch. Both preview options can be used together."
 msgstr ""
 "Sýna tilkynningu um uppfærslu við ræsinguna. Báðir forskoðunarvalkostirnir "
 "má nota saman."
 
-#: ../doc/developers.rst:280
+#: ../developers.rst:318
 msgid "``--test-models``"
 msgstr "``--test-models``"
 
-#: ../doc/developers.rst:281
+#: ../developers.rst:319
 msgid ""
 "Enable Qt's data model tester for development (requires Qt 5.11 or later)."
 msgstr "Virkja gagnalíkanprófun Qt fyrir þróun (krefst Qt 5.11 eða nýrra)."
 
-#: ../doc/developers.rst:282
+#: ../developers.rst:320
 msgid "``-d``, ``--debug``, ``--debug-ui``"
 msgstr "``-d``, ``--debug``, ``--debug-ui``"
 
-#: ../doc/developers.rst:283
+#: ../developers.rst:321
 msgid "Add detailed interface messages to its log file and the terminal."
 msgstr "Bæta við ítarlegum viðmótsboðum í skrá yfir atburði og í skipanalínu."
 
-#: ../doc/developers.rst:284
+#: ../developers.rst:322
 msgid "``--debug-engine``"
 msgstr "``--debug-engine``"
 
-#: ../doc/developers.rst:285
+#: ../developers.rst:323
 msgid ""
 "Add detailed video and audio engine messages to its log file and the "
 "terminal."
@@ -497,37 +668,37 @@ msgstr ""
 "Bæta við ítarlegum skilaboðum frá mynd- og hljóðvél í atburðaskrá og "
 "skipanalínu."
 
-#: ../doc/developers.rst:286
+#: ../developers.rst:324
 msgid "``--log-level LEVEL``"
 msgstr "``--log-level LEVEL``"
 
-#: ../doc/developers.rst:287
+#: ../developers.rst:325
 msgid ""
 "Set the logging level for both parts of OpenShot, in files and the terminal."
 msgstr ""
 "Stilla skráningarstig fyrir báða hluta OpenShot, í skrám og skipanalínu."
 
-#: ../doc/developers.rst:288
+#: ../developers.rst:326
 msgid "``--log-file-level LEVEL``"
 msgstr "``--log-file-level LEVEL``"
 
-#: ../doc/developers.rst:289
+#: ../developers.rst:327
 msgid "Set the logging level in both log files."
 msgstr "Stilla skráningarstig í báðum atburðaskrám."
 
-#: ../doc/developers.rst:290
+#: ../developers.rst:328
 msgid "``--log-console-level LEVEL``"
 msgstr "``--log-console-level LEVEL``"
 
-#: ../doc/developers.rst:291
+#: ../developers.rst:329
 msgid "Set the logging level in the terminal for both parts of OpenShot."
 msgstr "Stilla skráningarstig í skipanalínu fyrir báða hluta OpenShot."
 
-#: ../doc/developers.rst:292
+#: ../developers.rst:330
 msgid "``--debug-file``"
 msgstr "``--debug-file``"
 
-#: ../doc/developers.rst:293
+#: ../developers.rst:331
 msgid ""
 "Add detailed interface messages to its log file only. This older option is "
 "accepted but is not shown by ``--help``."
@@ -535,11 +706,11 @@ msgstr ""
 "Bæta við ítarlegum viðmótsboðum aðeins í atburðaskrá. Þessi eldri valkostur "
 "er samþykktur en sýndur ekki með ``--help``."
 
-#: ../doc/developers.rst:295
+#: ../developers.rst:333
 msgid "``--debug-console``"
 msgstr "``--debug-console``"
 
-#: ../doc/developers.rst:296
+#: ../developers.rst:334
 msgid ""
 "Add detailed interface messages to the terminal only. This older option is "
 "accepted but is not shown by ``--help``."
@@ -547,11 +718,11 @@ msgstr ""
 "Bæta við ítarlegum viðmótsboðum aðeins í skipanalínu. Þessi eldri valkostur "
 "er samþykktur en sýndur ekki með ``--help``."
 
-#: ../doc/developers.rst:298
+#: ../developers.rst:336
 msgid "``PROJECT.osp`` or media file paths"
 msgstr "``PROJECT.osp`` eða slóðir að fjölmiðlaskrám"
 
-#: ../doc/developers.rst:299
+#: ../developers.rst:337
 msgid ""
 "Open a project when the first file path ends in ``.osp``. Otherwise, start a"
 " new project and import the supplied media files."
@@ -559,7 +730,7 @@ msgstr ""
 "Opna verkefni þegar fyrsta skráarleiðin endar á ``.osp``. Annars hefja nýtt "
 "verkefni og flytja inn gefnar fjölmiðlaskrár."
 
-#: ../doc/developers.rst:302
+#: ../developers.rst:340
 msgid ""
 "For ``LEVEL``, use ``debug``, ``info``, ``warning``, ``error``, "
 "``critical``, or ``off``. See :ref:`logging_ref` for log file locations, "
@@ -570,12 +741,12 @@ msgstr ""
 "atburðaskráa, dæmi og frekari upplýsingar um val á skráningarstillingum."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:307
+#: ../developers.rst:345
 msgid "GitHub Issues"
 msgstr "GitHub vandamál"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:308
+#: ../developers.rst:346
 msgid ""
 "Now that you have successfully compiled and launched OpenShot Video Editor "
 "from source code, be sure to check out our list of bug reports on GitHub: "
@@ -589,29 +760,228 @@ msgstr ""
 "<https://forms.gle/CRqkS5tLMJE1V36V8>`_ og kynna þig!"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:314
+#: ../developers.rst:352
 msgid "Share your Changes"
 msgstr "Deildu breytingunum þínum"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:315
+#: ../developers.rst:353
 msgid ""
-"Once you have fixed a bug or added an amazing new feature, be sure to share "
-"it with the OpenShot team. Ideally, we can merge this into our main source "
-"code branch. The easiest way to share your changes is by creating a fork of "
-"our repo, pushing your changes back to GitHub, and creating a `Pull "
-"Request`_. A Pull Request lets the OpenShot team know you have changes ready"
-" to be merged. Then we can review things, give feedback, and hopefully merge"
-" your changes into the main branch."
+"Create a descriptive branch from ``develop`` in your fork, make your "
+"changes, and include relevant tests and documentation. See `CONTRIBUTING.md "
+"<https://github.com/OpenShot/openshot-qt/blob/develop/CONTRIBUTING.md>`_ for"
+" the contribution workflow. The easiest way to share your changes is by "
+"creating a fork of our repo, pushing your changes back to GitHub, and "
+"creating a `Pull Request`_. A Pull Request lets the OpenShot team know you "
+"have changes ready to be merged. Target the ``develop`` branch, explain what"
+" changed and why, link related issues, and address any failing checks."
 msgstr ""
-"Þegar þú hefur lagað villu eða bætt við frábæru nýju eiginleiki, skaltu "
-"deila því með OpenShot teyminu. Æskilegt er að við getum sameinað þetta inn "
-"í aðal upprunakóðagreinin okkar. Einfaldasta leiðin til að deila "
-"breytingunum þínum er að búa til fork af geymslunni okkar, ýta breytingunum "
-"aftur á GitHub og búa til `Pull Request`_. Pull Request láta OpenShot teymið"
-" vita að þú hafir breytingar tilbúnar til að sameinast. Þá getum við "
-"yfirfarið, gefið endurgjöf og vonandi sameinað breytingarnar þínar í "
-"aðalgreinina."
+"Búðu til lýsandi grein frá ``develop`` í þínu fork, gerðu breytingarnar "
+"þínar og innifela viðeigandi próf og skjöl. Sjáðu `CONTRIBUTING.md "
+"<https://github.com/OpenShot/openshot-qt/blob/develop/CONTRIBUTING.md>`_ "
+"fyrir framlagningarferlið. Einfaldasta leiðin til að deila breytingum þínum "
+"er að búa til fork af okkar geymslu, ýta breytingum aftur á GitHub og búa "
+"til `Pull Request`_. Pull Request láta OpenShot teymið vita að þú hafir "
+"breytingar tilbúnar til að sameina. Markmið er ``develop`` grein, útskýrðu "
+"hvað breyttist og hvers vegna, tengdu viðeigandi mál og taktu á öllum "
+"villuprófunum."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot Video Editor has 3 main components, a Python & PyQt user interface "
+#~ "(:openshot-github:`openshot-qt`), a C++ audio library (:openshot-"
+#~ "github:`libopenshot-audio`) and a C++ video library (:openshot-"
+#~ "github:`libopenshot`). If you are not familiar with Python, PyQt, or C++, "
+#~ "those would be great topics to research and learn more about at this point."
+#~ msgstr ""
+#~ "OpenShot Video Editor hefur þrjá aðalhluta, Python & PyQt notendaviðmót "
+#~ "(:openshot-github:`openshot-qt`), C++ hljóðbókasafn (:openshot-"
+#~ "github:`libopenshot-audio`) og C++ myndbókasafn (:openshot-"
+#~ "github:`libopenshot`). Ef þú þekkir ekki Python, PyQt eða C++, væri gott að "
+#~ "kynna þér þau efni núna."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "However, many bugs can be fixed and new features added with only Python "
+#~ "knowledge, since the C++ components are not involved in the user interface "
+#~ "at all. Python is an amazing language, and is super fun to learn, and is the"
+#~ " only prerequisite skill needed to become an OpenShot developer!"
+#~ msgstr ""
+#~ "Margir villur má laga og nýja eiginleika bæta við með aðeins Python "
+#~ "þekkingu, þar sem C++ hlutarnir taka ekki þátt í notendaviðmótinu. Python er"
+#~ " frábært tungumál, mjög skemmtilegt að læra og eina forsendan til að verða "
+#~ "OpenShot forritari!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The instructions that follow are for Ubuntu Linux, which is the easiest "
+#~ "environment to configure for OpenShot development. If you are using another "
+#~ "OS, I suggest running a virtual machine with Ubuntu LTS before continuing "
+#~ "any further."
+#~ msgstr ""
+#~ "Leiðbeiningarnar hér á eftir eru fyrir Ubuntu Linux, sem er auðveldasta "
+#~ "umhverfið til að stilla fyrir OpenShot þróun. Ef þú notar annað stýrikerfi, "
+#~ "mæli ég með að keyra sýndarvél með Ubuntu LTS áður en þú heldur áfram."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you must use a Windows or Mac system for development, start by referring "
+#~ "to the build notes in the ``libopenshot`` wiki. Building the library with "
+#~ "all of its dependencies is the most challenging part of the process."
+#~ msgstr ""
+#~ "Ef þú þarft að nota Windows eða Mac kerfi til þróunar, byrjaðu á að skoða "
+#~ "byggingarleiðbeiningar í ``libopenshot`` wiki. Að byggja bókasafnið með "
+#~ "öllum háðum hlutum er erfiðasti hluti ferlisins."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Use git to clone our 3 repositories:"
+#~ msgstr "Notaðu git til að klóna þrjú geymslurnar okkar:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "In order to actually compile or run OpenShot, we need to install some "
+#~ "dependencies on your system. The easiest way to accomplish this is with our "
+#~ "`Daily PPA <https://www.openshot.org/ppa/>`_. A PPA is an unofficial Ubuntu "
+#~ "repository, which has our software packages available to download and "
+#~ "install."
+#~ msgstr ""
+#~ "Til að geta þýtt eða keyrt OpenShot þurfum við að setja upp nokkrar háðar "
+#~ "bókasöfn á kerfið þitt. Auðveldasta leiðin er með `Daily PPA "
+#~ "<https://www.openshot.org/ppa/>`_. PPA er óopinbert Ubuntu geymslusvæði með "
+#~ "hugbúnaðarpökkum okkar til niðurhals og uppsetningar."
+
+#~ msgid ""
+#~ "OpenShot supports PyQt5, PyQt6, and PySide6. libopenshot must be built "
+#~ "against the correct Qt version for the binding you are using (Qt5: PyQt5, "
+#~ "Qt6: PyQt6 or PySide6)."
+#~ msgstr ""
+#~ "OpenShot styður PyQt5, PyQt6 og PySide6. libopenshot verður að byggja á "
+#~ "réttum Qt útgáfu fyrir bindinguna sem þú notar (Qt5: PyQt5, Qt6: PyQt6 eða "
+#~ "PySide6)."
+
+#~ msgid "For PySide6 (Qt6) bindings, install these packages:"
+#~ msgstr "Fyrir PySide6 (Qt6) bindingar, settu upp þessi pakkar:"
+
+#~ msgid "For PyQt6, install these packages:"
+#~ msgstr "Fyrir PyQt6, settu upp þessa pakka:"
+
+#~ msgid ""
+#~ "The PyQt6 runtime must provide ``QtCore``, ``QtGui``, ``QtWidgets``, "
+#~ "``QtSvg``, ``QtStateMachine``, and ``uic``. Some distributions split these "
+#~ "modules into separate packages. In particular, Ubuntu 24.04's "
+#~ "``python3-pyqt6`` package does not include ``QtStateMachine``. On that "
+#~ "release, use the PySide6 packages above or install the complete PyQt6 wheel "
+#~ "in a Python virtual environment:"
+#~ msgstr ""
+#~ "PyQt6 keyrslutíminn verður að veita ``QtCore``, ``QtGui``, ``QtWidgets``, "
+#~ "``QtSvg``, ``QtStateMachine`` og ``uic``. Sum dreifikerfi skipta þessum "
+#~ "einingum í aðskilda pakka. Sérstaklega inniheldur ``python3-pyqt6`` pakkinn "
+#~ "í Ubuntu 24.04 ekki ``QtStateMachine``. Í þeirri útgáfu, notaðu PySide6 "
+#~ "pakkana hér að ofan eða settu upp fullkomna PyQt6 hjólið í Python "
+#~ "sýndarumhverfi:"
+
+#~ msgid ""
+#~ "Verify the selected Qt binding and its required modules before launching "
+#~ "OpenShot:"
+#~ msgstr ""
+#~ "Staðfestu valda Qt bindingu og nauðsynlega eininga áður en OpenShot er ræst:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "At this point, you should have all 3 OpenShot components source code cloned "
+#~ "into local folders, the OpenShot daily PPA installed, and all of the "
+#~ "required development and runtime dependencies installed. This is a great "
+#~ "start, and we are now ready to start compiling some code!"
+#~ msgstr ""
+#~ "Nú ættir þú að hafa klónað alla þrjá OpenShot hluta í möppur á tölvunni "
+#~ "þinni, sett upp OpenShot daglega PPA og allar nauðsynlegar háðar bókasöfn "
+#~ "fyrir þróun og keyrslu. Þetta er frábær byrjun og við erum tilbúin að byrja "
+#~ "að þýða kóða!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Essentially, we are switching to the ``libopenshot-audio/build`` folder, "
+#~ "then running ``cmake ..`` on the parent folder. This finds dependencies and "
+#~ "creates all the needed Makefiles used to compile this library. Then ``make``"
+#~ " uses those Makefiles to compile this library, and ``make install`` installs"
+#~ " them in the location we specified. If ``CMAKE_INSTALL_PREFIX`` isn't set, "
+#~ "the files will install to ``/usr/local/`` (by default) and ``make install`` "
+#~ "will require administrative privileges to run."
+#~ msgstr ""
+#~ "Í raun skiptum við yfir í ``libopenshot-audio/build`` möppuna og keyrum "
+#~ "``cmake ..`` á yfirmöppunni. Þetta finnur háðar skrár og býr til Makefile "
+#~ "skrár sem þarf til að þýða bókasafnið. Síðan notar ``make`` þessar Makefile "
+#~ "skrár til að þýða bókasafnið og ``make install`` setur það upp á tilgreindan"
+#~ " stað. Ef ``CMAKE_INSTALL_PREFIX`` er ekki stillt, verður uppsetningin í "
+#~ "``/usr/local/`` (sjálfgefið) og ``make install`` krefst stjórnandaheimilda."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Essentially, we are switching to the ``libopenshot/build`` folder, then "
+#~ "running ``cmake ..`` on the parent folder. This finds dependencies and "
+#~ "creates all the needed Makefiles used to compile this library. Then ``make``"
+#~ " uses those Makefiles to compile this library. Because we provided the "
+#~ "location of our compiled ``libopenshot-audio`` installation, that version of"
+#~ " the library will be used instead of the system version (if any)."
+#~ msgstr ""
+#~ "Í raun skiptum við yfir í ``libopenshot/build`` möppuna og keyrum ``cmake "
+#~ "..`` á yfirmöppunni. Þetta finnur háðar skrár og býr til Makefile skrár sem "
+#~ "þarf til að þýða bókasafnið. Síðan notar ``make`` þessar Makefile skrár til "
+#~ "að þýða bókasafnið. Þar sem við tilgreindum staðsetningu fyrir þýdda "
+#~ "``libopenshot-audio`` uppsetningu, verður sú útgáfa notuð í stað "
+#~ "kerfisútgáfunnar (ef hún er til)."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "We don't install our ``libopenshot`` after building, because we don't need "
+#~ "to. For testing purposes, we can tell OpenShot to use ``libopenshot`` right "
+#~ "from our ``build`` directory."
+#~ msgstr ""
+#~ "Við setjum ekki upp ``libopenshot`` eftir þýðingu því það er ekki "
+#~ "nauðsynlegt. Fyrir prófanir getum við látið OpenShot nota ``libopenshot`` "
+#~ "beint úr ``build`` möppunni okkar."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "This is our main PyQt Python application. Because it is written in Python, "
+#~ "it does not require any compiling to run. To launch OpenShot from the source"
+#~ " code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
+#~ "libraries, use the following commands:"
+#~ msgstr ""
+#~ "Þetta er aðal PyQt Python forritið okkar. Þar sem það er skrifað í Python "
+#~ "þarf það ekki að þýða til að keyra. Til að ræsa OpenShot úr kóðanum með "
+#~ "nýbyggðu ``libopenshot-audio`` og ``libopenshot`` bókasöfnum, notaðu "
+#~ "eftirfarandi skipanir:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If OpenShot launches at this point, congratulations! You now have a working "
+#~ "local version of OpenShot, which is running off your local source code. Try "
+#~ "making some changes to the source code and re-launch OpenShot... you should "
+#~ "now see your changes!"
+#~ msgstr ""
+#~ "Ef OpenShot ræsist núna, til hamingju! Þú ert með virka staðbundna útgáfu af"
+#~ " OpenShot sem keyrir af þínum staðbundna upprunakóða. Prófaðu að gera "
+#~ "nokkrar breytingar á upprunakóðanum og ræstu OpenShot aftur... þú ættir nú "
+#~ "að sjá breytingarnar þínar!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Once you have fixed a bug or added an amazing new feature, be sure to share "
+#~ "it with the OpenShot team. Ideally, we can merge this into our main source "
+#~ "code branch. The easiest way to share your changes is by creating a fork of "
+#~ "our repo, pushing your changes back to GitHub, and creating a `Pull "
+#~ "Request`_. A Pull Request lets the OpenShot team know you have changes ready"
+#~ " to be merged. Then we can review things, give feedback, and hopefully merge"
+#~ " your changes into the main branch."
+#~ msgstr ""
+#~ "Þegar þú hefur lagað villu eða bætt við frábæru nýju eiginleiki, skaltu "
+#~ "deila því með OpenShot teyminu. Æskilegt er að við getum sameinað þetta inn "
+#~ "í aðal upprunakóðagreinin okkar. Einfaldasta leiðin til að deila "
+#~ "breytingunum þínum er að búa til fork af geymslunni okkar, ýta breytingunum "
+#~ "aftur á GitHub og búa til `Pull Request`_. Pull Request láta OpenShot teymið"
+#~ " vita að þú hafir breytingar tilbúnar til að sameinast. Þá getum við "
+#~ "yfirfarið, gefið endurgjöf og vonandi sameinað breytingarnar þínar í "
+#~ "aðalgreinina."
 
 #~ msgid "Command-Line Options"
 #~ msgstr "Skipanalínurvalkostir"

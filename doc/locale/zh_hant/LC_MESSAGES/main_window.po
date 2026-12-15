@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,116 +20,111 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:21
+#: ../main_window.rst:21
 msgid "Main Window"
 msgstr "主視窗"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:23
+#: ../main_window.rst:23
 msgid ""
 "OpenShot Video Editor has one main window which contains most of the "
 "information, buttons, and menus needed to edit your video project."
 msgstr "OpenShot Video Editor 有一個主視窗，包含編輯影片專案所需的大部分資訊、按鈕和選單。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:27
+#: ../main_window.rst:27
 msgid "Overview"
 msgstr "概覽"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:35 ../doc/main_window.rst:80
-#: ../doc/main_window.rst:101
+#: ../main_window.rst:35 ../main_window.rst:83 ../main_window.rst:104
 msgid "#"
 msgstr "編號"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:35 ../doc/main_window.rst:80
+#: ../main_window.rst:35 ../main_window.rst:83
 msgid "Name"
 msgstr "名稱"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:35 ../doc/main_window.rst:80
-#: ../doc/main_window.rst:103 ../doc/main_window.rst:173
-#: ../doc/main_window.rst:303 ../doc/main_window.rst:332
+#: ../main_window.rst:35 ../main_window.rst:83 ../main_window.rst:106
+#: ../main_window.rst:176 ../main_window.rst:298 ../main_window.rst:327
 msgid "Description"
 msgstr "描述"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:37 ../doc/main_window.rst:82
-#: ../doc/main_window.rst:104
+#: ../main_window.rst:37 ../main_window.rst:85 ../main_window.rst:107
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:37
+#: ../main_window.rst:37
 msgid "Main Toolbar"
 msgstr "主工具列"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:37
+#: ../main_window.rst:37
 msgid "Contains buttons to open, save, and export your video project."
 msgstr "包含開啟、儲存和匯出影片專案的按鈕。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:38 ../doc/main_window.rst:83
-#: ../doc/main_window.rst:107
+#: ../main_window.rst:38 ../main_window.rst:86 ../main_window.rst:110
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:38
+#: ../main_window.rst:38
 msgid "Function Tabs"
 msgstr "功能分頁"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:38
+#: ../main_window.rst:38
 msgid "Switch between Project Files, Transitions, Effects, and Emojis."
 msgstr "切換專案檔案、轉場、特效和表情符號。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:39 ../doc/main_window.rst:84
-#: ../doc/main_window.rst:110
+#: ../main_window.rst:39 ../main_window.rst:87 ../main_window.rst:113
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:39 ../doc/main_window.rst:347
+#: ../main_window.rst:39 ../main_window.rst:342
 msgid "Project Files"
 msgstr "專案檔案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:39
+#: ../main_window.rst:39
 msgid ""
 "All audio, video, and image files that have been imported into your project."
 msgstr "所有已匯入專案的音訊、影片和影像檔案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:40 ../doc/main_window.rst:113
+#: ../main_window.rst:40 ../main_window.rst:116
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:40
+#: ../main_window.rst:40
 msgid "Preview Window"
 msgstr "預覽視窗"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:40
+#: ../main_window.rst:40
 msgid "This is the area that the video will playback on the screen."
 msgstr "影片將在此區域播放。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:41 ../doc/main_window.rst:116
+#: ../main_window.rst:41 ../main_window.rst:119
 msgid "5"
 msgstr "5"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:41 ../doc/main_window.rst:90
+#: ../main_window.rst:41 ../main_window.rst:93
 msgid "Timeline Toolbar"
 msgstr "時間軸工具列"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:41
+#: ../main_window.rst:41
 msgid ""
 "This toolbar contains buttons used for snapping, inserting markers, slicing "
 "razor, jumping between markers, and centering the timeline on the playhead. "
@@ -138,16 +133,16 @@ msgstr ""
 "此工具列包含用於吸附、插入標記、切割刀、在標記間跳轉及將時間軸置中於播放頭的按鈕。詳見 :ref:`timeline_toolbar_ref` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:42 ../doc/main_window.rst:119
+#: ../main_window.rst:42 ../main_window.rst:122
 msgid "6"
 msgstr "6"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:42 ../doc/main_window.rst:120
+#: ../main_window.rst:42 ../main_window.rst:123
 msgid "Zoom Slider"
 msgstr "縮放滑桿"
 
-#: ../doc/main_window.rst:42
+#: ../main_window.rst:42
 msgid ""
 "This slider will adjust the time-scale of your timeline. Drag the left or "
 "right edge to zoom in or out. Drag the blue area to scroll the timeline left"
@@ -160,16 +155,16 @@ msgstr ""
 "此滑桿將調整時間軸的時間比例。拖曳左或右邊緣可放大或縮小。拖曳藍色區域可在不吸附的情況下左右滾動時間軸。啟用吸附時，左側握把會吸附至最早的剪輯開始點，右側握把會吸附至最晚的剪輯結束點。雙擊可適合整個時間軸或還原先前的縮放。剪輯和轉場以簡單矩形顯示，讓您在調整縮放至特定剪輯時有參考。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:43 ../doc/main_window.rst:122
+#: ../main_window.rst:43 ../main_window.rst:125
 msgid "7"
 msgstr "7"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:43
+#: ../main_window.rst:43
 msgid "Play-head / Ruler"
 msgstr "播放頭／尺規"
 
-#: ../doc/main_window.rst:43
+#: ../main_window.rst:43
 msgid ""
 "The ruler shows the time-scale, and the line is the play-head. The play-head"
 " represents the current playback position. The current timecode can be "
@@ -180,17 +175,17 @@ msgstr ""
 "鍵可吸附至附近的剪輯。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:44
+#: ../main_window.rst:44
 msgid "8"
 msgstr "8"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:44
+#: ../main_window.rst:44
 msgid "Timeline"
 msgstr "時間軸"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:44
+#: ../main_window.rst:44
 msgid ""
 "The timeline visualizes your video project, and each clip and transition in "
 "your project. You can drag the mouse to select, move, or delete multiple "
@@ -198,17 +193,17 @@ msgid ""
 msgstr "時間軸可視化您的影片專案及其中的每個剪輯和轉場。您可以拖曳滑鼠來選取、移動或刪除多個項目。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:45
+#: ../main_window.rst:45
 msgid "9"
 msgstr "9"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:45
+#: ../main_window.rst:45
 msgid "Filter"
 msgstr "篩選"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:45
+#: ../main_window.rst:45
 msgid ""
 "Filter the list of items shown (project files, transitions, effects, and "
 "emojis) by using these buttons and filter textbox. Enter a few letters of "
@@ -216,54 +211,58 @@ msgid ""
 msgstr "使用這些按鈕和篩選文字框篩選顯示的項目清單（專案檔案、轉場、特效和表情符號）。輸入部分文字即可顯示結果。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:46
+#: ../main_window.rst:46
 msgid "10"
 msgstr "10"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:46
+#: ../main_window.rst:46
 msgid "Playback"
 msgstr "播放控制"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:46
+#: ../main_window.rst:46
 msgid ""
 "Left to Right: Jump to Start, Rewind, Play/Pause, Fast Forward, and Jump to "
 "End"
 msgstr "由左至右：跳至開始、倒帶、播放／暫停、快轉、跳至結尾"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:47
-#, fuzzy
+#: ../main_window.rst:47
 msgid "11"
-msgstr "1"
+msgstr "11"
 
-# Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:47
-msgid "Track"
-msgstr "軌道"
+#: ../main_window.rst:47
+msgid "Track Header"
+msgstr "軌道標題"
 
-# Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:47
+#: ../main_window.rst:47
 msgid ""
-"Track area containing the track name, track menu, and per-track controls "
-"such as lock and keyframe panel icons."
-msgstr "包含軌道名稱、軌道選單及每軌道控制項（如鎖定與關鍵影格面板圖示）的軌道區域。"
+"Area to the left of each track containing its name, track menu, and per-"
+"track controls such as lock and keyframe panel icons."
+msgstr "每條軌道左側的區域，包含軌道名稱、軌道選單，以及每軌控制項，如鎖定和關鍵影格面板圖示。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:50
+#: ../main_window.rst:50
 msgid ""
 "For step-by-step instructions on the basic usage of OpenShot, be sure to "
 "read the :ref:`quick_tutorial_ref`."
 msgstr "欲了解 OpenShot 基本使用的逐步說明，請務必閱讀 :ref:`quick_tutorial_ref` 。"
 
+#: ../main_window.rst:53
+msgid ""
+"The four GPU indicators at the bottom of the :guilabel:`Video Preview` dock "
+"show acceleration activity. Click them to open :ref:`gpu_inspector_ref`."
+msgstr ""
+":guilabel:`影片預覽` 停靠區底部的四個 GPU 指示燈顯示加速活動。點擊它們可開啟 :ref:`gpu_inspector_ref`。"
+
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:54
+#: ../main_window.rst:57
 msgid "Built-in Tutorial"
 msgstr "內建教學"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:55
+#: ../main_window.rst:58
 msgid ""
 "When you first launch OpenShot, you will be presented with a friendly built-"
 "in tutorial. It will demonstrate and explain the basics. Clicking "
@@ -274,12 +273,12 @@ msgstr ""
 ":guilabel:` 說明→教學` 選單再次觀看此教學。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:63
+#: ../main_window.rst:66
 msgid "Tracks & Layers"
 msgstr "軌道與圖層"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:65
+#: ../main_window.rst:68
 msgid ""
 "OpenShot uses tracks to layer videos and images. The top most track is the "
 "top layer, and the bottom track is the bottom layer. If you are familiar "
@@ -294,87 +293,87 @@ msgstr ""
 "會堆疊圖層並混合每一層，就像影像編輯軟體一樣。軌道數量不限，但一般簡單影片專案通常不超過 5 軌。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:72
+#: ../main_window.rst:75
 msgid "For example, imagine a 3 track video project"
 msgstr "例如，想像一個三軌的影片專案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:82
+#: ../main_window.rst:85
 msgid "Top Track"
 msgstr "最上層軌道"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:82
+#: ../main_window.rst:85
 msgid ""
 "Clips on this track will always be on top and visible. Often watermarks and "
 "titles are placed on higher tracks."
 msgstr "此軌道上的剪輯永遠位於最上層且可見。通常浮水印和標題會放在較高的軌道。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:83
+#: ../main_window.rst:86
 msgid "Middle Track"
 msgstr "中間軌道"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:83
+#: ../main_window.rst:86
 msgid ""
 "Clips in the middle (might or might not be visible, depending on what is "
 "above them)"
 msgstr "中間軌道的剪輯（可能可見也可能不可見，視上方軌道內容而定）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:84
+#: ../main_window.rst:87
 msgid "Bottom Track"
 msgstr "最下層軌道"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:84
+#: ../main_window.rst:87
 msgid ""
 "Clips on this track will always be on the bottom. Often audio clips are "
 "placed on lower tracks."
 msgstr "此軌道上的剪輯永遠位於最下層。通常音訊剪輯會放在較低的軌道。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:94
+#: ../main_window.rst:97
 msgid ""
 "For a beginner-friendly overview of timeline editing (selection, tracks, "
 "keyframes, and common workflows), see :ref:`timeline_ref`."
-msgstr "有關時間軸編輯（選取、軌道、關鍵影格及常見工作流程）的初學者友善概述，請參閱 :ref:`timeline_ref`\\ 。"
+msgstr "有關時間軸編輯（選取、軌道、關鍵影格及常見工作流程）的初學者友善概述，請參閱 :ref:`timeline_ref` \\ 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:102
+#: ../main_window.rst:105
 msgid "Control Group"
 msgstr "控制群組"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:105
+#: ../main_window.rst:108
 msgid "Add Track"
 msgstr "新增軌道"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:106
+#: ../main_window.rst:109
 msgid ""
 "Add a new track to the timeline. New projects start with 5 tracks by "
 "default."
 msgstr "在時間軸新增一個軌道。新專案預設有 5 個軌道。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:108
+#: ../main_window.rst:111
 msgid "Undo / Redo"
 msgstr "復原 / 重做"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:109
+#: ../main_window.rst:112
 msgid "Undo or redo your latest timeline edits."
 msgstr "復原或重做您最近的時間軸編輯。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:111
+#: ../main_window.rst:114
 msgid "Snap, Retime, Razor"
 msgstr "吸附、重新定時、剃刀"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/main_window.rst:112
+#: ../main_window.rst:115
 msgid ""
 "Snapping toggles magnetic alignment. Timing Tool enables retiming by "
 "dragging clip edges. The :ref:`razor_tool_ref` previews and cuts at the "
@@ -384,53 +383,53 @@ msgstr ""
 ":kbd:`Esc` 退出。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:114
+#: ../main_window.rst:117
 msgid "Add Marker, Next/Prev Marker"
 msgstr "新增標記、下一個/上一個標記"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:115
+#: ../main_window.rst:118
 msgid ""
 "Add a marker at the playhead and jump to previous or next marker/clip "
 "boundaries."
 msgstr "在播放頭處新增標記，並跳至前一或下一個標記／剪輯邊界。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:117
+#: ../main_window.rst:120
 msgid "Center on Playhead"
 msgstr "置中播放頭"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:118
+#: ../main_window.rst:121
 msgid "Center the visible timeline area around the current playhead position."
 msgstr "將可見的時間軸區域置中於目前播放頭位置。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:121
+#: ../main_window.rst:124
 msgid ""
 "Control the visible timeline range. Drag handles to zoom in/out, drag center"
 " to pan, and double-click to fit timeline. You can also use "
 ":kbd:`Ctrl+Scroll Wheel`, or on the QWidget timeline hold :kbd:`Ctrl` and "
 "drag with the middle mouse button for smooth zooming."
 msgstr ""
-"控制可見的時間軸範圍。拖動控制點以放大/縮小，拖動中心以平移，雙擊以適合時間軸。您也可以使用 :kbd:`Ctrl+滾輪`\\ ，或在 QWidget "
-"時間軸上按住 :kbd:`Ctrl` 並用中鍵拖動以平滑縮放。"
+"控制可見的時間軸範圍。拖動控制點以放大/縮小，拖動中心以平移，雙擊以適合時間軸。您也可以使用 :kbd:`Ctrl+滾輪` \\ ，或在 QWidget"
+" 時間軸上按住 :kbd:`Ctrl` 並用中鍵拖動以平滑縮放。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:123
+#: ../main_window.rst:126
 msgid "Track toggles (Lock, Keyframe Panel)"
 msgstr "軌道切換（鎖定、關鍵影格面板）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:124
+#: ../main_window.rst:127
 msgid "Per-track controls such as lock and keyframe panel visibility."
 msgstr "每軌道控制項，如鎖定及關鍵影格面板的顯示。"
 
-#: ../doc/main_window.rst:127
+#: ../main_window.rst:130
 msgid "Common Keyboard Shortcuts"
 msgstr "常用鍵盤快速鍵"
 
-#: ../doc/main_window.rst:128
+#: ../main_window.rst:131
 msgid ""
 "A few shortcuts can help you get around OpenShot and make quick edits. "
 "Timeline selection and editing shortcuts apply when the timeline has "
@@ -442,92 +441,92 @@ msgstr ""
 "Shift+Tab 在控制項和停靠標籤標題間切換。按下空白鍵或 Enter 鍵於聚焦的標籤標題上，可選擇該停靠區並進入第一個控制項。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:137
+#: ../main_window.rst:140
 msgid "Action"
 msgstr "動作"
 
-#: ../doc/main_window.rst:138
+#: ../main_window.rst:141
 msgid "Shortcut"
 msgstr "快速鍵"
 
-#: ../doc/main_window.rst:139
+#: ../main_window.rst:142
 msgid "Play / pause"
 msgstr "播放 / 暫停"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:140
+#: ../main_window.rst:143
 msgid ":kbd:`Space`"
 msgstr ":kbd:`Space`"
 
-#: ../doc/main_window.rst:141
+#: ../main_window.rst:144
 msgid "Focus timeline"
 msgstr "聚焦時間軸"
 
-#: ../doc/main_window.rst:142
+#: ../main_window.rst:145
 msgid ":kbd:`Shift+3`"
 msgstr ":kbd:`Shift+3`"
 
-#: ../doc/main_window.rst:143
+#: ../main_window.rst:146
 msgid "Previous / next frame"
 msgstr "上一幀 / 下一幀"
 
-#: ../doc/main_window.rst:144
+#: ../main_window.rst:147
 msgid ":kbd:`Left` / :kbd:`Right`"
 msgstr ":kbd:`Left` / :kbd:`Right`"
 
-#: ../doc/main_window.rst:145
+#: ../main_window.rst:148
 msgid "Focus Project Files / add selected assets at the playhead"
 msgstr "聚焦專案檔案 / 在播放頭處新增選取的素材"
 
-#: ../doc/main_window.rst:146
+#: ../main_window.rst:149
 msgid ":kbd:`Shift+1`, then :kbd:`Ctrl+Enter`"
-msgstr ":kbd:`Shift+1`\\ ，然後 :kbd:`Ctrl+Enter`"
+msgstr ":kbd:`Shift+1` \\ ，然後 :kbd:`Ctrl+Enter`"
 
-#: ../doc/main_window.rst:147
+#: ../main_window.rst:150
 msgid "Select previous / next clip or transition"
 msgstr "選取上一個 / 下一個剪輯或轉場"
 
-#: ../doc/main_window.rst:148
+#: ../main_window.rst:151
 msgid ":kbd:`Ctrl+Left` / :kbd:`Ctrl+Right`"
 msgstr ":kbd:`Ctrl+Left` / :kbd:`Ctrl+Right`"
 
-#: ../doc/main_window.rst:149
+#: ../main_window.rst:152
 msgid "Nudge selection one frame"
 msgstr "微調選取一幀"
 
-#: ../doc/main_window.rst:150
+#: ../main_window.rst:153
 msgid ":kbd:`,` / :kbd:`.`"
 msgstr ":kbd:`,` / :kbd:`.`"
 
-#: ../doc/main_window.rst:151
+#: ../main_window.rst:154
 msgid "Split selected clips at playhead"
 msgstr "在播放頭處分割選取的剪輯"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:152
+#: ../main_window.rst:155
 msgid ":kbd:`Ctrl+K`"
 msgstr ":kbd:`Ctrl+K`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:153
+#: ../main_window.rst:156
 msgid "Undo"
 msgstr "復原"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:154
+#: ../main_window.rst:157
 msgid ":kbd:`Ctrl+Z`"
 msgstr ":kbd:`Ctrl+Z`"
 
-#: ../doc/main_window.rst:155
+#: ../main_window.rst:158
 msgid "Save project"
 msgstr "儲存專案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:156
+#: ../main_window.rst:159
 msgid ":kbd:`Ctrl+S`"
 msgstr ":kbd:`Ctrl+S`"
 
-#: ../doc/main_window.rst:158
+#: ../main_window.rst:161
 msgid ""
 "See :ref:`keyboard_shortcut_ref` for the full reference, keyboard timeline "
 "editing, and a comparison of common shortcuts in other editors. Customize "
@@ -537,12 +536,12 @@ msgstr ""
 ":guilabel:`偏好設定 → 鍵盤` 中自訂快速鍵。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:163
+#: ../main_window.rst:166
 msgid "Menu"
 msgstr "選單"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:164
+#: ../main_window.rst:167
 msgid ""
 "The following menu options are available on the main window on OpenShot. "
 "Most of these options can be accessed by the keyboard shortcuts mentioned "
@@ -553,218 +552,217 @@ msgstr ""
 "macOS）中，部分選項名稱會被重新命名和/或重新排列。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:172
+#: ../main_window.rst:175
 msgid "Menu Name"
 msgstr "選單名稱"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:174
+#: ../main_window.rst:177
 msgid "File"
 msgstr "檔案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:176
+#: ../main_window.rst:179
 msgid ":guilabel:`New Project` Create a blank new project."
 msgstr ":guilabel:`新專案` 建立一個空白的新專案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:177
+#: ../main_window.rst:180
 msgid ":guilabel:`Open Project` Open an existing project."
 msgstr ":guilabel:`開啟專案` 開啟現有的專案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:178
+#: ../main_window.rst:181
 msgid ":guilabel:`Recent Projects` Access recently opened projects."
 msgstr ":guilabel:`最近專案` 存取最近開啟的專案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:179
+#: ../main_window.rst:182
 msgid ""
 ":guilabel:`Recovery` Restore a previously saved version of your current "
 "project."
 msgstr ":guilabel:`復原` 還原先前儲存的專案版本。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:180
+#: ../main_window.rst:183
 msgid ":guilabel:`Save Project` Save the current project."
 msgstr ":guilabel:`儲存專案` 儲存目前的專案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:181
+#: ../main_window.rst:184
 msgid ":guilabel:`Import Files` Import media files into the project."
 msgstr ":guilabel:`匯入檔案` 將媒體檔案匯入專案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:182
+#: ../main_window.rst:185
 msgid ""
 ":guilabel:`Choose Profile` Select a project profile (*i.e. 1080p @ 30fps, "
 "720p @ 24fps, ...*)."
 msgstr ":guilabel:`選擇設定檔` 選擇專案設定檔（例如 1080p @ 30fps、720p @ 24fps 等）。"
 
-# Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:183
+#: ../main_window.rst:186
 msgid ""
 ":guilabel:`Save Current Frame` Save the current preview video frame as an "
-"image (sometimes represented with a camera icon)."
-msgstr ":guilabel:`儲存當前影格` 將目前預覽的影片影格儲存為圖片（有時以相機圖示表示）。"
+"image."
+msgstr ":guilabel:`儲存當前影格` 將目前預覽的影片影格儲存為影像。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:184
+#: ../main_window.rst:187
 msgid ""
 ":guilabel:`Import Project` Import another project into the current project "
 "(*Adobe and Final Cut Pro formats partially supported*)."
 msgstr ":guilabel:`匯入專案` 將其他專案匯入目前專案（部分支援 Adobe 和 Final Cut Pro 格式）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:185
+#: ../main_window.rst:188
 msgid ""
 ":guilabel:`Export Project` Export the current project to a specified format "
 "(*EDL, Adobe, and Final Cut Pro formats partially supported*)."
 msgstr ":guilabel:`匯出專案` 將目前專案匯出為指定格式（部分支援 EDL、Adobe 和 Final Cut Pro 格式）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:186
+#: ../main_window.rst:189
 msgid ":guilabel:`Quit` Exit the application."
 msgstr ":guilabel:`離開` 離開應用程式。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:187
+#: ../main_window.rst:190
 msgid "Edit"
 msgstr "編輯"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:189
+#: ../main_window.rst:192
 msgid ":guilabel:`Undo` Undo the last action."
 msgstr ":guilabel:`復原` 復原上一步動作。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:190
+#: ../main_window.rst:193
 msgid ":guilabel:`Redo` Redo the last undone action."
 msgstr ":guilabel:`重做` 重做上一步復原的動作。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:191
+#: ../main_window.rst:194
 msgid ""
 ":guilabel:`Clear` Clear the current history or waveform cached data. This "
 "makes the `.osp project` file a much smaller file size."
 msgstr ":guilabel:`清除` 清除目前的歷史紀錄或波形快取資料。這會使 `.osp 專案` 檔案大小大幅減少。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:192
+#: ../main_window.rst:195
 msgid ""
 ":guilabel:`Preferences` Open the preferences dialog to customize settings."
 msgstr ":guilabel:`偏好設定` 開啟偏好設定對話框以自訂設定。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:193
+#: ../main_window.rst:196
 msgid "Title"
 msgstr "標題"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:195
+#: ../main_window.rst:198
 msgid ""
 ":guilabel:`Title` Add a SVG vector title to the project. See "
 ":ref:`text_and_titles_ref`."
 msgstr ":guilabel:`標題` 新增 SVG 向量標題至專案。參見 :ref:`text_and_titles_ref` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:196
+#: ../main_window.rst:199
 msgid ""
 ":guilabel:`Animated Title` Add an animated title to the project. See "
 ":ref:`animated_titles_ref`."
 msgstr ":guilabel:`動畫標題` 新增動畫標題至專案。參見 :ref:`animated_titles_ref` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:197
+#: ../main_window.rst:200
 msgid "View"
 msgstr "檢視"
 
-#: ../doc/main_window.rst:199
+#: ../main_window.rst:202
 msgid ""
 ":guilabel:`Simple View` and :guilabel:`Color View` switch or reset the main "
 "window layout."
 msgstr ":guilabel:`簡易檢視` 和 :guilabel:`色彩檢視` 用於切換或重設主視窗佈局。"
 
-#: ../doc/main_window.rst:200
+#: ../main_window.rst:203
 msgid ""
 ":guilabel:`My Views` Save, load, update, and delete your own named layouts. "
 "See :ref:`my_views_ref`."
-msgstr ":guilabel:`我的檢視` 可儲存、載入、更新及刪除您自訂的命名佈局。詳見 :ref:`my_views_ref`\\ 。"
+msgstr ":guilabel:`我的檢視` 可儲存、載入、更新及刪除您自訂的命名佈局。詳見 :ref:`my_views_ref` \\ 。"
 
-#: ../doc/main_window.rst:201
+#: ../main_window.rst:204
 msgid ":guilabel:`Docks` Show or hide various dockable panels."
 msgstr ":guilabel:`停靠區` 顯示或隱藏各種可停靠面板。"
 
-#: ../doc/main_window.rst:202
+#: ../main_window.rst:205
 msgid ""
 ":guilabel:`Scopes` Show or hide scope docks, or open all scopes at once."
 msgstr ":guilabel:`示波器` 顯示或隱藏示波器停靠區，或一次開啟所有示波器。"
 
-#: ../doc/main_window.rst:203
+#: ../main_window.rst:206
 msgid ""
 ":guilabel:`Window` Show or hide the main window toolbar, or toggle "
 "fullscreen mode."
 msgstr ":guilabel:`視窗` 顯示或隱藏主視窗工具列，或切換全螢幕模式。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:204
+#: ../main_window.rst:207
 msgid "Help"
 msgstr "說明"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:206
+#: ../main_window.rst:209
 msgid ":guilabel:`Contents` Open the user guide online."
 msgstr ":guilabel:`內容` 開啟線上使用者指南。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:207
+#: ../main_window.rst:210
 msgid ":guilabel:`Tutorial` Access the built-in tutorial for new users."
 msgstr ":guilabel:`教學` 存取內建新手教學。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:208
+#: ../main_window.rst:211
 msgid ":guilabel:`Report a Bug` Report a bug or issue."
 msgstr ":guilabel:`回報錯誤` 回報錯誤或問題。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:209
+#: ../main_window.rst:212
 msgid ":guilabel:`Ask a Question` Ask a question about the software."
 msgstr ":guilabel:`提問` 提出軟體相關問題。"
 
-#: ../doc/main_window.rst:210
+#: ../main_window.rst:213
 msgid ""
 ":guilabel:`Share Feedback` Open a survey about your experience with "
 "OpenShot."
 msgstr ":guilabel:`分享回饋` 開啟關於您使用 OpenShot 體驗的調查問卷。"
 
-#: ../doc/main_window.rst:211
+#: ../main_window.rst:214
 msgid ""
 ":guilabel:`Update Available` Open the download page when a newer version is "
 "available."
 msgstr ":guilabel:`有可用更新` 當有新版可用時，開啟下載頁面。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:212
+#: ../main_window.rst:215
 msgid ":guilabel:`Translate` Contribute to translations of the software."
 msgstr ":guilabel:`翻譯` 參與軟體翻譯工作。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:213
+#: ../main_window.rst:216
 msgid ":guilabel:`Donate` Make a donation to support the project."
 msgstr ":guilabel:`捐款` 捐款以支持專案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:214
+#: ../main_window.rst:217
 msgid ""
 ":guilabel:`About` View information about the software (version, "
 "contributors, translators, changelog, and supporters)."
 msgstr ":guilabel:`關於` 查看軟體資訊（版本、貢獻者、翻譯者、更新日誌及支持者）。"
 
-#: ../doc/main_window.rst:217
+#: ../main_window.rst:220
 msgid "Notifications"
 msgstr "通知"
 
-#: ../doc/main_window.rst:219
+#: ../main_window.rst:222
 msgid ""
 "OpenShot may show a notice near the top of the window when a newer version "
 "is available. Choose :guilabel:`Upgrade` to open the download page, or close"
@@ -773,9 +771,9 @@ msgid ""
 "update is available."
 msgstr ""
 "當有新版可用時，OpenShot 可能會在視窗頂部顯示通知。選擇 :guilabel:`升級` 可開啟下載頁面，或關閉通知以隱藏該版本的提示。您仍可從 "
-":guilabel:`說明 → 有可用更新` 開啟下載頁面，或在有更新時按 :kbd:`F9`\\ 。"
+":guilabel:`說明 → 有可用更新` 開啟下載頁面，或在有更新時按 :kbd:`F9` \\ 。"
 
-#: ../doc/main_window.rst:224
+#: ../main_window.rst:227
 msgid ""
 "After your first successful export of each OpenShot release, a notice "
 "invites you to share feedback once you close the Export window. The survey "
@@ -787,30 +785,37 @@ msgstr ""
 ":guilabel:`說明 → 分享回饋` 或按 :kbd:`F8` 分享您的想法。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:230
+#: ../main_window.rst:233
 msgid "About OpenShot"
 msgstr "關於 OpenShot"
 
-#: ../doc/main_window.rst:231
+#: ../main_window.rst:234
 msgid ""
-"Use :guilabel:`Help→About OpenShot` to check your OpenShot version. Click "
-":guilabel:`Copy` next to the version number to copy a short version and "
-"system details report, including how OpenShot was installed. This is a "
-"useful way to share the information when reporting a bug or asking for help."
-msgstr ""
-"使用 :guilabel:`說明→關於 OpenShot` 來檢查您的 OpenShot 版本。點擊版本號旁的 :guilabel:`複製`\\ "
-"，可複製簡短版本與系統詳細報告，包括 OpenShot 的安裝方式。這是在回報錯誤或尋求協助時分享資訊的好方法。"
+"Use :guilabel:`Help→About OpenShot` to check your OpenShot version, library "
+"versions, and build details."
+msgstr "使用 :guilabel:`說明→關於 OpenShot` 來檢查您的 OpenShot 版本、函式庫版本及建置細節。"
 
-#: ../doc/main_window.rst:236
-msgid "Example output:"
-msgstr "範例輸出："
+#: ../main_window.rst:-1
+msgid ""
+"About OpenShot showing version and build details and the Copy Version Info "
+"button"
+msgstr "關於 OpenShot 視窗顯示版本與建置細節，以及複製版本資訊按鈕"
+
+#: ../main_window.rst:239
+msgid ""
+"Click :guilabel:`Copy Version Info` to copy a report you can paste into a "
+"bug report or support request. It includes version and system details, cache"
+" and performance settings, and GPU diagnostics to help identify your setup."
+msgstr ""
+"點擊 :guilabel:`複製版本資訊`，可複製一份報告，方便您貼上於錯誤回報或支援請求中。報告包含版本與系統細節、快取與效能設定，以及 GPU "
+"診斷資訊，有助於識別您的系統環境。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:251
+#: ../main_window.rst:246
 msgid "Views"
 msgstr "檢視"
 
-#: ../doc/main_window.rst:253
+#: ../main_window.rst:248
 msgid ""
 "The OpenShot main window is composed of multiple **docks**. These **docks** "
 "are arranged and snapped together into a grouping that we call a **View**. "
@@ -818,14 +823,14 @@ msgid ""
 ":guilabel:`My Views` (user-defined layouts)."
 msgstr ""
 "OpenShot 主視窗由多個 **停靠區** 組成。這些 **停靠區** 被排列並吸附在一起形成一個稱為 **檢視** 的群組。OpenShot 包含"
-" :guilabel:`簡易檢視`\\ 、\\ :guilabel:`色彩檢視` 及 :guilabel:`我的檢視`\\ （使用者自訂佈局）。"
+" :guilabel:`簡易檢視` \\ 、\\ :guilabel:`色彩檢視` 及 :guilabel:`我的檢視` \\ （使用者自訂佈局）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:258
+#: ../main_window.rst:253
 msgid "Simple View"
 msgstr "簡易檢視"
 
-#: ../doc/main_window.rst:259
+#: ../main_window.rst:254
 msgid ""
 "This is the **default** view, and is designed to be easy-to-use, especially "
 "for first-time users. It contains :guilabel:`Project Files` on the top left,"
@@ -834,15 +839,15 @@ msgid ""
 "all the docks back to their default location using the "
 ":guilabel:`View->Simple View` menu at the top of the screen."
 msgstr ""
-"這是 **預設** 檢視，設計為易於使用，特別適合初次使用者。左上方包含 :guilabel:`專案檔案`\\ ，右上方為 "
-":guilabel:`預覽視窗`\\ ，底部為 :guilabel:`時間軸`\\ 。若不慎關閉或移動停靠區，可使用畫面頂端的 "
+"這是 **預設** 檢視，設計為易於使用，特別適合初次使用者。左上方包含 :guilabel:`專案檔案` \\ ，右上方為 "
+":guilabel:`預覽視窗` \\ ，底部為 :guilabel:`時間軸` \\ 。若不慎關閉或移動停靠區，可使用畫面頂端的 "
 ":guilabel:`檢視->簡易檢視` 選單快速重設所有停靠區至預設位置。"
 
-#: ../doc/main_window.rst:265
+#: ../main_window.rst:260
 msgid "Color View"
 msgstr "色彩檢視"
 
-#: ../doc/main_window.rst:266
+#: ../main_window.rst:261
 msgid ""
 "This view is focused on color correction and scopes. It enlarges the video "
 "preview, hides file-management docks, keeps the timeline and properties "
@@ -853,11 +858,11 @@ msgstr ""
 "此檢視專注於色彩校正與示波器。它放大影片預覽，隱藏檔案管理停靠區，保持時間軸與屬性可見，將 :guilabel:`色彩輪` 停靠區置於右側，並將 "
 ":guilabel:`亮度波形` 與 :guilabel:`直方圖` 停靠區合併為分頁置於其下方。"
 
-#: ../doc/main_window.rst:271
+#: ../main_window.rst:266
 msgid "Recording View"
 msgstr "錄製檢視"
 
-#: ../doc/main_window.rst:272
+#: ../main_window.rst:267
 msgid ""
 "This view is focused on creating new recordings inside OpenShot. It shows "
 ":guilabel:`Project Files`, :guilabel:`Video Preview`, :guilabel:`Timeline`, "
@@ -865,11 +870,11 @@ msgid ""
 "grouped with :guilabel:`Project Files` as a tab, so you can show it from "
 ":guilabel:`View->Docks->Properties` without disrupting the recording layout."
 msgstr ""
-"此檢視專注於在 OpenShot 內建立新錄製。顯示 :guilabel:`專案檔案`\\ 、\\ :guilabel:`影片預覽`\\ 、\\ "
+"此檢視專注於在 OpenShot 內建立新錄製。顯示 :guilabel:`專案檔案` \\ 、\\ :guilabel:`影片預覽` \\ 、\\ "
 ":guilabel:`時間軸` 及 :guilabel:`錄製` 停靠區。\\ :guilabel:`屬性` 停靠區與 :guilabel:`專案檔案`"
 " 合併為分頁，您可從 :guilabel:`檢視->停靠區->屬性` 顯示它，而不會干擾錄製佈局。"
 
-#: ../doc/main_window.rst:277
+#: ../main_window.rst:272
 msgid ""
 "The :guilabel:`Recording` dock can record microphone audio, screen capture, "
 "webcam video, or combinations of those sources. When screen and webcam are "
@@ -887,13 +892,13 @@ msgstr ""
 "可將網路攝影機置於角落畫中畫剪輯。這些角落攝影機剪輯加入時間軸後使用一般剪輯屬性：\\ :guilabel:`重力` 選擇角落，\\ "
 ":guilabel:`縮放 X` 與 :guilabel:`縮放 Y` 設定角落大小，\\ :guilabel:`邊距` "
 "建立內縮佈局區域以避免攝影機靠近螢幕邊緣，\\ :guilabel:`角落半徑` 使攝影機剪輯圓角，無需額外遮罩效果。詳情請參閱 "
-":ref:`clip_properties_ref`\\ 。完整錄製流程與所有來源選項請參閱 :ref:`recording_ref`\\ 。"
+":ref:`clip_properties_ref` \\ 。完整錄製流程與所有來源選項請參閱 :ref:`recording_ref` \\ 。"
 
-#: ../doc/main_window.rst:288
+#: ../main_window.rst:283
 msgid "My Views"
 msgstr "我的檢視"
 
-#: ../doc/main_window.rst:289
+#: ../main_window.rst:284
 msgid ""
 "**My Views** lets you save any dock arrangement as a named layout and recall"
 " it instantly. This is ideal for workflows that require switching between "
@@ -904,86 +909,86 @@ msgstr ""
 "**我的檢視** "
 "讓您將任意停靠區佈局儲存為命名佈局並立即調用。這非常適合需要在不同編輯模式間切換的工作流程，例如詳細的音訊混音佈局與專注的色彩分級佈局，無需每次手動重新排列停靠區。"
 
-#: ../doc/main_window.rst:293
+#: ../main_window.rst:288
 msgid ""
 "Each saved view captures the position, size, and visibility of every dock, "
 "as well as the timeline height. Saved views are stored in your project "
 "settings and persist across sessions."
 msgstr "每個儲存的檢視會記錄每個停靠區的位置、大小與可見性，以及時間軸高度。儲存的檢視會存放於您的專案設定中，並跨工作階段持續存在。"
 
-#: ../doc/main_window.rst:296
+#: ../main_window.rst:291
 msgid "**View → My Views** menu options:"
 msgstr "**檢視 → 我的檢視** 選單選項："
 
-#: ../doc/main_window.rst:302
+#: ../main_window.rst:297
 msgid "Menu Item"
 msgstr "選單項目"
 
-#: ../doc/main_window.rst:304
+#: ../main_window.rst:299
 msgid "List of user-defined views"
 msgstr "使用者定義檢視清單"
 
-#: ../doc/main_window.rst:305
+#: ../main_window.rst:300
 msgid ""
 "Click to restore that layout. The currently active view shows a checkmark."
 msgstr "點擊以還原該佈局。當前啟用的檢視會顯示勾選標記。"
 
-#: ../doc/main_window.rst:306
+#: ../main_window.rst:301
 msgid "Update \"*[name]*\""
 msgstr "更新「*[name]*」"
 
-#: ../doc/main_window.rst:307
+#: ../main_window.rst:302
 msgid "Save your current dock arrangement over the active view, replacing it."
 msgstr "將您目前的停靠區佈局儲存並覆蓋至啟用的檢視。"
 
-#: ../doc/main_window.rst:308
+#: ../main_window.rst:303
 msgid "Delete \"*[name]*\""
 msgstr "刪除「*[name]*」"
 
-#: ../doc/main_window.rst:309
+#: ../main_window.rst:304
 msgid "Remove the active view (asks for confirmation first)."
 msgstr "移除啟用的檢視（會先要求確認）。"
 
-#: ../doc/main_window.rst:310
+#: ../main_window.rst:305
 msgid "Save Current View As..."
 msgstr "另存目前檢視為..."
 
-#: ../doc/main_window.rst:311
+#: ../main_window.rst:306
 msgid "Name and save your current dock arrangement as a new view."
 msgstr "為您目前的停靠區佈局命名並儲存為新檢視。"
 
-#: ../doc/main_window.rst:313
+#: ../main_window.rst:308
 msgid "**Typical workflow:**"
 msgstr "**典型工作流程：**"
 
-#: ../doc/main_window.rst:315
+#: ../main_window.rst:310
 msgid "Arrange your docks exactly how you like them."
 msgstr "將您的停靠區排列成您喜歡的樣子。"
 
-#: ../doc/main_window.rst:316
+#: ../main_window.rst:311
 msgid ""
 "Open :guilabel:`View → My Views → Save Current View As...` and enter a name "
 "(e.g. *\"Audio Mix\"*)."
 msgstr "開啟 :guilabel:`檢視 → 我的檢視 → 另存目前檢視為...` 並輸入名稱（例如 *「音訊混音」*）。"
 
-#: ../doc/main_window.rst:317
+#: ../main_window.rst:312
 msgid ""
 "Later, open :guilabel:`View → My Views` and click the view name to restore "
 "that layout instantly."
 msgstr "之後，開啟 :guilabel:`檢視 → 我的檢視` 並點擊檢視名稱即可立即還原該佈局。"
 
-#: ../doc/main_window.rst:318
+#: ../main_window.rst:313
 msgid ""
 "If you adjust the layout and want to keep the changes, choose "
 ":guilabel:`Update \"Audio Mix\"` to overwrite it."
 msgstr "若您調整了佈局並想保留變更，請選擇 :guilabel:`更新「音訊混音」` 以覆蓋它。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:321
+#: ../main_window.rst:316
 msgid "Docks"
 msgstr "停靠視窗"
 
-#: ../doc/main_window.rst:322
+#: ../main_window.rst:317
 msgid ""
 "Each widget on the OpenShot main window is contained in a **dock**. These "
 "docks can be dragged and snapped around the main window, and even grouped "
@@ -997,118 +1002,118 @@ msgstr ""
 "OpenShot 時，會自動還原您的自訂 dock 佈局。範圍 dock 被歸類在 :guilabel:`View->Scopes` 下。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:331
+#: ../main_window.rst:326
 msgid "Dock Name"
 msgstr "停靠視窗名稱"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:333
+#: ../main_window.rst:328
 msgid "Captions"
 msgstr "字幕"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:334
+#: ../main_window.rst:329
 msgid ""
 "Manage and add captions or subtitles to your video project. Allows you to "
 "create, edit, and manage caption data. See :ref:`caption_effect_ref` effect."
 msgstr "管理並新增字幕或副字幕到您的影片專案。允許您建立、編輯及管理字幕資料。參見 :ref:`caption_effect_ref` 效果。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:335
+#: ../main_window.rst:330
 msgid "Effects"
 msgstr "效果"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:336
+#: ../main_window.rst:331
 msgid ""
 "Browse and apply video and audio effects to your video clips. Includes "
 "filters, color adjustments, and special effects. See :ref:`effects_ref`."
 msgstr "瀏覽並套用視訊和音訊效果到您的影片片段。包含濾鏡、色彩調整及特殊效果。參見 :ref:`effects_ref` 。"
 
-#: ../doc/main_window.rst:337
+#: ../main_window.rst:332
 msgid "Color Wheels"
 msgstr "色彩輪"
 
-#: ../doc/main_window.rst:338
+#: ../main_window.rst:333
 msgid ""
 "Edit Color Grade wheel controls for global, shadows, midtones, and "
 "highlights from a dedicated right-side dock."
 msgstr "從專用的右側 dock 編輯全局、陰影、中間調和高光的色彩分級輪控制。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:339
+#: ../main_window.rst:334
 msgid "Emojis"
 msgstr "表情符號"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:340
+#: ../main_window.rst:335
 msgid ""
 "Add emoji graphics to your video project. Choose from a variety of emojis to"
 " enhance your video content."
 msgstr "將表情符號圖形加入您的影片專案。從多種表情符號中選擇，增強您的影片內容。"
 
-#: ../doc/main_window.rst:341
+#: ../main_window.rst:336
 msgid "Histogram"
 msgstr "直方圖"
 
-#: ../doc/main_window.rst:342
+#: ../main_window.rst:337
 msgid ""
 "Analyze the tonal and channel distribution of the current preview frame."
 msgstr "分析目前預覽影格的色調和頻道分佈。"
 
-#: ../doc/main_window.rst:343
+#: ../main_window.rst:338
 msgid "Luma Waveform"
 msgstr "亮度波形"
 
-#: ../doc/main_window.rst:344
+#: ../main_window.rst:339
 msgid "Analyze brightness distribution across the current preview frame."
 msgstr "分析目前預覽影格的亮度分佈。"
 
-#: ../doc/main_window.rst:345
+#: ../main_window.rst:340
 msgid "Audio Levels"
 msgstr "音訊電平"
 
-#: ../doc/main_window.rst:346
+#: ../main_window.rst:341
 msgid "Monitor audio level scope data for the current preview frame."
 msgstr "監控目前預覽影格的音訊電平範圍資料。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:348
+#: ../main_window.rst:343
 msgid ""
 "View and manage all the media files imported into your project. Organize, "
 "filter, and tag video, audio, and image files. See :ref:`files_ref`."
 msgstr "檢視並管理匯入專案的所有媒體檔案。組織、篩選及標記影片、音訊和影像檔案。參見 :ref:`files_ref` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:349
+#: ../main_window.rst:344
 msgid "Properties"
 msgstr "屬性"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:350
+#: ../main_window.rst:345
 msgid ""
 "View and edit the properties of a selected effect, transition, or clip. "
 "Adjust settings such as duration, size, position, etc... See "
 ":ref:`clip_properties_ref`."
 msgstr "檢視並編輯所選效果、轉場或片段的屬性。調整持續時間、大小、位置等設定。參見 :ref:`clip_properties_ref` 。"
 
-#: ../doc/main_window.rst:351
+#: ../main_window.rst:346
 msgid "Recording"
 msgstr "錄製"
 
-#: ../doc/main_window.rst:352
+#: ../main_window.rst:347
 msgid ""
 "Record microphone audio, screen video, webcam video, or combined recordings."
 " See :ref:`recording_ref`."
-msgstr "錄製麥克風音訊、螢幕影片、網路攝影機影片或合成錄製。請參閱 :ref:`recording_ref`\\ 。"
+msgstr "錄製麥克風音訊、螢幕影片、網路攝影機影片或合成錄製。請參閱 :ref:`recording_ref` \\ 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:353
+#: ../main_window.rst:348
 msgid "Transitions"
 msgstr "轉場"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:354
+#: ../main_window.rst:349
 msgid ""
 "Browse and apply transitions between video clips. Choose from a variety of "
 "transition wipes to create smooth changes between scenes. See "
@@ -1116,18 +1121,18 @@ msgid ""
 msgstr "瀏覽並套用影片片段間的轉場。從多種轉場擦拭效果中選擇，創造場景間的平滑切換。參見 :ref:`transitions_ref` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:355
+#: ../main_window.rst:350
 msgid "Video Preview"
 msgstr "影片預覽"
 
 # Translated with gpt-4.1-mini
-#: ../doc/main_window.rst:356
+#: ../main_window.rst:351
 msgid ""
 "Preview the current state of your video project. Allows you to play back and"
 " review your edits in real-time. See :ref:`playback_ref`."
 msgstr "預覽您影片專案的當前狀態。允許您即時播放並檢視編輯內容。參見 :ref:`playback_ref` 。"
 
-#: ../doc/main_window.rst:358
+#: ../main_window.rst:353
 msgid ""
 "If you have accidentally closed or moved a dock and can no longer find it, "
 "there are a couple easy solutions. First, you can use the "
@@ -1139,6 +1144,34 @@ msgstr ""
 "如果您不小心關閉或移動了 dock，導致找不到它，有幾個簡單的解決方法。首先，您可以使用螢幕頂端的 :guilabel:`View->Simple "
 "View` 選單選項，將視圖還原為預設狀態。或者，您也可以使用 :guilabel:`View->Docks->...` 選單來顯示或隱藏主視窗上的特定"
 " dock 小工具。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Track"
+#~ msgstr "軌道"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Track area containing the track name, track menu, and per-track controls "
+#~ "such as lock and keyframe panel icons."
+#~ msgstr "包含軌道名稱、軌道選單及每軌道控制項（如鎖定與關鍵影格面板圖示）的軌道區域。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ ":guilabel:`Save Current Frame` Save the current preview video frame as an "
+#~ "image (sometimes represented with a camera icon)."
+#~ msgstr ":guilabel:`儲存當前影格` 將目前預覽的影片影格儲存為圖片（有時以相機圖示表示）。"
+
+#~ msgid ""
+#~ "Use :guilabel:`Help→About OpenShot` to check your OpenShot version. Click "
+#~ ":guilabel:`Copy` next to the version number to copy a short version and "
+#~ "system details report, including how OpenShot was installed. This is a "
+#~ "useful way to share the information when reporting a bug or asking for help."
+#~ msgstr ""
+#~ "使用 :guilabel:`說明→關於 OpenShot` 來檢查您的 OpenShot 版本。點擊版本號旁的 :guilabel:`複製`\\ "
+#~ "，可複製簡短版本與系統詳細報告，包括 OpenShot 的安裝方式。這是在回報錯誤或尋求協助時分享資訊的好方法。"
+
+#~ msgid "Example output:"
+#~ msgstr "範例輸出："
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:23
+#: ../animation.rst:23
 msgid "Animation"
 msgstr "アニメーション"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:25
+#: ../animation.rst:25
 msgid ""
 "OpenShot has been designed specifically with animation in mind. The powerful"
 " curve-based animation framework can handle most jobs with ease, and is "
@@ -36,91 +36,91 @@ msgstr ""
 "OpenShotはアニメーションを念頭に置いて特別に設計されています。強力な曲線ベースのアニメーションフレームワークはほとんどの作業を簡単に処理でき、ほぼあらゆるアニメーションを作成するのに十分柔軟です。キーフレームはクリップの特定のポイントで値を指定し、OpenShotが中間の値の補間という難しい作業を行います。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:30
+#: ../animation.rst:30
 msgid "Overview"
 msgstr "概要"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:206
 msgid "#"
 msgstr "＃"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:206
 msgid "Name"
 msgstr "名前"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:71 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:71 ../animation.rst:206
 msgid "Description"
 msgstr "説明"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40 ../doc/animation.rst:41 ../doc/animation.rst:189
+#: ../animation.rst:40 ../animation.rst:41 ../animation.rst:208
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40
+#: ../animation.rst:40
 msgid "Green Property"
 msgstr "緑のプロパティ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40
+#: ../animation.rst:40
 msgid "When the play-head is on a key frame, the property appears green"
 msgstr "プレイヘッドがキーフレーム上にあるとき、プロパティは緑色で表示されます"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:41
+#: ../animation.rst:41
 msgid "Blue Property"
 msgstr "青のプロパティ"
 
-#: ../doc/animation.rst:41
+#: ../animation.rst:41
 msgid "When the play-head is between key frames, the property appears blue"
 msgstr "プレイヘッドがキーフレームの間にあるとき、プロパティは青く表示されます"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:42 ../doc/animation.rst:190
+#: ../animation.rst:42 ../animation.rst:209
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:42
+#: ../animation.rst:42
 msgid "Value Slider"
 msgstr "値スライダー"
 
-#: ../doc/animation.rst:42
+#: ../animation.rst:42
 msgid ""
 "Drag to adjust a property. With Auto Keyframes on, this also records the "
 "value at the playhead."
 msgstr "ドラッグしてプロパティを調整します。オートキーフレームがオンの場合、プレイヘッドの位置で値も記録されます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "Play-head"
 msgstr "プレイヘッド"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "Position the play-head over a clip where you need a key frame"
 msgstr "キーフレームが必要なクリップ上にプレイヘッドを配置します"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid "Key frame Markers"
 msgstr "キーフレームマーカー"
 
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid ""
 "Colorful icons line the bottom of the clip for every keyframe "
 "(`circle=Bézier`, `diamond=linear`, `square=constant`). Each icon matches "
@@ -138,11 +138,11 @@ msgstr ""
 "を選択するとドックが開きます。アイコンを左右にドラッグしてキーフレームを移動し、アニメーションのタイミングを微調整できます。ドラッグを終えるとプレイヘッドはキーフレームの新しい位置に移動します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:48
+#: ../animation.rst:48
 msgid "Key Frames"
 msgstr "キーフレーム"
 
-#: ../doc/animation.rst:49
+#: ../animation.rst:49
 msgid ""
 "A keyframe remembers a property's value at a particular moment. For example,"
 " to make a clip gradually grow larger, you can set its scale at the "
@@ -151,7 +151,7 @@ msgid ""
 msgstr ""
 "キーフレームは特定の時点でのプロパティの値を記憶します。例えば、クリップを徐々に大きくするには、開始時点でスケールを設定し、終了近くでより大きなスケールを選択します。OpenShotは再生中にこれら二つのキーフレーム間の変化を計算します。"
 
-#: ../doc/animation.rst:53
+#: ../animation.rst:53
 msgid ""
 "With :ref:`auto_keyframes_ref` on (the default), move the playhead to the "
 "moment you want to change and adjust a property in the Properties dock. "
@@ -161,7 +161,7 @@ msgstr ""
 ":ref:`auto_keyframes_ref` "
 "がオン（デフォルト）の場合、変更したい時点にプレイヘッドを移動し、プロパティドックでプロパティを調整します。OpenShotはそこにキーフレームを追加するか、既に存在する場合は更新します。別の時点に移動して再度値を調整し、アニメーションを作成します。"
 
-#: ../doc/animation.rst:57
+#: ../animation.rst:57
 msgid ""
 "A property turns green when the playhead is on one of its keyframes. Small "
 "markers along the bottom of the clip show where its keyframes are. Their "
@@ -169,10 +169,10 @@ msgid ""
 "diamond=linear, square=constant``."
 msgstr ""
 "プレイヘッドがプロパティのキーフレーム上にあると、そのプロパティは緑色になります。クリップの下部に小さなマーカーが表示され、キーフレームの位置を示します。マーカーの形状は値の変化方法を示しています：\\"
-" ``circle=Bézier, diamond=linear, square=constant``\\ 。"
+" ``circle=Bézier, diamond=linear, square=constant`` \\ 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:61
+#: ../animation.rst:61
 msgid ""
 "Use the :guilabel:`Next Marker` and :guilabel:`Previous Marker` toolbar "
 "buttons to step through the selected item's keyframes. They follow whichever"
@@ -183,76 +183,75 @@ msgstr ""
 "ボタンを使用します。これらは選択されたクリップ、エフェクト、またはトランジションに従います。エフェクトが選択されている場合、ナビゲーションは親クリップの開始と終了でも停止します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:65
+#: ../animation.rst:65
 msgid ""
 "To adjust the **interpolation mode**, right click on the small graph icon "
 "next to a property value."
 msgstr "補間モードを調整するには、プロパティ値の隣にある小さなグラフアイコンを右クリックします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:71
+#: ../animation.rst:71
 msgid "Key-frame Interpolation"
 msgstr "キーフレーム補間"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:73
+#: ../animation.rst:73
 msgid "Bézier"
 msgstr "ベジェ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:73
+#: ../animation.rst:73
 msgid ""
 "Interpolated values use a quadratic curve, and ease-in and ease-out. Icon: "
 ":guilabel:`Circle`."
 msgstr "補間値は2次曲線を使用し、イーズインとイーズアウトを適用します。アイコン：\\ :guilabel:`円` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:74
+#: ../animation.rst:74
 msgid "Linear"
 msgstr "線形"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:74
+#: ../animation.rst:74
 msgid ""
 "Interpolated values are calculated linear (each step value is equal). Icon: "
 ":guilabel:`Diamond`."
 msgstr "補間値は線形で計算されます（各ステップの値は等しい）。アイコン：\\ :guilabel:`ダイヤモンド` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:75
+#: ../animation.rst:75
 msgid "Constant"
 msgstr "一定"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:75
+#: ../animation.rst:75
 msgid ""
 "Interpolated values stay the same until the next key frame, and jump to the "
 "new value. Icon: :guilabel:`Square`."
 msgstr "補間値は次のキーフレームまで同じ値を保持し、新しい値にジャンプします。アイコン：\\ :guilabel:`四角` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:78
-#, fuzzy
+#: ../animation.rst:78
 msgid ""
 "For more info on creating key frames for location, rotation, scale, shear, "
 "and origin, see :ref:`clip_transform_ref`."
-msgstr "位置、回転、スケール、シアー、位置のキーフレーム作成の詳細は :ref:`clip_transform_ref` を参照してください。"
+msgstr "位置、回転、スケール、シアー、原点のキーフレーム作成の詳細は :ref:`clip_transform_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:79
+#: ../animation.rst:79
 msgid "For more info on preset animations, see :ref:`clip_presets_ref`."
 msgstr "プリセットアニメーションの詳細は :ref:`clip_presets_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:80
+#: ../animation.rst:80
 msgid "For a full list of key frames, see :ref:`clip_properties_ref`."
 msgstr "キーフレームの完全なリストは :ref:`clip_properties_ref` を参照してください。"
 
-#: ../doc/animation.rst:85
+#: ../animation.rst:85
 msgid "Auto Keyframes"
 msgstr "オートキーフレーム"
 
-#: ../doc/animation.rst:86
+#: ../animation.rst:86
 msgid ""
 "Auto Keyframes helps you animate as you edit. Leave it on to record changes "
 "at the playhead as you move, resize, or adjust a clip. You can turn it on or"
@@ -262,7 +261,7 @@ msgid ""
 msgstr ""
 "オートキーフレームは編集しながらアニメーションを助けます。クリップを移動、リサイズ、調整するときにプレイヘッドの位置で変更を記録するため、オンのままにしてください。タイムラインツールバーのダイヤモンドボタンでオン・オフを切り替えられます。同じ設定はプロパティドックの編集やプレビューの変形ハンドルにも適用されます。"
 
-#: ../doc/animation.rst:90
+#: ../animation.rst:90
 msgid ""
 "Auto Keyframes starts enabled. If you prefer to place keyframes yourself, "
 "turn off **Auto Keyframes on Startup** in **Preferences → Timeline**. "
@@ -272,7 +271,7 @@ msgstr ""
 "オートキーフレームは初期状態で有効です。キーフレームを自分で配置したい場合は、\\ **設定 → タイムライン** の "
 "**起動時にオートキーフレームを有効にする** をオフにしてください。次回起動時はオフで開始されますが、必要に応じていつでもオンに切り替えられます。"
 
-#: ../doc/animation.rst:94
+#: ../animation.rst:94
 msgid ""
 "Turn Auto Keyframes off when you want to adjust existing values without "
 "adding more keyframes. For example, if you have not animated a clip's size, "
@@ -281,7 +280,7 @@ msgid ""
 msgstr ""
 "新しいキーフレームを追加せずに既存の値を調整したい場合は、オートキーフレームをオフにしてください。例えば、クリップのサイズをアニメーションしていない場合、クリップの任意の部分を見ながらサイズを変更し、そのサイズを再生中ずっと維持できます。"
 
-#: ../doc/animation.rst:98
+#: ../animation.rst:98
 msgid ""
 "If a property is already animated, your edit changes its keyframe at the "
 "playhead, or the nearest one to the left. Suppose a clip grows from small to"
@@ -292,7 +291,7 @@ msgid ""
 msgstr ""
 "プロパティがすでにアニメーションされている場合、編集はプレイヘッド上のキーフレーム、または左側で最も近いキーフレームを変更します。例えば、クリップが小さい状態から大きくなる場合、オートキーフレームをオフにして途中でスケールを編集すると、開始時のスケールが変わり、終了時のスケールはそのまま残ります。特定のキーフレームを変更するには、編集前にプレイヘッドをそのキーフレームに移動してください。オートキーフレームをオフにしてもアニメーションは削除されません。"
 
-#: ../doc/animation.rst:103
+#: ../animation.rst:103
 msgid ""
 "Auto Keyframes only records on clips under the playhead. When the playhead "
 "is before or after a clip, editing it changes its nearest keyframe instead, "
@@ -303,7 +302,7 @@ msgid ""
 msgstr ""
 "オートキーフレームはプレイヘッドの下にあるクリップのみ記録します。プレイヘッドがクリップの前または後ろにある場合、編集は最も近いキーフレームを変更し、クリップ全体がアニメーションなしで変わります。複数のクリップを同時に編集するときは、それぞれのクリップがこのルールに従います：プレイヘッド下のクリップはプレイヘッド位置でキーフレームが作成され、それ以外はアニメーションなしで変更されます。"
 
-#: ../doc/animation.rst:108
+#: ../animation.rst:108
 msgid ""
 "While editing between keyframes, the preview shows the animation at the "
 "playhead. The Properties dock may show the earlier keyframe you are "
@@ -312,31 +311,31 @@ msgid ""
 msgstr ""
 "キーフレーム間を編集している間、プレビューはプレイヘッドの位置でアニメーションを表示します。プロパティドックは変更中の前のキーフレームを表示することがあり、その値はプレビューで見えるものと異なる場合があります。数値の上にカーソルを置くと、どのフレームを編集しているか確認できます。"
 
-#: ../doc/animation.rst:112
+#: ../animation.rst:112
 msgid ""
 "You can also build an animation by placing keyframes yourself, with Auto "
 "Keyframes off:"
 msgstr "オートキーフレームをオフにして、自分でキーフレームを配置してアニメーションを作成することもできます："
 
-#: ../doc/animation.rst:114
+#: ../animation.rst:114
 msgid "Move the playhead to where you want the animation to begin."
 msgstr "アニメーションを開始したい位置にプレイヘッドを移動します。"
 
-#: ../doc/animation.rst:115
+#: ../animation.rst:115
 msgid ""
 "Insert a keyframe using the keyframe panel or the Properties context menu. "
 "This remembers the current value."
 msgstr "キーフレームパネルまたはプロパティのコンテキストメニューを使ってキーフレームを挿入します。これにより現在の値が記憶されます。"
 
-#: ../doc/animation.rst:116
+#: ../animation.rst:116
 msgid "Move to another moment and insert another keyframe."
 msgstr "別の時点に移動して、別のキーフレームを挿入します。"
 
-#: ../doc/animation.rst:117
+#: ../animation.rst:117
 msgid "Adjust its value. OpenShot animates between the two keyframes."
 msgstr "値を調整します。OpenShotは二つのキーフレーム間をアニメーション化します。"
 
-#: ../doc/animation.rst:119
+#: ../animation.rst:119
 msgid ""
 "Repeat these steps to add more changes to the animation. See "
 ":ref:`split_clip_ref` for preparing shorter segments with their own starting"
@@ -345,19 +344,61 @@ msgstr ""
 "これらの手順を繰り返してアニメーションにさらに変更を加えます。独自の開始キーフレームを持つ短いセグメントの準備については "
 ":ref:`split_clip_ref` を参照してください。"
 
+#: ../animation.rst:123
+msgid "Animating in the preview"
+msgstr "プレビューでのアニメーション"
+
+#: ../animation.rst:124
+msgid ""
+"With Auto Keyframes on, you can record movements during playback. Select a "
+"clip and use its Transform handles, or select a :ref:`Distort effect "
+"<distort_ref>` and drag its grid points. Start playback, then drag to record"
+" your changes at the moving playhead. Keyframe icons appear on the clip as "
+"you work."
+msgstr ""
+"オートキーフレームがオンのとき、再生中に動きを記録できます。クリップを選択して変形ハンドルを使うか、 :ref:`Distort effect "
+"<distort_ref>` "
+"を選択してグリッドポイントをドラッグします。再生を開始し、移動するプレイヘッドでドラッグして変更を記録します。作業中にキーフレームアイコンがクリップに表示されます。"
+
+#: ../animation.rst:129
+msgid ""
+"Stop playback to review the result and adjust its timing. With Distort, you "
+"can select several grid points with a rectangle, or hold :kbd:`Ctrl` or "
+":kbd:`Shift` and click points to change the selection, then animate them "
+"together. To return points to their normal positions, right-click the "
+"preview and choose :guilabel:`Reset Selected Points`, or clear the selection"
+" and choose :guilabel:`Reset All Points`."
+msgstr ""
+"再生を停止して結果を確認し、タイミングを調整してください。Distort では、矩形で複数のグリッドポイントを選択したり、 :kbd:`Ctrl` "
+"または :kbd:`Shift` "
+"を押しながらポイントをクリックして選択を変更し、一緒にアニメーション化できます。ポイントを元の位置に戻すには、プレビューを右クリックして "
+":guilabel:`選択したポイントをリセット` を選ぶか、選択を解除して :guilabel:`すべてのポイントをリセット` を選択してください。"
+
+#: ../animation.rst:136
+msgid ""
+"For a quick starting point, the clip's :guilabel:`Motion` menu includes "
+":guilabel:`Lens Resolve`, :guilabel:`Ribbon`, and :guilabel:`Wave` entrance "
+"and exit animations, plus :guilabel:`Emphasis → Wave Pass` for a brief "
+"ripple at the playhead. See :ref:`clip_presets_ref`."
+msgstr ""
+"手早く始めるために、クリップの :guilabel:`Motion` メニューには :guilabel:`Lens Resolve`、 "
+":guilabel:`Ribbon`、 :guilabel:`Wave` の入退場アニメーションと、プレイヘッドでの短い波紋効果の "
+":guilabel:`Emphasis → Wave Pass` が含まれています。詳細は :ref:`clip_presets_ref` "
+"を参照してください。"
+
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:123
+#: ../animation.rst:142
 msgid "Timing"
 msgstr "タイミング"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:124
+#: ../animation.rst:143
 msgid ""
 "Changing how fast a clip plays is done with the :guilabel:`Time` property "
 "and the :guilabel:`Timing` tool."
 msgstr "クリップの再生速度の変更は、\\ :guilabel:`時間` プロパティと :guilabel:` タイミング` ツールで行います。"
 
-#: ../doc/animation.rst:126
+#: ../animation.rst:145
 msgid ""
 "The :guilabel:`Speed` menu offers presets such as normal, fast, slow, "
 "freeze, reverse, and repeat. See details in :ref:`clip_time_ref`."
@@ -366,7 +407,7 @@ msgstr ""
 ":ref:`clip_time_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:127
+#: ../animation.rst:146
 msgid ""
 "The :guilabel:`Timing` tool lets you drag a clip’s edges to speed it up or "
 "slow it down. OpenShot adds the needed Time keyframes and **scales your "
@@ -378,35 +419,35 @@ msgstr ""
 " :ref:`clip_time_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:132
+#: ../animation.rst:151
 msgid "Repeating"
 msgstr "繰り返し"
 
-#: ../doc/animation.rst:133
+#: ../animation.rst:152
 msgid ""
 "To play a clip multiple times, use :guilabel:`Right-Click → Speed → Repeat`."
 msgstr "クリップを複数回再生するには、\\ :guilabel:`右クリック → Speed → Repeat` を使用してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:135
+#: ../animation.rst:154
 msgid ":guilabel:`Loop` repeats in one direction (forward or reverse)."
 msgstr ":guilabel:`ループ` は一方向（順再生または逆再生）で繰り返します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:136
+#: ../animation.rst:155
 msgid ""
 ":guilabel:`Ping-Pong` alternates direction (forward then backward, etc.)."
 msgstr ":guilabel:`ピンポン` は方向を交互に切り替えます（順再生、逆再生など）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:137
+#: ../animation.rst:156
 msgid ""
 ":guilabel:`Custom` can add a short pause between passes, speed up or slow "
 "down each pass, including keyframes."
 msgstr ":guilabel:`カスタム` は通過間に短い一時停止を追加したり、各通過の速度を速めたり遅くしたりできます（キーフレームも含む）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:139
+#: ../animation.rst:158
 msgid ""
 "OpenShot writes the :guilabel:`Time` curve for you, and you can edit those "
 "keyframes just like any other. See more: :ref:`clip_time_repeat_ref`."
@@ -415,12 +456,12 @@ msgstr ""
 ":ref:`clip_time_repeat_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:143
+#: ../animation.rst:162
 msgid "Bézier Presets"
 msgstr "ベジェプリセット"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:144
+#: ../animation.rst:163
 msgid ""
 "When using a Bézier curve for animation, OpenShot includes more than 20 "
 "curve presets (which affect the shape of the curve). For example, **Ease-"
@@ -434,17 +475,17 @@ msgstr ""
 "(Back)** は開始と終了が緩やかですが、実際には予想値を超えて戻る（バウンス効果を生み出す）動きをします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:149
+#: ../animation.rst:168
 msgid ""
 "To choose a curve preset, right click on the small graph icon next to a key "
 "frame."
 msgstr "曲線プリセットを選択するには、キーフレームの隣にある小さなグラフアイコンを右クリックしてください。"
 
-#: ../doc/animation.rst:156
+#: ../animation.rst:175
 msgid "Ken Burns Effect"
 msgstr "ケン・バーンズ効果"
 
-#: ../doc/animation.rst:157
+#: ../animation.rst:176
 msgid ""
 "The **Ken Burns effect** is a pan-and-zoom animation technique — named after"
 " documentary filmmaker Ken Burns — that brings still images or video clips "
@@ -462,12 +503,12 @@ msgstr ""
 "にキーフレームを手動で設定して完全にコントロールできます。詳細は :ref:`clip_presets_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:166
+#: ../animation.rst:185
 msgid "Image Sequences"
 msgstr "画像シーケンス"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:167
+#: ../animation.rst:186
 msgid ""
 "If you have a sequence of similarly named images (such as, cat001.png, "
 "cat002.png, cat003.png, etc...), you can simply drag and drop one of them "
@@ -479,7 +520,7 @@ msgstr ""
 "同じような名前の画像の連番（例：cat001.png、cat002.png、cat003.pngなど）がある場合、そのうちの1つをOpenShotにドラッグ＆ドロップすると、連番全体のインポートを促されます。OpenShotはこれらの連続した画像を動画のフレームのように高速で再生します。表示速度はフレームレートに基づいています。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:172
+#: ../animation.rst:191
 msgid ""
 "**NOTE:** Be sure your image sequence starts at 0 or 1, or you will likely "
 "receive an error when importing it into OpenShot. For example, if your "
@@ -491,7 +532,7 @@ msgstr ""
 "画像シーケンスは0または1から始まるようにしてください。そうしないとOpenShotへのインポート時にエラーが発生する可能性があります。例えば、シーケンスがcat222.pngから始まる場合や、途中の画像が欠けている場合、OpenShotはシーケンスを正しく認識できません。簡単な対処法は、画像の番号を1から始まるように付け直すことです。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:178
+#: ../animation.rst:197
 msgid ""
 "To adjust the frame rate of the animation, right click and choose **File "
 "Properties** in the **Project Files** panel, and adjust the frame rate. Once"
@@ -501,24 +542,24 @@ msgstr ""
 "を選択し、フレームレートを調整します。正しいフレームレートを設定したら、アニメーションをタイムラインにドラッグしてください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:189
+#: ../animation.rst:208
 msgid "File Properties"
 msgstr "ファイルのプロパティ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:189
+#: ../animation.rst:208
 msgid ""
 "Select an image sequence in the **Project Files** panel, right click and "
 "choose **File Properties**"
 msgstr "**プロジェクトファイル** パネルで画像シーケンスを選択し、右クリックして\\ **ファイルのプロパティ** を選択します"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:190
+#: ../animation.rst:209
 msgid "Frame Rate"
 msgstr "フレームレート"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:190
+#: ../animation.rst:209
 msgid ""
 "Adjust the frame rate of the animation. Typically, hand-drawn animations use"
 " 12 frames per second."

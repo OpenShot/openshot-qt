@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:22
+#: ../contributing.rst:22
 msgid "Contributing"
 msgstr "貢献する"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:24
+#: ../contributing.rst:24
 msgid ""
 "Want to help improve OpenShot (*and make some friends in the process*)? "
 "Please consider joining our open-source team by filling out this quick "
@@ -37,29 +37,29 @@ msgstr ""
 "**一緒に素晴らしいものを作りましょう！**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:30
+#: ../contributing.rst:30
 msgid "How to Contribute"
 msgstr "貢献の方法"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:32
+#: ../contributing.rst:32
 msgid "There are many different ways to help and support OpenShot, including:"
 msgstr "OpenShotを支援・サポートする方法は多岐にわたります。例えば："
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:34
+#: ../contributing.rst:34
 msgid "Testing"
 msgstr "テスト"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:35
+#: ../contributing.rst:35
 msgid "`Translations <https://translations.launchpad.net/openshot/2.0>`_"
 msgstr ""
 "`翻訳 <https://translations.launchpad.net/openshot/2.0>`_ `Translations "
 "<https://translations.launchpad.net/openshot/2.0>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:36
+#: ../contributing.rst:36
 msgid ""
 "`Documentation <https://github.com/OpenShot/openshot-qt/tree/develop/doc>`_"
 msgstr ""
@@ -67,59 +67,59 @@ msgstr ""
 "`Documentation <https://github.com/OpenShot/openshot-qt/tree/develop/doc>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:37
+#: ../contributing.rst:37
 msgid "Customer Service"
 msgstr "カスタマーサービス"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:38
+#: ../contributing.rst:38
 msgid "Social Media / Marketing"
 msgstr "ソーシャルメディア / マーケティング"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:39
+#: ../contributing.rst:39
 msgid "`Software Development <https://github.com/OpenShot>`_"
 msgstr ""
 "`ソフトウェア開発 <https://github.com/OpenShot>`_ `Software Development "
 "<https://github.com/OpenShot>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:40
+#: ../contributing.rst:40
 msgid "Art / Design / UI"
 msgstr "アート / デザイン / UI"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:41
+#: ../contributing.rst:41
 msgid "`User Community <https://openshot.org/forum>`_"
 msgstr ""
 "`ユーザーコミュニティ <https://openshot.org/forum>`_ `User Community "
 "<https://openshot.org/forum>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:42
+#: ../contributing.rst:42
 msgid "`Donations <https://openshot.org/donate>`_"
 msgstr ""
 "`寄付 <https://openshot.org/donate>`_ `Donations "
 "<https://openshot.org/donate>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:44
+#: ../contributing.rst:44
 msgid ""
 "All of these areas are **equally important**, so we would love to know which"
 " ones appeal to you the most. Please take a moment and fill-out our quick "
 "`contributor form <https://forms.gle/CRqkS5tLMJE1V36V8>`_."
 msgstr ""
-"これらすべての分野は\\ **同じくらい重要** です。どの分野に最も興味があるか教えてください。ぜひこの簡単な`貢献者フォーム "
+"これらすべての分野は\\ **同じくらい重要** です。どの分野に最も興味があるか教えてください。ぜひこの簡単な `貢献者フォーム "
 "<https://forms.gle/CRqkS5tLMJE1V36V8>`_ にご記入ください。 `contributor form "
 "<https://forms.gle/CRqkS5tLMJE1V36V8>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:48
+#: ../contributing.rst:48
 msgid "Did you find a bug?"
 msgstr "バグを見つけましたか？"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:50
+#: ../contributing.rst:50
 msgid ""
 "Please use our step-by-step bug reporting page: "
 "https://openshot.org/issues/new/ to troubleshoot a potential new bug. This "
@@ -133,12 +133,12 @@ msgstr ""
 "をご利用ください。このガイドでは、ログファイルの削除方法、最新のデイリービルドでのテスト方法、重複するバグ報告の検索方法（他の誰かが同じ問題を報告している場合）を説明します。ガイドの最後には、開発チームとボランティアのために詳細で有用なバグ報告を作成する手助けをします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:57
+#: ../contributing.rst:57
 msgid "Software Developers"
 msgstr "ソフトウェア開発者"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:58
+#: ../contributing.rst:58
 msgid ""
 "OpenShot uses GitHub to manage issues and source code: "
 "https://github.com/OpenShot. Please read our guide on `Becoming a Developer "
@@ -146,33 +146,33 @@ msgid ""
 "step-by-step guide on compiling OpenShot and making your first pull request "
 "on GitHub."
 msgstr ""
-"OpenShotはGitHubを使って課題とソースコードを管理しています：https://github.com/OpenShot。OpenShotのコンパイル方法やGitHubでの最初のプルリクエスト作成方法をステップバイステップで解説した`開発者になる方法"
-" <https://github.com/OpenShot/openshot-qt/wiki/Become-a-Developer>`_ "
-"をご覧ください。 `Becoming a Developer <https://github.com/OpenShot/openshot-"
-"qt/wiki/Become-a-Developer>`_"
+"OpenShotはGitHubを使って課題とソースコードを管理しています：https://github.com/OpenShot。OpenShotのコンパイル方法やGitHubでの最初のプルリクエスト作成方法をステップバイステップで解説した"
+" `開発者になる方法 <https://github.com/OpenShot/openshot-qt/wiki/Become-a-"
+"Developer>`_ をご覧ください。 `Becoming a Developer "
+"<https://github.com/OpenShot/openshot-qt/wiki/Become-a-Developer>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:63
+#: ../contributing.rst:63
 msgid "Made with Love"
 msgstr "愛を込めて作られています"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:65
+#: ../contributing.rst:65
 msgid ""
 "OpenShot Video Editor is a volunteer effort and a **labor of love**. Please "
 "be patient with any issues you find, and feel free to `get involved "
 "<https://forms.gle/CRqkS5tLMJE1V36V8>`_ and help us fix them!"
 msgstr ""
-"OpenShot Video Editorはボランティアによる取り組みであり、\\ **愛情の結晶** "
-"です。問題が見つかってもご理解いただき、ぜひ`参加して <https://forms.gle/CRqkS5tLMJE1V36V8>`_ "
-"修正にご協力ください！ `get involved <https://forms.gle/CRqkS5tLMJE1V36V8>`_"
+"OpenShot Video Editorはボランティアによる取り組みであり、\\ **愛情の結晶** です。問題が見つかってもご理解いただき、ぜひ "
+"`参加して <https://forms.gle/CRqkS5tLMJE1V36V8>`_ 修正にご協力ください！ `get involved "
+"<https://forms.gle/CRqkS5tLMJE1V36V8>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:69
+#: ../contributing.rst:69
 msgid "Thank you for your support!"
 msgstr "ご支援ありがとうございます！"
 
 # Translated with gpt-4.1-mini
-#: ../doc/contributing.rst:70
+#: ../contributing.rst:70
 msgid "*-- OpenShot Team*"
 msgstr "*-- OpenShotチーム*"

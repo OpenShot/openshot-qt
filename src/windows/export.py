@@ -801,7 +801,7 @@ class Export(QDialog):
             self.update_all_formats_bitrates()
 
             # Default to the highest quality setting (or previous quality setting)
-            if previous_quality <= self.cboSimpleQuality.count() - 1:
+            if 0 <= previous_quality <= self.cboSimpleQuality.count() - 1:
                 self.cboSimpleQuality.setCurrentIndex(previous_quality)
             else:
                 self.cboSimpleQuality.setCurrentIndex(self.cboSimpleQuality.count() - 1)

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,49 +18,135 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:21
+#: ../export.rst:21
 msgid "Export"
 msgstr "Експорт"
 
-# Translated with gpt-4.1-mini
-#: ../doc/export.rst:23
+#: ../export.rst:23
 msgid ""
 "Exporting converts your OpenShot project (clips, effects, animations, "
 "titles) into a single video output file (using a process called ``video "
 "encoding``). By using the default settings, the exported video will be "
 "compatible with most media players (such as VLC) and websites (such as "
-"YouTube, Vimeo, Facebook) and creates a ``MP4 (h.264 + AAC)`` formatted "
-"video file. See :ref:`profiles_mp4_h264_ref`."
+"YouTube, Vimeo, Facebook) and creates a MP4 file with H.264 video and AAC "
+"audio. See :ref:`profiles_mp4_h264_ref`."
 msgstr ""
 "Експорт перетворює ваш проект OpenShot (кліпи, ефекти, анімації, титри) у "
-"єдиний відеофайл (за допомогою процесу, який називається "
-"``відеокодування``). Використовуючи налаштування за замовчуванням, "
-"експортоване відео буде сумісним з більшістю медіаплеєрів (наприклад, VLC) "
-"та вебсайтів (наприклад, YouTube, Vimeo, Facebook) і створює відеофайл у "
-"форматі ``MP4 (h.264 + AAC)``. Див. :ref:`profiles_mp4_h264_ref`."
+"єдиний відеофайл (за допомогою процесу, який називається ``video "
+"encoding``). Використовуючи налаштування за замовчуванням, експортоване "
+"відео буде сумісним із більшістю медіаплеєрів (наприклад, VLC) та вебсайтів "
+"(наприклад, YouTube, Vimeo, Facebook) і створить MP4-файл з відео H.264 та "
+"аудіо AAC. Див. :ref:`profiles_mp4_h264_ref`."
 
-# Main-window terminology review, 2026-09-26.
-#: ../doc/export.rst:28
+#: ../export.rst:28
 msgid ""
 "Click on the :guilabel:`Export Video` icon at the top of the screen (or use "
-"the :guilabel:`File→Export Video` menu). The default values will work fine, "
-"so just click the :guilabel:`Export Video` button to render your new video. "
-"You can also create your own custom export profiles, see "
+":guilabel:`File → Export Project → Export Video`). The default values will "
+"work fine, so just click the :guilabel:`Export Video` button to render your "
+"new video. You can also create your own custom export profiles, see "
 ":ref:`profiles_ref`."
 msgstr ""
-"Натисніть на іконку :guilabel:`Експортувати відео` у верхній частині екрана "
-"(або використайте меню :guilabel:`File→Експортувати відео`). Значення за "
-"замовчуванням працюватимуть добре, тому просто натисніть кнопку "
-":guilabel:`Експортувати відео`, щоб створити нове відео. Ви також можете "
-"створити власні профілі експорту, див. :ref:`profiles_ref`."
+"Натисніть на значок :guilabel:`Export Video` у верхній частині екрана (або "
+"використайте :guilabel:`File → Export Project → Export Video`). Значення за "
+"замовчуванням підходять, тож просто натисніть кнопку :guilabel:`Export "
+"Video`, щоб створити нове відео. Ви також можете створити власні профілі "
+"експорту, див. :ref:`profiles_ref`."
+
+#: ../export.rst:33
+msgid "Choosing an Output Format"
+msgstr "Вибір формату виводу"
+
+#: ../export.rst:35
+msgid ""
+"The :guilabel:`Target` chooses the file format and codecs. A container such "
+"as MP4 can hold different video codecs, so check both when sharing files. "
+"Available choices depend on the codecs included in your OpenShot build."
+msgstr ""
+":guilabel:`Target` вибирає формат файлу та кодеки. Контейнер, наприклад MP4,"
+" може містити різні відеокодеки, тому перевіряйте обидва при обміні файлами."
+" Доступні варіанти залежать від кодеків, включених у вашу збірку OpenShot."
+
+#: ../export.rst:38
+msgid "Common output choices"
+msgstr "Поширені варіанти виводу"
+
+#: ../export.rst:42
+msgid "Format / Codec"
+msgstr "Формат / Кодек"
+
+#: ../export.rst:43
+msgid "Typical Use"
+msgstr "Типове використання"
+
+#: ../export.rst:44
+msgid "MP4 / H.264"
+msgstr "MP4 / H.264"
+
+#: ../export.rst:45
+msgid "General sharing and broad playback compatibility."
+msgstr "Загальний обмін і широка сумісність відтворення."
+
+#: ../export.rst:46
+msgid "MP4 / H.265 (HEVC) or AV1"
+msgstr "MP4 / H.265 (HEVC) або AV1"
+
+#: ../export.rst:47
+msgid ""
+"Smaller files, with playback support depending on the receiving device or "
+"app."
+msgstr ""
+"Менші файли, підтримка відтворення залежить від пристрою або додатку "
+"отримувача."
+
+#: ../export.rst:48
+msgid "MOV / ProRes 422"
+msgstr "MOV / ProRes 422"
+
+#: ../export.rst:49
+msgid "Passing rendered video to another editor; files are usually larger."
+msgstr ""
+"Передача відрендереного відео іншому редактору; файли зазвичай більші."
+
+#: ../export.rst:50
+msgid "WebM / VP8 or VP9"
+msgstr "WebM / VP8 або VP9"
+
+#: ../export.rst:51
+msgid "Web video where WebM playback is supported."
+msgstr "Веб-відео, де підтримується відтворення WebM."
+
+#: ../export.rst:52
+msgid "Animated GIF"
+msgstr "Анімований GIF"
+
+#: ../export.rst:53
+msgid "Short looping animations without audio."
+msgstr "Короткі циклічні анімації без звуку."
+
+#: ../export.rst:55
+msgid ""
+"For sound alone, select an audio target such as **MP3**, or choose "
+":guilabel:`Advanced → Advanced Options → Export To → Audio Only` with a "
+"compatible format and audio codec. For numbered still frames, choose "
+":guilabel:`Image Sequence` and set :guilabel:`Image Format`, for example "
+"``-%05d.png``. Use a separate destination folder to keep the exported images"
+" together. See :ref:`preset_list_ref` for more presets."
+msgstr ""
+"Для звуку окремо виберіть аудіоціль, наприклад **MP3**, або оберіть "
+":guilabel:`Advanced → Advanced Options → Export To → Audio Only` з сумісним "
+"форматом і аудіокодеком. Для нумерованих нерухомих кадрів виберіть "
+":guilabel:`Image Sequence` і встановіть :guilabel:`Image Format`, наприклад "
+"``-%05d.png``. Використовуйте окрему папку призначення, щоб зберегти "
+"експортовані зображення разом. Див. :ref:`preset_list_ref` для інших "
+"пресетів."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:33
+#: ../export.rst:61
 msgid "Simple Mode"
 msgstr "Простий режим"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:35
+#: ../export.rst:63
 msgid ""
 "While video encoding is very complicated, with dozens of interrelated "
 "settings and options, OpenShot makes it easy, with sensible defaults, and "
@@ -73,23 +159,23 @@ msgstr ""
 "яка є стандартним видом експорту."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:45
+#: ../export.rst:73
 msgid "Simple Setting"
 msgstr "Просте налаштування"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:45 ../doc/export.rst:69 ../doc/export.rst:96
-#: ../doc/export.rst:117 ../doc/export.rst:131 ../doc/export.rst:147
+#: ../export.rst:73 ../export.rst:97 ../export.rst:125 ../export.rst:147
+#: ../export.rst:162 ../export.rst:179
 msgid "Description"
 msgstr "Опис"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:47 ../doc/export.rst:79 ../doc/export.rst:98
+#: ../export.rst:75 ../export.rst:107 ../export.rst:127
 msgid "Profile"
 msgstr "Профіль"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:47
+#: ../export.rst:75
 msgid ""
 "Common presets (combinations of presets and video profiles grouped by "
 "category, for example: **Web**)"
@@ -98,12 +184,12 @@ msgstr ""
 "категоріями, наприклад: **Web**)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:48 ../doc/export.rst:192
+#: ../export.rst:76 ../export.rst:231
 msgid "Target"
 msgstr "Ціль"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:48
+#: ../export.rst:76
 msgid ""
 "Target presets related to the current profile (collections of common "
 "formats, codecs, and quality settings, see :ref:`preset_list_ref`)"
@@ -112,12 +198,12 @@ msgstr ""
 "кодеків і налаштувань якості, див. :ref:`preset_list_ref`)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:49 ../doc/export.rst:193
+#: ../export.rst:77 ../export.rst:232
 msgid "Video Profile"
 msgstr "Відеопрофіль"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:49
+#: ../export.rst:77
 msgid ""
 "Video profiles related to the current target (collections of common size, "
 "frame rate, and aspect ratios, see :ref:`profile_list_ref` or create your "
@@ -128,12 +214,12 @@ msgstr ""
 "власні :ref:`profiles_ref`)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:50
+#: ../export.rst:78
 msgid "Quality"
 msgstr "Якість"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:50
+#: ../export.rst:78
 msgid ""
 "Quality settings (low, med, high), which relate to various video and audio "
 "bitrates."
@@ -142,12 +228,12 @@ msgstr ""
 "бітрейтів відео та аудіо."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:54
+#: ../export.rst:82
 msgid "Advanced Mode"
 msgstr "Розширений режим"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:56
+#: ../export.rst:84
 msgid ""
 "Most users will never need to switch to the `Advanced` tab, but if you need "
 "to customize any of the video encoding settings, for example, custom "
@@ -160,22 +246,22 @@ msgstr ""
 "діапазон експортованих кадрів, ця вкладка для вас."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:61
+#: ../export.rst:89
 msgid "Advanced Options"
 msgstr "Розширені параметри"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:69
+#: ../export.rst:97
 msgid "Advanced Setting"
 msgstr "Розширене налаштування"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:71
+#: ../export.rst:99
 msgid "Export To"
 msgstr "Експортувати в"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:71
+#: ../export.rst:99
 msgid ""
 "Export both `video & audio`, `only audio`, `only video`, or an `image "
 "sequence`"
@@ -184,22 +270,22 @@ msgstr ""
 "`послідовність зображень`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:72
+#: ../export.rst:100
 msgid "Start Frame"
 msgstr "Початковий кадр"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:72
+#: ../export.rst:100
 msgid "The first frame to export (default is 1)"
 msgstr "Перший кадр для експорту (за замовчуванням 1)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:73
+#: ../export.rst:101
 msgid "End Frame"
 msgstr "Кінцевий кадр"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:73
+#: ../export.rst:101
 msgid ""
 "The final frame to export (default is the last frame in your project to "
 "contain a clip)"
@@ -208,26 +294,25 @@ msgstr ""
 "проєкті, що містить кліп)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:74
+#: ../export.rst:102
 msgid "Start at First Clip"
 msgstr "Почати з першого кліпу"
 
-# Translated with gpt-4.1-mini
-#: ../doc/export.rst:74
+#: ../export.rst:102
 msgid ""
-"This checkbox will toggle the **Start Frame** between `0.0` and the `start` "
-"of the first clip/transition position."
+"Sets Start Frame to the first clip or transition, skipping any empty lead-"
+"in."
 msgstr ""
-"Цей прапорець переключає **Початковий кадр** між `0.0` та `початком` першого"
-" кліпу/переходу."
+"Встановлює початковий кадр на перший кліп або перехід, пропускаючи порожній "
+"вступ."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:75
+#: ../export.rst:103
 msgid "End at Last Clip"
 msgstr "Закінчити останнім кліпом"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:75
+#: ../export.rst:103
 msgid ""
 "This checkbox will toggle the **End Frame** between the `end` of the "
 "furthest clip/transition and the full `project duration`. The project "
@@ -242,7 +327,7 @@ msgstr ""
 " зможете перетягнути правий край доріжки."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:81
+#: ../export.rst:109
 msgid ""
 "A video profile is a collection of common video settings (*size, frame rate,"
 " aspect ratio*). Profiles are used during editing, previewing, and exporting"
@@ -257,7 +342,7 @@ msgstr ""
 "за замовчуванням використовуватиме той самий профіль, що й проєкт."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:85
+#: ../export.rst:113
 msgid ""
 "*NOTE: It is important to choose a **Profile** with the same **aspect "
 "ratio** used when editing your project. If you are exporting at a "
@@ -273,13 +358,17 @@ msgstr ""
 " які змінять експортоване відео, через що воно виглядатиме інакше, ніж "
 ":guilabel:`Preview` в OpenShot.*"
 
+#: ../export.rst:-1
+msgid "Advanced export profile settings"
+msgstr "Розширені налаштування профілю експорту"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:96
+#: ../export.rst:125
 msgid "Profile Setting"
 msgstr "Налаштування профілю"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:98
+#: ../export.rst:127
 msgid ""
 "The video profile to use during export (collection of size, frame rate, and "
 "aspect ratios, see :ref:`profile_list_ref`)"
@@ -288,32 +377,32 @@ msgstr ""
 "частоти кадрів і співвідношень сторін, див. :ref:`profile_list_ref`)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:99
+#: ../export.rst:128
 msgid "Width"
 msgstr "Ширина"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:99
+#: ../export.rst:128
 msgid "The width of the video export (in pixels)"
 msgstr "Ширина експортованого відео (у пікселях)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:100
+#: ../export.rst:129
 msgid "Height"
 msgstr "Висота"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:100
+#: ../export.rst:129
 msgid "The height of the video export (in pixels)"
 msgstr "Висота експортованого відео (у пікселях)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:101
+#: ../export.rst:130
 msgid "Aspect Ratio"
 msgstr "Співвідношення сторін"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:101
+#: ../export.rst:130
 msgid ""
 "The aspect ratio of the final exported video. 1920×1080 reduces to 16:9. "
 "This also takes into account the pixel ratio, for example 2:1 rectangular "
@@ -324,12 +413,12 @@ msgstr ""
 "пікселі 2:1 впливають на співвідношення сторін."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:102
+#: ../export.rst:131
 msgid "Pixel Ratio"
 msgstr "Співвідношення пікселів"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:102
+#: ../export.rst:131
 msgid ""
 "The ratio representing pixel shape. Most video profiles use a 1:1 square "
 "pixel shape, but others will use rectangular pixels."
@@ -339,22 +428,22 @@ msgstr ""
 "пікселі."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:103
+#: ../export.rst:132
 msgid "Frame Rate"
 msgstr "Частота кадрів"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:103
+#: ../export.rst:132
 msgid "The frequency that the frames will be displayed at."
 msgstr "Частота відтворення кадрів."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:104
+#: ../export.rst:133
 msgid "Interlaced"
 msgstr "Чересстрочний"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:104
+#: ../export.rst:133
 msgid ""
 "Is this format used on alternating scan lines (i.e. broadcast and analog "
 "formats)"
@@ -363,12 +452,12 @@ msgstr ""
 " телевізійному та аналоговому форматах)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:105
+#: ../export.rst:134
 msgid "Spherical"
 msgstr "Сферичний"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:105
+#: ../export.rst:134
 msgid ""
 "When enabled, injects spherical 360° metadata (SV3D atom) into the exported "
 "file so compatible players immediately recognize it as a 360° video."
@@ -377,22 +466,26 @@ msgstr ""
 "файл, щоб сумісні програвачі одразу розпізнавали його як 360° відео."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:109
+#: ../export.rst:138
 msgid "Image Sequence Settings"
 msgstr "Налаштування послідовності зображень"
 
+#: ../export.rst:-1
+msgid "Advanced export image sequence settings"
+msgstr "Розширені налаштування експорту послідовності зображень"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:117
+#: ../export.rst:147
 msgid "Image Setting Name"
 msgstr "Назва налаштування зображення"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:119
+#: ../export.rst:149
 msgid "Image Format"
 msgstr "Формат зображення"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:119
+#: ../export.rst:149
 msgid ""
 "The string format that represents the output file name in a sequence of "
 "images. For example, %05d.png would pad a number with 5 digits: 00001.png, "
@@ -403,34 +496,38 @@ msgstr ""
 "00002.png."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:123
+#: ../export.rst:153
 msgid "Video Settings"
 msgstr "Налаштування відео"
 
+#: ../export.rst:-1
+msgid "Advanced export video encoding settings"
+msgstr "Розширені налаштування кодування відео при експорті"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:131
+#: ../export.rst:162
 msgid "Video Setting Name"
 msgstr "Назва налаштування відео"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:133
+#: ../export.rst:164
 msgid "Video Format"
 msgstr "Формат відео"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:133
+#: ../export.rst:164
 msgid ""
 "The name of the container format (``mp4``, ``mov``, ``avi``, ``webm``, "
 "etc...)"
 msgstr "Назва формату контейнера (``mp4``, ``mov``, ``avi``, ``webm`` тощо)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:134
+#: ../export.rst:165
 msgid "Video Codec"
 msgstr "Відеокодек"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:134
+#: ../export.rst:165
 msgid ""
 "The name of the video codec used during video encoding (``libx264``, "
 "``mpeg4``, ``libaom-av1``, etc...)"
@@ -439,12 +536,12 @@ msgstr ""
 " ``mpeg4``, ``libaom-av1`` тощо)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:135 ../doc/export.rst:152
+#: ../export.rst:166 ../export.rst:184
 msgid "Bit Rate / Quality"
 msgstr "Бітрейт / Якість"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:135
+#: ../export.rst:166
 msgid ""
 "The bitrate to use for video encoding. Accepts the following formats: ``5 "
 "Mb/s``, ``96 kb/s``, ``23 crf``, etc..."
@@ -453,22 +550,26 @@ msgstr ""
 "формати: ``5 Mb/s``, ``96 kb/s``, ``23 crf`` тощо."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:139
+#: ../export.rst:170
 msgid "Audio Settings"
 msgstr "Налаштування аудіо"
 
+#: ../export.rst:-1
+msgid "Advanced export audio encoding settings"
+msgstr "Розширені налаштування кодування аудіо при експорті"
+
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:147
+#: ../export.rst:179
 msgid "Audio Setting Name"
 msgstr "Назва налаштування аудіо"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:149
+#: ../export.rst:181
 msgid "Audio Codec"
 msgstr "Аудіокодек"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:149
+#: ../export.rst:181
 msgid ""
 "The name of the audio codec used during audio encoding (``aac``, ``mp2``, "
 "``libmp3lame``, etc...)"
@@ -477,12 +578,12 @@ msgstr ""
 "``mp2``, ``libmp3lame`` тощо)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:150
+#: ../export.rst:182
 msgid "Sample Rate"
 msgstr "Частота дискретизації"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:150
+#: ../export.rst:182
 msgid ""
 "The number of audio samples per second. Common values are ``44100`` and "
 "``48000``."
@@ -491,12 +592,12 @@ msgstr ""
 "``48000``."
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:151
+#: ../export.rst:183
 msgid "Channel Layout"
 msgstr "Розклад каналів"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:151
+#: ../export.rst:183
 msgid ""
 "The number and layout of audio channels (``Stereo``, ``Mono``, ``Surround``,"
 " etc...)"
@@ -505,7 +606,7 @@ msgstr ""
 "тощо)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/export.rst:152
+#: ../export.rst:184
 msgid ""
 "The bitrate to use for audio encoding. Accepts the following formats: ``96 "
 "kb/s``, ``128 kb/s``, ``192 kb/s``, etc..."
@@ -513,11 +614,11 @@ msgstr ""
 "Бітрейт, що використовується для кодування аудіо. Підтримуються такі "
 "формати: ``96 kb/s``, ``128 kb/s``, ``192 kb/s`` тощо."
 
-#: ../doc/export.rst:158
+#: ../export.rst:190
 msgid "Export Complete"
 msgstr "Експорт завершено"
 
-#: ../doc/export.rst:160
+#: ../export.rst:192
 msgid ""
 "When an export finishes, a :guilabel:`Complete` tab opens in the Export "
 "window (unless :guilabel:`Show Export Dialog when Finished` is turned off in"
@@ -531,7 +632,26 @@ msgstr ""
 "кнопкою для копіювання шляху, а також підсумок експорту: формат, роздільна "
 "здатність, якість, розмір файлу, тривалість і час експорту."
 
-#: ../doc/export.rst:165
+#: ../export.rst:197
+msgid ""
+"For video exports, the GPU summary reports full, partial, or no acceleration"
+" for the file just exported. A partially accelerated export can still "
+"benefit from GPU effects even when the CPU encodes the file. The indicators "
+"show reading, processing, image transfers, and encoding; see "
+":ref:`gpu_inspector_ref`."
+msgstr ""
+"Для відеоекспорту зведення GPU показує повне, часткове або відсутнє "
+"прискорення для щойно експортованого файлу. Частково прискорений експорт все"
+" одно може використовувати GPU-ефекти, навіть якщо файл кодується CPU. "
+"Індикатори показують читання, обробку, передачу зображень і кодування; див. "
+":ref:`gpu_inspector_ref`."
+
+#: ../export.rst:-1
+msgid "Export Complete tab with file details and GPU acceleration summary"
+msgstr ""
+"Вкладка завершення експорту з деталями файлу та зведенням прискорення GPU"
+
+#: ../export.rst:204
 msgid ""
 ":guilabel:`Watch Video` opens the exported file in your default video player"
 " (:guilabel:`Play Audio` for audio-only exports)."
@@ -539,7 +659,7 @@ msgstr ""
 ":guilabel:`Watch Video` відкриває експортований файл у вашому стандартному "
 "відеопрогравачі (:guilabel:`Play Audio` для аудіоекспортів)."
 
-#: ../doc/export.rst:167
+#: ../export.rst:206
 msgid ""
 ":guilabel:`Open Containing Folder` opens your file manager with the exported"
 " file selected."
@@ -547,17 +667,19 @@ msgstr ""
 ":guilabel:`Open Containing Folder` відкриває файловий менеджер із вибраним "
 "експортованим файлом."
 
-#: ../doc/export.rst:169
+#: ../export.rst:208
 msgid ""
-"The `Simple` and `Advanced` tabs are still available, but read-only, so you "
-"can review exactly which settings were used. Click :guilabel:`Done` to close"
-" the window."
+"Return to the `Simple` or `Advanced` tab to adjust settings and export "
+"again, or click :guilabel:`Done` to close the window. The Complete tab's GPU"
+" summary describes the finished export, even if you change the next export's"
+" settings."
 msgstr ""
-"Вкладки `Simple` та `Advanced` залишаються доступними, але лише для читання,"
-" щоб ви могли переглянути, які саме налаштування були використані. Натисніть"
-" :guilabel:`Done`, щоб закрити вікно."
+"Поверніться на вкладку `Simple` або `Advanced`, щоб змінити налаштування та "
+"експортувати знову, або натисніть :guilabel:`Done`, щоб закрити вікно. "
+"Зведення GPU на вкладці Complete описує завершений експорт, навіть якщо ви "
+"зміните налаштування наступного експорту."
 
-#: ../doc/export.rst:172
+#: ../export.rst:211
 msgid ""
 "If an export fails, an :guilabel:`Export Failed` tab explains what went "
 "wrong. :guilabel:`Copy Error Details` copies the error and export settings "
@@ -569,7 +691,7 @@ msgstr ""
 "експорту (корисно при повідомленні про проблему), а :guilabel:`Try Again` "
 "знову відкриває вікно експорту з тими ж налаштуваннями."
 
-#: ../doc/export.rst:176
+#: ../export.rst:215
 msgid ""
 "A successful export also fires a burst of confetti. Use the "
 ":guilabel:`Celebrate Exports` preference to show it on the first export only"
@@ -579,11 +701,11 @@ msgstr ""
 "налаштування :guilabel:`Celebrate Exports`, щоб показувати його лише при "
 "першому експорті (за замовчуванням), при кожному експорті або ніколи."
 
-#: ../doc/export.rst:182
+#: ../export.rst:221
 msgid "Social Media Quick Reference"
 msgstr "Швидкий довідник соціальних мереж"
 
-#: ../doc/export.rst:184
+#: ../export.rst:223
 msgid ""
 "The table below shows the recommended :guilabel:`Target` and "
 ":guilabel:`Video Profile` settings for common social media platforms. Select"
@@ -593,240 +715,384 @@ msgstr ""
 ":guilabel:`Відеопрофіль` для популярних платформ соціальних мереж. Виберіть "
 "їх на вкладці **Простий** у діалоговому вікні експорту."
 
-#: ../doc/export.rst:191
+#: ../export.rst:230
 msgid "Platform"
 msgstr "Платформа"
 
-#: ../doc/export.rst:194
+#: ../export.rst:233
 msgid "Notes"
 msgstr "Примітки"
 
-#: ../doc/export.rst:195
+#: ../export.rst:234
 msgid "YouTube (landscape)"
 msgstr "YouTube (горизонтально)"
 
-#: ../doc/export.rst:196
+#: ../export.rst:235
 msgid "``YouTube``"
 msgstr "``YouTube``"
 
-#: ../doc/export.rst:197 ../doc/export.rst:213 ../doc/export.rst:221
-#: ../doc/export.rst:225 ../doc/export.rst:229 ../doc/export.rst:233
+#: ../export.rst:236 ../export.rst:252 ../export.rst:260 ../export.rst:264
+#: ../export.rst:268 ../export.rst:272
 msgid "``FHD 1080p 30 fps``"
 msgstr "``FHD 1080p 30 кадрів/с``"
 
-#: ../doc/export.rst:198
+#: ../export.rst:237
 msgid "Use ``YouTube (4K)`` for 4K"
 msgstr "Використовуйте ``YouTube (4K)`` для 4K"
 
-#: ../doc/export.rst:199
+#: ../export.rst:238
 msgid "YouTube Shorts (vertical)"
 msgstr "YouTube Shorts (вертикально)"
 
-#: ../doc/export.rst:200
+#: ../export.rst:239
 msgid "``YouTube Shorts``"
 msgstr "``YouTube Shorts``"
 
-#: ../doc/export.rst:201 ../doc/export.rst:205 ../doc/export.rst:209
-#: ../doc/export.rst:217
+#: ../export.rst:240 ../export.rst:244 ../export.rst:248 ../export.rst:256
 msgid "``FHD Vertical 1080p 30 fps``"
 msgstr "``FHD вертикальне 1080p 30 кадрів/с``"
 
-#: ../doc/export.rst:202 ../doc/export.rst:206 ../doc/export.rst:210
-#: ../doc/export.rst:218
+#: ../export.rst:241 ../export.rst:245 ../export.rst:249 ../export.rst:257
 msgid "Up to 60 fps"
 msgstr "До 60 кадрів/с"
 
-#: ../doc/export.rst:203
+#: ../export.rst:242
 msgid "TikTok (vertical)"
 msgstr "TikTok (вертикально)"
 
-#: ../doc/export.rst:204
+#: ../export.rst:243
 msgid "``TikTok``"
 msgstr "``TikTok``"
 
-#: ../doc/export.rst:207
+#: ../export.rst:246
 msgid "Instagram Reels (vertical)"
 msgstr "Instagram Reels (вертикально)"
 
-#: ../doc/export.rst:208
+#: ../export.rst:247
 msgid "``Instagram Reels``"
 msgstr "``Instagram Reels``"
 
-#: ../doc/export.rst:211
+#: ../export.rst:250
 msgid "Instagram (landscape/square)"
 msgstr "Instagram (горизонтально/квадрат)"
 
-#: ../doc/export.rst:212
+#: ../export.rst:251
 msgid "``Instagram``"
 msgstr "``Instagram``"
 
-#: ../doc/export.rst:214
+#: ../export.rst:253
 msgid "Square (1:1) also available"
 msgstr "Також доступний квадратний формат (1:1)"
 
-#: ../doc/export.rst:215
+#: ../export.rst:254
 msgid "Snapchat (vertical)"
 msgstr "Snapchat (вертикально)"
 
-#: ../doc/export.rst:216
+#: ../export.rst:255
 msgid "``Snapchat``"
 msgstr "``Snapchat``"
 
-#: ../doc/export.rst:219
+#: ../export.rst:258
 msgid "Facebook"
 msgstr "Facebook"
 
-#: ../doc/export.rst:220
+#: ../export.rst:259
 msgid "``Facebook``"
 msgstr "``Facebook``"
 
-#: ../doc/export.rst:222
+#: ../export.rst:261
 msgid "Square and vertical also available"
 msgstr "Також доступні квадратний та вертикальний формати"
 
-#: ../doc/export.rst:223
+#: ../export.rst:262
 msgid "LinkedIn (landscape)"
 msgstr "LinkedIn (горизонтально)"
 
-#: ../doc/export.rst:224
+#: ../export.rst:263
 msgid "``LinkedIn``"
 msgstr "``LinkedIn``"
 
-#: ../doc/export.rst:226
+#: ../export.rst:265
 msgid "Square and 4:5 portrait also available"
 msgstr "Також доступні квадратний та портретний формати 4:5"
 
-#: ../doc/export.rst:227
+#: ../export.rst:266
 msgid "Twitter / X"
 msgstr "Twitter / X"
 
-#: ../doc/export.rst:228
+#: ../export.rst:267
 msgid "``Twitter / X``"
 msgstr "``Twitter / X``"
 
-#: ../doc/export.rst:230
+#: ../export.rst:269
 msgid "Vertical also available"
 msgstr "Також доступний вертикальний формат"
 
-#: ../doc/export.rst:231
+#: ../export.rst:270
 msgid "Vimeo"
 msgstr "Vimeo"
 
-#: ../doc/export.rst:232
+#: ../export.rst:271
 msgid "``Vimeo``"
 msgstr "``Vimeo``"
 
-#: ../doc/export.rst:234
+#: ../export.rst:273
 msgid "Use High quality setting"
 msgstr "Використовуйте налаштування високої якості"
 
-#: ../doc/export.rst:239
+#: ../export.rst:278
 msgid "Hardware-Accelerated Export"
 msgstr "Експорт із апаратним прискоренням"
 
-#: ../doc/export.rst:241
+#: ../export.rst:280
 msgid ""
-"OpenShot supports GPU-accelerated video encoding on supported hardware, "
-"dramatically reducing export times. Hardware-accelerated targets are shown "
-"with a badge in the :guilabel:`Target` dropdown. Select the appropriate "
-"target for your hardware:"
+"GPU video encoding can reduce export time, depending on your hardware, "
+"settings, and effects. Check the :guilabel:`Target` dropdown before "
+"exporting: new exports can default to an available GPU encoder, while saved "
+"export settings are preserved. CPU and GPU choices can share a name such as "
+":guilabel:`MP4 (H.264)`; use their badges and hover over a choice for "
+"encoder details."
 msgstr ""
-"OpenShot підтримує кодування відео з прискоренням на GPU на сумісному "
-"обладнанні, що значно скорочує час експорту. Цілі з апаратним прискоренням "
-"позначені значком у випадаючому списку :guilabel:`Ціль`. Виберіть відповідну"
-" ціль для вашого обладнання:"
+"Кодування відео на GPU може скоротити час експорту залежно від вашого "
+"обладнання, налаштувань і ефектів. Перед експортом перевірте випадаюче меню "
+":guilabel:`Target`: нові експорти можуть за замовчуванням використовувати "
+"доступний GPU-кодер, а збережені налаштування експорту зберігаються. "
+"Варіанти CPU і GPU можуть мати однакову назву, наприклад :guilabel:`MP4 "
+"(H.264)`; використовуйте їхні значки та наведіть курсор на вибір для деталей"
+" кодера."
 
-#: ../doc/export.rst:249
-msgid "Target (Export Dialog)"
-msgstr "Ціль (діалог експорту)"
+#: ../export.rst:285
+msgid ""
+"CPU decoding does not prevent GPU export encoding. This also applies to "
+"videos covered by :ref:`Intel's compatibility safeguards "
+"<gpu_intel_compatibility_ref>`. Check the completion summary to see which "
+"tasks used your GPU."
+msgstr ""
+"Декодування на CPU не заважає кодуванню експорту на GPU. Це також стосується"
+" відео, захищених :ref:`засобами сумісності Intel "
+"<gpu_intel_compatibility_ref>`. Перевірте зведення завершення, щоб "
+"дізнатися, які завдання використовували ваш GPU."
 
-#: ../doc/export.rst:249
-msgid "Badge"
-msgstr "Значок"
+#: ../export.rst:293
+msgid "GPU label"
+msgstr "GPU"
 
-#: ../doc/export.rst:249
+#: ../export.rst:293
+msgid "Technology"
+msgstr "Технологія"
+
+#: ../export.rst:293
 msgid "Requires"
 msgstr "Вимагає"
 
-#: ../doc/export.rst:251
-msgid "``MP4 (h.264 nv)``"
-msgstr "``MP4 (h.264 nv)``"
+#: ../export.rst:295
+msgid "Cross-platform"
+msgstr "Кросплатформенний"
 
-#: ../doc/export.rst:251
+#: ../export.rst:295
+msgid "Vulkan"
+msgstr "Vulkan"
+
+#: ../export.rst:295
+msgid "GPU and driver with Vulkan video encoding support"
+msgstr "GPU та драйвер із підтримкою кодування відео Vulkan"
+
+#: ../export.rst:296
+msgid "NVIDIA"
+msgstr "NVIDIA"
+
+#: ../export.rst:296
 msgid "NVENC"
 msgstr "NVENC"
 
-#: ../doc/export.rst:251
-msgid "NVIDIA GPU (Kepler or newer)"
-msgstr "GPU NVIDIA (Kepler або новіший)"
+#: ../export.rst:296
+msgid "Supported NVIDIA hardware encoder"
+msgstr "Підтримуваний апаратний кодер NVIDIA"
 
-#: ../doc/export.rst:252
-msgid "``MP4 (h.264 va)``"
-msgstr "``MP4 (h.264 va)``"
+#: ../export.rst:297
+msgid "Intel"
+msgstr "Intel"
 
-#: ../doc/export.rst:252 ../doc/export.rst:256
-msgid "VA-API"
-msgstr "VA-API"
-
-#: ../doc/export.rst:252
-msgid "Linux with AMD or Intel GPU (VAAPI driver)"
-msgstr "Linux з GPU AMD або Intel (драйвер VAAPI)"
-
-#: ../doc/export.rst:253
-msgid "``MP4 (h.264 qsv)``"
-msgstr "``MP4 (h.264 qsv)``"
-
-#: ../doc/export.rst:253
+#: ../export.rst:297
 msgid "QSV"
 msgstr "QSV"
 
-#: ../doc/export.rst:253
-msgid "Intel GPU with Quick Sync Video"
-msgstr "GPU Intel з Quick Sync Video"
+#: ../export.rst:297
+msgid "Intel Quick Sync Video support"
+msgstr "Підтримка Intel Quick Sync Video"
 
-#: ../doc/export.rst:254
-msgid "``MP4 (h.264 videotoolbox)``"
-msgstr "``MP4 (h.264 videotoolbox)``"
+#: ../export.rst:298
+msgid "AMD"
+msgstr "AMD"
 
-#: ../doc/export.rst:254
+#: ../export.rst:298
+msgid "AMF"
+msgstr "AMF"
+
+#: ../export.rst:298
+msgid "Supported AMD hardware encoder"
+msgstr "Підтримуваний апаратний кодер AMD"
+
+#: ../export.rst:299
+msgid "Apple"
+msgstr "Apple"
+
+#: ../export.rst:299
 msgid "VideoToolbox"
 msgstr "VideoToolbox"
 
-#: ../doc/export.rst:254
-msgid "macOS with Apple or Intel GPU"
-msgstr "macOS з GPU Apple або Intel"
+#: ../export.rst:299
+msgid "Supported macOS hardware encoder"
+msgstr "Підтримуваний апаратний кодер macOS"
 
-#: ../doc/export.rst:255
-msgid "``MP4 (h.264 dx)``"
-msgstr "``MP4 (h.264 dx)``"
+#: ../export.rst:300
+msgid "Linux"
+msgstr "Linux"
 
-#: ../doc/export.rst:255
+#: ../export.rst:300
+msgid "VA-API"
+msgstr "VA-API"
+
+#: ../export.rst:300
+msgid "Supported GPU and VA-API driver on Linux"
+msgstr "Підтримуваний GPU та драйвер VA-API на Linux"
+
+#: ../export.rst:301
+msgid "Windows"
+msgstr "Windows"
+
+#: ../export.rst:301
 msgid "DirectX"
 msgstr "DirectX"
 
-#: ../doc/export.rst:255
-msgid "Windows with DirectX-compatible GPU"
-msgstr "Windows з GPU, сумісним з DirectX"
+#: ../export.rst:301
+msgid "Supported Windows hardware encoder"
+msgstr "Підтримуваний апаратний кодер Windows"
 
-#: ../doc/export.rst:256
-msgid "``MP4 (HEVC va)``"
-msgstr "``MP4 (HEVC va)``"
-
-#: ../doc/export.rst:256
-msgid "Linux VA-API — produces smaller HEVC files"
-msgstr "Linux VA-API — створює менші HEVC-файли"
-
-#: ../doc/export.rst:259
+#: ../export.rst:304
 msgid ""
-"MKV variants (``MKV (h.264 nv)``, ``MKV (h.264 va)``, etc.) are also "
-"available for each accelerator. If none of these targets appear or export "
-"fails, your system either lacks the required driver or the hardware encoder "
-"is not supported — fall back to the standard ``MP4 (h.264 + AAC)`` target, "
-"which uses the CPU-based ``libx264`` encoder and works on all systems."
+"Available choices depend on the OpenShot build, GPU, driver, and codec. "
+"Vulkan effect processing does not require Vulkan video encoding support. If "
+"hardware encoding is unavailable or fails, choose :guilabel:`MP4 (H.264)` "
+"with the **CPU** badge. This uses the software encoder and can still work "
+"with GPU video processing enabled."
 msgstr ""
-"Варіанти MKV (``MKV (h.264 nv)``, ``MKV (h.264 va)``, тощо) також доступні "
-"для кожного прискорювача. Якщо жодна з цих цілей не відображається або "
-"експорт не вдається, ваша система або не має потрібного драйвера, або "
-"апаратний енкодер не підтримується — використовуйте стандартну ціль ``MP4 "
-"(h.264 + AAC)``, яка використовує енкодер ``libx264`` на базі CPU і працює "
-"на всіх системах."
+"Доступні варіанти залежать від збірки OpenShot, GPU, драйвера та кодека. "
+"Обробка ефектів Vulkan не потребує підтримки кодування відео Vulkan. Якщо "
+"апаратне кодування недоступне або не працює, оберіть :guilabel:`MP4 (H.264)`"
+" з позначкою **CPU**. Це використовує програмний кодер і може працювати з "
+"увімкненим GPU-обробленням відео."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Exporting converts your OpenShot project (clips, effects, animations, "
+#~ "titles) into a single video output file (using a process called ``video "
+#~ "encoding``). By using the default settings, the exported video will be "
+#~ "compatible with most media players (such as VLC) and websites (such as "
+#~ "YouTube, Vimeo, Facebook) and creates a ``MP4 (h.264 + AAC)`` formatted "
+#~ "video file. See :ref:`profiles_mp4_h264_ref`."
+#~ msgstr ""
+#~ "Експорт перетворює ваш проект OpenShot (кліпи, ефекти, анімації, титри) у "
+#~ "єдиний відеофайл (за допомогою процесу, який називається "
+#~ "``відеокодування``). Використовуючи налаштування за замовчуванням, "
+#~ "експортоване відео буде сумісним з більшістю медіаплеєрів (наприклад, VLC) "
+#~ "та вебсайтів (наприклад, YouTube, Vimeo, Facebook) і створює відеофайл у "
+#~ "форматі ``MP4 (h.264 + AAC)``. Див. :ref:`profiles_mp4_h264_ref`."
+
+# Main-window terminology review, 2026-09-26.
+#~ msgid ""
+#~ "Click on the :guilabel:`Export Video` icon at the top of the screen (or use "
+#~ "the :guilabel:`File→Export Video` menu). The default values will work fine, "
+#~ "so just click the :guilabel:`Export Video` button to render your new video. "
+#~ "You can also create your own custom export profiles, see "
+#~ ":ref:`profiles_ref`."
+#~ msgstr ""
+#~ "Натисніть на іконку :guilabel:`Експортувати відео` у верхній частині екрана "
+#~ "(або використайте меню :guilabel:`File→Експортувати відео`). Значення за "
+#~ "замовчуванням працюватимуть добре, тому просто натисніть кнопку "
+#~ ":guilabel:`Експортувати відео`, щоб створити нове відео. Ви також можете "
+#~ "створити власні профілі експорту, див. :ref:`profiles_ref`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "This checkbox will toggle the **Start Frame** between `0.0` and the `start` "
+#~ "of the first clip/transition position."
+#~ msgstr ""
+#~ "Цей прапорець переключає **Початковий кадр** між `0.0` та `початком` першого"
+#~ " кліпу/переходу."
+
+#~ msgid ""
+#~ "The `Simple` and `Advanced` tabs are still available, but read-only, so you "
+#~ "can review exactly which settings were used. Click :guilabel:`Done` to close"
+#~ " the window."
+#~ msgstr ""
+#~ "Вкладки `Simple` та `Advanced` залишаються доступними, але лише для читання,"
+#~ " щоб ви могли переглянути, які саме налаштування були використані. Натисніть"
+#~ " :guilabel:`Done`, щоб закрити вікно."
+
+#~ msgid ""
+#~ "OpenShot supports GPU-accelerated video encoding on supported hardware, "
+#~ "dramatically reducing export times. Hardware-accelerated targets are shown "
+#~ "with a badge in the :guilabel:`Target` dropdown. Select the appropriate "
+#~ "target for your hardware:"
+#~ msgstr ""
+#~ "OpenShot підтримує кодування відео з прискоренням на GPU на сумісному "
+#~ "обладнанні, що значно скорочує час експорту. Цілі з апаратним прискоренням "
+#~ "позначені значком у випадаючому списку :guilabel:`Ціль`. Виберіть відповідну"
+#~ " ціль для вашого обладнання:"
+
+#~ msgid "Target (Export Dialog)"
+#~ msgstr "Ціль (діалог експорту)"
+
+#~ msgid "Badge"
+#~ msgstr "Значок"
+
+#~ msgid "``MP4 (h.264 nv)``"
+#~ msgstr "``MP4 (h.264 nv)``"
+
+#~ msgid "NVIDIA GPU (Kepler or newer)"
+#~ msgstr "GPU NVIDIA (Kepler або новіший)"
+
+#~ msgid "``MP4 (h.264 va)``"
+#~ msgstr "``MP4 (h.264 va)``"
+
+#~ msgid "Linux with AMD or Intel GPU (VAAPI driver)"
+#~ msgstr "Linux з GPU AMD або Intel (драйвер VAAPI)"
+
+#~ msgid "``MP4 (h.264 qsv)``"
+#~ msgstr "``MP4 (h.264 qsv)``"
+
+#~ msgid "Intel GPU with Quick Sync Video"
+#~ msgstr "GPU Intel з Quick Sync Video"
+
+#~ msgid "``MP4 (h.264 videotoolbox)``"
+#~ msgstr "``MP4 (h.264 videotoolbox)``"
+
+#~ msgid "macOS with Apple or Intel GPU"
+#~ msgstr "macOS з GPU Apple або Intel"
+
+#~ msgid "``MP4 (h.264 dx)``"
+#~ msgstr "``MP4 (h.264 dx)``"
+
+#~ msgid "Windows with DirectX-compatible GPU"
+#~ msgstr "Windows з GPU, сумісним з DirectX"
+
+#~ msgid "``MP4 (HEVC va)``"
+#~ msgstr "``MP4 (HEVC va)``"
+
+#~ msgid "Linux VA-API — produces smaller HEVC files"
+#~ msgstr "Linux VA-API — створює менші HEVC-файли"
+
+#~ msgid ""
+#~ "MKV variants (``MKV (h.264 nv)``, ``MKV (h.264 va)``, etc.) are also "
+#~ "available for each accelerator. If none of these targets appear or export "
+#~ "fails, your system either lacks the required driver or the hardware encoder "
+#~ "is not supported — fall back to the standard ``MP4 (h.264 + AAC)`` target, "
+#~ "which uses the CPU-based ``libx264`` encoder and works on all systems."
+#~ msgstr ""
+#~ "Варіанти MKV (``MKV (h.264 nv)``, ``MKV (h.264 va)``, тощо) також доступні "
+#~ "для кожного прискорювача. Якщо жодна з цих цілей не відображається або "
+#~ "експорт не вдається, ваша система або не має потрібного драйвера, або "
+#~ "апаратний енкодер не підтримується — використовуйте стандартну ціль ``MP4 "
+#~ "(h.264 + AAC)``, яка використовує енкодер ``libx264`` на базі CPU і працює "
+#~ "на всіх системах."

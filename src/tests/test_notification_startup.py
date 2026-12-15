@@ -26,6 +26,14 @@ for kind in ('feedback', 'rating', 'update'):
         theme = SimpleNamespace(name=name)
         colors = banner_colors(banner, theme, kind)
         banner.apply_colors(colors, theme)
+        assert banner.close_button.text() == ""
+        close = banner.close_button.icon().pixmap(banner.close_button.iconSize())
+        assert not close.isNull(), (kind, name)
+        assert close.width() / close.devicePixelRatioF() == 14
+        assert close.height() / close.devicePixelRatioF() == 14
+        close_image = close.toImage()
+        assert any(close_image.pixelColor(x, y).alpha() > 128
+                   for y in range(close_image.height()) for x in range(close_image.width()))
         pixmap = banner.symbol.pixmap()
         assert not pixmap.isNull(), (kind, name)
         ratio = pixmap.devicePixelRatioF()
@@ -150,13 +158,16 @@ def verify():
     finally:
         app.quit()
 
-distribution = ({"platform": "windows", "package_type": "msix", "official": True}
-                if os.environ["TEST_STORE_INSTALL"] == "1" else {})
+from classes.distribution import get_distribution_info
+distribution = get_distribution_info()
+if os.environ["TEST_STORE_INSTALL"] == "1":
+    distribution.update(platform="windows", package_type="msix", official=True)
 with patch("windows.feedback.get_distribution_info", return_value=distribution):
-    assert app.gui()
-# Start after GUI initialization; slow builders may process events during gui().
-QTimer.singleShot(4000, verify)
-app.exec_()
+    # Wait for the invitation timer and queued update banner, even on slow builders.
+    from tests.gui_test_helpers import run_gui_workflow
+    run_gui_workflow(app, verify, ready=lambda: (
+        app.window.feedback_controller.presented
+        and "update" in app.window.notification_area.banners))
 assert passed, "Notification startup checks failed"
 '''
         source = str(Path(__file__).resolve().parents[1])
