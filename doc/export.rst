@@ -209,8 +209,8 @@ Return to the `Simple` or `Advanced` tab to adjust settings and export again, or
 the window. The Complete tab's GPU summary describes the finished export, even if you change the next export's settings.
 
 If an export fails, an :guilabel:`Export Failed` tab explains what went wrong. :guilabel:`Copy Error Details`
-copies the error and export settings (helpful when reporting a problem), and :guilabel:`Try Again` reopens
-the Export window with the same settings.
+copies the error and export settings (helpful when reporting a problem). Your settings remain in the `Simple`
+and `Advanced` tabs, so you can correct them there and export again.
 
 A successful export also fires a burst of confetti. Use the :guilabel:`Celebrate Exports` preference to
 show it on the first export only (the default), on every export, or never.
