@@ -245,6 +245,10 @@ Autosave is a feature in OpenShot which automatically saves the current changes 
 a specific number of minutes, helping to reduce the risk or impact of data loss in case of a crash, freeze
 or user error.
 
+For a project you have already saved, autosave updates the project's ``.osp`` file. Choosing
+:guilabel:`No` when asked to save before closing skips that save and leaves any changes already
+written by autosave in the file. To return to an earlier saved version, use the Recovery menu.
+
 .. table::
    :widths: 30 15
 
@@ -260,8 +264,9 @@ or user error.
 Recovery
 """"""""
 
-**Before each save**, a compressed ``*.zip`` copy of the current project is saved in the recovery folder, to further
-reduce the risk of data loss. The recovery folder is located at ``~/.openshot_qt/recovery/`` or
+Before a manual save or autosave overwrites an existing project file, OpenShot archives the previous
+``.osp`` as a compressed ``*.zip`` if :guilabel:`Recovery Limit (# of project copies)` is greater than zero.
+The recovery folder is located at ``~/.openshot_qt/recovery/`` or
 ``C:\Users\USERNAME\.openshot_qt\recovery``.
 
 When a project cannot open, choose :guilabel:`Repair Project` or select a dated
