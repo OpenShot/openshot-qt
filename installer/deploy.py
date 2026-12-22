@@ -36,6 +36,7 @@ from github3 import login
 from github3.models import GitHubError
 from requests.auth import HTTPBasicAuth
 from requests import post, get, head
+from windows_artifacts import stage_windows_release
 from build_server import (
     output, run_command, error, truncate,
     zulip_upload_log, get_release, upload,
@@ -149,6 +150,7 @@ def main():
                 raise Exception("%s only allowed for branch names that start with 'release*' (repo: %s, branch: %s)" % (script_mode, repo_name, git_branch_name))
 
         if not is_publish:
+            stage_windows_release(artifact_dir)
 
             # Read in git logs from all 3 repos (located in artifacts)
             logs = {}

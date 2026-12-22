@@ -2,7 +2,6 @@ stages:
   - init-builders
   - build
   - msix-package
-  - sign
   - deploy
   - publish
 
@@ -133,10 +132,11 @@ win-x64:
     when: always
     expire_in: 2 weeks
     paths:
-    - build\*.exe
-    - build\*.torrent
-    - build\install-x64\share\*.env
-    - build\install-x64\share\*.log
+    - build/signed/*.exe
+    - build/unsigned/*.exe
+    - build/signed/*.torrent
+    - build/signed/*.verified
+    - build/windows-metadata/*.env
     - build\build-server.log
     - build/windows-hardware-package.json
   script:
@@ -174,7 +174,7 @@ win-x64:
     - (Get-Content $manifestPath) -creplace "ARCHITECTURE", "amd64" | Set-Content $manifestPath
     - mt.exe -manifest installer/windows.manifest -validate_manifest
     - mt.exe  -manifest installer/windows.manifest -outputresource:$EXE_PATH;1
-    - python3 -u installer/build_server.py "$SLACK_TOKEN" "$GITHUB_USER" "$GITHUB_PASS" "False" "$CI_COMMIT_REF_NAME" "$MAC_PASSWORD" "build-only"
+    - python3 -u installer/build_server.py --windows x64
   when: always
   except:
   - tags
@@ -187,8 +187,9 @@ win-x86:
     when: always
     expire_in: 2 weeks
     paths:
-    - build\*.exe
-    - build\*.torrent
+    - build/signed/*.exe
+    - build/signed/*.torrent
+    - build/signed/*.verified
     - build\install-x86\share\*.env
     - build\install-x86\share\*.log
     - build\build-server.log
@@ -229,7 +230,7 @@ win-x86:
     - (Get-Content $manifestPath) -creplace "ARCHITECTURE", "x86" | Set-Content $manifestPath
     - mt.exe -manifest installer/windows.manifest -validate_manifest
     - mt.exe  -manifest installer/windows.manifest -outputresource:$EXE_PATH;1
-    - python3 -u installer/build_server.py "$SLACK_TOKEN" "$GITHUB_USER" "$GITHUB_PASS" "True" "$CI_COMMIT_REF_NAME" "$MAC_PASSWORD" "build-only"
+    - python3 -u installer/build_server.py --windows x86
   when: always
   except:
   - tags
@@ -247,6 +248,8 @@ windows:msix:package:
     - win-x64
   script:
     - $PSVersionTable
+    - New-Item -ItemType Directory -Force -Path build\install-x64\share | Out-Null
+    - Copy-Item build\windows-metadata\*.env build\install-x64\share
     - powershell.exe -NoProfile -ExecutionPolicy Bypass -File installer\package_msix.ps1
     - $msixPackages = @(Get-ChildItem -Path "build\msix\*.msix" -File -ErrorAction SilentlyContinue)
     - if ($msixPackages.Count -ne 1) { throw "Expected exactly one x64 MSIX package, found $($msixPackages.Count)" }
@@ -257,48 +260,7 @@ windows:msix:package:
   - tags
   only:
     - /^release.*$/
-  tags:
-    - code-sign
-
-win-sign-x64:
-  stage: sign
-  artifacts:
-    expire_in: 2 weeks
-    paths:
-    - build\*-x86_64.exe
-    - build\build-server.log
-    - build/windows-hardware-package.json
-  dependencies:
-    - win-x64
-  script:
-    - $PSVersionTable
-    - $env:Path = $env:Path + ";C:\msys64\usr\local\bin;C:\msys64\usr\bin"
-    - if (-not (Get-ChildItem -Path "build\*-x86_64.exe" -ErrorAction SilentlyContinue)) { throw "No x64 Windows installer found in build\\*-x86_64.exe" }
-    - py -3 -u installer/build_server.py "$SLACK_TOKEN" "$GITHUB_USER" "$GITHUB_PASS" "False" "$CI_COMMIT_REF_NAME" "$MAC_PASSWORD" "sign-upload-only"
-  when: on_success
-  except:
-  - tags
-  tags:
-    - code-sign
-
-win-sign-x86:
-  stage: sign
-  artifacts:
-    expire_in: 2 weeks
-    paths:
-    - build\*-x86.exe
-    - build\build-server.log
-    - build/windows-hardware-package.json
-  dependencies:
-    - win-x86
-  script:
-    - $PSVersionTable
-    - $env:Path = $env:Path + ";C:\msys64\usr\local\bin;C:\msys64\usr\bin"
-    - if (-not (Get-ChildItem -Path "build\*-x86.exe" -ErrorAction SilentlyContinue)) { throw "No x86 Windows installer found in build\\*-x86.exe" }
-    - py -3 -u installer/build_server.py "$SLACK_TOKEN" "$GITHUB_USER" "$GITHUB_PASS" "True" "$CI_COMMIT_REF_NAME" "$MAC_PASSWORD" "sign-upload-only"
-  when: on_success
-  except:
-  - tags
+    - better-win-signing
   tags:
     - code-sign
 
@@ -317,12 +279,12 @@ re-init-builders:
 
 deployer:
   stage: deploy
-  # Exclude unsigned Windows build artifacts, which share the signed filenames.
+  # deploy.py accepts only verified Windows files from build/signed.
   dependencies:
     - linux
     - mac
-    - win-sign-x64
-    - win-sign-x86
+    - win-x64
+    - win-x86
   artifacts:
     expire_in: 2 weeks
     paths:
