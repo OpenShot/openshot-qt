@@ -1,6 +1,8 @@
-# Branch rehearsal only. Never trust or export the disposable certificate.
+# Production uses a private, runner-installed signing client. It accepts one
+# file path, signs in place, and returns nonzero on any failure.
 param([string]$Version, [string]$FrozenDir, [string]$InstallerName,
-      [ValidateSet('x64','x86')][string]$Architecture, [string]$SignFile)
+      [ValidateSet('x64','x86')][string]$Architecture, [string]$SignFile,
+      [switch]$Production, [switch]$Store)
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 
@@ -30,8 +32,15 @@ function New-TestCertificate {
     }
 }
 
-function Assert-TestSignature([string]$Path) {
+function Assert-Signature([string]$Path) {
     $signature = Get-AuthenticodeSignature -LiteralPath $Path
+    if ($Production) {
+        if ($signature.Status -ne 'Valid' -or !$signature.TimeStamperCertificate -or
+            !$env:OPENSHOT_SIGN_SUBJECT -or $signature.SignerCertificate.Subject -ne $env:OPENSHOT_SIGN_SUBJECT) {
+            throw "Expected a trusted, timestamped OpenShot signature on $Path ($($signature.Status))"
+        }
+        return
+    }
     if (!$signature.SignerCertificate -or
         $signature.SignerCertificate.Thumbprint -ne $env:OPENSHOT_TEST_THUMBPRINT -or
         $signature.Status -notin @('Valid', 'NotTrusted', 'UnknownError')) {
@@ -39,16 +48,28 @@ function Assert-TestSignature([string]$Path) {
     }
 }
 
-function Sign-TestFile([string]$Path) {
+function Sign-Binary([string]$Path) {
+    if ($Production) {
+        & $env:OPENSHOT_SIGN_CLIENT $Path
+        if ($LASTEXITCODE -ne 0) { throw "Signing failed for $Path" }
+        Assert-Signature $Path
+        return
+    }
     $cert = Get-Item -LiteralPath "Cert:\CurrentUser\My\$env:OPENSHOT_TEST_THUMBPRINT"
     if ($cert.Subject -ne 'CN=OpenShot CI Test Only') { throw "Unexpected signing certificate" }
     Set-AuthenticodeSignature -LiteralPath $Path -Certificate $cert -HashAlgorithm SHA256 | Out-Null
-    Assert-TestSignature $Path
+    Assert-Signature $Path
+}
+
+if ($Production -and (!$env:OPENSHOT_SIGN_SUBJECT -or !$env:OPENSHOT_SIGN_CLIENT -or
+    ![IO.Path]::IsPathFullyQualified($env:OPENSHOT_SIGN_CLIENT) -or
+    !(Test-Path -LiteralPath $env:OPENSHOT_SIGN_CLIENT -PathType Leaf))) {
+    throw "Production signing requires OPENSHOT_SIGN_CLIENT and OPENSHOT_SIGN_SUBJECT"
 }
 
 # ISCC invokes this script again for Setup and its uninstaller.
 if ($SignFile) {
-    Sign-TestFile $SignFile
+    Sign-Binary $SignFile
     exit 0
 }
 
@@ -72,13 +93,14 @@ function Build-Installer([string]$Variant) {
         $options += '/DSTORE_UNSIGNED'
     } else {
         $options += '/DSIGN_BUILD'
-        $options += '/SOpenShotSigner=pwsh.exe -NoProfile -ExecutionPolicy Bypass -File $q' + $scriptPath + '$q -SignFile $f'
+        $mode = if ($Production) { ' -Production' } else { '' }
+        $options += '/SOpenShotSigner=pwsh.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File $q' + $scriptPath + '$q' + $mode + ' -SignFile $f'
     }
     & iscc.exe @options 'installer\windows-installer.iss'
     if ($LASTEXITCODE -ne 0) { throw "Inno Setup failed for $Variant" }
     $exe = Join-Path $output $InstallerName
     if ($Variant -eq 'signed') {
-        Assert-TestSignature $exe
+        Assert-Signature $exe
     } elseif ((Get-AuthenticodeSignature -LiteralPath $exe).Status -ne 'NotSigned') {
         throw "Store installer must be unsigned"
     }
@@ -91,6 +113,7 @@ function Build-Installer([string]$Variant) {
     foreach ($file in $payload) {
         $relative = $file.FullName.Substring($root.Length + 1)
         $actual = Join-Path $dest $relative
+        if ($Variant -eq 'signed') { Assert-Signature $actual }
         if ((Get-FileHash -LiteralPath $actual).Hash -ne (Get-FileHash -LiteralPath $file.FullName).Hash) {
             throw "Unexpected packaged file $relative"
         }
@@ -107,12 +130,19 @@ try {
             throw "Expected unsigned input $($file.Name)"
         }
     }
-    if ($Architecture -eq 'x64') { Build-Installer 'unsigned' }
+    if ($Store) { Build-Installer 'unsigned' }
     # Older Windows images lack the modern New-SelfSignedCertificate cmdlet.
-    $testCert = New-TestCertificate
-    $env:OPENSHOT_TEST_THUMBPRINT = $testCert.Thumbprint
-    foreach ($file in $payload) { Sign-TestFile $file.FullName }
+    if (!$Production) {
+        $testCert = New-TestCertificate
+        $env:OPENSHOT_TEST_THUMBPRINT = $testCert.Thumbprint
+    }
+    foreach ($file in $payload) { Sign-Binary $file.FullName }
     Build-Installer 'signed'
+    if ($Production) {
+        $installer = Join-Path (Get-Location) "build\signed\$InstallerName"
+        Assert-Signature $installer
+        (Get-FileHash -LiteralPath $installer).Hash | Set-Content -LiteralPath "$installer.verified" -Encoding ascii
+    }
 } finally {
     if ($testCert) { Remove-Item -LiteralPath "Cert:\CurrentUser\My\$($testCert.Thumbprint)" -DeleteKey -Force }
     Remove-Item -LiteralPath $scratch -Recurse -Force

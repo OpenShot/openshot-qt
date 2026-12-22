@@ -27,7 +27,6 @@
 
 import os
 import sys
-import json
 
 import datetime
 import platform
@@ -44,6 +43,7 @@ from collections import deque
 from github3 import login, GitHubError
 from requests.auth import HTTPBasicAuth
 from requests import post
+from windows_artifacts import verify_windows_artifact
 from version_parser import parse_version_info, parse_build_name
 from linux_qt import check_display_runtime
 
@@ -64,7 +64,6 @@ github_pass = None
 github_release = None
 windows_32bit = False
 version_info = {}
-windows_mode = "full"
 WINDOWS_STORE_MSIX_NAME = "OpenShotStudios.OpenShotforWindows"
 WINDOWS_STORE_MSIX_PUBLISHER = "CN=5FE34B8B-A62B-4594-911F-0D6CFC87D00F"
 WINDOWS_STORE_MSIX_PUBLISHER_DISPLAY_NAME = "OpenShot Studios"
@@ -329,12 +328,6 @@ def get_signtool_path():
     return os.getenv(
         "SIGNTOOL_PATH",
         "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\signtool.exe")
-
-
-def get_azure_codesign_dlib_path():
-    return os.getenv(
-        "AZURE_CODESIGN_DLIB_PATH",
-        "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\MicrosoftArtifactSigningClientTools\\Azure.CodeSigning.Dlib.dll")
 
 
 def get_msix_manifest_metadata(msix_path):
@@ -629,80 +622,6 @@ def prepare_windows_store_msix(msix_path):
     return True
 
 
-def dump_appx_packaging_events():
-    """Log recent AppxPackagingOM events for MSIX signing diagnostics."""
-    command = " ".join([
-        "powershell.exe",
-        "-NoProfile",
-        "-Command",
-        shell_quote(
-            "Get-WinEvent -LogName 'Microsoft-Windows-AppxPackaging/Operational' -MaxEvents 8 | "
-            "Select-Object TimeCreated, Id, ProviderName, Message | Format-List"
-        ),
-    ])
-    try:
-        for line in run_command(command):
-            output(line)
-    except Exception as ex:
-        error("Unable to read AppxPackagingOM event log: %s" % ex)
-
-
-def sign_windows_installer(installer_path, debug=False):
-    """Sign a Windows installer package with Azure Code Signing"""
-    output("Signing Windows package: %s" % installer_path)
-
-    azure_tenant = os.getenv("AZURE_TENANT_ID")
-    azure_client = os.getenv("AZURE_CLIENT_ID")
-    azure_secret = os.getenv("AZURE_CLIENT_SECRET")
-    azure_account = os.getenv("AZURE_CODESIGN_ACCOUNT_NAME")
-    azure_profile = os.getenv("AZURE_CODESIGN_CERT_PROFILE_NAME")
-
-    required_vars = {
-        "AZURE_TENANT_ID": azure_tenant,
-        "AZURE_CLIENT_ID": azure_client,
-        "AZURE_CLIENT_SECRET": azure_secret,
-        "AZURE_CODESIGN_ACCOUNT_NAME": azure_account,
-        "AZURE_CODESIGN_CERT_PROFILE_NAME": azure_profile,
-    }
-    missing = [name for name, value in required_vars.items() if not value]
-    if missing:
-        error("Azure Code Signing configuration missing: %s" % ", ".join(missing))
-        return False
-
-    metadata = {
-        "Endpoint": os.getenv("AZURE_CODESIGN_ENDPOINT", "https://eus.codesigning.azure.net/"),
-        "CodeSigningAccountName": azure_account,
-        "CertificateProfileName": azure_profile,
-        "CorrelationId": os.getenv("AZURE_CODESIGN_CORRELATION_ID", "openshot-gitlab")
-    }
-    metadata_path = os.path.join(PATH, "build", "azure-codesign-metadata.json")
-    with open(metadata_path, "w", encoding="UTF-8") as f:
-        json.dump(metadata, f)
-
-    signtool_path = get_signtool_path()
-    dlib_path = get_azure_codesign_dlib_path()
-    timestamp_url = os.getenv("AZURE_CODESIGN_TIMESTAMP_URL", "http://timestamp.acs.microsoft.com")
-
-    sign_command = " ".join([
-        shell_quote(signtool_path),
-        "sign",
-        "/debug" if debug else "",
-        "/v",
-        "/fd SHA256",
-        '/tr "%s"' % timestamp_url,
-        "/td SHA256",
-        "/dlib", shell_quote(dlib_path),
-        "/dmdf", shell_quote(metadata_path),
-        shell_quote(installer_path),
-    ])
-    success = run_command_with_exit_code(sign_command, stream_output=False) == 0
-    if success:
-        output("Successfully signed Windows package: %s" % installer_path)
-    if not success and installer_path.lower().endswith((".msix", ".appx", ".msixbundle", ".appxbundle")):
-        dump_appx_packaging_events()
-    return success
-
-
 def prepare_windows_msix_artifacts():
     """Prepare unsigned MSIX artifacts for Microsoft Store submission."""
     msix_dir = os.path.join(PATH, "build", "msix")
@@ -731,40 +650,29 @@ def main():
     # Only run this code when directly executing this script. Parts of this file
     # are also used in the deploy.py script.
     try:
-        windows_mode = "full"
         windows_32bit = False
         git_branch_name = "develop"
         zulip_token = None
-        test_signing = sys.argv[1:2] == ["--test-signing"]
-        if test_signing:
-            if sys.argv[2:] not in (["x64"], ["x86"]):
-                raise ValueError("Expected --test-signing x64 or x86")
-            windows_32bit = sys.argv[2] == "x86"
-            git_branch_name = "better-win-signing"
-        prepare_msix_only = "--prepare-msix" in sys.argv
-
-        # Validate command-line arguments
-        if len(sys.argv) >= 2 and not prepare_msix_only and not test_signing:
-            zulip_token = sys.argv[1]
-        if len(sys.argv) >= 6:
-            git_branch_name = sys.argv[5]
-        if len(sys.argv) >= 8:
-            windows_mode = sys.argv[7]
-        if len(sys.argv) >= 4 and not prepare_msix_only:
-            github_user = sys.argv[2]
-            github_pass = sys.argv[3]
-
-            # Login and get "GitHub" object
-            gh = login(github_user, github_pass)
-            repo = gh.repository("OpenShot", "openshot-qt")
-
-        if len(sys.argv) >= 5:
-            if sys.argv[4] == 'True':
-                windows_32bit = True
-
+        windows_build = sys.argv[1:2] == ["--windows"]
+        prepare_msix_only = sys.argv[1:] == ["--prepare-msix"]
         mac_password = ""
-        if len(sys.argv) >= 7:
-            mac_password = sys.argv[6]
+        if windows_build:
+            if platform.system() != "Windows" or sys.argv[2:] not in (["x64"], ["x86"]):
+                raise ValueError("Expected --windows x64 or x86 on Windows")
+            windows_32bit = sys.argv[2] == "x86"
+            git_branch_name = os.environ["CI_COMMIT_REF_NAME"]
+        elif not prepare_msix_only:
+            if platform.system() == "Windows":
+                raise ValueError("Use --windows or --prepare-msix")
+            if len(sys.argv) >= 2:
+                zulip_token = sys.argv[1]
+            if len(sys.argv) >= 6:
+                git_branch_name = sys.argv[5]
+            if len(sys.argv) >= 7:
+                mac_password = sys.argv[6]
+            if len(sys.argv) >= 4:
+                gh = login(sys.argv[2], sys.argv[3])
+                repo = gh.repository("OpenShot", "openshot-qt")
 
         # Start log
         output(
@@ -799,13 +707,9 @@ def main():
 
         # Get GIT description of openshot-qt-git branch (i.e. v2.0.6-18-ga01a98c)
         openshot_qt_git_desc = parse_build_name(version_info, git_branch_name)
-        needs_upload = True
-
-        # Get daily git_release object
-        github_release = None if test_signing else get_release(repo, "daily")
-        if git_branch_name != "develop" and not git_branch_name.startswith("release"):
-            # Only upload develop-branch pipelines as Daily Builds
-            needs_upload = False
+        needs_upload = git_branch_name == "develop" or git_branch_name.startswith("release")
+        if not windows_build:
+            github_release = get_release(repo, "daily")
 
         # Output git description
         output("git description of openshot-qt-git: %s" % openshot_qt_git_desc)
@@ -832,8 +736,9 @@ def main():
             app_name += "-x86.exe"
             app_upload_bucket = "releases.openshot.org/windows"
         builds_path = os.path.join(PATH, "build")
+        if windows_build:
+            builds_path = os.path.join(builds_path, "signed")
         app_build_path = os.path.join(builds_path, app_name)
-        app_upload_path = os.path.join(builds_path, app_name)
 
         # Successfully frozen - Time to create installers
         if platform.system() == "Linux":
@@ -1003,164 +908,128 @@ def main():
                 os.remove(app_build_path)
 
         if platform.system() == "Windows":
-            only_64_bit = "x64"
-            if windows_32bit:
-                only_64_bit = ""
+            # Move python folder structure, since Cx_Freeze doesn't put it in the correct place
+            exe_dir = os.path.join(PATH, 'build', 'exe.mingw-{}'.format(PY_ABI))
+            python_dir = os.path.join(exe_dir, 'lib', 'python{}'.format(PY_ABI))
 
-            if windows_mode != "sign-upload-only":
-                # Move python folder structure, since Cx_Freeze doesn't put it in the correct place
-                exe_dir = os.path.join(PATH, 'build', 'exe.mingw-{}'.format(PY_ABI))
-                python_dir = os.path.join(exe_dir, 'lib', 'python{}'.format(PY_ABI))
+            # Remove a redundant openshot_qt module folder (duplicates lots of files)
+            duplicate_openshot_qt_path = os.path.join(python_dir, 'openshot_qt')
+            if os.path.exists(duplicate_openshot_qt_path):
+                shutil.rmtree(duplicate_openshot_qt_path, True)
 
-                # Remove a redundant openshot_qt module folder (duplicates lots of files)
-                duplicate_openshot_qt_path = os.path.join(python_dir, 'openshot_qt')
-                if os.path.exists(duplicate_openshot_qt_path):
-                    shutil.rmtree(duplicate_openshot_qt_path, True)
-
-                # Remove the following paths. cx_Freeze is including many unneeded files. This prunes them out.
-                paths_to_delete = [
-                    'mediaservice',
-                    'imageformats',
-                    'platforms',
-                    'printsupport',
-                    'lib/openshot_qt',
-                    'resvg.dll',
-                    ]
-                for delete_path in paths_to_delete:
-                    full_delete_path = os.path.join(exe_dir, delete_path)
-                    output("Delete path: %s" % full_delete_path)
-                    if os.path.exists(full_delete_path):
-                        if os.path.isdir(full_delete_path):
-                            # Delete Folder
-                            shutil.rmtree(full_delete_path)
-                        else:
-                            # Delete File
-                            os.unlink(full_delete_path)
+            # Remove the following paths. cx_Freeze is including many unneeded files. This prunes them out.
+            paths_to_delete = [
+                'mediaservice',
+                'imageformats',
+                'platforms',
+                'printsupport',
+                'lib/openshot_qt',
+                'resvg.dll',
+                ]
+            for delete_path in paths_to_delete:
+                full_delete_path = os.path.join(exe_dir, delete_path)
+                output("Delete path: %s" % full_delete_path)
+                if os.path.exists(full_delete_path):
+                    if os.path.isdir(full_delete_path):
+                        # Delete Folder
+                        shutil.rmtree(full_delete_path)
                     else:
-                        output("Invalid delete path: %s" % full_delete_path)
-
-                # Replace these folders (cx_Freeze messes this up, so this fixes it)
-                paths_to_replace = ['imageformats', 'platforms']
-                for replace_name in paths_to_replace:
-                    if windows_32bit:
-                        shutil.copytree(
-                            os.path.join('C:\\msys64\\mingw32\\share\\qt5\\plugins', replace_name),
-                            os.path.join(exe_dir, replace_name))
-                    else:
-                        shutil.copytree(
-                            os.path.join('C:\\msys64\\mingw64\\share\\qt5\\plugins', replace_name),
-                            os.path.join(exe_dir, replace_name))
-
-                # Copy Qt5Core.dll, Qt5Svg.dll to root of frozen directory
-                paths_to_copy = [
-                    ("Qt5Core.dll", "C:\\msys64\\mingw64\\bin\\"),
-                    ("Qt5Svg.dll", "C:\\msys64\\mingw64\\bin\\"),
-                    ]
-                if windows_32bit:
-                    paths_to_copy = [
-                        ("Qt5Core.dll", "C:\\msys64\\mingw32\\bin\\"),
-                        ("Qt5Svg.dll", "C:\\msys64\\mingw32\\bin\\"),
-                        ]
-                for qt_file_name, qt_parent_path in paths_to_copy:
-                    qt5_path = os.path.join(qt_parent_path, qt_file_name)
-                    new_qt5_path = os.path.join(exe_dir, qt_file_name)
-                    if os.path.exists(qt5_path) and not os.path.exists(new_qt5_path):
-                        output("Copying %s to %s" % (qt5_path, new_qt5_path))
-                        shutil.copy(qt5_path, new_qt5_path)
-
-                # Delete debug Qt libraries (since they are not needed, and cx_Freeze grabs them)
-                for sub_folder in ['', 'platforms', 'imageformats']:
-                    parent_path = exe_dir
-                    if sub_folder:
-                        parent_path = os.path.join(parent_path, sub_folder)
-                    for debug_qt_lib in os.listdir(parent_path):
-                        if debug_qt_lib.endswith("d.dll"):
-                            # Delete the debug dll
-                            os.remove(os.path.join(parent_path, debug_qt_lib))
-
-                # Add version metadata to frozen app launcher
-                launcher_exe = os.path.join(exe_dir, "openshot-qt.exe")
-                verpatch_success = True
-                verpatch_command = " ".join([
-                    'verpatch.exe',
-                    '{}'.format(launcher_exe),
-                    '/va',
-                    '/high "{}"'.format(version),
-                    '/pv "{}"'.format(version),
-                    '/s product "{}"'.format(info.PRODUCT_NAME),
-                    '/s company "{}"'.format(info.COMPANY_NAME),
-                    '/s copyright "{}"'.format(info.COPYRIGHT),
-                    '/s desc "{}"'.format(info.PRODUCT_NAME),
-                    ])
-                verpatch_output = ""
-                # version-stamp executable
-                for line in run_command(verpatch_command):
-                    output(line)
-                    if line:
-                        verpatch_success = False
-                        verpatch_output = line
-
-                # Was the verpatch command successful
-                if not verpatch_success:
-                    # Verpatch failed (not fatal)
-                    error("Verpatch Error: Had output when none was expected (%s)" % verpatch_output)
-
-                if test_signing:
-                    # Keep this branch rehearsal isolated from all upload paths.
-                    if errors_detected:
-                        raise RuntimeError("Windows staging failed before signing")
-                    subprocess.run([
-                        "pwsh.exe", "-NoProfile", "-ExecutionPolicy", "Bypass",
-                        "-File", os.path.join(PATH, "installer", "test_signing.ps1"),
-                        version, os.path.basename(exe_dir), app_name, sys.argv[2],
-                    ], check=True)
-                    return
-
-                # Copy uninstall files into build folder
-                for file in os.listdir(os.path.join("c:/", "InnoSetup")):
-                    shutil.copyfile(os.path.join("c:/", "InnoSetup", file), os.path.join(PATH, "build", file))
-
-                # Create Installer (OpenShot-%s-x86_64.exe)
-                inno_success = True
-                inno_command = " ".join([
-                    'iscc.exe',
-                    '/Q',
-                    '/DVERSION=%s' % version,
-                    '/DONLY_64_BIT=%s' % only_64_bit,
-                    '/DPY_EXE_DIR=%s' % "exe.mingw-{}".format(PY_ABI),
-                    '"%s"' % os.path.join(PATH, 'installer', 'windows-installer.iss'),
-                    ])
-                inno_output = ""
-                # Compile Inno installer
-                for line in run_command(inno_command):
-                    output(line)
-                    if line:
-                        inno_success = False
-                        inno_output = line
-
-                # Was the Inno Installer successful
-                inno_output_exe = os.path.join(PATH, "installer", "Output", "OpenShot.exe")
-                if not inno_success or not os.path.exists(inno_output_exe):
-                    # Installer failed
-                    error("Inno Compiler Error: Had output when none was expected (%s)" % inno_output)
-                    needs_upload = False
+                        # Delete File
+                        os.unlink(full_delete_path)
                 else:
-                    # Rename exe to correct name / path
-                    os.rename(inno_output_exe, app_build_path)
-                    # Clean-up empty folder created by Inno compiler
-                    os.rmdir(os.path.join(PATH, 'installer', 'Output'))
+                    output("Invalid delete path: %s" % full_delete_path)
 
-            # Build-only mode: stop after generating installer artifacts.
-            if windows_mode == "build-only":
-                needs_upload = False
-            elif os.path.exists(app_build_path):
-                sign_success = sign_windows_installer(app_build_path)
-                if not sign_success:
-                    needs_upload = False
-                    os.remove(app_build_path)
-            else:
-                error("Windows signing step could not find installer: %s" % app_build_path)
-                needs_upload = False
+            # Replace these folders (cx_Freeze messes this up, so this fixes it)
+            paths_to_replace = ['imageformats', 'platforms']
+            for replace_name in paths_to_replace:
+                if windows_32bit:
+                    shutil.copytree(
+                        os.path.join('C:\\msys64\\mingw32\\share\\qt5\\plugins', replace_name),
+                        os.path.join(exe_dir, replace_name))
+                else:
+                    shutil.copytree(
+                        os.path.join('C:\\msys64\\mingw64\\share\\qt5\\plugins', replace_name),
+                        os.path.join(exe_dir, replace_name))
+
+            # Copy Qt5Core.dll, Qt5Svg.dll to root of frozen directory
+            paths_to_copy = [
+                ("Qt5Core.dll", "C:\\msys64\\mingw64\\bin\\"),
+                ("Qt5Svg.dll", "C:\\msys64\\mingw64\\bin\\"),
+                ]
+            if windows_32bit:
+                paths_to_copy = [
+                    ("Qt5Core.dll", "C:\\msys64\\mingw32\\bin\\"),
+                    ("Qt5Svg.dll", "C:\\msys64\\mingw32\\bin\\"),
+                    ]
+            for qt_file_name, qt_parent_path in paths_to_copy:
+                qt5_path = os.path.join(qt_parent_path, qt_file_name)
+                new_qt5_path = os.path.join(exe_dir, qt_file_name)
+                if os.path.exists(qt5_path) and not os.path.exists(new_qt5_path):
+                    output("Copying %s to %s" % (qt5_path, new_qt5_path))
+                    shutil.copy(qt5_path, new_qt5_path)
+
+            # Delete debug Qt libraries (since they are not needed, and cx_Freeze grabs them)
+            for sub_folder in ['', 'platforms', 'imageformats']:
+                parent_path = exe_dir
+                if sub_folder:
+                    parent_path = os.path.join(parent_path, sub_folder)
+                for debug_qt_lib in os.listdir(parent_path):
+                    if debug_qt_lib.endswith("d.dll"):
+                        # Delete the debug dll
+                        os.remove(os.path.join(parent_path, debug_qt_lib))
+
+            # Add version metadata to frozen app launcher
+            launcher_exe = os.path.join(exe_dir, "openshot-qt.exe")
+            verpatch_success = True
+            verpatch_command = " ".join([
+                'verpatch.exe',
+                '{}'.format(launcher_exe),
+                '/va',
+                '/high "{}"'.format(version),
+                '/pv "{}"'.format(version),
+                '/s product "{}"'.format(info.PRODUCT_NAME),
+                '/s company "{}"'.format(info.COMPANY_NAME),
+                '/s copyright "{}"'.format(info.COPYRIGHT),
+                '/s desc "{}"'.format(info.PRODUCT_NAME),
+                ])
+            verpatch_output = ""
+            # version-stamp executable
+            for line in run_command(verpatch_command):
+                output(line)
+                if line:
+                    verpatch_success = False
+                    verpatch_output = line
+
+            # Was the verpatch command successful
+            if not verpatch_success:
+                # Verpatch failed (not fatal)
+                error("Verpatch Error: Had output when none was expected (%s)" % verpatch_output)
+
+            if errors_detected:
+                raise RuntimeError("Windows staging failed before signing")
+            command = [
+                "pwsh.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass",
+                "-File", os.path.join(PATH, "installer", "package_windows.ps1"),
+                version, os.path.basename(exe_dir), app_name, sys.argv[2],
+            ]
+            if needs_upload:
+                command.append("-Production")
+            if not windows_32bit and (git_branch_name.startswith("release") or git_branch_name == "better-win-signing"):
+                command.append("-Store")
+                # Keep the Windows metadata separate from Linux release logs.
+                metadata = os.path.join(PATH, "build", "windows-metadata")
+                os.makedirs(metadata, exist_ok=True)
+                for project in ("libopenshot-audio", "libopenshot", "openshot-qt"):
+                    shutil.copy(os.path.join(artifact_path, "share", project + ".env"), metadata)
+            subprocess.run(command, check=True)
+            if not needs_upload:
+                return
+
+            # Never look up publishing credentials for a test build.
+            zulip_token = os.getenv("SLACK_TOKEN")
+            gh = login(os.environ["GITHUB_USER"], os.environ["GITHUB_PASS"])
+            github_release = get_release(gh.repository("OpenShot", "openshot-qt"), "daily")
+            verify_windows_artifact(app_build_path)
 
         # Upload Installer to GitHub (if build path exists)
         if needs_upload and os.path.exists(app_build_path):
@@ -1217,7 +1086,7 @@ def main():
         output("Successfully completed build-server script!")
     else:
         # Report any errors detected
-        if test_signing:
+        if not zulip_token:
             sys.exit(1)
         output("build-server script failed!")
         zulip_upload_log(

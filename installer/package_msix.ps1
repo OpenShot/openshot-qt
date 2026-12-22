@@ -262,9 +262,9 @@ if (-not (Test-Administrator)) {
     throw "MSIX packaging requires an elevated/admin Windows runner."
 }
 
-$installerRoot = if ($env:CI_COMMIT_REF_NAME -eq 'better-win-signing') { 'build\unsigned' } else { 'build' }
+$installerRoot = 'build\unsigned'
 $installerMatches = @(Get-ChildItem -Path $installerRoot -Filter "OpenShot-*-x86_64.exe" -File)
-Assert-SingleArtifact -Artifacts $installerMatches -Description "build\OpenShot-*-x86_64.exe installer"
+Assert-SingleArtifact -Artifacts $installerMatches -Description "unsigned x64 installer"
 $installerPath = $installerMatches[0].FullName
 if ((Get-AuthenticodeSignature -LiteralPath $installerPath).Status -ne 'NotSigned') {
     throw "MSIX requires an unsigned installer"
