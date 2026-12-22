@@ -1,5 +1,5 @@
 # Production uses a private, runner-installed signing client. It accepts one
-# file path, signs in place, and returns nonzero on any failure.
+# file path and target type, signs in place, and returns nonzero on failure.
 param([string]$Version, [string]$FrozenDir, [string]$InstallerName,
       [ValidateSet('x64','x86')][string]$Architecture, [string]$SignFile,
       [switch]$Production, [switch]$Store)
@@ -39,6 +39,7 @@ function Assert-Signature([string]$Path) {
             !$env:OPENSHOT_SIGN_SUBJECT -or $signature.SignerCertificate.Subject -ne $env:OPENSHOT_SIGN_SUBJECT) {
             throw "Expected a trusted, timestamped OpenShot signature on $Path ($($signature.Status))"
         }
+        Write-Host "Verified timestamped signature on $([IO.Path]::GetFileName($Path)) from $($signature.SignerCertificate.GetNameInfo('SimpleName', $false)) ($($signature.SignerCertificate.Thumbprint))"
         return
     }
     if (!$signature.SignerCertificate -or
@@ -48,9 +49,9 @@ function Assert-Signature([string]$Path) {
     }
 }
 
-function Sign-Binary([string]$Path) {
+function Sign-Binary([string]$Path, [string]$Target) {
     if ($Production) {
-        & $env:OPENSHOT_SIGN_CLIENT $Path
+        & $env:OPENSHOT_SIGN_CLIENT $Path $Target
         if ($LASTEXITCODE -ne 0) { throw "Signing failed for $Path" }
         Assert-Signature $Path
         return
@@ -61,6 +62,11 @@ function Sign-Binary([string]$Path) {
     Assert-Signature $Path
 }
 
+if ($Production) {
+    # Read the runner configuration even when the runner service predates it.
+    $env:OPENSHOT_SIGN_CLIENT = [Environment]::GetEnvironmentVariable('OPENSHOT_SIGN_CLIENT', 'Machine')
+    $env:OPENSHOT_SIGN_SUBJECT = [Environment]::GetEnvironmentVariable('OPENSHOT_SIGN_SUBJECT', 'Machine')
+}
 if ($Production -and (!$env:OPENSHOT_SIGN_SUBJECT -or !$env:OPENSHOT_SIGN_CLIENT -or
     ![IO.Path]::IsPathFullyQualified($env:OPENSHOT_SIGN_CLIENT) -or
     !(Test-Path -LiteralPath $env:OPENSHOT_SIGN_CLIENT -PathType Leaf))) {
@@ -69,7 +75,7 @@ if ($Production -and (!$env:OPENSHOT_SIGN_SUBJECT -or !$env:OPENSHOT_SIGN_CLIENT
 
 # ISCC invokes this script again for Setup and its uninstaller.
 if ($SignFile) {
-    Sign-Binary $SignFile
+    Sign-Binary $SignFile setup
     exit 0
 }
 
@@ -136,7 +142,16 @@ try {
         $testCert = New-TestCertificate
         $env:OPENSHOT_TEST_THUMBPRINT = $testCert.Thumbprint
     }
-    foreach ($file in $payload) { Sign-Binary $file.FullName }
+    foreach ($file in $payload) {
+        $target = switch -Wildcard ($file.Name) {
+            'openshot-qt.exe' { 'launcher' }
+            'libopenshot.dll' { 'engine' }
+            'libopenshot-audio.dll' { 'audio' }
+            '_openshot*.pyd' { 'binding' }
+            default { throw "Unexpected signing target $($file.Name)" }
+        }
+        Sign-Binary $file.FullName $target
+    }
     Build-Installer 'signed'
     if ($Production) {
         $installer = Join-Path (Get-Location) "build\signed\$InstallerName"
