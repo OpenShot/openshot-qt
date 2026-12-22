@@ -48,8 +48,16 @@ SetupIconFile=..\xdg\openshot-qt.ico
 UsePreviousLanguage=no
 Uninstallable=not PortableCheck
 UninstallDisplayIcon={app}\{#MyAppExeName}
+#ifdef STORE_UNSIGNED
+SignedUninstaller=no
+#else
 SignedUninstaller=yes
+#ifdef SIGN_BUILD
+SignTool=OpenShotSigner
+#else
 SignedUninstallerDir=..\build\
+#endif
+#endif
 PrivilegesRequiredOverridesAllowed=commandline
 AllowNoIcons=yes
 

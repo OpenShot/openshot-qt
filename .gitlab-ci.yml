@@ -134,6 +134,8 @@ win-x64:
     expire_in: 2 weeks
     paths:
     - build\*.exe
+    - build/signed/*.exe
+    - build/unsigned/*.exe
     - build\*.torrent
     - build\install-x64\share\*.env
     - build\install-x64\share\*.log
@@ -174,7 +176,13 @@ win-x64:
     - (Get-Content $manifestPath) -creplace "ARCHITECTURE", "amd64" | Set-Content $manifestPath
     - mt.exe -manifest installer/windows.manifest -validate_manifest
     - mt.exe  -manifest installer/windows.manifest -outputresource:$EXE_PATH;1
-    - python3 -u installer/build_server.py "$SLACK_TOKEN" "$GITHUB_USER" "$GITHUB_PASS" "False" "$CI_COMMIT_REF_NAME" "$MAC_PASSWORD" "build-only"
+    - |
+      if ($env:CI_COMMIT_REF_NAME -eq "better-win-signing") {
+        python3 -u installer/build_server.py --test-signing x64
+      } else {
+        python3 -u installer/build_server.py "$SLACK_TOKEN" "$GITHUB_USER" "$GITHUB_PASS" "False" "$CI_COMMIT_REF_NAME" "$MAC_PASSWORD" "build-only"
+      }
+      if ($LASTEXITCODE -ne 0) { throw "Windows packaging failed" }
   when: always
   except:
   - tags
@@ -188,6 +196,7 @@ win-x86:
     expire_in: 2 weeks
     paths:
     - build\*.exe
+    - build/signed/*.exe
     - build\*.torrent
     - build\install-x86\share\*.env
     - build\install-x86\share\*.log
@@ -229,7 +238,13 @@ win-x86:
     - (Get-Content $manifestPath) -creplace "ARCHITECTURE", "x86" | Set-Content $manifestPath
     - mt.exe -manifest installer/windows.manifest -validate_manifest
     - mt.exe  -manifest installer/windows.manifest -outputresource:$EXE_PATH;1
-    - python3 -u installer/build_server.py "$SLACK_TOKEN" "$GITHUB_USER" "$GITHUB_PASS" "True" "$CI_COMMIT_REF_NAME" "$MAC_PASSWORD" "build-only"
+    - |
+      if ($env:CI_COMMIT_REF_NAME -eq "better-win-signing") {
+        python3 -u installer/build_server.py --test-signing x86
+      } else {
+        python3 -u installer/build_server.py "$SLACK_TOKEN" "$GITHUB_USER" "$GITHUB_PASS" "True" "$CI_COMMIT_REF_NAME" "$MAC_PASSWORD" "build-only"
+      }
+      if ($LASTEXITCODE -ne 0) { throw "Windows packaging failed" }
   when: always
   except:
   - tags
@@ -257,6 +272,7 @@ windows:msix:package:
   - tags
   only:
     - /^release.*$/
+    - better-win-signing
   tags:
     - code-sign
 
@@ -278,6 +294,7 @@ win-sign-x64:
   when: on_success
   except:
   - tags
+  - better-win-signing
   tags:
     - code-sign
 
@@ -299,6 +316,7 @@ win-sign-x86:
   when: on_success
   except:
   - tags
+  - better-win-signing
   tags:
     - code-sign
 

@@ -735,10 +735,16 @@ def main():
         windows_32bit = False
         git_branch_name = "develop"
         zulip_token = None
+        test_signing = sys.argv[1:2] == ["--test-signing"]
+        if test_signing:
+            if sys.argv[2:] not in (["x64"], ["x86"]):
+                raise ValueError("Expected --test-signing x64 or x86")
+            windows_32bit = sys.argv[2] == "x86"
+            git_branch_name = "better-win-signing"
         prepare_msix_only = "--prepare-msix" in sys.argv
 
         # Validate command-line arguments
-        if len(sys.argv) >= 2 and not prepare_msix_only:
+        if len(sys.argv) >= 2 and not prepare_msix_only and not test_signing:
             zulip_token = sys.argv[1]
         if len(sys.argv) >= 6:
             git_branch_name = sys.argv[5]
@@ -796,7 +802,7 @@ def main():
         needs_upload = True
 
         # Get daily git_release object
-        github_release = get_release(repo, "daily")
+        github_release = None if test_signing else get_release(repo, "daily")
         if git_branch_name != "develop" and not git_branch_name.startswith("release"):
             # Only upload develop-branch pipelines as Daily Builds
             needs_upload = False
@@ -1099,6 +1105,17 @@ def main():
                     # Verpatch failed (not fatal)
                     error("Verpatch Error: Had output when none was expected (%s)" % verpatch_output)
 
+                if test_signing:
+                    # Keep this branch rehearsal isolated from all upload paths.
+                    if errors_detected:
+                        raise RuntimeError("Windows staging failed before signing")
+                    subprocess.run([
+                        "powershell.exe", "-NoProfile", "-ExecutionPolicy", "Bypass",
+                        "-File", os.path.join(PATH, "installer", "test_signing.ps1"),
+                        version, os.path.basename(exe_dir), app_name, sys.argv[2],
+                    ], check=True)
+                    return
+
                 # Copy uninstall files into build folder
                 for file in os.listdir(os.path.join("c:/", "InnoSetup")):
                     shutil.copyfile(os.path.join("c:/", "InnoSetup", file), os.path.join(PATH, "build", file))
@@ -1200,6 +1217,8 @@ def main():
         output("Successfully completed build-server script!")
     else:
         # Report any errors detected
+        if test_signing:
+            sys.exit(1)
         output("build-server script failed!")
         zulip_upload_log(
             zulip_token, log,
