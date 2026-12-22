@@ -42,12 +42,19 @@ if ($SignFile) {
 }
 
 $root = Join-Path (Get-Location) "build\$FrozenDir"
-$payload = @(Get-ChildItem -LiteralPath $root -File -Recurse | Where-Object {
-    $_.Name -in @('openshot-qt.exe','libopenshot.dll','libopenshot-audio.dll') -or
-    $_.Name -like '_openshot*.pyd'
-})
-foreach ($pattern in @('openshot-qt.exe','libopenshot.dll','libopenshot-audio.dll','_openshot*.pyd')) {
-    if (!($payload.Name -like $pattern)) { throw "Missing frozen binary $pattern" }
+$targets = [ordered]@{
+    'openshot-qt.exe' = 'launcher'
+    'openshot-cli.exe' = 'cli'
+    'openshot-qt-cmd.exe' = 'console'
+    'libopenshot.dll' = 'engine'
+    'libopenshot-audio.dll' = 'audio'
+    '_openshot*.pyd' = 'binding'
+}
+$files = Get-ChildItem -LiteralPath $root -File -Recurse
+$payload = foreach ($pattern in $targets.Keys) {
+    $found = @($files | Where-Object { $_.Name -like $pattern })
+    if ($found.Count -ne 1) { throw "Expected one frozen binary for $pattern, found $($found.Count)" }
+    $found[0] | Add-Member -NotePropertyName SigningTarget -NotePropertyValue $targets[$pattern] -PassThru
 }
 $bits = if ($Architecture -eq 'x64') { 'x64' } else { '' }
 $compilerArgs = @('/Q', "/DVERSION=$Version", "/DPY_EXE_DIR=$FrozenDir", "/DONLY_64_BIT=$bits")
@@ -98,14 +105,7 @@ try {
     }
     if ($Store) { Build-Installer 'unsigned' }
     foreach ($file in $payload) {
-        $target = switch -Wildcard ($file.Name) {
-            'openshot-qt.exe' { 'launcher' }
-            'libopenshot.dll' { 'engine' }
-            'libopenshot-audio.dll' { 'audio' }
-            '_openshot*.pyd' { 'binding' }
-            default { throw "Unexpected signing target $($file.Name)" }
-        }
-        Invoke-BinarySigning $file.FullName $target
+        Invoke-BinarySigning $file.FullName $file.SigningTarget
     }
     Build-Installer 'signed'
     $installer = Join-Path (Get-Location) "build\signed\$InstallerName"
