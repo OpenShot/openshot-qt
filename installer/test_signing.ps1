@@ -114,6 +114,6 @@ try {
     foreach ($file in $payload) { Sign-TestFile $file.FullName }
     Build-Installer 'signed'
 } finally {
-    if ($testCert) { Remove-Item -LiteralPath $testCert.PSPath -DeleteKey }
+    if ($testCert) { Remove-Item -LiteralPath "Cert:\CurrentUser\My\$($testCert.Thumbprint)" -DeleteKey -Force }
     Remove-Item -LiteralPath $scratch -Recurse -Force
 }
