@@ -1110,7 +1110,7 @@ def main():
                     if errors_detected:
                         raise RuntimeError("Windows staging failed before signing")
                     subprocess.run([
-                        "powershell.exe", "-NoProfile", "-ExecutionPolicy", "Bypass",
+                        "pwsh.exe", "-NoProfile", "-ExecutionPolicy", "Bypass",
                         "-File", os.path.join(PATH, "installer", "test_signing.ps1"),
                         version, os.path.basename(exe_dir), app_name, sys.argv[2],
                     ], check=True)

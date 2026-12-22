@@ -4,6 +4,32 @@ param([string]$Version, [string]$FrozenDir, [string]$InstallerName,
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 
+function New-TestCertificate {
+    $rsa = [System.Security.Cryptography.RSA]::Create(2048)
+    $store = [System.Security.Cryptography.X509Certificates.X509Store]::new('My', 'CurrentUser')
+    try {
+        $request = [System.Security.Cryptography.X509Certificates.CertificateRequest]::new(
+            'CN=OpenShot CI Test Only', $rsa, [System.Security.Cryptography.HashAlgorithmName]::SHA256,
+            [System.Security.Cryptography.RSASignaturePadding]::Pkcs1)
+        $usage = [System.Security.Cryptography.OidCollection]::new()
+        [void]$usage.Add([System.Security.Cryptography.Oid]::new('1.3.6.1.5.5.7.3.3'))
+        $request.CertificateExtensions.Add(
+            [System.Security.Cryptography.X509Certificates.X509EnhancedKeyUsageExtension]::new($usage, $true))
+        $now = [DateTimeOffset]::UtcNow
+        $temporary = $request.CreateSelfSigned($now.AddMinutes(-5), $now.AddDays(1))
+        # Share the key with ISCC child processes through the user store only.
+        $cert = [System.Security.Cryptography.X509Certificates.X509Certificate2]::new(
+            $temporary.Export([System.Security.Cryptography.X509Certificates.X509ContentType]::Pfx),
+            [string]::Empty, [System.Security.Cryptography.X509Certificates.X509KeyStorageFlags]::PersistKeySet)
+        $store.Open('ReadWrite')
+        $store.Add($cert)
+        return $cert
+    } finally {
+        $store.Dispose()
+        $rsa.Dispose()
+    }
+}
+
 function Assert-TestSignature([string]$Path) {
     $signature = Get-AuthenticodeSignature -LiteralPath $Path
     if (!$signature.SignerCertificate -or
@@ -46,7 +72,7 @@ function Build-Installer([string]$Variant) {
         $options += '/DSTORE_UNSIGNED'
     } else {
         $options += '/DSIGN_BUILD'
-        $options += '/SOpenShotSigner=powershell.exe -NoProfile -ExecutionPolicy Bypass -File $q' + $scriptPath + '$q -SignFile $f'
+        $options += '/SOpenShotSigner=pwsh.exe -NoProfile -ExecutionPolicy Bypass -File $q' + $scriptPath + '$q -SignFile $f'
     }
     & iscc.exe @options 'installer\windows-installer.iss'
     if ($LASTEXITCODE -ne 0) { throw "Inno Setup failed for $Variant" }
@@ -82,8 +108,8 @@ try {
         }
     }
     if ($Architecture -eq 'x64') { Build-Installer 'unsigned' }
-    $testCert = New-SelfSignedCertificate -Type CodeSigningCert -Subject 'CN=OpenShot CI Test Only' `
-        -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -NotAfter (Get-Date).AddDays(1)
+    # Older Windows images lack the modern New-SelfSignedCertificate cmdlet.
+    $testCert = New-TestCertificate
     $env:OPENSHOT_TEST_THUMBPRINT = $testCert.Thumbprint
     foreach ($file in $payload) { Sign-TestFile $file.FullName }
     Build-Installer 'signed'
