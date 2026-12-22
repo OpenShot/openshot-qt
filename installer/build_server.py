@@ -1012,10 +1012,6 @@ def main():
                 "-File", os.path.join(PATH, "installer", "package_windows.ps1"),
                 version, os.path.basename(exe_dir), app_name, sys.argv[2],
             ]
-            # Exercise the real signing service on the integration branch,
-            # while keeping all publishing behind the separate upload gate.
-            if needs_upload or git_branch_name == "better-win-signing":
-                command.append("-Production")
             if not windows_32bit and (git_branch_name.startswith("release") or git_branch_name == "better-win-signing"):
                 command.append("-Store")
                 # Keep the Windows metadata separate from Linux release logs.
