@@ -6,7 +6,7 @@ param([string]$Version, [string]$FrozenDir, [string]$InstallerName,
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 
-function New-TestCertificate {
+function Initialize-TestCertificate {
     $rsa = [System.Security.Cryptography.RSA]::Create(2048)
     $store = [System.Security.Cryptography.X509Certificates.X509Store]::new('My', 'CurrentUser')
     try {
@@ -39,7 +39,7 @@ function Assert-Signature([string]$Path) {
             !$env:OPENSHOT_SIGN_SUBJECT -or $signature.SignerCertificate.Subject -ne $env:OPENSHOT_SIGN_SUBJECT) {
             throw "Expected a trusted, timestamped OpenShot signature on $Path ($($signature.Status))"
         }
-        Write-Host "Verified timestamped signature on $([IO.Path]::GetFileName($Path)) from $($signature.SignerCertificate.GetNameInfo('SimpleName', $false)) ($($signature.SignerCertificate.Thumbprint))"
+        Write-Output "Verified timestamped signature on $([IO.Path]::GetFileName($Path)) from $($signature.SignerCertificate.GetNameInfo('SimpleName', $false)) ($($signature.SignerCertificate.Thumbprint))"
         return
     }
     if (!$signature.SignerCertificate -or
@@ -49,7 +49,7 @@ function Assert-Signature([string]$Path) {
     }
 }
 
-function Sign-Binary([string]$Path, [string]$Target) {
+function Invoke-BinarySigning([string]$Path, [string]$Target) {
     if ($Production) {
         & $env:OPENSHOT_SIGN_CLIENT $Path $Target
         if ($LASTEXITCODE -ne 0) { throw "Signing failed for $Path" }
@@ -75,7 +75,7 @@ if ($Production -and (!$env:OPENSHOT_SIGN_SUBJECT -or !$env:OPENSHOT_SIGN_CLIENT
 
 # ISCC invokes this script again for Setup and its uninstaller.
 if ($SignFile) {
-    Sign-Binary $SignFile setup
+    Invoke-BinarySigning $SignFile setup
     exit 0
 }
 
@@ -123,7 +123,7 @@ function Build-Installer([string]$Variant) {
         if ((Get-FileHash -LiteralPath $actual).Hash -ne (Get-FileHash -LiteralPath $file.FullName).Hash) {
             throw "Unexpected packaged file $relative"
         }
-        Write-Host "Verified $Variant payload $relative"
+        Write-Output "Verified $Variant payload $relative"
     }
 }
 
@@ -139,7 +139,7 @@ try {
     if ($Store) { Build-Installer 'unsigned' }
     # Older Windows images lack the modern New-SelfSignedCertificate cmdlet.
     if (!$Production) {
-        $testCert = New-TestCertificate
+        $testCert = Initialize-TestCertificate
         $env:OPENSHOT_TEST_THUMBPRINT = $testCert.Thumbprint
     }
     foreach ($file in $payload) {
@@ -150,7 +150,7 @@ try {
             '_openshot*.pyd' { 'binding' }
             default { throw "Unexpected signing target $($file.Name)" }
         }
-        Sign-Binary $file.FullName $target
+        Invoke-BinarySigning $file.FullName $target
     }
     Build-Installer 'signed'
     if ($Production) {
