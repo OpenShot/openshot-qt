@@ -197,7 +197,9 @@ def main():
     import openshot
     exceptions.begin_session(info.USER_PATH, QtCore, openshot)
     if args.crash and not exceptions.owns_session():
-        parser.error('Close other OpenShot windows before testing crash recovery')
+        if sys.stderr is not None:
+            parser.error('Close other OpenShot windows before testing crash recovery')
+        sys.exit(2)
     from classes import logger_libopenshot
     logger_libopenshot.configure(initialize=True)
 
