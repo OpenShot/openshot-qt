@@ -38,7 +38,6 @@ from classes import log_config
 # evidence of a crash and must not clear the first one's recovery state.
 _owner = None
 _fault_log = None
-_native_offset = 0
 _marker = None
 _lock = threading.Lock()
 previous_session = None
@@ -223,29 +222,43 @@ def _recover_session(root, native_log):
         trace["python_stack"] = [f"{name}:{number} in {fn}" for name, number, fn in frames[:24]]
 
     # A busy debug session can push adapter details out of the last 512 KiB.
-    start = data.get("native_offset")
-    if isinstance(start, int) and 0 <= start < _native_offset - _LOG_BYTES:
-        try:
+    try:
+        if native_log.stat().st_size > _LOG_BYTES:
             with native_log.open("rb") as stream:
-                stream.seek(start)
                 head = stream.read(_LOG_BYTES).decode("utf-8", "replace")
             for key, value in evidence(head, "").items():
                 if key.startswith("gl_") or key in ("gpu_match", "vulkan_device"):
                     trace.setdefault(key, value)
-        except OSError:
-            pass
-
-    try:
-        (root / "previous-session.log").write_text(
-            "libopenshot.log\n" + native + "\nopenshot-qt.log\n" + ui +
-            "\nnative-fault.log\n" + native_fault + "\npython-fault.log\n" + fault, encoding="utf-8")
     except OSError:
         pass
+
+    # Preserve local crash stacks before the fault handlers reset their files.
+    for path, stack in ((native_log, native_fault), (root / "openshot-qt.log", fault)):
+        if stack:
+            try:
+                with path.open("a", encoding="utf-8") as stream:
+                    stream.write("\n" + stack + "\n")
+            except OSError:
+                pass
     return {"trace": trace, "system": data.get("system", {})}
 
 
+def _rotate_logs(root):
+    """Shift both histories together, even if one session is missing a log."""
+    for name in ("openshot-qt.log", "libopenshot.log"):
+        try:
+            (root / f"{name}.9").unlink(missing_ok=True)
+            for index in range(8, -1, -1):
+                source = root / (f"{name}.{index}" if index else name)
+                if source.exists():
+                    source.replace(root / f"{name}.{index + 1}")
+        except OSError:
+            # A locked or read-only file must not prevent startup.
+            continue
+
+
 def begin_session(directory, qt, native_module=None):
-    global _owner, _marker, previous_session, _native_offset
+    global _owner, _marker, previous_session
     root = Path(directory)
     guard = qt.QLockFile(str(root / ".session-owner"))
     guard.setStaleLockTime(0)
@@ -254,16 +267,13 @@ def begin_session(directory, qt, native_module=None):
     _owner = guard
     _marker = root / ".lock"
     native_log = root / "libopenshot.log"
-    try:
-        _native_offset = native_log.stat().st_size
-    except OSError:
-        _native_offset = 0
     if _marker.exists():
         log_config.recovery = True
         # GpuDebug() accepts this alias without turning on Windows dump creation.
         os.environ.setdefault("OPENSHOT_TRACE_PRESENTATION", "1")
         os.environ.setdefault("OPENSHOT_GPU_TRACE_DECODE", "1")
         previous_session = _recover_session(root, native_log)
+    _rotate_logs(root)
     save_session({})
     if native_module is not None:
         install_handlers(root, native_module)
@@ -276,7 +286,7 @@ def save_session(system):
             return
         try:
             temp = _marker.with_suffix(".tmp")
-            data = {"format": 1, "native_offset": _native_offset, "system": system}
+            data = {"format": 1, "system": system}
             temp.write_text(json.dumps(data), encoding="utf-8")
             temp.replace(_marker)
         except OSError:

@@ -6,7 +6,6 @@ import json
 import os
 from pathlib import Path
 import sys
-import tempfile
 import types
 import unittest
 from unittest.mock import Mock, patch
@@ -59,18 +58,6 @@ class LoggingPreferenceTests(unittest.TestCase):
                 self.native.SetFileLevel.assert_called_with('DEBUG' if engine else 'INFO')
                 self.native.SetConsoleLevel.assert_called_with('INFO')
         self.native.Path.assert_not_called()  # Changing levels must not reopen the file.
-
-    def test_recovery_rotation_keeps_previous_segment_and_reopens_sink(self):
-        with tempfile.TemporaryDirectory() as directory:
-            self.coordinator.info.USER_PATH = directory
-            path = Path(directory) / "libopenshot.log"
-            path.write_text("trace")
-            self.coordinator.rotate_recovery_log()
-            self.native.Path.assert_not_called()
-            with patch("os.path.getsize", return_value=26 * 1024 ** 2):
-                self.coordinator.rotate_recovery_log()
-            self.assertEqual(Path(str(path) + ".1").read_text(), "trace")
-            self.assertEqual([call.args[0] for call in self.native.Path.call_args_list], ["", str(path)])
 
     def test_legacy_binding_allows_startup_preferences_and_shutdown(self):
         legacy = types.SimpleNamespace(ZmqLogger=Mock())

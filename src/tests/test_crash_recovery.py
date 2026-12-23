@@ -19,7 +19,7 @@ class RecoveryTests(unittest.TestCase):
         self.qt.QLockFile.return_value.tryLock.return_value = True
         for context in (patch.dict(os.environ, {}, clear=True),
                         patch.multiple(log_config, recovery=False, _cli={}, _environment=None),
-                        patch.multiple(exceptions, _owner=None, _marker=None, _native_offset=0,
+                        patch.multiple(exceptions, _owner=None, _marker=None,
                                        previous_session=None, faulthandler=Mock()),
                         patch.multiple(sentry, sdk=Mock(), _system={}, _pending=None)):
             context.start()
@@ -53,12 +53,33 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(log_config.resolve("native", "file")[0], "INFO")
         self.assertNotIn("OPENSHOT_GPU_TRACE_DECODE", os.environ)
 
+    def test_matching_logs_keep_nine_sessions_with_gaps(self):
+        for run in range(11):
+            self.launch()
+            for name in ("openshot-qt.log", "libopenshot.log"):
+                path = self.root / name
+                self.assertFalse(path.exists())
+                if run != 7 or name != "libopenshot.log":
+                    path.write_text(str(run))
+            exceptions.finish_session()
+        self.launch()
+        for name in ("openshot-qt.log", "libopenshot.log"):
+            for age in range(1, 10):
+                path = self.root / f"{name}.{age}"
+                if age == 4 and name == "libopenshot.log":
+                    self.assertFalse(path.exists())
+                else:
+                    self.assertEqual(path.read_text(), str(11 - age))
+            self.assertFalse((self.root / f"{name}.10").exists())
+
     def test_live_owner_is_not_a_crash(self):
         marker = self.root / ".lock"
         marker.write_text("other process")
+        (self.root / "openshot-qt.log").write_text("active")
         self.qt.QLockFile.return_value.tryLock.return_value = False
         self.launch()
         exceptions.finish_session()
+        self.assertEqual((self.root / "openshot-qt.log").read_text(), "active")
         self.assertEqual(marker.read_text(), "other process")
         self.assertFalse(log_config.recovery)
 
@@ -88,7 +109,8 @@ class RecoveryTests(unittest.TestCase):
         (self.root / "openshot-qt.log").write_text("Starting new session\nDEBUG ui: UI action actionPlay\n")
         (self.root / "python-fault.log").write_text('  File "/private/editor.py", line 48 in play\n')
         self.launch()
-        self.assertTrue((self.root / "previous-session.log").exists())
+        self.assertIn("editor.py", (self.root / "openshot-qt.log.1").read_text())
+        self.assertGreater((self.root / "libopenshot.log.1").stat().st_size, 600000)
         sentry._system = {"gpu": "Current GPU"}
         sentry._pending = exceptions.previous_session
         sentry.report_previous_session()
@@ -165,7 +187,7 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(frames[0]["function"], "libopenshot.dll+0x324")
         for value in ("private", "FEEDABCD", "DEADBEEF"):
             self.assertNotIn(value, json.dumps(event))
-        self.assertIn("DEADBEEF", (self.root / "previous-session.log").read_text())
+        self.assertIn("DEADBEEF", (self.root / "libopenshot.log.1").read_text())
         self.assertEqual(exceptions.recovery_category(trace), "native-crash")
         self.assertEqual(exceptions.recovery_category({}), "unexpected-shutdown")
 

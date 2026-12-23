@@ -61,7 +61,7 @@ class UiTraceRecorder(QObject):
         self.enabled = False
 
         updates_path, selections_path, events_path = self._resolve_paths()
-        # In recovery mode route identifiers to the rotating UI log. Never
+        # In recovery mode route identifiers to the UI log. Never
         # turn on JSONL recording of project values or window titles implicitly.
         self.recovery = log_config.recovery
         if not self.recovery and not updates_path and not selections_path and not events_path:

@@ -149,15 +149,10 @@ class OpenShotApp(QApplication):
         assets_path = info.configure_asset_defaults(self.settings.get("unsaved-assets-path"))
         log.info("Unsaved project assets: %s", assets_path)
         if self.mode != "unittest":
-            from classes import log_config, logger_libopenshot
+            from classes import logger_libopenshot
             logger_libopenshot.configure(
                 self.settings.get("debug-mode"), initialize=True,
                 ui_debug=self.settings.get("debug-ui"))
-            if log_config.recovery and hasattr(openshot, "Logger"):
-                self.recovery_log_timer = QTimer(self)
-                self.recovery_log_timer.timeout.connect(logger_libopenshot.rotate_recovery_log)
-                self.recovery_log_timer.start(5000)
-                self.aboutToQuit.connect(self.recovery_log_timer.stop)
             self.aboutToQuit.connect(logger_libopenshot.close)
         self.project = project_data.ProjectDataStore()
         self.updates = updates.UpdateManager()

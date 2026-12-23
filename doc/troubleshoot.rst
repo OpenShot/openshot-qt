@@ -135,23 +135,54 @@ The folder may be hidden in your file manager.
        and builds the pictures and sound used in previews and exported videos.
        Detailed engine logging can help investigate playback and export problems.
 
+Which logs belong together?
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Each time you open OpenShot, it starts a fresh pair of logs. The two files
+with the same ending belong to the same session.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Session
+     - Editor
+     - Video and audio engine
+   * - Current or most recently closed
+     - ``openshot-qt.log``
+     - ``libopenshot.log``
+   * - One session earlier
+     - ``openshot-qt.log.1``
+     - ``libopenshot.log.1``
+   * - Two sessions earlier
+     - ``openshot-qt.log.2``
+     - ``libopenshot.log.2``
+
+Each launch moves the older pairs up one number. OpenShot keeps up to nine
+previous sessions, replacing the oldest pair (``.9``) on the next launch.
+Debug logs can grow large during a long session. You can delete old logs
+while OpenShot is closed.
+
 .. _crash_reporting_ref:
 
 After a crash
 ^^^^^^^^^^^^^
 
-**Reopen OpenShot.** It saves recent log messages from the last session in
-``previous-session.log``. It also switches both main logs from the usual
-**Info** level to **Debug**. This adds details about your actions in the
-editor, video playback, and your graphics card.
+**Reopen OpenShot once.** The logs from the crash are now
+``openshot-qt.log.1`` and ``libopenshot.log.1``. Copy both files to another
+folder before opening OpenShot again so you can find them easily.
+
+OpenShot automatically switches both new logs from the usual **Info** level
+to **Debug**. This adds details about your actions in the editor, video
+playback, and your graphics card.
 
 If OpenShot crashes again, detailed logging continues the next time you
 open it. After you close OpenShot normally, the next launch uses your
 usual settings. You do not need to change any preferences.
 
 If you contact support, describe what you were doing just before the crash.
-Save a copy of ``previous-session.log`` and both main logs. Review them for
-private details, such as file names and folder paths, before sharing them.
+Include the saved pair and, if you tried to reproduce the problem, the two
+new logs as well. Review the files for private details, such as file names
+and folder paths, before sharing them.
 
 What gets shared?
 ^^^^^^^^^^^^^^^^^
@@ -229,12 +260,6 @@ To collect both types of detail together:
 Repeat the steps that cause the problem, then close OpenShot and collect the
 logs. These arguments do not change your saved preferences. After a normal exit,
 OpenShot returns to your usual logging settings on the next launch.
-
-``openshot-qt.log`` starts a new file when it reaches about 25 MB and keeps
-three older copies. During automatic debug logging after a crash, OpenShot
-also starts a new ``libopenshot.log`` at about 25 MB and keeps one older copy.
-After saving any logs you need, you can remove old log files while OpenShot
-is closed.
 
 Other logging options
 ^^^^^^^^^^^^^^^^^^^^^
