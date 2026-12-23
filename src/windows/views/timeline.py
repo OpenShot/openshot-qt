@@ -377,7 +377,10 @@ class TimelineView(updates.UpdateInterface, ViewClass):
 
                 left_most_position = min(obj.data.get("position", 0.0) for obj in objects)
                 top_most_layer = max(obj.data.get("layer", 0) for obj in objects)
-                position_diff = target_position - left_most_position
+                # Align the group once. Whole-frame drags preserve any fractional
+                # frame introduced by pasting at the mouse position.
+                fps = get_app().project.get("fps")
+                target_position = round(target_position * fps["num"] / fps["den"]) * fps["den"] / fps["num"]
                 layer_diff = target_layer - top_most_layer if target_layer != -1 else 0
                 layer_map = {}
                 if target_layer != -1:
@@ -402,7 +405,7 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                         # Keep its reader and style curves, including animated overrides.
                         asset = save_text_asset(obj.data["direct_text"])
                         obj.data["file_id"] = asset.id
-                    obj.data["position"] = obj.data.get("position", 0.0) + position_diff
+                    obj.data["position"] = target_position + (obj.data.get("position", 0.0) - left_most_position)
                     old_layer = obj.data.get("layer", 0)
                     try:
                         old_layer_key = int(old_layer)
@@ -2036,11 +2039,14 @@ class TimelineView(updates.UpdateInterface, ViewClass):
         Volume_None.triggered.connect(partial(self.Volume_Triggered, MenuVolume.NONE, clip_ids))
         Volume_Menu.addSeparator()
 
-        Vol_Level_Menu = StyledContextMenu(title=_("Level"), parent=self)
-        for level in reversed(range(0, 140, 10)):
-            vol_action = Vol_Level_Menu.addAction(_("Level {level}%").format(level=level))
-            vol_action.triggered.connect(partial(self.Volume_Triggered, MenuVolume.LEVEL, clip_ids, "Entire Clip", level))
-        Volume_Menu.addMenu(Vol_Level_Menu)
+        for position, label in (("Start of Clip", _("Start of Clip")),
+                                ("End of Clip", _("End of Clip")),
+                                ("Entire Clip", _("Entire Clip"))):
+            level_menu = StyledContextMenu(title=label, parent=self)
+            for level in range(130, -1, -10):
+                vol_action = level_menu.addAction(_("Level {level}%").format(level=level))
+                vol_action.triggered.connect(partial(self.Volume_Triggered, MenuVolume.LEVEL, clip_ids, position, level))
+            Volume_Menu.addMenu(level_menu)
 
         Volume_Menu.addSeparator()
 
@@ -3603,8 +3609,13 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                     clip.data['volume'] = {"Points": [json.loads(openshot.Point(1, 1.0, openshot.BEZIER).Json())]}
 
                 elif action == MenuVolume.LEVEL:
-                    # Replace entire volume curve with a flat keyframe at the chosen level
-                    clip.data['volume'] = {"Points": [json.loads(openshot.Point(1, float(level) / 100.0, openshot.BEZIER).Json())]}
+                    frame = {"Start of Clip": start_of_clip, "End of Clip": end_of_clip}.get(position, 1)
+                    point = json.loads(openshot.Point(frame, float(level) / 100.0, openshot.BEZIER).Json())
+                    if position == "Entire Clip":
+                        clip.data["volume"] = {"Points": [point]}
+                    else:
+                        self.AddPoint(clip.data["volume"], point)
+                        clip.data["volume"]["Points"].sort(key=lambda p: p["co"]["X"])
 
                 elif action in [MenuVolume.FADE_IN_FAST, MenuVolume.FADE_IN_SLOW]:
                     fade_in_zone_end = min(start_of_clip + (3.0 * fps_float), end_of_clip)

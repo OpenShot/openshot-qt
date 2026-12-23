@@ -410,7 +410,7 @@ class ProjectDataStore(JsonDataStore, UpdateInterface):
         default_profile_desc = s.get("default-profile")
 
         # Get profile (if any)
-        profile = self.get_profile(profile_desc=default_profile_desc)
+        profile = self.get_profile(profile_desc=default_profile_desc, prefer_user=True)
         if not profile:
             # Fallback, in case of missing/invalid default profile
             profile = self.get_profile(profile_desc="HD 720p 30 fps")
@@ -442,7 +442,7 @@ class ProjectDataStore(JsonDataStore, UpdateInterface):
             tracks.append(track)
         self._data["layers"] = tracks
 
-    def get_profile(self, profile_desc=None, profile_key=None):
+    def get_profile(self, profile_desc=None, profile_key=None, *, prefer_user=False):
         """Attempt to find a specific profile"""
         profile = None
 
@@ -475,6 +475,10 @@ class ProjectDataStore(JsonDataStore, UpdateInterface):
                     temp_profile = openshot.Profile(profile_path)
 
                     if profile_desc == temp_profile.info.description:
+                        # New projects use the first exact match (user profiles
+                        # come first). Keep saved project resolution unchanged.
+                        if prefer_user:
+                            return self.apply_profile(temp_profile)
                         profile = self.apply_profile(temp_profile)
                         break
                     if legacy_profile and legacy_profile.Key() == temp_profile.Key():

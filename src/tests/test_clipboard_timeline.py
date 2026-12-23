@@ -158,11 +158,18 @@ class TimelineClipboardTests(unittest.TestCase):
             self.assertEqual(target[key], before[1][key])
         self.assertEqual(target['brightness'], before[0]['brightness'])
 
+    def test_transition_paste_rounds_mouse_position_to_nearest_project_frame(self):
+        self.copy_items(self.timeline.MenuCopy.ALL, transitions=['T1'])
+        for num, den, seconds, frame in [(30, 1, 10.012, 300), (30000, 1001, 10.03, 301)]:
+            self.store._data['fps'] = {'num': num, 'den': den}
+            self.paste(position=seconds)
+            self.assertAlmostEqual(self.store.get('effects')[-1]['position'], frame * den / num)
+
     def test_full_mixed_selection_inserts_new_ids_and_keeps_relative_offsets(self):
         source_clip = copy.deepcopy(self.store._data['clips'][0])
         source_transition = copy.deepcopy(self.store._data['effects'][0])
         self.copy_items(self.timeline.MenuCopy.ALL, clips=['C1'], transitions=['T1'])
-        self.paste(position=50.0, layer=4000000)
+        self.paste(position=50.012, layer=4000000)
         clips, transitions = self.store.get('clips'), self.store.get('effects')
         self.assertEqual(len(clips), 3)
         self.assertEqual(len(transitions), 3)
