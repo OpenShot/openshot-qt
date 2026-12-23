@@ -15,7 +15,7 @@ import threading
 from classes.gpu_metrics import WARMUP_OPERATIONS
 
 # Temporary GPU debugging switches for test builds (see libopenshot GpuDebug.h).
-DEBUG_VARIABLES = ("OPENSHOT_GPU_DEBUG", "OPENSHOT_TRACE_PRESENTATION", "OPENSHOT_PRESENTATION_BACKEND",
+DEBUG_VARIABLES = ("OPENSHOT_GPU_DEBUG", "OPENSHOT_TRACE_PRESENTATION", "OPENSHOT_GPU_TRACE_DECODE", "OPENSHOT_PRESENTATION_BACKEND",
                    "OPENSHOT_PRESENTATION_TEST", "OPENSHOT_PRESENTATION_SYNC", "OPENSHOT_PRESENTATION_DEDICATED")
 
 
@@ -26,6 +26,7 @@ class GpuDiagnostics:
         self.environ = dict(os.environ if environ is None else environ)
         self.lock = threading.RLock()
         self.previews = {}
+        self.on_snapshot = None
         self.started = False
         self.probe_state = "not checked"
         self.devices = []
@@ -79,6 +80,11 @@ class GpuDiagnostics:
                                for item in value]
                 elif name == "ActiveGpuDevice":
                     selected = value.name
+                    # Preserve the adapter identity before entering encoder drivers.
+                    if self.on_snapshot:
+                        with self.lock:
+                            self.devices, self.selected = devices, selected
+                        self.on_snapshot(self.snapshot())
                 else:
                     encoders = list(value)
                     encoders.extend(self._additional_encoders())
@@ -91,6 +97,8 @@ class GpuDiagnostics:
             self.devices, self.selected, self.encoders, self.errors = devices, selected, encoders, errors
             self.probe_state = "complete"
             self.encoder_probe_state = encoder_state
+        if self.on_snapshot:
+            self.on_snapshot(self.snapshot())
         self.event("capabilities", devices=devices, selected_vulkan_device=selected,
                    hardware_encoders_that_open=encoders, errors=errors,
                    encoders_checked=encoder_state == "ready",
@@ -173,6 +181,8 @@ class GpuDiagnostics:
         if current != self.last_summary:
             self.event("session summary", **current)
             self.last_summary = current
+            if self.on_snapshot:
+                self.on_snapshot(current)
 
     def user_status(self, translate=lambda value: value):
         """Interpret cached timeline presentation evidence for the About badge."""

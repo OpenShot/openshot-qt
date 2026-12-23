@@ -39,7 +39,6 @@ from windows.toggle_switch import ToggleSwitch
 from classes.logger import log
 from classes.app import get_app
 from classes.metrics import track_metric_screen
-from classes import sentry
 
 
 class TutorialDialog(QWidget):
@@ -117,21 +116,12 @@ class TutorialDialog(QWidget):
 
     def checkbox_metrics_callback(self, state):
         """ Callback for error and anonymous usage checkbox"""
-        s = get_app().get_settings()
-        if state == Qt.Checked:
-            # Enabling metrics sending
-            s.set("send_metrics", True)
-            sentry.init_tracing()
-
-            # Opt-in for metrics tracking
+        from classes.metrics import apply_reporting_preference
+        enabled = state == Qt.Checked
+        get_app().get_settings().set("send_metrics", enabled)
+        apply_reporting_preference()
+        if enabled:
             track_metric_screen("metrics-opt-in")
-        else:
-            # Opt-out for metrics tracking
-            track_metric_screen("metrics-opt-out")
-            sentry.disable_tracing()
-
-            # Disable metric sending
-            s.set("send_metrics", False)
 
     def mouseReleaseEvent(self, event):
         """Process click events on tutorial. Especially useful when tutorial messages are partially

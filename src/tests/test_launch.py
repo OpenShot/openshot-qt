@@ -84,6 +84,11 @@ assert QtWidgets.QApplication.instance() is None
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn('--cli', result.stdout)
         self.assertIn('--cli help', result.stdout)
+        self.assertNotIn('--crash', result.stdout)
+        for option in ('--cr', '--crash=invalid'):
+            result = subprocess.run([sys.executable, str(launcher), option, '--version'],  # nosec B603
+                                    env=env, capture_output=True, text=True, timeout=20)
+            self.assertEqual(result.returncode, 2)
         result = subprocess.run([sys.executable, str(launcher), '--version', '--cli'], env=env,  # nosec B603 - Fixed test executable and argument array; no shell.
                                 capture_output=True, text=True, timeout=20)
         self.assertEqual(result.returncode, 2)

@@ -29,7 +29,6 @@
 import os, sys
 import copy
 import logging
-import logging.handlers
 
 from classes import info
 
@@ -109,15 +108,13 @@ log.setLevel(logging.DEBUG)
 log.propagate = False
 
 #
-# Create rotating file handler
+# Session logs are rotated before this module is imported.
 #
 fh = None
 if os.path.exists(info.USER_PATH):
     log_path = os.path.join(info.USER_PATH, 'openshot-qt.log')
     try:
-        fh = logging.handlers.RotatingFileHandler(
-            log_path, encoding="utf-8", maxBytes=25*1024*1024, backupCount=3
-        )
+        fh = logging.FileHandler(log_path, encoding="utf-8")
     except OSError:
         # Fall back silently if the log file cannot be created (e.g. during tests
         # in read-only environments)

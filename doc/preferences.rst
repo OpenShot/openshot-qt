@@ -514,7 +514,7 @@ The Advanced tab includes ComfyUI integration and debugging options.
      - Record video and audio processing details in ``libopenshot.log``. The matching ``--debug-engine`` argument enables these details for one launch, including terminal output. Logs can grow quickly; turn off when finished. See :ref:`logging_ref`.
    * - Send Anonymous Metrics and Errors
      - Enabled
-     - Send anonymous telemetry and error reports
+     - Share usage information with Google Analytics and error reports with Sentry. See :ref:`crash_reporting_ref`.
    * - Show Playback Performance (FPS)
      - Disabled
      - Display live FPS in preview playback

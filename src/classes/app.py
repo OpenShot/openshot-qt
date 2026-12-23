@@ -174,6 +174,14 @@ class OpenShotApp(QApplication):
         if self.mode == "unittest" or not self.settings.get('send_metrics'):
             sentry.disable_tracing()
 
+        if self.mode != "unittest":
+            try:
+                sentry.configure_system(self.settings, openshot)
+                if diagnostics:
+                    diagnostics.on_snapshot = sentry.update_gpu
+            except Exception:
+                log.warning("Could not collect diagnostic metadata", exc_info=True)
+
         # Empty window
         self.window = None
 

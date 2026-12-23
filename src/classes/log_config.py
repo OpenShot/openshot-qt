@@ -8,6 +8,7 @@ import sys
 LEVELS = {"DEBUG": 10, "INFO": 20, "WARNING": 30, "ERROR": 40, "CRITICAL": 50, "OFF": 100}
 _cli = {}
 _environment = None
+recovery = False
 
 
 def level(value):
@@ -91,6 +92,8 @@ def resolve(component, destination, debug=False):
     if component == "native" and destination == "console" and "LIBOPENSHOT_DEBUG" in env:
         return "DEBUG", "LIBOPENSHOT_DEBUG"
     if destination == "file":
+        if recovery:
+            return "DEBUG", "previous unexpected shutdown"
         return ("DEBUG" if debug else "INFO"), "Preferences"
     return "INFO", "default"
 

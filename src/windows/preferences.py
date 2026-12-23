@@ -764,6 +764,10 @@ class Preferences(QDialog):
                 self.s.get("debug-mode"), ui_debug=self.s.get("debug-ui"))
             widget.setToolTip(self.logging_tooltip(param["setting"]))
 
+        elif param["setting"] == "send_metrics":
+            from classes.metrics import apply_reporting_preference
+            apply_reporting_preference()
+
         elif param["setting"] == "show-gpu-indicator":
             toolbar = getattr(get_app().window, 'videoToolbar', None)
             if toolbar:

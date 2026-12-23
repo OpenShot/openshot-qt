@@ -34,7 +34,7 @@ import re
 import shutil
 import uuid
 import webbrowser
-from time import sleep, time
+from time import time
 from datetime import datetime
 from uuid import uuid4
 from types import SimpleNamespace
@@ -354,53 +354,8 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
             self.actionClearHistory.setEnabled(False)
             self.SetWindowTitle()
 
-    def create_lock_file(self):
-        """Create a lock file"""
-        lock_path = os.path.join(info.USER_PATH, ".lock")
-        # Check if it already exists
-        if os.path.exists(lock_path):
-            last_log_line = exceptions.libopenshot_crash_recovery()
-            if last_log_line:
-                log.error(f"Unhandled crash detected: {last_log_line}")
-            else:
-                log.warning(f"Unhandled shutdown detected: No Log Found")
-            self.destroy_lock_file()
-        else:
-            # Normal startup, clear thumbnails
-            self.clear_temporary_files()
-
-        # Reset Sentry component (it can be temporarily changed to libopenshot during
-        # the call to libopenshot_crash_recovery above)
-        sentry.set_tag("component", "openshot-qt")
-
-        # Write lock file (try a few times if failure)
-        lock_value = str(uuid4())
-        for attempt in range(5):
-            try:
-                # Create lock file
-                with open(lock_path, 'w') as f:
-                    f.write(lock_value)
-                log.debug("Wrote value %s to lock file %s", lock_value, lock_path)
-                break
-            except OSError:
-                log.debug("Failed to write lock file (attempt: %d)", attempt, exc_info=1)
-                sleep(0.25)
-
     def destroy_lock_file(self):
-        """Destroy the lock file"""
-        lock_path = os.path.join(info.USER_PATH, ".lock")
-
-        # Remove file (try a few times if failure)
-        for attempt in range(5):
-            try:
-                os.remove(lock_path)
-                log.debug("Removed lock file {}".format(lock_path))
-                break
-            except FileNotFoundError:
-                break
-            except OSError:
-                log.debug('Failed to destroy lock file (attempt: %s)' % attempt, exc_info=1)
-                sleep(0.25)
+        exceptions.finish_session()
 
     def actionNew_trigger(self):
         if MainWindow._defer_during_autosave(self, lambda: self.actionNew_trigger()):
@@ -533,6 +488,7 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         self._gpu_device_lost_handled = True
         _ = get_app()._tr
         log.warning("GPU device lost; clearing cached GPU frames and continuing on the CPU")
+        sentry.device_lost()
         diagnostics = getattr(get_app(), "gpu_diagnostics", None)
         if diagnostics:
             diagnostics.event("device lost", reason="Vulkan reported VK_ERROR_DEVICE_LOST")
@@ -4541,7 +4497,9 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
 
         # Initialize sentry exception tracing (now that we know the current version)
         from classes import sentry
-        sentry.init_tracing()
+        if get_app().settings.get("send_metrics"):
+            sentry.init_tracing()
+            sentry.report_previous_session()
 
     def show_update_notice(self, version):
         """Show updates in the shared banner area, without a duplicate toolbar button."""
@@ -5974,8 +5932,12 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
             lib_settings.FF_THREADS = ff_default
         log.info("Initialized FFmpeg threads to %s (%s)", lib_settings.FF_THREADS, ff_source)
 
-        # Create lock file
-        self.create_lock_file()
+        if exceptions.owns_session() and not exceptions.previous_session:
+            self.clear_temporary_files()
+        if exceptions.previous_session and s.get("send_metrics"):
+            from classes.metrics import track_recovery
+            track_recovery(exceptions.previous_session["trace"])
+        sentry.set_tag("component", "openshot-qt")
 
         # Connect OpenProject Signal
         self.OpenProjectSignal.connect(self.open_project)
