@@ -364,7 +364,9 @@ class Preferences(QDialog):
                     # Overwrite value list (for profile dropdown)
                     if param["setting"] == "default-profile":
                         value_list = []
-                        # Loop through profiles
+                        # Settings identify profiles by description. List the same
+                        # first match that new projects use for each description.
+                        seen_profiles = set()
                         for profile_folder in [info.USER_PROFILES_PATH, info.PROFILES_PATH]:
                             for file in reversed(sorted(os.listdir(profile_folder))):
                                 # Load Profile and append description
@@ -372,6 +374,9 @@ class Preferences(QDialog):
                                 if os.path.isdir(profile_path):
                                     continue
                                 profile = openshot.Profile(profile_path)
+                                if profile.info.description in seen_profiles:
+                                    continue
+                                seen_profiles.add(profile.info.description)
                                 profile_lbl = f"{profile.info.description} ({profile.info.width}x{profile.info.height})"
                                 value_list.append({
                                     "name": profile_lbl,
@@ -992,25 +997,10 @@ class Preferences(QDialog):
         # Get current selection profile object
         profile_description = widget.currentData()
 
-        # Find matching profile path
-        matching_profile_path = None
-        for profile_folder in [info.USER_PROFILES_PATH, info.PROFILES_PATH]:
-            for file in reversed(sorted(os.listdir(profile_folder))):
-                # Load Profile and append description
-                matching_profile_path = os.path.join(profile_folder, file)
-                if os.path.isdir(matching_profile_path):
-                    continue
-                profile = openshot.Profile(matching_profile_path)
-                if profile.info.description == profile_description:
-                    break
-
-        # Load matching profile
-        current_profile = openshot.Profile(matching_profile_path)
-
         # Show dialog (init to current selection)
         from windows.profile import Profile
         log.debug("Showing profile dialog")
-        win = Profile(current_profile.Key())
+        win = Profile(profile_description)
         # Run the dialog event loop - blocking interaction on this window during this time
         result = win.exec_()
 

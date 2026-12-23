@@ -134,6 +134,26 @@ class ProjectDataTests(unittest.TestCase):
     def tearDown(self):
         ensure_app_state(self.app)
 
+    def test_new_project_prefers_custom_default_over_same_named_bundled_profile(self):
+        from classes import info
+        from pathlib import Path
+
+        bundled = Path(info.PROFILES_PATH) / "01920x1080p0060_16-09"
+        profile = openshot.Profile(str(bundled))
+        description = profile.info.description
+        self.app.settings.set("default-profile", description)
+        with tempfile.TemporaryDirectory() as directory, ExitStack() as stack:
+            stack.enter_context(patch.object(info, "USER_PROFILES_PATH", directory))
+            stack.enter_context(patch.dict(info._path_defaults, USER_PROFILES_PATH=directory))
+            custom = Path(directory) / "custom"
+            custom.write_text(bundled.read_text().replace("frame_rate_num=60", "frame_rate_num=48"))
+            store = ProjectDataStore()
+            self.assertEqual(store.get("fps"), {"num": 48, "den": 1})
+            self.assertEqual(store.get("profile"), description)
+            custom.unlink()
+            store.new()
+            self.assertEqual(store.get("fps"), {"num": 60, "den": 1})
+
     @unittest.skipUnless(hasattr(openshot, "Distort"), "Requires libopenshot Distort")
     def test_live_distort_patches_record_native_frames_and_undo_as_one_drag(self):
         from windows.video_widget import VideoWidget
