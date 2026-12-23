@@ -70,6 +70,9 @@ class MetricsTests(unittest.TestCase):
             metrics.track_recovery(trace)
             metrics.track_recovery({"python_stack": ["project.py:12 in play"]})
             metrics.track_recovery({"gl_renderer": "another GPU"})
+            metrics.track_recovery({"simulation": "cpp", "signal": "11"})
+            with patch.object(metrics.info, "CRASH_TEST", True):
+                metrics.track_metric_session()
             metrics._send_metric_worker()
         events = post.call_args[0][1]["events"]
         self.assertEqual([e["name"] for e in events], ["exception"] * 3)

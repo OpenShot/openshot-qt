@@ -127,7 +127,7 @@ def _build_event(name, extra_params=None):
 
 
 def _schedule_metric(event):
-    if s.get("send_metrics"):
+    if not info.CRASH_TEST and s.get("send_metrics"):
         QTimer.singleShot(0, partial(send_metric, event))
 
 
@@ -176,6 +176,8 @@ def track_metric_error(error_name, is_fatal=False):
 
 def track_recovery(trace):
     """Only the coarse category and severity leave this function."""
+    if trace.get("simulation"):
+        return
     from classes.exceptions import recovery_category
     category = recovery_category(trace)
     track_metric_error(category, category != "unexpected-shutdown")

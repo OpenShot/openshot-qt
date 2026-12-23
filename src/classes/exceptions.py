@@ -214,6 +214,8 @@ def _recover_session(root, native_log):
     native = session_tail(native_log, "libopenshot logging:")
     ui = session_tail(root / "openshot-qt.log", "Starting new session")
     trace = evidence(native, ui)
+    if data.get("simulation") in ("cpp", "python", "abort"):
+        trace["simulation"] = data["simulation"]
     native_fault = session_tail(root / "native-fault.log")
     trace.update(native_evidence(native_fault))
     fault = session_tail(root / "python-fault.log")
@@ -279,18 +281,52 @@ def begin_session(directory, qt, native_module=None):
         install_handlers(root, native_module)
 
 
-def save_session(system):
+def save_session(system, simulation=None):
     """Keep a small, atomic snapshot so recovery never needs to probe a failed GPU."""
     with _lock:
         if _marker is None:
-            return
+            return False
         try:
             temp = _marker.with_suffix(".tmp")
             data = {"format": 1, "system": system}
+            if simulation:
+                data["simulation"] = simulation
             temp.write_text(json.dumps(data), encoding="utf-8")
             temp.replace(_marker)
+            return True
         except OSError:
-            pass
+            return False
+
+
+def simulate_crash(mode):
+    """Exercise the installed handlers only after marking this session as a test."""
+    import sys
+    import traceback
+    from classes.logger import log
+
+    if not owns_session() or not save_session(_read_marker().get("system", {}), simulation=mode):
+        log.warning("Skipping crash test because the session could not be marked")
+        return
+    log.warning("Simulating an OpenShot crash (%s)", mode)
+    if mode == "abort":
+        os.abort()
+    elif mode == "cpp":
+        # A direct native read avoids ctypes converting a Windows DLL fault to OSError.
+        import ctypes
+        return ctypes.c_ubyte.from_address(0).value
+    elif mode == "python":
+        # Qt bindings handle uncaught slot exceptions differently. Preserve the
+        # traceback and let recovery submit one tagged event on the next launch.
+        def record_exception(exc_type, value, tb):
+            try:
+                traceback.print_exception(exc_type, value, tb, file=_fault_log)
+                if _fault_log:
+                    _fault_log.flush()
+            finally:
+                os._exit(1)
+
+        sys.excepthook = record_exception
+        raise RuntimeError("Simulated OpenShot Python crash")
 
 
 def finish_session():

@@ -313,6 +313,10 @@ def report_previous_session():
     event = {"level": "error", "message": "Unexpected shutdown — " + summary,
              "tags": tags, "fingerprint": ["openshot-recovery"] + parts,
              "contexts": {"previous_session": trace, "openshot": system}}
+    if trace.get("simulation"):
+        tags["simulated_crash"] = "true"
+        tags["crash_mode"] = trace["simulation"]
+        event["fingerprint"] = ["openshot-simulated-crash", trace["simulation"]]
     if trace.get("stack"):
         # Sentry expects oldest frame first. Keep the Python thread dump as
         # supporting context: the failing native thread may have no Python frame.

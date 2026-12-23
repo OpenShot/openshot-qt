@@ -183,6 +183,7 @@ MODEL_TEST = False
 FEEDBACK_PREVIEW = False  # Launch-only preview; never stored in user settings.
 RATING_PREVIEW = False  # Launch-only Store UI preview on any installation.
 UPDATE_PREVIEW = False
+CRASH_TEST = False
 
 # Default/initial logging levels
 LOG_LEVEL_FILE = 'INFO'

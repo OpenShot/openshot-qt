@@ -72,6 +72,22 @@ class RecoveryTests(unittest.TestCase):
                     self.assertEqual(path.read_text(), str(11 - age))
             self.assertFalse((self.root / f"{name}.10").exists())
 
+    def test_simulated_crash_is_tagged_only_for_the_affected_session(self):
+        self.launch()
+        for mode in ("cpp", "python", "abort"):
+            exceptions.save_session({"gpu": "Radeon"}, simulation=mode)
+            self.launch()
+            self.assertTrue(log_config.recovery)
+            sentry._pending = exceptions.previous_session
+            sentry.report_previous_session()
+            event = sentry.sdk.capture_event.call_args[0][0]
+            self.assertEqual(event["tags"]["simulated_crash"], "true")
+            self.assertEqual(event["tags"]["crash_mode"], mode)
+            self.assertEqual(event["contexts"]["openshot"]["gpu"], "Radeon")
+            self.assertEqual(event["fingerprint"], ["openshot-simulated-crash", mode])
+        self.launch()
+        self.assertNotIn("simulation", exceptions.previous_session["trace"])
+
     def test_live_owner_is_not_a_crash(self):
         marker = self.root / ".lock"
         marker.write_text("other process")
