@@ -184,6 +184,21 @@ Include the saved pair and, if you tried to reproduce the problem, the two
 new logs as well. Review the files for private details, such as file names
 and folder paths, before sharing them.
 
+What are the fault logs?
+^^^^^^^^^^^^^^^^^^^^^^^^
+
+You may also see two temporary files in the log folder. If the usual logs
+stop recording during a crash, OpenShot can still save a **stack trace**
+in these files. A stack trace lists the steps the software was taking when
+it stopped.
+
+* ``python-fault.log`` records details from the editor.
+* ``native-fault.log`` records details from the video engine and other libraries.
+
+When you reopen OpenShot, it copies recent crash details into the matching
+``.log.1`` files and resets the temporary files. It's normal for them to be
+empty. You can usually leave these temporary files alone.
+
 What gets shared?
 ^^^^^^^^^^^^^^^^^
 
