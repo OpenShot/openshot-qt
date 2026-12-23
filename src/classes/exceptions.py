@@ -25,108 +25,270 @@
  along with OpenShot Library.  If not, see <http://www.gnu.org/licenses/>.
  """
 
+import faulthandler
+import json
 import os
-import platform
+from pathlib import Path
+import re
+import threading
 
-from classes import info
-from classes import sentry
+from classes import log_config
 
-
-def tail_file(f, n, offset=None):
-    """Read the end of a file (n number of lines)"""
-    avg_line_length = 90
-    to_read = n + (offset or 0)
-
-    while True:
-        try:
-            # Seek to byte position
-            f.seek(-(avg_line_length * to_read), 2)
-        except IOError:
-            # Byte position not found
-            f.seek(0)
-        pos = f.tell()
-        lines = f.read().splitlines()
-        if len(lines) >= to_read or pos == 0:
-            # Return the lines
-            return lines[-to_read:offset and -offset or None]
-        avg_line_length *= 2
+# Only the first running editor owns the marker. A second editor is not
+# evidence of a crash and must not clear the first one's recovery state.
+_owner = None
+_fault_log = None
+_native_offset = 0
+_marker = None
+_lock = threading.Lock()
+previous_session = None
+_LOG_BYTES = 512 * 1024
 
 
-def libopenshot_crash_recovery():
-    """Walk libopenshot.log for the last line before this launch"""
-    from classes.metrics import track_metric_error
+def session_tail(path, boundary=None):
+    """Read at most 512 KiB, even for a single oversized debug line."""
+    try:
+        with path.open("rb") as stream:
+            stream.seek(max(0, stream.seek(0, 2) - _LOG_BYTES))
+            tail = stream.read(_LOG_BYTES).decode("utf-8", "replace")
+    except OSError:
+        return ""
+    return tail.rsplit(boundary, 1)[-1] if boundary else tail
 
-    log_path = os.path.join(info.USER_PATH, "libopenshot.log")
-    last_log_line = ""
-    last_stack_trace = ""
-    found_stack = False
-    log_start_counter = 0
-    if not os.path.exists(log_path):
+
+def evidence(native, ui):
+    """Extract diagnostic fields, never arbitrary log lines or media paths."""
+    details = {}
+    steps = []
+    stack = []
+    in_stack = False
+    vulkan_uuid = None
+    gl_ids = set()
+    for line in native.splitlines():
+        line = re.sub(r"^\d{4}-\d\d-\d\d [\d:]+ \w+ \[\d+\] ", "", line).strip()
+        method = re.match(r"^[A-Za-z_]\w*::\w+", line)
+        if "Unhandled Exception: Stack Trace" in line:
+            in_stack = True
+        elif "End of Stack Trace" in line:
+            in_stack = False
+        elif in_stack:
+            # Keep symbols and offsets, dropping directory components.
+            symbol = re.split(r"[/\\]", line)[-1]
+            if symbol and len(stack) < 24:
+                stack.append(symbol[:240])
+        elif line.startswith("GPU presentation Qt context: "):
+            for field in line.split(": ", 1)[1].split("; "):
+                key, _, value = field.partition("=")
+                if key in ("vendor", "renderer", "version", "OpenGL ES", "external memory", "external semaphore"):
+                    details["gl_" + key.replace(" ", "_").lower()] = value[:200]
+        elif line.startswith("GPU presentation Vulkan device: "):
+            device, _, vulkan_uuid = line.split(": ", 1)[1].partition("; UUID=")
+            details["vulkan_device"] = device[:200]
+            gl_ids.clear()
+        elif line.startswith("GPU presentation OpenGL device UUID="):
+            gl_ids.add(line.partition("=")[2])
+        elif method:
+            details["last_engine_method"] = method.group()[:120]
+        elif line.startswith(("GPU ", "Vulkan ")):
+            error = re.search(r"\bVK_ERROR_[A-Z0-9_]+\b", line)
+            if error:
+                details.pop("operation", None)
+                details["vk_error"] = error.group()
+                operation = line[:error.start()].strip(": ")
+                if re.fullmatch(r"[\w :;()-]{1,160}", operation):
+                    details["operation"] = operation
+                steps.append(error.group())
+            elif line.startswith("GPU image upload unavailable"):
+                steps.append("GPU image upload unavailable")
+                count = re.search(r"\((\d+) failures\)", line)
+                if count:
+                    details["upload_failures"] = int(count[1][:12])
+            elif line.startswith("Vulkan decode trace "):
+                match = re.search(r"\b(vk\w+) (begin|complete)\b", line)
+                if match:
+                    steps.append(match.group())
+    if vulkan_uuid and gl_ids:
+        details["gpu_match"] = "yes" if vulkan_uuid in gl_ids else "no"
+    if stack:
+        details["stack"] = stack
+    if steps:
+        details["gpu_steps"] = steps[-16:]
+    actions = re.findall(r" UI action (action\w+)\s*$", ui, re.MULTILINE)
+    if actions:
+        details["ui_actions"] = actions[-12:]
+    stages = re.findall(r"GPU CPU preview widget=[a-f0-9]+ ([a-z ]+) count=", ui)
+    if stages:
+        details["preview_steps"] = stages[-12:]
+    return details
+
+
+def owns_session():
+    return _marker is not None
+
+
+def install_handlers(directory, native):
+    """Install the native fallback first. CPython restores it on fatal signals."""
+    global _fault_log
+    install = getattr(native, "InstallCrashHandler", None)
+    enabled = faulthandler.is_enabled()
+    if enabled and not install:
         return
-    with open(log_path, "rb") as f:
-        # Read from bottom up
-        for raw_line in reversed(tail_file(f, 500)):
-            # Format and remove extra spaces from line
-            line = " ".join(str(raw_line, 'utf-8').split()) + "\n"
-            # Detect stack trace
-            if "End of Stack Trace" in line:
-                found_stack = True
+    try:
+        output = (directory / "python-fault.log").open("w", encoding="utf-8")
+    except OSError:
+        output = None
+    if enabled:
+        # -X faulthandler may already have installed a handler before launch.
+        faulthandler.disable()
+    try:
+        if install:
+            install(str(directory / "native-fault.log"))
+    except (OSError, RuntimeError):
+        pass  # Keep the Python handler even if the native sink is unavailable.
+    finally:
+        # Keep the file descriptor alive through interpreter shutdown.
+        _fault_log = output
+        try:
+            faulthandler.enable(file=output, all_threads=True)
+        except (OSError, RuntimeError, ValueError):
+            pass
+
+
+def native_evidence(text):
+    """Keep module-relative locations. Absolute addresses stay in local logs."""
+    result = {}
+    frames = []
+    for line in text.splitlines():
+        if re.fullmatch(r"Exception=0x[0-9a-fA-F]{8}", line):
+            result["exception_code"] = line.partition("=")[2]
+        elif re.fullmatch(r"Signal=\d{1,3}", line):
+            result["signal"] = line.partition("=")[2]
+        elif re.fullmatch(r"Thread=\d{1,20}", line):
+            result["fault_thread"] = line.partition("=")[2]
+        elif line in ("Access=0", "Access=1", "Access=8"):
+            result["access"] = {"0": "read", "1": "write", "8": "execute"}[line[-1]]
+        elif re.fullmatch(r"[\w .+-]+\+0x[\da-fA-F]+", line):
+            frames.append(line)
+        else:
+            # Linux backtrace_symbols_fd: /path/module(symbol+offset) [PC].
+            match = re.match(r"^(.+)\(([^()]*)\)\s*\[0x[\da-fA-F]+\]$", line)
+            if match:
+                module = os.path.basename(match[1])
+                symbol = match[2]
+                if "CrashHandler" in symbol and "abortHandler" in symbol:
+                    continue
+                if re.fullmatch(r"[\w.+-]+", module) and re.fullmatch(r"[\w.+@$-]*", symbol):
+                    frames.append(module + ("!" if symbol and not symbol.startswith("+") else "") + symbol)
                 continue
-            if "Unhandled Exception: Stack Trace" in line:
-                found_stack = False
-                continue
-            if "libopenshot logging:" in line:
-                log_start_counter += 1
-                if log_start_counter > 1:
-                    # Found the previous log start, too old now
-                    break
+            # Darwin: index, image, PC, symbol, decimal offset.
+            match = re.match(r"^\s*\d+\s+([\w.+-]+)\s+0x[\da-fA-F]+\s+([\w.$]+) \+ (\d+)$", line)
+            if match:
+                frames.append(f"{match[1]}!{match[2]}+{match[3]}")
+    if frames:
+        result["stack"] = [frame[:240] for frame in frames[:48]]
+    return result
 
-            if found_stack:
-                # Append line to beginning of stacktrace
-                last_stack_trace = line + last_stack_trace
 
-            # Ignore certain useless lines
-            line.strip()
-            if all(["---" not in line,
-                    "libopenshot logging:" not in line,
-                    not last_log_line,
-                    ]):
-                last_log_line = line
+def recovery_category(trace):
+    """Low-cardinality analytics only. A stale marker alone is not proof of a fault."""
+    if any(key in trace for key in ("stack", "exception_code", "signal")):
+        return "native-crash"
+    if trace.get("python_stack"):
+        return "python-fault"
+    return "unexpected-shutdown"
 
-    # Split last stack trace (if any)
-    if last_stack_trace:
-        # Get top line of stack trace (for metrics)
-        exception_lines = last_stack_trace.split("\n")
-        last_log_line = exception_lines[0].strip()
 
-        # Format and add exception log to Sentry context
-        # Split list of lines into smaller lists (so we don't exceed Sentry limits)
-        sentry.set_context("libopenshot", {"stack-trace": exception_lines})
-        sentry.set_tag("component", "libopenshot")
+def _read_marker():
+    try:
+        with _marker.open(encoding="utf-8") as stream:
+            data = json.loads(stream.read(32768))
+        if isinstance(data, dict) and data.get("format") == 1:
+            return data
+    except (OSError, ValueError, RecursionError):
+        pass  # Earlier releases only saved a UUID.
+    return {}
 
-    # Clear / normalize log line (so we can roll them up in the analytics)
-    if last_log_line:
-        # Format last log line based on OS (since each OS can be formatted differently)
-        if platform.system() == "Darwin":
-            last_log_line = "mac-%s" % last_log_line[58:].strip()
-        elif platform.system() == "Windows":
-            last_log_line = "windows-%s" % last_log_line
-        elif platform.system() == "Linux":
-            last_log_line = "linux-%s" % last_log_line.replace("/usr/local/lib/", "")
 
-        # Remove '()' from line, and split. Trying to grab the beginning of the log line.
-        last_log_line = last_log_line.replace("()", "")
-        log_parts = last_log_line.split("(")
-        if len(log_parts) == 2:
-            last_log_line = "-%s" % log_parts[0].replace(
-                "logger_libopenshot:INFO ", "").strip()[:64]
-        elif len(log_parts) >= 3:
-            last_log_line = "-%s (%s" % (log_parts[0].replace(
-                "logger_libopenshot:INFO ", "").strip()[:64], log_parts[1])
-    else:
-        last_log_line = ""
+def _recover_session(root, native_log):
+    """Collect the old session before any logs are reopened or overwritten."""
+    data = _read_marker()
+    native = session_tail(native_log, "libopenshot logging:")
+    ui = session_tail(root / "openshot-qt.log", "Starting new session")
+    trace = evidence(native, ui)
+    native_fault = session_tail(root / "native-fault.log")
+    trace.update(native_evidence(native_fault))
+    fault = session_tail(root / "python-fault.log")
+    frames = re.findall(r'File "[^"\n]*[/\\]([\w.-]+\.py)", line (\d+),? in ([\w<>]+)', fault)
+    if frames:
+        trace["python_stack"] = [f"{name}:{number} in {fn}" for name, number, fn in frames[:24]]
 
-    # Report exception (with last libopenshot line... if found)
-    track_metric_error("unhandled-crash%s" % last_log_line, True)
+    # A busy debug session can push adapter details out of the last 512 KiB.
+    start = data.get("native_offset")
+    if isinstance(start, int) and 0 <= start < _native_offset - _LOG_BYTES:
+        try:
+            with native_log.open("rb") as stream:
+                stream.seek(start)
+                head = stream.read(_LOG_BYTES).decode("utf-8", "replace")
+            for key, value in evidence(head, "").items():
+                if key.startswith("gl_") or key in ("gpu_match", "vulkan_device"):
+                    trace.setdefault(key, value)
+        except OSError:
+            pass
 
-    return last_log_line
+    try:
+        (root / "previous-session.log").write_text(
+            "libopenshot.log\n" + native + "\nopenshot-qt.log\n" + ui +
+            "\nnative-fault.log\n" + native_fault + "\npython-fault.log\n" + fault, encoding="utf-8")
+    except OSError:
+        pass
+    return {"trace": trace, "system": data.get("system", {})}
+
+
+def begin_session(directory, qt, native_module=None):
+    global _owner, _marker, previous_session, _native_offset
+    root = Path(directory)
+    guard = qt.QLockFile(str(root / ".session-owner"))
+    guard.setStaleLockTime(0)
+    if not guard.tryLock(0):
+        return
+    _owner = guard
+    _marker = root / ".lock"
+    native_log = root / "libopenshot.log"
+    try:
+        _native_offset = native_log.stat().st_size
+    except OSError:
+        _native_offset = 0
+    if _marker.exists():
+        log_config.recovery = True
+        # GpuDebug() accepts this alias without turning on Windows dump creation.
+        os.environ.setdefault("OPENSHOT_TRACE_PRESENTATION", "1")
+        os.environ.setdefault("OPENSHOT_GPU_TRACE_DECODE", "1")
+        previous_session = _recover_session(root, native_log)
+    save_session({})
+    if native_module is not None:
+        install_handlers(root, native_module)
+
+
+def save_session(system):
+    """Keep a small, atomic snapshot so recovery never needs to probe a failed GPU."""
+    with _lock:
+        if _marker is None:
+            return
+        try:
+            temp = _marker.with_suffix(".tmp")
+            data = {"format": 1, "native_offset": _native_offset, "system": system}
+            temp.write_text(json.dumps(data), encoding="utf-8")
+            temp.replace(_marker)
+        except OSError:
+            pass
+
+
+def finish_session():
+    global _marker
+    with _lock:
+        if _marker is not None:
+            try:
+                _marker.unlink()
+            except OSError:
+                pass
+            _marker = None

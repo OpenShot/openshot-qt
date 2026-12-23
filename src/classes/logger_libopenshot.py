@@ -57,6 +57,23 @@ def configure(debug=False, initialize=False, ui_debug=False):
             log.debug("Logging %s %s: %s (%s)", component, destination, value, source)
 
 
+def rotate_recovery_log():
+    """Bound high-volume engine and driver traces, keeping one prior segment."""
+    path = os.path.join(info.USER_PATH, "libopenshot.log")
+    try:
+        if os.path.getsize(path) < 25 * 1024 * 1024:
+            return
+        native = openshot.Logger.Instance()
+        # Release the file handle on Windows without resetting the log levels.
+        native.Path("")
+        try:
+            os.replace(path, path + ".1")
+        finally:
+            native.Path(path)
+    except OSError:
+        log.debug("Could not rotate native recovery log", exc_info=True)
+
+
 def close():
     logger_type = getattr(openshot, "Logger", None)
     if logger_type is not None:

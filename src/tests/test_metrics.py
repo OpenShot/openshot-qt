@@ -60,6 +60,58 @@ from classes import metrics
 
 
 class MetricsTests(unittest.TestCase):
+    def test_recovery_posts_categories_without_diagnostic_fields(self):
+        trace = {"signal": "11", "stack": ["private.dll+0x777"],
+                 "gl_renderer": "GPU model", "ui_actions": ["actionPlay"]}
+        with patch.object(metrics.QTimer, "singleShot", side_effect=lambda delay, fn: fn()), \
+                patch.object(metrics.threading, "Thread"), \
+                patch.object(metrics.http_client, "post_json") as post, \
+                patch.object(metrics.time, "sleep"):
+            metrics.track_recovery(trace)
+            metrics.track_recovery({"python_stack": ["project.py:12 in play"]})
+            metrics.track_recovery({"gl_renderer": "another GPU"})
+            metrics._send_metric_worker()
+        events = post.call_args[0][1]["events"]
+        self.assertEqual([e["name"] for e in events], ["exception"] * 3)
+        for event, (name, fatal) in zip(events, [
+                ("native-crash", 1), ("python-fault", 1), ("unexpected-shutdown", 0)]):
+            self.assertEqual(event["params"], dict(metrics._base_event_params(), description=name, fatal=fatal))
+
+    def test_reporting_preference_clears_queued_metrics_and_updates_sentry(self):
+        from classes import sentry
+        metrics.metric_queue.append({"name": "exception"})
+        with patch.object(sentry, "disable_tracing") as disable, patch.object(sentry, "init_tracing") as enable:
+            metrics.s.values["send_metrics"] = False
+            metrics.apply_reporting_preference()
+            disable.assert_called_once()
+            self.assertFalse(metrics.metric_queue)
+            metrics.s.values["send_metrics"] = True
+            metrics.apply_reporting_preference()
+            enable.assert_called_once()
+
+    def test_disabled_events_are_not_sent_after_opt_in(self):
+        metrics.s.values["send_metrics"] = False
+        with patch.object(metrics.QTimer, "singleShot") as timer:
+            metrics.track_recovery({"signal": "11"})
+            timer.assert_not_called()
+        metrics.send_metric({"name": "exception"})
+        metrics.s.values["send_metrics"] = True
+        with patch.object(metrics.http_client, "post_json") as post:
+            metrics._send_metric_worker()
+            post.assert_not_called()
+
+    def test_worker_batches_and_rechecks_consent(self):
+        metrics.metric_queue.extend({"name": "exception"} for _ in range(52))
+        def withdraw(*_):
+            metrics.s.values["send_metrics"] = False
+        with patch.object(metrics.http_client, "post_json") as post, \
+                patch.object(metrics.time, "sleep", side_effect=withdraw):
+            metrics._send_metric_worker()
+        post.assert_called_once()
+        self.assertEqual(len(post.call_args[0][1]["events"]), 25)
+        self.assertFalse(metrics.metric_queue)
+        self.assertFalse(metrics.metric_worker_active)
+
     def setUp(self):
         metrics.s = DummySettings(send_metrics=True)
         metrics.metric_queue.clear()

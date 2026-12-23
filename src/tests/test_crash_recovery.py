@@ -1,0 +1,182 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Session recovery, trace selection, and event-scoped Sentry metadata."""
+import json
+import os
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import Mock, patch
+
+from classes import exceptions, log_config, sentry
+
+
+class RecoveryTests(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        self.qt = Mock()
+        self.qt.QLockFile.return_value.tryLock.return_value = True
+        for context in (patch.dict(os.environ, {}, clear=True),
+                        patch.multiple(log_config, recovery=False, _cli={}, _environment=None),
+                        patch.multiple(exceptions, _owner=None, _marker=None, _native_offset=0,
+                                       previous_session=None, faulthandler=Mock()),
+                        patch.multiple(sentry, sdk=Mock(), _system={}, _pending=None)):
+            context.start()
+            self.addCleanup(context.stop)
+
+    def launch(self):
+        # New process, same on-disk profile.
+        exceptions.previous_session = None
+        log_config.recovery = False
+        os.environ.clear()
+        exceptions.begin_session(self.root, self.qt)
+
+    def test_repeated_failure_and_clean_exit(self):
+        self.launch()
+        self.assertEqual(log_config.resolve("python", "file")[0], "INFO")
+        self.assertNotIn("OPENSHOT_TRACE_PRESENTATION", os.environ)
+        for _ in range(2):
+            exceptions.save_session({"gpu": "Intel(R) Iris(TM)"})
+            self.launch()
+            self.assertEqual(exceptions.previous_session["system"]["gpu"], "Intel(R) Iris(TM)")
+            for component in ("native", "python"):
+                self.assertEqual(log_config.resolve(component, "file")[0], "DEBUG")
+                self.assertEqual(log_config.resolve(component, "console")[0], "INFO")
+            self.assertEqual(os.environ["OPENSHOT_TRACE_PRESENTATION"], "1")
+            self.assertEqual(os.environ["OPENSHOT_GPU_TRACE_DECODE"], "1")
+            self.assertNotIn("OPENSHOT_GPU_DEBUG", os.environ)
+        exceptions.finish_session()
+        exceptions.save_session({"gpu": "late worker"})
+        self.launch()
+        self.assertIsNone(exceptions.previous_session)
+        self.assertEqual(log_config.resolve("native", "file")[0], "INFO")
+        self.assertNotIn("OPENSHOT_GPU_TRACE_DECODE", os.environ)
+
+    def test_live_owner_is_not_a_crash(self):
+        marker = self.root / ".lock"
+        marker.write_text("other process")
+        self.qt.QLockFile.return_value.tryLock.return_value = False
+        self.launch()
+        exceptions.finish_session()
+        self.assertEqual(marker.read_text(), "other process")
+        self.assertFalse(log_config.recovery)
+
+    def test_old_marker_and_overrides(self):
+        (self.root / ".lock").write_text("old uuid")
+        os.environ["OPENSHOT_GPU_TRACE_DECODE"] = "0"
+        os.environ["LIBOPENSHOT_LOG_FILE_LEVEL"] = "WARNING"
+        log_config._cli["python", "file"] = ("OFF", "command line")
+        exceptions.begin_session(self.root, self.qt)
+        self.assertTrue(log_config.recovery)
+        self.assertEqual(log_config.resolve("python", "file")[0], "OFF")
+        self.assertEqual(log_config.resolve("native", "file")[0], "WARNING")
+        self.assertEqual(os.environ["OPENSHOT_GPU_TRACE_DECODE"], "0")
+
+    def test_recovery_is_scoped_and_preserves_hardware_across_large_logs(self):
+        self.launch()
+        exceptions.save_session({"app_version": "4.3.0", "gpu": "Radeon"})
+        (self.root / "libopenshot.log").write_bytes(
+            b"libopenshot logging: today\n"
+            b"2026-12-23 09:10:11 INFO [1] GPU presentation Qt context: vendor=Intel; "
+            b"renderer=Intel(R) Iris(TM) Xe; external memory=yes; external semaphore=no\n"
+            b"GPU presentation Vulkan device: Radeon; UUID=aaa111\n"
+            b"GPU presentation OpenGL device UUID=bbb222\n" + b"x" * 600000 +
+            b"\nGPU decode confirmed: C:/private/video.mp4\xff\n"
+            b"GPU presentation composition: Wait for presentation transfer: VK_ERROR_DEVICE_LOST\n"
+            b"Vulkan decode trace 46 OS-thread=0x123 vkQueueSubmit begin\n")
+        (self.root / "openshot-qt.log").write_text("Starting new session\nDEBUG ui: UI action actionPlay\n")
+        (self.root / "python-fault.log").write_text('  File "/private/editor.py", line 48 in play\n')
+        self.launch()
+        self.assertTrue((self.root / "previous-session.log").exists())
+        sentry._system = {"gpu": "Current GPU"}
+        sentry._pending = exceptions.previous_session
+        sentry.report_previous_session()
+        sentry.report_previous_session()
+        sentry.sdk.capture_event.assert_called_once()
+        event = sentry.sdk.capture_event.call_args[0][0]
+        event["breadcrumbs"] = {"values": ["current session"]}
+        event["threads"] = {"values": ["current stack"]}
+        event["extra"] = {"sys.argv": ["private.osp"]}
+        sentry.enrich_event(event)
+        for key in ("breadcrumbs", "threads", "extra"):
+            self.assertNotIn(key, event)
+        self.assertEqual(event["release"], "openshot@4.3.0")
+        self.assertEqual(event["tags"]["gpu"], "Radeon")
+        self.assertEqual(event["tags"]["gl_renderer"], "Intel(R) Iris(TM) Xe")
+        self.assertEqual(event["tags"]["gpu_match"], "no")
+        self.assertEqual(event["tags"]["vk_error"], "VK_ERROR_DEVICE_LOST")
+        trace = event["contexts"]["previous_session"]
+        self.assertEqual(trace["ui_actions"], ["actionPlay"])
+        self.assertEqual(trace["python_stack"], ["editor.py:48 in play"])
+        self.assertIn("vkQueueSubmit begin", trace["gpu_steps"])
+        for value in ("aaa111", "bbb222", "private", "video.mp4", "09:10:11"):
+            self.assertNotIn(value, json.dumps(event))
+        ordinary = sentry.enrich_event({})
+        self.assertEqual(ordinary["tags"]["gpu"], "Current GPU")
+        self.assertNotIn("previous_session", ordinary["contexts"])
+
+    def test_native_stack_and_driver_warning(self):
+        trace = exceptions.evidence(
+            "GPU image upload unavailable; using CPU (100 failures): bad allocation\n"
+            "---- Unhandled Exception: Stack Trace ----\n"
+            "/private/libopenshot.so Timeline::GetFrame + 0x15\n---- End of Stack Trace ----", "")
+        self.assertEqual(trace["upload_failures"], 100)
+        self.assertEqual(trace["stack"], ["libopenshot.so Timeline::GetFrame + 0x15"])
+
+    def test_opt_out_never_queues_recovery(self):
+        exceptions.previous_session = {"trace": {"vk_error": "VK_ERROR_DEVICE_LOST"}}
+        sentry.configure_system({"send_metrics": False}, Mock(OPENSHOT_VERSION_FULL="1.3.0"))
+        sentry.report_previous_session()
+        sentry.sdk.capture_event.assert_not_called()
+
+    def test_native_installed_before_python_even_when_already_enabled(self):
+        order = []
+        native = Mock()
+        native.InstallCrashHandler.side_effect = lambda path: order.append("native")
+        handler = exceptions.faulthandler
+        handler.is_enabled.return_value = True
+        handler.disable.side_effect = lambda: order.append("disable")
+        handler.enable.side_effect = lambda **kwargs: order.append("python")
+        with patch.object(exceptions, "_fault_log", None):
+            exceptions.install_handlers(self.root, native)
+            self.addCleanup(exceptions._fault_log.close)
+            self.assertEqual(order, ["disable", "native", "python"])
+            handler.enable.assert_called_once_with(file=exceptions._fault_log, all_threads=True)
+
+    def test_windows_fault_includes_both_stacks_without_absolute_addresses(self):
+        self.launch()
+        (self.root / "native-fault.log").write_text(
+            "Exception=0xc0000005\nThread=703\nInstruction=FEEDABCD\nAccess=1\n"
+            "FaultAddress=DEADBEEF\ndriver.dll+0x1a9\nlibopenshot.dll+0x324\n")
+        (self.root / "python-fault.log").write_text(
+            'Windows fatal exception: access violation\n  File "C:\\private\\video_widget.py", line 52 in paintGL\n')
+        self.launch()
+        sentry._pending = exceptions.previous_session
+        sentry.report_previous_session()
+        event = sentry.sdk.capture_event.call_args[0][0]
+        trace = event["contexts"]["previous_session"]
+        self.assertEqual(trace["python_stack"], ["video_widget.py:52 in paintGL"])
+        self.assertEqual(trace["fault_thread"], "703")
+        self.assertEqual(event["tags"]["exception_code"], "0xc0000005")
+        self.assertEqual(event["tags"]["access"], "write")
+        self.assertIn("driver.dll+0x1a9", event["fingerprint"])
+        frames = event["exception"]["values"][0]["stacktrace"]["frames"]
+        self.assertEqual(frames[0]["function"], "libopenshot.dll+0x324")
+        for value in ("private", "FEEDABCD", "DEADBEEF"):
+            self.assertNotIn(value, json.dumps(event))
+        self.assertIn("DEADBEEF", (self.root / "previous-session.log").read_text())
+        self.assertEqual(exceptions.recovery_category(trace), "native-crash")
+        self.assertEqual(exceptions.recovery_category({}), "unexpected-shutdown")
+
+    def test_posix_native_frames_are_sanitized(self):
+        trace = exceptions.native_evidence(
+            "Signal=11\nThread=900\n/private/libc.so.6(raise+0x10) [0x701a]\n"
+            "/private/libdriver.so(+0xd34)[0x8001]\n"
+            "/private/libopenshot.so.34(Render+0x41) [0x9981]\n")
+        self.assertEqual(trace["signal"], "11")
+        self.assertEqual(sentry._native_signature(trace["stack"]), "libdriver.so+0xd34")
+        self.assertNotIn("private", str(trace))
+        self.assertNotIn("0x8001", str(trace))
+        mac = exceptions.native_evidence("0  libopenshot.dylib  0x004430d0 Render + 12\n")
+        self.assertEqual(mac["stack"], ["libopenshot.dylib!Render+12"])

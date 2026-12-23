@@ -185,6 +185,11 @@ def main():
     # Create paths before importing modules which initialize the file logger.
     info.setup_userdirs()
 
+    # Capture the old session before native logging opens a new one. GPU
+    # debug switches are cached on first use by the presenter and video widget.
+    from classes import exceptions
+    import openshot
+    exceptions.begin_session(info.USER_PATH, QtCore, openshot)
     from classes import logger_libopenshot
     logger_libopenshot.configure(initialize=True)
 

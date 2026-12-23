@@ -8,7 +8,7 @@ from pathlib import Path
 from qt_api import QEvent, QObject, QTimer
 from qt_api import QAction, QDialog, QDockWidget
 
-from classes import info
+from classes import info, log_config
 from classes.app import get_app
 from classes.logger import log
 
@@ -61,7 +61,10 @@ class UiTraceRecorder(QObject):
         self.enabled = False
 
         updates_path, selections_path, events_path = self._resolve_paths()
-        if not updates_path and not selections_path and not events_path:
+        # In recovery mode route identifiers to the rotating UI log. Never
+        # turn on JSONL recording of project values or window titles implicitly.
+        self.recovery = log_config.recovery
+        if not self.recovery and not updates_path and not selections_path and not events_path:
             return
 
         try:
@@ -80,10 +83,10 @@ class UiTraceRecorder(QObject):
                 self._selection_connected = True
             if self._events_handle and self._trace_actions:
                 self._connect_actions()
-            if self._events_handle and self._trace_dialogs:
+            if (self._events_handle or self.recovery) and self._trace_dialogs:
                 get_app().installEventFilter(self)
                 self._dialog_filter_installed = True
-            if self._events_handle and self._trace_docks:
+            if (self._events_handle or self.recovery) and self._trace_docks:
                 self._connect_docks()
             if self._events_handle and self._trace_cache:
                 self._start_cache_timer()
@@ -263,8 +266,10 @@ class UiTraceRecorder(QObject):
         return _slot
 
     def _on_dock_visibility_changed(self, dock, visible):
-        if self._events_handle is None or self._closed:
+        if (self._events_handle is None and not self.recovery) or self._closed:
             return
+        if self.recovery:
+            log.debug("UI dock %s visible=%s floating=%s", dock.objectName(), visible, dock.isFloating())
         payload = self._event_base("dock_visibility")
         payload.update(
             {
@@ -277,7 +282,7 @@ class UiTraceRecorder(QObject):
         self._write_event(payload)
 
     def eventFilter(self, obj, event):
-        if self._closed or not self._trace_dialogs or self._events_handle is None:
+        if self._closed or not self._trace_dialogs or (self._events_handle is None and not self.recovery):
             return False
         try:
             if isinstance(obj, QDialog):
@@ -319,6 +324,8 @@ class UiTraceRecorder(QObject):
         self._dialog_connections[key] = slots
 
     def _emit_dialog(self, phase, dialog, result=None):
+        if self.recovery:
+            log.debug("UI dialog %s %s", dialog.__class__.__name__, phase)
         payload = self._event_base("dialog_lifecycle")
         payload.update(
             {

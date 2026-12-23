@@ -116,11 +116,11 @@ A log is a text file that records what OpenShot is doing, along with warnings
 and errors. These files can help the support team understand a problem, even
 when you do not see an error message on screen.
 
-OpenShot keeps two log files in the ``.openshot_qt`` folder inside your home
+OpenShot keeps two main log files in the ``.openshot_qt`` folder inside your home
 folder. On Linux and macOS, this location is written as ``~/.openshot_qt/``.
 The folder may be hidden in your file manager.
 
-.. list-table:: The two log files
+.. list-table:: Main log files
    :header-rows: 1
    :widths: 25 75
 
@@ -135,9 +135,38 @@ The folder may be hidden in your file manager.
        and builds the pictures and sound used in previews and exported videos.
        Detailed engine logging can help investigate playback and export problems.
 
-These files record different parts of the same application. When reporting a
-problem, include both files if available. You do not need to understand every
-line yourself.
+.. _crash_reporting_ref:
+
+After a crash
+^^^^^^^^^^^^^
+
+**Reopen OpenShot.** It saves recent log messages from the last session in
+``previous-session.log``. It also switches both main logs from the usual
+**Info** level to **Debug**. This adds details about your actions in the
+editor, video playback, and your graphics card.
+
+If OpenShot crashes again, detailed logging continues the next time you
+open it. After you close OpenShot normally, the next launch uses your
+usual settings. You do not need to change any preferences.
+
+If you contact support, describe what you were doing just before the crash.
+Save a copy of ``previous-session.log`` and both main logs. Review them for
+private details, such as file names and folder paths, before sharing them.
+
+What gets shared?
+^^^^^^^^^^^^^^^^^
+
+You can turn **Send Anonymous Metrics and Errors** on or off in
+**Edit → Preferences → Advanced**. When sharing is on:
+
+* **Sentry** may receive a report the next time you open OpenShot. It can
+  include your OpenShot version, operating system, graphics card and driver,
+  recent actions, and where OpenShot stopped working.
+* **Google Analytics** receives a short error category, whether the error
+  was fatal, and basic version and system information.
+
+Your log files, projects, and media stay on your computer. You can still
+use the logs to troubleshoot a problem with sharing turned off.
 
 Choose which part of OpenShot to log
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -198,11 +227,12 @@ To collect both types of detail together:
    openshot-qt --debug-ui --debug-engine
 
 Repeat the steps that cause the problem, then close OpenShot and collect the
-logs. These arguments do not change your saved preferences. Starting OpenShot
-normally returns to your usual logging settings.
+logs. These arguments do not change your saved preferences. After a normal exit,
+OpenShot returns to your usual logging settings on the next launch.
 
 ``openshot-qt.log`` starts a new file when it reaches about 25 MB and keeps
-three older copies. ``libopenshot.log`` keeps growing as messages are added.
+three older copies. During automatic debug logging after a crash, OpenShot
+also starts a new ``libopenshot.log`` at about 25 MB and keeps one older copy.
 After saving any logs you need, you can remove old log files while OpenShot
 is closed.
 
@@ -288,8 +318,9 @@ in its file for one launch:
    LIBOPENSHOT_LOG_FILE_LEVEL=debug openshot-qt
 
 If settings overlap, command-line options take priority, followed by environment
-variables, then Preferences, then the normal defaults. Each control only affects
-the output it describes: ``--debug`` does not override the engine preference.
+variables, temporary logging after a crash, Preferences, and the normal
+defaults. Each control only affects the output it describes. For example,
+``--debug`` does not override the engine preference.
 Temporary overrides do not change your saved preferences. Hover over either
 checkbox to see whether another setting is controlling that log file.
 

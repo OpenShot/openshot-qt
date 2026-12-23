@@ -86,8 +86,8 @@ METRIC_QUEUE_MAX = 100
 METRIC_CONNECT_TIMEOUT = http_client.DEFAULT_CONNECT_TIMEOUT
 METRIC_READ_TIMEOUT = 3
 
-# Queue for metrics (incase things are disabled... just queue it up
-# incase the user enables metrics later
+# GA4 Measurement Protocol allows at most 25 events per request.
+GA4_BATCH_SIZE = 25
 metric_queue = []
 metric_queue_lock = threading.Lock()
 metric_worker_active = False
@@ -126,10 +126,26 @@ def _build_event(name, extra_params=None):
     }
 
 
+def _schedule_metric(event):
+    if s.get("send_metrics"):
+        QTimer.singleShot(0, partial(send_metric, event))
+
+
+def apply_reporting_preference():
+    """Apply consent changes from either the welcome screen or Preferences."""
+    from classes import sentry
+    if s.get("send_metrics"):
+        sentry.init_tracing()
+    else:
+        with metric_queue_lock:
+            metric_queue.clear()
+        sentry.disable_tracing()
+
+
 def track_metric_screen(screen_name):
     """Track a GUI screen being shown"""
     event = _build_event("screen_view", {"screen_name": screen_name})
-    QTimer.singleShot(0, partial(send_metric, event))
+    _schedule_metric(event)
 
 
 def track_metric_event(event_action, event_label, event_category="General", event_value=0):
@@ -143,7 +159,7 @@ def track_metric_event(event_action, event_label, event_category="General", even
             "value": event_value,
         },
     )
-    QTimer.singleShot(0, partial(send_metric, event))
+    _schedule_metric(event)
 
 
 def track_metric_error(error_name, is_fatal=False):
@@ -155,27 +171,27 @@ def track_metric_error(error_name, is_fatal=False):
             "fatal": 1 if is_fatal else 0,
         },
     )
-    QTimer.singleShot(0, partial(send_metric, event))
+    _schedule_metric(event)
+
+
+def track_recovery(trace):
+    """Only the coarse category and severity leave this function."""
+    from classes.exceptions import recovery_category
+    category = recovery_category(trace)
+    track_metric_error(category, category != "unexpected-shutdown")
 
 
 def track_metric_session(is_start=True):
     """Track application session start/end."""
     event_name = "session_start" if is_start else "session_end"
     event = _build_event(event_name, {"screen_name": "launch-app" if is_start else "close-app"})
-    QTimer.singleShot(0, partial(send_metric, event))
+    _schedule_metric(event)
 
 
 def send_metric(event):
     """Send anonymous GA4 Measurement Protocol events over HTTP."""
     global metric_worker_active
 
-    # Add to queue and *maybe* send if the user allows it
-    with metric_queue_lock:
-        metric_queue.append(event)
-        if len(metric_queue) > METRIC_QUEUE_MAX:
-            metric_queue.pop(0)
-
-    # Check if the user wants to send metrics and errors
     if not s.get("send_metrics"):
         return
     if not GA4_MID or not GA4_MPS:
@@ -183,6 +199,9 @@ def send_metric(event):
         return
 
     with metric_queue_lock:
+        metric_queue.append(event)
+        if len(metric_queue) > METRIC_QUEUE_MAX:
+            metric_queue.pop(0)
         if metric_worker_active:
             return
         metric_worker_active = True
@@ -197,12 +216,14 @@ def _send_metric_worker():
 
     while True:
         with metric_queue_lock:
+            if not s.get("send_metrics"):
+                metric_queue.clear()
             if not metric_queue:
                 metric_worker_active = False
                 return
 
-            events_to_send = list(metric_queue)
-            metric_queue.clear()
+            events_to_send = metric_queue[:GA4_BATCH_SIZE]
+            del metric_queue[:GA4_BATCH_SIZE]
 
         url = "%s?measurement_id=%s&api_secret=%s" % (
             GA4_ENDPOINT,
@@ -236,6 +257,10 @@ def _requeue_metrics(events):
     global metric_worker_active
 
     with metric_queue_lock:
+        if not s.get("send_metrics"):
+            metric_queue.clear()
+            metric_worker_active = False
+            return
         metric_queue[:0] = events
         if len(metric_queue) > METRIC_QUEUE_MAX:
             del metric_queue[:-METRIC_QUEUE_MAX]
