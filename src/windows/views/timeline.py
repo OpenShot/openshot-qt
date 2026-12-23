@@ -2036,11 +2036,14 @@ class TimelineView(updates.UpdateInterface, ViewClass):
         Volume_None.triggered.connect(partial(self.Volume_Triggered, MenuVolume.NONE, clip_ids))
         Volume_Menu.addSeparator()
 
-        Vol_Level_Menu = StyledContextMenu(title=_("Level"), parent=self)
-        for level in reversed(range(0, 140, 10)):
-            vol_action = Vol_Level_Menu.addAction(_("Level {level}%").format(level=level))
-            vol_action.triggered.connect(partial(self.Volume_Triggered, MenuVolume.LEVEL, clip_ids, "Entire Clip", level))
-        Volume_Menu.addMenu(Vol_Level_Menu)
+        for position, label in (("Start of Clip", _("Start of Clip")),
+                                ("End of Clip", _("End of Clip")),
+                                ("Entire Clip", _("Entire Clip"))):
+            level_menu = StyledContextMenu(title=label, parent=self)
+            for level in range(130, -1, -10):
+                vol_action = level_menu.addAction(_("Level {level}%").format(level=level))
+                vol_action.triggered.connect(partial(self.Volume_Triggered, MenuVolume.LEVEL, clip_ids, position, level))
+            Volume_Menu.addMenu(level_menu)
 
         Volume_Menu.addSeparator()
 
@@ -3603,8 +3606,13 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                     clip.data['volume'] = {"Points": [json.loads(openshot.Point(1, 1.0, openshot.BEZIER).Json())]}
 
                 elif action == MenuVolume.LEVEL:
-                    # Replace entire volume curve with a flat keyframe at the chosen level
-                    clip.data['volume'] = {"Points": [json.loads(openshot.Point(1, float(level) / 100.0, openshot.BEZIER).Json())]}
+                    frame = {"Start of Clip": start_of_clip, "End of Clip": end_of_clip}.get(position, 1)
+                    point = json.loads(openshot.Point(frame, float(level) / 100.0, openshot.BEZIER).Json())
+                    if position == "Entire Clip":
+                        clip.data["volume"] = {"Points": [point]}
+                    else:
+                        self.AddPoint(clip.data["volume"], point)
+                        clip.data["volume"]["Points"].sort(key=lambda p: p["co"]["X"])
 
                 elif action in [MenuVolume.FADE_IN_FAST, MenuVolume.FADE_IN_SLOW]:
                     fade_in_zone_end = min(start_of_clip + (3.0 * fps_float), end_of_clip)

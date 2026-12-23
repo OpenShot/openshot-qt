@@ -3048,6 +3048,25 @@ class TimelineHelperTests(unittest.TestCase):
             clip.data["time"]["Points"],
         )
 
+    def test_volume_levels_on_trimmed_clip_preserve_other_points_until_entire_clip(self):
+        helper = self.make_time_helper()
+        volume = {"Points": [{"co": {"X": x, "Y": 1.0}} for x in (1, 25, 49)]}
+        clip = types.SimpleNamespace(id="C1", data={"id": "C1", "start": 1.0, "end": 3.0, "volume": volume})
+        app = types.SimpleNamespace(project={"fps": {"num": 24, "den": 1}},
+                                    updates=types.SimpleNamespace(transaction_id=None))
+        with ExitStack() as stack:
+            stack.enter_context(patch.object(self.timeline_module.Clip, "get", return_value=clip))
+            stack.enter_context(patch.object(self.timeline_module, "get_app", return_value=app))
+            for position, level, expected in (
+                ("Start of Clip", 50, [(1, 1), (25, 0.5), (49, 1)]),
+                ("End of Clip", 0, [(1, 1), (25, 0.5), (49, 1), (73, 0)]),
+                ("Entire Clip", 120, [(1, 1.2)]),
+            ):
+                self.timeline_module.TimelineView.Volume_Triggered(
+                    helper, self.timeline_module.MenuVolume.LEVEL, [clip.id], position, level)
+                points = clip.data["volume"]["Points"]
+                self.assertEqual([(p["co"]["X"], round(p["co"]["Y"], 6)) for p in points], expected)
+
     def test_volume_triggered_refreshes_waveforms_for_visible_waveform_clips(self):
         helper = self.make_time_helper()
         clip = types.SimpleNamespace(
