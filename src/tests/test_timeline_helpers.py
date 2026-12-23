@@ -8085,6 +8085,7 @@ class TimelineHelperTests(unittest.TestCase):
         ensured_layers = []
         app = types.SimpleNamespace(
             clipboard=clipboard_stub,
+            project={"fps": {"num": 30, "den": 1}},
             updates=types.SimpleNamespace(transaction_id=None),
             window=types.SimpleNamespace(ensure_tracks_for_layers=lambda layers: ensured_layers.extend(layers)),
         )
@@ -8150,6 +8151,7 @@ class TimelineHelperTests(unittest.TestCase):
         ensured_layers = []
         app = types.SimpleNamespace(
             clipboard=clipboard_stub,
+            project={"fps": {"num": 30, "den": 1}},
             updates=types.SimpleNamespace(transaction_id=None),
             window=types.SimpleNamespace(ensure_tracks_for_layers=lambda layers: ensured_layers.extend(layers)),
         )
@@ -8218,6 +8220,7 @@ class TimelineHelperTests(unittest.TestCase):
         ensured_layers = []
         app = types.SimpleNamespace(
             clipboard=clipboard_stub,
+            project={"fps": {"num": 30, "den": 1}},
             updates=types.SimpleNamespace(transaction_id=None),
             window=types.SimpleNamespace(
                 track_stack_from=lambda layer, count: [1000000, 500000, 250000][:count],

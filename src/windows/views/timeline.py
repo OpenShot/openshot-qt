@@ -377,7 +377,10 @@ class TimelineView(updates.UpdateInterface, ViewClass):
 
                 left_most_position = min(obj.data.get("position", 0.0) for obj in objects)
                 top_most_layer = max(obj.data.get("layer", 0) for obj in objects)
-                position_diff = target_position - left_most_position
+                # Align the group once. Whole-frame drags preserve any fractional
+                # frame introduced by pasting at the mouse position.
+                fps = get_app().project.get("fps")
+                target_position = round(target_position * fps["num"] / fps["den"]) * fps["den"] / fps["num"]
                 layer_diff = target_layer - top_most_layer if target_layer != -1 else 0
                 layer_map = {}
                 if target_layer != -1:
@@ -402,7 +405,7 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                         # Keep its reader and style curves, including animated overrides.
                         asset = save_text_asset(obj.data["direct_text"])
                         obj.data["file_id"] = asset.id
-                    obj.data["position"] = obj.data.get("position", 0.0) + position_diff
+                    obj.data["position"] = target_position + (obj.data.get("position", 0.0) - left_most_position)
                     old_layer = obj.data.get("layer", 0)
                     try:
                         old_layer_key = int(old_layer)
