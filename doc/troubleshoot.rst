@@ -195,7 +195,7 @@ it stopped.
 * ``python-fault.log`` records details from the editor.
 * ``native-fault.log`` records details from the video engine and other libraries.
 
-When you reopen OpenShot, it copies recent crash details into the matching
+When you reopen OpenShot, it copies the contents of each fault log into the matching
 ``.log.1`` files and resets the temporary files. It's normal for them to be
 empty. You can usually leave these temporary files alone.
 

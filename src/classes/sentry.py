@@ -261,7 +261,7 @@ def _native_signature(stack):
     for frame in stack:
         if re.search(r"(?:!|::)(?:raise|pthread_kill|__pthread_kill|abort|printStackTrace|abortHandler)\b", frame):
             continue
-        if re.match(r"^(?:libc[.-]|libpthread[.-]|libsystem_|libpython|python[\d.]*[!+]|libffi[.-])", frame):
+        if re.match(r"^(?:libc[.-]|libpthread[.-]|libsystem_|libpython|python[\d.]*(?:[!+]|$)|libffi[.-])", frame):
             continue
         if frame.startswith(("???", "0x")):
             continue
@@ -291,7 +291,7 @@ def report_previous_session():
         signature = _native_signature(trace.get("stack", []))
     elif trace.get("python_stack"):
         kind = "Python fault"
-        signature = trace["python_stack"][0]
+        signature = "{filename}:{lineno} in {function}".format(**trace["python_stack"][0])
     elif trace.get("vk_error"):
         kind = trace["vk_error"]
     elif "upload_failures" in trace:
@@ -317,10 +317,14 @@ def report_previous_session():
         tags["simulated_crash"] = "true"
         tags["crash_mode"] = trace["simulation"]
         event["fingerprint"] = ["openshot-simulated-crash", trace["simulation"]]
+    frames = []
     if trace.get("stack"):
         # Sentry expects oldest frame first. Keep the Python thread dump as
         # supporting context: the failing native thread may have no Python frame.
         frames = [{"function": frame, "platform": "native"} for frame in reversed(trace["stack"])]
+    elif trace.get("python_stack"):
+        frames = list(reversed(trace["python_stack"]))
+    if frames:
         event["exception"] = {"values": [{
             "type": kind, "value": summary, "stacktrace": {"frames": frames},
             "mechanism": {"type": "openshot.recovery", "handled": False},

@@ -146,7 +146,7 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(event["tags"]["vk_error"], "VK_ERROR_DEVICE_LOST")
         trace = event["contexts"]["previous_session"]
         self.assertEqual(trace["ui_actions"], ["actionPlay"])
-        self.assertEqual(trace["python_stack"], ["editor.py:48 in play"])
+        self.assertEqual(trace["python_stack"], [{"filename": "editor.py", "lineno": 48, "function": "play"}])
         self.assertIn("vkQueueSubmit begin", trace["gpu_steps"])
         for value in ("aaa111", "bbb222", "private", "video.mp4", "09:10:11"):
             self.assertNotIn(value, json.dumps(event))
@@ -194,7 +194,7 @@ class RecoveryTests(unittest.TestCase):
         sentry.report_previous_session()
         event = sentry.sdk.capture_event.call_args[0][0]
         trace = event["contexts"]["previous_session"]
-        self.assertEqual(trace["python_stack"], ["video_widget.py:52 in paintGL"])
+        self.assertEqual(trace["python_stack"], [{"filename": "video_widget.py", "lineno": 52, "function": "paintGL"}])
         self.assertEqual(trace["fault_thread"], "703")
         self.assertEqual(event["tags"]["exception_code"], "0xc0000005")
         self.assertEqual(event["tags"]["access"], "write")
@@ -207,10 +207,63 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(exceptions.recovery_category(trace), "native-crash")
         self.assertEqual(exceptions.recovery_category({}), "unexpected-shutdown")
 
+    def test_complete_local_fault_logs_and_bounded_report(self):
+        self.launch()
+        for name, log, header in (
+                ("native", "libopenshot", b"Signal=11\ndriver.dll+0x123\n"),
+                ("python", "openshot-qt", b'  File "preview.py", line 42 in render\n')):
+            raw = header + b"\xff\r\n" + b"x" * exceptions._LOG_BYTES + b"private tail"
+            (self.root / (name + "-fault.log")).write_bytes(raw)
+            (self.root / (log + ".log")).write_bytes(b"original")
+        self.launch()
+        for name, log in (("native", "libopenshot"), ("python", "openshot-qt")):
+            raw = (self.root / (name + "-fault.log")).read_bytes()
+            self.assertEqual((self.root / (log + ".log.1")).read_bytes(), b"original\n" + raw + b"\n")
+        trace = exceptions.previous_session["trace"]
+        self.assertEqual(trace["stack"], ["driver.dll+0x123"])
+        self.assertEqual(trace["python_stack"][0]["function"], "render")
+        self.assertNotIn("private tail", json.dumps(trace))
+
+    def test_python_stack_selects_current_thread_before_limiting_frames(self):
+        text = ('Thread 0x11 (most recent call first):\n' + '  File "wait.py", line 1 in wait\n' * 30 +
+                'Current thread 0x22 (most recent call first):\n'
+                '  File "paint.py", line 9 in draw\n  File "ui/main.py", line 5 in main\n'
+                'Thread 0x33 (most recent call first):\n  File "other.py", line 1 in poll\n')
+        self.assertEqual([f["function"] for f in exceptions.python_frames(text)], ["draw", "main"])
+
+    def test_python_exception_has_structured_sentry_frames_in_call_order(self):
+        self.launch()
+        (self.root / "python-fault.log").write_text(
+            'Traceback (most recent call last):\n  File "first.py", line 1, in run\n'
+            'ValueError: previous exception\n'
+            'Traceback (most recent call last):\n  File "launch.py", line 4, in <module>\n'
+            '  File "/private/view.py", line 9, in draw\nRuntimeError: private details\n')
+        self.launch()
+        sentry._pending = exceptions.previous_session
+        sentry.report_previous_session()
+        event = sentry.sdk.capture_event.call_args[0][0]
+        frames = event["exception"]["values"][0]["stacktrace"]["frames"]
+        self.assertEqual(frames, [{"filename": "launch.py", "lineno": 4, "function": "<module>"},
+                                  {"filename": "view.py", "lineno": 9, "function": "draw"}])
+        self.assertIn("view.py:9 in draw", event["fingerprint"])
+        self.assertNotIn("private", json.dumps(event))
+
+    def test_incomplete_legacy_trace_does_not_capture_log_lines(self):
+        trace = exceptions.evidence("---- Unhandled Exception: Stack Trace ----\n???\n"
+                                    "Loading /private/movie.osp\nGPU presentation: VK_ERROR_DEVICE_LOST", "")
+        self.assertEqual(trace["vk_error"], "VK_ERROR_DEVICE_LOST")
+        self.assertNotIn("stack", trace)
+
+    def test_unsymbolized_frames_exclude_absolute_addresses(self):
+        trace = exceptions.native_evidence("/usr/bin/python3[0xdeadbeef]\n"
+                                           "0  OpenShot Video Editor  0x4000 0x3000 + 4096\n")
+        self.assertEqual(trace["stack"], ["python3", "OpenShot Video Editor+4096"])
+        self.assertEqual(sentry._native_signature(trace["stack"]), "OpenShot Video Editor+4096")
+
     def test_posix_native_frames_are_sanitized(self):
         trace = exceptions.native_evidence(
             "Signal=11\nThread=900\n/private/libc.so.6(raise+0x10) [0x701a]\n"
-            "/private/libdriver.so(+0xd34)[0x8001]\n"
+            "/private path/libdriver.so(+0xd34)[0x8001]\n"
             "/private/libopenshot.so.34(Render+0x41) [0x9981]\n")
         self.assertEqual(trace["signal"], "11")
         self.assertEqual(sentry._native_signature(trace["stack"]), "libdriver.so+0xd34")

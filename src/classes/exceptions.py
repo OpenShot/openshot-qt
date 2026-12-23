@@ -30,6 +30,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import threading
 
 from classes import log_config
@@ -60,22 +61,21 @@ def evidence(native, ui):
     details = {}
     steps = []
     stack = []
-    in_stack = False
     vulkan_uuid = None
     gl_ids = set()
+    # Ignore incomplete legacy blocks, which can run into unrelated log messages.
+    legacy, _, _ = native.rpartition("---- End of Stack Trace ----")
+    _, start, block = legacy.rpartition("---- Unhandled Exception: Stack Trace ----")
+    if start:
+        for line in block.splitlines()[1:25]:
+            symbol = re.split(r"[/\\]", line.strip())[-1]
+            symbol = re.sub(r"\s+\[0x[\da-fA-F]+\]$", "", symbol)
+            if symbol and symbol != "???":
+                stack.append(symbol[:240])
     for line in native.splitlines():
         line = re.sub(r"^\d{4}-\d\d-\d\d [\d:]+ \w+ \[\d+\] ", "", line).strip()
         method = re.match(r"^[A-Za-z_]\w*::\w+", line)
-        if "Unhandled Exception: Stack Trace" in line:
-            in_stack = True
-        elif "End of Stack Trace" in line:
-            in_stack = False
-        elif in_stack:
-            # Keep symbols and offsets, dropping directory components.
-            symbol = re.split(r"[/\\]", line)[-1]
-            if symbol and len(stack) < 24:
-                stack.append(symbol[:240])
-        elif line.startswith("GPU presentation Qt context: "):
+        if line.startswith("GPU presentation Qt context: "):
             for field in line.split(": ", 1)[1].split("; "):
                 key, _, value = field.partition("=")
                 if key in ("vendor", "renderer", "version", "OpenGL ES", "external memory", "external semaphore"):
@@ -170,19 +170,21 @@ def native_evidence(text):
             frames.append(line)
         else:
             # Linux backtrace_symbols_fd: /path/module(symbol+offset) [PC].
-            match = re.match(r"^(.+)\(([^()]*)\)\s*\[0x[\da-fA-F]+\]$", line)
+            match = re.match(r"^([\w.+-]+)(?:\(([^()]*)\))?\s*\[0x[\da-fA-F]+\]$", os.path.basename(line))
             if match:
-                module = os.path.basename(match[1])
-                symbol = match[2]
+                module = match[1]
+                symbol = match[2] or ""
                 if "CrashHandler" in symbol and "abortHandler" in symbol:
                     continue
-                if re.fullmatch(r"[\w.+-]+", module) and re.fullmatch(r"[\w.+@$-]*", symbol):
+                if re.fullmatch(r"[\w.+@$-]*", symbol):
                     frames.append(module + ("!" if symbol and not symbol.startswith("+") else "") + symbol)
                 continue
             # Darwin: index, image, PC, symbol, decimal offset.
-            match = re.match(r"^\s*\d+\s+([\w.+-]+)\s+0x[\da-fA-F]+\s+([\w.$]+) \+ (\d+)$", line)
+            match = re.match(r"^\s*\d+\s+([\w .+-]+?)\s+0x[\da-fA-F]+\s+([\w.$]+) \+ (\d+)$", line)
             if match:
-                frames.append(f"{match[1]}!{match[2]}+{match[3]}")
+                # A stripped image may report its absolute base instead of a symbol.
+                symbol = "" if match[2].startswith("0x") else "!" + match[2]
+                frames.append(f"{match[1]}{symbol}+{match[3]}")
     if frames:
         result["stack"] = [frame[:240] for frame in frames[:48]]
     return result
@@ -208,6 +210,46 @@ def _read_marker():
     return {}
 
 
+def python_frames(text):
+    """Select one traceback, most recent frame first, without local paths."""
+    # faulthandler lists threads separately. Never mix their call stacks.
+    current = re.search(r"^Current thread\b", text, re.MULTILINE)
+    if current:
+        text = text[current.start():]
+    text = re.split(r"^Thread 0x", text, flags=re.MULTILINE, maxsplit=1)[0]
+    # For chained exceptions, the last traceback describes the final error.
+    _, traceback_header, text = text.rpartition("Traceback (most recent call last):")
+    frames = []
+    for line in text.splitlines():
+        match = re.match(r'^\s*File "([^"]+)", line (\d{1,9}),? in ([\w.<>]+)', line)
+        if match:
+            name = re.split(r"[/\\]", match[1])[-1]
+            if re.fullmatch(r"[\w .+-]+\.py", name):
+                frames.append({"filename": name, "lineno": int(match[2]), "function": match[3]})
+    if traceback_header:
+        frames.reverse()
+    return frames[:24]
+
+
+def _preserve_fault(source, destination):
+    """Append the entire original file locally, returning only a bounded sample."""
+    sample = b""
+    try:
+        with source.open("rb") as fault:
+            sample = fault.read(_LOG_BYTES)
+            if sample:
+                with destination.open("ab") as log:
+                    if os.path.samestat(os.fstat(fault.fileno()), os.fstat(log.fileno())):
+                        return sample.decode("utf-8", "replace")
+                    log.write(b"\n")
+                    log.write(sample)
+                    shutil.copyfileobj(fault, log)
+                    log.write(b"\n")
+    except OSError:
+        pass  # A failed append must not discard the diagnostic sample.
+    return sample.decode("utf-8", "replace")
+
+
 def _recover_session(root, native_log):
     """Collect the old session before any logs are reopened or overwritten."""
     data = _read_marker()
@@ -216,12 +258,12 @@ def _recover_session(root, native_log):
     trace = evidence(native, ui)
     if data.get("simulation") in ("cpp", "python", "abort"):
         trace["simulation"] = data["simulation"]
-    native_fault = session_tail(root / "native-fault.log")
+    native_fault = _preserve_fault(root / "native-fault.log", native_log)
+    fault = _preserve_fault(root / "python-fault.log", root / "openshot-qt.log")
     trace.update(native_evidence(native_fault))
-    fault = session_tail(root / "python-fault.log")
-    frames = re.findall(r'File "[^"\n]*[/\\]([\w.-]+\.py)", line (\d+),? in ([\w<>]+)', fault)
+    frames = python_frames(fault)
     if frames:
-        trace["python_stack"] = [f"{name}:{number} in {fn}" for name, number, fn in frames[:24]]
+        trace["python_stack"] = frames
 
     # A busy debug session can push adapter details out of the last 512 KiB.
     try:
@@ -234,14 +276,6 @@ def _recover_session(root, native_log):
     except OSError:
         pass
 
-    # Preserve local crash stacks before the fault handlers reset their files.
-    for path, stack in ((native_log, native_fault), (root / "openshot-qt.log", fault)):
-        if stack:
-            try:
-                with path.open("a", encoding="utf-8") as stream:
-                    stream.write("\n" + stack + "\n")
-            except OSError:
-                pass
     return {"trace": trace, "system": data.get("system", {})}
 
 
