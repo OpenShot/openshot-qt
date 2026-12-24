@@ -152,10 +152,10 @@ class ProfilesTreeView(QTreeView):
         self.columns = 7
         self.selected_profile_object = None
         self.last_inserted_row_index = None
-        self.model().rowsInserted.connect(self.on_rows_inserted)
 
-        # Refresh view
+        # Only select and scroll to profiles added after the initial load.
         self.profiles_model.update_model()
+        self.model().rowsInserted.connect(self.on_rows_inserted)
         QTimer.singleShot(50, self.refresh_view)
 
         # Resize columns (initial data)

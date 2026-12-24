@@ -123,7 +123,6 @@ class Profile(QDialog):
 
         # Connect signals
         self.txtProfileFilter.textChanged.connect(self.profileListView.refresh_view)
-        self.txtProfileFilter.textChanged.connect(self.profileListView.refresh_view)
         self.profileListView.FilterCountChanged.connect(self.profileCountChanged)
         self.profileListView.doubleClicked.connect(self.profileDoubleClick)
 

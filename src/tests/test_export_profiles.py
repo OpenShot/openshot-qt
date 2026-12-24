@@ -150,6 +150,46 @@ class ExportProfileTests(unittest.TestCase):
             self.assertEqual(unnamed.text(), 'popup search')
         dialog.deleteLater()
 
+    def test_profile_view_only_selects_insertions_after_initial_load(self):
+        from qt_api import QApplication
+        from windows.views import profiles_treeview
+        from windows.models import profiles_model
+
+        self.__class__.app = QApplication.instance() or QApplication([])
+        app = SimpleNamespace(_tr=lambda text: text, window=None)
+        ratio = SimpleNamespace(num=1, den=1)
+        info = SimpleNamespace(description="Test", width=640, height=480, fps=ratio,
+                               display_ratio=ratio, pixel_ratio=ratio, spherical=False)
+        profiles = [SimpleNamespace(Key=Mock(return_value=str(i)), info=info) for i in range(3)]
+        with patch.object(profiles_treeview, "get_app", return_value=app), \
+                patch.object(profiles_model, "get_app", return_value=app), \
+                patch.object(profiles_treeview, "QTimer"):
+            view = profiles_treeview.ProfilesTreeView(None, profiles[:2])
+            self.assertEqual(view.model().rowCount(), 2)
+            self.assertIsNone(view.get_profile())
+            view.profiles_model.update_or_insert_row(profiles[2])
+            self.assertIs(view.get_profile(), profiles[2])
+            view.deleteLater()
+
+    def test_preset_indexes_share_documents_and_reload_for_each_dialog(self):
+        with tempfile.TemporaryDirectory() as directory:
+            installed = Path(directory) / "installed"
+            user = Path(directory) / "user"
+            preset = "<export-option><type>Device</type><title>Phone</title></export-option>"
+            for folder in (installed, user):
+                folder.mkdir()
+                (folder / "phone.xml").write_text(preset)
+            with patch.object(self.export.info, "EXPORT_PRESETS_PATH", str(installed)), \
+                    patch.object(self.export.info, "USER_PRESETS_PATH", str(user)), \
+                    patch.object(self.export.xml, "parse", wraps=self.export.xml.parse) as parse:
+                types, titles = self.export.load_export_presets(str.upper)
+                self.assertEqual(parse.call_count, 2)
+                self.assertEqual(len(types["DEVICE"]), 2)
+                self.assertEqual(types["DEVICE"], titles["PHONE"])
+                (user / "phone.xml").write_text(preset.replace("Phone", "Tablet"))
+                _, titles = self.export.load_export_presets(str.upper)
+                self.assertEqual(set(titles), {"PHONE", "TABLET"})
+
     def test_missing_user_directory_still_loads_installed_profiles(self):
         with tempfile.TemporaryDirectory() as directory:
             installed = Path(directory) / "installed"
@@ -195,6 +235,7 @@ class ExportProfileTests(unittest.TestCase):
                     patch.object(self.export, "encoder_support", side_effect=lambda codec, **kwargs: encoder_support(codec, api, {}, **kwargs)), \
                     patch.object(self.export, "preferred_export_codec", side_effect=lambda candidates, **kwargs: preferred_export_codec(candidates, api, {}, **kwargs)), \
                     patch.object(self.export.log, "info") as log_info:
+                dialog.presets_by_type, dialog.presets_by_title = self.export.load_export_presets(str)
                 self.export.Export.cboSimpleProjectType_index_changed(dialog, project, 0)
                 self.assertEqual([target.itemText(n) for n in range(target.count())], ["CPU"])
                 details = log_info.call_args.args[1]
