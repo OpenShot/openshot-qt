@@ -1127,6 +1127,12 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         if _GPU_DEBUG:
             _trace_cpu_preview(self, "CPU delivery complete", image)
 
+    @pyqtSlot(QImage)
+    def gpu_fallback_image(self, image):
+        """Keep the CPU pixels for the paint already in progress."""
+        # Draw() is still on the stack. Avoid clearing it or requesting a repaint.
+        self.current_image = QImage(image)
+
     @pyqtSlot(int)
     def gpu_presented(self, frame_number):
         self.source_frame_number = frame_number
