@@ -283,6 +283,31 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         )
         return transform.mapRect(QRectF(0.0, 0.0, rect.width(), rect.height()))
 
+    def _group_screen_bounds(self, pairs, viewport, fps):
+        """Keep two recent bounds per clip so seeks can reuse both trim endpoints."""
+        # Most clips in a long selection are before or after the playhead.
+        # Keep only value types here, never borrowed native objects.
+        key = (get_app().updates.data_version, viewport.getRect(), self.pixel_ratio.ToFloat(), fps)
+        if key != getattr(self, "_group_bounds_key", None) or self.mouse_pressed:
+            self._group_bounds_key = key
+            self._group_bounds_cache = {}
+        cache = self._group_bounds_cache
+        bounds = None
+        for clip, obj in pairs:
+            frame = self._get_clip_frame_number(clip, fps)
+            recent = cache.get(clip.id)
+            if recent and recent[0] == frame:
+                rect = recent[1]
+            else:
+                if recent and recent[2] == frame:
+                    rect = recent[3]
+                else:
+                    rect, props = self._clip_rect(clip, obj, viewport, frame)
+                    rect = self._clip_screen_rect(rect, props)
+                cache[clip.id] = (frame, rect, recent[0] if recent else None, recent[1] if recent else None)
+            bounds = rect if bounds is None else bounds.united(rect)
+        return bounds
+
     def _effect_has_margin_box(self, raw_properties=None):
         """Return True when an effect exposes a left/top/right/bottom margin rectangle."""
         if raw_properties is not None:
@@ -413,6 +438,8 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         if QWidget.mouseGrabber() is self:
             self.releaseMouse()
         self.transforming_clip = None
+        self._group_bounds_key = None
+        self._group_bounds_cache = {}
         self.transforming_clips.clear()
         self.transforming_clip_objects.clear()
         self._distort_handles = []
@@ -784,25 +811,17 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
                 "origin_y": {"value": 0.5},
             }
 
-            # Collect selected clips and build union rect
-            clip_pairs = []
-            if self.transforming_clips and self.transforming_clip_objects:
-                clip_pairs = list(zip(self.transforming_clips, self.transforming_clip_objects))
-
             union_rect = None
             first_props = None
-            use_group_bounds = len(clip_pairs) > 1
-            for clip, obj in clip_pairs:
-                frame = self._get_clip_frame_number(clip, fps_float)
-                rect, props = self._clip_rect(clip, obj, viewport, frame)
-                if use_group_bounds:
-                    rect = self._clip_screen_rect(rect, props)
-                    props = default_props
-                if union_rect is None:
-                    union_rect = rect
-                    first_props = props
+            if self.transforming_clips and self.transforming_clip_objects:
+                pairs = zip(self.transforming_clips, self.transforming_clip_objects)
+                if len(self.transforming_clips) > 1:
+                    union_rect = self._group_screen_bounds(pairs, viewport, fps_float)
+                    first_props = default_props
                 else:
-                    union_rect = union_rect.united(rect)
+                    clip, obj = next(pairs)
+                    frame = self._get_clip_frame_number(clip, fps_float)
+                    union_rect, first_props = self._clip_rect(clip, obj, viewport, frame)
 
             self._distort_handles = []
             distort_mesh = False
@@ -3212,6 +3231,8 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         if not getattr(self, "watch_project", True):
             return
 
+        self._group_bounds_key = None
+        self._group_bounds_cache = {}
         action = getattr(get_app().updates, "last_action", None)
         if ((getattr(self, "_live_transform_clips", None)
              or getattr(self, "_live_transform_effects", None))
@@ -3227,8 +3248,15 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         # can delete or replace them, so resolve both sides by their Python IDs.
         timeline = self.win.timeline_sync.timeline
         clips, objects = [], []
+        refreshed = None
+        if refresh_project and len(self.transforming_clips) > 1:
+            refreshed = Clip.by_ids(item.id for item in self.transforming_clips)
         for selected in self.transforming_clips:
-            clip = Clip.get(id=selected.id) if refresh_project else selected
+            clip = selected
+            if refreshed is not None:
+                clip = refreshed.get(selected.id)
+            elif refresh_project:
+                clip = Clip.get(id=selected.id)
             obj = timeline.GetClip(selected.id)
             if clip and obj:
                 clips.append(clip)
@@ -3256,6 +3284,8 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
 
     def transformTriggered(self, clip_ids):
         """Handle the transform signal when it's emitted. Supports multiple clip IDs."""
+        self._group_bounds_key = None
+        self._group_bounds_cache = {}
         win = get_app().window
         need_refresh = False
 
@@ -3274,8 +3304,9 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         else:
             self.transforming_clips = []
             self.transforming_clip_objects = []
+            selected = Clip.by_ids(clip_ids) if len(clip_ids) > 1 else None
             for cid in clip_ids:
-                c = Clip.get(id=cid)
+                c = selected.get(cid) if selected is not None else Clip.get(id=cid)
                 co = win.timeline_sync.timeline.GetClip(cid)
                 if c and co:
                     self.transforming_clips.append(c)

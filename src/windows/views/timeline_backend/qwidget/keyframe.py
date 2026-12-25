@@ -412,7 +412,7 @@ class KeyframeMixin:
             result.append(marker)
         return result
 
-    def _build_clip_keyframes(self, rect, clip, view_state):
+    def _build_clip_keyframes(self, rect, clip, view_state, selection=None):
         if getattr(self, "_live_transform_drawing", False):
             preview = getattr(self.win, "videoPreview", None)
             clip = getattr(preview, "_live_transform_clips", {}).get(clip.id, clip)
@@ -439,9 +439,11 @@ class KeyframeMixin:
                 "show_outside": not bool(overrides.get("scale")),
             }
 
-        clip_selected = clip.id in getattr(self.win, "selected_clips", [])
+        if selection is None:
+            selection = (getattr(self.win, "selected_clips", []), self._selected_effect_ids())
+        selected_clips, selected_effect_ids_global = selection
+        clip_selected = clip.id in selected_clips
         effects = data.get("effects", []) if isinstance(data, dict) else []
-        selected_effect_ids_global = self._selected_effect_ids()
         effect_selected_ids = set()
         for eff in effects:
             if not isinstance(eff, dict):
@@ -561,8 +563,10 @@ class KeyframeMixin:
         state = self.geometry._current_view_state()
 
         markers = []
+        selection = (set(getattr(self.win, "selected_clips", [])), self._selected_effect_ids())
         for rect, clip, _selected in self.geometry.iter_clips(viewport=False):
-            markers.extend(self._build_clip_keyframes(rect, clip, state))
+            if clip.id in selection[0] or clip.data.get("effects"):
+                markers.extend(self._build_clip_keyframes(rect, clip, state, selection))
         for rect, tran, _selected in self.geometry.iter_transitions(viewport=False):
             markers.extend(self._build_transition_keyframes(rect, tran, state))
 

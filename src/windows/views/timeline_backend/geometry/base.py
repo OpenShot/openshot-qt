@@ -516,16 +516,22 @@ class GeometryBase:
 
     def update_item_rect(self, item, rect):
         """Replace cached rect for *item* if present."""
-        for entry in self.clip_entries:
-            if entry.obj.id == item.id:
-                entry.rect = QRectF(rect)
-                self._resort_clip_entries()
-                return
-        for entry in self.transition_entries:
-            if entry.obj.id == item.id:
-                entry.rect = QRectF(rect)
-                self._resort_transition_entries()
-                return
+        self.update_item_rects({item.id: rect})
+
+    def update_item_rects(self, rects):
+        """Apply a drag preview as one change to each spatial index."""
+        for entries, resort in (
+            (self.clip_entries, self._resort_clip_entries),
+            (self.transition_entries, self._resort_transition_entries),
+        ):
+            changed = False
+            for entry in entries:
+                rect = rects.get(entry.obj.id)
+                if rect is not None and entry.rect != rect:
+                    entry.rect = QRectF(rect)
+                    changed = True
+            if changed:
+                resort()
 
     # ------------------------------------------------------------------
     # Iteration helpers

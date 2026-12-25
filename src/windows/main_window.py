@@ -78,6 +78,7 @@ from classes.timeline import TimelineSync
 from classes.title_bar import HiddenTitleBar
 from classes.version import get_current_Version
 from themes.manager import ThemeName
+from windows.import_progress import run_batch
 from windows.models.effects_model import EffectsModel
 from windows.models.emoji_model import EmojisModel
 from windows.models.files_model import FilesModel
@@ -1116,17 +1117,10 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         def _on_files_selected(qurl_list):
             if not qurl_list:
                 return
-            app.setOverrideCursor(QCursor(Qt.WaitCursor))
-            try:
-                self._raise_project_files_dock_if_open()
-                self.files_model.process_urls(qurl_list)
-                self.refreshFilesSignal.emit()
-                # Selection alone does not move keyboard focus out of the
-                # widget which opened the import dialog.
-                if self.filesView.isVisible():
-                    self.filesView.setFocus(Qt.OtherFocusReason)
-            finally:
-                app.restoreOverrideCursor()
+            self._raise_project_files_dock_if_open()
+            self.files_model.process_urls(qurl_list)
+            if self.filesView.isVisible():
+                self.filesView.setFocus(Qt.OtherFocusReason)
 
         show_open_file_dialog(self, _("Import Files..."), recommended_path, "", _on_files_selected)
 
@@ -2897,6 +2891,54 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         # Refresh preview
         get_app().window.refreshFrameSignal.emit()
 
+    def run_structural_edits(self, steps, total, removed, collections, title):
+        """Release selected native objects before deletion and refresh views once."""
+        timeline = self.timeline
+        files = self.files_model if "files" in collections else None
+        edit_timeline = bool(collections & {"clips", "effects"})
+        if removed:
+            remaining = [item for item in self.selected_items if item["id"] not in removed]
+            if len(remaining) != len(self.selected_items):
+                self.selected_items = remaining
+                self.removeSelection(None, None)
+                self.selection_timer.stop()
+                self.show_property_timer.stop()
+                self.emit_selection_signal()
+                self.show_property_timeout()
+        if files is not None:
+            files._batch_import = True
+        try:
+            if edit_timeline:
+                timeline._batch_adding = True
+                self.IgnoreUpdates.emit(True, False)
+            run_batch(steps, total, title, cancellable=False)
+        finally:
+            if files is not None:
+                files._batch_import = False
+                self.resize_contents()
+                files.ModelRefreshed.emit()
+                files._rebuild_generation_placeholders()
+            if edit_timeline:
+                timeline._batch_adding = False
+                self.IgnoreUpdates.emit(False, False)
+                timeline.changed(None)
+
+    def _remove_timeline_items(self, ids, collection, locked_tracks):
+        app = get_app()
+        selected = set(ids)
+        targets = [item["id"] for item in app.project.get(collection)
+                   if item["id"] in selected and item.get("layer") not in locked_tracks]
+        if not targets:
+            return
+
+        def steps():
+            # Undo appends in reverse action order. Preserve the original stacking order.
+            for index, item_id in enumerate(reversed(targets)):
+                yield index
+                app.updates.delete([collection, {"id": item_id}])
+
+        self.run_structural_edits(steps(), len(targets), set(targets), {collection}, app._tr("Deleting"))
+
     def actionRemoveClip_trigger(self, checked=True, refresh=True):
         log.debug('actionRemoveClip_trigger')
 
@@ -2907,19 +2949,16 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
             created_transaction = True
 
         try:
-            # Loop through selected clips
-            for clip_id in json.loads(json.dumps(self.selected_clips)):
-                # Find matching file
-                clips = Clip.filter(id=clip_id)
-                clips = list(filter(lambda x: x.data.get("layer") not in locked_tracks, clips))
-                for c in clips:
-                    # Clear selected clips
-                    self.removeSelection(clip_id, "clip")
-                    self.emit_selection_signal()
-                    self.show_property_timeout()
-
-                    # Remove clip
-                    c.delete()
+            ids = self.selected_clips
+            if len(ids) > 1:
+                self._remove_timeline_items(ids, "clips", locked_tracks)
+            elif ids:
+                for item in Clip.filter(id=ids[0]):
+                    if item.data.get("layer") not in locked_tracks:
+                        self.removeSelection(ids[0], "clip")
+                        self.emit_selection_signal()
+                        self.show_property_timeout()
+                        item.delete()
         finally:
             if created_transaction:
                 get_app().updates.transaction_id = None
@@ -3075,19 +3114,16 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
             created_transaction = True
 
         try:
-            # Loop through selected clips
-            for tran_id in json.loads(json.dumps(self.selected_transitions)):
-                # Find matching file
-                transitions = Transition.filter(id=tran_id)
-                transitions = list(filter(lambda x: x.data.get("layer") not in locked_tracks, transitions))
-                for t in transitions:
-                    # Clear selected clips
-                    self.removeSelection(tran_id, "transition")
-                    self.emit_selection_signal()
-                    self.show_property_timeout()
-
-                    # Remove transition
-                    t.delete()
+            ids = self.selected_transitions
+            if len(ids) > 1:
+                self._remove_timeline_items(ids, "effects", locked_tracks)
+            elif ids:
+                for item in Transition.filter(id=ids[0]):
+                    if item.data.get("layer") not in locked_tracks:
+                        self.removeSelection(ids[0], "transition")
+                        self.emit_selection_signal()
+                        self.show_property_timeout()
+                        item.delete()
         finally:
             if created_transaction:
                 get_app().updates.transaction_id = None
@@ -4510,7 +4546,7 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         """ Always update the property view when we seek to a new position """
         # Notify properties dialog
         if self.propertyTableView:
-            self.propertyTableView.select_frame(frame)
+            self.propertyTableView.select_frame(frame, seeking=True)
 
     def moveEvent(self, event):
         """ Move tutorial dialogs also (if any)"""
@@ -5108,12 +5144,7 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         if not urls:
             return False
 
-        try:
-            get_app().setOverrideCursor(QCursor(Qt.WaitCursor))
-            self.files_model.process_urls(urls)
-        finally:
-            get_app().restoreOverrideCursor()
-
+        self.files_model.process_urls(urls)
         return True
 
     def _timeline_keyboard(self, method, *args):

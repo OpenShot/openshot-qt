@@ -26,6 +26,7 @@
  """
 
 import math
+from bisect import bisect_left
 
 from classes.app import get_app
 
@@ -36,6 +37,7 @@ class SnapHelper:
     def __init__(self, widget, geometry):
         self.widget = widget
         self.geometry = geometry
+        self._drag_edges = None
 
     # ---- Helpers -----------------------------------------------------
     def _h_offset(self) -> float:
@@ -84,6 +86,8 @@ class SnapHelper:
         If *labels* is provided, only the specified keys are removed.
         """
 
+        if labels is None:
+            self._drag_edges = None
         active = getattr(self.widget, "_snap_active_targets", None)
         if not isinstance(active, dict):
             return
@@ -322,7 +326,19 @@ class SnapHelper:
         if not hasattr(bbox, "x"):
             return delta_sec
 
-        targets = self._target_edges_px(viewport=False)
+        # Only the ignored items move during a clip drag. Keep the other
+        # edges in timeline coordinates so scrolling needs no new scan.
+        indexed = bool(getattr(self.widget, "dragging_items", None)) and not getattr(
+            self.widget, "_snap_keyframe_seconds", None)
+        if indexed:
+            key = (self.widget._drag_transaction_id, id(self.geometry._view_context),
+                   pps, self.widget.track_name_width, self.widget.current_frame,
+                   self._project_duration(), frozenset(self.widget._snap_ignore_ids))
+            if self._drag_edges is None or self._drag_edges[0] != key:
+                self._drag_edges = key, sorted(self._target_edges_px(viewport=False))
+            targets = self._drag_edges[1]
+        else:
+            targets = self._target_edges_px(viewport=False)
         if not targets:
             self.reset(["drag-left", "drag-right"])
             return delta_sec
@@ -337,8 +353,12 @@ class SnapHelper:
 
         chosen = None
         for label, current_px in current_positions:
+            candidates = targets
+            if indexed:
+                index = bisect_left(targets, current_px)
+                candidates = targets[max(0, index - 1):index + 1]
             diff, target, reused, tolerance = self._diff_to_target(
-                label, current_px, snap_px, targets, active
+                label, current_px, snap_px, candidates, active
             )
             if diff is None:
                 continue

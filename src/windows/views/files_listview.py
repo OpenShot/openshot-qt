@@ -32,7 +32,7 @@ import uuid
 from qt_api import QSize, Qt, QPoint
 from qt_api import clear_override_cursor
 from qt_api import modifiers_has
-from qt_api import QDrag, QCursor, QPixmap, QPainter, QIcon, QColor, QFontMetrics
+from qt_api import QDrag, QTimer, QPixmap, QPainter, QIcon, QColor, QFontMetrics
 from qt_api import (
     QListView, QAbstractItemView, QItemSelectionModel,
     QStyledItemDelegate, QStyleOptionViewItem, QStyle,
@@ -89,6 +89,7 @@ class FilesListProgressDelegate(QStyledItemDelegate):
         paint_media_overlay(painter, deco_rect, media_type)
 
         file_id = source_index.sibling(source_index.row(), 5).data(Qt.DisplayRole)
+        self.view.files_model.request_thumbnail(file_id)
         queue = getattr(self.view.win, "generation_queue", None)
         generation_badge = None
         if file_id and queue:
@@ -418,17 +419,9 @@ class FilesListView(QListView):
             event.reject()
             return
         event.accept()
-        # Use try/finally so we always reset the cursor
-        try:
-            # Set cursor to waiting
-            get_app().setOverrideCursor(QCursor(Qt.WaitCursor))
-
-            qurl_list = event.mimeData().urls()
-            log.info("Processing drop event for {} urls".format(len(qurl_list)))
-            self.files_model.process_urls(qurl_list)
-        finally:
-            # Restore cursor
-            get_app().restoreOverrideCursor()
+        urls = event.mimeData().urls()
+        # Release the native drag before opening progress or sequence dialogs.
+        QTimer.singleShot(0, lambda: self.files_model.process_urls(urls))
 
     # Pass file add requests to the model
     def add_file(self, filepath):

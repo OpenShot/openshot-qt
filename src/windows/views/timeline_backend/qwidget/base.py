@@ -32,10 +32,12 @@ from functools import partial
 from types import SimpleNamespace
 
 import openshot
+from windows.import_progress import BULK_COUNT, run_timeline_add
 from qt_api import Qt, QRectF, QSize, QTimer, QPointF, QByteArray, pyqtSignal, pyqtSlot, QObject, QMetaMethod
 from qt_api import QtCore
 from qt_api import (
     QApplication,
+    QMessageBox,
     QPainter,
     QCursor,
     QIcon,
@@ -708,24 +710,13 @@ class TimelineWidgetBase(RazorMixin, QWidget):
 
     def _furthest_timeline_edge(self):
         furthest = 0.0
-        for clip in Clip.filter():
-            data = clip.data if isinstance(clip.data, dict) else {}
-            position = float(data.get("position", 0.0) or 0.0)
-            start = float(data.get("start", 0.0) or 0.0)
-            end = float(data.get("end", start) or start)
-            duration = max(0.0, end - start)
-            finish = position + duration
-            if finish > furthest:
-                furthest = finish
-        for tran in Transition.filter():
-            data = tran.data if isinstance(tran.data, dict) else {}
-            position = float(data.get("position", 0.0) or 0.0)
-            start = float(data.get("start", 0.0) or 0.0)
-            end = float(data.get("end", start) or start)
-            duration = max(0.0, end - start)
-            finish = position + duration
-            if finish > furthest:
-                furthest = finish
+        project = get_app().project
+        for collection in ("clips", "effects"):
+            for data in project.get(collection) or []:
+                position = float(data.get("position", 0.0) or 0.0)
+                start = float(data.get("start", 0.0) or 0.0)
+                end = float(data.get("end", start) or start)
+                furthest = max(furthest, position + max(0.0, end - start))
         return furthest
 
     def _is_view_right_aligned(self):
@@ -1176,7 +1167,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
 
     def _paint_drag_preview(self, painter):
         """Paint transient drag previews without inserting real timeline items."""
-        if not self._drag_preview_items:
+        if not self._drag_preview_items or getattr(self, "_batch_adding", False):
             return
         area = QRectF(
             self.track_name_width,
@@ -1191,7 +1182,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         painter.setClipRect(area)
         for entry in self._drag_preview_items:
             rect = self._preview_item_rect(entry)
-            if rect.isNull() or rect.width() <= 0.0 or rect.height() <= 0.0:
+            if not rect.intersects(area):
                 continue
             model = self._preview_entry_model(entry)
             if not model:
@@ -1261,7 +1252,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             entry["model"] = model
             return model
 
-        file_obj = File.get(id=source_id)
+        file_obj = entry.get("file") or File.get(id=source_id)
         file_data = file_obj.data if file_obj and isinstance(file_obj.data, dict) else {}
         title = file_data.get("name") if isinstance(file_data, dict) else None
         if not title and isinstance(file_data, dict):
@@ -1446,7 +1437,10 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                 self._reset_drag_preview()
                 return
             self._update_drag_preview_position(coords[0], coords[1])
-            self._finalize_drag_preview()
+            if len(self._drag_preview_items) >= BULK_COUNT:
+                QTimer.singleShot(0, self._finalize_drag_preview)
+            else:
+                self._finalize_drag_preview()
             return
 
         file_ids = []
@@ -1490,18 +1484,24 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                 mime_html = "clip"
             else:
                 urls = mime.urls()
-                # Wrap file import + clip creation + auto-transitions in a single
-                # transaction so a single Undo reverts everything.
-                os_drop_tid = str(uuid.uuid4())
-                self.win.files_model.process_urls(
-                    urls, import_quietly=True, prevent_image_seq=True,
-                    transaction_id=os_drop_tid,
-                )
-                # process_urls preserves our transaction when given a transaction_id
-                for uri in urls:
-                    for f in File.filter(path=uri.toLocalFile()):
-                        file_ids.append(f.id)
+                coords = self._event_seconds_track(event)
+                self._reset_drag_preview()
+                if coords is None:
+                    event.ignore()
+                    return
+                QTimer.singleShot(0, lambda: self._drop_urls(urls, coords))
+                return
 
+        if mime_html == "clip" and len(file_ids) >= BULK_COUNT:
+            self._drag_payload = {"type": "clip", "ids": file_ids}
+            coords = self._event_seconds_track(event)
+            if coords and self._ensure_drag_preview(coords[0], coords[1]):
+                self._update_drag_preview_position(coords[0], coords[1])
+                QTimer.singleShot(0, self._finalize_drag_preview)
+                return
+
+        if os_drop_tid:
+            get_app().updates.transaction_id = os_drop_tid
         if not file_ids and not effect_names:
             if os_drop_tid:
                 get_app().updates.transaction_id = None
@@ -1776,14 +1776,14 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         snapped = max(0.0, snapped)
         return self._snap_time(snapped)
 
-    def _preview_clip_duration(self, file_id):
+    def _preview_clip_duration(self, file_id, file_obj=None):
         """Return clip duration (seconds) used for drag preview sizing."""
         fps = float(self.fps_float or 0.0)
         if fps <= 0.0:
             fps = 24.0
         frame_sec = 1.0 / fps
 
-        file_obj = File.get(id=file_id)
+        file_obj = file_obj or File.get(id=file_id)
         if not file_obj:
             return frame_sec
         data = file_obj.data if isinstance(file_obj.data, dict) else {}
@@ -1885,15 +1885,20 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         if preview_type not in {"clip", "transition"}:
             self._set_drag_preview_thumbnail_suspension(False)
             return False
+        files = {}
+        if preview_type == "clip" and len(ids) >= BULK_COUNT:
+            wanted = set(ids)
+            files = {file.id: file for file in File.filter() if file.id in wanted}
         for source_id in ids:
             if preview_type == "transition":
                 duration = self._preview_transition_duration()
             else:
-                duration = self._preview_clip_duration(source_id)
+                duration = self._preview_clip_duration(source_id, files.get(source_id))
             offset = current_start - pos_seconds
             preview_items.append({
                 "type": preview_type,
                 "source_id": source_id,
+                "file": files.get(source_id),
                 "offset": offset,
                 "duration": duration,
                 "position": current_start,
@@ -1935,7 +1940,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         if not self._drag_preview_items:
             return QRectF()
         rects = []
-        for entry in self._drag_preview_items:
+        # A new drag is a contiguous run on one track.
+        for entry in (self._drag_preview_items[0], self._drag_preview_items[-1]):
             rect = self._preview_item_rect(entry)
             if not rect.isNull():
                 rects.append(rect)
@@ -1998,11 +2004,15 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             return
         payload = self._drag_payload or {}
         drag_transaction_id = payload.get("transaction_id")
-        if drag_transaction_id:
-            get_app().updates.transaction_id = drag_transaction_id
-        committed_any = False
-        try:
+        bulk = total >= BULK_COUNT
+        updates = get_app().updates
+        previous = updates.transaction_id
+        added = 0
+
+        def commit():
+            nonlocal added
             for idx, entry in enumerate(self._drag_preview_items):
+                yield idx
                 source_id = entry.get("source_id")
                 if source_id is None:
                     continue
@@ -2010,7 +2020,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                 if track_num is None:
                     continue
                 position = max(0.0, float(entry.get("position", 0.0) or 0.0))
-                ignore_refresh = idx < total - 1
+                ignore_refresh = bulk or idx < total - 1
                 if entry.get("type") == "transition":
                     transition = self.addTransition(
                         source_id,
@@ -2022,7 +2032,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                     if transition is None:
                         log.warning("Deferred transition drop failed for path: %s", source_id)
                         continue
-                    committed_any = True
+                    added += 1
                 else:
                     auto_transition = total == 1
                     clip = self.addClip(
@@ -2032,34 +2042,54 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                         ignore_refresh=ignore_refresh,
                         call_manual_move=False,
                         auto_transition=auto_transition,
+                        source_file=entry.get("file"),
                     )
                     if clip is not None:
-                        committed_any = True
+                        added += 1
+            yield total
+
+        error = None
+        try:
+            result = run_timeline_add(self, commit(), total, drag_transaction_id or previous or str(uuid.uuid4()))
+            if not result:
+                return
+            self._select_added_items(self._drag_preview_items[0].get("type", "clip"))
+        except Exception as exc:
+            log.exception("Timeline drop stopped after adding %s of %s items", added, total)
+            error = str(exc)
         finally:
-            if drag_transaction_id:
-                get_app().updates.transaction_id = None
+            self._reset_drag_preview()
+            # A save can fail after modifying the project, even on the first item.
+            if added or error is not None:
+                self._update_project_duration()
+                self.changed(None)
 
-        # Auto-select newly added clips/transitions
-        preview_type = "clip"
-        if self._drag_preview_items and self._drag_preview_items[0].get("type") == "transition":
-            preview_type = "transition"
-        self._select_added_items(preview_type)
+        if error is not None:
+            _ = get_app()._tr
+            QMessageBox.warning(self, _("Add to Timeline"),
+                                _("Stopped after adding %s of %s items.") % (added, total) + "\n" + error)
 
-        self._update_project_duration()
-        self._invalidate_drag_preview_cache()
-        self._drag_preview_items = []
-        self._drag_payload = None
-        self._set_drag_preview_thumbnail_suspension(False)
-        if hasattr(self, "item_ids"):
-            self.item_ids = []
-        self.new_item = False
-        self.item_type = None
-        if committed_any:
-            self.changed(None)
-        self.update()
+    def _drop_urls(self, urls, coords):
+        """Import after the native drag ends, then place clips in the same undo step."""
+        track = self._nearest_unlocked_track_number(coords[1])
+        if track is None:
+            return
+        transaction = str(uuid.uuid4())
+        ids = self.win.files_model.process_urls(
+            urls, import_quietly=True, prevent_image_seq=True, transaction_id=transaction)
+        if not isinstance(ids, list) or not ids:
+            return
+        self._drag_payload = {"type": "clip", "ids": ids, "transaction_id": transaction}
+        if self._ensure_drag_preview(coords[0], track):
+            self._update_drag_preview_position(coords[0], track)
+            self._finalize_drag_preview()
+        else:
+            self._reset_drag_preview()
 
     def _preimport_os_drop_urls(self, urls):
-        """Pre-import OS-dropped files so timeline drag preview can render clip shapes."""
+        """Keep live previews for small drags, defer large imports until drop."""
+        if len(urls) >= BULK_COUNT:
+            return None
         local_file_urls = []
         for uri in urls or []:
             if not uri.isLocalFile():
@@ -2072,21 +2102,10 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             return None
 
         os_drop_tid = str(uuid.uuid4())
-        self.win.files_model.process_urls(
-            local_file_urls,
-            import_quietly=True,
-            prevent_image_seq=True,
-            transaction_id=os_drop_tid,
-        )
-        # The caller-provided transaction remains active; close it now and
-        # reopen only when committing clip creation on drop.
-        get_app().updates.transaction_id = None
-
-        file_ids = []
-        for uri in local_file_urls:
-            for f in File.filter(path=uri.toLocalFile()):
-                file_ids.append(f.id)
-        if not file_ids:
+        file_ids = self.win.files_model.process_urls(
+            local_file_urls, import_quietly=True, prevent_image_seq=True,
+            transaction_id=os_drop_tid)
+        if not isinstance(file_ids, list) or not file_ids:
             return None
 
         return {
@@ -2820,12 +2839,17 @@ class TimelineWidgetBase(RazorMixin, QWidget):
     def select_all_items(self):
         """Select all clips and transitions currently laid out on the timeline."""
         self.geometry.ensure()
-        self.win.clearSelections()
-        for _rect, item, _selected, item_type in self.geometry.iter_items(viewport=False):
-            item_id = getattr(item, "id", None)
-            if item_id is None:
-                continue
-            self._select_timeline_item(item_id, item_type, False)
+        self.clear_all_selections()
+        self._keyboard_playhead_cycle = None
+        self._keyboard_edge = None
+        self.win.selected_items = [
+            {"id": str(item.id), "type": item_type}
+            for _, item, _, item_type in self.geometry.iter_items(viewport=False)
+            if getattr(item, "id", None) is not None
+        ]
+        if self.win.selected_items:
+            self.win._clear_scope_region_mode()
+            self.win.show_property_timer.start()
 
     def selectRipple(self, item_id, item_type):
         """Select the item and everything to its right on the same layer."""
@@ -2886,7 +2910,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             timeline.resizeTimeline(desired)
 
     def _clip_menu_rect(self, rect):
-        if not self.clip_painter.menu_pix:
+        if rect.width() <= self.clip_painter.overview_width or not self.clip_painter.menu_pix:
             return QRectF()
         bw = self.clip_painter.clip_pen.widthF()
         width, height = self.clip_painter.logical_size(self.clip_painter.menu_pix)
@@ -3791,8 +3815,14 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         left_distance = abs(pos.x() - rect.left())
         right_distance = abs(pos.x() - rect.right())
         nearest = min(left_distance, right_distance)
-        # Leave a useful move target in the centre of narrow clips.
-        tolerance = min(float(edge), rect.width() / 3) if rect.contains(pos) else min(float(edge), 10.0)
+        # Reserve 16 logical pixels for moving. If two 4-pixel trim grips
+        # cannot fit alongside it, disable both interior and exterior hits.
+        move_width = 16.0
+        min_grip = 4.0
+        if rect.width() < move_width + 2 * min_grip:
+            return None
+        limit = (rect.width() - move_width) / 2 if rect.contains(pos) else 10.0
+        tolerance = min(float(edge), limit)
         if nearest > tolerance:
             return None
         # At a shared cut, the side under the pointer owns the trim. Keep the

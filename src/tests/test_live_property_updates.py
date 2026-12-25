@@ -53,6 +53,29 @@ class LivePropertyUpdateTests(unittest.TestCase):
         self.addCleanup(cleanup)
         return model, raw, context
 
+    def test_group_move_rebinds_and_refreshes_properties_once_even_on_error(self):
+        model, _, app = self.make_transform_model()
+        model.selected_ids = [("clip", "clip")]
+        model.playhead_frame = 10
+        replacement = Mock()
+        app.window.timeline_sync = Mock()
+        app.window.timeline_sync.timeline.GetClip.return_value = replacement
+        model.update_frame = Mock()
+        model.update_model = Mock()
+        with patch.object(properties_model, "get_app", return_value=app):
+            with self.assertRaisesRegex(RuntimeError, "interrupted"):
+                with model.defer_timeline_refresh():
+                    for i in range(100):
+                        model.changed(UpdateAction("update", ["clips", {"id": str(i)}], {"position": i}))
+                    self.assertEqual(model.selected, [])
+                    model.update_model.assert_not_called()
+                    raise RuntimeError("interrupted")
+            self.assertEqual(model.selected, [(replacement, "clip")])
+            model.update_frame.assert_called_once_with(10, reload_model=False)
+            model.update_model.assert_called_once_with("")
+            model.changed(UpdateAction("update", ["clips", {"id": "clip"}], {"layer": 2}))
+            self.assertEqual(model.update_model.call_count, 2)
+
     def test_distort_selection_replaces_coordinate_rows(self):
         import openshot
         if not hasattr(openshot, "Distort"):
@@ -200,6 +223,58 @@ class LivePropertyUpdateTests(unittest.TestCase):
             model.update_model()
             self.assertEqual(model.items["scale_x"]["row"][1].text(), "2.000")
             native.Json.assert_called_once_with()
+
+    def test_large_selection_follows_latest_playback_frame_after_ticks_settle(self):
+        table = properties_tableview.PropertiesTableView
+        model = types.SimpleNamespace(selected=[object()] * 1000, update_frame=Mock())
+        view = types.SimpleNamespace(isVisible=lambda: True, mouse_pressed=False, transaction_id=None,
+            update_in_progress=False, menu=None, state=lambda: 0, _group_frame_timer=Mock(),
+            clip_properties_model=model)
+        view.select_frame = model.update_frame
+        for frame in range(1, 101):
+            table.playback_frame_changed(view, frame)
+        self.assertEqual(model.playhead_frame, 100)
+        view.mouse_pressed = True
+        table._refresh_group_frame(view)
+        model.update_frame.assert_not_called()
+        view.mouse_pressed = False
+        table._refresh_group_frame(view)
+        model.update_frame.assert_called_once_with(100)
+
+    def test_scrub_defers_group_properties_but_single_clip_seeks_are_immediate(self):
+        table = properties_tableview.PropertiesTableView
+        model = types.SimpleNamespace(selected=[object()] * 617, update_frame=Mock())
+        view = types.SimpleNamespace(isVisible=lambda: True, mouse_pressed=False, transaction_id=None,
+            update_in_progress=False, menu=None, state=lambda: 0, _group_frame_timer=Mock(),
+            _sync_color_grade_editors_to_current_frame=Mock(), clip_properties_model=model)
+        view.select_frame = table.select_frame.__get__(view)
+        view._queue_group_frame = table._queue_group_frame.__get__(view)
+        for frame in (1, 57, 12000, 43000, 23000):
+            view.select_frame(frame, seeking=True)
+        model.update_frame.assert_not_called()
+        self.assertEqual(model.playhead_frame, 23000)
+        view.win = types.SimpleNamespace(timeline=types.SimpleNamespace(dragging_playhead=True))
+        view.select_frame(1, seeking=True)
+        table._refresh_group_frame(view)
+        model.update_frame.assert_not_called()
+        view.win.timeline.dragging_playhead = False
+        view.select_frame(1, seeking=True)
+        table._refresh_group_frame(view)
+        model.update_frame.assert_called_once_with(1)
+        view._sync_color_grade_editors_to_current_frame.assert_called_once_with()
+        model.selected = [object()]
+        view.select_frame(80, seeking=True)
+        model.update_frame.assert_called_with(80)
+
+    def test_playback_past_clip_end_does_not_rebuild_identical_properties(self):
+        clip = types.SimpleNamespace(Position=lambda: 0, Start=lambda: 0, End=lambda: 1)
+        model = types.SimpleNamespace(selected=[(clip, "clip")], frame_number=30, update_model=Mock())
+        app = types.SimpleNamespace(project={"fps": {"num": 30, "den": 1}})
+        with patch.object(properties_model, "get_app", return_value=app):
+            properties_model.PropertiesModel.update_frame(model, 120)
+        self.assertEqual(model.playhead_frame, 120)
+        self.assertEqual(model.frame_number, 30)
+        model.update_model.assert_not_called()
 
     def test_playback_follows_frames_without_resetting_active_editors_or_menus(self):
         from qt_api import QAbstractItemView

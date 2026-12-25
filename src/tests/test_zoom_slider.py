@@ -37,6 +37,7 @@ class ZoomSliderTests(unittest.TestCase):
             "duration": 100.0, "fps": {"num": 25, "den": 1}, "tick_pixels": 100.0,
         }
         app = SimpleNamespace(_tr=lambda text: text, window=self.window, updates=Mock(), project=project)
+        self.project = project
         self.patch = patch('windows.views.zoom_slider.get_app', return_value=app)
         self.patch.start()
         self.slider = ZoomSlider()
@@ -264,13 +265,14 @@ class ZoomSliderTests(unittest.TestCase):
     def test_snap_targets_use_timeline_edges_of_trimmed_clips(self):
         self.enable_snapping()
         self.window.selected_clips = []
-        self.window.selected_transitions = []
-        clip = SimpleNamespace(id="trimmed", data={"position": 20.0, "start": 5.0, "end": 15.0, "layer": 1})
+        self.window.selected_transitions = ["fade"]
+        self.project["clips"] = [{"id": "trimmed", "position": 20.0, "start": 5.0, "end": 15.0, "layer": 1}]
+        self.project["effects"] = [{"id": "fade", "position": 20.0, "start": 0.0, "end": 2.0, "layer": 1}]
         with patch('windows.views.zoom_slider.Track.filter', return_value=[SimpleNamespace(data={"number": 1})]), \
-                patch('windows.views.zoom_slider.Clip.filter', return_value=[clip]), \
-                patch('windows.views.zoom_slider.Transition.filter', return_value=[]), \
                 patch('windows.views.zoom_slider.Marker.filter', return_value=[]):
             self.slider.changed(None)
+        self.assertEqual(len(self.slider.clip_rects_selected), 1)
+        self.assertEqual(len(self.slider.clip_rects), 1)
         self.assertEqual(self.slider.snap_clip_starts, [20.0])
         self.assertEqual(self.slider.snap_clip_ends, [30.0])
 

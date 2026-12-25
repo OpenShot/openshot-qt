@@ -322,6 +322,36 @@ class VideoWidgetTransformTests(unittest.TestCase):
         self.assertTrue(any(call.kwargs["selected"] for call in panel._draw_marker.call_args_list))
         self.assertEqual(len(points), 10000)
 
+    def test_group_preview_reuses_clamped_rects_and_invalidates_on_edits(self):
+        from unittest.mock import Mock
+        frames = {"A": 1, "B": 1}
+        widget = types.SimpleNamespace(
+            mouse_pressed=False, pixel_ratio=openshot.Fraction(1, 1),
+            _get_clip_frame_number=lambda clip, fps: frames[clip.id],
+            _clip_rect=Mock(side_effect=lambda clip, obj, viewport, frame:
+                            (QRectF(frame, 0, 10, 10), {})),
+            _clip_screen_rect=lambda rect, props: rect)
+        pairs = [(types.SimpleNamespace(id=key), object()) for key in frames]
+        viewport = QRectF(0, 0, 640, 480)
+        updates = types.SimpleNamespace(data_version=1)
+        with patch("windows.video_widget.get_app", return_value=types.SimpleNamespace(updates=updates)):
+            def bounds():
+                return VideoWidget._group_screen_bounds(widget, pairs, viewport, 30)
+            self.assertEqual(bounds().width(), 10)
+            frames["A"] = 3
+            self.assertEqual(bounds().width(), 12)
+            frames["A"] = 1
+            self.assertEqual(bounds().width(), 10)
+            self.assertEqual(widget._clip_rect.call_count, 3)
+            viewport.setWidth(800)
+            bounds()
+            updates.data_version += 1
+            bounds()
+            self.assertEqual(widget._clip_rect.call_count, 7)
+            widget.mouse_pressed = True
+            bounds()
+            self.assertEqual(widget._clip_rect.call_count, 9)
+
     def test_group_transform_batches_each_clip_and_refreshes_once(self):
         from unittest.mock import Mock
         secondary = Mock()

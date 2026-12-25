@@ -1657,6 +1657,20 @@ class MainWindowTests(unittest.TestCase):
         self.assertIn("recent", recent_calls)
         self.assertIn("restore", recent_calls)
 
+    def test_bulk_delete_keeps_locked_items_and_refreshes_once(self):
+        window = MagicMock()
+        cls = self.main_window_module.MainWindow
+        window.selected_items = [{"id": str(i), "type": "clip"} for i in range(100)]
+        window.run_structural_edits.side_effect = lambda *args: cls.run_structural_edits(window, *args)
+        self.app.project = {"clips": [{"id": str(i), "layer": i % 2} for i in range(100)]}
+        self.app.updates = Mock()
+        cls._remove_timeline_items(window, [str(i) for i in range(100)], "clips", [1])
+        self.assertEqual([s["id"] for s in window.selected_items], [str(i) for i in range(1, 100, 2)])
+        self.assertEqual(self.app.updates.delete.call_count, 50)
+        window.emit_selection_signal.assert_called_once()
+        window.show_property_timeout.assert_called_once()
+        window.timeline.changed.assert_called_once_with(None)
+
     def test_action_remove_clip_skips_locked_tracks(self):
         deleted = []
         removed = []

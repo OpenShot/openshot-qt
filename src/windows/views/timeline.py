@@ -37,6 +37,7 @@ from functools import partial
 from operator import itemgetter
 
 import openshot
+from windows.import_progress import BULK_COUNT, run_insert_batch
 from qt_api import pyqtSlot, Qt, QCoreApplication, QTimer, pyqtSignal, QPointF
 from qt_api import modifiers_has
 from qt_api import QCursor, QIcon
@@ -630,6 +631,17 @@ class TimelineView(updates.UpdateInterface, ViewClass):
 
     # This method is invoked by the UpdateManager each time a change happens (i.e UpdateInterface)
     def changed(self, action):
+        # Group movement already previews every position. Keep processing each
+        # model/history edit, then rebuild the widget once in _finishClipDrag.
+        moving = getattr(self, "_moving_transaction", None)
+        if (moving and action and action.transaction == moving and action.type == "update"
+                and action.key and action.key[0] in ("clips", "effects")):
+            return
+        if (ViewClass == TimelineWidget and getattr(self, "_batch_adding", False)
+                and action and action.type in ("insert", "delete")
+                and action.key and action.key[0] in ("clips", "effects")):
+            # The batch refreshes geometry and render caches once after placement.
+            return
         if action is None:
             if ViewClass == TimelineWidget:
                 TimelineWidget.changed(self, None)
@@ -647,20 +659,13 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                 if self._action_contains_item_id(action, item_id):
                     self._apply_pending_trim_refresh()
 
-        try:
-            # Copy the new state without serializing history we immediately discard.
-            action = action.copy(include_old_values=False)
-        except:
-            log.error("Error duplicating UpdateAction", exc_info=1)
-            return
-
         # Bail out if change unrelated to the timeline widget
         if action and len(action.key) >= 1 and action.key[0] not in ["clips", "effects", "duration", "layers", "markers"]:
             log.debug(f"Skipping unneeded timeline update for '{action.key[0]}'")
             return
 
-        redraw_waveforms = self._should_refresh_waveforms(action)
-
+        # QWidget reads the project directly. Only the web view needs a
+        # serialized copy of the action and a separate waveform refresh.
         if ViewClass == TimelineWidget:
             # Propagate to timeline qwidget
             TimelineWidget.changed(self, action)
@@ -668,6 +673,15 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                 initial_scale = float(get_app().project.get("scale") or 15.0)
                 TimelineWidget.setZoomFactor(self, initial_scale, emit=False)
             return
+
+        try:
+            # Copy the new state without serializing history we immediately discard.
+            action = action.copy(include_old_values=False)
+        except:
+            log.error("Error duplicating UpdateAction", exc_info=1)
+            return
+
+        redraw_waveforms = self._should_refresh_waveforms(action)
 
         # Send a JSON version of the UpdateAction to the timeline widget update method.
         if action.type == "load":
@@ -4649,6 +4663,15 @@ class TimelineView(updates.UpdateInterface, ViewClass):
         if ViewClass == TimelineWidget:
             TimelineWidget.dragEnterEvent(self, event)
             return
+        mime = event.mimeData()
+        if ((mime.html() == "clip" and len(self._mime_json_list(mime)) >= BULK_COUNT)
+                or (not mime.html() and mime.hasUrls() and len(mime.urls()) >= BULK_COUNT)):
+            self.item_type = "clip"
+            self.new_item = True
+            self.item_ids = []
+            event.accept()
+            return
+
         # Wait cursor
         get_app().setOverrideCursor(QCursor(Qt.WaitCursor))
 
@@ -4673,19 +4696,9 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             self.item_type = "clip"
             urls = event.mimeData().urls()
 
-            # Import list of files
-            get_app().window.files_model.process_urls(urls, import_quietly=True, prevent_image_seq=True)
-
-            # Get File objects and add JSON data
-            for uri in urls:
-                filepath = uri.toLocalFile()
-                if not os.path.exists(filepath) or not os.path.isfile(filepath):
-                    continue  # Skip invalid files
-
-                # Create File object and get its JSON data
-                for file in File.filter(path=filepath):
-                    if file:
-                        data_list.append(file.id)
+            ids = self.window.files_model.process_urls(urls, import_quietly=True, prevent_image_seq=True)
+            if isinstance(ids, list):
+                data_list.extend(ids)
 
         # If no valid item type, return
         if not self.item_type:
@@ -4758,9 +4771,10 @@ class TimelineView(updates.UpdateInterface, ViewClass):
         ignore_refresh=False,
         call_manual_move=True,
         auto_transition=False,
+        source_file=None,
     ):
         # Retrieve File object by file_id
-        file = File.get(id=file_id)
+        file = source_file or File.get(id=file_id)
         if not file:
             log.warning("addClip: file_id not found: %s", file_id)
             return  # Skip if the file is not found
@@ -5160,25 +5174,13 @@ class TimelineView(updates.UpdateInterface, ViewClass):
         # If drag enter didn't build item_ids, fall back to parsing drop mime data.
         if self.item_type in ["clip", "transition"] and not self.item_ids:
             mime = event.mimeData()
-            data_list = []
             data_list = self._mime_json_list(mime)
-            if not data_list and mime.hasUrls():
-                urls = mime.urls()
-                get_app().window.files_model.process_urls(urls, import_quietly=True, prevent_image_seq=True)
-                for uri in urls:
-                    filepath = uri.toLocalFile()
-                    if not os.path.exists(filepath) or not os.path.isfile(filepath):
-                        continue
-                    for file in File.filter(path=filepath):
-                        if file:
-                            data_list.append(file.id)
-            if data_list:
+            urls = mime.urls() if not data_list and mime.hasUrls() else []
+            if data_list or urls:
                 pos = _event_posf(event)
 
                 def handle_js_position(pos, js_position_data):
                     tid = self.get_uuid()
-                    get_app().updates.transaction_id = tid
-
                     fps_float = float(get_app().project.get("fps")["num"]) / float(get_app().project.get("fps")["den"])
                     snap_to_grid = lambda t: round(t * fps_float) / fps_float
                     if not js_position_data:
@@ -5194,18 +5196,35 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                             js_nearest_track = 0
                     pos.setX(js_position)
 
+                    if urls:
+                        ids = self.window.files_model.process_urls(
+                            urls, import_quietly=True, prevent_image_seq=True, transaction_id=tid)
+                        if isinstance(ids, list):
+                            data_list.extend(ids)
                     self.item_ids = []
-                    for index, drag_id in enumerate(data_list):
-                        ignore_refresh = False if index == len(data_list) - 1 else True
-                        if self.item_type == "clip":
-                            self.addClip(drag_id, pos, js_nearest_track, ignore_refresh, call_manual_move=False)
-                        elif self.item_type == "transition":
-                            self.addTransition(drag_id, pos, js_nearest_track, ignore_refresh, call_manual_move=False)
+                    total = len(data_list)
+
+                    def place():
+                        for index, drag_id in enumerate(data_list):
+                            yield index
+                            add = self.addClip if self.item_type == "clip" else self.addTransition
+                            item = add(drag_id, pos, js_nearest_track, index < total - 1, call_manual_move=False)
+                            if item:
+                                pos.setX(pos.x() + item["end"] - item["start"])
+
+                    get_app().updates.transaction_id = tid
+                    try:
+                        if not run_insert_batch(place(), total, get_app()._tr("Adding to Timeline")):
+                            self.item_ids = []
+                    finally:
+                        if self.window.ignore_updates:
+                            self.window.IgnoreUpdates.emit(False, self.show_wait_spinner)
+                        get_app().updates.transaction_id = None
 
                     if self.item_ids:
                         self.run_js(
                             JS_SCOPE_SELECTOR + ".updateRecentItemJSON('{}', '{}', '{}');"
-                            .format(self.item_type, json.dumps(self.item_ids), get_app().updates.transaction_id)
+                            .format(self.item_type, json.dumps(self.item_ids), tid)
                         )
                     cleanup_drop()
 

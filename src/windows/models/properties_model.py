@@ -28,6 +28,7 @@
 import os
 import copy
 from collections import OrderedDict
+from contextlib import contextmanager
 from operator import itemgetter
 
 from qt_api import QMimeData, Qt, QLocale, QTimer
@@ -492,8 +493,27 @@ class PropertiesModel(updates.UpdateInterface):
             return {'objects': objects_payload}
         return {'objects': {object_id: {property_key: property_payload}}}
 
-    # This method is invoked by the UpdateManager each time a change happens (i.e UpdateInterface)
+    @contextmanager
+    def defer_timeline_refresh(self):
+        """Keep selection IDs, never borrowed native pointers, across a group edit."""
+        self._defer_timeline_refresh = True
+        try:
+            yield
+        finally:
+            self._defer_timeline_refresh = False
+            self._refresh_selected_objects()
+            self._refresh_selected_effect_filters()
+            if self.playhead_frame is not None:
+                self.update_frame(self.playhead_frame, reload_model=False)
+            self.update_model(get_app().window.txtPropertyFilter.text())
+
     def changed(self, action):
+        if getattr(self, "_defer_timeline_refresh", False):
+            # ApplyJsonDiff can replace objects while the progress dialog is
+            # processing events. Rebind from selected_ids after the last edit.
+            self.selected = []
+            self.selected_parent = None
+            return
         if action and action.type == "update" and is_keyframe_patch(action.values):
             PropertiesModel.queue_live_transform_refresh(self)
             return
@@ -616,21 +636,13 @@ class PropertiesModel(updates.UpdateInterface):
             # Determine the frame needed for this clip (based on the position on the timeline)
             time_diff = (requested_time - clip.Position()) + clip.Start()
             new_frame_number = round(time_diff * fps_float) + 1
+            # Compare the clamped frame, so every tick past a clip's end
+            # does not rebuild the same Properties rows.
+            first = round(clip.Start() * fps_float) + 1
+            last = round(clip.End() * fps_float)
+            new_frame_number = min(last, max(first, new_frame_number))
             if new_frame_number != self.frame_number:
-                # If frame # has changed
                 self.frame_number = new_frame_number
-
-                # Calculate biggest and smallest possible frames
-                min_frame_number = round((clip.Start() * fps_float)) + 1
-                max_frame_number = round((clip.End() * fps_float))
-
-                # Adjust frame number if out of range
-                if self.frame_number < min_frame_number:
-                    self.frame_number = min_frame_number
-                if self.frame_number > max_frame_number:
-                    self.frame_number = max_frame_number
-
-                # Update the model data
                 if reload_model:
                     self.update_model(get_app().window.txtPropertyFilter.text())
 
@@ -1819,6 +1831,8 @@ class PropertiesModel(updates.UpdateInterface):
             self.update_model(app.window.txtPropertyFilter.text(), live_transform=True)
 
     def update_model(self, filter_text="", *, live_transform=False):
+        if getattr(self, "_defer_timeline_refresh", False):
+            return
         app = get_app()
         preview = getattr(app.window, "videoPreview", None)
         action = getattr(getattr(app, "updates", None), "last_action", None)
@@ -1868,12 +1882,18 @@ class PropertiesModel(updates.UpdateInterface):
 
                 # Build list of raw properties for all selected items
                 all_raw_properties = []
+                project_clips = None
+                if len(self.selected) > 1:
+                    project_clips = {clip["id"]: clip for clip in app.project.get("clips") or []}
                 for obj, _item_type in self.selected:
                     props = json.loads(obj.PropertiesJSON(self.frame_number))
                     if _item_type == "clip":
-                        clip = live_clips.get(obj.Id()) or Clip.get(id=obj.Id())
-                        if clip:
-                            props.update(self._direct_text_properties(clip.data))
+                        clip = live_clips.get(obj.Id())
+                        if clip is None and project_clips is None:
+                            clip = Clip.get(id=obj.Id())
+                        data = clip.data if clip else (project_clips or {}).get(obj.Id())
+                        if data:
+                            props.update(self._direct_text_properties(data))
                     all_raw_properties.append(props)
 
                 # Use first item's properties as baseline
