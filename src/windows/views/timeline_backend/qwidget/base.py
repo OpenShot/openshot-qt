@@ -2050,7 +2050,9 @@ class TimelineWidgetBase(RazorMixin, QWidget):
 
         error = None
         try:
-            run_timeline_add(self, commit(), total, drag_transaction_id or previous or str(uuid.uuid4()))
+            result = run_timeline_add(self, commit(), total, drag_transaction_id or previous or str(uuid.uuid4()))
+            if not result:
+                return
             self._select_added_items(self._drag_preview_items[0].get("type", "clip"))
         except Exception as exc:
             log.exception("Timeline drop stopped after adding %s of %s items", added, total)
@@ -2837,12 +2839,17 @@ class TimelineWidgetBase(RazorMixin, QWidget):
     def select_all_items(self):
         """Select all clips and transitions currently laid out on the timeline."""
         self.geometry.ensure()
-        self.win.clearSelections()
-        for _rect, item, _selected, item_type in self.geometry.iter_items(viewport=False):
-            item_id = getattr(item, "id", None)
-            if item_id is None:
-                continue
-            self._select_timeline_item(item_id, item_type, False)
+        self.clear_all_selections()
+        self._keyboard_playhead_cycle = None
+        self._keyboard_edge = None
+        self.win.selected_items = [
+            {"id": str(item.id), "type": item_type}
+            for _, item, _, item_type in self.geometry.iter_items(viewport=False)
+            if getattr(item, "id", None) is not None
+        ]
+        if self.win.selected_items:
+            self.win._clear_scope_region_mode()
+            self.win.show_property_timer.start()
 
     def selectRipple(self, item_id, item_type):
         """Select the item and everything to its right on the same layer."""

@@ -132,7 +132,7 @@ class FilesModelImportTests(unittest.TestCase):
         paths = ["/tmp/%d.jpg" % i for i in reversed(range(100))]
         with patch.object(module, "File", FileStore), patch.object(module, "get_app", return_value=app), \
                 patch.object(module, "inspect_media", side_effect=inspect), \
-                patch.object(module, "run_batch", side_effect=consume):
+                patch.object(module, "run_insert_batch", side_effect=consume):
             ids = module.FilesModel.add_files(
                 model, paths + ["/tmp/broken.jpg", paths[0]], prevent_image_seq=True)
         self.assertEqual(saved, paths)

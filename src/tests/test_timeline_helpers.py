@@ -7779,7 +7779,7 @@ class TimelineHelperTests(unittest.TestCase):
 
     def test_large_drop_shares_transaction_and_refreshes_once(self):
         module = self.qwidget_base_module
-        app = types.SimpleNamespace(window=None, _tr=lambda s: s, updates=types.SimpleNamespace(transaction_id=None))
+        app = types.SimpleNamespace(window=None, _tr=lambda s: s, updates=types.SimpleNamespace(actionHistory=[], redoHistory=[], transaction_id=None))
         entries = [{"source_id": str(i), "layer": 3, "position": i * 2} for i in range(100)]
         helper = MagicMock()
         helper._drag_preview_items = entries
@@ -7803,7 +7803,7 @@ class TimelineHelperTests(unittest.TestCase):
 
     def test_failed_bulk_drop_restores_preview_and_refreshes_partial_result(self):
         module = self.qwidget_base_module
-        app = types.SimpleNamespace(window=None, _tr=lambda s: s, updates=types.SimpleNamespace(transaction_id="outer"))
+        app = types.SimpleNamespace(window=None, _tr=lambda s: s, updates=types.SimpleNamespace(actionHistory=[], redoHistory=[], transaction_id="outer"))
         helper = MagicMock()
         helper._drag_preview_items = [{"source_id": str(i), "layer": 3} for i in range(16)]
         helper._drag_payload = {"transaction_id": "drop"}

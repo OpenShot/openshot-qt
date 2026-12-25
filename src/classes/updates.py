@@ -334,6 +334,47 @@ class UpdateManager:
         replay(actions[0].transaction, steps(), len(actions))
         return True
 
+    def _replay_structural_edits(self, indexes, actions, *, undo):
+        """Replay top-level additions/deletions without rebuilding views per item."""
+        if len(actions) < 2:
+            return False
+        app = get_app()
+        run = getattr(app.window, "run_structural_edits", None)
+        if not callable(run):
+            return False
+        collections = set()
+        removed = set()
+        for action in actions:
+            if not action.key or action.key[0] not in ("files", "clips", "effects"):
+                return False
+            collections.add(action.key[0])
+            if action.type == "insert" and len(action.key) == 1:
+                if not isinstance(action.values, dict) or not action.values.get("id"):
+                    return False
+                if undo:
+                    removed.add(action.values["id"])
+            elif action.type == "delete" and len(action.key) == 2 and isinstance(action.key[1], dict):
+                if not action.key[1].get("id"):
+                    return False
+                if not undo:
+                    removed.add(action.key[1]["id"])
+            else:
+                return False
+
+        source, target = (self.actionHistory, self.redoHistory) if undo else (self.redoHistory, self.actionHistory)
+
+        def steps():
+            for index, history_index in enumerate(reversed(indexes)):
+                yield index
+                action = source.pop(history_index)
+                target.append(action)
+                self.pending_action = None
+                # get_reverse_action appends an ID to insert keys. Keep the stored key intact.
+                self.dispatch_action(self.get_reverse_action(action.copy()) if undo else action)
+
+        run(steps(), len(actions), removed, collections, app._tr("Undo") if undo else app._tr("Redo"))
+        return True
+
     def undo(self):
         """ Undo the last UpdateAction (and notify all listeners and watchers).
             Continue until all identical transaction ids have been found. """
@@ -354,6 +395,8 @@ class UpdateManager:
                 if action.transaction == last_transaction
             ]
             last_transactions = [self.actionHistory[i] for i in reversed(transaction_indexes)]
+            if self._replay_structural_edits(transaction_indexes, last_transactions, undo=True):
+                return
             if self._replay_clip_moves(transaction_indexes, last_transactions, undo=True):
                 return
 
@@ -421,6 +464,8 @@ class UpdateManager:
                 if action.transaction == last_transaction
             ]
             last_transactions = [self.redoHistory[i] for i in reversed(transaction_indexes)]
+            if self._replay_structural_edits(transaction_indexes, last_transactions, undo=False):
+                return
             if self._replay_clip_moves(transaction_indexes, last_transactions, undo=False):
                 return
 

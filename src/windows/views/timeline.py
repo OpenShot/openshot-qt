@@ -37,7 +37,7 @@ from functools import partial
 from operator import itemgetter
 
 import openshot
-from windows.import_progress import BULK_COUNT, run_batch
+from windows.import_progress import BULK_COUNT, run_insert_batch
 from qt_api import pyqtSlot, Qt, QCoreApplication, QTimer, pyqtSignal, QPointF
 from qt_api import modifiers_has
 from qt_api import QCursor, QIcon
@@ -638,9 +638,9 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                 and action.key and action.key[0] in ("clips", "effects")):
             return
         if (ViewClass == TimelineWidget and getattr(self, "_batch_adding", False)
-                and action and action.type == "insert"
-                and action.key in (["clips"], ["effects"])):
-            # The drop refreshes geometry and render caches once after placement.
+                and action and action.type in ("insert", "delete")
+                and action.key and action.key[0] in ("clips", "effects")):
+            # The batch refreshes geometry and render caches once after placement.
             return
         if action is None:
             if ViewClass == TimelineWidget:
@@ -5214,7 +5214,8 @@ class TimelineView(updates.UpdateInterface, ViewClass):
 
                     get_app().updates.transaction_id = tid
                     try:
-                        run_batch(place(), total, get_app()._tr("Adding to Timeline"))
+                        if not run_insert_batch(place(), total, get_app()._tr("Adding to Timeline")):
+                            self.item_ids = []
                     finally:
                         if self.window.ignore_updates:
                             self.window.IgnoreUpdates.emit(False, self.show_wait_spinner)

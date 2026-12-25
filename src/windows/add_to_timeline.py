@@ -204,8 +204,10 @@ class AddToTimeline(QDialog):
         added_clip_ids = []
         error = None
         try:
-            run_timeline_add(timeline_view, self._add_files(added_clip_ids), total,
-                             str(uuid.uuid4()), parent=self)
+            result = run_timeline_add(timeline_view, self._add_files(added_clip_ids), total,
+                                      str(uuid.uuid4()), parent=self)
+            if not result:
+                return
         except Exception as exc:
             log.exception("Failed to add files to timeline")
             error = str(exc)

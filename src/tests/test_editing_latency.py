@@ -67,6 +67,7 @@ class EditingFixture:
         self.updates = UpdateManager()
         self.updates.add_listener(self.project)
         self.window = MagicMock()
+        self.window.run_structural_edits.side_effect = lambda steps, *args: list(steps)
         self.refreshes = 0
         self.ignored = False
         self.signals = []
@@ -77,7 +78,7 @@ class EditingFixture:
                 self.refreshes += 1
         self.window.IgnoreUpdates.emit.side_effect = ignore
         self.app = types.SimpleNamespace(project=self.project, updates=self.updates,
-                                         window=self.window, processEvents=lambda: None)
+                                         window=self.window, processEvents=lambda: None, _tr=str)
         self.helper = types.SimpleNamespace(
             window=self.window, show_wait_spinner=True,
             get_uuid=lambda: "split", _apply_effect_colors=lambda data: None,

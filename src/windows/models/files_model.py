@@ -36,7 +36,7 @@ import uuid
 from concurrent.futures import ThreadPoolExecutor, wait
 from threading import Event
 
-from windows.import_progress import BULK_COUNT, run_batch
+from windows.import_progress import BULK_COUNT, run_batch, run_insert_batch
 
 from qt_api import (
     QT_API, QMimeData, Qt, QUrl, pyqtSignal, QEventLoop, QObject,
@@ -670,8 +670,12 @@ class FilesModel(QObject, updates.UpdateInterface):
         pause_paint = bulk and view.updatesEnabled()
         if pause_paint:
             view.setUpdatesEnabled(False)
+        completed = False
         try:
-            completed = run_batch(steps(), total, _("Importing Files"))
+            completed = run_insert_batch(steps(), total, _("Importing Files"))
+            if not completed:
+                selected.clear()
+                imported.clear()
         finally:
             if pool:
                 stopped.set()
@@ -680,7 +684,7 @@ class FilesModel(QObject, updates.UpdateInterface):
             self._batch_import = False
             if pause_paint:
                 view.setUpdatesEnabled(True)
-            if bulk and imported:
+            if bulk and (imported or not completed):
                 app.window.resize_contents()
                 self.ModelRefreshed.emit()
                 self._rebuild_generation_placeholders()

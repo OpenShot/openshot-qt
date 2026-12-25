@@ -26,17 +26,18 @@
 """
 
 from contextlib import nullcontext
+import uuid
 from time import monotonic
 
-from qt_api import QDialog, QEventLoop, QProgressBar, QPushButton, QTimer, QVBoxLayout
+from qt_api import QDialog, QEventLoop, QProgressBar, QPushButton, QTimer, QHBoxLayout
 from classes.app import get_app
 
 
 BULK_COUNT = 16
 
 
-class _MoveProgress(QDialog):
-    """Closing halfway through a group move would split the selection."""
+class _AtomicProgress(QDialog):
+    """Keep a move, deletion or history operation together."""
 
     def reject(self):
         pass
@@ -55,7 +56,7 @@ def run_timeline_add(timeline, steps, total, transaction_id, *, parent=None):
         table = getattr(app.window, "propertyTableView", None)
         model = getattr(table, "clip_properties_model", None)
         with model.defer_timeline_refresh() if bulk and model is not None else nullcontext():
-            return run_batch(steps, total, app._tr("Adding to Timeline"), parent=parent)
+            return run_insert_batch(steps, total, app._tr("Adding to Timeline"), parent=parent)
     finally:
         app.updates.transaction_id = previous
         if bulk:
@@ -63,9 +64,50 @@ def run_timeline_add(timeline, steps, total, transaction_id, *, parent=None):
             timeline.window.IgnoreUpdates.emit(False, False)
 
 
+def run_insert_batch(steps, total, title, *, parent=None):
+    """Cancel rolls back only the inserts from this stage."""
+    if total < BULK_COUNT:
+        return run_batch(steps, total, title, parent=parent)
+    app = get_app()
+    updates = app.updates
+    previous = updates.transaction_id
+    transaction = previous or str(uuid.uuid4())
+    start = len(updates.actionHistory)
+    redo = updates.redoHistory[:]
+    dirty = getattr(getattr(app, "project", None), "has_unsaved_changes", None)
+    updates.transaction_id = transaction
+    try:
+        result = run_batch(steps, total, title, parent=parent)
+        if result:
+            return result
+
+        def rollback():
+            for count, index in enumerate(reversed(indexes)):
+                yield count
+                action = updates.actionHistory.pop(index)
+                updates.dispatch_action(updates.get_reverse_action(action.copy()))
+
+        indexes = [i for i in range(start, len(updates.actionHistory))
+                   if updates.actionHistory[i].transaction == transaction
+                   and updates.actionHistory[i].type == "insert"
+                   and updates.actionHistory[i].key in (["files"], ["clips"], ["effects"])]
+        if indexes:
+            run_batch(rollback(), len(indexes), app._tr("Cancelling"), cancellable=False, parent=parent)
+            if len(updates.actionHistory) == start:
+                if dirty is not None:
+                    app.project.has_unsaved_changes = dirty
+                updates.redoHistory[:] = redo
+                updates.last_action = updates.actionHistory[-1] if start else None
+            updates.update_watchers()
+        return False
+    finally:
+        updates.transaction_id = previous
+
+
 def run_batch(steps, total, title, *, cancellable=True, parent=None):
     """Consume a generator in short slices. None means waiting for a worker.
 
+    Return True on completion and False on cancellation.
     Keep editing modal so unrelated user edits cannot join the undo transaction.
     A single-shot timer cannot re-enter the iterator during a sequence prompt.
     """
@@ -74,9 +116,9 @@ def run_batch(steps, total, title, *, cancellable=True, parent=None):
             pass
         return True
 
-    dialog = (QDialog if cancellable else _MoveProgress)(parent if parent is not None else get_app().window)
+    dialog = (QDialog if cancellable else _AtomicProgress)(parent if parent is not None else get_app().window)
     dialog.setWindowTitle(title)
-    layout = QVBoxLayout(dialog)
+    layout = QHBoxLayout(dialog)
     progress = QProgressBar(dialog)
     progress.setMinimumWidth(320)
     progress.setRange(0, total or 0)
@@ -84,10 +126,11 @@ def run_batch(steps, total, title, *, cancellable=True, parent=None):
     progress.setValue(0)
     layout.addWidget(progress)
     if cancellable:
-        stop = QPushButton(get_app()._tr("Stop"), dialog)
-        stop.setAutoDefault(False)
-        stop.clicked.connect(dialog.reject)
-        layout.addWidget(stop)
+        cancel = QPushButton(get_app()._tr("Cancel"), dialog)
+        cancel.setAutoDefault(False)
+        cancel.setToolTip(get_app()._tr("Cancel and discard items added in this step"))
+        cancel.clicked.connect(dialog.reject)
+        layout.addWidget(cancel)
     timer = QTimer(dialog)
     timer.setSingleShot(True)
     errors = []
@@ -127,11 +170,11 @@ def run_batch(steps, total, title, *, cancellable=True, parent=None):
         delay.start(150)
         initial.exec_(QEventLoop.ExcludeUserInputEvents)
         delay.stop()
-        accepted = finished or (not errors and dialog.exec_())
+        result = 1 if finished else (0 if errors else dialog.exec_())
     finally:
         timer.stop()
         steps.close()
         dialog.deleteLater()
     if errors:
         raise errors[0]
-    return bool(accepted)
+    return result == 1

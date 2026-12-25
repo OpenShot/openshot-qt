@@ -39,6 +39,36 @@ class UpdateDispatchTests(unittest.TestCase):
         self.assertEqual(first.old_values["reader"], {"path": "A"})
         self.assertEqual(manager.redoHistory, [])
 
+    def test_bulk_add_and_delete_history_round_trips(self):
+        for kind in ("insert", "delete"):
+            manager = UpdateManager()
+            app = Mock()
+            app.window.run_structural_edits.side_effect = lambda steps, *args: list(steps)
+            listener = Mock()
+            manager.add_listener(listener)
+            for collection in ("clips", "effects"):
+                item = {"id": collection}
+                if kind == "insert":
+                    manager.insert([collection], item)
+                else:
+                    manager.delete([collection, item])
+                    manager.last_action.old_values = item
+                manager.last_action.transaction = "batch"
+            with patch("classes.updates.get_app", return_value=app):
+                for _ in range(2):
+                    manager.undo()
+                    self.assertFalse(manager.actionHistory)
+                    manager.redo()
+                    self.assertFalse(manager.redoHistory)
+                    self.assertEqual([a.key[0] for a in manager.actionHistory], ["clips", "effects"])
+            self.assertEqual(app.window.run_structural_edits.call_count, 4)
+            for call in listener.changed.call_args_list:
+                action = call.args[0]
+                if action.type == "delete":
+                    self.assertEqual(action.key[1]["id"], action.key[0])
+                else:
+                    self.assertEqual(action.values["id"], action.key[0])
+
     def test_mixed_history_does_not_batch_as_movement(self):
         manager = UpdateManager()
         app = Mock()
