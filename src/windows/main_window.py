@@ -1116,17 +1116,10 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         def _on_files_selected(qurl_list):
             if not qurl_list:
                 return
-            app.setOverrideCursor(QCursor(Qt.WaitCursor))
-            try:
-                self._raise_project_files_dock_if_open()
-                self.files_model.process_urls(qurl_list)
-                self.refreshFilesSignal.emit()
-                # Selection alone does not move keyboard focus out of the
-                # widget which opened the import dialog.
-                if self.filesView.isVisible():
-                    self.filesView.setFocus(Qt.OtherFocusReason)
-            finally:
-                app.restoreOverrideCursor()
+            self._raise_project_files_dock_if_open()
+            self.files_model.process_urls(qurl_list)
+            if self.filesView.isVisible():
+                self.filesView.setFocus(Qt.OtherFocusReason)
 
         show_open_file_dialog(self, _("Import Files..."), recommended_path, "", _on_files_selected)
 
@@ -4510,7 +4503,7 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         """ Always update the property view when we seek to a new position """
         # Notify properties dialog
         if self.propertyTableView:
-            self.propertyTableView.select_frame(frame)
+            self.propertyTableView.select_frame(frame, seeking=True)
 
     def moveEvent(self, event):
         """ Move tutorial dialogs also (if any)"""
@@ -5108,12 +5101,7 @@ class MainWindow(AssetKeyboardMixin, updates.UpdateWatcher, QMainWindow):
         if not urls:
             return False
 
-        try:
-            get_app().setOverrideCursor(QCursor(Qt.WaitCursor))
-            self.files_model.process_urls(urls)
-        finally:
-            get_app().restoreOverrideCursor()
-
+        self.files_model.process_urls(urls)
         return True
 
     def _timeline_keyboard(self, method, *args):

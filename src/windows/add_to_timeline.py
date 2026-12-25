@@ -32,7 +32,7 @@ from operator import itemgetter
 from random import shuffle, randint, uniform
 
 from qt_api import QLocale
-from qt_api import QDialog
+from qt_api import QDialog, QMessageBox
 from qt_api import QIcon
 
 from classes import info, ui_util, time_parts
@@ -43,6 +43,7 @@ from classes.metrics import track_metric_screen
 from classes.clip_utils import apply_file_caption_to_clip
 from classes.keyframe_editing import initialize_split_clip_keyframes
 from windows.views.add_to_timeline_treeview import TimelineTreeView
+from windows.import_progress import BULK_COUNT, run_timeline_add
 
 import openshot
 import json
@@ -115,7 +116,7 @@ class AddToTimeline(QDialog):
         self.treeFiles.refresh_view()
 
         # Select new position
-        idx = self.treeFiles.timeline_model.model.index(new_index, 0)
+        idx = self.treeFiles.timeline_model.index(new_index, 0)
         self.treeFiles.setCurrentIndex(idx)
 
     def btnMoveDownClicked(self, checked):
@@ -148,7 +149,7 @@ class AddToTimeline(QDialog):
         self.treeFiles.refresh_view()
 
         # Select new position
-        idx = self.treeFiles.timeline_model.model.index(new_index, 0)
+        idx = self.treeFiles.timeline_model.index(new_index, 0)
         self.treeFiles.setCurrentIndex(idx)
 
     def btnShuffleClicked(self, checked):
@@ -186,7 +187,7 @@ class AddToTimeline(QDialog):
         new_index = max(len(files) - 1, 0)
 
         # Select new position
-        idx = self.treeFiles.timeline_model.model.index(new_index, 0)
+        idx = self.treeFiles.timeline_model.index(new_index, 0)
         self.treeFiles.setCurrentIndex(idx)
 
         # Update total
@@ -196,10 +197,42 @@ class AddToTimeline(QDialog):
         """ Ok button clicked """
         log.info('accept')
 
-        # Transaction id to group all updates together
-        tid = str(uuid.uuid4())
-        get_app().updates.transaction_id = tid
+        app = get_app()
+        win = app.window
+        timeline_view = win.timeline
+        total = len(self.treeFiles.timeline_model.files)
+        added_clip_ids = []
+        error = None
+        try:
+            run_timeline_add(timeline_view, self._add_files(added_clip_ids), total,
+                             str(uuid.uuid4()), parent=self)
+        except Exception as exc:
+            log.exception("Failed to add files to timeline")
+            error = str(exc)
+        finally:
+            if total >= BULK_COUNT:
+                timeline_view.changed(None)
 
+        # Ensure project duration grows to include all newly-added items.
+        extend_timeline = getattr(timeline_view, "_extend_timeline_to_fit_items", None)
+        if callable(extend_timeline):
+            try:
+                extend_timeline()
+            except Exception:
+                log.warning("Failed to extend timeline after Add to Timeline", exc_info=1)
+
+        # Auto-select newly added clips, like timeline drag/drop does.
+        self._select_added_items(win, added_clip_ids)
+
+        if error is not None:
+            QMessageBox.warning(self, app._tr("Add to Timeline"),
+                                app._tr("Stopped after adding %s clips.") % len(added_clip_ids) + "\n" + error)
+            if not added_clip_ids:
+                return
+        super(AddToTimeline, self).accept()
+
+    def _add_files(self, added_clip_ids):
+        """Commit in dialog order, yielding between complete timeline items."""
         # Get settings from form
         start_position = self.txtStartTime.value()
         track_num = self.cmbTrack.currentData()
@@ -221,11 +254,9 @@ class AddToTimeline(QDialog):
         fps = get_app().project.get("fps")
         fps_float = float(fps["num"]) / float(fps["den"])
 
-        # Track added clip IDs for auto-selection
-        added_clip_ids = []
-
         # Loop through each file (in the current order)
-        for file in self.treeFiles.timeline_model.files:
+        for index, file in enumerate(self.treeFiles.timeline_model.files):
+            yield index
             # Create a clip
             clip = Clip()
             clip.data = {}
@@ -375,13 +406,14 @@ class AddToTimeline(QDialog):
 
             if transition_path:
                 # Add transition for this clip (if any)
-                # Open up QtImageReader for transition Image
                 if random_transition:
                     random_index = randint(0, len(self.transitions) - 1)
                     transition_path = self.transitions[random_index]
 
-                # Get reader for transition
-                transition_reader = openshot.QtImageReader(transition_path)
+                # Share the timeline's cached reader metadata across repeated masks.
+                reader_data = get_app().window.timeline._get_transition_reader_json(transition_path)
+                if not reader_data:
+                    raise RuntimeError("Unable to load transition: %s" % transition_path)
 
                 brightness = openshot.Keyframe()
                 brightness.AddPoint(1, 1.0, openshot.BEZIER)
@@ -403,7 +435,7 @@ class AddToTimeline(QDialog):
                     "end": min(transition_length, end_time - start_time),
                     "brightness": json.loads(brightness.Json()),
                     "contrast": json.loads(contrast.Json()),
-                    "reader": json.loads(transition_reader.Json()),
+                    "reader": reader_data,
                     "replace_image": False
                 }
 
@@ -426,26 +458,6 @@ class AddToTimeline(QDialog):
 
             # Increment position by length of clip
             position += (end_time - start_time)
-
-        # Clear transaction
-        get_app().updates.transaction_id = None
-
-        win = get_app().window
-
-        # Ensure project duration grows to include all newly-added items.
-        timeline_view = getattr(win, "timeline", None)
-        extend_timeline = getattr(timeline_view, "_extend_timeline_to_fit_items", None)
-        if callable(extend_timeline):
-            try:
-                extend_timeline()
-            except Exception:
-                log.warning("Failed to extend timeline after Add to Timeline", exc_info=1)
-
-        # Auto-select newly added clips, like timeline drag/drop does.
-        self._select_added_items(win, added_clip_ids)
-
-        # Accept dialog
-        super(AddToTimeline, self).accept()
 
     def ImageLengthChanged(self, value):
         """Handle callback for image length being changed"""

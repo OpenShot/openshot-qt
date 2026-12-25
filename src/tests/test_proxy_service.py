@@ -249,6 +249,12 @@ class ProxyServiceTests(unittest.TestCase):
          self.assertEqual(rewritten["clips"][0]["reader"]["path"], "/cache/F1.mp4")
          self.assertEqual(rewritten["clips"][0]["effects"][0]["mask_reader"]["path"], "/cache/F1.mp4")
 
+     def test_no_path_normalization_without_proxies(self):
+         with patch("classes.proxy_service.comparable_media_path") as normalize:
+             result = self.service._proxy_lookup_from_files([{"id": "F1", "path": "/media/source.jpg"}])
+             self.assertEqual(result, ({}, {}))
+             normalize.assert_not_called()
+
      def test_rewrite_json_for_preview_is_noop_without_proxy_readers(self):
          payload = json.dumps(
              {

@@ -31,10 +31,15 @@ import json
 import re
 import glob
 import functools
+import importlib
 import uuid
+from concurrent.futures import ThreadPoolExecutor, wait
+from threading import Event
+
+from windows.import_progress import BULK_COUNT, run_batch
 
 from qt_api import (
-    QMimeData, Qt, QUrl, pyqtSignal, QEventLoop, QObject,
+    QT_API, QMimeData, Qt, QUrl, pyqtSignal, QEventLoop, QObject,
     QSortFilterProxyModel, QItemSelectionModel, QItemSelection, QPersistentModelIndex, QModelIndex
 )
 from qt_api import (
@@ -45,7 +50,7 @@ from classes import updates
 from classes import info
 from classes.emoji import builtin_emoji_thumbnail
 from classes.image_types import get_media_type
-from classes.path_utils import media_paths_equal
+from classes.path_utils import comparable_media_path
 from classes.query import File
 from classes.logger import log
 from classes.app import get_app
@@ -83,6 +88,64 @@ def inspect_media(path, max_width=0, max_height=0):
         return _inspect_with_reader(True)
 
 
+def _scan_paths(paths, stop):
+    """Expand folders in place, preserving the order supplied by the OS."""
+    media = []
+    directory = False
+    for path in paths:
+        if stop.is_set():
+            break
+        if os.path.isdir(path):
+            directory = True
+            for root, folders, names in os.walk(path):
+                if stop.is_set():
+                    break
+                folders.sort()
+                media.extend(os.path.join(root, name) for name in sorted(names))
+        elif os.path.isfile(path):
+            if path.endswith(".osp"):
+                return [], directory, path
+            media.append(path)
+    return media, directory, None
+
+
+def _sequence_metadata(data, details):
+    """Use the project FPS unless the caller supplied Blender title timing."""
+    if "fps" in details and "length_multiplier" in details:
+        fps = details["fps"]
+        num = fps.get("num", 25)
+    else:
+        fps = get_app().project.get("fps")
+        num = fps.get("num", 30)
+    den = fps.get("den", 1)
+    data["media_type"] = "video"
+    data["duration"] *= 25.0 / (float(num) / float(den))
+    data["fps"] = {"num": num, "den": den}
+    data["video_timebase"] = {"num": den, "den": num}
+
+
+def _files_by_id(ids):
+    if len(ids) < BULK_COUNT:
+        return {file_id: File.get(id=file_id) for file_id in ids}
+    wanted = set(ids)
+    return {file.id: file for file in File.filter() if file.id in wanted}
+
+
+def _row_selection(model, rows):
+    """Select consecutive rows as a range, even after proxy sorting."""
+    selection = QItemSelection()
+    start = end = None
+    for row in sorted(rows):
+        if start is None or row != end + 1:
+            if start is not None:
+                selection.select(model.index(start, 0), model.index(end, 0))
+            start = row
+        end = row
+    if start is not None:
+        selection.select(model.index(start, 0), model.index(end, 0))
+    return selection
+
+
 class SingleColumnProxyModel(QSortFilterProxyModel):
     """Proxy that exposes only the first column for ListView accessibility"""
 
@@ -106,9 +169,6 @@ class SingleColumnProxyModel(QSortFilterProxyModel):
 
 class FileFilterProxyModel(QSortFilterProxyModel):
     """Proxy class used for sorting and filtering model data"""
-
-    def __init__(self, parent=None):
-        super().__init__(parent=parent)
 
     def data(self, index, role=Qt.DisplayRole):
         """Hide text in column 0 for TreeView - name is shown in column 1"""
@@ -174,11 +234,9 @@ class FileFilterProxyModel(QSortFilterProxyModel):
         data.setText(json.dumps(ids))
         data.setHtml("clip")
         urls = []
+        files = _files_by_id(ids)
         for file_id in ids:
-            try:
-                file = File.get(id=file_id)
-            except Exception:
-                file = None
+            file = files.get(file_id)
             if not file:
                 continue
             try:
@@ -258,6 +316,48 @@ class FilesModel(QObject, updates.UpdateInterface):
         thumb_source, name, media_type = self._thumbnail_source_for_file(file)
         return self._icon_from_thumbnail_source(thumb_source), name, media_type
 
+    def request_thumbnail(self, file_id):
+        """Only request bulk thumbnails when Qt needs a decoration."""
+        if file_id not in self._deferred_thumbs:
+            return
+        self._thumb_queue[file_id] = None
+        self._fetch_thumbnail()
+
+    def _fetch_thumbnail(self):
+        if self._thumb_reply is not None:
+            return
+        while self._thumb_queue:
+            file_id, _unused = self._thumb_queue.popitem()
+            if file_id in self._deferred_thumbs and file_id in self.model_ids:
+                break
+        else:
+            return
+        if self._network is None:
+            binding = {"pyqt5": "PyQt5", "pyqt6": "PyQt6", "pyside6": "PySide6"}[QT_API]
+            self._qt_network = importlib.import_module(binding + ".QtNetwork")
+            self._network = self._qt_network.QNetworkAccessManager(self)
+        host, port = get_app().window.http_server_thread.server_address
+        url = QUrl("http://%s:%s/thumbnails/%s/1/" % (host, port, file_id))
+        index = self.model_ids[file_id]
+        self._thumb_reply = self._network.get(self._qt_network.QNetworkRequest(url))
+        self._thumb_reply.finished.connect(lambda: self._thumbnail_ready(file_id, index))
+
+    def _thumbnail_ready(self, file_id, index):
+        reply = self._thumb_reply
+        self._thumb_reply = None
+        reply.deleteLater()
+        if index.isValid() and file_id in self._deferred_thumbs:
+            pixmap = QPixmap()
+            if pixmap.loadFromData(reply.readAll()):
+                self._deferred_thumbs.pop(file_id)
+                self.model.item(index.row(), 0).setIcon(QIcon(pixmap))
+            elif self._deferred_thumbs[file_id] < self.PROJECT_FILE_THUMB_ATTEMPTS:
+                self._deferred_thumbs[file_id] += 1
+                self._thumb_queue[file_id] = None
+            else:
+                self._deferred_thumbs.pop(file_id)
+        self._fetch_thumbnail()
+
     def _tooltip_for_file(self, file, name):
         tooltip = str(name or "")
         app = get_app()
@@ -291,7 +391,13 @@ class FilesModel(QObject, updates.UpdateInterface):
             # Refresh project files model
             if action.type == "insert":
                 # Don't clear the existing items if only inserting new things
-                self.update_model(clear=False)
+                if len(action.key) == 1 and isinstance(action.values, dict) and action.values.get("id"):
+                    file = File()
+                    file.data = action.values
+                    file.id = file.data["id"]
+                    self.update_model(clear=False, inserted=file)
+                else:
+                    self.update_model(clear=False)
             elif action.type == "delete" and action.key[0].lower() == "files" and len(action.key) == 2:
                 # Delete a top-level file row only when the file object itself was deleted.
                 self.update_model(clear=False, delete_file_id=action.key[1].get('id', ''))
@@ -305,7 +411,7 @@ class FilesModel(QObject, updates.UpdateInterface):
                 # Clear existing items. For full project loads, batch updates for faster UI rebuild.
                 self.update_model(clear=True, progressive_ui=False)
 
-    def update_model(self, clear=True, delete_file_id=None, update_file_id=None, progressive_ui=True):
+    def update_model(self, clear=True, delete_file_id=None, update_file_id=None, progressive_ui=True, inserted=None):
         log.debug("updating files model.")
         app = get_app()
 
@@ -328,6 +434,7 @@ class FilesModel(QObject, updates.UpdateInterface):
             self.model.removeRows(row_num, 1, id_index.parent())
             self.model.submit()
             self.model_ids.pop(delete_file_id)
+            self._deferred_thumbs.pop(delete_file_id, None)
 
         # Update a file (if update_file_id passed in)
         if update_file_id in self.model_ids:
@@ -353,16 +460,23 @@ class FilesModel(QObject, updates.UpdateInterface):
         # Clear all items
         if clear:
             self.model_ids = {}
+            self._deferred_thumbs.clear()
+            self._thumb_queue.clear()
             self.model.clear()
 
         # Add Headers (all 6 columns - last 3 are hidden but must exist for proper layout)
-        self.model.setHorizontalHeaderLabels([
-            _("Thumb"), _("Name"), _("Tags"),
-            "media_type", "path", "id"
-        ])
+        if clear or self.model.horizontalHeaderItem(0) is None:
+            self.model.setHorizontalHeaderLabels([
+                _("Thumb"), _("Name"), _("Tags"),
+                "media_type", "path", "id"
+            ])
 
-        # Get list of files in project
-        files = File.filter()  # get all files
+        if inserted:
+            files = [inserted]
+        elif delete_file_id or update_file_id:
+            files = []
+        else:
+            files = File.filter()
 
         # add item for each file
         row_added_count = 0
@@ -374,7 +488,14 @@ class FilesModel(QObject, updates.UpdateInterface):
 
             path, filename = os.path.split(file.data["path"])
             tags = file.data.get("tags", "")
-            thumb_icon, name, media_type = self._project_file_icon_for_file(file)
+            media_type = file.data.get("media_type")
+            if ((getattr(self, "_batch_import", False) or len(files) >= BULK_COUNT)
+                    and media_type in ("video", "image") and "start" not in file.data
+                    and file.data.get("type") != "QtTextReader" and not builtin_emoji_thumbnail(file.data["path"])):
+                self._deferred_thumbs[id] = 1
+                thumb_icon, name = self._placeholder_icon, file.data.get("name", filename)
+            else:
+                thumb_icon, name, media_type = self._project_file_icon_for_file(file)
 
             row = []
             flags = Qt.ItemIsSelectable | Qt.ItemIsEnabled | Qt.ItemIsDragEnabled | Qt. ItemNeverHasChildren
@@ -424,10 +545,13 @@ class FilesModel(QObject, updates.UpdateInterface):
                     get_app().processEvents(QEventLoop.ExcludeUserInputEvents)
 
             # Refresh view/filtering incrementally during interactive updates (i.e. imports)
-            if progressive_ui:
+            if progressive_ui and not getattr(self, "_batch_import", False):
                 get_app().window.resize_contents()
 
         self.ignore_updates = False
+
+        if getattr(self, "_batch_import", False):
+            return
 
         # Single refresh after bulk updates (i.e. opening a project)
         if not progressive_ui:
@@ -447,152 +571,142 @@ class FilesModel(QObject, updates.UpdateInterface):
         # Make sure we're working with a list of files
         if not isinstance(files, (list, tuple)):
             files = [files]
-        scroll_to_files = []
+        total = len(files)
+        bulk = total >= BULK_COUNT
+        existing = {}
+        for file in File.filter():
+            if "start" not in file.data and "end" not in file.data and file.data.get("path"):
+                existing.setdefault(comparable_media_path(file.data["path"]), file)
+        imported = []
+        selected = []
+        skipped = set()
 
-        start_count = len(files)
-        for count, filepath in enumerate(files):
-            (dir_path, filename) = os.path.split(filepath)
+        stopped = Event()
 
-            # Split File entries share the path but represent explicit ranges.
-            # Only the full source entry should suppress a normal reimport.
-            new_file = next((file for file in File.filter()
-                             if "start" not in file.data and "end" not in file.data
-                             and media_paths_equal(file.data.get("path"), filepath)), None)
+        def inspect(path):
+            if stopped.is_set():
+                return
+            return inspect_media(path, max_width=IMPORT_READER_MAX_SIZE, max_height=IMPORT_READER_MAX_SIZE)
 
-            # If this file is already found, exit
-            if new_file:
-                # Still add the file (to be selected and scrolled to)
-                scroll_to_files.append(new_file)
-                del new_file
-                continue
-
-            try:
-                # Inspect the file with a lightweight temporary reader.
-                file_data, _media_duration = inspect_media(
-                    filepath,
-                    max_width=IMPORT_READER_MAX_SIZE,
-                    max_height=IMPORT_READER_MAX_SIZE,
-                )
-
-                # Determine media type
-                file_data["media_type"] = get_media_type(file_data)
-
-                # Check for audio-only files
-                if file_data.get("has_audio") and not file_data.get("has_video"):
-                    # Audio-only file should match the current project size and FPS
-                    project = get_app().project
-                    file_data["width"] = project.get("width")
-                    file_data["height"] = project.get("height")
-
-                # Save new file to the project data
-                new_file = File()
-                new_file.data = file_data
-
-                # Is this an image sequence / animation?
-                seq_info = None
-                if not prevent_image_seq:
-                    seq_info = image_seq_details or self.get_image_sequence_details(filepath)
-
-                if seq_info:
-                    # Update file with image sequence path & name
-                    new_path = seq_info.get("path")
-
-                    # Load image sequence (to determine duration and video_length)
-                    new_file.data, media_duration = inspect_media(
-                        new_path,
-                        max_width=IMPORT_READER_MAX_SIZE,
-                        max_height=IMPORT_READER_MAX_SIZE,
-                    )
-                    if media_duration > 0.0:
-                        # Update file details
-                        new_file.data["media_type"] = "video"
-                        duration = new_file.data["duration"]
-
-                        if seq_info and "fps" in seq_info and "length_multiplier" in seq_info:
-                            # Blender Titles specify their fps in seq_info
-                            fps_num = seq_info.get("fps", {}).get("num", 25)
-                            fps_den = seq_info.get("fps", {}).get("den", 1)
-                            log.debug("Image Sequence using specified FPS: %s / %s" % (fps_num, fps_den))
-                        else:
-                            # Get the project's fps, apply to the image sequence.
-                            fps_num = get_app().project.get("fps").get("num", 30)
-                            fps_den = get_app().project.get("fps").get("den", 1)
-                            log.debug("Image Sequence using project FPS: %s / %s" % (fps_num, fps_den))
-
-                        # Adjust FPS (difference between 25 FPS and actual FPS)
-                        duration *= 25.0 / (float(fps_num) / float(fps_den))
-                        new_file.data["duration"] = duration
-                        new_file.data["fps"] = {"num": fps_num, "den": fps_den}
-                        new_file.data["video_timebase"] = {"num": fps_den, "den": fps_num}
-
-                        log.info(f"Imported '{new_path}' as image sequence with '{fps_num}/{fps_den}' FPS "
-                                 f"and '{duration}' duration")
-
-                        # Remove any other image sequence files from the list we're processing
-                        match_glob = "{}{}.{}".format(seq_info.get("base_name"), '[0-9]*', seq_info.get("extension"))
-                        log.debug("Removing files from import list with glob: {}".format(match_glob))
-                        for seq_file in glob.iglob(os.path.join(seq_info.get("folder_path"), match_glob)):
-                            # Don't remove the current file, or we mess up the for loop
-                            if seq_file in files and seq_file != filepath:
-                                files.remove(seq_file)
+        def steps():
+            # Bound speculative reads and preserve input order. Only the worker
+            # touches temporary readers. All project and Qt objects stay here.
+            pending = {}
+            cursor = 0
+            for count, filepath in enumerate(files):
+                yield count
+                if pool:
+                    while cursor < min(total, count + 8):
+                        path = files[cursor]
+                        cursor += 1
+                        if path not in skipped and comparable_media_path(path) not in existing:
+                            pending[cursor - 1] = pool.submit(inspect, path)
+                future = pending.pop(count, None)
+                if filepath in skipped:
+                    continue
+                key = comparable_media_path(filepath)
+                if key in existing:
+                    selected.append(existing[key])
+                    continue
+                try:
+                    if future is not None:
+                        while not future.done():
+                            yield None
+                        file_data, _duration = future.result()
                     else:
-                        # Failed to import image sequence
-                        log.info(f"Failed to parse image sequence pattern {new_path}, ignoring...")
-                        continue
+                        file_data, _duration = inspect(filepath)
+                    # Determine media type
+                    file_data["media_type"] = get_media_type(file_data)
 
-                if not seq_info:
-                    # Log our not-an-image-sequence import
-                    log.info("Imported media file {}".format(filepath))
+                    # Check for audio-only files
+                    if file_data.get("has_audio") and not file_data.get("has_video"):
+                        # Audio-only file should match the current project size and FPS
+                        project = get_app().project
+                        file_data["width"] = project.get("width")
+                        file_data["height"] = project.get("height")
 
-                # Save file
-                new_file.save()
-                scroll_to_files.append(new_file)
+                    # Save new file to the project data
+                    new_file = File()
+                    new_file.data = file_data
 
-                if start_count > 15:
-                    message = _("Importing %(count)d / %(total)d") % {
-                            "count": count,
-                            "total": len(files) - 1
-                            }
-                    app.window.statusBar.showMessage(message, 15000)
+                    # Is this an image sequence / animation?
+                    seq_info = None
+                    if not prevent_image_seq:
+                        seq_info = image_seq_details or self.get_image_sequence_details(filepath)
 
-                # Let the event loop run to update the status bar
-                get_app().processEvents()
-                # Update the recent import path
-                if not prevent_recent_folder:
-                    settings.setDefaultPath(settings.actionType.IMPORT, dir_path)
+                    if seq_info:
+                        # Update file with image sequence path & name
+                        new_path = seq_info.get("path")
 
-            except Exception as ex:
-                # Log exception
-                log.warning("Failed to import {}: {}".format(filepath, ex))
+                        # Load image sequence (to determine duration and video_length)
+                        if pool:
+                            sequence = pool.submit(inspect, new_path)
+                            while not sequence.done():
+                                yield None
+                            new_file.data, media_duration = sequence.result()
+                        else:
+                            new_file.data, media_duration = inspect(new_path)
+                        if media_duration <= 0.0:
+                            log.warning("Failed to parse image sequence %s", new_path)
+                            continue
+                        _sequence_metadata(new_file.data, seq_info)
+                        skipped.update(glob.iglob(os.path.join(
+                            glob.escape(seq_info["folder_path"]),
+                            glob.escape(seq_info["base_name"]) + "[0-9]*." + seq_info["extension"])))
 
-                if not quiet and start_count == 1:
-                    # Show message box to user (if importing a single file)
-                    app.window.invalidImage(filename)
+                    new_file.save()
+                    existing[key] = new_file
+                    selected.append(new_file)
+                    imported.append(filepath)
+                except Exception as ex:
+                    log.warning("Failed to import %s: %s", filepath, ex)
+                    if not quiet and total == 1:
+                        app.window.invalidImage(os.path.basename(filepath))
+            yield total
 
-        # Reset list of ignored paths
-        self.ignore_image_sequence_paths = []
+        pool = ThreadPoolExecutor(max_workers=1) if bulk else None
+        self._batch_import = bulk
+        view = app.window.filesView
+        pause_paint = bulk and view.updatesEnabled()
+        if pause_paint:
+            view.setUpdatesEnabled(False)
+        try:
+            completed = run_batch(steps(), total, _("Importing Files"))
+        finally:
+            if pool:
+                stopped.set()
+                pool.shutdown(wait=False)
+            self.ignore_image_sequence_paths = []
+            self._batch_import = False
+            if pause_paint:
+                view.setUpdatesEnabled(True)
+            if bulk and imported:
+                app.window.resize_contents()
+                self.ModelRefreshed.emit()
+                self._rebuild_generation_placeholders()
 
-        # Select all new files (clear previous selection)
-        self.selection_model.clearSelection()
-        last_selected_index = QModelIndex()
-        for file_object in scroll_to_files:
-            # Get the index of the newly added file in the proxy model
-            index = self.proxy_model.get_file_index(file_object.id)
-            if index.isValid():
-                # Select & scroll to selection
-                self.selection_model.select(index, QItemSelectionModel.Select | QItemSelectionModel.Rows)
-                get_app().window.filesView.scrollTo(
-                    model_index_sibling_at_column(index, 0),
-                    QAbstractItemView.PositionAtCenter,
-                )
-                last_selected_index = index
-        if last_selected_index.isValid():
-            # Keep current index aligned with the newly selected file so actions
-            # (preview/properties/etc.) resolve to the expected item.
-            self.selection_model.setCurrentIndex(last_selected_index, QItemSelectionModel.NoUpdate)
+        if imported and not prevent_recent_folder:
+            settings.setDefaultPath(settings.actionType.IMPORT, os.path.dirname(imported[-1]))
+        if not getattr(self, "_timeline_import", False) and selected:
+            rows = set()
+            last = QModelIndex()
+            for file in selected:
+                index = self.proxy_model.get_file_index(file.id)
+                if index.isValid():
+                    rows.add(index.row())
+                    last = index
+            selection = _row_selection(self.proxy_model, rows)
+            self.selection_model.select(selection, QItemSelectionModel.ClearAndSelect | QItemSelectionModel.Rows)
+            if last.isValid():
+                self.selection_model.setCurrentIndex(last, QItemSelectionModel.NoUpdate)
+                target = model_index_sibling_at_column(last, 0)
+                if view.model() is self.list_proxy_model:
+                    target = self.list_proxy_model.mapFromSource(target)
+                view.scrollTo(target, QAbstractItemView.PositionAtCenter)
 
-        message = _("Imported %(count)d files") % {"count": len(files) - 1}
-        app.window.statusBar.showMessage(message, 3000)
+        app.window.statusBar.showMessage(_("Imported %(count)d files") % {"count": len(imported)}, 3000)
+        # Stopping a file import also stops a pending timeline placement.
+        return [file.id for file in selected] if completed else []
 
     def get_image_sequence_details(self, file_path):
         """Inspect a file path and determine if this is an image sequence"""
@@ -668,48 +782,45 @@ class FilesModel(QObject, updates.UpdateInterface):
 
     def process_urls(self, qurl_list, import_quietly=False, prevent_image_seq=False,
                      transaction_id=None):
-        """Recursively process QUrls from a QDropEvent"""
-        media_paths = []
+        """Return ordered source IDs, or an empty list on stop or project open."""
+        paths = [uri.toLocalFile() for uri in qurl_list]
+        if not paths:
+            return []
+        # Avoid flashing an extra dialog for quick local scans. Slow directory
+        # walks and network filesystem checks must not hold the GUI thread.
+        stop = Event()
+        pool = ThreadPoolExecutor(max_workers=1)
+        try:
+            scan = pool.submit(_scan_paths, paths, stop)
+            if not wait([scan], timeout=0.04).done:
+                def scanning():
+                    while not scan.done():
+                        yield None
 
-        # Transaction — use caller's transaction_id when provided so the
-        # caller can group file imports with subsequent operations (e.g.
-        # clip creation on timeline drop) into a single undo step.
+                if not run_batch(scanning(), None, get_app()._tr("Finding Files")):
+                    return []
+            media_paths, directory, project_path = scan.result()
+        finally:
+            stop.set()
+            pool.shutdown(wait=False)
+        if project_path:
+            get_app().window.OpenProjectSignal.emit(project_path)
+            return []
+        if not media_paths:
+            return []
+
         owns_transaction = transaction_id is None
         if owns_transaction:
             transaction_id = str(uuid.uuid4())
-        get_app().updates.transaction_id = transaction_id
-
-        for uri in qurl_list:
-            filepath = uri.toLocalFile()
-            if not os.path.exists(filepath):
-                continue
-            if filepath.endswith(".osp") and os.path.isfile(filepath):
-                # Auto load project passed as argument
-                get_app().window.OpenProjectSignal.emit(filepath)
-                return True
-            if os.path.isdir(filepath):
-                import_quietly = True
-                log.info("Recursively importing {}".format(filepath))
-                try:
-                    for r, dirs, f in os.walk(filepath):
-                        dirs.sort()
-                        media_paths.extend(
-                            [os.path.join(r, p) for p in sorted(f)])
-                except OSError:
-                    log.warning("Directory recursion failed", exc_info=1)
-            elif os.path.isfile(filepath):
-                media_paths.append(filepath)
-        if not media_paths:
-            if owns_transaction:
-                get_app().updates.transaction_id = None
-            return
-        # Import all new media files
-        # Preserve the incoming path order (selection/drop order) instead of
-        # forcing filename sorting.
-        log.debug("Importing file list: {}".format(media_paths))
-        self.add_files(media_paths, quiet=import_quietly, prevent_image_seq=prevent_image_seq)
-        if owns_transaction:
-            get_app().updates.transaction_id = None
+        updates = get_app().updates
+        previous = updates.transaction_id
+        updates.transaction_id = transaction_id
+        self._timeline_import = not owns_transaction
+        try:
+            return self.add_files(media_paths, quiet=import_quietly or directory, prevent_image_seq=prevent_image_seq)
+        finally:
+            self._timeline_import = False
+            updates.transaction_id = previous
 
     def update_file_thumbnail(self, file_id):
         """Update/re-generate the thumbnail of a specific file"""
@@ -719,6 +830,7 @@ class FilesModel(QObject, updates.UpdateInterface):
         path, filename = os.path.split(file.data["path"])
         name = file.data.get("name", filename)
 
+        self._deferred_thumbs.pop(file_id, None)
         # Refresh thumbnail for updated file
         self.ignore_updates = True
         m = self.model
@@ -764,10 +876,9 @@ class FilesModel(QObject, updates.UpdateInterface):
 
     def selected_files(self):
         """ Get a list of File objects representing the current selection """
-        files = []
-        for id in self.selected_file_ids():
-            files.append(File.get(id=id))
-        return files
+        ids = self.selected_file_ids()
+        files = _files_by_id(ids)
+        return [files[file_id] for file_id in ids if files.get(file_id)]
 
     def current_file_id(self):
         """ Get the file ID of the current files-view item, or the first selection """
@@ -823,16 +934,16 @@ class FilesModel(QObject, updates.UpdateInterface):
         self._syncing_selection = True
         try:
             # Map selected indexes from proxy_model to list_proxy_model
-            list_selection = QItemSelection()
+            rows = set()
             first_list_index = QModelIndex()
             for index in self.selection_model.selectedRows(0):
                 list_index = self.list_proxy_model.mapFromSource(index)
                 if list_index.isValid():
-                    list_selection.select(list_index, list_index)
+                    rows.add(list_index.row())
                     if not first_list_index.isValid():
                         first_list_index = list_index
             self.list_selection_model.select(
-                list_selection,
+                _row_selection(self.list_proxy_model, rows),
                 QItemSelectionModel.ClearAndSelect | QItemSelectionModel.Rows
             )
             if first_list_index.isValid():
@@ -847,16 +958,16 @@ class FilesModel(QObject, updates.UpdateInterface):
         self._syncing_selection = True
         try:
             # Map selected indexes from list_proxy_model to proxy_model
-            tree_selection = QItemSelection()
+            rows = set()
             first_tree_index = QModelIndex()
             for index in self.list_selection_model.selectedRows(0):
                 tree_index = self.list_proxy_model.mapToSource(index)
                 if tree_index.isValid():
-                    tree_selection.select(tree_index, tree_index)
+                    rows.add(tree_index.row())
                     if not first_tree_index.isValid():
                         first_tree_index = tree_index
             self.selection_model.select(
-                tree_selection,
+                _row_selection(self.proxy_model, rows),
                 QItemSelectionModel.ClearAndSelect | QItemSelectionModel.Rows
             )
             if first_tree_index.isValid():
@@ -872,6 +983,16 @@ class FilesModel(QObject, updates.UpdateInterface):
         # (undo/redo, as well as normal actions handled within this class all update the model)
         app = get_app()
         app.updates.add_listener(self)
+
+        # The uniform list caches its item height before lazy thumbnails arrive.
+        # Reserve the full thumbnail height so the filename keeps its space.
+        placeholder = QPixmap(info.LIST_ICON_SIZE)
+        placeholder.fill(Qt.transparent)
+        self._placeholder_icon = QIcon(placeholder)
+        self._network = None
+        self._thumb_reply = None
+        self._deferred_thumbs = {}
+        self._thumb_queue = {}
 
         # Create standard model
         self.model = QStandardItemModel()

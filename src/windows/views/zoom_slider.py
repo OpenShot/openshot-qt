@@ -47,7 +47,7 @@ def _event_posf(event):
         return event.position()
     return QPointF(event.pos())
 from classes.app import get_app
-from classes.query import Clip, Track, Transition, Marker
+from classes.query import Track, Marker
 from classes.logger import log
 
 
@@ -223,37 +223,23 @@ class ZoomSlider(QWidget, updates.UpdateInterface):
             preview_top = 2.0
             vertical_factor = max(0.0, self.height() - 4.0) / max(1, len(layers))
 
-            for clip in Clip.filter():
-                position = float(clip.data.get('position', 0.0))
-                duration = max(0.0, float(clip.data.get('end', 0.0)) - float(clip.data.get('start', 0.0)))
-                self.snap_clip_starts.append(position)
-                self.snap_clip_ends.append(position + duration)
-                # Calculate clip geometry (and cache it)
-                clip_x = track.left() + (clip.data.get('position', 0.0) * pixels_per_second)
-                clip_y = preview_top + layers.get(clip.data.get('layer', 0), 0) * vertical_factor
-                clip_width = ((clip.data.get('end', 0.0) - clip.data.get('start', 0.0))
-                              * pixels_per_second)
-                clip_rect = QRectF(clip_x, clip_y, clip_width, 1.0 * vertical_factor)
-                if clip.id in get_app().window.selected_clips:
-                    # selected clip
-                    self.clip_rects_selected.append(clip_rect)
-                else:
-                    # un-selected clip
-                    self.clip_rects.append(clip_rect)
-
-            for clip in Transition.filter():
-                # Calculate clip geometry (and cache it)
-                clip_x = track.left() + (clip.data.get('position', 0.0) * pixels_per_second)
-                clip_y = preview_top + layers.get(clip.data.get('layer', 0), 0) * vertical_factor
-                clip_width = ((clip.data.get('end', 0.0) - clip.data.get('start', 0.0))
-                              * pixels_per_second)
-                clip_rect = QRectF(clip_x, clip_y, clip_width, 1.0 * vertical_factor)
-                if clip.id in get_app().window.selected_transitions:
-                    # selected clip
-                    self.clip_rects_selected.append(clip_rect)
-                else:
-                    # un-selected clip
-                    self.clip_rects.append(clip_rect)
+            # The overview only reads timing and layer. Avoid copying full
+            # readers, keyframes and effects for every item after a move.
+            app = get_app()
+            for collection, selection in (("clips", app.window.selected_clips),
+                                          ("effects", app.window.selected_transitions)):
+                selected = set(selection)
+                for data in app.project.get(collection) or []:
+                    position = float(data.get("position", 0.0))
+                    duration = max(0.0, float(data.get("end", 0.0)) - float(data.get("start", 0.0)))
+                    if collection == "clips":
+                        self.snap_clip_starts.append(position)
+                        self.snap_clip_ends.append(position + duration)
+                    rect = QRectF(track.left() + position * pixels_per_second,
+                                  preview_top + layers.get(data.get("layer", 0), 0) * vertical_factor,
+                                  duration * pixels_per_second, vertical_factor)
+                    target = self.clip_rects_selected if data.get("id") in selected else self.clip_rects
+                    target.append(rect)
 
             for marker in Marker.filter():
                 # Calculate clip geometry (and cache it)

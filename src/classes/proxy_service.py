@@ -961,9 +961,6 @@ class ProxyService(QObject):
              if not isinstance(file_data, dict):
                  continue
              file_id = str(file_data.get("id") or "")
-             file_path = file_data.get("path")
-             if file_id and file_path:
-                 path_lookup[comparable_media_path(file_path)] = file_id
              proxy_reader = file_data.get("proxy_reader")
              if not isinstance(proxy_reader, dict) or not proxy_reader.get("path") or not file_id:
                  continue
@@ -972,6 +969,11 @@ class ProxyService(QObject):
              proxy_data = copy.deepcopy(proxy_reader)
              proxy_data["id"] = file_id
              proxy_lookup[file_id] = proxy_data
+         # Path matching is only needed when a preview can use a proxy.
+         if proxy_lookup:
+             for file_data in files or []:
+                 if isinstance(file_data, dict) and file_data.get("id") and file_data.get("path"):
+                     path_lookup[comparable_media_path(file_data["path"])] = str(file_data["id"])
          return proxy_lookup, path_lookup
 
      def _rewrite_payload_in_place(self, payload, proxy_lookup, path_lookup):

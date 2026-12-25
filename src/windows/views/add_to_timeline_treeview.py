@@ -56,7 +56,11 @@ class TimelineTreeView(QTreeView):
 
     def refresh_view(self):
         self.timeline_model.update_model()
-        self.hideColumn(2)
+
+    def drawRow(self, painter, option, index):
+        model = self.timeline_model
+        model.source.request_thumbnail(model.files[index.row()].id)
+        super().drawRow(painter, option, index)
 
     def __init__(self, *args):
         # Invoke parent init
@@ -67,14 +71,15 @@ class TimelineTreeView(QTreeView):
         self.win = args[0]
 
         # Get Model data
-        self.timeline_model = TimelineModel()
+        self.timeline_model = TimelineModel(self)
 
         # Keep track of mouse press start position to determine when to start drag
         self.selected = None
         self.deselected = None
 
         # Setup header columns
-        self.setModel(self.timeline_model.model)
+        self.setModel(self.timeline_model)
+        self.setUniformRowHeights(True)
         self.setIconSize(info.TREE_ICON_SIZE)
         self.setIndentation(0)
         self.setSelectionBehavior(QTreeView.SelectRows)

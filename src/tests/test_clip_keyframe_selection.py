@@ -79,6 +79,15 @@ class ClipKeyframeSelectionTests(unittest.TestCase):
             {'key': ('effect', 'E2', 31), 'rect': QRectF(245, 74.5, 10, 10)}]
         return helper, other
 
+    def test_click_to_deselect_skips_keyframe_enumeration(self):
+        helper = SelectionHelper()
+        helper._complete_keyframe_markers = Mock(return_value=[])
+        helper.box(QRectF(220, 90, 0, 0))
+        helper.win.clearSelections.assert_called_once_with()
+        helper._complete_keyframe_markers.assert_not_called()
+        helper.box(QRectF(90, 45, 240, 45))
+        helper._complete_keyframe_markers.assert_called_once_with()
+
     def test_broad_box_selects_multiple_owners_despite_keyframes(self):
         for transition in (False, True):
             for ctrl in (False, True):

@@ -261,6 +261,7 @@ class SentrySeptemberTests(unittest.TestCase):
             preview.transforming_clip = rows['title']
             preview.transforming_clip_object = timeline.GetClip('title')
             with patch.object(self.video.Clip, 'get', side_effect=lambda id: rows.get(id)), \
+                    patch.object(self.video.Clip, 'by_ids', side_effect=lambda ids: {i: rows[i] for i in ids if i in rows}), \
                     patch('classes.updates.get_app', return_value=types.SimpleNamespace(window=window)):
                 # Move five times, undo those moves, then redo through deletion.
                 # Keep the project rows stale until after dispatch, matching the

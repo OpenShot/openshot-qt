@@ -27,6 +27,7 @@
 
 from qt_api import QRectF
 
+from classes.app import get_app
 from classes.query import Clip
 
 from .base import _GeometryEntry
@@ -44,7 +45,16 @@ class ClipGeometryMixin:
             for item_id in (getattr(win, "selected_clips", []) or [])
         }
         snapshot_clips = getattr(w, "_snapshot_clips", None)
-        clips = list(snapshot_clips if snapshot_clips is not None else Clip.filter())
+        if snapshot_clips is not None:
+            clips = list(snapshot_clips)
+        else:
+            version = getattr(getattr(get_app(), "updates", None), "data_version", None)
+            if version is not None and version == getattr(self, "_clips_version", None):
+                clips = list(self._project_clips.values())
+            else:
+                clips = Clip.filter(_reuse=getattr(self, "_project_clips", None))
+                self._project_clips = {clip.id: clip for clip in clips}
+                self._clips_version = version
         clips.extend(getattr(w, "_recording_preview_clips", []) or [])
         for clip in clips:
             clip_data = clip.data if isinstance(clip.data, dict) else {}

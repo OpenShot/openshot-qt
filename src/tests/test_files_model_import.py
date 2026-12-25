@@ -103,6 +103,69 @@ class FilesModelImportTests(unittest.TestCase):
         self.assertNotIn("end", entries[-1].data)
         self.assertEqual(model.proxy_model.get_file_index.call_args_list[-1].args, ("original",))
 
+    def test_batch_reads_once_and_preserves_order_with_duplicates_and_failures(self):
+        module = self.files_model_module
+        saved = []
+
+        class FileStore:
+            filter = Mock(return_value=[])
+
+            def save(self):
+                self.id = self.data["path"]
+                saved.append(self.id)
+
+        def inspect(path, **kwargs):
+            if path.endswith("broken.jpg"):
+                raise ValueError("bad image")
+            return {"path": path, "has_video": True, "type": "QtImageReader"}, 10
+
+        def consume(steps, total, title):
+            import time
+            for count in steps:
+                if count is None:
+                    time.sleep(0.001)
+            return True
+
+        app = types.SimpleNamespace(_tr=lambda s: s, window=Mock(), get_settings=Mock())
+        model = types.SimpleNamespace(_timeline_import=True, ModelRefreshed=Mock(),
+                                      _rebuild_generation_placeholders=Mock())
+        paths = ["/tmp/%d.jpg" % i for i in reversed(range(100))]
+        with patch.object(module, "File", FileStore), patch.object(module, "get_app", return_value=app), \
+                patch.object(module, "inspect_media", side_effect=inspect), \
+                patch.object(module, "run_batch", side_effect=consume):
+            ids = module.FilesModel.add_files(
+                model, paths + ["/tmp/broken.jpg", paths[0]], prevent_image_seq=True)
+        self.assertEqual(saved, paths)
+        self.assertEqual(ids, paths + [paths[0]])
+        FileStore.filter.assert_called_once_with()
+        model.ModelRefreshed.emit.assert_called_once_with()
+        app.window.resize_contents.assert_called_once_with()
+        app.get_settings().setDefaultPath.assert_called_once()
+        self.assertFalse(model._batch_import)
+
+    def test_timeline_import_restores_prior_transaction_after_error(self):
+        module = self.files_model_module
+        app = types.SimpleNamespace(updates=types.SimpleNamespace(transaction_id="previous"))
+
+        def fail(*args, **kwargs):
+            self.assertEqual(app.updates.transaction_id, "drop")
+            raise RuntimeError("import failed")
+
+        model = types.SimpleNamespace(add_files=fail)
+        uri = types.SimpleNamespace(toLocalFile=lambda: __file__)
+        with patch.object(module, "get_app", return_value=app), self.assertRaises(RuntimeError):
+            module.FilesModel.process_urls(model, [uri], transaction_id="drop")
+        self.assertEqual(app.updates.transaction_id, "previous")
+
+    def test_file_insert_uses_action_without_rescanning_project(self):
+        module = self.files_model_module
+        model = types.SimpleNamespace(update_model=Mock())
+        action = types.SimpleNamespace(type="insert", key=["files"], values={"id": "A", "path": "a.jpg"})
+        module.FilesModel.changed(model, action)
+        inserted = model.update_model.call_args.kwargs["inserted"]
+        self.assertEqual(inserted.id, "A")
+        self.assertEqual(inserted.data, action.values)
+
     def test_inspect_media_retries_with_inspect_reader_true_after_open_failure(self):
         first_reader = ReaderStub(open_error=RuntimeError("QtImageReader could not open image file."))
         second_reader = ReaderStub(json_text='{"media":"ok"}', duration=2.25)

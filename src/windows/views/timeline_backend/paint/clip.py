@@ -437,6 +437,42 @@ class ClipPainter(ItemHeaderMixin, BasePainter):
         base = max(64.0, view_width * 0.25)
         return max(base, blur * 3.0)
 
+    overview_width = 4.0
+
+    def _paint_items(self, area):
+        """Combine adjacent tiny clips for this paint only, preserving stacking order."""
+        items = []
+        runs = {}
+        for rect, clip, selected in self.w.geometry.iter_clips(include_previews=True):
+            if not rect.intersects(area):
+                continue
+            layer = clip.data.get("layer")
+            if rect.width() > self.overview_width:
+                runs.pop(layer, None)
+                items.append((rect, clip, selected, False))
+                continue
+
+            previous = runs.get(layer)
+            if previous is not None:
+                run, was_selected = previous
+                if (selected == was_selected and rect.top() == run.top()
+                        and rect.height() == run.height()
+                        and abs(rect.left() - run.right()) < 1e-6):
+                    run.setRight(rect.right())
+                    continue
+            # Never enlarge the rectangles used for hit testing and editing.
+            run = QRectF(rect)
+            runs[layer] = (run, selected)
+            items.append((run, clip, selected, True))
+        return items
+
+    @staticmethod
+    def _paint_strip(painter, rect, pen):
+        # Preserve isolated subpixel clips without expanding their hit areas.
+        left = math.floor(rect.left())
+        width = max(1, math.floor(rect.right()) - left)
+        painter.fillRect(QRectF(left, rect.top(), width, rect.height()), pen.color())
+
     def paint(self, painter: QPainter):
         area = QRectF(
             self.w.track_name_width,
@@ -454,14 +490,14 @@ class ClipPainter(ItemHeaderMixin, BasePainter):
             area.height(),
         )
 
-        clips = list(self.w.geometry.iter_clips(include_previews=True))
+        clips = self._paint_items(area)
         # Also catch clip moves, track changes, and geometry updates which do
         # not pass through the zoom/scroll handlers.
         visible_state = (
             area.getRect(), self.w.pixels_per_second,
             tuple((rect.getRect(), self._clip_key(clip),
                    self._clip_trim_start(clip), self._clip_time_bounds(clip))
-                  for rect, clip, _selected in clips if rect.intersects(area)),
+                  for rect, clip, _selected, overview in clips if not overview),
         )
         previous_state = getattr(self, "_thumbnail_visible_state", None)
         if previous_state is not None and previous_state != visible_state:
@@ -475,32 +511,23 @@ class ClipPainter(ItemHeaderMixin, BasePainter):
         self.w._clip_text_rects = []
         painter.save()
         painter.setClipRect(area)
-        for rect, clip, selected in clips:
-            if not rect.intersects(area):
-                continue
-
-            segment_left = max(rect.left(), expanded.left())
-            segment_right = min(rect.right(), expanded.right())
-            if segment_right <= segment_left:
-                continue
-
-            segment_rect = QRectF(
-                segment_left,
-                rect.top(),
-                segment_right - segment_left,
-                rect.height(),
-            )
-
+        for rect, clip, selected, overview in clips:
             pen = self.sel_pen if selected else self.clip_pen
-            locked = self.w._is_track_locked((clip.data if isinstance(clip.data, dict) else {}).get("layer"))
+            locked = self.w._is_track_locked(clip.data.get("layer"))
             if locked:
                 pen = self.dimmed_pen(pen)
                 painter.save()
                 painter.setOpacity(0.8)
-            self._draw_clip(painter, rect, segment_rect, clip, pen, selected)
-            if frame_banding:
-                self._draw_frame_bands(painter, rect, area, frame_banding)
-            self._draw_item_header(painter, clip, rect, area)
+            if overview:
+                self._paint_strip(painter, rect, pen)
+            else:
+                segment_rect = rect.intersected(expanded)
+                segment_rect.setTop(rect.top())
+                segment_rect.setBottom(rect.bottom())
+                self._draw_clip(painter, rect, segment_rect, clip, pen, selected)
+                if frame_banding:
+                    self._draw_frame_bands(painter, rect, area, frame_banding)
+                self._draw_item_header(painter, clip, rect, area)
             if locked:
                 painter.restore()
         painter.restore()

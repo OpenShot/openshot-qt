@@ -26,6 +26,7 @@
  """
 
 import json
+from contextlib import nullcontext
 import time
 import uuid
 from qt_api import Qt, QRectF, QPointF
@@ -35,6 +36,7 @@ from classes.clip_utils import is_single_image_media
 from classes.query import Clip, Transition
 from classes.waveform_cache import sample_count, is_reference
 from classes.waveform import waveform_sample_rate
+from windows.import_progress import run_batch
 from windows.views.retime import retime_clip
 
 
@@ -949,6 +951,8 @@ class ClipInteractionMixin:
                 delta_sec = min_delta_sec
 
         # -------- Apply identical deltas ------------
+        rects = {}
+        unlocked_tracks = {}
         for itm in self.dragging_items:
             info = self._drag_initial[itm.id]
             start_pos_sec = info["position"]
@@ -962,7 +966,9 @@ class ClipInteractionMixin:
             new_pos_sec = max(0.0, new_pos_sec)
             new_idx = start_idx + delta_idx
             new_idx = max(0, min(new_idx, len(self.track_list) - 1))
-            unlocked_idx = self._nearest_unlocked_track_index(new_idx)
+            if new_idx not in unlocked_tracks:
+                unlocked_tracks[new_idx] = self._nearest_unlocked_track_index(new_idx)
+            unlocked_idx = unlocked_tracks[new_idx]
             if unlocked_idx is None:
                 unlocked_idx = start_idx
             new_idx = unlocked_idx
@@ -988,8 +994,7 @@ class ClipInteractionMixin:
             override["layer"] = new_layer_num
 
             # Update cached rect
-            rect = self.geometry.calc_item_rect(itm)
-            self.geometry.update_item_rect(itm, rect)
+            rects[itm.id] = self.geometry.calc_item_rect(itm)
             # Use the actual applied movement (after per-item clamping/snap-to-frame),
             # otherwise panel points can lag at the snap threshold while clip visuals
             # already snapped to the final frame-aligned position.
@@ -1002,9 +1007,40 @@ class ClipInteractionMixin:
             # drag origin, skipping this leaves stale panel points until mouse-up.
             self._panel_shift_item(itm, applied_delta_sec, applied_frame_delta)
 
-        # Immediate visual feedback
-        self._keyframes_dirty = True
+        self.geometry.update_item_rects(rects)
+        # A move changes only the marker origins. Preserve any pending full
+        # refresh (selection changes, zoom, panel layout, etc.).
+        if not getattr(self, "_keyframes_dirty", True):
+            for marker in self._keyframe_markers:
+                item = marker.get("clip") or marker.get("transition")
+                rect = rects.get(item.id) if item is not None else None
+                if rect is not None:
+                    marker["clip_rect_timeline"] = QRectF(rect)
+                    marker["rect_timeline"] = self._keyframe_rect(rect, marker["seconds"])
+            self._keyframe_marker_offsets = None
         self.update()
+
+    def replay_clip_moves(self, transaction_id, steps, total):
+        """Refresh the timeline and property selection once after a history move."""
+        self.win.IgnoreUpdates.emit(True, False)
+        try:
+            self._run_move_batch(transaction_id, steps, total)
+        finally:
+            try:
+                self.changed(None)
+            finally:
+                self.win.IgnoreUpdates.emit(False, False)
+
+    def _run_move_batch(self, transaction_id, steps, total):
+        grouped = total > 1
+        self._moving_transaction = transaction_id if grouped else None
+        table = getattr(self.win, "propertyTableView", None)
+        model = getattr(table, "clip_properties_model", None)
+        try:
+            with model.defer_timeline_refresh() if grouped and model is not None else nullcontext():
+                run_batch(steps, total, get_app()._tr("Moving Timeline Items"), cancellable=False)
+        finally:
+            self._moving_transaction = None
 
     def _finishClipDrag(self):
         """Persist all moved clips/transitions and refresh geometry."""
@@ -1023,24 +1059,17 @@ class ClipInteractionMixin:
             self._drag_commit_in_progress = True
             self.dragging_items = []
             self._drag_transaction_id = None
-            self._preserve_overrides_once = True
             total = len(items)
-            commit_items = []
-            for itm in items:
-                commit_items.append({
-                    "item": itm,
-                    "type": "transition" if isinstance(itm, Transition) else "clip",
-                    "data": json.loads(json.dumps(itm.data)),
-                })
-            # Persist clips before transitions so any transition logic that
-            # inspects neighboring clips sees the final clip positions.
-            commit_items.sort(key=lambda entry: 1 if entry["type"] == "transition" else 0)
-            try:
-                for idx, entry in enumerate(commit_items):
-                    itm = entry["item"]
+            self._preserve_overrides_once = total == 1
+            # Commit clips first so transitions see final neighboring positions.
+            items.sort(key=lambda item: isinstance(item, Transition))
+
+            def commit():
+                for idx, itm in enumerate(items):
+                    yield idx
                     ignore_refresh = idx < total - 1
-                    if entry["type"] == "transition":
-                        transition_data = entry["data"]
+                    if isinstance(itm, Transition):
+                        transition_data = json.loads(json.dumps(itm.data))
                         if total == 1 and self._transition_uses_static_mask(transition_data):
                             transition_data["_auto_direction"] = True
                         self.update_transition_data(
@@ -1051,7 +1080,7 @@ class ClipInteractionMixin:
                         )
                         itm.data = transition_data
                     else:
-                        clip_data = entry["data"]
+                        clip_data = json.loads(json.dumps(itm.data))
                         if total == 1:
                             clip_data["_auto_transition"] = True
                         self.update_clip_data(
@@ -1062,6 +1091,9 @@ class ClipInteractionMixin:
                             transaction_id=transaction_id,
                         )
                         itm.data = clip_data
+
+            try:
+                self._run_move_batch(transaction_id, commit(), total)
             finally:
                 self._drag_commit_in_progress = False
         elif items and not moved:
@@ -1755,7 +1787,9 @@ class ClipInteractionMixin:
             self._panel_box_bounds = QRectF()
             # Keep selected owners visible while choosing their keyframes.
             # Decide between owners and keyframes once the box has a shape.
-            self._box_keyframe_candidates = self._complete_keyframe_markers()
+            # A click to deselect never needs to enumerate the selection's
+            # keyframes. Wait for a nonempty marquee before collecting them.
+            self._box_keyframe_candidates = None
             if not ctrl_down:
                 self._selected_keyframe_keys = set()
                 self._active_keyframe_marker = None
@@ -1798,7 +1832,9 @@ class ClipInteractionMixin:
         else:
             rect.setLeft(max(rect.left(), header))
         self.selection_rect = rect
-        hits = {marker["key"] for marker in getattr(self, "_box_keyframe_candidates", [])
+        if not rect.isEmpty() and getattr(self, "_box_keyframe_candidates", []) is None:
+            self._box_keyframe_candidates = self._complete_keyframe_markers()
+        hits = {marker["key"] for marker in (getattr(self, "_box_keyframe_candidates", None) or [])
                 if marker.get("key") and marker.get("rect", QRectF()).intersects(rect)}
         if hits and self._box_selects_multiple_bodies():
             hits = set()
@@ -1876,7 +1912,7 @@ class ClipInteractionMixin:
             self.update()
             return
 
-        hits = {marker["key"] for marker in getattr(self, "_box_keyframe_candidates", [])
+        hits = {marker["key"] for marker in (getattr(self, "_box_keyframe_candidates", None) or [])
                 if marker.get("key") and marker.get("rect", QRectF()).intersects(self.selection_rect)}
         if hits and self._box_selects_multiple_bodies():
             hits = set()

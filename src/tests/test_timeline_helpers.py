@@ -1221,8 +1221,8 @@ class TimelineHelperTests(unittest.TestCase):
                 end = float(data.get("end", start) or start)
                 return QRectF(position * 24.0, 0.0, max(0.0, end - start) * 24.0, 10.0)
 
-            def update_item_rect(self, item, rect):
-                self.updated_rects[item.id] = QRectF(rect)
+            def update_item_rects(self, rects):
+                self.updated_rects.update(rects)
 
         class Helper(qwidget_clip_module.ClipInteractionMixin):
             def __init__(self):
@@ -3224,6 +3224,34 @@ class TimelineHelperTests(unittest.TestCase):
         self.assertEqual(drag._dragging_keyframe["pending_seconds"], 3.0)
         self.assertEqual(drag._dragging_keyframe["pending_frame"], 121)
 
+    def test_group_drag_reuses_fixed_edges_until_playhead_changes(self):
+        from windows.views.timeline_backend.snap import SnapHelper
+
+        widget = types.SimpleNamespace(
+            drag_bbox=QRectF(100, 0, 60, 50), dragging_items=["C1"],
+            _drag_transaction_id="tx", _snap_ignore_ids={"C1"},
+            track_name_width=100, current_frame=1, pixels_per_second=100,
+        )
+        snap = SnapHelper(widget, types.SimpleNamespace(ensure=lambda: None, _view_context={}))
+        with patch.object(snap, "_project_duration", return_value=10), \
+                patch.object(snap, "_target_edges_px", return_value=[400, 200]) as edges:
+            self.assertAlmostEqual(snap.snap_dx(1.02), 1)
+            self.assertAlmostEqual(snap.snap_dx(2.37), 2.4)
+            self.assertEqual(edges.call_count, 1)
+            widget.current_frame = 2
+            snap.snap_dx(1)
+            self.assertEqual(edges.call_count, 2)
+
+    def test_small_group_commits_as_one_move(self):
+        helper = self.make_qwidget_finish_drag_helper()
+        helper.dragging_items = [types.SimpleNamespace(id=i, data={"id": i}) for i in range(12)]
+        transactions = []
+        helper.update_clip_data = lambda *args, **kwargs: transactions.append(helper._moving_transaction)
+        helper._finishClipDrag()
+        self.assertEqual(transactions, ["drag-tx-1"] * 12)
+        self.assertIsNone(helper._moving_transaction)
+        self.assertEqual(helper.changed_calls, 1)
+
     def test_keyframe_snapping_excludes_playhead_without_losing_coincident_targets(self):
         from windows.views.timeline_backend.snap import SnapHelper
 
@@ -3711,6 +3739,64 @@ class TimelineHelperTests(unittest.TestCase):
         helper._scroll_clip_drag()
         self.assertEqual(helper.h_scroll_offset, 20)
         self.assertEqual(helper._dragMove.call_count, 2)
+
+    def test_group_drag_resorts_each_changed_index_once(self):
+        module = self.geometry_base_module
+        geometry = module.GeometryBase(None)
+
+        def entry(name, left):
+            return module._GeometryEntry(QRectF(left, 0, 10, 5), types.SimpleNamespace(id=name), True)
+
+        geometry.clip_entries = [entry("a", 0), entry("b", 10), entry("c", 20)]
+        geometry.transition_entries = [entry("t1", 0), entry("t2", 20)]
+        rects = {"a": QRectF(40, 0, 10, 5), "b": QRectF(50, 0, 10, 5),
+                 "t1": QRectF(40, 0, 10, 5)}
+        with patch.object(geometry, "_resort_clip_entries", wraps=geometry._resort_clip_entries) as clips, \
+                patch.object(geometry, "_resort_transition_entries", wraps=geometry._resort_transition_entries) as transitions:
+            geometry.update_item_rects(rects)
+            geometry.update_item_rects(rects)  # same snapped position
+            clips.assert_called_once()
+            transitions.assert_called_once()
+        self.assertEqual(geometry._clip_starts, [20, 40, 50])
+        self.assertEqual(geometry._clip_max_rights, [30, 50, 60])
+        self.assertEqual(geometry._transition_starts, [20, 40])
+        self.assertEqual(geometry._transition_max_rights, [30, 50])
+
+    def test_drag_moves_cached_keyframes_and_returns_to_origin(self):
+        helper = self.make_qwidget_drag_move_helper()
+        keys = self.make_qwidget_keyframe_position_helper()
+        keys.keyframe_painter = types.SimpleNamespace(size=8)
+        keys.pixels_per_second = helper.pixels_per_second
+        helper._keyframe_rect = keys._keyframe_rect
+        clip = types.SimpleNamespace(id="a", data={"position": 0, "layer": 1, "start": 0, "end": 5})
+        helper.dragging_items = [clip]
+        helper._drag_initial = {"a": {"position": 0, "index": 0, "position_frames": 0}}
+        marker = {"clip": clip, "seconds": 2.0}
+        helper._keyframe_markers = [marker]
+        helper._keyframes_dirty = False
+        for dx in (48, 0):
+            helper._keyframe_marker_offsets = (0, 0)
+            helper._dragMove(QPointF(dx, 0), Qt.NoModifier)
+            self.assertFalse(helper._keyframes_dirty)
+            self.assertIsNone(helper._keyframe_marker_offsets)
+            self.assertEqual(marker["clip_rect_timeline"].left(), dx)
+            self.assertEqual(marker["rect_timeline"].center().x(), dx + 48)
+
+    def test_group_move_commits_one_transaction_and_one_final_refresh(self):
+        helper = self.make_qwidget_finish_drag_helper()
+        helper.dragging_items = [
+            types.SimpleNamespace(id=str(i), data={"id": str(i), "position": i * 5, "layer": 3})
+            for i in range(100)
+        ]
+        app = types.SimpleNamespace(window=None, _tr=lambda s: s)
+        with patch("windows.import_progress.get_app", return_value=app):
+            helper._finishClipDrag()
+        self.assertEqual(len(helper.clip_updates), 100)
+        self.assertEqual({kw["transaction_id"] for _, kw in helper.clip_updates}, {"drag-tx-1"})
+        self.assertEqual([kw["ignore_refresh"] for _, kw in helper.clip_updates], [True] * 99 + [False])
+        self.assertEqual(helper.changed_calls, 1)
+        self.assertIsNone(helper._moving_transaction)
+        self.assertFalse(helper._drag_commit_in_progress)
 
     def test_qwidget_drag_move_preserves_shared_edge_alignment_for_off_frame_selection(self):
         helper = self.make_qwidget_drag_move_helper()
@@ -4275,13 +4361,23 @@ class TimelineHelperTests(unittest.TestCase):
             for x in (109, 137, 203, 231):
                 self.assertIsNone(helper._item_resize_edge_at(rect, QPointF(x, 60)))
 
+    def test_tiny_clips_have_no_trim_targets_even_in_exterior_margin(self):
+        helper = self.make_hover_helper()
+        for width in (1, 5, 12, 23.9):
+            rect = QRectF(120, 30, width, 60)
+            helper.geometry.items = [(rect, object(), True, "clip")]
+            for x in (110, 120, rect.center().x(), rect.right(), rect.right() + 10):
+                with self.subTest(width=width, x=x):
+                    self.assertIsNone(helper._item_resize_edge_at(rect, QPointF(x, 60)))
+
     def test_resize_hitbox_preserves_narrow_clip_move_target(self):
         helper = self.make_hover_helper()
-        rect = QRectF(120, 30, 12, 60)
+        rect = QRectF(120, 30, 24, 60)
         helper.geometry.items = [(rect, object(), False, "clip")]
-        self.assertIsNone(helper._item_resize_edge_at(rect, rect.center()))
-        self.assertEqual(helper._item_resize_edge_at(rect, QPointF(123, 60)), "left")
-        self.assertEqual(helper._item_resize_edge_at(rect, QPointF(129, 60)), "right")
+        for x in (125, 132, 139):
+            self.assertIsNone(helper._item_resize_edge_at(rect, QPointF(x, 60)))
+        self.assertEqual(helper._item_resize_edge_at(rect, QPointF(124, 60)), "left")
+        self.assertEqual(helper._item_resize_edge_at(rect, QPointF(140, 60)), "right")
         self.assertEqual(helper._item_resize_edge_at(rect, QPointF(110, 60)), "left")
 
     def test_resize_hitbox_prefers_nearest_edge_in_small_gap(self):
@@ -7491,6 +7587,55 @@ class TimelineHelperTests(unittest.TestCase):
                     False,
                 )
 
+    def test_zoomed_out_subpixel_clips_paint_a_continuous_selected_track(self):
+        renderer = self.make_clip_painter()
+        clips = [(QRectF(5 + i * 0.5, 4, 0.5, 40),
+                  types.SimpleNamespace(id=str(i), data={"layer": 1}), i >= 550)
+                 for i in range(1100)]
+        widget = renderer.w
+        widget.track_name_width = widget.ruler_height = widget.scroll_bar_thickness = 0
+        widget.resize(560, 48)
+        widget.geometry = types.SimpleNamespace(iter_clips=lambda **kwargs: iter(clips))
+        widget._is_track_locked = lambda layer: False
+        image = QImage(560, 48, QImage.Format_ARGB32)
+        image.fill(0)
+        painter = QPainter(image)
+        try:
+            with patch.object(renderer, "_paint_strip", wraps=renderer._paint_strip) as draw:
+                renderer.paint(painter)
+                self.assertEqual(draw.call_count, 2)
+                self.assertEqual(clips[0][0].width(), 0.5)
+                self.assertEqual(renderer._thumbnail_visible_state[-1], ())
+        finally:
+            painter.end()
+        for x in range(5, 555):
+            pen = renderer.sel_pen if x >= 280 else renderer.clip_pen
+            self.assertEqual(image.pixelColor(x, 24), pen.color())
+        self.assertEqual(image.pixelColor(555, 24).alpha(), 0)
+
+    def test_overview_groups_split_at_gaps_and_follow_individual_moves(self):
+        renderer = self.make_clip_painter()
+        area = QRectF(0, 0, 100, 100)
+        clips = [(QRectF(x, y, 3, 40), types.SimpleNamespace(id=str(i), data={"layer": y}), False)
+                 for i, (x, y) in enumerate(((1, 0), (1, 50), (4, 0), (4, 50), (9, 0)))]
+        renderer.w.geometry = types.SimpleNamespace(iter_clips=lambda **kwargs: iter(clips))
+        self.assertEqual([r.width() for r, *_ in renderer._paint_items(area)], [6, 6, 3])
+        clips[2][0].moveLeft(5)
+        self.assertEqual([r.width() for r, *_ in renderer._paint_items(area)], [3, 6, 3, 3])
+
+    def test_tiny_selected_clip_context_menu_keeps_selection(self):
+        clip = types.SimpleNamespace(id="second")
+        geometry = MagicMock()
+        geometry.iter_clips.return_value = [(QRectF(3, 0, 3, 40), clip, True)]
+        widget = types.SimpleNamespace(
+            geometry=geometry, win=types.SimpleNamespace(timeline=MagicMock()),
+            _playhead_hit=lambda pos: False, _marker_at=lambda pos: None,
+            _is_timeline_content_pos=lambda pos: True, _select_timeline_item=MagicMock())
+        with patch.object(self.qwidget_base_module, "show_menu_with_hover") as menu:
+            self.assertTrue(self.qwidget_base_module.TimelineWidgetBase._showContextMenu(widget, QPointF(4, 20)))
+            menu.assert_called_once_with(widget, widget.win.timeline.ShowClipMenu, "second")
+        widget._select_timeline_item.assert_not_called()
+
     def test_clip_pixmap_preserves_partial_thumbnail_render_for_trim_freeze(self):
         painter = self.make_clip_painter(
             thumbnail_style="entire",
@@ -7603,6 +7748,95 @@ class TimelineHelperTests(unittest.TestCase):
             self.qwidget_base_module.TimelineWidgetBase.changed(helper, None)
 
         self.assertIn(("C1", 1), helper.clip_painter.thumb_cache)
+
+    def test_stopping_import_closes_pending_iterator(self):
+        from qt_api import QDialog, QTimer
+        from windows import import_progress
+
+        closed = []
+
+        def waiting():
+            try:
+                while True:
+                    yield None
+            finally:
+                closed.append(True)
+
+        class StopOnShow(QDialog):
+            def showEvent(self, event):
+                super().showEvent(event)
+                QTimer.singleShot(0, self.reject)
+
+        app = types.SimpleNamespace(window=None, _tr=lambda s: s)
+        with patch.object(import_progress, "get_app", return_value=app), \
+                patch.object(import_progress, "QDialog", StopOnShow):
+            self.assertFalse(import_progress.run_batch(waiting(), 100, "Import"))
+        self.assertEqual(closed, [True])
+
+    def test_large_url_drag_defers_import_until_drop(self):
+        base = self.qwidget_base_module.TimelineWidgetBase
+        self.assertIsNone(base._preimport_os_drop_urls(None, [object()] * 100))
+
+    def test_large_drop_shares_transaction_and_refreshes_once(self):
+        module = self.qwidget_base_module
+        app = types.SimpleNamespace(window=None, _tr=lambda s: s, updates=types.SimpleNamespace(transaction_id=None))
+        entries = [{"source_id": str(i), "layer": 3, "position": i * 2} for i in range(100)]
+        helper = MagicMock()
+        helper._drag_preview_items = entries
+        helper._drag_payload = {"transaction_id": "drop"}
+        transactions = []
+
+        def add(*args, **kwargs):
+            transactions.append(app.updates.transaction_id)
+            self.assertTrue(kwargs["ignore_refresh"])
+            return {}
+
+        helper.addClip.side_effect = add
+        with patch.object(module, "get_app", return_value=app), \
+                patch("windows.import_progress.get_app", return_value=app):
+            module.TimelineWidgetBase._finalize_drag_preview(helper)
+        self.assertEqual(transactions, ["drop"] * 100)
+        self.assertIsNone(app.updates.transaction_id)
+        self.assertFalse(helper._batch_adding)
+        helper.changed.assert_called_once_with(None)
+        self.assertEqual(helper.window.IgnoreUpdates.emit.call_count, 2)
+
+    def test_failed_bulk_drop_restores_preview_and_refreshes_partial_result(self):
+        module = self.qwidget_base_module
+        app = types.SimpleNamespace(window=None, _tr=lambda s: s, updates=types.SimpleNamespace(transaction_id="outer"))
+        helper = MagicMock()
+        helper._drag_preview_items = [{"source_id": str(i), "layer": 3} for i in range(16)]
+        helper._drag_payload = {"transaction_id": "drop"}
+        helper._reset_drag_preview.side_effect = lambda: module.TimelineWidgetBase._reset_drag_preview(helper)
+        helper.addClip.side_effect = [{}, RuntimeError("Invalid media")]
+        with patch.object(module, "get_app", return_value=app), \
+                patch("windows.import_progress.get_app", return_value=app), \
+                patch.object(module, "QMessageBox") as dialog:
+            module.TimelineWidgetBase._finalize_drag_preview(helper)
+        self.assertEqual(app.updates.transaction_id, "outer")
+        self.assertFalse(helper._batch_adding)
+        helper.window.IgnoreUpdates.emit.assert_called_with(False, False)
+        self.assertEqual(helper._drag_preview_items, [])
+        self.assertIsNone(helper._drag_payload)
+        helper._set_drag_preview_thumbnail_suspension.assert_called_once_with(False)
+        helper._update_project_duration.assert_called_once()
+        helper.changed.assert_called_once_with(None)
+        dialog.warning.assert_called_once()
+        self.assertIn("1 of 16", dialog.warning.call_args[0][2])
+
+    def test_quick_bulk_drop_snaps_before_scheduling_commit(self):
+        module = self.qwidget_base_module
+        helper = MagicMock()
+        helper._drag_preview_items = []
+        helper._event_seconds_track.return_value = (12.5, 3, 0)
+        event = MagicMock()
+        mime = event.mimeData.return_value
+        mime.html.return_value = "clip"
+        mime.text.return_value = json.dumps(list(range(16)))
+        with patch.object(module, "QTimer") as timer:
+            module.TimelineWidgetBase.dropEvent(helper, event)
+        helper._update_drag_preview_position.assert_called_once_with(12.5, 3)
+        timer.singleShot.assert_called_once_with(0, helper._finalize_drag_preview)
 
     def test_drop_updates_stale_preview_from_final_mouse_position(self):
         order = []

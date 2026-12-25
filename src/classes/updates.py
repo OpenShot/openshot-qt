@@ -296,6 +296,44 @@ class UpdateManager:
 
         return reverse
 
+    def _replay_clip_moves(self, indexes, actions, *, undo):
+        """Batch only flat timing updates. Structural edits need per-action refreshes."""
+        if len(actions) < 2:
+            return False
+        timeline = getattr(get_app().window, "timeline", None)
+        replay = getattr(timeline, "replay_clip_moves", None)
+        if not callable(replay):
+            return False
+        fields = {"id", "layer", "position", "start", "end", "duration"}
+        for action in actions:
+            if (action.type != "update" or len(action.key) != 2 or action.key[0] != "clips"
+                    or not isinstance(action.key[1], dict) or not action.key[1].get("id")
+                    or not isinstance(action.values, dict) or not isinstance(action.old_values, dict)
+                    or action.values.get("id", action.key[1]["id"]) != action.key[1]["id"]
+                    or action.old_values.get("id", action.key[1]["id"]) != action.key[1]["id"]
+                    or not action.values.keys() <= fields
+                    or not action.values.keys() <= action.old_values.keys()
+                    or not ("position" in action.values or "layer" in action.values)):
+                return False
+
+        source, target = (self.actionHistory, self.redoHistory) if undo else (self.redoHistory, self.actionHistory)
+
+        def steps():
+            for index, history_index in enumerate(reversed(indexes)):
+                yield index
+                original = source.pop(history_index)
+                target.append(original)
+                self.pending_action = None
+                # Undo snapshots contain the whole clip. Replay just the fields
+                # written by this edit, keeping the original history immutable.
+                values = original.old_values if undo else original.values
+                patch = {key: values[key] for key in original.values}
+                key = ["clips", dict(original.key[1])]
+                self.dispatch_action(UpdateAction("update", key, patch, transaction=original.transaction))
+
+        replay(actions[0].transaction, steps(), len(actions))
+        return True
+
     def undo(self):
         """ Undo the last UpdateAction (and notify all listeners and watchers).
             Continue until all identical transaction ids have been found. """
@@ -316,6 +354,9 @@ class UpdateManager:
                 if action.transaction == last_transaction
             ]
             last_transactions = [self.actionHistory[i] for i in reversed(transaction_indexes)]
+            if self._replay_clip_moves(transaction_indexes, last_transactions, undo=True):
+                return
+
             remove_selection = any(a.type == "insert" for a in last_transactions)
 
             if remove_selection and get_app().window:
@@ -380,6 +421,9 @@ class UpdateManager:
                 if action.transaction == last_transaction
             ]
             last_transactions = [self.redoHistory[i] for i in reversed(transaction_indexes)]
+            if self._replay_clip_moves(transaction_indexes, last_transactions, undo=False):
+                return
+
 
             # Iterate through each action in this transaction
             for index, history_index in enumerate(reversed(transaction_indexes)):
