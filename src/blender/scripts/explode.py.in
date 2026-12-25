@@ -69,7 +69,7 @@ def createExplodeTxt(title, particle_number, extrude, bevel_depth, spacemode,
     # text size
     Text.data.size = textsize
     Text.data.space_character = width
-    Text.data.font = font
+    apply_text_font(Text.data, font)
     # centering text
     Text.data.align_x = spacemode
     # extrude text
@@ -202,6 +202,10 @@ font = None
 if params["fontname"] != "Bfont":
     # Add font so it's available to Blender
     font = load_font(params["fontname"])
+    if font is None:
+        # Font file could not be loaded; fall back to Blender's default
+        # instead of clearing the text object's font.
+        font = bpy.data.fonts.get("Bfont")
 else:
     # Get default font
     font = bpy.data.fonts["Bfont"]

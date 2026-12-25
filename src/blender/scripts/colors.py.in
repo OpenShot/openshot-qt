@@ -94,6 +94,10 @@ font = None
 if params["fontname"] != "Bfont":
     # Add font so it's available to Blender
     font = load_font(params["fontname"])
+    if font is None:
+        # Font file could not be loaded; fall back to Blender's default
+        # instead of clearing the text object's font.
+        font = bpy.data.fonts.get("Bfont")
 else:
     # Get default font
     font = bpy.data.fonts["Bfont"]
@@ -117,7 +121,7 @@ for ob in [text_object1, text_object2, text_object3]:
     ob.align_x = params["spacemode"]
     ob.size = params["text_size"]
     ob.space_character = params["width"]
-    ob.font = font
+    apply_text_font(ob, font)
 
 # TITLE MATERIAL COLORS (node-based)
 title_color_keyframes = [(1.0, params["diffuse_color"])]
