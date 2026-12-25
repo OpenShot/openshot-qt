@@ -103,6 +103,9 @@ def createDissolveText(title, extrude, bevel_depth, spacemode, textsize, width, 
 
     # Text size
     active_object_text.data.size = textsize
+    # The font argument was previously never applied, so this
+    # template always rendered in Bfont regardless of Font Name.
+    apply_text_font(active_object_text.data, font)
     active_object_text.location.z = -active_object_text.dimensions[1] / 3
 
     # Convert to mesh to apply effect
@@ -297,6 +300,10 @@ font = None
 if params["fontname"] != "Bfont":
     # Add font so it's available to Blender
     font = load_font(params["fontname"])
+    if font is None:
+        # Font file could not be loaded; fall back to Blender's default
+        # instead of clearing the text object's font.
+        font = bpy.data.fonts.get("Bfont")
 else:
     # Get default font
     font = bpy.data.fonts["Bfont"]

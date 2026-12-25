@@ -11,6 +11,22 @@ def ensure_rgba(color):
     return [color[0], color[1], color[2], 1.0]
 
 
+def apply_text_font(text_data, font):
+    """Set all four font slots (Regular/Bold/Italic/Bold-Italic).
+
+    Blender draws bold- or italic-flagged characters with the matching
+    slot's font, so setting only the Regular slot would let such
+    characters fall back to Bfont's shape (no CJK glyphs) even when the
+    user selected a Japanese font.
+    """
+    if font is None:
+        return
+    text_data.font = font
+    text_data.font_bold = font
+    text_data.font_italic = font
+    text_data.font_bold_italic = font
+
+
 def get_action_fcurves(action):
     """Return a collection of FCurves for this action across Blender versions."""
     if hasattr(action, "fcurves"):
