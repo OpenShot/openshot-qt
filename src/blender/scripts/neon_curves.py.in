@@ -133,7 +133,22 @@ def _apply_glare_type(node):
         node.glare_type = params["glare_type"]
         return True
     if hasattr(node, "inputs") and len(node.inputs) > 1 and hasattr(node.inputs[1], "default_value"):
-        node.inputs[1].default_value = params["glare_type"]
+        # Blender 5's compositor glare node takes title-case enum values
+        # ("Ghosts") where older Blender used uppercase ("GHOSTS"),
+        # which is what the template XML still supplies. Without this
+        # mapping the script dies with a TypeError on Blender 5 and no
+        # frame is rendered.
+        glare_types = {
+            "BLOOM": "Bloom",
+            "GHOSTS": "Ghosts",
+            "STREAKS": "Streaks",
+            "FOG_GLOW": "Fog Glow",
+            "SIMPLE_STAR": "Simple Star",
+            "SUN_BEAMS": "Sun Beams",
+            "KERNEL": "Kernel",
+        }
+        node.inputs[1].default_value = glare_types.get(
+            params["glare_type"], params["glare_type"])
         return True
     return False
 
