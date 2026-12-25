@@ -722,13 +722,7 @@ def _command_parser(parser, command_path):
     return parser, index
 
 
-def normalize_help(argv, parser=None):
-    """Normalize help shortcuts while preserving option values and literal arguments."""
-    argv = list(argv)
-    if argv and argv[0] == 'help':
-        argv = argv[1:] + ['--help']
-    parser = parser or build_parser()
-    index = 0
+def _command_start(argv, parser, index=0):
     while index < len(argv) and argv[index].startswith('--'):
         if _option_takes_value(parser, argv[index]):
             index += 2
@@ -736,6 +730,16 @@ def normalize_help(argv, parser=None):
             index += 1
         else:
             break
+    return index
+
+
+def normalize_help(argv, parser=None):
+    """Normalize help shortcuts while preserving option values and literal arguments."""
+    argv = list(argv)
+    if argv and argv[0] == 'help':
+        argv = argv[1:] + ['--help']
+    parser = parser or build_parser()
+    index = _command_start(argv, parser)
     if index < len(argv) and argv[index] == 'effects':
         commands = {'list', 'instances', 'get', 'remove', 'set', 'properties', 'keyframe', 'add', 'help', '--help', '-h', '--'}
         if len(argv) > index+2 and argv[index+1] not in commands and argv[index+2] in ('help', '--help', '-h'):
@@ -769,11 +773,18 @@ def main(argv=None):
     if len(argv) == 2 and argv[0] == '--_export-check':
         from classes.agent.export_check import main as export_check
         return export_check(argv[1])
-    if 'project' in argv:
-        index = argv.index('project')
-        if argv[index+1:index+2] == ['profile'] and any(flag in argv[index+2:] for flag in ('--width', '--height')) and argv[index+2:index+3] != ['set']:
-            argv.insert(index+2, 'set')
     parser = build_parser()
+    index = _command_start(argv, parser, index=1 if argv[:1] == ['help'] else 0)
+    if argv[index:index+1] == ['--']:
+        index += 1
+    if argv[index:index+2] == ['project', 'profile']:
+        profile_args = argv[index+2:]
+        if '--' in profile_args:
+            profile_args = profile_args[:profile_args.index('--')]
+        if profile_args[:1] not in (['get'], ['set'], ['-h'], ['--help']) and any(
+            option.split('=', 1)[0] in ('--width', '--height') for option in profile_args
+        ):
+            argv.insert(index+2, 'set')
     args = parser.parse_args(normalize_help(argv, parser))
     if not args.group or (not getattr(args, 'method', None) and not getattr(args, 'local', None)):
         getattr(args, 'help_parser', parser).print_help()
