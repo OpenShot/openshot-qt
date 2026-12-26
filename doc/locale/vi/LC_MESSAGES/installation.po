@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:22
+#: ../installation.rst:22
 msgid "Installation"
 msgstr "Cài đặt"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:24
+#: ../installation.rst:24
 msgid ""
 "The latest official **stable** version of OpenShot Video Editor for Linux, "
 "Mac, Chrome OS, and Windows can be downloaded from the official download "
@@ -42,69 +42,132 @@ msgstr ""
 " ổn định của chúng tôi)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:32
+#: ../installation.rst:32
 msgid "Clean Install"
 msgstr "Cài đặt sạch"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:34
+#: ../installation.rst:34
 msgid ""
-"If you are upgrading from a previous version of OpenShot or are experiencing"
-" a crash or error message after launching OpenShot, please see "
-":ref:`preferences_reset_ref` for instructions on clearing the previous "
-"``openshot.settings`` file (for a clean install with **default "
-"preferences**)."
+"Upgrading normally preserves your preferences. If OpenShot fails to launch "
+"or you want to start with **default preferences**, see "
+":ref:`preferences_reset_ref`. A reset is not required for a normal upgrade."
 msgstr ""
-"Nếu bạn đang nâng cấp từ phiên bản OpenShot trước hoặc gặp sự cố hoặc thông "
-"báo lỗi sau khi khởi chạy OpenShot, vui lòng xem "
-":ref:`preferences_reset_ref` để biết hướng dẫn xóa tệp ``openshot.settings``"
-" trước đó (để cài đặt sạch với **cài đặt mặc định**)."
+"Việc nâng cấp thường giữ nguyên các tùy chọn của bạn. Nếu OpenShot không "
+"khởi động được hoặc bạn muốn bắt đầu với **tùy chọn mặc định**, xem "
+":ref:`preferences_reset_ref`. Không cần thiết phải đặt lại cho nâng cấp bình"
+" thường."
+
+#: ../installation.rst:38
+msgid "Windows (Microsoft Store)"
+msgstr "Windows (Microsoft Store)"
+
+#: ../installation.rst:40
+msgid ""
+"On Windows 10 or 11, open the official `OpenShot Microsoft Store listing "
+"<https://apps.microsoft.com/detail/9P6R2PMH4C04>`_, complete the purchase, "
+"and install OpenShot. Launch it from the Start menu. The Store handles "
+"updates automatically."
+msgstr ""
+"Trên Windows 10 hoặc 11, mở trang `OpenShot Microsoft Store chính thức "
+"<https://apps.microsoft.com/detail/9P6R2PMH4C04>`_, hoàn tất mua hàng và cài"
+" đặt OpenShot. Khởi chạy từ menu Start. Store sẽ tự động xử lý cập nhật."
+
+#: ../installation.rst:44
+msgid ""
+"The Store purchase supports OpenShot development. The free installer below "
+"provides the same editing features."
+msgstr ""
+"Việc mua qua Store hỗ trợ phát triển OpenShot. Trình cài đặt miễn phí bên "
+"dưới cung cấp các tính năng chỉnh sửa tương tự."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:39
+#: ../installation.rst:47
 msgid "Windows (Installer)"
 msgstr "Windows (Trình cài đặt)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:41
+#: ../installation.rst:49
 msgid ""
 "Download the Windows installer from the `official download page "
 "<https://www.openshot.org/download/>`_ (the download page contains both "
 "64-bit and 32-bit versions), double click it, and follow the directions on "
 "screen. Once completed, OpenShot will be installed and available in your "
-"Start menu."
+"Start menu. To update, download and run a newer installer."
 msgstr ""
-"Tải trình cài đặt Windows từ `trang tải xuống chính thức "
-"<https://www.openshot.org/download/>`_ (trang tải xuống có cả phiên bản "
-"64-bit và 32-bit), nhấp đúp vào nó và làm theo hướng dẫn trên màn hình. Khi "
-"hoàn tất, OpenShot sẽ được cài đặt và có sẵn trong menu Start của bạn."
+"Tải trình cài đặt Windows từ `trang tải chính thức "
+"<https://www.openshot.org/download/>`_ (trang tải có cả phiên bản 64-bit và "
+"32-bit), nhấp đúp vào nó và làm theo hướng dẫn trên màn hình. Khi hoàn tất, "
+"OpenShot sẽ được cài đặt và có trong menu Start của bạn. Để cập nhật, tải và"
+" chạy trình cài đặt mới hơn."
+
+#: ../installation.rst:54
+msgid ""
+"GPU acceleration also requires compatible graphics drivers. Start with the "
+"recommended :ref:`automatic GPU settings <gpu_automatic_selection_ref>`. "
+"Intel users should review :ref:`gpu_intel_compatibility_ref`; multi-GPU "
+"laptops may also need the checks in :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"Tăng tốc GPU cũng yêu cầu trình điều khiển đồ họa tương thích. Bắt đầu với "
+":ref:`cài đặt GPU tự động được khuyến nghị <gpu_automatic_selection_ref>`. "
+"Người dùng Intel nên xem :ref:`gpu_intel_compatibility_ref`; laptop đa GPU "
+"cũng có thể cần kiểm tra trong :ref:`gpu_hybrid_graphics_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:50
+#: ../installation.rst:62
 msgid "Windows (Portable)"
 msgstr "Windows (Phiên bản di động)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:52
+#: ../installation.rst:64
 msgid ""
 "If you need to install OpenShot on Windows without Administrator "
 "permissions, we also support a portable installation process. Download the "
 "Windows installer from the `official download page "
 "<https://www.openshot.org/download/>`_, open the command prompt, and type "
-"the following commands:"
+"the following commands. Replace ``OpenShot-installer.exe`` with the name of "
+"the downloaded file:"
 msgstr ""
 "Nếu bạn cần cài đặt OpenShot trên Windows mà không có quyền Quản trị viên, "
 "chúng tôi cũng hỗ trợ quy trình cài đặt di động. Tải trình cài đặt Windows "
-"từ `trang tải xuống chính thức <https://www.openshot.org/download/>`_, mở "
-"cửa sổ dòng lệnh và nhập các lệnh sau:"
+"từ `trang tải chính thức <https://www.openshot.org/download/>`_, mở command "
+"prompt và nhập các lệnh sau. Thay ``OpenShot-installer.exe`` bằng tên tệp đã"
+" tải xuống:"
+
+#: ../installation.rst:74
+msgid ""
+"Choose any writable destination folder, including a USB drive. The installer"
+" creates an empty ``portable`` file beside ``openshot-qt.exe``. On Windows, "
+"OpenShot uses this file to keep settings, recovery files, caches, and other "
+"user data in a ``.openshot_qt`` folder within that installation. Each "
+"portable copy has its own user data, and updating it preserves this folder. "
+"You can also create the empty ``portable`` file manually before launching "
+"OpenShot."
+msgstr ""
+"Chọn bất kỳ thư mục đích nào có thể ghi, bao gồm cả ổ USB. Trình cài đặt sẽ "
+"tạo một tệp ``portable`` trống bên cạnh ``openshot-qt.exe``. Trên Windows, "
+"OpenShot sử dụng tệp này để lưu cài đặt, tệp phục hồi, bộ nhớ đệm và dữ liệu"
+" người dùng khác trong thư mục ``.openshot_qt`` bên trong cài đặt đó. Mỗi "
+"bản sao di động có dữ liệu người dùng riêng, và việc cập nhật sẽ giữ nguyên "
+"thư mục này. Bạn cũng có thể tạo tệp ``portable`` trống thủ công trước khi "
+"khởi chạy OpenShot."
+
+#: ../installation.rst:81
+msgid ""
+"Existing settings in your home folder are not copied automatically. Project "
+"media and optional external tools still need to be available on the computer"
+" where you run OpenShot. Other platforms retain their normal user-data "
+"locations."
+msgstr ""
+"Các thiết lập hiện có trong thư mục cá nhân của bạn không được sao chép tự "
+"động. Phương tiện dự án và các công cụ bên ngoài tùy chọn vẫn cần phải có "
+"trên máy tính nơi bạn chạy OpenShot. Các nền tảng khác giữ nguyên vị trí dữ "
+"liệu người dùng bình thường của chúng."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:67 ../doc/installation.rst:189
+#: ../installation.rst:88 ../installation.rst:231
 msgid "Mac"
 msgstr "Mac"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:69
+#: ../installation.rst:90
 msgid ""
 "Download the DMG file from the `official download page "
 "<https://www.openshot.org/download/>`_, double click it, and then drag the "
@@ -118,40 +181,75 @@ msgstr ""
 " cách cài đặt hầu hết các ứng dụng trên Mac. Bây giờ hãy khởi chạy OpenShot "
 "từ `Launchpad` hoặc `Applications` trong Finder."
 
-#: ../doc/installation.rst:74
+#: ../installation.rst:95
 msgid ""
 "The current Mac download is built for Intel Macs. On an Apple Silicon Mac, "
 "you can run this Intel version using Rosetta. A native Apple Silicon version"
-" is not currently available."
+" is planned for a future release."
 msgstr ""
-"Bản tải xuống Mac hiện tại được xây dựng cho các máy Mac Intel. Trên máy Mac"
-" Apple Silicon, bạn có thể chạy phiên bản Intel này bằng cách sử dụng "
-"Rosetta. Phiên bản gốc cho Apple Silicon hiện chưa có sẵn."
+"Phiên bản tải về Mac hiện tại được xây dựng cho các máy Mac Intel. Trên máy "
+"Mac Apple Silicon, bạn có thể chạy phiên bản Intel này bằng Rosetta. Phiên "
+"bản gốc cho Apple Silicon dự kiến sẽ có trong bản phát hành tương lai."
+
+#: ../installation.rst:102
+msgid "Linux (Snap)"
+msgstr "Linux (Snap)"
+
+#: ../installation.rst:104
+msgid ""
+"Install the official ``openshot-qt`` package from the `Snap Store "
+"<https://snapcraft.io/openshot-qt>`_, or run the command below. If your "
+"distribution does not include Snap support, first follow the `snapd setup "
+"instructions <https://snapcraft.io/docs/installing-snapd/>`_."
+msgstr ""
+"Cài đặt gói chính thức ``openshot-qt`` từ `Snap Store "
+"<https://snapcraft.io/openshot-qt>`_, hoặc chạy lệnh dưới đây. Nếu bản phân "
+"phối của bạn không hỗ trợ Snap, trước tiên hãy làm theo `hướng dẫn cài đặt "
+"snapd <https://snapcraft.io/docs/installing-snapd/>`_."
+
+#: ../installation.rst:112
+msgid ""
+"Launch OpenShot from your applications menu. Snap handles updates "
+"automatically."
+msgstr ""
+"Khởi chạy OpenShot từ menu ứng dụng của bạn. Snap sẽ tự động xử lý các bản "
+"cập nhật."
+
+#: ../installation.rst:114
+msgid ""
+"If external drives, microphone recording, or webcam capture are unavailable,"
+" enable the corresponding permissions in your software manager. You can also"
+" grant the permissions you need in a terminal:"
+msgstr ""
+"Nếu ổ đĩa ngoài, ghi âm micro hoặc quay webcam không khả dụng, hãy bật các "
+"quyền tương ứng trong trình quản lý phần mềm của bạn. Bạn cũng có thể cấp "
+"các quyền cần thiết trong terminal:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:81
+#: ../installation.rst:124
 msgid "Linux (AppImage)"
 msgstr "Linux (AppImage)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:83
+#: ../installation.rst:126
 msgid ""
 "Most Linux distributions have a version of OpenShot in their software "
 "repositories, which can be installed using your package manager / software "
-"store. However, these packaged versions are often very outdated (be sure to "
-"check the version number: :guilabel:`Help→About OpenShot`). For this reason,"
-" we recommend installing an AppImage from the `official download page "
-"<https://www.openshot.org/download/>`_."
+"store. These versions can differ from the current OpenShot release; check "
+":guilabel:`Help→About OpenShot`. For a portable version you can run without "
+"installing, download an AppImage from the `official download page "
+"<https://www.openshot.org/download/>`_. To update, download a newer "
+"AppImage."
 msgstr ""
 "Hầu hết các bản phân phối Linux đều có phiên bản OpenShot trong kho phần mềm"
-" của họ, có thể được cài đặt bằng trình quản lý gói hoặc cửa hàng phần mềm "
-"của bạn. Tuy nhiên, các phiên bản đóng gói này thường rất lỗi thời (hãy chắc"
-" chắn kiểm tra số phiên bản: :guilabel:`Help→About OpenShot`). Vì lý do này,"
-" chúng tôi khuyên bạn nên cài đặt AppImage từ `trang tải xuống chính thức "
-"<https://www.openshot.org/download/>`_."
+" của họ, có thể cài đặt bằng trình quản lý gói hoặc cửa hàng phần mềm của "
+"bạn. Các phiên bản này có thể khác với bản phát hành OpenShot hiện tại; kiểm"
+" tra :guilabel:`Trợ giúp→Giới thiệu về OpenShot`. Để có phiên bản di động "
+"chạy mà không cần cài đặt, tải xuống AppImage từ `trang tải chính thức "
+"<https://www.openshot.org/download/>`_. Để cập nhật, tải xuống AppImage mới "
+"hơn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:89
+#: ../installation.rst:132
 msgid ""
 "Once downloaded, right click on the AppImage, choose Properties, and mark "
 "the file as **Executable**. Finally, double click the AppImage to launch "
@@ -170,45 +268,48 @@ msgstr ""
 "Installation>`_ của chúng tôi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:98
+#: ../installation.rst:141
 msgid "Unable to Launch AppImage?"
 msgstr "Không thể khởi chạy AppImage?"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:99
+#: ../installation.rst:142
 msgid ""
-"Please verify that the ``libfuse2`` library is installed, which is required "
-"to mount and read an AppImage. On newer versions of Ubuntu (i.e. 22.04+), "
-"``libfuse2`` is not installed by default. You can install it with the "
-"following command:"
+"If an AppImage reports a missing FUSE library, install the FUSE 2 "
+"compatibility library. On Ubuntu 24.04 and newer:"
 msgstr ""
-"Vui lòng xác nhận rằng thư viện ``libfuse2`` đã được cài đặt, thư viện này "
-"cần thiết để gắn kết và đọc AppImage. Trên các phiên bản Ubuntu mới hơn (ví "
-"dụ 22.04+), ``libfuse2`` không được cài đặt mặc định. Bạn có thể cài đặt nó "
-"bằng lệnh sau:"
+"Nếu AppImage báo thiếu thư viện FUSE, hãy cài đặt thư viện tương thích FUSE "
+"2. Trên Ubuntu 24.04 và các phiên bản mới hơn:"
+
+#: ../installation.rst:149
+msgid ""
+"On Ubuntu 22.04, use ``sudo apt install libfuse2``. For other distributions,"
+" see the `AppImage FUSE instructions <https://docs.appimage.org/user-"
+"guide/troubleshooting/fuse.html>`_."
+msgstr ""
+"Trên Ubuntu 22.04, sử dụng ``sudo apt install libfuse2``. Đối với các bản "
+"phân phối khác, xem `hướng dẫn FUSE cho AppImage "
+"<https://docs.appimage.org/user-guide/troubleshooting/fuse.html>`_."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:108
+#: ../installation.rst:153
 msgid "Install AppImage Launcher"
 msgstr "Cài đặt Trình khởi chạy AppImage"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:109
+#: ../installation.rst:154
 msgid ""
 "If you plan on using OpenShot often, you will probably want an integrated "
-"launcher for our AppImage. We recommend using AppImageLauncher, which is the"
-" officially supported way to launch (and manage) AppImage files on your "
-"Linux desktop. If you are on a Debian-based distro (Ubuntu, Mint, etc...), "
-"there is an official AppImageLauncher PPA:"
+"launcher for our AppImage. `AppImageLauncher "
+"<https://github.com/TheAssassin/AppImageLauncher>`_ is an optional tool for "
+"adding AppImages to your applications menu. Follow its installation "
+"instructions for your distribution."
 msgstr ""
-"Nếu bạn dự định sử dụng OpenShot thường xuyên, bạn có thể muốn một trình "
-"khởi chạy tích hợp cho AppImage của chúng tôi. Chúng tôi khuyên dùng "
-"AppImageLauncher, đây là cách chính thức được hỗ trợ để khởi chạy (và quản "
-"lý) các tệp AppImage trên máy tính để bàn Linux của bạn. Nếu bạn đang dùng "
-"bản phân phối dựa trên Debian (Ubuntu, Mint, v.v...), có một PPA chính thức "
-"cho AppImageLauncher:"
+"Nếu bạn dự định sử dụng OpenShot thường xuyên, có thể bạn sẽ muốn một trình "
+"khởi chạy tích hợp cho AppImage của chúng tôi. `AppImageLauncher "
+"<https://github.com/TheAssassin/AppImageLauncher>`_ là công cụ tùy chọn để "
+"thêm AppImage vào menu ứng dụng của bạn. Hãy làm theo hướng dẫn cài đặt cho "
+"bản phân phối của bạn."
 
-#: ../doc/installation.rst:120
+#: ../installation.rst:158
 msgid ""
 "For command-line editing and automation, see :ref:`cli_ref`. If "
 "AppImageLauncher shows integration dialogs when using ``--cli``, follow the "
@@ -219,41 +320,45 @@ msgstr ""
 "theo hướng dẫn biến môi trường trong :ref:`cli_appimage_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:125
+#: ../installation.rst:163
 msgid "Linux (PPA)"
 msgstr "Linux (PPA)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:127
+#: ../installation.rst:165
 msgid ""
-"For Debian-based Linux distributions (Ubuntu, Mint, etc...), we also have a "
-"PPA (Personal Package Archive), which adds our official OpenShot software "
-"repository to your package manager, making it possible to install our latest"
-" version, without relying on our AppImages."
+"For supported Ubuntu versions and compatible derivatives such as Linux Mint,"
+" we also have a PPA (Personal Package Archive), which adds our official "
+"OpenShot software repository to your package manager. Check the `PPA's "
+"available packages "
+"<https://launchpad.net/~openshot.developers/+archive/ubuntu/ppa>`_ for your "
+"Ubuntu version; package versions may differ from the AppImage and Snap "
+"releases."
 msgstr ""
-"Đối với các bản phân phối Linux dựa trên Debian (Ubuntu, Mint, v.v...), "
-"chúng tôi cũng có một PPA (Kho lưu trữ Gói Cá nhân), thêm kho phần mềm chính"
-" thức của OpenShot vào trình quản lý gói của bạn, giúp bạn có thể cài đặt "
-"phiên bản mới nhất mà không phải dựa vào AppImage của chúng tôi."
+"Đối với các phiên bản Ubuntu được hỗ trợ và các bản phân phối tương thích "
+"như Linux Mint, chúng tôi cũng có một PPA (Kho lưu trữ cá nhân), thêm kho "
+"phần mềm chính thức của OpenShot vào trình quản lý gói của bạn. Kiểm tra "
+"`các gói có sẵn của PPA "
+"<https://launchpad.net/~openshot.developers/+archive/ubuntu/ppa>`_ cho phiên"
+" bản Ubuntu của bạn; các phiên bản gói có thể khác với bản AppImage và Snap."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:132
+#: ../installation.rst:171
 msgid "Stable PPA (Contains only official releases)"
 msgstr "PPA ổn định (Chỉ chứa các bản phát hành chính thức)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:141
+#: ../installation.rst:180
 msgid "Daily PPA (Highly experimental and unstable, for testers)"
 msgstr ""
 "PPA hàng ngày (Rất thử nghiệm và không ổn định, dành cho người thử nghiệm)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:150
+#: ../installation.rst:189
 msgid "Chrome OS (Chromebook)"
 msgstr "Chrome OS (Chromebook)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:152
+#: ../installation.rst:191
 msgid ""
 "Chrome OS supports Linux apps, but this feature is off by default. You can "
 "turn it on in *Settings*. Once Linux is enabled, you can install and run "
@@ -268,36 +373,27 @@ msgstr ""
 "OpenShot thành công."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:157
+#: ../installation.rst:196
 msgid "Navigate to *chrome://os-settings/crostini* (Copy/Paste)"
 msgstr "Đi đến *chrome://os-settings/crostini* (Sao chép/Dán)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:158
-msgid "Under \"Linux (Beta)\" select \"Turn On\". Default values are fine."
-msgstr "Dưới mục \"Linux (Beta)\" chọn \"Bật\". Các giá trị mặc định là ổn."
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:160
+#: ../installation.rst:197
 msgid ""
-"When the Terminal appears (i.e. black window), Copy/Paste the following "
-"command:"
-msgstr "Khi Terminal xuất hiện (cửa sổ màu đen), sao chép/dán lệnh sau:"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:160
-msgid ""
-"``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
+"Under :guilabel:`Linux development environment`, select :guilabel:`Set up`."
 msgstr ""
-"``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
+"Dưới :guilabel:`Môi trường phát triển Linux`, chọn :guilabel:`Thiết lập`."
+
+#: ../installation.rst:198
+msgid "When the Terminal appears, run:"
+msgstr "Khi Terminal xuất hiện, chạy lệnh:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:163
+#: ../installation.rst:205
 msgid "Previous Versions"
 msgstr "Các phiên bản trước"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:165
+#: ../installation.rst:207
 msgid ""
 "To download old versions of OpenShot Video Editor, you can visit "
 "https://github.com/OpenShot/openshot-qt/tags. Click on the version number "
@@ -312,7 +408,7 @@ msgstr ""
 " của bạn và làm theo hướng dẫn cài đặt ở trên."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:170
+#: ../installation.rst:212
 msgid ""
 "NOTE: Projects (\\*.osp) made with newer versions of OpenShot Video Editor "
 "might not support older versions."
@@ -321,85 +417,259 @@ msgstr ""
 " hơn có thể không tương thích với các phiên bản cũ hơn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:173
+#: ../installation.rst:215
 msgid "Uninstall"
 msgstr "Gỡ cài đặt"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:175
+#: ../installation.rst:217
 msgid ""
-"To fully uninstall OpenShot from your system, you must **manually delete** "
-"the ``.openshot_qt`` folder: ``~/.openshot_qt/`` or "
-"``C:\\Users\\USERNAME\\.openshot_qt\\``, which contains all settings and "
-"files used by OpenShot. Be sure to **backup** any recovery files of your "
-"existing projects first (\\*.osp files). Please see "
-":ref:`preferences_reset_ref` for instructions on clearing the previous "
-"``openshot.settings`` file (for a clean install with **default "
-"preferences**)."
+"Remove OpenShot using the method you used to install it. You do not need to "
+"delete your projects or media. Preferences and recovery files may remain "
+"after uninstalling. If you also want to remove those, first back up any "
+"recovery files you need, then see :ref:`preferences_reset_ref` for the "
+"settings folder location."
 msgstr ""
-"Để gỡ cài đặt hoàn toàn OpenShot khỏi hệ thống của bạn, bạn phải **xóa thủ "
-"công** thư mục ``.openshot_qt``: ``~/.openshot_qt/`` hoặc "
-"``C:\\Users\\USERNAME\\.openshot_qt\\``, chứa tất cả các cài đặt và tệp được"
-" OpenShot sử dụng. Hãy chắc chắn **sao lưu** các tệp khôi phục của các dự án"
-" hiện có của bạn trước (các tệp \\*.osp). Vui lòng xem "
-":ref:`preferences_reset_ref` để biết hướng dẫn xóa tệp ``openshot.settings``"
-" trước đó (để cài đặt sạch với **cài đặt mặc định**)."
+"Gỡ bỏ OpenShot bằng phương pháp bạn đã dùng để cài đặt. Bạn không cần xóa dự"
+" án hoặc phương tiện của mình. Các tập tin tùy chọn và phục hồi có thể vẫn "
+"còn sau khi gỡ cài đặt. Nếu bạn cũng muốn xóa chúng, hãy sao lưu các tập tin"
+" phục hồi cần thiết trước, sau đó xem :ref:`preferences_reset_ref` để biết "
+"vị trí thư mục cài đặt."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:182
+#: ../installation.rst:222
 msgid "Windows"
 msgstr "Windows"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:184
-msgid "Open **Control Panel** from the Start menu"
-msgstr "Mở **Bảng điều khiển** từ menu Bắt đầu"
+#: ../installation.rst:224
+msgid "Open **Settings** from the Start menu"
+msgstr "Mở **Cài đặt** từ menu Bắt đầu"
+
+#: ../installation.rst:225
+msgid "Go to **Apps** and find OpenShot Video Editor"
+msgstr "Đi tới **Ứng dụng** và tìm OpenShot Video Editor"
+
+#: ../installation.rst:226
+msgid ""
+"Choose **Uninstall** (works for both the Store version and the regular "
+"installer)"
+msgstr ""
+"Chọn **Gỡ cài đặt** (áp dụng cho cả phiên bản Store và trình cài đặt thông "
+"thường)"
+
+#: ../installation.rst:228
+msgid ""
+"For a portable installation, delete the folder where you installed OpenShot."
+msgstr "Đối với cài đặt di động, xóa thư mục nơi bạn đã cài OpenShot."
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:185
-msgid "Click on **Programs and Features**"
-msgstr "Nhấp vào **Chương trình và Tính năng**"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:186
-msgid "Select OpenShot Video Editor, then click **Uninstall**"
-msgstr "Chọn OpenShot Video Editor, sau đó nhấp **Gỡ cài đặt**"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:191
+#: ../installation.rst:233
 msgid "Open **Finder** and go to **Applications**"
 msgstr "Mở **Finder** và đi đến **Ứng dụng**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:192
+#: ../installation.rst:234
 msgid "Drag the OpenShot Video Editor icon to the **Trash** in the Dock"
 msgstr "Kéo biểu tượng OpenShot Video Editor vào **Thùng rác** trên Dock"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:193
+#: ../installation.rst:235
 msgid "Right-click **Trash** and choose **Empty Trash**"
 msgstr "Nhấp chuột phải vào **Thùng rác** và chọn **Làm trống Thùng rác**"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:196
-msgid "Ubuntu (Linux)"
-msgstr "Ubuntu (Linux)"
+#: ../installation.rst:238
+msgid "Linux"
+msgstr "Linux"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:198
-msgid "Open up **Files**"
-msgstr "Mở **Tệp**"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:199
-msgid "Locate the ``*.AppImage`` and delete the file"
-msgstr "Tìm tệp ``*.AppImage`` và xóa tệp đó"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:200
+#: ../installation.rst:240
 msgid ""
-"OR click Activities, Right-click on OpenShot Video Editor icon, and choose "
-"**Remove AppImage from System**"
+"**Snap:** remove it in your software manager, or run ``sudo snap remove "
+"openshot-qt``."
 msgstr ""
-"HOẶC nhấp vào Activities, nhấp chuột phải vào biểu tượng OpenShot Video "
-"Editor, và chọn **Gỡ AppImage khỏi Hệ thống**"
+"**Snap:** gỡ bỏ trong trình quản lý phần mềm của bạn, hoặc chạy ``sudo snap "
+"remove openshot-qt``."
+
+#: ../installation.rst:241
+msgid ""
+"**AppImage:** delete the ``*.AppImage`` file. If you used AppImageLauncher, "
+"choose **Remove AppImage from System**."
+msgstr ""
+"**AppImage:** xóa tập tin ``*.AppImage``. Nếu bạn đã dùng AppImageLauncher, "
+"chọn **Gỡ AppImage khỏi Hệ thống**."
+
+#: ../installation.rst:242
+msgid ""
+"**PPA or distribution package:** remove OpenShot in your package manager, or"
+" run ``sudo apt remove openshot-qt`` on Ubuntu."
+msgstr ""
+"**PPA hoặc gói phân phối:** gỡ OpenShot trong trình quản lý gói của bạn, "
+"hoặc chạy ``sudo apt remove openshot-qt`` trên Ubuntu."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you are upgrading from a previous version of OpenShot or are experiencing"
+#~ " a crash or error message after launching OpenShot, please see "
+#~ ":ref:`preferences_reset_ref` for instructions on clearing the previous "
+#~ "``openshot.settings`` file (for a clean install with **default "
+#~ "preferences**)."
+#~ msgstr ""
+#~ "Nếu bạn đang nâng cấp từ phiên bản OpenShot trước hoặc gặp sự cố hoặc thông "
+#~ "báo lỗi sau khi khởi chạy OpenShot, vui lòng xem "
+#~ ":ref:`preferences_reset_ref` để biết hướng dẫn xóa tệp ``openshot.settings``"
+#~ " trước đó (để cài đặt sạch với **cài đặt mặc định**)."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Download the Windows installer from the `official download page "
+#~ "<https://www.openshot.org/download/>`_ (the download page contains both "
+#~ "64-bit and 32-bit versions), double click it, and follow the directions on "
+#~ "screen. Once completed, OpenShot will be installed and available in your "
+#~ "Start menu."
+#~ msgstr ""
+#~ "Tải trình cài đặt Windows từ `trang tải xuống chính thức "
+#~ "<https://www.openshot.org/download/>`_ (trang tải xuống có cả phiên bản "
+#~ "64-bit và 32-bit), nhấp đúp vào nó và làm theo hướng dẫn trên màn hình. Khi "
+#~ "hoàn tất, OpenShot sẽ được cài đặt và có sẵn trong menu Start của bạn."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you need to install OpenShot on Windows without Administrator "
+#~ "permissions, we also support a portable installation process. Download the "
+#~ "Windows installer from the `official download page "
+#~ "<https://www.openshot.org/download/>`_, open the command prompt, and type "
+#~ "the following commands:"
+#~ msgstr ""
+#~ "Nếu bạn cần cài đặt OpenShot trên Windows mà không có quyền Quản trị viên, "
+#~ "chúng tôi cũng hỗ trợ quy trình cài đặt di động. Tải trình cài đặt Windows "
+#~ "từ `trang tải xuống chính thức <https://www.openshot.org/download/>`_, mở "
+#~ "cửa sổ dòng lệnh và nhập các lệnh sau:"
+
+#~ msgid ""
+#~ "The current Mac download is built for Intel Macs. On an Apple Silicon Mac, "
+#~ "you can run this Intel version using Rosetta. A native Apple Silicon version"
+#~ " is not currently available."
+#~ msgstr ""
+#~ "Bản tải xuống Mac hiện tại được xây dựng cho các máy Mac Intel. Trên máy Mac"
+#~ " Apple Silicon, bạn có thể chạy phiên bản Intel này bằng cách sử dụng "
+#~ "Rosetta. Phiên bản gốc cho Apple Silicon hiện chưa có sẵn."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Most Linux distributions have a version of OpenShot in their software "
+#~ "repositories, which can be installed using your package manager / software "
+#~ "store. However, these packaged versions are often very outdated (be sure to "
+#~ "check the version number: :guilabel:`Help→About OpenShot`). For this reason,"
+#~ " we recommend installing an AppImage from the `official download page "
+#~ "<https://www.openshot.org/download/>`_."
+#~ msgstr ""
+#~ "Hầu hết các bản phân phối Linux đều có phiên bản OpenShot trong kho phần mềm"
+#~ " của họ, có thể được cài đặt bằng trình quản lý gói hoặc cửa hàng phần mềm "
+#~ "của bạn. Tuy nhiên, các phiên bản đóng gói này thường rất lỗi thời (hãy chắc"
+#~ " chắn kiểm tra số phiên bản: :guilabel:`Help→About OpenShot`). Vì lý do này,"
+#~ " chúng tôi khuyên bạn nên cài đặt AppImage từ `trang tải xuống chính thức "
+#~ "<https://www.openshot.org/download/>`_."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please verify that the ``libfuse2`` library is installed, which is required "
+#~ "to mount and read an AppImage. On newer versions of Ubuntu (i.e. 22.04+), "
+#~ "``libfuse2`` is not installed by default. You can install it with the "
+#~ "following command:"
+#~ msgstr ""
+#~ "Vui lòng xác nhận rằng thư viện ``libfuse2`` đã được cài đặt, thư viện này "
+#~ "cần thiết để gắn kết và đọc AppImage. Trên các phiên bản Ubuntu mới hơn (ví "
+#~ "dụ 22.04+), ``libfuse2`` không được cài đặt mặc định. Bạn có thể cài đặt nó "
+#~ "bằng lệnh sau:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you plan on using OpenShot often, you will probably want an integrated "
+#~ "launcher for our AppImage. We recommend using AppImageLauncher, which is the"
+#~ " officially supported way to launch (and manage) AppImage files on your "
+#~ "Linux desktop. If you are on a Debian-based distro (Ubuntu, Mint, etc...), "
+#~ "there is an official AppImageLauncher PPA:"
+#~ msgstr ""
+#~ "Nếu bạn dự định sử dụng OpenShot thường xuyên, bạn có thể muốn một trình "
+#~ "khởi chạy tích hợp cho AppImage của chúng tôi. Chúng tôi khuyên dùng "
+#~ "AppImageLauncher, đây là cách chính thức được hỗ trợ để khởi chạy (và quản "
+#~ "lý) các tệp AppImage trên máy tính để bàn Linux của bạn. Nếu bạn đang dùng "
+#~ "bản phân phối dựa trên Debian (Ubuntu, Mint, v.v...), có một PPA chính thức "
+#~ "cho AppImageLauncher:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "For Debian-based Linux distributions (Ubuntu, Mint, etc...), we also have a "
+#~ "PPA (Personal Package Archive), which adds our official OpenShot software "
+#~ "repository to your package manager, making it possible to install our latest"
+#~ " version, without relying on our AppImages."
+#~ msgstr ""
+#~ "Đối với các bản phân phối Linux dựa trên Debian (Ubuntu, Mint, v.v...), "
+#~ "chúng tôi cũng có một PPA (Kho lưu trữ Gói Cá nhân), thêm kho phần mềm chính"
+#~ " thức của OpenShot vào trình quản lý gói của bạn, giúp bạn có thể cài đặt "
+#~ "phiên bản mới nhất mà không phải dựa vào AppImage của chúng tôi."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Under \"Linux (Beta)\" select \"Turn On\". Default values are fine."
+#~ msgstr "Dưới mục \"Linux (Beta)\" chọn \"Bật\". Các giá trị mặc định là ổn."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "When the Terminal appears (i.e. black window), Copy/Paste the following "
+#~ "command:"
+#~ msgstr "Khi Terminal xuất hiện (cửa sổ màu đen), sao chép/dán lệnh sau:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
+#~ msgstr ""
+#~ "``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "To fully uninstall OpenShot from your system, you must **manually delete** "
+#~ "the ``.openshot_qt`` folder: ``~/.openshot_qt/`` or "
+#~ "``C:\\Users\\USERNAME\\.openshot_qt\\``, which contains all settings and "
+#~ "files used by OpenShot. Be sure to **backup** any recovery files of your "
+#~ "existing projects first (\\*.osp files). Please see "
+#~ ":ref:`preferences_reset_ref` for instructions on clearing the previous "
+#~ "``openshot.settings`` file (for a clean install with **default "
+#~ "preferences**)."
+#~ msgstr ""
+#~ "Để gỡ cài đặt hoàn toàn OpenShot khỏi hệ thống của bạn, bạn phải **xóa thủ "
+#~ "công** thư mục ``.openshot_qt``: ``~/.openshot_qt/`` hoặc "
+#~ "``C:\\Users\\USERNAME\\.openshot_qt\\``, chứa tất cả các cài đặt và tệp được"
+#~ " OpenShot sử dụng. Hãy chắc chắn **sao lưu** các tệp khôi phục của các dự án"
+#~ " hiện có của bạn trước (các tệp \\*.osp). Vui lòng xem "
+#~ ":ref:`preferences_reset_ref` để biết hướng dẫn xóa tệp ``openshot.settings``"
+#~ " trước đó (để cài đặt sạch với **cài đặt mặc định**)."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Open **Control Panel** from the Start menu"
+#~ msgstr "Mở **Bảng điều khiển** từ menu Bắt đầu"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Click on **Programs and Features**"
+#~ msgstr "Nhấp vào **Chương trình và Tính năng**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Select OpenShot Video Editor, then click **Uninstall**"
+#~ msgstr "Chọn OpenShot Video Editor, sau đó nhấp **Gỡ cài đặt**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Ubuntu (Linux)"
+#~ msgstr "Ubuntu (Linux)"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Open up **Files**"
+#~ msgstr "Mở **Tệp**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Locate the ``*.AppImage`` and delete the file"
+#~ msgstr "Tìm tệp ``*.AppImage`` và xóa tệp đó"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OR click Activities, Right-click on OpenShot Video Editor icon, and choose "
+#~ "**Remove AppImage from System**"
+#~ msgstr ""
+#~ "HOẶC nhấp vào Activities, nhấp chuột phải vào biểu tượng OpenShot Video "
+#~ "Editor, và chọn **Gỡ AppImage khỏi Hệ thống**"

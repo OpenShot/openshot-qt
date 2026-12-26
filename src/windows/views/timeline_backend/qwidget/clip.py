@@ -26,6 +26,7 @@
  """
 
 import json
+from contextlib import nullcontext
 import time
 import uuid
 from qt_api import Qt, QRectF, QPointF
@@ -35,6 +36,7 @@ from classes.clip_utils import is_single_image_media
 from classes.query import Clip, Transition
 from classes.waveform_cache import sample_count, is_reference
 from classes.waveform import waveform_sample_rate
+from windows.import_progress import run_batch
 from windows.views.retime import retime_clip
 
 
@@ -817,6 +819,7 @@ class ClipInteractionMixin:
         # Horizontal offset from cursor to bbox-left
         self.drag_clip_offset = e.position().x() if hasattr(e, "position") else e.pos().x()
         self.drag_clip_offset -= self.drag_bbox.x()
+        self._drag_start_scroll_offset = self.h_scroll_offset
 
         # Starting track index
         start_idx = self._track_index_at_viewport_y(
@@ -826,18 +829,41 @@ class ClipInteractionMixin:
         )
         self._drag_layer_idx_start = start_idx if start_idx is not None else 0
 
-    def _dragMove(self):
+    def _scroll_clip_drag(self):
+        delta = self._drag_scroll_delta
+        timeline_width = self.scrollbar_position[2]
+        if not delta or timeline_width <= 0:
+            return
+        previous = self.h_scroll_offset
+        self.set_scroll_left((previous + delta) / timeline_width)
+        if self.h_scroll_offset != previous:
+            self.win.TimelineScrolled.emit(list(self.scrollbar_position))
+            self._dragMove(*self._drag_pointer)
+        else:
+            self._drag_scroll_timer.stop()
+
+    def _drag_mouse_move(self, event):
+        pos = QPointF(event.position() if hasattr(event, "position") else event.pos())
+        self._dragMove(pos, event.modifiers())
+
+    def _dragMove(self, pos=None, modifiers=None):
         """Apply identical horizontal/vertical deltas to every dragged item."""
         if getattr(self, "_drag_commit_in_progress", False):
             return
         if not getattr(self, "dragging_items", None):
             return
-        e = self._last_event
+        if pos is None:
+            event = self._last_event
+            if event is None:
+                return
+            pos = QPointF(event.position() if hasattr(event, "position") else event.pos())
+            modifiers = event.modifiers()
+        self._drag_pointer = (pos, modifiers)
 
         if not getattr(self, "_drag_threshold_met", True):
             anchor = getattr(self, "_drag_press_pos", None)
-            if anchor is not None and e is not None:
-                delta = (e.position() if hasattr(e, "position") else QPointF(e.pos())) - anchor
+            if anchor is not None:
+                delta = pos - anchor
                 if delta.manhattanLength() < QApplication.startDragDistance():
                     return
             self._drag_threshold_met = True
@@ -848,12 +874,31 @@ class ClipInteractionMixin:
             return
 
         # SHIFT+Drag: freeze horizontal movement (track-only drag), matching JS behaviour.
-        shift_held = bool(e.modifiers() & Qt.ShiftModifier) if e else False
+        shift_held = bool(modifiers & Qt.ShiftModifier)
+        x = pos.x()
+        left = self.track_name_width
+        right = self.width() - self.scroll_bar_thickness
+        edge = 28.0
+        if shift_held or right - left <= 2 * edge:
+            self._drag_scroll_delta = 0.0
+        elif x < left + edge:
+            self._drag_scroll_delta = -min(edge, (left + edge - x) / 2)
+        elif x > right - edge:
+            self._drag_scroll_delta = min(edge, (x - right + edge) / 2)
+        else:
+            self._drag_scroll_delta = 0.0
+        if self._drag_scroll_delta:
+            if not self._drag_scroll_timer.isActive():
+                self._drag_scroll_timer.start()
+        else:
+            self._drag_scroll_timer.stop()
+
         if shift_held:
             delta_sec = 0.0
         else:
-            new_bbox_x = (e.position().x() if hasattr(e, "position") else e.pos().x()) - self.drag_clip_offset
-            delta_sec = (new_bbox_x - self.drag_bbox.x()) / pps
+            new_bbox_x = x - self.drag_clip_offset
+            scroll_delta = self.h_scroll_offset - self._drag_start_scroll_offset
+            delta_sec = (new_bbox_x - self.drag_bbox.x() + scroll_delta) / pps
 
             # Snap horizontally ±1.5 s (pure x-axis)
             if self.enable_snapping:
@@ -861,9 +906,7 @@ class ClipInteractionMixin:
 
         # -------- Vertical delta (track indexes) ----
         new_idx_under_cursor = self._track_index_at_viewport_y(
-            e.position().y() if hasattr(e, "position") else e.pos().y(),
-            prefer_clip_lane=True,
-            snap_to_nearest=True,
+            pos.y(), prefer_clip_lane=True, snap_to_nearest=True,
         )
         if new_idx_under_cursor is None:
             new_idx_under_cursor = self._drag_layer_idx_start
@@ -908,6 +951,8 @@ class ClipInteractionMixin:
                 delta_sec = min_delta_sec
 
         # -------- Apply identical deltas ------------
+        rects = {}
+        unlocked_tracks = {}
         for itm in self.dragging_items:
             info = self._drag_initial[itm.id]
             start_pos_sec = info["position"]
@@ -921,7 +966,9 @@ class ClipInteractionMixin:
             new_pos_sec = max(0.0, new_pos_sec)
             new_idx = start_idx + delta_idx
             new_idx = max(0, min(new_idx, len(self.track_list) - 1))
-            unlocked_idx = self._nearest_unlocked_track_index(new_idx)
+            if new_idx not in unlocked_tracks:
+                unlocked_tracks[new_idx] = self._nearest_unlocked_track_index(new_idx)
+            unlocked_idx = unlocked_tracks[new_idx]
             if unlocked_idx is None:
                 unlocked_idx = start_idx
             new_idx = unlocked_idx
@@ -947,8 +994,7 @@ class ClipInteractionMixin:
             override["layer"] = new_layer_num
 
             # Update cached rect
-            rect = self.geometry.calc_item_rect(itm)
-            self.geometry.update_item_rect(itm, rect)
+            rects[itm.id] = self.geometry.calc_item_rect(itm)
             # Use the actual applied movement (after per-item clamping/snap-to-frame),
             # otherwise panel points can lag at the snap threshold while clip visuals
             # already snapped to the final frame-aligned position.
@@ -961,12 +1007,44 @@ class ClipInteractionMixin:
             # drag origin, skipping this leaves stale panel points until mouse-up.
             self._panel_shift_item(itm, applied_delta_sec, applied_frame_delta)
 
-        # Immediate visual feedback
-        self._keyframes_dirty = True
+        self.geometry.update_item_rects(rects)
+        # A move changes only the marker origins. Preserve any pending full
+        # refresh (selection changes, zoom, panel layout, etc.).
+        if not getattr(self, "_keyframes_dirty", True):
+            for marker in self._keyframe_markers:
+                item = marker.get("clip") or marker.get("transition")
+                rect = rects.get(item.id) if item is not None else None
+                if rect is not None:
+                    marker["clip_rect_timeline"] = QRectF(rect)
+                    marker["rect_timeline"] = self._keyframe_rect(rect, marker["seconds"])
+            self._keyframe_marker_offsets = None
         self.update()
+
+    def replay_clip_moves(self, transaction_id, steps, total):
+        """Refresh the timeline and property selection once after a history move."""
+        self.win.IgnoreUpdates.emit(True, False)
+        try:
+            self._run_move_batch(transaction_id, steps, total)
+        finally:
+            try:
+                self.changed(None)
+            finally:
+                self.win.IgnoreUpdates.emit(False, False)
+
+    def _run_move_batch(self, transaction_id, steps, total):
+        grouped = total > 1
+        self._moving_transaction = transaction_id if grouped else None
+        table = getattr(self.win, "propertyTableView", None)
+        model = getattr(table, "clip_properties_model", None)
+        try:
+            with model.defer_timeline_refresh() if grouped and model is not None else nullcontext():
+                run_batch(steps, total, get_app()._tr("Moving Timeline Items"), cancellable=False)
+        finally:
+            self._moving_transaction = None
 
     def _finishClipDrag(self):
         """Persist all moved clips/transitions and refresh geometry."""
+        self._drag_scroll_timer.stop()
         items = list(getattr(self, "dragging_items", None) or [])
         moved = bool(getattr(self, "_drag_moved", False))
         collapse_selection = bool(getattr(self, "_collapse_selection_on_release", False))
@@ -981,24 +1059,17 @@ class ClipInteractionMixin:
             self._drag_commit_in_progress = True
             self.dragging_items = []
             self._drag_transaction_id = None
-            self._preserve_overrides_once = True
             total = len(items)
-            commit_items = []
-            for itm in items:
-                commit_items.append({
-                    "item": itm,
-                    "type": "transition" if isinstance(itm, Transition) else "clip",
-                    "data": json.loads(json.dumps(itm.data)),
-                })
-            # Persist clips before transitions so any transition logic that
-            # inspects neighboring clips sees the final clip positions.
-            commit_items.sort(key=lambda entry: 1 if entry["type"] == "transition" else 0)
-            try:
-                for idx, entry in enumerate(commit_items):
-                    itm = entry["item"]
+            self._preserve_overrides_once = total == 1
+            # Commit clips first so transitions see final neighboring positions.
+            items.sort(key=lambda item: isinstance(item, Transition))
+
+            def commit():
+                for idx, itm in enumerate(items):
+                    yield idx
                     ignore_refresh = idx < total - 1
-                    if entry["type"] == "transition":
-                        transition_data = entry["data"]
+                    if isinstance(itm, Transition):
+                        transition_data = json.loads(json.dumps(itm.data))
                         if total == 1 and self._transition_uses_static_mask(transition_data):
                             transition_data["_auto_direction"] = True
                         self.update_transition_data(
@@ -1009,7 +1080,7 @@ class ClipInteractionMixin:
                         )
                         itm.data = transition_data
                     else:
-                        clip_data = entry["data"]
+                        clip_data = json.loads(json.dumps(itm.data))
                         if total == 1:
                             clip_data["_auto_transition"] = True
                         self.update_clip_data(
@@ -1020,6 +1091,9 @@ class ClipInteractionMixin:
                             transaction_id=transaction_id,
                         )
                         itm.data = clip_data
+
+            try:
+                self._run_move_batch(transaction_id, commit(), total)
             finally:
                 self._drag_commit_in_progress = False
         elif items and not moved:
@@ -1675,26 +1749,73 @@ class ClipInteractionMixin:
         self._resize_allow_left_overflow = False
         self._resize_clip_is_single_image = False
 
+    def _box_select_allowed(self):
+        event = self._last_event
+        pos = event.position() if hasattr(event, "position") else QPointF(event.pos())
+        return pos.x() >= getattr(self, "track_name_width", 0)
+
     def _startBoxSelect(self):
+        self._box_select_blocked = not self._box_select_allowed()
+        if self._box_select_blocked:
+            self.selection_rect = QRectF()
+            return
         e = self._last_event
         ctrl_down = bool(e.modifiers() & Qt.ControlModifier)
         self.box_start = e.position() if hasattr(e, "position") else QPointF(e.pos())
+        self._box_ctrl_down = ctrl_down
+        self._box_keyframe_candidates = []
+        self._box_existing_keyframes = set(getattr(self, "_selected_keyframe_keys", set())) if ctrl_down else set()
         panel_lane = self._panel_lane_at(self.box_start)
         panel_track = panel_lane.get("track") if panel_lane else self._panel_track_at_pos(self.box_start)
         if panel_track is not None:
             self._panel_box_track = panel_track
             self._panel_box_bounds = self._panel_bounds_for_track(self._panel_box_track)
+            # One marquee can span the panel and its owning clip's edge icons.
+            # Keep it on this track, but extend upward through the icon band.
+            self._box_keyframe_candidates = [
+                marker for marker in self._complete_keyframe_markers()
+                if self.normalize_track_number(getattr(marker.get("clip") or marker.get("transition"), "data", {}).get("layer"))
+                == self.normalize_track_number(panel_track)]
+            if self._box_keyframe_candidates and not self._panel_box_bounds.isNull():
+                top = min(marker["rect"].top() for marker in self._box_keyframe_candidates)
+                self._panel_box_bounds.setTop(min(self._panel_box_bounds.top(), top))
             if not ctrl_down:
+                self._selected_keyframe_keys = set()
                 self._clear_panel_selection(self._panel_box_track)
         else:
             self._panel_box_track = None
             self._panel_box_bounds = QRectF()
+            # Keep selected owners visible while choosing their keyframes.
+            # Decide between owners and keyframes once the box has a shape.
+            # A click to deselect never needs to enumerate the selection's
+            # keyframes. Wait for a nonempty marquee before collecting them.
+            self._box_keyframe_candidates = None
             if not ctrl_down:
-                # Starting a new box selection clears existing selections
-                self.win.clearSelections()
+                self._selected_keyframe_keys = set()
+                self._active_keyframe_marker = None
+                self._press_keyframe = None
+                self._clear_panel_selection(None)
         self.selection_rect = QRectF()
 
+    def _box_selects_multiple_bodies(self):
+        """Broad owner selections take priority over incidental edge icons."""
+        if self._panel_box_track is not None:
+            return False
+        self.geometry.ensure()
+        count = 0
+        for rect, _item, _selected, _type in self.geometry.iter_items():
+            body = QRectF(rect)
+            # Match the top of the icons straddling the item's bottom edge.
+            body.setBottom(rect.bottom() - 0.5 - max(2, self.keyframe_painter.size) / 2)
+            if body.height() > 0 and body.intersects(self.selection_rect):
+                count += 1
+                if count >= 2:
+                    return True
+        return False
+
     def _boxMove(self):
+        if getattr(self, "_box_select_blocked", False):
+            return
         rect = QRectF(
             self.box_start,
             self._last_event.position() if hasattr(self._last_event, "position") else QPointF(self._last_event.pos())
@@ -1705,13 +1826,32 @@ class ClipInteractionMixin:
                 rect = rect.intersected(bounds)
             else:
                 rect = QRectF()
+        header = getattr(self, "track_name_width", 0)
+        if rect.right() <= header:
+            rect = QRectF()
+        else:
+            rect.setLeft(max(rect.left(), header))
         self.selection_rect = rect
+        if not rect.isEmpty() and getattr(self, "_box_keyframe_candidates", []) is None:
+            self._box_keyframe_candidates = self._complete_keyframe_markers()
+        hits = {marker["key"] for marker in (getattr(self, "_box_keyframe_candidates", None) or [])
+                if marker.get("key") and marker.get("rect", QRectF()).intersects(rect)}
+        if hits and self._box_selects_multiple_bodies():
+            hits = set()
+        self._selected_keyframe_keys = set(getattr(self, "_box_existing_keyframes", set())) | hits
         self.update()
 
     def _finishBoxSelect(self):
         """Finalize box-select: add items intersecting the selection rectangle."""
+        if getattr(self, "_box_select_blocked", False):
+            self._box_select_blocked = False
+            return
         self.geometry.ensure()
         if self._panel_box_track is not None:
+            hits = {marker["key"] for marker in getattr(self, "_box_keyframe_candidates", [])
+                    if marker.get("key") and marker.get("rect", QRectF()).intersects(self.selection_rect)}
+            self._selected_keyframe_keys = set(getattr(self, "_box_existing_keyframes", set())) | hits
+            self._box_keyframe_candidates = []
             ctrl_down = False
             if self._last_event and hasattr(self._last_event, "modifiers"):
                 mods = self._last_event.modifiers()
@@ -1765,11 +1905,28 @@ class ClipInteractionMixin:
                     self._panel_merge_selection_map(track_num, frames_by_prop)
             else:
                 self._panel_set_selection_map(track_num, frames_by_prop)
+            self._sync_panel_selection_from_clip_markers()
             self.selection_rect = QRectF()
             self._panel_box_track = None
             self._panel_box_bounds = QRectF()
             self.update()
             return
+
+        hits = {marker["key"] for marker in (getattr(self, "_box_keyframe_candidates", None) or [])
+                if marker.get("key") and marker.get("rect", QRectF()).intersects(self.selection_rect)}
+        if hits and self._box_selects_multiple_bodies():
+            hits = set()
+        existing = set(getattr(self, "_box_existing_keyframes", set()))
+        self._selected_keyframe_keys = existing | hits
+        self._box_keyframe_candidates = []
+        if hits:
+            self._sync_panel_selection_from_clip_markers()
+            self.selection_rect = QRectF()
+            self.update()
+            return
+        if not getattr(self, "_box_ctrl_down", False):
+            self.win.clearSelections()
+            self._selected_keyframe_keys = set()
 
         # Ensure geometry is up-to-date for clip selections
         self.geometry.mark_dirty()

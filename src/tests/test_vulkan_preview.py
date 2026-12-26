@@ -108,6 +108,18 @@ class GpuPreviewEnabledTests(unittest.TestCase):
         self.assertFalse(gpu_preview_enabled(GPU_OPENSHOT, "pyqt5", SimpleNamespace(), {}, has_opengl))
 
 
+class FallbackImageTests(unittest.TestCase):
+    def test_fallback_owns_pixels_without_reentering_the_presenter(self):
+        widget = SimpleNamespace(gpu_presenter=Mock(), update=Mock(), current_image=None)
+        image = QImage(4, 4, QImage.Format_RGBA8888)
+        image.fill(0xff00ff00)
+        video_widget.VideoWidget.gpu_fallback_image(widget, image)
+        image.fill(0)
+        self.assertEqual(widget.current_image.pixel(1, 1), 0xff00ff00)
+        widget.gpu_presenter.Clear.assert_not_called()
+        widget.update.assert_not_called()
+
+
 class SourcePreviewPresentationTests(unittest.TestCase):
     def _preview(self, presenter, request="current"):
         player = Mock()

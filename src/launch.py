@@ -116,8 +116,14 @@ def main():
         '(requires Qt 5.11+)')
     from classes import log_config
     log_config.add_arguments(parser)
+    parser.add_argument('--crash', nargs='?', const='cpp', choices=('cpp', 'python', 'abort'),
+                        help=argparse.SUPPRESS)
     parser.add_argument('-V', '--version', action='store_true')
-    parser.add_argument(
+    banner_preview = parser.add_mutually_exclusive_group()
+    banner_preview.add_argument(
+        '--rating-preview', action='store_true',
+        help='Preview the Store rating banner and menu without changing saved feedback state')
+    banner_preview.add_argument(
         '--feedback-preview', action='store_true',
         help='Show the feedback banner on launch without changing saved feedback state')
     parser.add_argument(
@@ -127,10 +133,15 @@ def main():
         'remain', nargs=argparse.REMAINDER, help=argparse.SUPPRESS)
 
     args, extra_args = parser.parse_known_args()
+    # Never trigger a crash through argparse's long-option abbreviations.
+    if args.crash and not any(arg.split('=', 1)[0] == '--crash' for arg in sys.argv[1:]):
+        parser.error('Crash testing requires the full --crash option')
     if args.cli:
         parser.error('--cli must be the first argument. Start with: openshot-qt --cli help')
     info.FEEDBACK_PREVIEW = args.feedback_preview
+    info.RATING_PREVIEW = args.rating_preview
     info.UPDATE_PREVIEW = args.update_preview
+    info.CRASH_TEST = bool(args.crash)
 
     # Display version and exit (if requested)
     if args.version:
@@ -180,6 +191,15 @@ def main():
     # Create paths before importing modules which initialize the file logger.
     info.setup_userdirs()
 
+    # Capture the old session before native logging opens a new one. GPU
+    # debug switches are cached on first use by the presenter and video widget.
+    from classes import exceptions
+    import openshot
+    exceptions.begin_session(info.USER_PATH, QtCore, openshot)
+    if args.crash and not exceptions.owns_session():
+        if sys.stderr is not None:
+            parser.error('Close other OpenShot windows before testing crash recovery')
+        sys.exit(2)
     from classes import logger_libopenshot
     logger_libopenshot.configure(initialize=True)
 
@@ -212,6 +232,8 @@ def main():
 
     # Launch GUI and start event loop
     if app.gui():
+        if args.crash:
+            QtCore.QTimer.singleShot(1000, lambda: exceptions.simulate_crash(args.crash))
         if hasattr(app, "exec") and callable(app.exec):
             exit_code = app.exec()
         elif hasattr(app, "exec_") and callable(app.exec_):

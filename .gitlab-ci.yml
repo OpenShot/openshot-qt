@@ -2,7 +2,6 @@ stages:
   - init-builders
   - build
   - msix-package
-  - sign
   - deploy
   - publish
 
@@ -44,7 +43,7 @@ linux:
     -    "curl -O -J -L --header PRIVATE-TOKEN:$ACCESS_TOKEN http://gitlab.openshot.org/OpenShot/libopenshot/-/jobs/artifacts/develop/download?job=linux-builder"
     - fi
     - unzip artifacts.zip
-    - "if [ \"$CI_COMMIT_REF_NAME\" = \"arm64-support\" ]; then grep -qx \"CI_COMMIT_REF_NAME:arm64-support\" build/install-x64/share/libopenshot.env || exit 1; fi"
+    - "if [ \"$CI_COMMIT_REF_NAME\" = \"arm64-support\" ] || [ \"$CI_COMMIT_REF_NAME\" = \"fix-scale-apply-to-source\" ]; then grep -qx \"CI_COMMIT_REF_NAME:$CI_COMMIT_REF_NAME\" build/install-x64/share/libopenshot.env || exit 1; fi"
     - cp -r "$CI_PROJECT_DIR/build/install-x64/python/." "$CI_PROJECT_DIR"
     - if [ ! -f "$FFMPEG_ROOT/env.sh" ]; then echo "ERROR runner is missing $FFMPEG_ROOT (FFmpeg 7 with Vulkan)"; exit 1; fi
     - . "$FFMPEG_ROOT/env.sh"
@@ -95,7 +94,7 @@ mac:
     -    "curl -O -J -L --header PRIVATE-TOKEN:$ACCESS_TOKEN http://gitlab.openshot.org/OpenShot/libopenshot/-/jobs/artifacts/develop/download?job=mac-builder"
     - fi
     - unzip artifacts.zip
-    - "if [ \"$CI_COMMIT_REF_NAME\" = \"arm64-support\" ]; then grep -qx \"CI_COMMIT_REF_NAME:arm64-support\" build/install-x64/share/libopenshot.env || exit 1; fi"
+    - "if [ \"$CI_COMMIT_REF_NAME\" = \"arm64-support\" ] || [ \"$CI_COMMIT_REF_NAME\" = \"fix-scale-apply-to-source\" ]; then grep -qx \"CI_COMMIT_REF_NAME:$CI_COMMIT_REF_NAME\" build/install-x64/share/libopenshot.env || exit 1; fi"
     - echo "Update extracted dependencies using install_name_tool (for Mac only)"
     - libraries=$( find ./build/install-x64 -type f \( -name *.dylib -or -name *.so \) | sed 's/\.\/*//' )
     - for f in $libraries; do
@@ -114,6 +113,7 @@ mac:
     - export LD_LIBRARY_PATH=$CI_PROJECT_DIR/build/install-x64/lib:$LD_LIBRARY_PATH
     - '"$FFMPEGDIR/bin/ffmpeg" -version'
     - export DYLD_LIBRARY_PATH=$FFMPEGDIR/lib:$OPENCV_ROOT/lib:$CI_PROJECT_DIR/build/install-x64/lib:$DYLD_LIBRARY_PATH
+    - python3 -m unittest discover -s src/tests -p 'test_portable*.py' -v
     - VERSION=$(python3 src/launch.py -V)
     - echo -e "CI_PROJECT_NAME:$CI_PROJECT_NAME\nCI_COMMIT_REF_NAME:$CI_COMMIT_REF_NAME\nCI_COMMIT_SHA:$CI_COMMIT_SHA\nCI_JOB_ID:$CI_JOB_ID\nCI_PIPELINE_ID:$CI_PIPELINE_ID\nVERSION:$VERSION" > "build/install-x64/share/$CI_PROJECT_NAME.env"
     - git log $(git describe --tags --abbrev=0 @^)..@ --oneline --pretty=format:"- %C(auto,yellow)%h%C(auto,magenta)% %C(auto,blue)%>(12,trunc)%ad %C(auto,green)%<(25,trunc)%aN%C(auto,reset)%s%C(auto,red)% gD% D" --date=short > "build/install-x64/share/$CI_PROJECT_NAME.log"
@@ -132,10 +132,11 @@ win-x64:
     when: always
     expire_in: 2 weeks
     paths:
-    - build\*.exe
-    - build\*.torrent
-    - build\install-x64\share\*.env
-    - build\install-x64\share\*.log
+    - build/signed/*.exe
+    - build/unsigned/*.exe
+    - build/signed/*.torrent
+    - build/signed/*.verified
+    - build/windows-metadata/*.env
     - build\build-server.log
     - build/windows-hardware-package.json
   script:
@@ -144,7 +145,7 @@ win-x64:
     - try { Invoke-WebRequest -Uri "http://gitlab.openshot.org/OpenShot/libopenshot/-/jobs/artifacts/$CI_COMMIT_REF_NAME/download?job=windows-builder-x64" -Headers @{"PRIVATE-TOKEN"="$ACCESS_TOKEN"} -OutFile "artifacts.zip" } catch { $_.Exception.Response.StatusCode.Value__ }
     - if (-not (Test-Path "artifacts.zip")) { Invoke-WebRequest -Uri "http://gitlab.openshot.org/OpenShot/libopenshot/-/jobs/artifacts/develop/download?job=windows-builder-x64" -Headers @{"PRIVATE-TOKEN"="$ACCESS_TOKEN"} -OutFile "artifacts.zip" }
     - Expand-Archive -Path artifacts.zip -DestinationPath .
-    - "if ($CI_COMMIT_REF_NAME -eq \"arm64-support\" -and -not (Select-String -Path \"build/install-x64/share/libopenshot.env\" -Pattern \"^CI_COMMIT_REF_NAME:arm64-support$\" -Quiet)) { throw \"Matching arm64-support library artifacts are required\" }"
+    - "if (($CI_COMMIT_REF_NAME -eq \"arm64-support\" -or $CI_COMMIT_REF_NAME -eq \"fix-scale-apply-to-source\") -and -not (Select-String -Path \"build/install-x64/share/libopenshot.env\" -Pattern \"^CI_COMMIT_REF_NAME:$CI_COMMIT_REF_NAME$\" -Quiet)) { throw \"Matching branch library artifacts are required\" }"
     - Copy-Item "$CI_PROJECT_DIR/build/install-x64/python/*" -Destination "$CI_PROJECT_DIR"
     - $env:MSYSTEM = "MINGW64"
     - if ((& "C:/msys64/mingw64/bin/ffmpeg.exe" -version | Select-Object -First 1) -notmatch "^ffmpeg version 7[.]1[.]") { throw "FFmpeg 7.1 is required" }
@@ -160,6 +161,8 @@ win-x64:
     - $env:Path = $NewPath + $originalPath
     - $env:PYTHONPATH = "$CI_PROJECT_DIR\build\install-x64\python;C:\msys64\mingw64\lib\python" + $PY_ABI + "\site-packages\PyQt5;"
     - python3 -m pip install --user defusedxml
+    - $env:OPENSHOT_REQUIRE_INNO_TESTS = "1"
+    - python3 -m unittest discover -s src/tests -p 'test_portable*.py' -v; if ($LASTEXITCODE -ne 0) { throw "Portable installer tests failed" }
     - $VERSION=(python3 src/launch.py -V)
     - New-Item -path "build/install-x64/share/" -Name "$CI_PROJECT_NAME.env" -Value "CI_PROJECT_NAME:$CI_PROJECT_NAME`nCI_COMMIT_REF_NAME:$CI_COMMIT_REF_NAME`nCI_COMMIT_SHA:$CI_COMMIT_SHA`nCI_JOB_ID:$CI_JOB_ID`nCI_PIPELINE_ID:$env:CI_PIPELINE_ID`nVERSION:$VERSION" -ItemType file -force
     - $PREV_GIT_LABEL=(git describe --tags --abbrev=0 '@^')
@@ -171,7 +174,7 @@ win-x64:
     - (Get-Content $manifestPath) -creplace "ARCHITECTURE", "amd64" | Set-Content $manifestPath
     - mt.exe -manifest installer/windows.manifest -validate_manifest
     - mt.exe  -manifest installer/windows.manifest -outputresource:$EXE_PATH;1
-    - python3 -u installer/build_server.py "$SLACK_TOKEN" "$GITHUB_USER" "$GITHUB_PASS" "False" "$CI_COMMIT_REF_NAME" "$MAC_PASSWORD" "build-only"
+    - python3 -u installer/build_server.py --windows x64
   when: always
   except:
   - tags
@@ -184,8 +187,9 @@ win-x86:
     when: always
     expire_in: 2 weeks
     paths:
-    - build\*.exe
-    - build\*.torrent
+    - build/signed/*.exe
+    - build/signed/*.torrent
+    - build/signed/*.verified
     - build\install-x86\share\*.env
     - build\install-x86\share\*.log
     - build\build-server.log
@@ -196,7 +200,7 @@ win-x86:
     - try { Invoke-WebRequest -Uri "http://gitlab.openshot.org/OpenShot/libopenshot/-/jobs/artifacts/$CI_COMMIT_REF_NAME/download?job=windows-builder-x86" -Headers @{"PRIVATE-TOKEN"="$ACCESS_TOKEN"} -OutFile "artifacts.zip" } catch { $_.Exception.Response.StatusCode.Value__ }
     - if (-not (Test-Path "artifacts.zip")) { Invoke-WebRequest -Uri "http://gitlab.openshot.org/OpenShot/libopenshot/-/jobs/artifacts/develop/download?job=windows-builder-x86" -Headers @{"PRIVATE-TOKEN"="$ACCESS_TOKEN"} -OutFile "artifacts.zip" }
     - Expand-Archive -Path artifacts.zip -DestinationPath .
-    - "if ($CI_COMMIT_REF_NAME -eq \"arm64-support\" -and -not (Select-String -Path \"build/install-x86/share/libopenshot.env\" -Pattern \"^CI_COMMIT_REF_NAME:arm64-support$\" -Quiet)) { throw \"Matching arm64-support library artifacts are required\" }"
+    - "if (($CI_COMMIT_REF_NAME -eq \"arm64-support\" -or $CI_COMMIT_REF_NAME -eq \"fix-scale-apply-to-source\") -and -not (Select-String -Path \"build/install-x86/share/libopenshot.env\" -Pattern \"^CI_COMMIT_REF_NAME:$CI_COMMIT_REF_NAME$\" -Quiet)) { throw \"Matching branch library artifacts are required\" }"
     - Copy-Item "$CI_PROJECT_DIR/build/install-x86/python/*" -Destination "$CI_PROJECT_DIR"
     - $env:MSYSTEM = "MINGW32"
     - if ((& "C:/msys64/mingw32/bin/ffmpeg.exe" -version | Select-Object -First 1) -notmatch "^ffmpeg version 7[.]1[.]") { throw "FFmpeg 7.1 is required" }
@@ -212,6 +216,8 @@ win-x86:
     - $env:Path = $NewPath + $originalPath
     - $env:PYTHONPATH = "$CI_PROJECT_DIR\build\install-x86\python;C:\msys64\mingw32\lib\python" + $PY_ABI + "\site-packages\PyQt5;"
     - python3 -m pip install --user defusedxml
+    - $env:OPENSHOT_REQUIRE_INNO_TESTS = "1"
+    - python3 -m unittest discover -s src/tests -p 'test_portable*.py' -v; if ($LASTEXITCODE -ne 0) { throw "Portable installer tests failed" }
     - $VERSION=(python3 src/launch.py -V)
     - New-Item -path "build/install-x86/share/" -Name "$CI_PROJECT_NAME.env" -Value "CI_PROJECT_NAME:$CI_PROJECT_NAME`nCI_COMMIT_REF_NAME:$CI_COMMIT_REF_NAME`nCI_COMMIT_SHA:$CI_COMMIT_SHA`nCI_JOB_ID:$CI_JOB_ID`nCI_PIPELINE_ID:$env:CI_PIPELINE_ID`nVERSION:$VERSION" -ItemType file -force
     - $PREV_GIT_LABEL=(git describe --tags --abbrev=0 '@^')
@@ -224,7 +230,7 @@ win-x86:
     - (Get-Content $manifestPath) -creplace "ARCHITECTURE", "x86" | Set-Content $manifestPath
     - mt.exe -manifest installer/windows.manifest -validate_manifest
     - mt.exe  -manifest installer/windows.manifest -outputresource:$EXE_PATH;1
-    - python3 -u installer/build_server.py "$SLACK_TOKEN" "$GITHUB_USER" "$GITHUB_PASS" "True" "$CI_COMMIT_REF_NAME" "$MAC_PASSWORD" "build-only"
+    - python3 -u installer/build_server.py --windows x86
   when: always
   except:
   - tags
@@ -242,6 +248,8 @@ windows:msix:package:
     - win-x64
   script:
     - $PSVersionTable
+    - New-Item -ItemType Directory -Force -Path build\install-x64\share | Out-Null
+    - Copy-Item build\windows-metadata\*.env build\install-x64\share
     - powershell.exe -NoProfile -ExecutionPolicy Bypass -File installer\package_msix.ps1
     - $msixPackages = @(Get-ChildItem -Path "build\msix\*.msix" -File -ErrorAction SilentlyContinue)
     - if ($msixPackages.Count -ne 1) { throw "Expected exactly one x64 MSIX package, found $($msixPackages.Count)" }
@@ -250,48 +258,9 @@ windows:msix:package:
   when: on_success
   except:
   - tags
-  tags:
-    - code-sign
-
-win-sign-x64:
-  stage: sign
-  artifacts:
-    expire_in: 2 weeks
-    paths:
-    - build\*-x86_64.exe
-    - build\build-server.log
-    - build/windows-hardware-package.json
-  dependencies:
-    - win-x64
-  script:
-    - $PSVersionTable
-    - $env:Path = $env:Path + ";C:\msys64\usr\local\bin;C:\msys64\usr\bin"
-    - if (-not (Get-ChildItem -Path "build\*-x86_64.exe" -ErrorAction SilentlyContinue)) { throw "No x64 Windows installer found in build\\*-x86_64.exe" }
-    - py -3 -u installer/build_server.py "$SLACK_TOKEN" "$GITHUB_USER" "$GITHUB_PASS" "False" "$CI_COMMIT_REF_NAME" "$MAC_PASSWORD" "sign-upload-only"
-  when: on_success
-  except:
-  - tags
-  tags:
-    - code-sign
-
-win-sign-x86:
-  stage: sign
-  artifacts:
-    expire_in: 2 weeks
-    paths:
-    - build\*-x86.exe
-    - build\build-server.log
-    - build/windows-hardware-package.json
-  dependencies:
-    - win-x86
-  script:
-    - $PSVersionTable
-    - $env:Path = $env:Path + ";C:\msys64\usr\local\bin;C:\msys64\usr\bin"
-    - if (-not (Get-ChildItem -Path "build\*-x86.exe" -ErrorAction SilentlyContinue)) { throw "No x86 Windows installer found in build\\*-x86.exe" }
-    - py -3 -u installer/build_server.py "$SLACK_TOKEN" "$GITHUB_USER" "$GITHUB_PASS" "True" "$CI_COMMIT_REF_NAME" "$MAC_PASSWORD" "sign-upload-only"
-  when: on_success
-  except:
-  - tags
+  only:
+    - /^release.*$/
+    - better-win-signing
   tags:
     - code-sign
 
@@ -310,6 +279,12 @@ re-init-builders:
 
 deployer:
   stage: deploy
+  # deploy.py accepts only verified Windows files from build/signed.
+  dependencies:
+    - linux
+    - mac
+    - win-x64
+    - win-x86
   artifacts:
     expire_in: 2 weeks
     paths:
@@ -329,6 +304,9 @@ deployer:
 
 publisher:
   stage: publish
+  # Publishing needs release metadata, not installer artifacts.
+  dependencies:
+    - linux
   artifacts:
     expire_in: 2 weeks
     paths:

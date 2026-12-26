@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:23
+#: ../files.rst:23
 msgid "Files"
 msgstr "檔案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:25
+#: ../files.rst:25
 msgid ""
 "To create a video, we need to make media files available to our project by "
 "importing files into OpenShot. Most media file types are recognized, such as"
@@ -36,7 +36,7 @@ msgstr ""
 "**專案檔案** 面板中檢視和管理。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:29
+#: ../files.rst:29
 msgid ""
 "Note that imported files are not copied anywhere, they remain in the "
 "physical location they were before and are simply being made available to "
@@ -50,12 +50,12 @@ msgstr ""
 " :guilabel:`詳細資料` 與 :guilabel:` 縮圖` 檢視。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:39
+#: ../files.rst:39
 msgid "Import Files"
 msgstr "匯入檔案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:40
+#: ../files.rst:40
 msgid ""
 "There are many different ways to import media files into an OpenShot "
 "project. When a file is imported successfully, it will be automatically "
@@ -67,77 +67,77 @@ msgstr ""
 "**專案檔案** 面板目前未顯示，OpenShot 也會自動顯示該面板。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:48
+#: ../files.rst:48
 msgid "Import File Method"
 msgstr "匯入檔案方式"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:48 ../doc/files.rst:85 ../doc/files.rst:288
-#: ../doc/files.rst:362 ../doc/files.rst:386
+#: ../files.rst:48 ../files.rst:95 ../files.rst:298 ../files.rst:372
+#: ../files.rst:396
 msgid "Description"
 msgstr "說明"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:50
+#: ../files.rst:50
 msgid "Drag and Drop"
 msgstr "拖放"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:50
+#: ../files.rst:50
 msgid ""
 "Drag and drop the files from your file manager (file explorer, finder, "
 "etc...)."
 msgstr "從檔案管理員（檔案總管、Finder 等）拖放檔案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:51
+#: ../files.rst:51
 msgid "Context menu (`File Menu`_)"
 msgstr "內容選單 (`File Menu`_)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:51
+#: ../files.rst:51
 msgid ""
 "Right click anywhere in the **Project Files** panel and choose "
 ":guilabel:`Import Files`."
 msgstr "在 **專案檔案** 面板任意處點擊右鍵，選擇 :guilabel:`匯入檔案` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:52
+#: ../files.rst:52
 msgid "Main Menu"
 msgstr "主選單"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:52
+#: ../files.rst:52
 msgid "In the main menu choose: :guilabel:`File\\→Import Files`."
 msgstr "在主選單中選擇：\\ :guilabel:`檔案\\→匯入檔案` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:53
+#: ../files.rst:53
 msgid "Toolbar button"
 msgstr "工具列按鈕"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:53
+#: ../files.rst:53
 msgid "Click the :guilabel:`+` toolbar button in the main toolbar."
 msgstr "點擊主工具列中的 :guilabel:`+` 按鈕。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:54
+#: ../files.rst:54
 msgid "Keyboard shortcut"
 msgstr "快捷鍵"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:54
+#: ../files.rst:54
 msgid "Press :kbd:`Ctrl-F` (:kbd:`Cmd-F` on Mac)."
 msgstr "按下 :kbd:`Ctrl-F` （Mac 上為 :kbd:`Cmd-F` ）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:55 ../doc/files.rst:63
+#: ../files.rst:55 ../files.rst:73
 msgid "Paste from Clipboard"
 msgstr "從剪貼簿貼上"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:55
+#: ../files.rst:55
 msgid ""
 "Press :kbd:`Ctrl-V` (:kbd:`Cmd-V` on Mac) to paste copied files from your "
 "clipboard. See :ref:`paste_from_clipboard_ref`."
@@ -145,8 +145,30 @@ msgstr ""
 "按下 :kbd:`Ctrl-V` （Mac 上為 :kbd:`Cmd-V` ）從剪貼簿貼上複製的檔案。參見 "
 ":ref:`paste_from_clipboard_ref` 。"
 
+#: ../files.rst:61
+msgid "Common Media Formats"
+msgstr "常見媒體格式"
+
+#: ../files.rst:63
+msgid ""
+"Common inputs include **MP4, MOV, MKV, AVI, and WebM** video; **WAV, MP3, "
+"AAC, FLAC, and Ogg** audio; and **PNG, JPEG, and SVG** images. Available "
+"support depends on the OpenShot build and the codec inside the file, not "
+"just its extension. Renaming a file does not convert its format."
+msgstr ""
+"常見的輸入格式包括 **MP4、MOV、MKV、AVI 和 WebM** 影片； **WAV、MP3、AAC、FLAC 和 Ogg** 音訊；以及 "
+"**PNG、JPEG 和 SVG** 圖像。支援的格式取決於 OpenShot 的版本及檔案內的編碼器，而不僅是副檔名。重新命名檔案不會轉換其格式。"
+
+#: ../files.rst:67
+msgid ""
+"For numbered images, see :ref:`animation_image_seq_ref`. For SRT or VTT "
+"subtitles, use the :ref:`Caption effect <caption_effect_ref>`."
+msgstr ""
+"有關編號圖像，請參閱 :ref:`animation_image_seq_ref`。對於 SRT 或 VTT 字幕，請使用 :ref:`Caption "
+"effect <caption_effect_ref>`。"
+
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:64
+#: ../files.rst:74
 msgid ""
 "You can paste files and clipboard media straight into OpenShot. If you "
 "copied one or more files in your file manager, switch to OpenShot and press "
@@ -157,7 +179,7 @@ msgstr ""
 ":kbd:`Ctrl-V` ，即可像匯入一樣新增它們。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:67
+#: ../files.rst:77
 msgid ""
 "If you copied media **data** (for example, **Copy Image** in a web browser, "
 "a pasted frame from another app, or other image/audio/video clipboard data),"
@@ -171,107 +193,107 @@ msgstr ""
 "``.openshot_qt/clipboard/`` 。新檔案隨後會加入您的專案並顯示在 **專案檔案** 中。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:74
+#: ../files.rst:84
 msgid "File Menu"
 msgstr "檔案選單"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:75
+#: ../files.rst:85
 msgid ""
 "To view the file menu, right click on a file (in the **Project Files** "
 "panel). Here are the actions you can use from the file menu."
 msgstr "要查看檔案選單，請在檔案（位於 **專案檔案** 面板）上點擊右鍵。以下是您可以使用的檔案選單操作。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:84
+#: ../files.rst:94
 msgid "File Context Option"
 msgstr "檔案內容選項"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:86
+#: ../files.rst:96
 msgid "Import Files..."
 msgstr "匯入檔案..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:87
+#: ../files.rst:97
 msgid "Import files into your project"
 msgstr "將檔案匯入您的專案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:88
+#: ../files.rst:98
 msgid "Create with AI / Enhance with AI (Optional)"
 msgstr "使用 AI 創建 / 使用 AI 強化（可選）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:89
+#: ../files.rst:99
 msgid ""
 "AI menu actions for generating or enhancing media files. These options are "
 "shown only when AI is enabled and the selected file type supports the "
 "workflow. See :ref:`ai_ref`."
 msgstr ""
-"AI 功能表操作，用於生成或強化媒體文件。這些選項僅在啟用 AI 且所選文件類型支持此工作流程時顯示。請參閱 :ref:`ai_ref`\\ 。"
+"AI 功能表操作，用於生成或強化媒體文件。這些選項僅在啟用 AI 且所選文件類型支持此工作流程時顯示。請參閱 :ref:`ai_ref` \\ 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:90
+#: ../files.rst:100
 msgid "Details View"
 msgstr "詳細視圖"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:91
+#: ../files.rst:101
 msgid "Switch the Project Files panel to details view"
 msgstr "將專案文件面板切換為詳細視圖"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:92 ../doc/files.rst:116
+#: ../files.rst:102 ../files.rst:126
 msgid "Preview File"
 msgstr "預覽檔案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:93
+#: ../files.rst:103
 msgid "Preview a media file"
 msgstr "預覽媒體檔案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:94 ../doc/files.rst:316
+#: ../files.rst:104 ../files.rst:326
 msgid "Split File"
 msgstr "分割檔案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:95
+#: ../files.rst:105
 msgid ""
 "Split a file into many smaller files. The new trimmed files appear in the "
 "Project Files list."
 msgstr "將檔案分割成多個較小的檔案。新的裁剪檔案會出現在專案檔案列表中。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:96 ../doc/files.rst:339
+#: ../files.rst:106 ../files.rst:349
 msgid "Export Files"
 msgstr "匯出檔案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:97
+#: ../files.rst:107
 msgid "Export selected files (and split segments) to a destination folder"
 msgstr "匯出選取的文件（及分割片段）到目標資料夾"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:98 ../doc/files.rst:351
+#: ../files.rst:108 ../files.rst:361
 msgid "Add to Timeline"
 msgstr "加入時間軸"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:99
+#: ../files.rst:109
 msgid ""
 "Add many files to the timeline in one step, including transitions or "
 "alternating tracks."
 msgstr "一次將多個檔案加入時間軸，包括轉場或交替軌道。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:100
+#: ../files.rst:110
 msgid "Choose Profile"
 msgstr "選擇設定檔"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:101
+#: ../files.rst:111
 msgid ""
 "Change the current project profile to match the selected file. If the file's"
 " profile does not match a known profile, it will give you the option to "
@@ -279,61 +301,60 @@ msgid ""
 msgstr "將目前專案設定檔更改為符合所選檔案。如果檔案的設定檔不符合已知設定檔，將提供建立自訂設定檔的選項。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:102 ../doc/files.rst:388
+#: ../files.rst:112 ../files.rst:398
 msgid "File Properties"
 msgstr "檔案屬性"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:103
+#: ../files.rst:113
 msgid "View the properties of a file, such as frame rate, size, etc..."
 msgstr "檢視檔案屬性，例如影格率、大小等..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:104 ../doc/files.rst:184
+#: ../files.rst:114 ../files.rst:194
 msgid "Optimize"
 msgstr "優化"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:105
+#: ../files.rst:115
 msgid ""
 "Create, link, unlink, or delete optimized preview files for the selected "
 "video files."
 msgstr "為所選影片檔案建立、連結、取消連結或刪除優化的預覽檔案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:106 ../doc/files.rst:396
+#: ../files.rst:116 ../files.rst:406
 msgid "Remove from Project"
 msgstr "從專案移除"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:107
+#: ../files.rst:117
 msgid "Remove a file from the project"
 msgstr "從專案中移除檔案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:108
+#: ../files.rst:118
 msgid "Edit Title"
 msgstr "編輯標題"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:109
+#: ../files.rst:119
 msgid "Edit an existing title SVG file (shown when an SVG title is selected)"
 msgstr "編輯現有的標題 SVG 文件（選擇 SVG 標題時顯示）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:110
+#: ../files.rst:120
 msgid "Duplicate Title"
 msgstr "複製標題"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:111
-#, fuzzy
+#: ../files.rst:121
 msgid ""
 "Make a copy, and then edit the copied title SVG file (shown when an SVG "
 "title is selected)"
-msgstr "製作複本，然後編輯複製的標題 SVG 檔案"
+msgstr "製作一份複本，然後編輯複製的標題 SVG 檔案（當選取 SVG 標題時顯示）"
 
-#: ../doc/files.rst:117
+#: ../files.rst:127
 msgid ""
 "The :guilabel:`Preview File` action opens the Preview dialog for the "
 "selected file from :guilabel:`Project Files`. Double-click a file, or press "
@@ -344,72 +365,72 @@ msgid ""
 "editor instead of read-only preview."
 msgstr ""
 ":guilabel:`預覽檔案` 動作會開啟從 :guilabel:`專案檔案` 中選取的檔案的預覽對話框。雙擊檔案，或在檔案列表聚焦時按 "
-":kbd:`Shift+2` 或 :kbd:`Alt+P`\\ 。在時間軸聚焦時，相同的快速鍵會從起點播放選取的剪輯。您也可以右鍵點擊時間軸剪輯並選擇 "
-":guilabel:`預覽剪輯`\\ 。雙擊已儲存的分割會重新開啟其範圍編輯器，而非唯讀預覽。"
+":kbd:`Shift+2` 或 :kbd:`Alt+P` \\ 。在時間軸聚焦時，相同的快速鍵會從起點播放選取的剪輯。您也可以右鍵點擊時間軸剪輯並選擇"
+" :guilabel:`預覽剪輯` \\ 。雙擊已儲存的分割會重新開啟其範圍編輯器，而非唯讀預覽。"
 
-#: ../doc/files.rst:124
+#: ../files.rst:134
 msgid "Playback starts automatically when you open a preview or Split File."
 msgstr "當您開啟預覽或分割檔案時，播放會自動開始。"
 
-#: ../doc/files.rst:125
+#: ../files.rst:135
 msgid ""
 ":guilabel:`Loop` repeats playback and is enabled by default in Preview."
 msgstr ":guilabel:`循環` 會重複播放，且在預覽中預設為啟用。"
 
-#: ../doc/files.rst:126
+#: ../files.rst:136
 msgid "Click the speaker to mute preview audio without changing the project."
 msgstr "點擊喇叭圖示可靜音預覽音訊，而不會改變專案設定。"
 
-#: ../doc/files.rst:127
+#: ../files.rst:137
 msgid ""
 "Click or drag the volume slider to adjust preview audio without affecting "
 "your exported video. Save the project to remember this volume for all its "
 "previews."
 msgstr "點擊或拖曳音量滑桿以調整預覽音訊，且不會影響匯出影片。儲存專案以記住此音量設定於所有預覽中。"
 
-#: ../doc/files.rst:129
+#: ../files.rst:139
 msgid ""
 "Use Fit Window to size the video area to the source aspect ratio. Black bars"
 " already encoded in the source remain visible."
 msgstr "使用「適合視窗」將影片區域調整為來源的長寬比。來源中已編碼的黑邊仍會顯示。"
 
-#: ../doc/files.rst:131
+#: ../files.rst:141
 msgid ""
 "Seeking during playback keeps playback running. Dragging to resize, move, or"
 " draw a range pauses playback so its boundary frames can be inspected."
 msgstr "播放期間尋找會持續播放。拖曳調整大小、移動或繪製範圍時會暫停播放，以便檢視邊界影格。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:133
+#: ../files.rst:143
 msgid "Press :kbd:`Space` to toggle play/pause."
 msgstr "按 :kbd:`空白鍵` 切換播放/暫停。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:134
+#: ../files.rst:144
 msgid "Use the mouse scroll wheel to zoom in/out."
 msgstr "使用滑鼠滾輪進行放大/縮小。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:135
+#: ../files.rst:145
 msgid ""
 "A :guilabel:`Reset Zoom` button appears when zoom is not 100%, and resets to"
 " 100%."
 msgstr "當縮放比例非 100% 時，會顯示 :guilabel:`重設縮放` 按鈕，點擊可重設為 100%。"
 
-#: ../doc/files.rst:137
+#: ../files.rst:147
 msgid ""
 "Resize or maximize the window to suit your workspace. Preview and Split File"
 " remember your window size when you save the project."
 msgstr "調整視窗大小或最大化以符合您的工作空間。預覽和分割檔案會在您儲存專案時記住視窗大小。"
 
-#: ../doc/files.rst:140
+#: ../files.rst:150
 msgid ""
 "The colored bar beneath the ruler shows sections already loaded for "
 "playback. If playback is choppy, try a smaller window or :ref:`optimize the "
 "file <optimize_ref>`."
-msgstr "尺規下方的彩色條顯示已載入播放的區段。若播放不流暢，請嘗試縮小視窗或 :ref:`優化檔案 <optimize_ref>`\\ 。"
+msgstr "尺規下方的彩色條顯示已載入播放的區段。若播放不流暢，請嘗試縮小視窗或 :ref:`優化檔案 <optimize_ref>` \\ 。"
 
-#: ../doc/files.rst:143
+#: ../files.rst:153
 msgid ""
 "Preview File shows playback and scrubbing controls only. Preview Clip and "
 "Split File add range editing below the shared preview. The source ruler and "
@@ -427,7 +448,7 @@ msgstr ""
 " (:kbd:`I` / "
 ":kbd:`O`)。結束為最後包含的影格；一影格範圍有效。持續時間顯示選取範圍長度，可編輯以移動結束點並保持起始點固定。持續時間限制至少一影格，最多為剩餘來源長度。播放旁的按鈕可跳至起始和結束。"
 
-#: ../doc/files.rst:155
+#: ../files.rst:165
 msgid ""
 "When editing a timeline clip, :guilabel:`Update Clip` updates only that "
 "clip. Its position stays fixed and its duration changes; neighboring clips "
@@ -439,7 +460,7 @@ msgstr ""
 "僅更新該剪輯。其位置保持固定，持續時間變更；鄰近剪輯不會移動。鎖定或重新定時的剪輯可預覽，但無法套用範圍。\\ :guilabel:`重設` "
 "會重新載入已儲存的範圍。每次更新為一個復原步驟。"
 
-#: ../doc/files.rst:160
+#: ../files.rst:170
 msgid ""
 "Split File provides Start, End, Duration, and an optional Name beside "
 ":guilabel:`Create`. Each click creates one Project Files entry and leaves "
@@ -461,14 +482,14 @@ msgstr ""
 "會儲存分割並關閉編輯器，刷新檔案及依賴剪輯縮圖。\\ :guilabel:`更新剪輯` 會儲存並關閉剪輯預覽。使用視窗關閉控制或 :kbd:`Esc` "
 "可關閉而不套用變更。"
 
-#: ../doc/files.rst:173
+#: ../files.rst:183
 msgid ""
 "Drag a filmstrip handle to trim, drag inside the selection to move it, or "
 "drag outside it to draw a new range. Click to seek, or drag on the ruler to "
 "scrub without changing the range."
 msgstr "拖曳膠片條控制點以修剪，拖曳選取範圍內部以移動，或拖曳外部以繪製新範圍。點擊以尋找，或拖曳尺規以拖曳播放而不改變範圍。"
 
-#: ../doc/files.rst:177
+#: ../files.rst:187
 msgid ""
 "If a modified range changes elsewhere in the project, discard its local "
 "changes and reload it before saving. The dialog remains attached to its "
@@ -476,7 +497,7 @@ msgid ""
 msgstr "若修改的範圍在專案其他處變更，請捨棄本地變更並重新載入後再儲存。當主視窗選擇變更時，對話框仍會附著於其原始來源或時間軸剪輯。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:185
+#: ../files.rst:195
 msgid ""
 "Optimized preview files are lower-resolution copies of your source video "
 "files (sometimes referred to as proxy files), used to improve editing "
@@ -487,11 +508,11 @@ msgstr ""
 "優化的預覽檔案是您原始影片檔案的低解析度副本（有時稱為代理檔案），用於提升編輯反應速度而不改變原始媒體。對於 "
 "4K、高幀率或高位元率等大型格式特別有幫助。"
 
-#: ../doc/files.rst:190
+#: ../files.rst:200
 msgid "Automatic optimization"
 msgstr "自動優化"
 
-#: ../doc/files.rst:191
+#: ../files.rst:201
 msgid ""
 "When OpenShot creates a video's first thumbnail, it records how long the "
 "first frame takes to produce. This uses work already needed to display the "
@@ -502,19 +523,19 @@ msgstr ""
 "當 OpenShot 建立影片的第一個縮圖時，會記錄產生第一影格所需時間。這利用了在專案檔案中顯示影片已需的工作，無需額外解碼測試。縮圖影格時間超過 "
 ":guilabel:`自動優化門檻` 的影片，可能會從較小的預覽副本中受益。"
 
-#: ../doc/files.rst:196
+#: ../files.rst:206
 msgid ""
 "With the default :guilabel:`Ask` preference, a banner appears when OpenShot "
 "finds a qualifying video in a project that does not yet have a saved choice:"
 msgstr "在預設的 :guilabel:`詢問` 偏好設定下，當 OpenShot 在尚未有儲存選擇的專案中找到符合條件的影片時，會顯示橫幅："
 
-#: ../doc/files.rst:199
+#: ../files.rst:209
 msgid ""
 "**Optimize videos for smoother playback?** Originals and export quality stay"
 " unchanged."
 msgstr "**優化影片以獲得更流暢的播放？** 原始檔和匯出品質保持不變。"
 
-#: ../doc/files.rst:201
+#: ../files.rst:211
 msgid ""
 "Click :guilabel:`Optimize Automatically` to enable automatic optimization "
 "for the current project. The banner disappears immediately, and qualifying "
@@ -525,13 +546,13 @@ msgstr ""
 "點擊 :guilabel:`自動優化` "
 "以啟用目前專案的自動優化。橫幅會立即消失，符合條件的影片會加入優化佇列。您之後匯入的影片若符合條件，也會加入佇列，即使已有其他影片正在優化。系統不會對每個檔案再次詢問。"
 
-#: ../doc/files.rst:206
+#: ../files.rst:216
 msgid ""
 "You can continue editing while optimization runs. There is no progress "
 "banner; progress appears on the files in Project Files instead."
 msgstr "優化進行時您可以繼續編輯。沒有進度橫幅；進度會顯示在專案檔案中的檔案上。"
 
-#: ../doc/files.rst:209
+#: ../files.rst:219
 msgid ""
 "Click :guilabel:`Not Now` or close the banner to decline. OpenShot remembers"
 " your choice when you save the project, so reopening it or importing more "
@@ -544,19 +565,19 @@ msgid ""
 msgstr ""
 "點擊 :guilabel:`稍後再說` 或關閉橫幅以拒絕。OpenShot "
 "會在您儲存專案時記住您的選擇，因此重新開啟專案或匯入更多影片時不會重複顯示建議。若要更改您的選擇，請勾選或取消勾選 :menuselection:`檔案"
-" --> 自動優化`\\ ，或按 :kbd:`Ctrl+Alt+O`\\ （macOS 上為 :kbd:`Command+Alt+O`\\ ）。您可以在"
-" :menuselection:`編輯 --> 偏好設定 --> 鍵盤` 中自訂此快捷鍵。關閉此功能會停止新的自動工作；已開始的工作可透過檔案的 "
-":guilabel:`優化` 子選單取消。現有的優化副本仍然可用。"
+" --> 自動優化` \\ ，或按 :kbd:`Ctrl+Alt+O` \\ （macOS 上為 :kbd:`Command+Alt+O` \\ "
+"）。您可以在 :menuselection:`編輯 --> 偏好設定 --> 鍵盤` "
+"中自訂此快捷鍵。關閉此功能會停止新的自動工作；已開始的工作可透過檔案的 :guilabel:`優化` 子選單取消。現有的優化副本仍然可用。"
 
-#: ../doc/files.rst:217
+#: ../files.rst:227
 msgid ""
 "In :menuselection:`Edit --> Preferences`, open the :guilabel:`Optimize` tab "
 "(see :ref:`preferences_optimize_ref`):"
 msgstr ""
 "在 :menuselection:`編輯 --> 偏好設定` 中，打開 :guilabel:`優化` 分頁（參見 "
-":ref:`preferences_optimize_ref`\\ ）："
+":ref:`preferences_optimize_ref` \\ ）："
 
-#: ../doc/files.rst:220
+#: ../files.rst:230
 msgid ""
 ":guilabel:`Auto-Optimize`: :guilabel:`Ask` shows the banner and is the "
 "default. :guilabel:`Always` optimizes qualifying videos without a banner. "
@@ -564,28 +585,28 @@ msgid ""
 "defaults apply to projects without a saved choice; a project's own setting "
 "takes precedence."
 msgstr ""
-":guilabel:`自動優化`\\ ：\\ :guilabel:`詢問` 會顯示橫幅，且為預設值。\\ :guilabel:`總是` "
+":guilabel:`自動優化` \\ ：\\ :guilabel:`詢問` 會顯示橫幅，且為預設值。\\ :guilabel:`總是` "
 "會在不顯示橫幅的情況下優化符合條件的影片。\\ :guilabel:`從不` "
 "則停用建議和自動處理。這些預設適用於沒有儲存選擇的專案；專案自身的設定優先。"
 
-#: ../doc/files.rst:224
+#: ../files.rst:234
 msgid ""
 ":guilabel:`Auto-Optimize Threshold`: defaults to **200 ms**. Lower values "
 "include more videos; higher values include fewer. This measures producing "
 "the first thumbnail frame, not opening the file, saving the thumbnail, or "
 "waiting in a queue."
 msgstr ""
-":guilabel:`自動優化門檻`\\ ：預設為 **200 毫秒**\\ "
+":guilabel:`自動優化門檻` \\ ：預設為 **200 毫秒** \\ "
 "。較低的值包含更多影片；較高的值包含較少。此數值測量的是產生第一個縮圖影格的時間，而非開啟檔案、儲存縮圖或排隊等待的時間。"
 
-#: ../doc/files.rst:227
+#: ../files.rst:237
 msgid ""
 ":guilabel:`Optimized Preview Resolution` and :guilabel:`Concurrent Optimize "
 "Jobs` control the preview copies and how many videos can be processed at "
 "once."
 msgstr ":guilabel:`優化預覽解析度` 和 :guilabel:`同時優化工作數` 控制預覽副本及一次可處理的影片數量。"
 
-#: ../doc/files.rst:230
+#: ../files.rst:240
 msgid ""
 "Thumbnail timing is saved with each file in the project. OpenShot reuses a "
 "valid timing when you reopen the project on the same computer. A changed "
@@ -605,7 +626,7 @@ msgstr ""
 ":guilabel:`檔案 → 自動優化` 也會啟動這些檢查。選擇 :guilabel:`從不` "
 "或關閉橫幅會停止該專案的進一步檢查。請儲存專案以保留時間，下次使用。您也可以隨時手動優化影片。"
 
-#: ../doc/files.rst:240
+#: ../files.rst:250
 msgid ""
 "The threshold is a guide, not a guarantee of playback performance. Other "
 "applications can affect timing, and effects or overlapping clips can slow "
@@ -616,88 +637,88 @@ msgid ""
 msgstr ""
 "門檻值僅供參考，並非播放效能的保證。其他應用程式可能影響時間，且特效或重疊剪輯會獨立於來源影片減慢播放速度。優化副本會佔用專案資產資料夾的額外磁碟空間；原始檔案和匯出品質保持不變。取消或失敗的自動工作在當前專案階段不會自動重試。"
 
-#: ../doc/files.rst:246
+#: ../files.rst:256
 msgid ""
 "Closing OpenShot cancels queued and running optimization jobs. Active jobs "
 "finish their current processing step before closing, and unfinished preview "
 "files are removed."
 msgstr "關閉 OpenShot 會取消排隊和正在進行的優化工作。正在執行的工作會先完成當前處理步驟後再關閉，未完成的預覽檔案會被移除。"
 
-#: ../doc/files.rst:250
+#: ../files.rst:260
 msgid "Optimization status"
 msgstr "優化狀態"
 
-#: ../doc/files.rst:251
+#: ../files.rst:261
 msgid ""
 "Hover over a file in Project Files to see its filename followed by a brief "
 "status:"
 msgstr "將滑鼠懸停於專案檔案中的檔案上，即可看到檔名及簡短狀態："
 
-#: ../doc/files.rst:257
+#: ../files.rst:267
 msgid "Tooltip status"
 msgstr "工具提示狀態"
 
-#: ../doc/files.rst:258
+#: ../files.rst:268
 msgid "Meaning"
 msgstr "含義"
 
-#: ../doc/files.rst:259
+#: ../files.rst:269
 msgid "Queued for optimization"
 msgstr "排隊等待優化"
 
-#: ../doc/files.rst:260
+#: ../files.rst:270
 msgid "Waiting for an available optimization job slot."
 msgstr "等待可用的優化工作槽位。"
 
-#: ../doc/files.rst:261
+#: ../files.rst:271
 msgid "Optimizing for smoother playback — 35%"
 msgstr "優化中以提升播放流暢度 — 35%"
 
-#: ../doc/files.rst:262
+#: ../files.rst:272
 msgid "Creating a preview copy. The percentage shows progress."
 msgstr "正在建立預覽副本。百分比顯示進度。"
 
-#: ../doc/files.rst:263
+#: ../files.rst:273
 msgid "Optimized for smoother playback"
 msgstr "已優化以提升播放流暢度"
 
-#: ../doc/files.rst:264
+#: ../files.rst:274
 msgid "The preview copy is ready to use."
 msgstr "預覽副本已準備好使用。"
 
-#: ../doc/files.rst:265
+#: ../files.rst:275
 msgid "Canceling optimization"
 msgstr "取消優化中"
 
-#: ../doc/files.rst:266
+#: ../files.rst:276
 msgid "Stopping the current job and cleaning up the unfinished copy."
 msgstr "停止當前工作並清理未完成的副本。"
 
-#: ../doc/files.rst:267
+#: ../files.rst:277
 msgid "Optimized preview missing"
 msgstr "缺少優化預覽"
 
-#: ../doc/files.rst:268
+#: ../files.rst:278
 msgid ""
 "The linked preview copy cannot be found. Recreate it with Optimize Video or "
 "link an existing copy."
 msgstr "找不到連結的預覽副本。請使用「優化影片」重新建立，或連結現有副本。"
 
-#: ../doc/files.rst:270
+#: ../files.rst:280
 msgid ""
 "To stop a queued or running job, right-click the file and choose "
 ":menuselection:`Optimize --> Cancel`. Canceling a job does not turn off "
 ":menuselection:`File --> Auto-Optimize` for later imports."
 msgstr ""
-"要停止排隊或正在執行的工作，請右鍵點擊檔案並選擇 :menuselection:`優化 --> 取消`\\ 。取消工作不會關閉 "
-":menuselection:`檔案 --> 自動優化`\\ ，後續匯入仍會自動優化。"
+"要停止排隊或正在執行的工作，請右鍵點擊檔案並選擇 :menuselection:`優化 --> 取消` \\ 。取消工作不會關閉 "
+":menuselection:`檔案 --> 自動優化` \\ ，後續匯入仍會自動優化。"
 
-#: ../doc/files.rst:275
+#: ../files.rst:285
 msgid "Manual optimization"
 msgstr "手動優化"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:276
+#: ../files.rst:286
 msgid ""
 "For video files, the file context menu includes an :guilabel:`Optimize` "
 "submenu. This feature creates or links smaller preview copies of your source"
@@ -709,34 +730,34 @@ msgstr ""
 "子選單。此功能會建立或連結較小的預覽副本，能改善較慢系統或高解析度影片的播放與拖曳。優化還會預先載入縮圖，進一步提升在時間軸放大時的編輯流暢度。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:281
+#: ../files.rst:291
 msgid "The :guilabel:`Optimize` submenu contains these actions:"
 msgstr ":guilabel:`優化` 子選單包含以下操作："
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:287
+#: ../files.rst:297
 msgid "Action"
 msgstr "操作"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:289
+#: ../files.rst:299
 msgid "Optimize Video"
 msgstr "優化影片"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:290
+#: ../files.rst:300
 msgid ""
 "Create an optimized preview file for each selected video file. OpenShot "
 "stores these files in the project's ``optimized`` assets folder."
 msgstr "為每個所選影片檔案建立優化的預覽檔案。OpenShot 將這些檔案儲存在專案的 ``optimized`` 資產資料夾中。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:291
+#: ../files.rst:301
 msgid "Link to Existing..."
 msgstr "連結至現有檔案..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:292
+#: ../files.rst:302
 msgid ""
 "Choose a folder containing already-created optimized files and link the best"
 " matching files to the selected source clips. This supports common proxy "
@@ -746,31 +767,31 @@ msgstr ""
 "選擇一個包含已建立優化檔案的資料夾，並將最佳匹配的檔案連結到所選的原始剪輯。此功能支援常見的代理命名樣式、已知代理後綴、檔案 ID 後綴及副檔名變更。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:293
+#: ../files.rst:303
 msgid "Unlink"
 msgstr "取消連結"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:294
+#: ../files.rst:304
 msgid ""
 "Remove the optimized preview link from the selected file without deleting "
 "the optimized file from disk."
 msgstr "從所選檔案移除優化預覽連結，但不刪除磁碟上的優化檔案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:295
+#: ../files.rst:305
 msgid "Delete & Unlink"
 msgstr "刪除並取消連結"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:296
+#: ../files.rst:306
 msgid ""
 "Delete the linked optimized file from disk, then remove the link from the "
 "selected file."
 msgstr "從磁碟刪除已連結的優化檔案，然後從所選檔案移除連結。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:298
+#: ../files.rst:308
 msgid ""
 "When optimization is in progress, the submenu changes to a single "
 ":guilabel:`Cancel` action for the selected file(s). Optimized preview files "
@@ -780,7 +801,7 @@ msgstr ""
 "當優化進行中，子選單會變成針對所選檔案的單一 :guilabel:`取消` 操作。優化的預覽檔案僅用於編輯和預覽播放，最終匯出仍會使用原始檔案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:301
+#: ../files.rst:311
 msgid ""
 "When you use :guilabel:`Link to Existing...`, OpenShot tries to match each "
 "selected source clip to an existing optimized file in a safe order. It first"
@@ -793,14 +814,14 @@ msgid ""
 "ID, such as ``F1.mp4``."
 msgstr ""
 "當您使用 :guilabel:`連結至現有檔案...` 時，OpenShot "
-"會以安全順序嘗試將每個所選原始剪輯與現有優化檔案匹配。它會先尋找相同基底檔名但不同影片副檔名的檔案，接著尋找常見的代理風格名稱，如 "
-"``_proxy``\\ 、\\ ``_preview``\\ 、\\ ``_optimized``\\ 、\\ ``_lowres``\\ "
-"，解析度標籤如 ``_720p`` 或 ``_1080p``\\ ，以及攝影機/編輯器風格變體如 ``_p``\\ 。它也支援在已知代理後綴後加上 "
-"OpenShot 檔案 ID 的名稱，例如 ``clip001_proxy_F1.mp4``\\ ，並且仍能匹配僅以檔案 ID 命名的檔案，如 "
-"``F1.mp4``\\ 。"
+"會以安全順序嘗試將每個所選原始剪輯與現有優化檔案匹配。它會先尋找相同基底檔名但不同影片副檔名的檔案，接著尋找常見的代理風格名稱，如 ``_proxy``"
+" \\ 、\\ ``_preview`` \\ 、\\ ``_optimized`` \\ 、\\ ``_lowres`` \\ ，解析度標籤如 "
+"``_720p`` 或 ``_1080p`` \\ ，以及攝影機/編輯器風格變體如 ``_p`` \\ 。它也支援在已知代理後綴後加上 OpenShot"
+" 檔案 ID 的名稱，例如 ``clip001_proxy_F1.mp4`` \\ ，並且仍能匹配僅以檔案 ID 命名的檔案，如 ``F1.mp4`` "
+"\\ 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:308
+#: ../files.rst:318
 msgid ""
 "Best practice when bringing your own optimized files is to keep the same "
 "base filename as the source clip and add a clear proxy-style suffix, for "
@@ -811,11 +832,11 @@ msgid ""
 " proxy naming patterns."
 msgstr ""
 "自行提供優化檔案的最佳做法是保持與原始剪輯相同的基底檔名，並加上明確的代理風格後綴，例如 ``clip001_proxy.mp4`` 或 "
-"``clip001_proxy.mov``\\ 。若需避免檔名衝突，可在代理後綴後附加 OpenShot 檔案 ID，例如 "
-"``clip001_proxy_F1.mp4``\\ 。避免使用無關的後綴如 ``_final`` 或 ``_reviewcopy``\\ ，因為 "
+"``clip001_proxy.mov`` \\ 。若需避免檔名衝突，可在代理後綴後附加 OpenShot 檔案 ID，例如 "
+"``clip001_proxy_F1.mp4`` \\ 。避免使用無關的後綴如 ``_final`` 或 ``_reviewcopy`` \\ ，因為 "
 "OpenShot 不會將其視為安全的代理命名模式。"
 
-#: ../doc/files.rst:317
+#: ../files.rst:327
 msgid ""
 "Use **Split File** to choose the parts of a longer recording you want to "
 "work with. Right click a file in **Project Files** and choose "
@@ -823,17 +844,17 @@ msgid ""
 "optional name, and click :guilabel:`Create`. Adjust the markers and repeat "
 "to prepare as many segments as you need."
 msgstr ""
-"使用 **分割檔案** 來選擇您想處理的較長錄影片段。在 **專案檔案** 中右鍵點擊檔案，選擇 :guilabel:`分割檔案`\\ "
-"。選擇片段的開始和結束，給予可選名稱，然後點擊 :guilabel:`建立`\\ 。調整標記並重複此操作，以準備所需的多個片段。"
+"使用 **分割檔案** 來選擇您想處理的較長錄影片段。在 **專案檔案** 中右鍵點擊檔案，選擇 :guilabel:`分割檔案` \\ "
+"。選擇片段的開始和結束，給予可選名稱，然後點擊 :guilabel:`建立` \\ 。調整標記並重複此操作，以準備所需的多個片段。"
 
-#: ../doc/files.rst:322
+#: ../files.rst:332
 msgid ""
 "Each segment appears in Project Files and can be added to the timeline like "
 "any other file. The segments all use the original media on disk, so you can "
 "prepare them without making extra copies of the recording."
 msgstr "每個片段都會出現在專案檔案中，並可像其他檔案一樣加入時間軸。這些片段皆使用磁碟上的原始媒體，因此您可以準備它們而無需製作錄影的額外副本。"
 
-#: ../doc/files.rst:325
+#: ../files.rst:335
 msgid ""
 "When you add a segment to the timeline, OpenShot gives its properties "
 "starting keyframes at the segment's beginning. For example, with "
@@ -844,14 +865,14 @@ msgstr ""
 "當您將片段加入時間軸時，OpenShot 會將其屬性的起始關鍵影格設在片段的開始處。例如，啟用 :ref:`auto_keyframes_ref` "
 "後，您可以移動到結尾並改變旋轉，使其在該片段長度內旋轉。動畫從您選擇使用的部分開始。"
 
-#: ../doc/files.rst:329
+#: ../files.rst:339
 msgid ""
 "If you have already animated a timeline clip, slicing it preserves that "
 "animation through the cut. Split File is useful for choosing your segments "
 "before you begin that work."
 msgstr "如果您已對時間軸剪輯進行動畫處理，切割它會保留該動畫。分割檔案功能適合在開始動畫工作前選擇片段。"
 
-#: ../doc/files.rst:332
+#: ../files.rst:342
 msgid ""
 "Preview an existing split-file entry to adjust its saved IN/OUT range. The "
 "ruler includes the surrounding footage, allowing you to extend the range "
@@ -859,14 +880,14 @@ msgid ""
 msgstr "預覽現有的分割檔案條目以調整其儲存的進入/退出範圍。尺規包含周圍的畫面，讓您可以在不重新匯入來源的情況下再次延長範圍。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:336
+#: ../files.rst:346
 msgid ""
 "Please refer to the section :ref:`clips_cutting_slicing_ref` for more ways "
 "to cut and slice clips directly in the timeline."
 msgstr "請參考章節 :ref:`clips_cutting_slicing_ref` 以了解更多直接在時間軸中剪輯和切割片段的方法。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:340
+#: ../files.rst:350
 msgid ""
 "If you want your split file segments available outside of your OpenShot "
 "project, or want to copy all your video assets to one place, you can do this"
@@ -880,7 +901,7 @@ msgstr ""
 "。在出現的對話框中，選擇目標資料夾，然後點擊 :guilabel:` 匯出` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:345
+#: ../files.rst:355
 msgid ""
 "NOTE: This will export each file or file segment using its **original video "
 "profile** (width, height, framerate, aspect ratio, etc...). It also supports"
@@ -893,7 +914,7 @@ msgstr ""
 "（如上所述）。例如，如果您將一個長影片檔分割成多個不同片段（並命名），現在可以將所有片段匯出為獨立的影片檔（使用原始檔案的影片設定檔）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:352
+#: ../files.rst:362
 msgid ""
 "In certain cases, you might need to add many files to the timeline at the "
 "same time. For example, a photo slideshow, or a large number of short video "
@@ -904,119 +925,119 @@ msgstr ""
 "對話框可以自動化此任務。首先，選取所有要加入的檔案，右鍵點擊，然後選擇加入時間軸。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:362 ../doc/files.rst:386
+#: ../files.rst:372 ../files.rst:396
 msgid "#"
 msgstr "編號"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:362 ../doc/files.rst:386
+#: ../files.rst:372 ../files.rst:396
 msgid "Name"
 msgstr "名稱"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:364 ../doc/files.rst:388
+#: ../files.rst:374 ../files.rst:398
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:364
+#: ../files.rst:374
 msgid "Selected Files"
 msgstr "已選取的檔案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:364
+#: ../files.rst:374
 msgid "The list of selected files that need to be added to the timeline"
 msgstr "需要加入時間軸的已選取檔案清單"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:365 ../doc/files.rst:389
+#: ../files.rst:375 ../files.rst:399
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:365
+#: ../files.rst:375
 msgid "Order of Files"
 msgstr "檔案順序"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:365
+#: ../files.rst:375
 msgid ""
 "Use these buttons to reorder the list of files (move up, move down, "
 "randomize, remove)"
 msgstr "使用這些按鈕重新排序檔案清單（上移、下移、隨機、移除）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:366
+#: ../files.rst:376
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:366
+#: ../files.rst:376
 msgid "Timeline Position"
 msgstr "時間軸位置"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:366
+#: ../files.rst:376
 msgid ""
 "Choose the starting position and track where these files need to be inserted"
 " on the timeline"
 msgstr "選擇這些檔案要插入時間軸的起始位置和軌道"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:367
+#: ../files.rst:377
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:367
+#: ../files.rst:377
 msgid "Fade Options"
 msgstr "淡入淡出選項"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:367
+#: ../files.rst:377
 msgid ""
 "Fade in, fade out, both, or none (only affects the image, and not audio)"
 msgstr "淡入、淡出、兩者或無（僅影響影像，不影響音訊）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:368
+#: ../files.rst:378
 msgid "5"
 msgstr "5"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:368
+#: ../files.rst:378
 msgid "Zoom Options"
 msgstr "縮放選項"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:368
+#: ../files.rst:378
 msgid "Zoom in, zoom out, or none"
 msgstr "放大、縮小或無"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:369
+#: ../files.rst:379
 msgid "6"
 msgstr "6"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:369
+#: ../files.rst:379
 msgid "Transitions"
 msgstr "轉場"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:369
+#: ../files.rst:379
 msgid ""
 "Choose a specific transition to use between files, random, or none (only "
 "affects the image, and not the audio)"
 msgstr "選擇檔案間使用的特定轉場、隨機或無（僅影響影像，不影響音訊）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:375
+#: ../files.rst:385
 msgid "Properties"
 msgstr "屬性"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:376
+#: ../files.rst:386
 msgid ""
 "To view the properties of any imported file in your video project, right "
 "click on the file, and choose **File Properties**. This will launch the file"
@@ -1028,30 +1049,30 @@ msgstr ""
 "。這將開啟檔案屬性對話框，顯示媒體檔案的資訊。對於某些類型的影像（例如影像序列），您也可以在此對話框調整幀率。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:388
+#: ../files.rst:398
 msgid ""
 "Select an image sequence in the **Project Files** panel, right click and "
 "choose **File Properties**"
 msgstr "在 **專案檔案** 面板中選擇影像序列，右鍵點擊並選擇 **檔案屬性**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:389
+#: ../files.rst:399
 msgid "Frame Rate"
 msgstr "幀率"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:389
+#: ../files.rst:399
 msgid ""
 "For image sequences, you can also adjust the frame rate of the animation"
 msgstr "對於影像序列，您也可以調整動畫的幀率"
 
-#: ../doc/files.rst:398
+#: ../files.rst:408
 msgid ""
 "Removing an entry from **Project Files** does not delete the source media "
 "from disk."
 msgstr "從 **專案檔案** 中移除條目不會刪除磁碟上的原始媒體。"
 
-#: ../doc/files.rst:400
+#: ../files.rst:410
 msgid ""
 "You can import the file again whenever you need it. For example, after "
 "preparing several :ref:`Split File segments <split_clip_ref>` and removing "
@@ -1064,12 +1085,12 @@ msgstr ""
 "並從專案檔案中移除原始檔案後，您可能想使用錄製的不同部分。再次匯入它以處理整個錄製；您現有的片段將保持不變。如果原始檔案已存在於專案檔案中，再次匯入會選取它。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:408
+#: ../files.rst:418
 msgid "Project Assets Folder"
 msgstr "專案資產資料夾"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:409
+#: ../files.rst:419
 msgid ""
 "OpenShot creates and uses a few **temporary working folders** while you "
 "edit. These live under ``.openshot_qt/`` in your user profile and hold "
@@ -1079,45 +1100,45 @@ msgstr ""
 " OpenShot 為您產生的專案專用檔案："
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:412
+#: ../files.rst:422
 msgid ""
 "``.openshot_qt/blender/`` - Blender animation renders created by the "
 "Animated Title dialog"
 msgstr "``.openshot_qt/blender/`` - 由動畫標題對話框產生的 Blender 動畫渲染檔"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:413
+#: ../files.rst:423
 msgid "``.openshot_qt/title/`` - SVG title files created by the Title dialog"
 msgstr "``.openshot_qt/title/`` - 由標題對話框產生的 SVG 標題檔"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:414
+#: ../files.rst:424
 msgid ""
 "``.openshot_qt/thumbnail/`` - Thumbnails generated for Project Files and "
 "Timeline"
 msgstr "``.openshot_qt/thumbnail/`` - 為專案檔案和時間軸產生的縮圖"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:415
+#: ../files.rst:425
 msgid ""
 "``.openshot_qt/clipboard/`` - Media created from clipboard pastes (images, "
 "audio, or video that must be saved to disk first)"
 msgstr "``.openshot_qt/clipboard/`` - 從剪貼簿貼上產生的媒體（影像、音訊或影片，必須先儲存到磁碟）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:416
+#: ../files.rst:426
 msgid ""
 "``.openshot_qt/optimized/`` - Optimized preview files created for smoother "
 "editing"
 msgstr "``.openshot_qt/optimized/`` - 為更流暢的編輯而建立的優化預覽檔案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:417
+#: ../files.rst:427
 msgid "``.openshot_qt/protobuf_data`` - Tracking and object detection data"
 msgstr "``.openshot_qt/protobuf_data`` - 追蹤與物件偵測資料"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:419
+#: ../files.rst:429
 msgid ""
 "When you choose **File→Save As**, OpenShot copies these folders into your "
 "project directory, inside a single folder named ``PROJECTNAME_Assets``. For "
@@ -1130,21 +1151,19 @@ msgstr ""
 "``MyProject_Assets/optimized`` 則包含與專案連結的任何優化預覽檔案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:423
-#, fuzzy
+#: ../files.rst:433
 msgid ""
 "As part of this process, all paths inside your ``*.osp`` project file are "
 "updated to be **relative** to your project folder."
-msgstr ""
-"在此過程中，您的 ``*.osp`` 專案檔內的所有路徑都會更新為相對於您的專案資料夾。這讓所有內容都自成一體，且易於移動或備份為單一資料夾。"
+msgstr "在此過程中，您的 ``*.osp`` 專案檔案內的所有路徑都會更新為相對於您的專案資料夾的 **相對路徑**。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:426
+#: ../files.rst:436
 msgid "Missing Files"
 msgstr "遺失的檔案"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:428
+#: ../files.rst:438
 msgid ""
 "When you create and save a project in OpenShot, any files imported into the "
 "software (such as videos, audio, and images) must remain accessible "
@@ -1157,7 +1176,7 @@ msgstr ""
 "中建立並儲存專案時，任何匯入軟體的檔案（例如影片、音訊和圖片）必須在專案期間保持可存取。這表示這些匯入的檔案不應被重新命名、刪除或移動到不同的資料夾。此外，這些檔案所在的完整路徑也不應被重新命名。此原則同樣適用於其他影片編輯軟體。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:433
+#: ../files.rst:443
 msgid ""
 "For example, users might move or delete folders, unplug their USB devices, "
 "or move or delete their project files. Any of these examples cause a "
@@ -1170,7 +1189,7 @@ msgstr ""
 "訊息，OpenShot 會提示您定位遺失檔案的資料夾。根據您加入專案的檔案數量，OpenShot 可能會多次提示您尋找遺失的檔案。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:437
+#: ../files.rst:447
 msgid ""
 "When OpenShot saves a project, all file paths are converted to **relative** "
 "file paths. As long as you keep all assets organized in the same parent "
@@ -1182,7 +1201,7 @@ msgstr ""
 "專案檔），就能移動專案資料夾而不會觸發任何遺失檔案的提示。您甚至可以將自包含的專案資料夾移動到另一台電腦，且不會有任何問題。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:441
+#: ../files.rst:451
 msgid ""
 "Everyone has their unique way of organizing files, and it's crucial to "
 "remember not to make changes to file paths, rename files, or delete files "

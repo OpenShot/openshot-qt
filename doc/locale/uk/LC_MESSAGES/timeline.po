@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/timeline.rst:23
+#: ../timeline.rst:23
 msgid "Timeline"
 msgstr "Монтажний стіл"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:25
+#: ../timeline.rst:25
 msgid ""
 "The timeline is where your video comes together. You arrange clips, trim "
 "them, layer visuals, and make timing decisions here. If you are new to "
@@ -37,7 +37,7 @@ msgstr ""
 " ви новачок у монтажі, уявіть хронологію як просту історію зліва направо: "
 "ранні моменти зліва, пізні — справа."
 
-#: ../doc/timeline.rst:32
+#: ../timeline.rst:32
 msgid ""
 "If you are just getting started, read :ref:`quick_tutorial_ref` first, then "
 "come back here for more detail. For a labeled breakdown of toolbar controls,"
@@ -56,42 +56,42 @@ msgstr ""
 "цільовій доріжці."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:40
+#: ../timeline.rst:40
 msgid "Timeline Basics"
 msgstr "Основи хронології"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:42
+#: ../timeline.rst:42
 msgid "These terms are used often in this guide:"
 msgstr "Ці терміни часто використовуються в цьому посібнику:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:48
+#: ../timeline.rst:48
 msgid "Term"
 msgstr "Термін"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:48
+#: ../timeline.rst:48
 msgid "Meaning"
 msgstr "Значення"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:50
+#: ../timeline.rst:50
 msgid "Playhead"
 msgstr "Індикатор відтворення"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:50
+#: ../timeline.rst:50
 msgid "The red line that shows your current time position."
 msgstr "Червона лінія, що показує вашу поточну позицію за часом."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:51
+#: ../timeline.rst:51
 msgid "Track"
 msgstr "Доріжка"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:51
+#: ../timeline.rst:51
 msgid ""
 "A horizontal layer that holds clips (top tracks appear above lower tracks)."
 msgstr ""
@@ -99,56 +99,56 @@ msgstr ""
 "нижніми)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:52
+#: ../timeline.rst:52
 msgid "Clip"
 msgstr "Кліп"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:52
+#: ../timeline.rst:52
 msgid "A video, audio, or image item placed on a track."
 msgstr "Відео-, аудіо- або зображення, розміщене на доріжці."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:53
+#: ../timeline.rst:53
 msgid "Transition"
 msgstr "Переход"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:53
+#: ../timeline.rst:53
 msgid "A blend between two overlapping clips."
 msgstr "Змішування між двома перекриваючимися кліпами."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:54
+#: ../timeline.rst:54
 msgid "Marker"
 msgstr "Маркер"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:54
+#: ../timeline.rst:54
 msgid "A saved point in time you can jump back to quickly."
 msgstr "Збережена точка в часі, до якої можна швидко повернутися."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:55
+#: ../timeline.rst:55
 msgid "Keyframe"
 msgstr "Ключовий кадр"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:55
+#: ../timeline.rst:55
 msgid "A saved value at a point in time (used for animation)."
 msgstr ""
 "Збережене значення в певний момент часу (використовується для анімації)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:58
+#: ../timeline.rst:58
 msgid "For a full glossary, see :ref:`glossary_ref`."
 msgstr "Повний глосарій дивіться у :ref:`glossary_ref`."
 
-#: ../doc/timeline.rst:61
+#: ../timeline.rst:61
 msgid "Current Timecode"
 msgstr "Поточний таймкод"
 
-#: ../doc/timeline.rst:63
+#: ../timeline.rst:63
 msgid ""
 "The current timecode appears at the left side of the timeline ruler and "
 "shows the playhead's exact position. Click the timecode, enter a new value, "
@@ -158,7 +158,7 @@ msgstr ""
 "точне положення індикатора відтворення. Натисніть на таймкод, введіть нове "
 "значення та натисніть :kbd:`Enter`, щоб перемістити індикатор на цей кадр."
 
-#: ../doc/timeline.rst:67
+#: ../timeline.rst:67
 msgid ""
 "Clear the field or enter ``0`` to jump to the start of the timeline. Press "
 ":kbd:`Up` or :kbd:`Down` to step the selected timecode segment; hold "
@@ -172,37 +172,37 @@ msgstr ""
 ":kbd:`Esc`, щоб скасувати."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:73
+#: ../timeline.rst:73
 msgid "Common Timeline Tasks"
 msgstr "Поширені завдання з хронологією"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:75
+#: ../timeline.rst:75
 msgid "Most editing sessions follow a similar flow:"
 msgstr "Більшість сесій монтажу проходять за схожим сценарієм:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:77
+#: ../timeline.rst:77
 msgid "Add media to the project using :ref:`import_files_ref`."
 msgstr "Додайте медіафайли до проєкту за допомогою :ref:`import_files_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:78
+#: ../timeline.rst:78
 msgid "Drag files from the project panel onto timeline tracks."
 msgstr "Перетягніть файли з панелі проєкту на доріжки хронології."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:79
+#: ../timeline.rst:79
 msgid "Trim clip edges to remove extra content."
 msgstr "Обріжте краї кліпів, щоб видалити зайвий вміст."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:80
+#: ../timeline.rst:80
 msgid "Move clips into order and stack tracks to build your scene."
 msgstr "Впорядкуйте кліпи та накладайте доріжки, щоб створити вашу сцену."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:81
+#: ../timeline.rst:81
 msgid ""
 "Add transitions and effects where needed (:ref:`transitions_ref`, "
 ":ref:`effects_ref`)."
@@ -211,12 +211,12 @@ msgstr ""
 ":ref:`effects_ref`)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:82
+#: ../timeline.rst:82
 msgid "Preview and adjust timing (:ref:`playback_ref`)."
 msgstr "Переглядайте та коригуйте час відтворення (:ref:`playback_ref`)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:84
+#: ../timeline.rst:84
 msgid ""
 "Clip trimming, slicing, and clip context menu actions are covered in detail "
 "in :ref:`clips_ref`."
@@ -225,27 +225,27 @@ msgstr ""
 "описані в :ref:`clips_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:87
+#: ../timeline.rst:87
 msgid "Selecting Clips and Transitions"
 msgstr "Вибір кліпів і переходів"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:89
+#: ../timeline.rst:89
 msgid "Selection is one of the most important timeline skills:"
 msgstr "Вибір — одна з найважливіших навичок роботи з хронологією:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:91
+#: ../timeline.rst:91
 msgid "Click an item to select it."
 msgstr "Клацніть на елемент, щоб вибрати його."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:92
+#: ../timeline.rst:92
 msgid ":kbd:`Ctrl+Click` adds or removes items from selection."
 msgstr ":kbd:`Ctrl+Click` додає або видаляє елементи з вибору."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:93
+#: ../timeline.rst:93
 msgid ""
 ":kbd:`Shift+Click` selects a range between your anchor item and the clicked "
 "item."
@@ -254,12 +254,12 @@ msgstr ""
 "елементом."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:94
+#: ../timeline.rst:94
 msgid ":kbd:`Ctrl+Shift+Click` adds that range to your current selection."
 msgstr ":kbd:`Ctrl+Shift+Click` додає цей діапазон до поточного вибору."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:95
+#: ../timeline.rst:95
 msgid ""
 ":kbd:`Alt+Click` ripple-selects from the clicked item to the end of the "
 "track."
@@ -267,22 +267,22 @@ msgstr ""
 ":kbd:`Alt+Click` вибирає хвилею від клацнутого елемента до кінця доріжки."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:96
+#: ../timeline.rst:96
 msgid "Drag an empty-area selection box to select multiple items."
 msgstr ""
 "Перетягніть рамку вибору по порожній області, щоб вибрати кілька елементів."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:98
+#: ../timeline.rst:98
 msgid "See :ref:`clips_ref` for the full list and examples."
 msgstr "Повний список і приклади дивіться у :ref:`clips_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:101
+#: ../timeline.rst:101
 msgid "Timeline Toolbar and Zoom"
 msgstr "Панель інструментів хронології та масштабування"
 
-#: ../doc/timeline.rst:103
+#: ../timeline.rst:103
 msgid ""
 "The timeline toolbar helps with common navigation and editing actions "
 "(snapping, auto keyframes, retime, razor, markers, centering, and zoom)."
@@ -291,7 +291,7 @@ msgstr ""
 "редагування (прив’язка, автоматичні ключові кадри, зміна часу, лезо, "
 "маркери, центрування та масштабування)."
 
-#: ../doc/timeline.rst:106
+#: ../timeline.rst:106
 msgid ""
 "Use the diamond button to turn :ref:`auto_keyframes_ref` on or off. Leave it"
 " on to build animations as you edit, or turn it off to adjust existing "
@@ -302,7 +302,7 @@ msgstr ""
 "під час редагування, або вимкніть, щоб коригувати існуючі значення без "
 "додавання ключових кадрів."
 
-#: ../doc/timeline.rst:109
+#: ../timeline.rst:109
 msgid ""
 "The :ref:`razor_tool_ref` shows a cut guide and timecode over the target "
 "clip. While paused, hovering also previews the cut frame without moving the "
@@ -318,7 +318,7 @@ msgstr ""
 "інші редагування на часовій шкалі."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:115
+#: ../timeline.rst:115
 msgid ""
 "Tip: If timeline editing feels crowded, zoom in with the timeline slider to "
 "make small clip adjustments easier."
@@ -327,7 +327,7 @@ msgstr ""
 " допомогою повзунка, щоб легше було робити дрібні коригування кліпів."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:118
+#: ../timeline.rst:118
 msgid ""
 "You can also zoom the timeline with :kbd:`Ctrl+Scroll Wheel`. On the QWidget"
 " timeline, hold :kbd:`Ctrl` and drag with the middle mouse button for smooth"
@@ -338,32 +338,32 @@ msgstr ""
 "середньою кнопкою миші для плавного масштабування."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:123
+#: ../timeline.rst:123
 msgid "Tracks, Locking, and Inserting"
 msgstr "Доріжки, блокування та вставка"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:125
+#: ../timeline.rst:125
 msgid "Tracks help organize your edit. A common setup is:"
 msgstr "Доріжки допомагають організувати монтаж. Звичайна структура така:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:127
+#: ../timeline.rst:127
 msgid "Top tracks: titles, overlays, logos, picture-in-picture"
 msgstr "Верхні доріжки: заголовки, накладки, логотипи, картинка в картинці"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:128
+#: ../timeline.rst:128
 msgid "Middle tracks: main video content"
 msgstr "Середні доріжки: основний відеоконтент"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:129
+#: ../timeline.rst:129
 msgid "Lower tracks: music and sound effects"
 msgstr "Нижні доріжки: музика та звукові ефекти"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:131
+#: ../timeline.rst:131
 msgid ""
 "You can lock tracks to protect them from accidental edits and use "
 "insert/ripple editing when you need later clips to move automatically."
@@ -373,7 +373,7 @@ msgstr ""
 "кліпи рухалися автоматично."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:134
+#: ../timeline.rst:134
 msgid ""
 "For track layout basics, see :ref:`tracks_ref`. For detailed clip editing "
 "behavior, see :ref:`clips_cutting_slicing_ref`."
@@ -381,7 +381,7 @@ msgstr ""
 "Основи розташування доріжок дивіться у :ref:`tracks_ref`. Детальніше про "
 "редагування кліпів — у :ref:`clips_cutting_slicing_ref`."
 
-#: ../doc/timeline.rst:138
+#: ../timeline.rst:138
 msgid ""
 "For projects with many layers, choose **Minimal** or **Compact** under "
 "**Preferences → Timeline → Track Size** to see more tracks with less "
@@ -397,12 +397,12 @@ msgstr ""
 ":ref:`preferences_track_size_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:145
+#: ../timeline.rst:145
 msgid "Keyframes in the Timeline"
 msgstr "Ключові кадри в хронології"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:147
+#: ../timeline.rst:147
 msgid ""
 "Keyframes let you change values over time, such as position, scale, "
 "rotation, opacity, and effect settings."
@@ -411,7 +411,7 @@ msgstr ""
 "масштаб, обертання, прозорість і налаштування ефектів."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:150
+#: ../timeline.rst:150
 msgid ""
 "In the timeline keyframe panel, each row represents one animated property. "
 "You can:"
@@ -420,26 +420,26 @@ msgstr ""
 "властивість. Ви можете:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:152
+#: ../timeline.rst:152
 msgid "Add a keyframe row for a property"
 msgstr "Додати рядок ключових кадрів для властивості"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:153
+#: ../timeline.rst:153
 msgid "Insert new keyframes along the row"
 msgstr "Вставляти нові ключові кадри вздовж рядка"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:154
+#: ../timeline.rst:154
 msgid "Move keyframes to change timing"
 msgstr "Переміщувати ключові кадри для зміни часу"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:155
+#: ../timeline.rst:155
 msgid "Change interpolation to control motion style"
 msgstr "Змінювати інтерполяцію для керування стилем руху"
 
-#: ../doc/timeline.rst:157
+#: ../timeline.rst:157
 msgid ""
 "Single-click a keyframe on a clip or in the keyframe panel to select it and "
 "move the playhead to its frame. This leaves the Properties dock open or "
@@ -452,8 +452,36 @@ msgstr ""
 "клік по ключовому кадру або клацання правою кнопкою миші з вибором "
 ":guilabel:`Properties` відкриває панель."
 
+#: ../timeline.rst:162
+msgid ""
+"To select several keyframes on selected clips, drag a rectangle from empty "
+"space across the keyframe icons along the clip bottoms. Selected icons have "
+"an outline. Hold :kbd:`Ctrl` to add to the selection. Press :kbd:`Delete` to"
+" remove the selected keyframes while keeping the clips. Selection includes "
+"keys whose icons are hidden at the current zoom level. With a keyframe panel"
+" open, you can drag its selection rectangle upward through the clip-edge "
+"icons to select both levels together. Selecting an icon on the clip also "
+"selects the keyframes at that moment across all rows in the panel. The "
+"highlighted icons show which keyframes will be affected. Drag a selected "
+"clip-edge icon to move the selection together, or press :kbd:`Delete` to "
+"remove it. If your rectangle contains no keyframes, it selects clips and "
+"transitions instead."
+msgstr ""
+"Щоб вибрати кілька ключових кадрів на вибраних кліпах, перетягніть "
+"прямокутник з порожнього простору через іконки ключових кадрів уздовж "
+"нижньої частини кліпів. Вибрані іконки мають контур. Утримуйте :kbd:`Ctrl`, "
+"щоб додати до вибору. Натисніть :kbd:`Delete`, щоб видалити вибрані ключові "
+"кадри, залишаючи кліпи. Вибір включає ключі, іконки яких приховані на "
+"поточному рівні масштабування. Відкривши панель ключових кадрів, можна "
+"перетягнути прямокутник вибору вгору через іконки на краях кліпу, щоб "
+"вибрати обидва рівні разом. Вибір іконки на кліпі також вибирає ключові "
+"кадри в цей момент у всіх рядках панелі. Виділені іконки показують, які "
+"ключові кадри будуть змінені. Перетягніть вибрану іконку на краю кліпу, щоб "
+"перемістити вибір разом, або натисніть :kbd:`Delete`, щоб видалити її. Якщо "
+"ваш прямокутник не містить ключових кадрів, він вибирає кліпи та переходи."
+
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:162
+#: ../timeline.rst:174
 msgid ""
 "For keyframe concepts and animation examples, see :ref:`animation_ref`."
 msgstr ""
@@ -461,12 +489,12 @@ msgstr ""
 ":ref:`animation_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:165
+#: ../timeline.rst:177
 msgid "Next Steps"
 msgstr "Наступні кроки"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:167
+#: ../timeline.rst:179
 msgid ""
 "After you are comfortable with timeline basics, these sections are the best "
 "next reads:"
@@ -475,23 +503,23 @@ msgstr ""
 " для читання будуть:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:169
+#: ../timeline.rst:181
 msgid ":ref:`clips_ref` for trimming, slicing, and clip properties"
 msgstr ":ref:`clips_ref` для обрізання, розрізання та властивостей кліпів"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:170
+#: ../timeline.rst:182
 msgid ":ref:`effects_ref` for video/audio effects"
 msgstr ":ref:`effects_ref` для відео- та аудіоефектів"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:171
+#: ../timeline.rst:183
 msgid ":ref:`animation_ref` for keyframe animation workflows"
 msgstr ""
 ":ref:`animation_ref` для робочих процесів анімації з ключовими кадрами"
 
 # Translated with gpt-4.1-mini
-#: ../doc/timeline.rst:172
+#: ../timeline.rst:184
 msgid ":doc:`export` for creating your final video file"
 msgstr ":doc:`export` для створення вашого фінального відеофайлу"
 

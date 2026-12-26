@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: 2026-08-30 16:50-0500\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: ../doc/recording.rst:23
+#: ../recording.rst:23
 msgid "Recording"
 msgstr "Запись"
 
-#: ../doc/recording.rst:25
+#: ../recording.rst:25
 msgid ""
 "OpenShot can record a microphone, the desktop, and a webcam directly into "
 "the current project. You can enable one source or combine several in a "
@@ -36,7 +36,7 @@ msgstr ""
 "регулировку громкости микрофона, обрезку веб-камеры или редактирование "
 "захвата экрана отдельно."
 
-#: ../doc/recording.rst:29
+#: ../recording.rst:29
 msgid ""
 "Open the dedicated layout with :guilabel:`View → Recording View`, or show "
 "only the dock with :guilabel:`View → Docks → Recording`."
@@ -44,25 +44,25 @@ msgstr ""
 "Откройте специальный макет через :guilabel:`Вид → Режим записи` или покажите"
 " только панель через :guilabel:`Вид → Панели → Запись`."
 
-#: ../doc/recording.rst:-1
+#: ../recording.rst:-1
 msgid "OpenShot Recording View with the microphone source selected by default"
 msgstr "Режим записи OpenShot с выбранным по умолчанию источником микрофона"
 
-#: ../doc/recording.rst:36
+#: ../recording.rst:36
 msgid "Quick Start"
 msgstr "Быстрый старт"
 
-#: ../doc/recording.rst:38
+#: ../recording.rst:38
 msgid ""
 "Move the timeline playhead to the point where the recording should begin."
 msgstr ""
 "Переместите индикатор воспроизведения на таймлайне к точке начала записи."
 
-#: ../doc/recording.rst:39
+#: ../recording.rst:39
 msgid "Open :guilabel:`View → Recording View`."
 msgstr "Откройте :guilabel:`Вид → Режим записи`."
 
-#: ../doc/recording.rst:40
+#: ../recording.rst:40
 msgid ""
 "Enable :guilabel:`Mic`, :guilabel:`Screen`, :guilabel:`Webcam`, or any "
 "combination of them."
@@ -70,7 +70,7 @@ msgstr ""
 "Включите :guilabel:`Микрофон`, :guilabel:`Экран`, :guilabel:`Веб-камера` или"
 " любую их комбинацию."
 
-#: ../doc/recording.rst:41
+#: ../recording.rst:41
 msgid ""
 "Select the destination :guilabel:`Track`. Multiple sources use adjacent "
 "tracks automatically. Select :guilabel:`No Track` to add completed "
@@ -84,7 +84,7 @@ msgstr ""
 "превью или клипов на таймлайне. Решите, должен ли :guilabel:`Превью` на "
 "таймлайне воспроизводиться во время записи с микрофона или веб-камеры."
 
-#: ../doc/recording.rst:44
+#: ../recording.rst:44
 msgid ""
 "Open each source's :guilabel:`Advanced` section and verify its device and "
 "quality options."
@@ -92,7 +92,7 @@ msgstr ""
 "Откройте раздел :guilabel:`Дополнительно` каждого источника и проверьте "
 "настройки устройства и качества."
 
-#: ../doc/recording.rst:45
+#: ../recording.rst:45
 msgid ""
 "Click :guilabel:`Start Recording`. Perform the narration or action you want "
 "to capture."
@@ -100,7 +100,7 @@ msgstr ""
 "Нажмите :guilabel:`Начать запись`. Выполните озвучивание или действие, "
 "которое хотите записать."
 
-#: ../doc/recording.rst:46
+#: ../recording.rst:46
 msgid ""
 "Click :guilabel:`Stop Recording`, either in the dock or from the recording "
 "status control."
@@ -108,7 +108,7 @@ msgstr ""
 "Нажмите :guilabel:`Остановить запись` на панели или в контроле состояния "
 "записи."
 
-#: ../doc/recording.rst:47
+#: ../recording.rst:47
 msgid ""
 "Wait briefly while OpenShot finishes the files. They are imported into "
 ":guilabel:`Project Files` and, unless :guilabel:`No Track` is selected, "
@@ -118,11 +118,11 @@ msgstr ""
 "импортированы в :guilabel:`Файлы проекта` и, если не выбрано :guilabel:`Без "
 "дорожки`, размещены на таймлайне."
 
-#: ../doc/recording.rst:51
+#: ../recording.rst:51
 msgid "Quick Audio Commentary"
 msgstr "Быстрый аудиокомментарий"
 
-#: ../doc/recording.rst:53
+#: ../recording.rst:53
 msgid ""
 "To begin commentary at an existing clip, right-click the clip and choose "
 ":guilabel:`Audio → Record`. OpenShot moves the playhead to the clip's first "
@@ -140,11 +140,11 @@ msgstr ""
 "Полный режим :guilabel:`Вид → Режим записи` остаётся основным входом для "
 "записи экрана, веб-камеры, микрофона и их комбинаций."
 
-#: ../doc/recording.rst:60
+#: ../recording.rst:60
 msgid "Recording Sources"
 msgstr "Источники записи"
 
-#: ../doc/recording.rst:62
+#: ../recording.rst:62
 msgid ""
 "The source cards at the top of the dock can be enabled independently. An "
 "unavailable card indicates that the required device, operating-system "
@@ -154,76 +154,76 @@ msgstr ""
 "Недоступная карточка означает, что необходимое устройство, служба захвата "
 "операционной системы или функция libopenshot не обнаружены."
 
-#: ../doc/recording.rst:65
+#: ../recording.rst:65
 msgid "Recorded sources and outputs"
 msgstr "Записанные источники и выходы"
 
-#: ../doc/recording.rst:69 ../doc/recording.rst:107
+#: ../recording.rst:69 ../recording.rst:107
 msgid "Source"
 msgstr "Источник"
 
-#: ../doc/recording.rst:70
+#: ../recording.rst:70
 msgid "Recorded File"
 msgstr "Записанный файл"
 
-#: ../doc/recording.rst:71
+#: ../recording.rst:71
 msgid "Audio"
 msgstr "Аудио"
 
-#: ../doc/recording.rst:72
+#: ../recording.rst:72
 msgid "Typical Use"
 msgstr "Типичное использование"
 
-#: ../doc/recording.rst:73 ../doc/recording.rst:111 ../doc/recording.rst:272
+#: ../recording.rst:73 ../recording.rst:111 ../recording.rst:272
 msgid "Mic"
 msgstr "Микрофон"
 
-#: ../doc/recording.rst:74
+#: ../recording.rst:74
 msgid "``Mic-<timestamp>``"
 msgstr "``Mic-<timestamp>``"
 
-#: ../doc/recording.rst:75
+#: ../recording.rst:75
 msgid "Microphone only"
 msgstr "Только микрофон"
 
-#: ../doc/recording.rst:76
+#: ../recording.rst:76
 msgid "Narration, voice-over, commentary, or interviews."
 msgstr "Озвучивание, закадровый голос, комментарии или интервью."
 
-#: ../doc/recording.rst:77 ../doc/recording.rst:110 ../doc/recording.rst:194
-#: ../doc/recording.rst:275
+#: ../recording.rst:77 ../recording.rst:110 ../recording.rst:194
+#: ../recording.rst:275
 msgid "Screen"
 msgstr "Экран"
 
-#: ../doc/recording.rst:78
+#: ../recording.rst:78
 msgid "``Screen-<timestamp>.mp4``"
 msgstr "``Screen-<timestamp>.mp4``"
 
-#: ../doc/recording.rst:79
+#: ../recording.rst:79
 msgid "Optional system audio"
 msgstr "Опциональный системный звук"
 
-#: ../doc/recording.rst:80
+#: ../recording.rst:80
 msgid "Tutorials, demonstrations, presentations, or games."
 msgstr "Обучающие видео, демонстрации, презентации или игры."
 
-#: ../doc/recording.rst:81 ../doc/recording.rst:109
+#: ../recording.rst:81 ../recording.rst:109
 msgid "Webcam"
 msgstr "Веб-камера"
 
-#: ../doc/recording.rst:82
+#: ../recording.rst:82
 msgid "``Webcam-<timestamp>.mp4``"
 msgstr "``Webcam-<timestamp>.mp4``"
 
-#: ../doc/recording.rst:83
+#: ../recording.rst:83
 msgid "No audio"
 msgstr "Без звука"
 
-#: ../doc/recording.rst:84
+#: ../recording.rst:84
 msgid "Presenter video or a picture-in-picture camera."
 msgstr "Видео ведущего или камера «картинка в картинке»."
 
-#: ../doc/recording.rst:86
+#: ../recording.rst:86
 msgid ""
 "When Mic and Screen are enabled together, microphone audio is kept in its "
 "own file while system audio is embedded in the screen video. This separation"
@@ -238,11 +238,11 @@ msgstr ""
 "редактировании. Видео с веб-камеры не содержит звука, что предотвращает "
 "дублирование микрофонной дорожки и эхо."
 
-#: ../doc/recording.rst:91
+#: ../recording.rst:91
 msgid "Live Feedback and Timeline Placement"
 msgstr "Обратная связь в реальном времени и размещение на таймлайне"
 
-#: ../doc/recording.rst:93
+#: ../recording.rst:93
 msgid ""
 "The microphone meter responds before and during recording, which helps "
 "confirm that the selected input is working. During recording, OpenShot draws"
@@ -254,7 +254,7 @@ msgstr ""
 " и живую форму волны микрофона на таймлайне. После остановки записи готовые "
 "файлы заменяют эти превью."
 
-#: ../doc/recording.rst:97
+#: ../recording.rst:97
 msgid ""
 "Select :guilabel:`No Track` in the Track list when you want to capture media"
 " without adding live objects or completed clips to the timeline. The "
@@ -268,7 +268,7 @@ msgstr ""
 "просмотру, организации или добавлению на таймлайн позже. Это полезно при "
 "записи нескольких дублей перед выбором для редактирования."
 
-#: ../doc/recording.rst:101
+#: ../recording.rst:101
 msgid ""
 "All enabled sources start at the same timeline position. OpenShot stacks "
 "them in a useful compositing order:"
@@ -276,27 +276,27 @@ msgstr ""
 "Все включённые источники начинаются с одной и той же позиции на таймлайне. "
 "OpenShot располагает их в удобном порядке компоновки:"
 
-#: ../doc/recording.rst:103
+#: ../recording.rst:103
 msgid "Default source stack"
 msgstr "Стандартный порядок источников"
 
-#: ../doc/recording.rst:107
+#: ../recording.rst:107
 msgid "Placement"
 msgstr "Размещение"
 
-#: ../doc/recording.rst:109
+#: ../recording.rst:109
 msgid "Highest assigned track, so a corner camera appears on top."
 msgstr "Самая верхняя назначенная дорожка, чтобы угловая камера была сверху."
 
-#: ../doc/recording.rst:110
+#: ../recording.rst:110
 msgid "Below the webcam and above microphone audio."
 msgstr "Ниже веб-камеры и выше аудио микрофона."
 
-#: ../doc/recording.rst:111
+#: ../recording.rst:111
 msgid "Lowest assigned track because it contains audio only."
 msgstr "Самая нижняя назначенная дорожка, так как содержит только аудио."
 
-#: ../doc/recording.rst:114
+#: ../recording.rst:114
 msgid ""
 "If there are not enough tracks below the selected track, OpenShot creates or"
 " selects additional tracks as needed. Recordings are also added to "
@@ -308,11 +308,11 @@ msgstr ""
 "добавляются в :guilabel:`Project Files`, чтобы их можно было использовать "
 "повторно, даже если вы удалите их первые клипы на таймлайне."
 
-#: ../doc/recording.rst:119
+#: ../recording.rst:119
 msgid "Timeline Preview During Recording"
 msgstr "Предпросмотр таймлайна во время записи"
 
-#: ../doc/recording.rst:121
+#: ../recording.rst:121
 msgid ""
 "The :guilabel:`Preview` control beside :guilabel:`Track` can play the "
 "project from the current playhead while a Mic, Webcam, or combined Mic + "
@@ -326,50 +326,50 @@ msgstr ""
 "комментариев и реакционных видео. Остановка записи также останавливает "
 "воспроизведение таймлайна, если оно было запущено рекордером."
 
-#: ../doc/recording.rst:125
+#: ../recording.rst:125
 msgid "Preview options"
 msgstr "Параметры предпросмотра"
 
-#: ../doc/recording.rst:129 ../doc/recording.rst:152 ../doc/recording.rst:192
-#: ../doc/recording.rst:242
+#: ../recording.rst:129 ../recording.rst:152 ../recording.rst:192
+#: ../recording.rst:242
 msgid "Option"
 msgstr "Опция"
 
-#: ../doc/recording.rst:129
+#: ../recording.rst:129
 msgid "Behavior"
 msgstr "Поведение"
 
-#: ../doc/recording.rst:131
+#: ../recording.rst:131
 msgid "Off"
 msgstr "Выкл"
 
-#: ../doc/recording.rst:131
+#: ../recording.rst:131
 msgid "Records without starting timeline playback."
 msgstr "Записывает без запуска воспроизведения таймлайна."
 
-#: ../doc/recording.rst:132
+#: ../recording.rst:132
 msgid "Full"
 msgstr "Полный"
 
-#: ../doc/recording.rst:132
+#: ../recording.rst:132
 msgid "Plays the timeline using the normal preview resolution."
 msgstr "Воспроизводит таймлайн с обычным разрешением предпросмотра."
 
-#: ../doc/recording.rst:133
+#: ../recording.rst:133
 msgid "Half"
 msgstr "Половина"
 
-#: ../doc/recording.rst:133
+#: ../recording.rst:133
 msgid "Reduces preview rendering resolution to improve recording performance."
 msgstr ""
 "Уменьшает разрешение рендеринга предпросмотра для улучшения "
 "производительности записи."
 
-#: ../doc/recording.rst:134
+#: ../recording.rst:134
 msgid "Quarter"
 msgstr "Четверть"
 
-#: ../doc/recording.rst:134
+#: ../recording.rst:134
 msgid ""
 "Uses the lowest preview resolution for demanding projects or slower "
 "computers."
@@ -377,7 +377,7 @@ msgstr ""
 "Использует минимальное разрешение предпросмотра для требовательных проектов "
 "или медленных компьютеров."
 
-#: ../doc/recording.rst:137
+#: ../recording.rst:137
 msgid ""
 "Preview resolution changes only the temporary OpenShot preview. It does not "
 "reduce the resolution or quality of the recorded Mic or Webcam files. Use "
@@ -393,11 +393,11 @@ msgstr ""
 "предпросмотр автоматически отключается и становится недоступным; снятие "
 "выбора с Screen восстанавливает предыдущие настройки."
 
-#: ../doc/recording.rst:143
+#: ../recording.rst:143
 msgid "Microphone Recording"
 msgstr "Запись с микрофона"
 
-#: ../doc/recording.rst:145
+#: ../recording.rst:145
 msgid ""
 "Enable :guilabel:`Mic` to record narration as a separate audio file. Use the"
 " Mono/Stereo control beside the level meter for the common channel choice, "
@@ -407,69 +407,69 @@ msgstr ""
 "Используйте переключатель Mono/Stereo рядом с индикатором уровня для выбора "
 "канала, а для всех настроек откройте :guilabel:`Advanced`."
 
-#: ../doc/recording.rst:148
+#: ../recording.rst:148
 msgid "Microphone options"
 msgstr "Параметры микрофона"
 
-#: ../doc/recording.rst:152
+#: ../recording.rst:152
 msgid "Typical Default"
 msgstr "Типичные настройки по умолчанию"
 
-#: ../doc/recording.rst:152 ../doc/recording.rst:175 ../doc/recording.rst:192
-#: ../doc/recording.rst:242
+#: ../recording.rst:152 ../recording.rst:175 ../recording.rst:192
+#: ../recording.rst:242
 msgid "Description"
 msgstr "Описание"
 
-#: ../doc/recording.rst:154 ../doc/recording.rst:244
+#: ../recording.rst:154 ../recording.rst:244
 msgid "Input"
 msgstr "Вход"
 
-#: ../doc/recording.rst:154
+#: ../recording.rst:154
 msgid "System input"
 msgstr "Системный вход"
 
-#: ../doc/recording.rst:154
+#: ../recording.rst:154
 msgid "Selects the microphone or audio-input device."
 msgstr "Выбирает микрофон или устройство аудиовхода."
 
-#: ../doc/recording.rst:155
+#: ../recording.rst:155
 msgid "Format"
 msgstr "Формат"
 
-#: ../doc/recording.rst:155
+#: ../recording.rst:155
 msgid "FLAC"
 msgstr "FLAC"
 
-#: ../doc/recording.rst:155
+#: ../recording.rst:155
 msgid ""
 "Chooses WAV, FLAC, or MP3. FLAC is lossless with smaller files than WAV."
 msgstr ""
 "Выбирает WAV, FLAC или MP3. FLAC — без потерь и файлы меньше, чем WAV."
 
-#: ../doc/recording.rst:156
+#: ../recording.rst:156
 msgid "Sample Rate"
 msgstr "Частота дискретизации"
 
-#: ../doc/recording.rst:156
+#: ../recording.rst:156
 msgid "48000 Hz"
 msgstr "48000 Гц"
 
-#: ../doc/recording.rst:156
+#: ../recording.rst:156
 msgid ""
 "Sets the recording sample rate. Match the device and project when possible."
 msgstr ""
 "Устанавливает частоту дискретизации записи. По возможности совпадайте с "
 "устройством и проектом."
 
-#: ../doc/recording.rst:157
+#: ../recording.rst:157
 msgid "Channels"
 msgstr "Каналы"
 
-#: ../doc/recording.rst:157
+#: ../recording.rst:157
 msgid "Mono"
 msgstr "Моно"
 
-#: ../doc/recording.rst:157
+#: ../recording.rst:157
 msgid ""
 "Records one or two input channels. Mono is usually best for one microphone."
 msgstr ""
@@ -477,7 +477,7 @@ msgstr ""
 "микрофона."
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/recording.rst:160
+#: ../recording.rst:160
 msgid ""
 "Aim for a healthy meter response without clipping. A quiet waveform should "
 "remain visually quiet; OpenShot no longer normalizes every newly generated "
@@ -495,36 +495,36 @@ msgstr ""
 "Waveform Samples (per second)`. См. :ref:`clip_presets_ref` для управления "
 "отображением волны и громкостью после записи."
 
-#: ../doc/recording.rst:167
+#: ../recording.rst:167
 msgid "Screen Recording"
 msgstr "Запись экрана"
 
-#: ../doc/recording.rst:169
+#: ../recording.rst:169
 msgid "Enable :guilabel:`Screen`, then choose a capture mode:"
 msgstr "Включите :guilabel:`Screen`, затем выберите режим захвата:"
 
-#: ../doc/recording.rst:171
+#: ../recording.rst:171
 msgid "Screen capture modes"
 msgstr "Режимы захвата экрана"
 
-#: ../doc/recording.rst:175
+#: ../recording.rst:175
 msgid "Mode"
 msgstr "Режим"
 
-#: ../doc/recording.rst:177
+#: ../recording.rst:177
 msgid "Full Screen"
 msgstr "Полный экран"
 
-#: ../doc/recording.rst:177
+#: ../recording.rst:177
 msgid "Captures the selected display or combined desktop area."
 msgstr ""
 "Захватывает выбранный дисплей или объединённую область рабочего стола."
 
-#: ../doc/recording.rst:178
+#: ../recording.rst:178
 msgid "Window"
 msgstr "Окно"
 
-#: ../doc/recording.rst:178
+#: ../recording.rst:178
 msgid ""
 "Click a window to capture its bounds. Availability and exact behavior depend"
 " on the platform."
@@ -532,11 +532,11 @@ msgstr ""
 "Кликните окно для захвата его границ. Доступность и точное поведение зависят"
 " от платформы."
 
-#: ../doc/recording.rst:179
+#: ../recording.rst:179
 msgid "Region"
 msgstr "Регион"
 
-#: ../doc/recording.rst:179
+#: ../recording.rst:179
 msgid ""
 "Drag or select a rectangular desktop area. Availability depends on the "
 "platform."
@@ -544,7 +544,7 @@ msgstr ""
 "Перетащите или выберите прямоугольную область рабочего стола. Доступность "
 "зависит от платформы."
 
-#: ../doc/recording.rst:182
+#: ../recording.rst:182
 msgid ""
 "On Wayland desktops, the operating system's sharing portal asks which screen"
 " or window to share when recording starts. The numeric window and region "
@@ -554,99 +554,99 @@ msgstr ""
 "или окно нужно транслировать при начале записи. Числовые элементы управления"
 " окном и регионом скрыты, так как выбор осуществляется через этот портал."
 
-#: ../doc/recording.rst:186
+#: ../recording.rst:186
 msgid "Screen Advanced Options"
 msgstr "Расширенные параметры экрана"
 
-#: ../doc/recording.rst:188
+#: ../recording.rst:188
 msgid "Screen options"
 msgstr "Параметры экрана"
 
-#: ../doc/recording.rst:192
+#: ../recording.rst:192
 msgid "Default"
 msgstr "По умолчанию"
 
-#: ../doc/recording.rst:194
+#: ../recording.rst:194
 msgid "Primary display"
 msgstr "Основной дисплей"
 
-#: ../doc/recording.rst:194
+#: ../recording.rst:194
 msgid "Selects a display or the complete desktop when supported."
 msgstr "Выбирает дисплей или весь рабочий стол, если поддерживается."
 
-#: ../doc/recording.rst:195
+#: ../recording.rst:195
 msgid "Offset"
 msgstr "Смещение"
 
-#: ../doc/recording.rst:195 ../doc/recording.rst:196
+#: ../recording.rst:195 ../recording.rst:196
 msgid "Selected bounds"
 msgstr "Выбранные границы"
 
-#: ../doc/recording.rst:195
+#: ../recording.rst:195
 msgid "Sets the capture area's X and Y desktop coordinates."
 msgstr "Устанавливает координаты X и Y области захвата на рабочем столе."
 
-#: ../doc/recording.rst:196 ../doc/recording.rst:248
+#: ../recording.rst:196 ../recording.rst:248
 msgid "Size"
 msgstr "Размер"
 
-#: ../doc/recording.rst:196
+#: ../recording.rst:196
 msgid ""
 "Sets capture width and height. OpenShot uses encoder-safe even dimensions."
 msgstr ""
 "Устанавливает ширину и высоту захвата. OpenShot использует чётные размеры, "
 "безопасные для кодера."
 
-#: ../doc/recording.rst:197
+#: ../recording.rst:197
 msgid "FPS"
 msgstr "Кадров в секунду"
 
-#: ../doc/recording.rst:197
+#: ../recording.rst:197
 msgid "30"
 msgstr "30"
 
-#: ../doc/recording.rst:197
+#: ../recording.rst:197
 msgid "Sets the screen recording frame rate: 15, 24, 30, or 60 FPS."
 msgstr ""
 "Устанавливает частоту кадров записи экрана: 15, 24, 30 или 60 кадров в "
 "секунду."
 
-#: ../doc/recording.rst:198 ../doc/recording.rst:211
+#: ../recording.rst:198 ../recording.rst:211
 msgid "System Audio"
 msgstr "Системный звук"
 
-#: ../doc/recording.rst:198 ../doc/recording.rst:199
+#: ../recording.rst:198 ../recording.rst:199
 msgid "On"
 msgstr "Включено"
 
-#: ../doc/recording.rst:198
+#: ../recording.rst:198
 msgid "Embeds computer playback audio in the screen MP4 when supported."
 msgstr ""
 "Встраивает звук воспроизведения компьютера в MP4 экрана, если это "
 "поддерживается."
 
-#: ../doc/recording.rst:199
+#: ../recording.rst:199
 msgid "Cursor"
 msgstr "Курсор"
 
-#: ../doc/recording.rst:199
+#: ../recording.rst:199
 msgid "Includes the mouse pointer in the screen recording."
 msgstr "Включает указатель мыши в запись экрана."
 
-#: ../doc/recording.rst:200
+#: ../recording.rst:200
 msgid "Hide OpenShot"
 msgstr "Скрыть OpenShot"
 
-#: ../doc/recording.rst:200
+#: ../recording.rst:200
 msgid "No"
 msgstr "Нет"
 
-#: ../doc/recording.rst:200
+#: ../recording.rst:200
 msgid ""
 "Temporarily hides OpenShot during selection and recording when enabled."
 msgstr "Временно скрывает OpenShot во время выбора и записи при включении."
 
-#: ../doc/recording.rst:205
+#: ../recording.rst:205
 msgid ""
 "On some Windows systems using high-DPI display scaling, the mouse pointer "
 "may be displaced or missing from screen recordings made on a scaled display."
@@ -664,7 +664,7 @@ msgstr ""
 "по-прежнему записывается нормально, а установка :guilabel:`Курсор` в "
 ":guilabel:`Выкл` предотвращает появление проблемного наложения указателя."
 
-#: ../doc/recording.rst:213
+#: ../recording.rst:213
 msgid ""
 ":guilabel:`System Audio` is enabled by default on supported capture "
 "backends. It records sound playing through the computer—such as a game, "
@@ -678,7 +678,7 @@ msgstr ""
 "источник микрофона. Включайте оба источника, если хотите получить системный "
 "звук и комментарии на отдельных редактируемых клипах."
 
-#: ../doc/recording.rst:217
+#: ../recording.rst:217
 msgid ""
 "If the control is disabled, the active platform or libopenshot build does "
 "not provide system-audio capture. OpenShot forces the option Off rather than"
@@ -691,7 +691,7 @@ msgstr ""
 " аудиодорожку. Настройки конфиденциальности операционной системы и "
 "конфигурация маршрутизации звука также могут влиять на захват."
 
-#: ../doc/recording.rst:223
+#: ../recording.rst:223
 msgid ""
 "System Audio recording is not currently available on macOS. Screen video, "
 "microphone, and webcam recording remain available, but the :guilabel:`System"
@@ -702,7 +702,7 @@ msgstr ""
 ":guilabel:`Системный звук` отключена и принудительно установлена в "
 ":guilabel:`Выкл`."
 
-#: ../doc/recording.rst:228
+#: ../recording.rst:228
 msgid ""
 "Avoid playing captured system audio through speakers while also recording a "
 "microphone unless that sound is intentional. Headphones reduce echo and "
@@ -712,11 +712,11 @@ msgstr ""
 "время записи с микрофона, если этот звук не является намеренным. Наушники "
 "уменьшают эхо и предотвращают повторную запись колонок микрофоном."
 
-#: ../doc/recording.rst:232
+#: ../recording.rst:232
 msgid "Webcam Recording"
 msgstr "Запись с веб-камеры"
 
-#: ../doc/recording.rst:234
+#: ../recording.rst:234
 msgid ""
 "Enable :guilabel:`Webcam` to record a camera as a silent video clip. A live "
 "preview helps verify framing before you start. When Screen is also enabled, "
@@ -729,55 +729,55 @@ msgstr ""
 " правом нижнем углу. При записи только с веб-камеры она по умолчанию "
 "занимает весь размер."
 
-#: ../doc/recording.rst:238
+#: ../recording.rst:238
 msgid "Webcam options"
 msgstr "Параметры веб-камеры"
 
-#: ../doc/recording.rst:244
+#: ../recording.rst:244
 msgid "Selects an available webcam or video-capture device."
 msgstr "Выбирает доступную веб-камеру или устройство видеозахвата."
 
-#: ../doc/recording.rst:245
+#: ../recording.rst:245
 msgid "Resolution"
 msgstr "Разрешение"
 
-#: ../doc/recording.rst:245
+#: ../recording.rst:245
 msgid "Selects a resolution reported by the camera."
 msgstr "Выбирает разрешение, поддерживаемое камерой."
 
-#: ../doc/recording.rst:246
+#: ../recording.rst:246
 msgid "Record FPS"
 msgstr "Частота кадров записи"
 
-#: ../doc/recording.rst:246
+#: ../recording.rst:246
 msgid "Selects a frame rate supported at the chosen resolution."
 msgstr "Выбирает частоту кадров, поддерживаемую при выбранном разрешении."
 
-#: ../doc/recording.rst:247
+#: ../recording.rst:247
 msgid "Layout"
 msgstr "Расположение"
 
-#: ../doc/recording.rst:247
+#: ../recording.rst:247
 msgid ""
 "Chooses Bottom/Top Left/Right, Left, Right, Center, or Full Size placement."
 msgstr ""
 "Выбирает расположение: внизу/вверху слева/справа, слева, справа, по центру "
 "или на весь экран."
 
-#: ../doc/recording.rst:248
+#: ../recording.rst:248
 msgid "Sets a corner camera to 20%, 30%, or 40% of the project frame."
 msgstr ""
 "Устанавливает размер угловой камеры в 20%, 30% или 40% от кадра проекта."
 
-#: ../doc/recording.rst:249
+#: ../recording.rst:249
 msgid "Corners"
 msgstr "Углы"
 
-#: ../doc/recording.rst:249
+#: ../recording.rst:249
 msgid "Uses Rectangle, Rounded, or Oval camera corners."
 msgstr "Использует прямоугольные, скруглённые или овальные углы камеры."
 
-#: ../doc/recording.rst:252
+#: ../recording.rst:252
 msgid ""
 "Layout choices are applied as ordinary clip properties. After recording, use"
 " :guilabel:`Gravity`, :guilabel:`Scale X`, :guilabel:`Scale Y`, "
@@ -789,11 +789,11 @@ msgstr ""
 ":guilabel:`Margin` и :guilabel:`Corner Radius` для уточнения результата. См."
 " :ref:`clip_properties_ref`."
 
-#: ../doc/recording.rst:257
+#: ../recording.rst:257
 msgid "Combining Sources"
 msgstr "Комбинирование источников"
 
-#: ../doc/recording.rst:259
+#: ../recording.rst:259
 msgid ""
 "The Recording View keeps all enabled source controls together while leaving "
 "the preview and timeline visible."
@@ -801,85 +801,85 @@ msgstr ""
 "Вид записи объединяет все включённые элементы управления источниками, "
 "оставляя видимыми предпросмотр и таймлайн."
 
-#: ../doc/recording.rst:-1
+#: ../recording.rst:-1
 msgid ""
 "OpenShot Recording View with microphone, screen, and webcam sources selected"
 msgstr ""
 "Вид записи OpenShot с выбранными источниками микрофона, экрана и веб-камеры"
 
-#: ../doc/recording.rst:264
+#: ../recording.rst:264
 msgid "Useful recording combinations"
 msgstr "Полезные комбинации записи"
 
-#: ../doc/recording.rst:268
+#: ../recording.rst:268
 msgid "Workflow"
 msgstr "Рабочий процесс"
 
-#: ../doc/recording.rst:269
+#: ../recording.rst:269
 msgid "Enable"
 msgstr "Включить"
 
-#: ../doc/recording.rst:270
+#: ../recording.rst:270
 msgid "Result"
 msgstr "Результат"
 
-#: ../doc/recording.rst:271
+#: ../recording.rst:271
 msgid "Voice-over"
 msgstr "Озвучка"
 
-#: ../doc/recording.rst:273
+#: ../recording.rst:273
 msgid "One editable narration file."
 msgstr "Один редактируемый файл озвучки."
 
-#: ../doc/recording.rst:274
+#: ../recording.rst:274
 msgid "Silent tutorial"
 msgstr "Беззвучный учебник"
 
-#: ../doc/recording.rst:276
+#: ../recording.rst:276
 msgid "Screen MP4; turn System Audio Off if silence is desired."
 msgstr "Экран в MP4; отключите системный звук, если нужна тишина."
 
-#: ../doc/recording.rst:277
+#: ../recording.rst:277
 msgid "Game commentary"
 msgstr "Комментарий к игре"
 
-#: ../doc/recording.rst:278
+#: ../recording.rst:278
 msgid "Mic + Screen"
 msgstr "Микрофон + экран"
 
-#: ../doc/recording.rst:279
+#: ../recording.rst:279
 msgid "Separate mic clip plus screen video with game audio."
 msgstr "Отдельный клип с микрофона и видео экрана с игровым звуком."
 
-#: ../doc/recording.rst:280
+#: ../recording.rst:280
 msgid "Presenter camera"
 msgstr "Камера ведущего"
 
-#: ../doc/recording.rst:281
+#: ../recording.rst:281
 msgid "Mic + Webcam"
 msgstr "Микрофон + веб-камера"
 
-#: ../doc/recording.rst:282
+#: ../recording.rst:282
 msgid "Separate voice and silent camera video."
 msgstr "Отдельная озвучка и беззвучное видео с камеры."
 
-#: ../doc/recording.rst:283
+#: ../recording.rst:283
 msgid "Tutorial with camera"
 msgstr "Учебник с камерой"
 
-#: ../doc/recording.rst:284
+#: ../recording.rst:284
 msgid "Mic + Screen + Webcam"
 msgstr "Микрофон + экран + веб-камера"
 
-#: ../doc/recording.rst:285
+#: ../recording.rst:285
 msgid "Three synchronized clips with webcam above the screen."
 msgstr "Три синхронизированных клипа с веб-камерой поверх экрана."
 
-#: ../doc/recording.rst:288
+#: ../recording.rst:288
 msgid "Where Recordings Are Saved"
 msgstr "Где сохраняются записи"
 
-#: ../doc/recording.rst:290
+#: ../recording.rst:290
 msgid ""
 "Recordings are saved in the project's assets folder under ``recordings``. If"
 " the project has not been saved yet, OpenShot uses its user-data location. "
@@ -892,7 +892,7 @@ msgstr ""
 "дополнительный числовой суффикс предотвращает перезапись файла, созданного в"
 " ту же секунду."
 
-#: ../doc/recording.rst:294
+#: ../recording.rst:294
 msgid ""
 "Save the project before a long or important session so its recording "
 "destination is predictable. Do not move or rename recorded files outside "
@@ -902,11 +902,11 @@ msgstr ""
 "сохранения записи было предсказуемым. Не перемещайте и не переименовывайте "
 "записанные файлы вне OpenShot, пока проект их использует."
 
-#: ../doc/recording.rst:298
+#: ../recording.rst:298
 msgid "Permissions and Platform Behavior"
 msgstr "Разрешения и поведение платформы"
 
-#: ../doc/recording.rst:300
+#: ../recording.rst:300
 msgid ""
 "Screen and camera capture depend on operating-system services, hardware, and"
 " build support. The controls in the dock adapt to the available backend."
@@ -915,7 +915,7 @@ msgstr ""
 " поддержки сборки. Элементы управления в доке адаптируются к доступному "
 "бэкенду."
 
-#: ../doc/recording.rst:303
+#: ../recording.rst:303
 msgid ""
 "**Linux/X11:** Full-screen, window, and numeric region capture are available"
 " when the X11 capture backend is built."
@@ -923,7 +923,7 @@ msgstr ""
 "**Linux/X11:** Захват полноэкранного режима, окна и числового региона "
 "доступен при сборке бэкенда захвата X11."
 
-#: ../doc/recording.rst:304
+#: ../recording.rst:304
 msgid ""
 "**Linux/Wayland:** The desktop sharing portal chooses the capture source "
 "after recording starts."
@@ -931,7 +931,7 @@ msgstr ""
 "**Linux/Wayland:** Портал совместного использования рабочего стола выбирает "
 "источник захвата после начала записи."
 
-#: ../doc/recording.rst:305
+#: ../recording.rst:305
 msgid ""
 "**Windows:** Desktop capture uses the available Windows screen backend; "
 "camera devices use Windows capture services."
@@ -939,7 +939,7 @@ msgstr ""
 "**Windows:** Захват рабочего стола использует доступный бэкенд экрана "
 "Windows; устройства камеры используют службы захвата Windows."
 
-#: ../doc/recording.rst:306
+#: ../recording.rst:306
 msgid ""
 "**macOS:** Screen capture uses the supported macOS backend, with window and "
 "region choices represented as cropped screen bounds when required. System "
@@ -951,7 +951,7 @@ msgstr ""
 "необходимости. Запись системного звука в настоящее время не поддерживается; "
 "запись с микрофона остается доступной как отдельный аудиовход."
 
-#: ../doc/recording.rst:310
+#: ../recording.rst:310
 msgid ""
 "The first recording may trigger Screen Recording, Microphone, Camera, or "
 "desktop-sharing permission prompts. Approve the requested source, then "
@@ -965,27 +965,70 @@ msgstr ""
 "системой. Отключённая карта источника или опция предпочтительнее записи, "
 "которая тихо пропускает неподдерживаемый источник."
 
-#: ../doc/recording.rst:315
+#: ../recording.rst:315
+msgid "Recording Performance and GPU Acceleration"
+msgstr "Производительность записи и ускорение GPU"
+
+#: ../recording.rst:317
+msgid ""
+"Screen and webcam recording automatically use a supported H.264 hardware "
+"encoder when available, including Vulkan or other GPU encoders. Otherwise, "
+"OpenShot uses CPU encoding. Availability depends on your OpenShot build, "
+"graphics hardware, and driver. The Export window's encoder setting does not "
+"select the recording encoder."
+msgstr ""
+"Запись экрана и веб-камеры автоматически использует поддерживаемый "
+"аппаратный кодек H.264, включая Vulkan или другие GPU-кодеки, если они "
+"доступны. В противном случае OpenShot использует кодирование на CPU. "
+"Доступность зависит от сборки OpenShot, графического оборудования и "
+"драйвера. Настройка кодека в окне Экспорта не влияет на выбор кодека для "
+"записи."
+
+#: ../recording.rst:321
+msgid ""
+"Intel's decoding safeguards for imported videos do not prevent supported GPU"
+" recording. See :ref:`gpu_intel_compatibility_ref`."
+msgstr ""
+"Меры защиты Intel при декодировании импортированных видео не препятствуют "
+"поддерживаемой записи с использованием GPU. См. "
+":ref:`gpu_intel_compatibility_ref`."
+
+#: ../recording.rst:324
+msgid ""
+"Timeline preview during recording uses your :ref:`GPU processing preference "
+"<preferences_performance_ref>`. If recording is choppy, try "
+":guilabel:`Half`, :guilabel:`Quarter`, or :guilabel:`Off` for the timeline "
+"Preview, or reduce the capture resolution or FPS. GPU video acceleration "
+"does not accelerate microphone audio processing."
+msgstr ""
+"Предпросмотр на таймлайне во время записи использует ваши настройки "
+":ref:`обработки GPU <preferences_performance_ref>`. Если запись прерывистая,"
+" попробуйте установить :guilabel:`Половина`, :guilabel:`Четверть` или "
+":guilabel:`Выключено` для предпросмотра таймлайна, либо уменьшите разрешение"
+" или FPS захвата. Аппаратное ускорение видео на GPU не ускоряет обработку "
+"звука с микрофона."
+
+#: ../recording.rst:329
 msgid "Troubleshooting Recording"
 msgstr "Устранение неполадок записи"
 
-#: ../doc/recording.rst:317
+#: ../recording.rst:331
 msgid "Common recording problems"
 msgstr "Распространённые проблемы записи"
 
-#: ../doc/recording.rst:321
+#: ../recording.rst:335
 msgid "Problem"
 msgstr "Проблема"
 
-#: ../doc/recording.rst:321
+#: ../recording.rst:335
 msgid "What to Check"
 msgstr "Что проверить"
 
-#: ../doc/recording.rst:323
+#: ../recording.rst:337
 msgid "Mic meter does not move"
 msgstr "Индикатор микрофона не двигается"
 
-#: ../doc/recording.rst:323
+#: ../recording.rst:337
 msgid ""
 "Select the correct Input, verify OS microphone permission, and check "
 "mute/gain."
@@ -993,19 +1036,19 @@ msgstr ""
 "Выберите правильный вход, проверьте разрешение микрофона в ОС и проверьте "
 "состояние отключения звука/усиления."
 
-#: ../doc/recording.rst:324
+#: ../recording.rst:338
 msgid "Mic clips or distorts"
 msgstr "Микрофон клипует или искажает"
 
-#: ../doc/recording.rst:324
+#: ../recording.rst:338
 msgid "Lower hardware/input gain and keep peaks below full scale."
 msgstr "Уменьшите усиление оборудования/входа и держите пики ниже максимума."
 
-#: ../doc/recording.rst:325
+#: ../recording.rst:339
 msgid "Mic is very quiet"
 msgstr "Микрофон очень тихий"
 
-#: ../doc/recording.rst:325
+#: ../recording.rst:339
 msgid ""
 "Raise input gain near the device; timeline waveform height does not change "
 "audio."
@@ -1013,11 +1056,11 @@ msgstr ""
 "Повышайте усиление входа у устройства; высота формы сигнала на таймлайне не "
 "влияет на звук."
 
-#: ../doc/recording.rst:326
+#: ../recording.rst:340
 msgid "System Audio is disabled"
 msgstr "Системный звук отключён"
 
-#: ../doc/recording.rst:326
+#: ../recording.rst:340
 msgid ""
 "The active screen backend/build does not support it; check platform audio "
 "routing."
@@ -1025,11 +1068,11 @@ msgstr ""
 "Активный бэкенд/сборка экрана не поддерживает это; проверьте маршрутизацию "
 "аудио на платформе."
 
-#: ../doc/recording.rst:327
+#: ../recording.rst:341
 msgid "System Audio is silent"
 msgstr "Системный звук отсутствует"
 
-#: ../doc/recording.rst:327
+#: ../recording.rst:341
 msgid ""
 "Play audio before testing, verify the output device, and inspect OS "
 "privacy/routing."
@@ -1037,30 +1080,30 @@ msgstr ""
 "Воспроизведите аудио перед тестированием, проверьте устройство вывода и "
 "проверьте настройки конфиденциальности/маршрутизации ОС."
 
-#: ../doc/recording.rst:328
+#: ../recording.rst:342
 msgid "Voice contains game echo"
 msgstr "Голос содержит эхо игры"
 
-#: ../doc/recording.rst:328
+#: ../recording.rst:342
 msgid "Use headphones so the mic does not capture speaker playback."
 msgstr "Используйте наушники, чтобы микрофон не захватывал звук из динамиков."
 
-#: ../doc/recording.rst:329
+#: ../recording.rst:343
 msgid "Screen source is incorrect"
 msgstr "Источник экрана неверен"
 
-#: ../doc/recording.rst:329
+#: ../recording.rst:343
 msgid ""
 "Re-select Full Screen/Window/Region; on Wayland, choose again in the portal."
 msgstr ""
 "Повторно выберите Полноэкранный режим/Окно/Регион; на Wayland выберите снова"
 " в портале."
 
-#: ../doc/recording.rst:330
+#: ../recording.rst:344
 msgid "Cursor missing on Windows"
 msgstr "Курсор отсутствует в Windows"
 
-#: ../doc/recording.rst:330
+#: ../recording.rst:344
 msgid ""
 "High-DPI scaling can affect the pointer overlay; try the target display at "
 "100%."
@@ -1068,33 +1111,33 @@ msgstr ""
 "Масштабирование с высоким DPI может влиять на наложение указателя; "
 "попробуйте установить масштаб экрана на 100%."
 
-#: ../doc/recording.rst:331
+#: ../recording.rst:345
 msgid "Webcam is unavailable"
 msgstr "Веб-камера недоступна"
 
-#: ../doc/recording.rst:331
+#: ../recording.rst:345
 msgid ""
 "Check camera permission, close other camera apps, and reconnect the device."
 msgstr ""
 "Проверьте разрешение камеры, закройте другие приложения с камерой и "
 "переподключите устройство."
 
-#: ../doc/recording.rst:332
+#: ../recording.rst:346
 msgid "Recording is choppy"
 msgstr "Запись прерывистая"
 
-#: ../doc/recording.rst:332
+#: ../recording.rst:346
 msgid ""
 "Lower screen/camera FPS or resolution and close CPU-intensive applications."
 msgstr ""
 "Уменьшите FPS или разрешение экрана/камеры и закройте ресурсоёмкие "
 "приложения."
 
-#: ../doc/recording.rst:333
+#: ../recording.rst:347
 msgid "Clips appear on wrong track"
 msgstr "Клипы появляются на неправильной дорожке"
 
-#: ../doc/recording.rst:333
+#: ../recording.rst:347
 msgid ""
 "Choose the top destination Track before recording, then move clips if "
 "needed."
@@ -1102,11 +1145,11 @@ msgstr ""
 "Выберите верхнюю целевую дорожку перед записью, затем переместите клипы при "
 "необходимости."
 
-#: ../doc/recording.rst:337
+#: ../recording.rst:351
 msgid "After Recording"
 msgstr "После записи"
 
-#: ../doc/recording.rst:339
+#: ../recording.rst:353
 msgid ""
 "Recorded clips behave like imported media. You can trim, slice, move, mute, "
 "fade, add effects, and adjust volume or layout with the standard editing "
@@ -1117,23 +1160,23 @@ msgstr ""
 " регулировать громкость или расположение с помощью стандартных инструментов "
 "редактирования. Полезные следующие темы:"
 
-#: ../doc/recording.rst:342
+#: ../recording.rst:356
 msgid ":ref:`clips_cutting_slicing_ref` for trimming and slicing."
 msgstr ":ref:`clips_cutting_slicing_ref` для обрезки и разрезания."
 
-#: ../doc/recording.rst:343
+#: ../recording.rst:357
 msgid ""
 ":ref:`clip_presets_ref` for waveform, volume, fade, and other clip actions."
 msgstr ""
 ":ref:`clip_presets_ref` для формы сигнала, громкости, затухания и других "
 "действий с клипом."
 
-#: ../doc/recording.rst:344
+#: ../recording.rst:358
 msgid ""
 ":ref:`clip_properties_ref` for webcam placement and detailed adjustments."
 msgstr ""
 ":ref:`clip_properties_ref` для размещения веб-камеры и детальных настроек."
 
-#: ../doc/recording.rst:345
+#: ../recording.rst:359
 msgid ":ref:`playback_ref` for playback and audio troubleshooting."
 msgstr ":ref:`playback_ref` для воспроизведения и устранения проблем с аудио."

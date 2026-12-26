@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:23
+#: ../files.rst:23
 msgid "Files"
 msgstr "ファイル"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:25
+#: ../files.rst:25
 msgid ""
 "To create a video, we need to make media files available to our project by "
 "importing files into OpenShot. Most media file types are recognized, such as"
@@ -36,7 +36,7 @@ msgstr ""
 " **プロジェクトファイル** パネルで表示および管理できます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:29
+#: ../files.rst:29
 msgid ""
 "Note that imported files are not copied anywhere, they remain in the "
 "physical location they were before and are simply being made available to "
@@ -50,12 +50,12 @@ msgstr ""
 " :guilabel:`詳細` と\\ :guilabel:` サムネイル` の間で切り替えることも可能です。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:39
+#: ../files.rst:39
 msgid "Import Files"
 msgstr "ファイルをインポート"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:40
+#: ../files.rst:40
 msgid ""
 "There are many different ways to import media files into an OpenShot "
 "project. When a file is imported successfully, it will be automatically "
@@ -68,77 +68,77 @@ msgstr ""
 "パネルが表示されていない場合は、自動的に表示されます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:48
+#: ../files.rst:48
 msgid "Import File Method"
 msgstr "ファイルのインポート方法"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:48 ../doc/files.rst:85 ../doc/files.rst:288
-#: ../doc/files.rst:362 ../doc/files.rst:386
+#: ../files.rst:48 ../files.rst:95 ../files.rst:298 ../files.rst:372
+#: ../files.rst:396
 msgid "Description"
 msgstr "説明"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:50
+#: ../files.rst:50
 msgid "Drag and Drop"
 msgstr "ドラッグ＆ドロップ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:50
+#: ../files.rst:50
 msgid ""
 "Drag and drop the files from your file manager (file explorer, finder, "
 "etc...)."
 msgstr "ファイルマネージャー（ファイルエクスプローラー、Finderなど）からファイルをドラッグ＆ドロップします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:51
+#: ../files.rst:51
 msgid "Context menu (`File Menu`_)"
 msgstr "コンテキストメニュー (`File Menu`_)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:51
+#: ../files.rst:51
 msgid ""
 "Right click anywhere in the **Project Files** panel and choose "
 ":guilabel:`Import Files`."
 msgstr "**プロジェクトファイル** パネル内の任意の場所を右クリックし、\\ :guilabel:`ファイルをインポート` を選択します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:52
+#: ../files.rst:52
 msgid "Main Menu"
 msgstr "メインメニュー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:52
+#: ../files.rst:52
 msgid "In the main menu choose: :guilabel:`File\\→Import Files`."
 msgstr "メインメニューで :guilabel:`ファイル\\→ファイルをインポート` を選択します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:53
+#: ../files.rst:53
 msgid "Toolbar button"
 msgstr "ツールバーのボタン"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:53
+#: ../files.rst:53
 msgid "Click the :guilabel:`+` toolbar button in the main toolbar."
 msgstr "メインツールバーの :guilabel:`+` ボタンをクリックします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:54
+#: ../files.rst:54
 msgid "Keyboard shortcut"
 msgstr "キーボードショートカット"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:54
+#: ../files.rst:54
 msgid "Press :kbd:`Ctrl-F` (:kbd:`Cmd-F` on Mac)."
 msgstr " :kbd:`Ctrl-F` （Macでは :kbd:`Cmd-F` ）を押します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:55 ../doc/files.rst:63
+#: ../files.rst:55 ../files.rst:73
 msgid "Paste from Clipboard"
 msgstr "クリップボードから貼り付け"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:55
+#: ../files.rst:55
 msgid ""
 "Press :kbd:`Ctrl-V` (:kbd:`Cmd-V` on Mac) to paste copied files from your "
 "clipboard. See :ref:`paste_from_clipboard_ref`."
@@ -146,8 +146,31 @@ msgstr ""
 "クリップボードからコピーしたファイルを貼り付けるには :kbd:`Ctrl-V` （Macでは :kbd:`Cmd-V` ）を押します。詳細は "
 ":ref:`paste_from_clipboard_ref` を参照してください。"
 
+#: ../files.rst:61
+msgid "Common Media Formats"
+msgstr "一般的なメディアフォーマット"
+
+#: ../files.rst:63
+msgid ""
+"Common inputs include **MP4, MOV, MKV, AVI, and WebM** video; **WAV, MP3, "
+"AAC, FLAC, and Ogg** audio; and **PNG, JPEG, and SVG** images. Available "
+"support depends on the OpenShot build and the codec inside the file, not "
+"just its extension. Renaming a file does not convert its format."
+msgstr ""
+"一般的な入力には、 **MP4、MOV、MKV、AVI、WebM** の動画、 **WAV、MP3、AAC、FLAC、Ogg** の音声、 "
+"**PNG、JPEG、SVG** "
+"の画像が含まれます。対応状況はOpenShotのビルドやファイル内のコーデックによって異なり、拡張子だけでは決まりません。ファイル名の変更はフォーマットの変換にはなりません。"
+
+#: ../files.rst:67
+msgid ""
+"For numbered images, see :ref:`animation_image_seq_ref`. For SRT or VTT "
+"subtitles, use the :ref:`Caption effect <caption_effect_ref>`."
+msgstr ""
+"番号付き画像については :ref:`animation_image_seq_ref` を参照してください。SRTまたはVTT字幕には "
+":ref:`Caption effect <caption_effect_ref>` を使用してください。"
+
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:64
+#: ../files.rst:74
 msgid ""
 "You can paste files and clipboard media straight into OpenShot. If you "
 "copied one or more files in your file manager, switch to OpenShot and press "
@@ -158,7 +181,7 @@ msgstr ""
 " **プロジェクトファイル** パネルで :kbd:`Ctrl-V` を押すと、インポートと同様に追加されます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:67
+#: ../files.rst:77
 msgid ""
 "If you copied media **data** (for example, **Copy Image** in a web browser, "
 "a pasted frame from another app, or other image/audio/video clipboard data),"
@@ -173,12 +196,12 @@ msgstr ""
 "にコピーを保存し、新しいファイルがプロジェクトに追加され、\\ **プロジェクトファイル** に表示されます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:74
+#: ../files.rst:84
 msgid "File Menu"
 msgstr "ファイルメニュー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:75
+#: ../files.rst:85
 msgid ""
 "To view the file menu, right click on a file (in the **Project Files** "
 "panel). Here are the actions you can use from the file menu."
@@ -187,27 +210,27 @@ msgstr ""
 "パネル内）を右クリックします。ファイルメニューで使用できる操作は以下の通りです。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:84
+#: ../files.rst:94
 msgid "File Context Option"
 msgstr "ファイルのコンテキストオプション"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:86
+#: ../files.rst:96
 msgid "Import Files..."
 msgstr "ファイルをインポート..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:87
+#: ../files.rst:97
 msgid "Import files into your project"
 msgstr "プロジェクトにファイルをインポートします"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:88
+#: ../files.rst:98
 msgid "Create with AI / Enhance with AI (Optional)"
 msgstr "AIで作成 / AIで強化（オプション）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:89
+#: ../files.rst:99
 msgid ""
 "AI menu actions for generating or enhancing media files. These options are "
 "shown only when AI is enabled and the selected file type supports the "
@@ -217,66 +240,66 @@ msgstr ""
 " :ref:`ai_ref` を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:90
+#: ../files.rst:100
 msgid "Details View"
 msgstr "詳細ビュー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:91
+#: ../files.rst:101
 msgid "Switch the Project Files panel to details view"
 msgstr "プロジェクトファイルパネルを詳細ビューに切り替え"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:92 ../doc/files.rst:116
+#: ../files.rst:102 ../files.rst:126
 msgid "Preview File"
 msgstr "ファイルをプレビュー"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:93
+#: ../files.rst:103
 msgid "Preview a media file"
 msgstr "メディアファイルをプレビューします"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:94 ../doc/files.rst:316
+#: ../files.rst:104 ../files.rst:326
 msgid "Split File"
 msgstr "ファイルを分割"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:95
+#: ../files.rst:105
 msgid ""
 "Split a file into many smaller files. The new trimmed files appear in the "
 "Project Files list."
 msgstr "ファイルを複数の小さなファイルに分割します。新しくトリミングされたファイルはプロジェクトファイルリストに表示されます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:96 ../doc/files.rst:339
+#: ../files.rst:106 ../files.rst:349
 msgid "Export Files"
 msgstr "ファイルのエクスポート"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:97
+#: ../files.rst:107
 msgid "Export selected files (and split segments) to a destination folder"
 msgstr "選択したファイル（および分割セグメント）を宛先フォルダーにエクスポート"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:98 ../doc/files.rst:351
+#: ../files.rst:108 ../files.rst:361
 msgid "Add to Timeline"
 msgstr "タイムラインに追加"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:99
+#: ../files.rst:109
 msgid ""
 "Add many files to the timeline in one step, including transitions or "
 "alternating tracks."
 msgstr "複数のファイルを一度にタイムラインに追加します。トランジションや交互のトラックも含みます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:100
+#: ../files.rst:110
 msgid "Choose Profile"
 msgstr "プロファイルを選択"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:101
+#: ../files.rst:111
 msgid ""
 "Change the current project profile to match the selected file. If the file's"
 " profile does not match a known profile, it will give you the option to "
@@ -285,61 +308,60 @@ msgstr ""
 "選択したファイルに合わせて現在のプロジェクトプロファイルを変更します。ファイルのプロファイルが既知のプロファイルと一致しない場合は、カスタムプロファイルを作成するオプションが表示されます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:102 ../doc/files.rst:388
+#: ../files.rst:112 ../files.rst:398
 msgid "File Properties"
 msgstr "ファイルのプロパティ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:103
+#: ../files.rst:113
 msgid "View the properties of a file, such as frame rate, size, etc..."
 msgstr "ファイルのフレームレート、サイズなどのプロパティを表示します..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:104 ../doc/files.rst:184
+#: ../files.rst:114 ../files.rst:194
 msgid "Optimize"
 msgstr "最適化"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:105
+#: ../files.rst:115
 msgid ""
 "Create, link, unlink, or delete optimized preview files for the selected "
 "video files."
 msgstr "選択したビデオファイルの最適化されたプレビューファイルを作成、リンク、リンク解除、または削除します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:106 ../doc/files.rst:396
+#: ../files.rst:116 ../files.rst:406
 msgid "Remove from Project"
 msgstr "プロジェクトから削除"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:107
+#: ../files.rst:117
 msgid "Remove a file from the project"
 msgstr "プロジェクトからファイルを削除します"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:108
+#: ../files.rst:118
 msgid "Edit Title"
 msgstr "タイトルを編集"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:109
+#: ../files.rst:119
 msgid "Edit an existing title SVG file (shown when an SVG title is selected)"
 msgstr "既存のタイトルSVGファイルを編集（SVGタイトルが選択されているときに表示）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:110
+#: ../files.rst:120
 msgid "Duplicate Title"
 msgstr "タイトルを複製"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:111
-#, fuzzy
+#: ../files.rst:121
 msgid ""
 "Make a copy, and then edit the copied title SVG file (shown when an SVG "
 "title is selected)"
-msgstr "コピーを作成し、複製したタイトルSVGファイルを編集します"
+msgstr "コピーを作成し、コピーしたタイトルSVGファイルを編集してください（SVGタイトルが選択されているときに表示されます）"
 
-#: ../doc/files.rst:117
+#: ../files.rst:127
 msgid ""
 "The :guilabel:`Preview File` action opens the Preview dialog for the "
 "selected file from :guilabel:`Project Files`. Double-click a file, or press "
@@ -356,20 +378,20 @@ msgstr ""
 " :guilabel:`Preview Clip` "
 "を選択することもできます。保存されたスプリットをダブルクリックすると、読み取り専用のプレビューではなく、その範囲エディタが再度開きます。"
 
-#: ../doc/files.rst:124
+#: ../files.rst:134
 msgid "Playback starts automatically when you open a preview or Split File."
 msgstr "プレビューまたはスプリットファイルを開くと、自動的に再生が開始されます。"
 
-#: ../doc/files.rst:125
+#: ../files.rst:135
 msgid ""
 ":guilabel:`Loop` repeats playback and is enabled by default in Preview."
 msgstr ":guilabel:`Loop` は再生を繰り返し、プレビューではデフォルトで有効になっています。"
 
-#: ../doc/files.rst:126
+#: ../files.rst:136
 msgid "Click the speaker to mute preview audio without changing the project."
 msgstr "スピーカーアイコンをクリックすると、プロジェクトを変更せずにプレビュー音声をミュートできます。"
 
-#: ../doc/files.rst:127
+#: ../files.rst:137
 msgid ""
 "Click or drag the volume slider to adjust preview audio without affecting "
 "your exported video. Save the project to remember this volume for all its "
@@ -377,7 +399,7 @@ msgid ""
 msgstr ""
 "ボリュームスライダーをクリックまたはドラッグして、エクスポート動画に影響を与えずにプレビュー音声を調整します。プロジェクトを保存すると、すべてのプレビューでこの音量が記憶されます。"
 
-#: ../doc/files.rst:129
+#: ../files.rst:139
 msgid ""
 "Use Fit Window to size the video area to the source aspect ratio. Black bars"
 " already encoded in the source remain visible."
@@ -385,37 +407,37 @@ msgstr ""
 "Fit Window "
 "を使って、ビデオ領域をソースのアスペクト比に合わせてサイズ調整します。ソースに既にエンコードされている黒いバーはそのまま表示されます。"
 
-#: ../doc/files.rst:131
+#: ../files.rst:141
 msgid ""
 "Seeking during playback keeps playback running. Dragging to resize, move, or"
 " draw a range pauses playback so its boundary frames can be inspected."
 msgstr "再生中のシークは再生を継続します。範囲のサイズ変更、移動、描画のためにドラッグすると、境界フレームを確認できるように再生が一時停止します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:133
+#: ../files.rst:143
 msgid "Press :kbd:`Space` to toggle play/pause."
 msgstr ":kbd:`Space` キーを押して再生/一時停止を切り替えます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:134
+#: ../files.rst:144
 msgid "Use the mouse scroll wheel to zoom in/out."
 msgstr "マウスのスクロールホイールでズームイン/ズームアウトします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:135
+#: ../files.rst:145
 msgid ""
 "A :guilabel:`Reset Zoom` button appears when zoom is not 100%, and resets to"
 " 100%."
 msgstr "ズームが100%でない場合、\\ :guilabel:`Reset Zoom` ボタンが表示され、100%にリセットします。"
 
-#: ../doc/files.rst:137
+#: ../files.rst:147
 msgid ""
 "Resize or maximize the window to suit your workspace. Preview and Split File"
 " remember your window size when you save the project."
 msgstr ""
 "作業スペースに合わせてウィンドウのサイズを変更または最大化してください。プレビューとスプリットファイルは、プロジェクトを保存するとウィンドウサイズを記憶します。"
 
-#: ../doc/files.rst:140
+#: ../files.rst:150
 msgid ""
 "The colored bar beneath the ruler shows sections already loaded for "
 "playback. If playback is choppy, try a smaller window or :ref:`optimize the "
@@ -424,7 +446,7 @@ msgstr ""
 "ルーラーの下の色付きバーは、再生のために既に読み込まれたセクションを示します。再生が途切れる場合は、ウィンドウを小さくするか "
 ":ref:`ファイルを最適化する <optimize_ref>` を試してください。"
 
-#: ../doc/files.rst:143
+#: ../files.rst:153
 msgid ""
 "Preview File shows playback and scrubbing controls only. Preview Clip and "
 "Split File add range editing below the shared preview. The source ruler and "
@@ -440,10 +462,10 @@ msgid ""
 msgstr ""
 "Preview File は再生とスクラブのコントロールのみを表示します。Preview Clip と Split File "
 "は共有プレビューの下に範囲編集を追加します。ソースルーラーとフィルムストリップは全録画を表示し、選択範囲をハイライトします。どちらかのグリップをドラッグして範囲を調整し、プレイヘッドも一緒に移動します。フィルムストリップ上のルーラーをドラッグすると範囲を変更せずにスクラブできます。開始と終了のタイムコードを編集して正確な境界を設定するか、隣接する時計ボタンをクリックして現在のプレイヘッド位置を使用します（\\"
-" :kbd:`I` / :kbd:`O`\\ "
+" :kbd:`I` / :kbd:`O` \\ "
 "）。終了は最後に含まれるフレームで、一フレームの範囲も有効です。期間は選択範囲の長さを示し、開始を固定したまま終了を移動するために編集可能です。期間は最低1フレーム、最大は残りのソース長に制限されます。再生横のボタンは開始と終了にジャンプします。"
 
-#: ../doc/files.rst:155
+#: ../files.rst:165
 msgid ""
 "When editing a timeline clip, :guilabel:`Update Clip` updates only that "
 "clip. Its position stays fixed and its duration changes; neighboring clips "
@@ -455,7 +477,7 @@ msgstr ""
 "はそのクリップのみを更新します。位置は固定され、期間が変更されます。隣接するクリップは移動しません。ロックまたはリタイムされたクリップはプレビューできますが、範囲の適用は無効です。\\"
 " :guilabel:`Reset` は保存された範囲を再読み込みします。各更新は1つの元に戻すステップです。"
 
-#: ../doc/files.rst:160
+#: ../files.rst:170
 msgid ""
 "Split File provides Start, End, Duration, and an optional Name beside "
 ":guilabel:`Create`. Each click creates one Project Files entry and leaves "
@@ -479,7 +501,7 @@ msgstr ""
 ":guilabel:`Update Clip` はクリッププレビューを保存して閉じます。変更を適用せずに閉じるにはウィンドウの閉じる操作または "
 ":kbd:`Esc` を使用してください。"
 
-#: ../doc/files.rst:173
+#: ../files.rst:183
 msgid ""
 "Drag a filmstrip handle to trim, drag inside the selection to move it, or "
 "drag outside it to draw a new range. Click to seek, or drag on the ruler to "
@@ -487,7 +509,7 @@ msgid ""
 msgstr ""
 "フィルムストリップのハンドルをドラッグしてトリムし、選択範囲内をドラッグして移動し、範囲外をドラッグして新しい範囲を描画します。クリックでシークし、ルーラーをドラッグすると範囲を変更せずにスクラブできます。"
 
-#: ../doc/files.rst:177
+#: ../files.rst:187
 msgid ""
 "If a modified range changes elsewhere in the project, discard its local "
 "changes and reload it before saving. The dialog remains attached to its "
@@ -496,7 +518,7 @@ msgstr ""
 "変更された範囲がプロジェクトの他の場所で変更された場合、ローカルの変更を破棄して保存前に再読み込みしてください。メインウィンドウの選択が変わっても、ダイアログは元のソースまたはタイムラインクリップに付随したままです。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:185
+#: ../files.rst:195
 msgid ""
 "Optimized preview files are lower-resolution copies of your source video "
 "files (sometimes referred to as proxy files), used to improve editing "
@@ -506,11 +528,11 @@ msgid ""
 msgstr ""
 "最適化されたプレビューファイルは、元のメディアを変更せずに編集の応答性を向上させるために使用される、元のビデオファイルの低解像度コピー（プロキシファイルとも呼ばれます）です。4K、高フレームレート、高ビットレートの映像などの大きなフォーマットで特に役立ちます。"
 
-#: ../doc/files.rst:190
+#: ../files.rst:200
 msgid "Automatic optimization"
 msgstr "自動最適化"
 
-#: ../doc/files.rst:191
+#: ../files.rst:201
 msgid ""
 "When OpenShot creates a video's first thumbnail, it records how long the "
 "first frame takes to produce. This uses work already needed to display the "
@@ -522,7 +544,7 @@ msgstr ""
 "で動画を表示するために既に必要な処理を利用しており、別のデコードテストはありません。サムネイルフレームの生成に :guilabel:`Auto-"
 "Optimize Threshold` より長くかかる動画は、小さいプレビューコピーを使うことで恩恵を受ける可能性があります。"
 
-#: ../doc/files.rst:196
+#: ../files.rst:206
 msgid ""
 "With the default :guilabel:`Ask` preference, a banner appears when OpenShot "
 "finds a qualifying video in a project that does not yet have a saved choice:"
@@ -530,13 +552,13 @@ msgstr ""
 "デフォルトの :guilabel:`Ask` 設定では、OpenShot "
 "がまだ保存された選択肢のないプロジェクト内で条件を満たす動画を見つけるとバナーが表示されます："
 
-#: ../doc/files.rst:199
+#: ../files.rst:209
 msgid ""
 "**Optimize videos for smoother playback?** Originals and export quality stay"
 " unchanged."
 msgstr "**動画をよりスムーズに再生するために最適化しますか？** オリジナルとエクスポート品質は変更されません。"
 
-#: ../doc/files.rst:201
+#: ../files.rst:211
 msgid ""
 "Click :guilabel:`Optimize Automatically` to enable automatic optimization "
 "for the current project. The banner disappears immediately, and qualifying "
@@ -547,14 +569,14 @@ msgstr ""
 ":guilabel:`Optimize Automatically` "
 "をクリックすると、現在のプロジェクトで自動最適化が有効になります。バナーはすぐに消え、条件を満たす動画が最適化キューに追加されます。後でインポートする動画も条件を満たせばキューに加わり、他の動画が最適化中でも同様です。各ファイルごとに再度尋ねられることはありません。"
 
-#: ../doc/files.rst:206
+#: ../files.rst:216
 msgid ""
 "You can continue editing while optimization runs. There is no progress "
 "banner; progress appears on the files in Project Files instead."
 msgstr ""
 "最適化が実行されている間も編集を続けられます。進行状況のバナーは表示されず、代わりに Project Files のファイル上に進行状況が表示されます。"
 
-#: ../doc/files.rst:209
+#: ../files.rst:219
 msgid ""
 "Click :guilabel:`Not Now` or close the banner to decline. OpenShot remembers"
 " your choice when you save the project, so reopening it or importing more "
@@ -567,12 +589,12 @@ msgid ""
 msgstr ""
 ":guilabel:`今はしない` をクリックするかバナーを閉じて拒否してください。OpenShot "
 "はプロジェクトを保存すると選択を記憶するため、再度開いたり動画をインポートしても提案は繰り返されません。選択を変更するには、\\ "
-":menuselection:`ファイル --> 自動最適化` をチェックまたはチェック解除するか、\\ :kbd:`Ctrl+Alt+O`\\ "
-"（macOS では :kbd:`Command+Alt+O`\\ ）を押してください。このショートカットは :menuselection:`編集 -->"
-" 設定 --> キーボード` でカスタマイズできます。オフにすると新しい自動処理は停止しますが、既に開始されたジョブはファイルの "
+":menuselection:`ファイル --> 自動最適化` をチェックまたはチェック解除するか、\\ :kbd:`Ctrl+Alt+O` \\ "
+"（macOS では :kbd:`Command+Alt+O` \\ ）を押してください。このショートカットは :menuselection:`編集 "
+"--> 設定 --> キーボード` でカスタマイズできます。オフにすると新しい自動処理は停止しますが、既に開始されたジョブはファイルの "
 ":guilabel:`最適化` サブメニューからキャンセル可能です。既存の最適化済みコピーは引き続き利用可能です。"
 
-#: ../doc/files.rst:217
+#: ../files.rst:227
 msgid ""
 "In :menuselection:`Edit --> Preferences`, open the :guilabel:`Optimize` tab "
 "(see :ref:`preferences_optimize_ref`):"
@@ -580,7 +602,7 @@ msgstr ""
 ":menuselection:`編集 --> 設定` で :guilabel:`最適化` タブを開きます（\\ "
 ":ref:`preferences_optimize_ref` を参照）："
 
-#: ../doc/files.rst:220
+#: ../files.rst:230
 msgid ""
 ":guilabel:`Auto-Optimize`: :guilabel:`Ask` shows the banner and is the "
 "default. :guilabel:`Always` optimizes qualifying videos without a banner. "
@@ -588,21 +610,21 @@ msgid ""
 "defaults apply to projects without a saved choice; a project's own setting "
 "takes precedence."
 msgstr ""
-":guilabel:`自動最適化`\\ ：\\ :guilabel:`確認` はバナーを表示し、デフォルト設定です。\\ :guilabel:`常に` "
-"はバナーなしで条件を満たす動画を最適化します。\\ :guilabel:`しない` "
+":guilabel:`自動最適化` \\ ：\\ :guilabel:`確認` はバナーを表示し、デフォルト設定です。\\ :guilabel:`常に`"
+" はバナーなしで条件を満たす動画を最適化します。\\ :guilabel:`しない` "
 "は提案と自動処理を無効にします。これらのデフォルトは選択が保存されていないプロジェクトに適用され、プロジェクト固有の設定が優先されます。"
 
-#: ../doc/files.rst:224
+#: ../files.rst:234
 msgid ""
 ":guilabel:`Auto-Optimize Threshold`: defaults to **200 ms**. Lower values "
 "include more videos; higher values include fewer. This measures producing "
 "the first thumbnail frame, not opening the file, saving the thumbnail, or "
 "waiting in a queue."
 msgstr ""
-":guilabel:`自動最適化の閾値`\\ ：デフォルトは **200 ms** "
+":guilabel:`自動最適化の閾値` \\ ：デフォルトは **200 ms** "
 "です。値が低いほど多くの動画が対象となり、高いほど少なくなります。これはファイルを開く、サムネイルを保存する、キューで待つのではなく、最初のサムネイルフレームを生成する時間を測定します。"
 
-#: ../doc/files.rst:227
+#: ../files.rst:237
 msgid ""
 ":guilabel:`Optimized Preview Resolution` and :guilabel:`Concurrent Optimize "
 "Jobs` control the preview copies and how many videos can be processed at "
@@ -610,7 +632,7 @@ msgid ""
 msgstr ""
 ":guilabel:`最適化プレビュー解像度` と :guilabel:`同時最適化ジョブ数` はプレビューコピーと同時に処理できる動画数を制御します。"
 
-#: ../doc/files.rst:230
+#: ../files.rst:240
 msgid ""
 "Thumbnail timing is saved with each file in the project. OpenShot reuses a "
 "valid timing when you reopen the project on the same computer. A changed "
@@ -631,7 +653,7 @@ msgstr ""
 " :guilabel:`ファイル → 自動最適化` を有効にするとこれらのチェックも開始されます。\\ :guilabel:`しない` "
 "を選択するかバナーを閉じると、そのプロジェクトでのさらなるチェックは停止します。次回のためにタイミングを保持するにはプロジェクトを保存してください。動画はいつでも手動で最適化できます。"
 
-#: ../doc/files.rst:240
+#: ../files.rst:250
 msgid ""
 "The threshold is a guide, not a guarantee of playback performance. Other "
 "applications can affect timing, and effects or overlapping clips can slow "
@@ -642,7 +664,7 @@ msgid ""
 msgstr ""
 "閾値は目安であり、再生性能の保証ではありません。他のアプリケーションがタイミングに影響を与えることがあり、エフェクトや重なったクリップはソース動画とは独立して再生を遅くすることがあります。最適化コピーはプロジェクトのアセットフォルダーに追加のディスクスペースを使用しますが、元のファイルやエクスポート品質は変更されません。キャンセルまたは失敗した自動ジョブは現在のプロジェクトセッション中に自動的に再試行されません。"
 
-#: ../doc/files.rst:246
+#: ../files.rst:256
 msgid ""
 "Closing OpenShot cancels queued and running optimization jobs. Active jobs "
 "finish their current processing step before closing, and unfinished preview "
@@ -651,67 +673,67 @@ msgstr ""
 "OpenShot "
 "を閉じると、キューにあるおよび実行中の最適化ジョブがキャンセルされます。実行中のジョブは閉じる前に現在の処理ステップを完了し、未完成のプレビューファイルは削除されます。"
 
-#: ../doc/files.rst:250
+#: ../files.rst:260
 msgid "Optimization status"
 msgstr "最適化状況"
 
-#: ../doc/files.rst:251
+#: ../files.rst:261
 msgid ""
 "Hover over a file in Project Files to see its filename followed by a brief "
 "status:"
 msgstr "プロジェクトファイルでファイルにカーソルを合わせると、ファイル名と簡単な状態が表示されます："
 
-#: ../doc/files.rst:257
+#: ../files.rst:267
 msgid "Tooltip status"
 msgstr "ツールチップの状態"
 
-#: ../doc/files.rst:258
+#: ../files.rst:268
 msgid "Meaning"
 msgstr "意味"
 
-#: ../doc/files.rst:259
+#: ../files.rst:269
 msgid "Queued for optimization"
 msgstr "最適化待ちキューに登録済み"
 
-#: ../doc/files.rst:260
+#: ../files.rst:270
 msgid "Waiting for an available optimization job slot."
 msgstr "利用可能な最適化ジョブスロットを待機中。"
 
-#: ../doc/files.rst:261
+#: ../files.rst:271
 msgid "Optimizing for smoother playback — 35%"
 msgstr "スムーズな再生のため最適化中 — 35%"
 
-#: ../doc/files.rst:262
+#: ../files.rst:272
 msgid "Creating a preview copy. The percentage shows progress."
 msgstr "プレビューコピーを作成中。パーセンテージは進行状況を示します。"
 
-#: ../doc/files.rst:263
+#: ../files.rst:273
 msgid "Optimized for smoother playback"
 msgstr "スムーズな再生のために最適化済み"
 
-#: ../doc/files.rst:264
+#: ../files.rst:274
 msgid "The preview copy is ready to use."
 msgstr "プレビューコピーの準備ができました。"
 
-#: ../doc/files.rst:265
+#: ../files.rst:275
 msgid "Canceling optimization"
 msgstr "最適化をキャンセル中"
 
-#: ../doc/files.rst:266
+#: ../files.rst:276
 msgid "Stopping the current job and cleaning up the unfinished copy."
 msgstr "現在のジョブを停止し、未完成のコピーをクリーンアップしています。"
 
-#: ../doc/files.rst:267
+#: ../files.rst:277
 msgid "Optimized preview missing"
 msgstr "最適化プレビューが見つかりません"
 
-#: ../doc/files.rst:268
+#: ../files.rst:278
 msgid ""
 "The linked preview copy cannot be found. Recreate it with Optimize Video or "
 "link an existing copy."
 msgstr "リンクされたプレビューコピーが見つかりません。動画の最適化で再作成するか、既存のコピーをリンクしてください。"
 
-#: ../doc/files.rst:270
+#: ../files.rst:280
 msgid ""
 "To stop a queued or running job, right-click the file and choose "
 ":menuselection:`Optimize --> Cancel`. Canceling a job does not turn off "
@@ -721,12 +743,12 @@ msgstr ""
 "を選択してください。ジョブをキャンセルしても、後のインポートのために :menuselection:`ファイル --> 自動最適化` "
 "はオフになりません。"
 
-#: ../doc/files.rst:275
+#: ../files.rst:285
 msgid "Manual optimization"
 msgstr "手動最適化"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:276
+#: ../files.rst:286
 msgid ""
 "For video files, the file context menu includes an :guilabel:`Optimize` "
 "submenu. This feature creates or links smaller preview copies of your source"
@@ -738,22 +760,22 @@ msgstr ""
 "サブメニューが含まれています。この機能は、元のクリップの小さいプレビューコピーを作成またはリンクし、低速のシステムや高解像度の映像での再生やスクラブを改善します。最適化はまた、タイムラインのズーム時に編集の滑らかさをさらに向上させるためにサムネイルを事前読み込みします。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:281
+#: ../files.rst:291
 msgid "The :guilabel:`Optimize` submenu contains these actions:"
 msgstr ":guilabel:`Optimize` サブメニューには以下の操作が含まれます:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:287
+#: ../files.rst:297
 msgid "Action"
 msgstr "操作"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:289
+#: ../files.rst:299
 msgid "Optimize Video"
 msgstr "ビデオを最適化"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:290
+#: ../files.rst:300
 msgid ""
 "Create an optimized preview file for each selected video file. OpenShot "
 "stores these files in the project's ``optimized`` assets folder."
@@ -762,12 +784,12 @@ msgstr ""
 "アセットフォルダーに保存します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:291
+#: ../files.rst:301
 msgid "Link to Existing..."
 msgstr "既存のファイルにリンク..."
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:292
+#: ../files.rst:302
 msgid ""
 "Choose a folder containing already-created optimized files and link the best"
 " matching files to the selected source clips. This supports common proxy "
@@ -777,31 +799,31 @@ msgstr ""
 "すでに作成された最適化ファイルを含むフォルダーを選択し、最適な一致ファイルを選択したソースクリップにリンクします。一般的なプロキシ命名スタイル、既知のプロキシ接尾辞、ファイルID接尾辞、および拡張子の変更に対応しています。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:293
+#: ../files.rst:303
 msgid "Unlink"
 msgstr "リンク解除"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:294
+#: ../files.rst:304
 msgid ""
 "Remove the optimized preview link from the selected file without deleting "
 "the optimized file from disk."
 msgstr "ディスク上の最適化ファイルを削除せずに、選択したファイルから最適化プレビューのリンクを削除します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:295
+#: ../files.rst:305
 msgid "Delete & Unlink"
 msgstr "削除してリンク解除"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:296
+#: ../files.rst:306
 msgid ""
 "Delete the linked optimized file from disk, then remove the link from the "
 "selected file."
 msgstr "リンクされた最適化ファイルをディスクから削除し、その後選択したファイルからリンクを削除します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:298
+#: ../files.rst:308
 msgid ""
 "When optimization is in progress, the submenu changes to a single "
 ":guilabel:`Cancel` action for the selected file(s). Optimized preview files "
@@ -812,7 +834,7 @@ msgstr ""
 "アクションに変わります。最適化されたプレビューファイルは編集とプレビュー再生のみに使用されます。最終的なエクスポートは元のソースファイルを使用します。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:301
+#: ../files.rst:311
 msgid ""
 "When you use :guilabel:`Link to Existing...`, OpenShot tries to match each "
 "selected source clip to an existing optimized file in a safe order. It first"
@@ -829,11 +851,11 @@ msgstr ""
 "``_proxy``, ``_preview``, ``_optimized``, ``_lowres`` のような一般的なプロキシスタイルの名前、\\"
 " ``_720p`` や ``_1080p`` のような解像度タグ、\\ ``_p`` "
 "のようなカメラ/エディタスタイルのバリエーションを探します。また、既知のプロキシ接尾辞の後に OpenShot ファイルIDを追加した名前（例: "
-"``clip001_proxy_F1.mp4``\\ ）もサポートし、ファイルIDのみで命名されたファイル（例: ``F1.mp4``\\ "
+"``clip001_proxy_F1.mp4`` \\ ）もサポートし、ファイルIDのみで命名されたファイル（例: ``F1.mp4`` \\ "
 "）にもマッチできます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:308
+#: ../files.rst:318
 msgid ""
 "Best practice when bringing your own optimized files is to keep the same "
 "base filename as the source clip and add a clear proxy-style suffix, for "
@@ -849,7 +871,7 @@ msgstr ""
 "``clip001_proxy_F1.mp4`` です。OpenShot は ``_final`` や ``_reviewcopy`` "
 "のような無関係な接尾辞を安全なプロキシ命名パターンとして扱わないため、これらは避けてください。"
 
-#: ../doc/files.rst:317
+#: ../files.rst:327
 msgid ""
 "Use **Split File** to choose the parts of a longer recording you want to "
 "work with. Right click a file in **Project Files** and choose "
@@ -861,7 +883,7 @@ msgstr ""
 ":guilabel:`ファイルを分割` を選択してください。セグメントの開始と終了を選び、任意で名前を付けて :guilabel:`作成` "
 "をクリックします。マーカーを調整し、必要なだけ繰り返してセグメントを準備してください。"
 
-#: ../doc/files.rst:322
+#: ../files.rst:332
 msgid ""
 "Each segment appears in Project Files and can be added to the timeline like "
 "any other file. The segments all use the original media on disk, so you can "
@@ -869,7 +891,7 @@ msgid ""
 msgstr ""
 "各セグメントはプロジェクトファイルに表示され、他のファイルと同様にタイムラインに追加できます。セグメントはすべてディスク上の元のメディアを使用するため、録画の余分なコピーを作成せずに準備できます。"
 
-#: ../doc/files.rst:325
+#: ../files.rst:335
 msgid ""
 "When you add a segment to the timeline, OpenShot gives its properties "
 "starting keyframes at the segment's beginning. For example, with "
@@ -881,7 +903,7 @@ msgstr ""
 ":ref:`auto_keyframes_ref` "
 "がオンの場合、終わりまで移動して回転を変更すると、そのセグメントの長さにわたって回転します。アニメーションは選択した部分から始まります。"
 
-#: ../doc/files.rst:329
+#: ../files.rst:339
 msgid ""
 "If you have already animated a timeline clip, slicing it preserves that "
 "animation through the cut. Split File is useful for choosing your segments "
@@ -889,7 +911,7 @@ msgid ""
 msgstr ""
 "すでにタイムラインクリップにアニメーションを付けている場合、分割してもそのアニメーションは切断部分を通じて保持されます。ファイルを分割は、その作業を始める前にセグメントを選ぶのに便利です。"
 
-#: ../doc/files.rst:332
+#: ../files.rst:342
 msgid ""
 "Preview an existing split-file entry to adjust its saved IN/OUT range. The "
 "ruler includes the surrounding footage, allowing you to extend the range "
@@ -898,7 +920,7 @@ msgstr ""
 "既存の分割ファイルエントリーをプレビューして保存されたIN/OUT範囲を調整します。ルーラーには周囲の映像も含まれているため、ソースを再インポートせずに範囲を再度拡張できます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:336
+#: ../files.rst:346
 msgid ""
 "Please refer to the section :ref:`clips_cutting_slicing_ref` for more ways "
 "to cut and slice clips directly in the timeline."
@@ -907,7 +929,7 @@ msgstr ""
 "を参照してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:340
+#: ../files.rst:350
 msgid ""
 "If you want your split file segments available outside of your OpenShot "
 "project, or want to copy all your video assets to one place, you can do this"
@@ -922,7 +944,7 @@ msgstr ""
 ":guilabel:` エクスポート` をクリックしてください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:345
+#: ../files.rst:355
 msgid ""
 "NOTE: This will export each file or file segment using its **original video "
 "profile** (width, height, framerate, aspect ratio, etc...). It also supports"
@@ -936,7 +958,7 @@ msgstr ""
 "にも対応しています。例えば、長いビデオファイルを複数のセグメントに分割し（名前を付けた場合）、それらすべてのセグメントを元のファイルのビデオプロファイルを使って別々のビデオファイルとしてエクスポートできます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:352
+#: ../files.rst:362
 msgid ""
 "In certain cases, you might need to add many files to the timeline at the "
 "same time. For example, a photo slideshow, or a large number of short video "
@@ -948,119 +970,119 @@ msgstr ""
 "ダイアログはこの作業を自動化します。まず、追加したいすべてのファイルを選択し、右クリックして「タイムラインに追加」を選択してください。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:362 ../doc/files.rst:386
+#: ../files.rst:372 ../files.rst:396
 msgid "#"
 msgstr "＃"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:362 ../doc/files.rst:386
+#: ../files.rst:372 ../files.rst:396
 msgid "Name"
 msgstr "名前"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:364 ../doc/files.rst:388
+#: ../files.rst:374 ../files.rst:398
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:364
+#: ../files.rst:374
 msgid "Selected Files"
 msgstr "選択されたファイル"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:364
+#: ../files.rst:374
 msgid "The list of selected files that need to be added to the timeline"
 msgstr "タイムラインに追加する必要がある選択されたファイルのリスト"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:365 ../doc/files.rst:389
+#: ../files.rst:375 ../files.rst:399
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:365
+#: ../files.rst:375
 msgid "Order of Files"
 msgstr "ファイルの順序"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:365
+#: ../files.rst:375
 msgid ""
 "Use these buttons to reorder the list of files (move up, move down, "
 "randomize, remove)"
 msgstr "これらのボタンを使ってファイルのリストの順序を変更します（上へ移動、下へ移動、ランダム化、削除）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:366
+#: ../files.rst:376
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:366
+#: ../files.rst:376
 msgid "Timeline Position"
 msgstr "タイムラインの位置"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:366
+#: ../files.rst:376
 msgid ""
 "Choose the starting position and track where these files need to be inserted"
 " on the timeline"
 msgstr "これらのファイルをタイムラインのどの位置とトラックに挿入するかを選択します"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:367
+#: ../files.rst:377
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:367
+#: ../files.rst:377
 msgid "Fade Options"
 msgstr "フェードオプション"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:367
+#: ../files.rst:377
 msgid ""
 "Fade in, fade out, both, or none (only affects the image, and not audio)"
 msgstr "フェードイン、フェードアウト、両方、またはなし（画像にのみ影響し、音声には影響しません）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:368
+#: ../files.rst:378
 msgid "5"
 msgstr "5"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:368
+#: ../files.rst:378
 msgid "Zoom Options"
 msgstr "ズームオプション"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:368
+#: ../files.rst:378
 msgid "Zoom in, zoom out, or none"
 msgstr "ズームイン、ズームアウト、またはなし"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:369
+#: ../files.rst:379
 msgid "6"
 msgstr "6"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:369
+#: ../files.rst:379
 msgid "Transitions"
 msgstr "トランジション"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:369
+#: ../files.rst:379
 msgid ""
 "Choose a specific transition to use between files, random, or none (only "
 "affects the image, and not the audio)"
 msgstr "ファイル間で使用する特定のトランジション、ランダム、またはなしを選択します（画像にのみ影響し、音声には影響しません）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:375
+#: ../files.rst:385
 msgid "Properties"
 msgstr "プロパティ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:376
+#: ../files.rst:386
 msgid ""
 "To view the properties of any imported file in your video project, right "
 "click on the file, and choose **File Properties**. This will launch the file"
@@ -1072,30 +1094,30 @@ msgstr ""
 "を選択します。これによりファイルプロパティダイアログが開き、メディアファイルの情報が表示されます。特定の種類の画像（例：画像シーケンス）では、このダイアログでフレームレートも調整できます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:388
+#: ../files.rst:398
 msgid ""
 "Select an image sequence in the **Project Files** panel, right click and "
 "choose **File Properties**"
 msgstr "**プロジェクトファイル** パネルで画像シーケンスを選択し、右クリックして\\ **ファイルのプロパティ** を選択します"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:389
+#: ../files.rst:399
 msgid "Frame Rate"
 msgstr "フレームレート"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:389
+#: ../files.rst:399
 msgid ""
 "For image sequences, you can also adjust the frame rate of the animation"
 msgstr "画像シーケンスの場合、アニメーションのフレームレートも調整できます"
 
-#: ../doc/files.rst:398
+#: ../files.rst:408
 msgid ""
 "Removing an entry from **Project Files** does not delete the source media "
 "from disk."
 msgstr "**プロジェクトファイル** からエントリを削除しても、元のメディアファイルはディスクから削除されません。"
 
-#: ../doc/files.rst:400
+#: ../files.rst:410
 msgid ""
 "You can import the file again whenever you need it. For example, after "
 "preparing several :ref:`Split File segments <split_clip_ref>` and removing "
@@ -1109,12 +1131,12 @@ msgstr ""
 "を準備し、元のファイルをプロジェクトファイルから削除した後で、録画の別の部分を使いたい場合があります。録画全体を扱うために再度インポートしてください。既存のセグメントはそのまま残ります。元のファイルがすでにプロジェクトファイルにある場合は、再インポートするとそれが選択されます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:408
+#: ../files.rst:418
 msgid "Project Assets Folder"
 msgstr "プロジェクト資産フォルダ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:409
+#: ../files.rst:419
 msgid ""
 "OpenShot creates and uses a few **temporary working folders** while you "
 "edit. These live under ``.openshot_qt/`` in your user profile and hold "
@@ -1124,7 +1146,7 @@ msgstr ""
 "``.openshot_qt/`` 以下にあり、OpenShotが生成するプロジェクト固有のファイルを格納します："
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:412
+#: ../files.rst:422
 msgid ""
 "``.openshot_qt/blender/`` - Blender animation renders created by the "
 "Animated Title dialog"
@@ -1132,19 +1154,19 @@ msgstr ""
 "``.openshot_qt/blender/`` - アニメーションタイトルダイアログで作成されたBlenderアニメーションレンダリング"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:413
+#: ../files.rst:423
 msgid "``.openshot_qt/title/`` - SVG title files created by the Title dialog"
 msgstr "``.openshot_qt/title/`` - タイトルダイアログで作成されたSVGタイトルファイル"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:414
+#: ../files.rst:424
 msgid ""
 "``.openshot_qt/thumbnail/`` - Thumbnails generated for Project Files and "
 "Timeline"
 msgstr "``.openshot_qt/thumbnail/`` - プロジェクトファイルとタイムライン用に生成されたサムネイル"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:415
+#: ../files.rst:425
 msgid ""
 "``.openshot_qt/clipboard/`` - Media created from clipboard pastes (images, "
 "audio, or video that must be saved to disk first)"
@@ -1153,19 +1175,19 @@ msgstr ""
 "クリップボードから貼り付けたメディア（画像、音声、またはビデオで、最初にディスクに保存する必要があります）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:416
+#: ../files.rst:426
 msgid ""
 "``.openshot_qt/optimized/`` - Optimized preview files created for smoother "
 "editing"
 msgstr "``.openshot_qt/optimized/`` - よりスムーズな編集のために作成された最適化プレビューファイル"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:417
+#: ../files.rst:427
 msgid "``.openshot_qt/protobuf_data`` - Tracking and object detection data"
 msgstr "``.openshot_qt/protobuf_data`` - トラッキングおよび物体検出データ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:419
+#: ../files.rst:429
 msgid ""
 "When you choose **File→Save As**, OpenShot copies these folders into your "
 "project directory, inside a single folder named ``PROJECTNAME_Assets``. For "
@@ -1179,22 +1201,20 @@ msgstr ""
 "``MyProject_Assets/optimized`` にはプロジェクトにリンクされた最適化プレビューファイルが含まれます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:423
-#, fuzzy
+#: ../files.rst:433
 msgid ""
 "As part of this process, all paths inside your ``*.osp`` project file are "
 "updated to be **relative** to your project folder."
 msgstr ""
-"このプロセスの一環として、\\ ``*.osp`` プロジェクトファイル内のすべてのパスはプロジェクトフォルダに対して\\ **相対的** "
-"に更新されます。これにより、すべてが自己完結し、1つのフォルダとして移動やバックアップが簡単になります。"
+"この処理の一環として、 ``*.osp`` プロジェクトファイル内のすべてのパスはプロジェクトフォルダーに対して **相対的** に更新されます。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:426
+#: ../files.rst:436
 msgid "Missing Files"
 msgstr "欠損ファイル"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:428
+#: ../files.rst:438
 msgid ""
 "When you create and save a project in OpenShot, any files imported into the "
 "software (such as videos, audio, and images) must remain accessible "
@@ -1206,7 +1226,7 @@ msgstr ""
 "OpenShotでプロジェクトを作成して保存すると、ソフトウェアにインポートされたファイル（動画、音声、画像など）は、プロジェクトの期間中ずっとアクセス可能でなければなりません。つまり、これらのインポートされたファイルを名前変更、削除、または別のフォルダーに移動してはいけません。さらに、これらのファイルがあるフルパスも名前変更してはいけません。この原則は他の動画編集ソフトウェアにも当てはまります。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:433
+#: ../files.rst:443
 msgid ""
 "For example, users might move or delete folders, unplug their USB devices, "
 "or move or delete their project files. Any of these examples cause a "
@@ -1220,7 +1240,7 @@ msgstr ""
 "メッセージが表示されます。この場合、OpenShotは欠落しているファイルのフォルダーを探すよう促します。プロジェクトに追加したファイルの数によっては、OpenShotが何度も欠落ファイルの場所を尋ねることがあります。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:437
+#: ../files.rst:447
 msgid ""
 "When OpenShot saves a project, all file paths are converted to **relative** "
 "file paths. As long as you keep all assets organized in the same parent "
@@ -1232,7 +1252,7 @@ msgstr ""
 "パスに変換されます。すべてのアセットを同じ親フォルダー内に整理しておけば（\\\\*.ospプロジェクトファイルを含む）、プロジェクトフォルダーを移動しても欠落ファイルの警告は表示されません。自己完結型のプロジェクトフォルダーを別のコンピューターに移動しても問題ありません。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/files.rst:441
+#: ../files.rst:451
 msgid ""
 "Everyone has their unique way of organizing files, and it's crucial to "
 "remember not to make changes to file paths, rename files, or delete files "
@@ -1240,8 +1260,8 @@ msgid ""
 "a detailed guide on missing file(s), see `The Case of “Missing Files”! "
 "<https://github.com/OpenShot/openshot-qt/wiki/Missing-File-Prompt>`_"
 msgstr ""
-"ファイルの整理方法は人それぞれですが、動画編集ソフトを使う際にはファイルパスの変更、ファイルの名前変更、削除をしないことが重要です。これらは欠落ファイルの問題を引き起こす可能性があります。欠落ファイルに関する詳細なガイドは、`The"
-" Case of “Missing Files”! <https://github.com/OpenShot/openshot-"
+"ファイルの整理方法は人それぞれですが、動画編集ソフトを使う際にはファイルパスの変更、ファイルの名前変更、削除をしないことが重要です。これらは欠落ファイルの問題を引き起こす可能性があります。欠落ファイルに関する詳細なガイドは、"
+" `The Case of “Missing Files”! <https://github.com/OpenShot/openshot-"
 "qt/wiki/Missing-File-Prompt>`_ を参照してください。"
 
 # Translated with gpt-4.1-mini

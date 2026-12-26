@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:21
+#: ../developers.rst:21
 msgid "Developers"
 msgstr "Dezvoltatori"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:23
+#: ../developers.rst:23
 msgid ""
 "If you are a programmer (or want to become a programmer), and are interested"
 " in developing new features, fixing bugs, or improving the user interface "
@@ -36,67 +36,65 @@ msgstr ""
 "cum să începeți și să vă implicați!"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:28
+#: ../developers.rst:28
 msgid "The Big Picture"
 msgstr "Imaginea de ansamblu"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:29
+#: ../developers.rst:29
 msgid ""
-"OpenShot Video Editor has 3 main components, a Python & PyQt user interface "
+"OpenShot Video Editor has 3 main components, a Python and Qt user interface "
 "(:openshot-github:`openshot-qt`), a C++ audio library (:openshot-"
 "github:`libopenshot-audio`) and a C++ video library (:openshot-"
-"github:`libopenshot`). If you are not familiar with Python, PyQt, or C++, "
+"github:`libopenshot`). If you are not familiar with Python, Qt, or C++, "
 "those would be great topics to research and learn more about at this point."
 msgstr ""
 "OpenShot Video Editor are 3 componente principale: o interfață utilizator "
-"Python & PyQt (:openshot-github:`openshot-qt`), o bibliotecă audio C++ "
+"Python și Qt (:openshot-github:`openshot-qt`), o bibliotecă audio C++ "
 "(:openshot-github:`libopenshot-audio`) și o bibliotecă video C++ (:openshot-"
-"github:`libopenshot`). Dacă nu sunteți familiarizat cu Python, PyQt sau C++,"
-" acestea ar fi subiecte excelente pentru a le cerceta și a învăța mai multe "
+"github:`libopenshot`). Dacă nu sunteți familiarizat cu Python, Qt sau C++, "
+"acestea ar fi subiecte excelente pentru a le cerceta și a învăța mai multe "
 "în acest moment."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:35
+#: ../developers.rst:35
 msgid ""
-"However, many bugs can be fixed and new features added with only Python "
-"knowledge, since the C++ components are not involved in the user interface "
-"at all. Python is an amazing language, and is super fun to learn, and is the"
-" only prerequisite skill needed to become an OpenShot developer!"
+"Many interface changes need only Python. Video processing, effects, text "
+"rendering, and playback also use the C++ libraries, so changes to those "
+"features may require work in more than one repository."
 msgstr ""
-"Totuși, multe erori pot fi remediate și funcții noi adăugate doar cu "
-"cunoștințe de Python, deoarece componentele C++ nu sunt implicate deloc în "
-"interfața utilizator. Python este un limbaj uimitor, foarte distractiv de "
-"învățat și este singura abilitate prealabilă necesară pentru a deveni "
-"dezvoltator OpenShot!"
+"Multe modificări ale interfeței necesită doar Python. Procesarea video, "
+"efectele, redarea textului și redarea folosesc, de asemenea, bibliotecile "
+"C++, astfel încât modificările acestor funcții pot necesita lucrări în mai "
+"mult de un depozit."
+
+#: ../developers.rst:38
+msgid ""
+"In ``openshot-qt``, window and dialog code is under ``src/windows``, shared "
+"application logic is under ``src/classes``, and tests are under "
+"``src/tests``. Import Qt classes through ``qt_api`` rather than directly "
+"from PyQt or PySide, so changes work with all supported bindings."
+msgstr ""
+"În ``openshot-qt``, codul pentru ferestre și dialoguri se află în "
+"``src/windows``, logica aplicației partajate este în ``src/classes``, iar "
+"testele sunt în ``src/tests``. Importați clasele Qt prin ``qt_api`` în loc "
+"direct din PyQt sau PySide, astfel încât modificările să funcționeze cu "
+"toate legăturile suportate."
+
+#: ../developers.rst:42
+msgid ""
+"The examples below use Ubuntu 24.04 LTS with Qt5/PyQt5. For platform-"
+"specific dependencies and build options, see:"
+msgstr ""
+"Exemplele de mai jos folosesc Ubuntu 24.04 LTS cu Qt5/PyQt5. Pentru "
+"dependențe specifice platformei și opțiuni de construire, consultați:"
+
+#: ../developers.rst:44
+msgid ""
+":libopenshot-wiki:`Linux Build Instructions <Linux-Build-Instructions>`"
+msgstr ""
+":libopenshot-wiki:`Linux Build Instructions <Linux-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:42
-msgid ""
-"The instructions that follow are for Ubuntu Linux, which is the easiest "
-"environment to configure for OpenShot development. If you are using another "
-"OS, I suggest running a virtual machine with Ubuntu LTS before continuing "
-"any further."
-msgstr ""
-"Instrucțiunile care urmează sunt pentru Ubuntu Linux, care este cel mai ușor"
-" mediu de configurat pentru dezvoltarea OpenShot. Dacă folosiți un alt "
-"sistem de operare, vă sugerez să rulați o mașină virtuală cu Ubuntu LTS "
-"înainte de a continua."
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:47
-msgid ""
-"If you must use a Windows or Mac system for development, start by referring "
-"to the build notes in the ``libopenshot`` wiki. Building the library with "
-"all of its dependencies is the most challenging part of the process."
-msgstr ""
-"Dacă trebuie să folosiți un sistem Windows sau Mac pentru dezvoltare, "
-"începeți consultând notele de construire din wiki-ul ``libopenshot``. "
-"Construirea bibliotecii cu toate dependențele sale este cea mai dificilă "
-"parte a procesului."
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:51
+#: ../developers.rst:45
 msgid ""
 ":libopenshot-wiki:`Windows Build Instructions <Windows-Build-Instructions>`"
 msgstr ""
@@ -104,19 +102,19 @@ msgstr ""
 "Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:52
+#: ../developers.rst:46
 msgid ":libopenshot-wiki:`Mac Build Instructions <Mac-Build-Instructions>`"
 msgstr ""
 ":libopenshot-wiki:`Instrucțiuni de construire pentru Mac <Mac-Build-"
 "Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:55
+#: ../developers.rst:49
 msgid "Getting the Latest Source Code"
 msgstr "Obținerea celui mai recent cod sursă"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:56
+#: ../developers.rst:50
 msgid ""
 "Before we can fix any bugs or add any features, we need to get the source "
 "code onto your computer."
@@ -124,94 +122,134 @@ msgstr ""
 "Înainte să putem remedia erori sau adăuga funcții, trebuie să obținem codul "
 "sursă pe calculatorul dumneavoastră."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:59
-msgid "Use git to clone our 3 repositories:"
-msgstr "Folosiți git pentru a clona cele 3 depozite ale noastre:"
+#: ../developers.rst:53
+msgid ""
+"Clone the ``develop`` branch of each repository into the same parent "
+"directory:"
+msgstr ""
+"Clonați ramura ``develop`` a fiecărui depozit în același director părinte:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:68
+#: ../developers.rst:62
 msgid "Configuring your Development Environment"
 msgstr "Configurarea mediului de dezvoltare"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:69
+#: ../developers.rst:63
 msgid ""
-"In order to actually compile or run OpenShot, we need to install some "
-"dependencies on your system. The easiest way to accomplish this is with our "
-"`Daily PPA <https://www.openshot.org/ppa/>`_. A PPA is an unofficial Ubuntu "
-"repository, which has our software packages available to download and "
-"install."
+"Install the compiler, native-library dependencies, and Python runtime "
+"packages. The following is a Qt5 starting point, including Wayland screen-"
+"capture dependencies. Package requirements for supported Ubuntu releases are"
+" maintained in the `OpenShot packaging repository "
+"<https://git.launchpad.net/openshot-packaging/tree/>`_ under each "
+"component's ``debian/control`` and ``debian/rules``. Automated build "
+"examples are also available in the source repositories' "
+"``.github/workflows`` and ``.gitlab-ci.yml`` files."
 msgstr ""
-"Pentru a compila sau rula efectiv OpenShot, trebuie să instalăm câteva "
-"dependențe pe sistemul dumneavoastră. Cel mai simplu mod de a face acest "
-"lucru este cu `Daily PPA <https://www.openshot.org/ppa/>`_ al nostru. Un PPA"
-" este un depozit neoficial Ubuntu, care conține pachetele noastre software "
-"disponibile pentru descărcare și instalare."
+"Instalați compilatorul, dependențele bibliotecilor native și pachetele "
+"runtime Python. Următorul este un punct de plecare pentru Qt5, inclusiv "
+"dependențele pentru captură de ecran Wayland. Cerințele pachetelor pentru "
+"versiunile Ubuntu suportate sunt menținute în `OpenShot packaging repository"
+" <https://git.launchpad.net/openshot-packaging/tree/>`_ sub fișierele "
+"``debian/control`` și ``debian/rules`` ale fiecărui component. Exemple "
+"automate de construire sunt disponibile și în fișierele "
+"``.github/workflows`` și ``.gitlab-ci.yml`` din depozitele sursă."
 
-#: ../doc/developers.rst:110
+#: ../developers.rst:83
+msgid ""
+"This source-build recipe does not need Debian package-building tools such as"
+" ``debhelper`` or ``dh-python``, or the packaged OpenShot libraries: the "
+"following steps build those libraries from source. Optional FFmpeg encoders "
+"depend on how FFmpeg itself was built; installing an encoder's development "
+"package does not enable it in an already-built FFmpeg library."
+msgstr ""
+"Această rețetă de construire din sursă nu necesită unelte Debian pentru "
+"construire de pachete precum ``debhelper`` sau ``dh-python``, nici "
+"bibliotecile OpenShot împachetate: pașii următori construiesc aceste "
+"biblioteci din sursă. Codecurile opționale FFmpeg depind de modul în care a "
+"fost construit FFmpeg; instalarea unui pachet de dezvoltare pentru un "
+"encoder nu îl activează într-o bibliotecă FFmpeg deja construită."
+
+#: ../developers.rst:88
 msgid ""
 "OpenShot supports PyQt5, PyQt6, and PySide6. libopenshot must be built "
 "against the correct Qt version for the binding you are using (Qt5: PyQt5, "
-"Qt6: PyQt6 or PySide6)."
+"Qt6: PyQt6 or PySide6). Select the Python binding with "
+"``OPENSHOT_QT_API=pyqt5``, ``pyqt6``, or ``pyside6``. Use ``-DUSE_QT6=OFF`` "
+"for Qt5 or ``-DUSE_QT6=ON`` for Qt6 when configuring libopenshot. Use the "
+"same Python interpreter to build the native bindings and launch OpenShot."
 msgstr ""
-"OpenShot acceptă PyQt5, PyQt6 și PySide6. libopenshot trebuie construit "
-"împotriva versiunii corecte de Qt pentru legătura pe care o utilizați (Qt5: "
-"PyQt5, Qt6: PyQt6 sau PySide6)."
+"OpenShot suportă PyQt5, PyQt6 și PySide6. libopenshot trebuie construit "
+"pentru versiunea corectă de Qt pentru legătura pe care o utilizați (Qt5: "
+"PyQt5, Qt6: PyQt6 sau PySide6). Selectați legătura Python cu "
+"``OPENSHOT_QT_API=pyqt5``, ``pyqt6`` sau ``pyside6``. Folosiți "
+"``-DUSE_QT6=OFF`` pentru Qt5 sau ``-DUSE_QT6=ON`` pentru Qt6 la configurarea"
+" libopenshot. Folosiți același interpret Python pentru a construi legăturile"
+" native și pentru a lansa OpenShot."
 
-#: ../doc/developers.rst:114
-msgid "For PySide6 (Qt6) bindings, install these packages:"
-msgstr "Pentru legăturile PySide6 (Qt6), instalați aceste pachete:"
-
-#: ../doc/developers.rst:127
-msgid "For PyQt6, install these packages:"
-msgstr "Pentru PyQt6, instalați aceste pachete:"
-
-#: ../doc/developers.rst:137
+#: ../developers.rst:95
 msgid ""
-"The PyQt6 runtime must provide ``QtCore``, ``QtGui``, ``QtWidgets``, "
-"``QtSvg``, ``QtStateMachine``, and ``uic``. Some distributions split these "
-"modules into separate packages. In particular, Ubuntu 24.04's "
-"``python3-pyqt6`` package does not include ``QtStateMachine``. On that "
-"release, use the PySide6 packages above or install the complete PyQt6 wheel "
-"in a Python virtual environment:"
+"For Qt6 development, use a complete PyQt6 or PySide6 environment and build "
+"libopenshot against its matching Qt6 development libraries. Required Python "
+"modules include ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, and "
+"``QtStateMachine``, plus ``uic`` for PyQt or ``QtUiTools`` for PySide. Avoid"
+" mixing Qt libraries from different installations."
 msgstr ""
-"Mediul de execuție PyQt6 trebuie să ofere ``QtCore``, ``QtGui``, "
-"``QtWidgets``, ``QtSvg``, ``QtStateMachine`` și ``uic``. Unele distribuții "
-"împart aceste module în pachete separate. În special, pachetul "
-"``python3-pyqt6`` din Ubuntu 24.04 nu include ``QtStateMachine``. Pentru "
-"acea versiune, folosiți pachetele PySide6 de mai sus sau instalați roata "
-"completă PyQt6 într-un mediu virtual Python:"
+"Pentru dezvoltarea Qt6, folosiți un mediu complet PyQt6 sau PySide6 și "
+"construiți libopenshot împotriva bibliotecilor de dezvoltare Qt6 "
+"corespunzătoare. Modulele Python necesare includ ``QtCore``, ``QtGui``, "
+"``QtWidgets``, ``QtSvg`` și ``QtStateMachine``, plus ``uic`` pentru PyQt sau"
+" ``QtUiTools`` pentru PySide. Evitați amestecarea bibliotecilor Qt din "
+"instalații diferite."
 
-#: ../doc/developers.rst:149
+#: ../developers.rst:100
 msgid ""
-"Verify the selected Qt binding and its required modules before launching "
-"OpenShot:"
+"On **Ubuntu 26.04 or newer**, the following commands can also be used for "
+"Qt6 development. Install the Qt6 development libraries, then choose one "
+"Python binding:"
 msgstr ""
-"Verificați legătura Qt selectată și modulele sale necesare înainte de a "
-"porni OpenShot:"
+"Pe **Ubuntu 26.04 sau mai nou**, următoarele comenzi pot fi folosite și "
+"pentru dezvoltarea Qt6. Instalați bibliotecile de dezvoltare Qt6, apoi "
+"alegeți o legătură Python:"
+
+#: ../developers.rst:107
+msgid "For **PyQt6**:"
+msgstr "Pentru **PyQt6**:"
+
+#: ../developers.rst:113
+msgid "For **PySide6**:"
+msgstr "Pentru **PySide6**:"
+
+#: ../developers.rst:121
+msgid ""
+"When following the build steps below, use a separate Qt6 build directory and"
+" installation prefix, replace ``-DUSE_QT6=OFF`` with ``-DUSE_QT6=ON``, and "
+"select ``OPENSHOT_QT_API=pyqt6`` or ``pyside6`` when launching. The main "
+"examples below continue to use Qt5/PyQt5."
+msgstr ""
+"Când urmați pașii de construire de mai jos, folosiți un director separat de "
+"construire Qt6 și un prefix de instalare separat, înlocuiți "
+"``-DUSE_QT6=OFF`` cu ``-DUSE_QT6=ON`` și selectați ``OPENSHOT_QT_API=pyqt6``"
+" sau ``pyside6`` la lansare. Exemplele principale de mai jos continuă să "
+"folosească Qt5/PyQt5."
+
+#: ../developers.rst:125
+msgid ""
+"The build commands below run from the parent directory containing all three "
+"checkouts. Install the libraries into a private prefix so development builds"
+" do not replace your system libraries:"
+msgstr ""
+"Comenzile de construire de mai jos se execută din directorul părinte care "
+"conține toate cele trei checkout-uri. Instalați bibliotecile într-un prefix "
+"privat astfel încât build-urile de dezvoltare să nu înlocuiască bibliotecile"
+" sistemului dvs.:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:157
-msgid ""
-"At this point, you should have all 3 OpenShot components source code cloned "
-"into local folders, the OpenShot daily PPA installed, and all of the "
-"required development and runtime dependencies installed. This is a great "
-"start, and we are now ready to start compiling some code!"
-msgstr ""
-"În acest moment, ar trebui să aveți codul sursă al tuturor celor 3 "
-"componente OpenShot clonat în foldere locale, PPA-ul zilnic OpenShot "
-"instalat și toate dependențele necesare pentru dezvoltare și rulare "
-"instalate. Este un început excelent și suntem acum gata să începem "
-"compilarea codului!"
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:162
+#: ../developers.rst:133
 msgid "libopenshot-audio (Build Instructions)"
 msgstr "libopenshot-audio (Instrucțiuni de construire)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:163
+#: ../developers.rst:134
 msgid ""
 "This library is required for audio playback and audio effects. It is based "
 "on the JUCE audio framework. Here are the commands to build it:"
@@ -219,33 +257,21 @@ msgstr ""
 "Această bibliotecă este necesară pentru redarea audio și efecte audio. Se "
 "bazează pe cadrul audio JUCE. Iată comenzile pentru a o construi:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:176
+#: ../developers.rst:145
 msgid ""
-"Essentially, we are switching to the ``libopenshot-audio/build`` folder, "
-"then running ``cmake ..`` on the parent folder. This finds dependencies and "
-"creates all the needed Makefiles used to compile this library. Then ``make``"
-" uses those Makefiles to compile this library, and ``make install`` installs"
-" them in the location we specified. If ``CMAKE_INSTALL_PREFIX`` isn't set, "
-"the files will install to ``/usr/local/`` (by default) and ``make install`` "
-"will require administrative privileges to run."
+"The private installation does not require administrator permissions. Adjust "
+"the parallel build count for your computer."
 msgstr ""
-"Practic, schimbăm directorul în ``libopenshot-audio/build``, apoi rulăm "
-"``cmake ..`` în folderul părinte. Aceasta găsește dependențele și creează "
-"toate Makefile-urile necesare pentru a compila această bibliotecă. Apoi, "
-"``make`` folosește aceste Makefile-uri pentru a compila biblioteca, iar "
-"``make install`` le instalează în locația specificată. Dacă "
-"``CMAKE_INSTALL_PREFIX`` nu este setat, fișierele se vor instala implicit în"
-" ``/usr/local/``, iar ``make install`` va necesita privilegii "
-"administrative."
+"Instalarea privată nu necesită permisiuni de administrator. Ajustați numărul"
+" de build-uri paralele pentru calculatorul dvs."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:184
+#: ../developers.rst:148
 msgid "libopenshot (Build Instructions)"
 msgstr "libopenshot (Instrucțiuni de construire)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:185
+#: ../developers.rst:149
 msgid ""
 "This library is required for video decoding, encoding, animation, and just "
 "about everything else. It does all the heavy lifting of video editing and "
@@ -255,42 +281,113 @@ msgstr ""
 " aproape tot ce ține de video. Ea face toată munca grea a editării și "
 "redării video. Iată comenzile pentru a o construi:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:197
+#: ../developers.rst:163
 msgid ""
-"Essentially, we are switching to the ``libopenshot/build`` folder, then "
-"running ``cmake ..`` on the parent folder. This finds dependencies and "
-"creates all the needed Makefiles used to compile this library. Then ``make``"
-" uses those Makefiles to compile this library. Because we provided the "
-"location of our compiled ``libopenshot-audio`` installation, that version of"
-" the library will be used instead of the system version (if any)."
+"``CMAKE_PREFIX_PATH`` selects the audio library installed above. Python "
+"bindings are installed under ``$OPENSHOT_DEV_PREFIX/python``. If you use "
+"another Python interpreter, replace ``/usr/bin/python3`` accordingly."
 msgstr ""
-"Practic, schimbăm directorul în ``libopenshot/build``, apoi rulăm ``cmake "
-"..`` în folderul părinte. Aceasta găsește dependențele și creează toate "
-"Makefile-urile necesare pentru a compila această bibliotecă. Apoi, ``make`` "
-"folosește aceste Makefile-uri pentru a compila biblioteca. Deoarece am "
-"specificat locația instalării compilate a ``libopenshot-audio``, acea "
-"versiune a bibliotecii va fi folosită în locul celei din sistem (dacă "
-"există)."
+"``CMAKE_PREFIX_PATH`` selectează biblioteca audio instalată mai sus. "
+"Legăturile Python sunt instalate sub ``$OPENSHOT_DEV_PREFIX/python``. Dacă "
+"folosiți un alt interpret Python, înlocuiți ``/usr/bin/python3`` "
+"corespunzător."
+
+#: ../developers.rst:167
+msgid "Vulkan Development"
+msgstr "Dezvoltare Vulkan"
+
+#: ../developers.rst:169
+msgid ""
+"The packaging rules enable GPU frame processing with FFmpeg 6.1 or newer, "
+"Vulkan development files version 1.3.275 or newer, and ``glslangValidator``."
+" Ubuntu 24.04 provides this baseline. Stock Ubuntu 22.04 packages are older;"
+" use the CPU build above or supply a newer compatible dependency stack."
+msgstr ""
+"Regulile de împachetare permit procesarea cadrelor GPU cu FFmpeg 6.1 sau mai"
+" nou, fișierele de dezvoltare Vulkan versiunea 1.3.275 sau mai nouă și "
+"``glslangValidator``. Ubuntu 24.04 oferă această bază. Pachetele standard "
+"Ubuntu 22.04 sunt mai vechi; folosiți build-ul CPU de mai sus sau furnizați "
+"un set de dependențe compatibil mai nou."
+
+#: ../developers.rst:173
+msgid ""
+"To include GPU frame processing on Ubuntu 24.04, install Vulkan headers and "
+"the shader compiler, then enable it in the same build:"
+msgstr ""
+"Pentru a include procesarea cadrelor GPU pe Ubuntu 24.04, instalați antetele"
+" Vulkan și compilatorul de shader-e, apoi activați-le în aceeași construire:"
+
+#: ../developers.rst:183
+msgid ""
+"Running this path also requires a compatible GPU and driver. Hardware "
+"decoding and encoding depend on the FFmpeg build as well. Check "
+":ref:`gpu_inspector_ref` for actual activity; compiling Vulkan support alone"
+" does not mean every processing stage uses the GPU."
+msgstr ""
+"Executarea acestui traseu necesită, de asemenea, un GPU și un driver "
+"compatibil. Decodarea și codarea hardware depind și ele de build-ul FFmpeg. "
+"Verificați :ref:`gpu_inspector_ref` pentru activitatea reală; compilarea "
+"suportului Vulkan singură nu înseamnă că fiecare etapă de procesare "
+"folosește GPU-ul."
+
+#: ../developers.rst:188
+msgid "GPU Compatibility Testing"
+msgstr "Testarea compatibilității GPU"
+
+#: ../developers.rst:190
+msgid ""
+"See :ref:`gpu_automatic_selection_ref` and "
+":ref:`gpu_intel_compatibility_ref` for user-facing behavior."
+msgstr ""
+"Consultați :ref:`gpu_automatic_selection_ref` și "
+":ref:`gpu_intel_compatibility_ref` pentru comportamentul vizibil "
+"utilizatorului."
+
+#: ../developers.rst:192
+msgid ""
+"``ENABLE_INTEL_VULKAN_WORKAROUNDS`` defaults to ``ON`` in libopenshot. For "
+"controlled driver tests, ``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` disables "
+"the safeguards; ``=1`` enables them regardless of the build default. Rules "
+"apply to Intel Vulkan decoding outside macOS, based on codec and stream "
+"parameters rather than driver version. Disabling them can cause incorrect "
+"pictures or crashes; remove the override afterward."
+msgstr ""
+"``ENABLE_INTEL_VULKAN_WORKAROUNDS`` este setat implicit pe ``ON`` în "
+"libopenshot. Pentru teste controlate ale driverului, "
+"``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` dezactivează măsurile de siguranță; "
+"``=1`` le activează indiferent de setarea implicită a build-ului. Regulile "
+"se aplică decodării Intel Vulkan în afara macOS, bazate pe parametrii codec-"
+"ului și ai fluxului, nu pe versiunea driverului. Dezactivarea lor poate "
+"cauza imagini incorecte sau blocări; eliminați suprascrierea după aceea."
+
+#: ../developers.rst:196
+msgid ""
+"``OPENSHOT_RENDER_BACKEND`` and ``OPENSHOT_VULKAN_DEVICE`` override saved "
+"preferences. Set them before launch and restart between comparisons."
+msgstr ""
+"``OPENSHOT_RENDER_BACKEND`` și ``OPENSHOT_VULKAN_DEVICE`` suprascriu "
+"preferințele salvate. Setează-le înainte de lansare și repornește între "
+"comparații."
+
+#: ../developers.rst:198
+msgid ""
+"Collect :guilabel:`Copy Version Info`, driver and FFmpeg versions, a media "
+"sample, and Inspector results. Compare default settings with CPU mode. Run "
+"libopenshot's reader recovery tests, which also work without a physical GPU,"
+" alongside GPU-enabled tests."
+msgstr ""
+"Colectează :guilabel:`Copy Version Info`, versiunile driverului și FFmpeg, "
+"un eșantion media și rezultatele Inspectorului. Compară setările implicite "
+"cu modul CPU. Rulează testele de recuperare ale cititorului libopenshot, "
+"care funcționează și fără GPU fizic, alături de testele cu GPU activat."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:204
-msgid ""
-"We don't install our ``libopenshot`` after building, because we don't need "
-"to. For testing purposes, we can tell OpenShot to use ``libopenshot`` right "
-"from our ``build`` directory."
-msgstr ""
-"Nu instalăm ``libopenshot`` după compilare, deoarece nu este necesar. Pentru"
-" testare, putem spune OpenShot să folosească ``libopenshot`` direct din "
-"directorul nostru ``build``."
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:208
+#: ../developers.rst:203
 msgid "Language Bindings"
 msgstr "Legături pentru limbaje"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:209
+#: ../developers.rst:204
 msgid ""
 "The ``libopenshot`` API is available in several languages through SWIG "
 "bindings.  Python is used by the OpenShot user interface, and we also "
@@ -307,25 +404,27 @@ msgstr ""
 "cod C++, astfel încât să puteți edita video din mediul preferat."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:215
+#: ../developers.rst:210
 msgid "openshot-qt (Launch Instructions)"
 msgstr "openshot-qt (Instrucțiuni de lansare)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:216
+#: ../developers.rst:211
 msgid ""
-"This is our main PyQt Python application. Because it is written in Python, "
-"it does not require any compiling to run. To launch OpenShot from the source"
-" code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
+"This is our main Python/Qt application. Python and UI-file changes do not "
+"require compiling the application; native-library changes require rebuilding"
+" and reinstalling the affected library. To launch OpenShot from the source "
+"code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
 "libraries, use the following commands:"
 msgstr ""
-"Aceasta este aplicația noastră principală PyQt Python. Deoarece este scrisă "
-"în Python, nu necesită compilare pentru a rula. Pentru a lansa OpenShot din "
-"codul sursă cu bibliotecile noastre recent compilate ``libopenshot-audio`` "
-"și ``libopenshot``, folosiți următoarele comenzi:"
+"Aceasta este aplicația noastră principală Python/Qt. Modificările în Python "
+"și fișierele UI nu necesită compilarea aplicației; modificările în "
+"bibliotecile native necesită reconstruirea și reinstalarea bibliotecii "
+"afectate. Pentru a lansa OpenShot din codul sursă cu bibliotecile "
+"``libopenshot-audio`` și ``libopenshot`` recent construite, folosește "
+"următoarele comenzi:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:227
+#: ../developers.rst:225
 msgid ""
 "This should launch the OpenShot user interface. Any changes you have made to"
 " the source code files (``*.py`` Python files, ``*.ui`` PyQt UI files, "
@@ -339,24 +438,87 @@ msgstr ""
 "``libopenshot-audio`` și ``libopenshot``, iar dacă ceva a mers prost în "
 "pașii de mai sus, OpenShot probabil nu se va lansa."
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:233
+#: ../developers.rst:231
 msgid ""
-"If OpenShot launches at this point, congratulations! You now have a working "
-"local version of OpenShot, which is running off your local source code. Try "
-"making some changes to the source code and re-launch OpenShot... you should "
-"now see your changes!"
+"If you prefer to run without installing libopenshot, its build-tree Python "
+"bindings are under ``libopenshot/build/bindings/python``. Set ``PYTHONPATH``"
+" to that directory and make the matching native libraries available to the "
+"loader. Check ``openshot.__file__`` to confirm which build Python actually "
+"imported."
 msgstr ""
-"Dacă OpenShot se lansează în acest moment, felicitări! Acum aveți o versiune"
-" locală funcțională a OpenShot, care rulează din codul sursă local. "
-"Încercați să faceți câteva modificări în codul sursă și să relansați "
-"OpenShot... acum ar trebui să vedeți modificările!"
+"Dacă preferi să rulezi fără a instala libopenshot, legăturile Python din "
+"arborele de build se găsesc în ``libopenshot/build/bindings/python``. "
+"Setează ``PYTHONPATH`` către acel director și fă bibliotecile native "
+"corespunzătoare disponibile pentru loader. Verifică ``openshot.__file__`` "
+"pentru a confirma ce build a importat Python efectiv."
 
-#: ../doc/developers.rst:241
+#: ../developers.rst:236
+msgid "Testing Changes"
+msgstr "Testarea modificărilor"
+
+#: ../developers.rst:238
+msgid ""
+"From the ``openshot-qt`` checkout, using the same interpreter and library "
+"environment as the launch command:"
+msgstr ""
+"Din checkout-ul ``openshot-qt``, folosind același interpret și mediu de "
+"biblioteci ca și comanda de lansare:"
+
+#: ../developers.rst:244
+msgid ""
+"For a focused change, run the relevant test module instead, for example "
+"``PYTHONPATH=\"src:$PYTHONPATH\" /usr/bin/python3 -m unittest "
+"tests.test_agent_cli.HelpTests``. Some tests need native libraries, optional"
+" dependencies, or a working GPU. Offscreen tests do not replace checking "
+"changed interactions in the editor. For engine changes, also run the "
+"libopenshot tests:"
+msgstr ""
+"Pentru o modificare concentrată, rulează în schimb modulul de test relevant,"
+" de exemplu ``PYTHONPATH=\"src:$PYTHONPATH\" /usr/bin/python3 -m unittest "
+"tests.test_agent_cli.HelpTests``. Unele teste necesită biblioteci native, "
+"dependențe opționale sau un GPU funcțional. Testele offscreen nu înlocuiesc "
+"verificarea interacțiunilor modificate în editor. Pentru modificări ale "
+"motorului, rulează și testele libopenshot:"
+
+#: ../developers.rst:253
+msgid ""
+"Catch2 must be available when configuring libopenshot to build its tests. "
+"For GPU changes, compare CPU and Vulkan results and check transfers with GPU"
+" Inspector where applicable."
+msgstr ""
+"Catch2 trebuie să fie disponibil când configurezi libopenshot pentru a "
+"construi testele sale. Pentru modificări GPU, compară rezultatele CPU și "
+"Vulkan și verifică transferurile cu GPU Inspector acolo unde este cazul."
+
+#: ../developers.rst:257
+msgid "Building the User Guide"
+msgstr "Construirea Ghidului Utilizatorului"
+
+#: ../developers.rst:259
+msgid ""
+"Documentation-only changes do not need the video libraries. From ``openshot-"
+"qt``, install Sphinx and the theme dependencies in a Python environment, "
+"then build the English guide:"
+msgstr ""
+"Modificările doar în documentație nu necesită bibliotecile video. Din "
+"``openshot-qt``, instalează Sphinx și dependențele temei într-un mediu "
+"Python, apoi construiește ghidul în limba engleză:"
+
+#: ../developers.rst:267
+msgid ""
+"Open ``doc/_build/html/index.html`` to review the result. Keep user-facing "
+"instructions clear and concise; translation updates and localized builds are"
+" described in ``doc/README.md``."
+msgstr ""
+"Deschide ``doc/_build/html/index.html`` pentru a revizui rezultatul. "
+"Păstrează instrucțiunile pentru utilizator clare și concise; actualizările "
+"de traducere și build-urile localizate sunt descrise în ``doc/README.md``."
+
+#: ../developers.rst:273
 msgid "Command-Line Launch Options"
 msgstr "Opțiuni de Lansare din Linia de Comandă"
 
-#: ../doc/developers.rst:243
+#: ../developers.rst:275
 msgid ""
 "For editing, animation, batch changes, and exports from a terminal or "
 "script, see :ref:`cli_ref`. Start with ``openshot-qt --cli intro`` (or "
@@ -368,7 +530,22 @@ msgstr ""
 "(sau ``python3 src/launch.py --cli intro`` din sursă). Puneți ``--cli`` "
 "primul, urmat de comanda de editare și opțiunile acesteia."
 
-#: ../doc/developers.rst:248
+#: ../developers.rst:280
+msgid ""
+"The CLI supports shared GUI/headless sessions, graceful ``session close``, "
+"portable copies with ``project collect``, and runtime-checked export encoder"
+" selection. For review, choose timeline summaries, zoomed waveform views, "
+"contact sheets, exact frame previews, or rendered video as appropriate; the "
+"CLI guide covers timing conventions and examples."
+msgstr ""
+"CLI suportă sesiuni GUI/headless partajate, închidere grațioasă a ``session "
+"close``, copii portabile cu ``project collect`` și selecția codificatorului "
+"de export verificată la rulare. Pentru revizuire, alege rezumate ale "
+"timeline-ului, vizualizări mărite ale formei de undă, foi de contact, "
+"previzualizări exacte ale cadrelor sau video redat după caz; ghidul CLI "
+"acoperă convențiile de temporizare și exemplele."
+
+#: ../developers.rst:286
 msgid ""
 "The launch options below work with the installed OpenShot application, "
 "including ``openshot-qt-cmd.exe`` on Windows for visible terminal output. "
@@ -385,33 +562,33 @@ msgstr ""
 "opțiunile înaintea oricăror căi de fișiere pe care doriți să le deschidă "
 "OpenShot."
 
-#: ../doc/developers.rst:255
+#: ../developers.rst:293
 msgid "OpenShot command-line options"
 msgstr "Opțiuni din linia de comandă OpenShot"
 
-#: ../doc/developers.rst:259
+#: ../developers.rst:297
 msgid "Option"
 msgstr "Opțiune"
 
-#: ../doc/developers.rst:260
+#: ../developers.rst:298
 msgid "What it does"
 msgstr "Ce face"
 
-#: ../doc/developers.rst:261
+#: ../developers.rst:299
 msgid "``--cli``"
 msgstr "``--cli``"
 
-#: ../doc/developers.rst:262
+#: ../developers.rst:300
 msgid "Enter the :ref:`cli_ref`. Use ``--cli help`` for editing commands."
 msgstr ""
 "Intrați în :ref:`cli_ref`. Folosiți ``--cli help`` pentru comenzile de "
 "editare."
 
-#: ../doc/developers.rst:263
+#: ../developers.rst:301
 msgid "``-h``, ``--help``"
 msgstr "``-h``, ``--help``"
 
-#: ../doc/developers.rst:264
+#: ../developers.rst:302
 msgid ""
 "Show application launch options and exit. Use ``--cli help`` for editing "
 "commands."
@@ -419,19 +596,19 @@ msgstr ""
 "Afișați opțiunile de lansare ale aplicației și ieșiți. Folosiți ``--cli "
 "help`` pentru comenzile de editare."
 
-#: ../doc/developers.rst:265
+#: ../developers.rst:303
 msgid "``-V``, ``--version``"
 msgstr "``-V``, ``--version``"
 
-#: ../doc/developers.rst:266
+#: ../developers.rst:304
 msgid "Print the OpenShot version and exit."
 msgstr "Afișează versiunea OpenShot și închide."
 
-#: ../doc/developers.rst:267
+#: ../developers.rst:305
 msgid "``-l CODE``, ``--lang CODE``"
 msgstr "``-l CODE``, ``--lang CODE``"
 
-#: ../doc/developers.rst:268
+#: ../developers.rst:306
 msgid ""
 "Use the chosen interface language for this launch. The code must be one of "
 "those shown by ``--list-languages``."
@@ -439,19 +616,19 @@ msgstr ""
 "Folosește limba interfeței aleasă pentru această lansare. Codul trebuie să "
 "fie unul dintre cele afișate de ``--list-languages``."
 
-#: ../doc/developers.rst:270
+#: ../developers.rst:308
 msgid "``--list-languages``"
 msgstr "``--list-languages``"
 
-#: ../doc/developers.rst:271
+#: ../developers.rst:309
 msgid "List supported language codes and exit."
 msgstr "Listează codurile limbilor suportate și închide."
 
-#: ../doc/developers.rst:272
+#: ../developers.rst:310
 msgid "``--path FOLDER``"
 msgstr "``--path FOLDER``"
 
-#: ../doc/developers.rst:273
+#: ../developers.rst:311
 msgid ""
 "Add a folder to the Python module search path. You can repeat this option to"
 " add more than one folder."
@@ -459,11 +636,11 @@ msgstr ""
 "Adaugă un folder în calea de căutare a modulelor Python. Poți repeta această"
 " opțiune pentru a adăuga mai multe foldere."
 
-#: ../doc/developers.rst:275
+#: ../developers.rst:313
 msgid "``--feedback-preview``"
 msgstr "``--feedback-preview``"
 
-#: ../doc/developers.rst:276
+#: ../developers.rst:314
 msgid ""
 "Show the feedback notice on launch without marking the invitation as shown "
 "in saved settings."
@@ -471,42 +648,42 @@ msgstr ""
 "Afișează notificarea de feedback la lansare fără a marca invitația ca "
 "afișată în setările salvate."
 
-#: ../doc/developers.rst:278
+#: ../developers.rst:316
 msgid "``--update-preview``"
 msgstr "``--update-preview``"
 
-#: ../doc/developers.rst:279
+#: ../developers.rst:317
 msgid ""
 "Show the update notice on launch. Both preview options can be used together."
 msgstr ""
 "Afișează notificarea de actualizare la lansare. Ambele opțiuni de "
 "previzualizare pot fi folosite împreună."
 
-#: ../doc/developers.rst:280
+#: ../developers.rst:318
 msgid "``--test-models``"
 msgstr "``--test-models``"
 
-#: ../doc/developers.rst:281
+#: ../developers.rst:319
 msgid ""
 "Enable Qt's data model tester for development (requires Qt 5.11 or later)."
 msgstr ""
 "Activează testerul de modele de date Qt pentru dezvoltare (necesită Qt 5.11 "
 "sau versiuni ulterioare)."
 
-#: ../doc/developers.rst:282
+#: ../developers.rst:320
 msgid "``-d``, ``--debug``, ``--debug-ui``"
 msgstr "``-d``, ``--debug``, ``--debug-ui``"
 
-#: ../doc/developers.rst:283
+#: ../developers.rst:321
 msgid "Add detailed interface messages to its log file and the terminal."
 msgstr ""
 "Adaugă mesaje detaliate ale interfeței în fișierul de jurnal și în terminal."
 
-#: ../doc/developers.rst:284
+#: ../developers.rst:322
 msgid "``--debug-engine``"
 msgstr "``--debug-engine``"
 
-#: ../doc/developers.rst:285
+#: ../developers.rst:323
 msgid ""
 "Add detailed video and audio engine messages to its log file and the "
 "terminal."
@@ -514,39 +691,39 @@ msgstr ""
 "Adaugă mesaje detaliate ale motorului video și audio în fișierul de jurnal "
 "și în terminal."
 
-#: ../doc/developers.rst:286
+#: ../developers.rst:324
 msgid "``--log-level LEVEL``"
 msgstr "``--log-level LEVEL``"
 
-#: ../doc/developers.rst:287
+#: ../developers.rst:325
 msgid ""
 "Set the logging level for both parts of OpenShot, in files and the terminal."
 msgstr ""
 "Setează nivelul de logare pentru ambele părți ale OpenShot, în fișiere și în"
 " terminal."
 
-#: ../doc/developers.rst:288
+#: ../developers.rst:326
 msgid "``--log-file-level LEVEL``"
 msgstr "``--log-file-level LEVEL``"
 
-#: ../doc/developers.rst:289
+#: ../developers.rst:327
 msgid "Set the logging level in both log files."
 msgstr "Setează nivelul de logare în ambele fișiere de jurnal."
 
-#: ../doc/developers.rst:290
+#: ../developers.rst:328
 msgid "``--log-console-level LEVEL``"
 msgstr "``--log-console-level LEVEL``"
 
-#: ../doc/developers.rst:291
+#: ../developers.rst:329
 msgid "Set the logging level in the terminal for both parts of OpenShot."
 msgstr ""
 "Setează nivelul de logare în terminal pentru ambele părți ale OpenShot."
 
-#: ../doc/developers.rst:292
+#: ../developers.rst:330
 msgid "``--debug-file``"
 msgstr "``--debug-file``"
 
-#: ../doc/developers.rst:293
+#: ../developers.rst:331
 msgid ""
 "Add detailed interface messages to its log file only. This older option is "
 "accepted but is not shown by ``--help``."
@@ -554,11 +731,11 @@ msgstr ""
 "Adaugă mesaje detaliate ale interfeței doar în fișierul său de jurnal. "
 "Această opțiune mai veche este acceptată, dar nu este afișată de ``--help``."
 
-#: ../doc/developers.rst:295
+#: ../developers.rst:333
 msgid "``--debug-console``"
 msgstr "``--debug-console``"
 
-#: ../doc/developers.rst:296
+#: ../developers.rst:334
 msgid ""
 "Add detailed interface messages to the terminal only. This older option is "
 "accepted but is not shown by ``--help``."
@@ -566,11 +743,11 @@ msgstr ""
 "Adaugă mesaje detaliate ale interfeței doar în terminal. Această opțiune mai"
 " veche este acceptată, dar nu este afișată de ``--help``."
 
-#: ../doc/developers.rst:298
+#: ../developers.rst:336
 msgid "``PROJECT.osp`` or media file paths"
 msgstr "``PROJECT.osp`` sau căi către fișiere media"
 
-#: ../doc/developers.rst:299
+#: ../developers.rst:337
 msgid ""
 "Open a project when the first file path ends in ``.osp``. Otherwise, start a"
 " new project and import the supplied media files."
@@ -578,7 +755,7 @@ msgstr ""
 "Deschide un proiect când prima cale de fișier se termină cu ``.osp``. "
 "Altfel, pornește un proiect nou și importă fișierele media furnizate."
 
-#: ../doc/developers.rst:302
+#: ../developers.rst:340
 msgid ""
 "For ``LEVEL``, use ``debug``, ``info``, ``warning``, ``error``, "
 "``critical``, or ``off``. See :ref:`logging_ref` for log file locations, "
@@ -590,12 +767,12 @@ msgstr ""
 "opțiunilor de logare."
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:307
+#: ../developers.rst:345
 msgid "GitHub Issues"
 msgstr "Probleme GitHub"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:308
+#: ../developers.rst:346
 msgid ""
 "Now that you have successfully compiled and launched OpenShot Video Editor "
 "from source code, be sure to check out our list of bug reports on GitHub: "
@@ -610,29 +787,238 @@ msgstr ""
 "prezentați!"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:314
+#: ../developers.rst:352
 msgid "Share your Changes"
 msgstr "Distribuie modificările tale"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:315
+#: ../developers.rst:353
 msgid ""
-"Once you have fixed a bug or added an amazing new feature, be sure to share "
-"it with the OpenShot team. Ideally, we can merge this into our main source "
-"code branch. The easiest way to share your changes is by creating a fork of "
-"our repo, pushing your changes back to GitHub, and creating a `Pull "
-"Request`_. A Pull Request lets the OpenShot team know you have changes ready"
-" to be merged. Then we can review things, give feedback, and hopefully merge"
-" your changes into the main branch."
+"Create a descriptive branch from ``develop`` in your fork, make your "
+"changes, and include relevant tests and documentation. See `CONTRIBUTING.md "
+"<https://github.com/OpenShot/openshot-qt/blob/develop/CONTRIBUTING.md>`_ for"
+" the contribution workflow. The easiest way to share your changes is by "
+"creating a fork of our repo, pushing your changes back to GitHub, and "
+"creating a `Pull Request`_. A Pull Request lets the OpenShot team know you "
+"have changes ready to be merged. Target the ``develop`` branch, explain what"
+" changed and why, link related issues, and address any failing checks."
 msgstr ""
-"Odată ce ați reparat un bug sau ați adăugat o funcție nouă uimitoare, "
-"asigurați-vă că o împărtășiți echipei OpenShot. Ideal, putem integra aceste "
-"modificări în ramura principală a codului sursă. Cel mai simplu mod de a "
-"partaja modificările este să creați un fork al depozitului nostru, să "
-"împingeți modificările înapoi pe GitHub și să creați un `Pull Request`_. Un "
-"Pull Request informează echipa OpenShot că aveți modificări gata de "
-"integrat. Apoi putem revizui, oferi feedback și, sperăm, integra "
-"modificările în ramura principală."
+"Creează un branch descriptiv din ``develop`` în fork-ul tău, fă modificările"
+" și include testele și documentația relevante. Consultă `CONTRIBUTING.md "
+"<https://github.com/OpenShot/openshot-qt/blob/develop/CONTRIBUTING.md>`_ "
+"pentru fluxul de contribuție. Cel mai simplu mod de a-ți împărtăși "
+"modificările este să creezi un fork al repo-ului nostru, să împingi "
+"modificările înapoi pe GitHub și să creezi un `Pull Request`_. Un Pull "
+"Request informează echipa OpenShot că ai modificări gata de integrat. "
+"Țintește branch-ul ``develop``, explică ce s-a schimbat și de ce, leagă "
+"problemele conexe și rezolvă orice verificări eșuate."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot Video Editor has 3 main components, a Python & PyQt user interface "
+#~ "(:openshot-github:`openshot-qt`), a C++ audio library (:openshot-"
+#~ "github:`libopenshot-audio`) and a C++ video library (:openshot-"
+#~ "github:`libopenshot`). If you are not familiar with Python, PyQt, or C++, "
+#~ "those would be great topics to research and learn more about at this point."
+#~ msgstr ""
+#~ "OpenShot Video Editor are 3 componente principale: o interfață utilizator "
+#~ "Python & PyQt (:openshot-github:`openshot-qt`), o bibliotecă audio C++ "
+#~ "(:openshot-github:`libopenshot-audio`) și o bibliotecă video C++ (:openshot-"
+#~ "github:`libopenshot`). Dacă nu sunteți familiarizat cu Python, PyQt sau C++,"
+#~ " acestea ar fi subiecte excelente pentru a le cerceta și a învăța mai multe "
+#~ "în acest moment."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "However, many bugs can be fixed and new features added with only Python "
+#~ "knowledge, since the C++ components are not involved in the user interface "
+#~ "at all. Python is an amazing language, and is super fun to learn, and is the"
+#~ " only prerequisite skill needed to become an OpenShot developer!"
+#~ msgstr ""
+#~ "Totuși, multe erori pot fi remediate și funcții noi adăugate doar cu "
+#~ "cunoștințe de Python, deoarece componentele C++ nu sunt implicate deloc în "
+#~ "interfața utilizator. Python este un limbaj uimitor, foarte distractiv de "
+#~ "învățat și este singura abilitate prealabilă necesară pentru a deveni "
+#~ "dezvoltator OpenShot!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The instructions that follow are for Ubuntu Linux, which is the easiest "
+#~ "environment to configure for OpenShot development. If you are using another "
+#~ "OS, I suggest running a virtual machine with Ubuntu LTS before continuing "
+#~ "any further."
+#~ msgstr ""
+#~ "Instrucțiunile care urmează sunt pentru Ubuntu Linux, care este cel mai ușor"
+#~ " mediu de configurat pentru dezvoltarea OpenShot. Dacă folosiți un alt "
+#~ "sistem de operare, vă sugerez să rulați o mașină virtuală cu Ubuntu LTS "
+#~ "înainte de a continua."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you must use a Windows or Mac system for development, start by referring "
+#~ "to the build notes in the ``libopenshot`` wiki. Building the library with "
+#~ "all of its dependencies is the most challenging part of the process."
+#~ msgstr ""
+#~ "Dacă trebuie să folosiți un sistem Windows sau Mac pentru dezvoltare, "
+#~ "începeți consultând notele de construire din wiki-ul ``libopenshot``. "
+#~ "Construirea bibliotecii cu toate dependențele sale este cea mai dificilă "
+#~ "parte a procesului."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Use git to clone our 3 repositories:"
+#~ msgstr "Folosiți git pentru a clona cele 3 depozite ale noastre:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "In order to actually compile or run OpenShot, we need to install some "
+#~ "dependencies on your system. The easiest way to accomplish this is with our "
+#~ "`Daily PPA <https://www.openshot.org/ppa/>`_. A PPA is an unofficial Ubuntu "
+#~ "repository, which has our software packages available to download and "
+#~ "install."
+#~ msgstr ""
+#~ "Pentru a compila sau rula efectiv OpenShot, trebuie să instalăm câteva "
+#~ "dependențe pe sistemul dumneavoastră. Cel mai simplu mod de a face acest "
+#~ "lucru este cu `Daily PPA <https://www.openshot.org/ppa/>`_ al nostru. Un PPA"
+#~ " este un depozit neoficial Ubuntu, care conține pachetele noastre software "
+#~ "disponibile pentru descărcare și instalare."
+
+#~ msgid ""
+#~ "OpenShot supports PyQt5, PyQt6, and PySide6. libopenshot must be built "
+#~ "against the correct Qt version for the binding you are using (Qt5: PyQt5, "
+#~ "Qt6: PyQt6 or PySide6)."
+#~ msgstr ""
+#~ "OpenShot acceptă PyQt5, PyQt6 și PySide6. libopenshot trebuie construit "
+#~ "împotriva versiunii corecte de Qt pentru legătura pe care o utilizați (Qt5: "
+#~ "PyQt5, Qt6: PyQt6 sau PySide6)."
+
+#~ msgid "For PySide6 (Qt6) bindings, install these packages:"
+#~ msgstr "Pentru legăturile PySide6 (Qt6), instalați aceste pachete:"
+
+#~ msgid "For PyQt6, install these packages:"
+#~ msgstr "Pentru PyQt6, instalați aceste pachete:"
+
+#~ msgid ""
+#~ "The PyQt6 runtime must provide ``QtCore``, ``QtGui``, ``QtWidgets``, "
+#~ "``QtSvg``, ``QtStateMachine``, and ``uic``. Some distributions split these "
+#~ "modules into separate packages. In particular, Ubuntu 24.04's "
+#~ "``python3-pyqt6`` package does not include ``QtStateMachine``. On that "
+#~ "release, use the PySide6 packages above or install the complete PyQt6 wheel "
+#~ "in a Python virtual environment:"
+#~ msgstr ""
+#~ "Mediul de execuție PyQt6 trebuie să ofere ``QtCore``, ``QtGui``, "
+#~ "``QtWidgets``, ``QtSvg``, ``QtStateMachine`` și ``uic``. Unele distribuții "
+#~ "împart aceste module în pachete separate. În special, pachetul "
+#~ "``python3-pyqt6`` din Ubuntu 24.04 nu include ``QtStateMachine``. Pentru "
+#~ "acea versiune, folosiți pachetele PySide6 de mai sus sau instalați roata "
+#~ "completă PyQt6 într-un mediu virtual Python:"
+
+#~ msgid ""
+#~ "Verify the selected Qt binding and its required modules before launching "
+#~ "OpenShot:"
+#~ msgstr ""
+#~ "Verificați legătura Qt selectată și modulele sale necesare înainte de a "
+#~ "porni OpenShot:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "At this point, you should have all 3 OpenShot components source code cloned "
+#~ "into local folders, the OpenShot daily PPA installed, and all of the "
+#~ "required development and runtime dependencies installed. This is a great "
+#~ "start, and we are now ready to start compiling some code!"
+#~ msgstr ""
+#~ "În acest moment, ar trebui să aveți codul sursă al tuturor celor 3 "
+#~ "componente OpenShot clonat în foldere locale, PPA-ul zilnic OpenShot "
+#~ "instalat și toate dependențele necesare pentru dezvoltare și rulare "
+#~ "instalate. Este un început excelent și suntem acum gata să începem "
+#~ "compilarea codului!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Essentially, we are switching to the ``libopenshot-audio/build`` folder, "
+#~ "then running ``cmake ..`` on the parent folder. This finds dependencies and "
+#~ "creates all the needed Makefiles used to compile this library. Then ``make``"
+#~ " uses those Makefiles to compile this library, and ``make install`` installs"
+#~ " them in the location we specified. If ``CMAKE_INSTALL_PREFIX`` isn't set, "
+#~ "the files will install to ``/usr/local/`` (by default) and ``make install`` "
+#~ "will require administrative privileges to run."
+#~ msgstr ""
+#~ "Practic, schimbăm directorul în ``libopenshot-audio/build``, apoi rulăm "
+#~ "``cmake ..`` în folderul părinte. Aceasta găsește dependențele și creează "
+#~ "toate Makefile-urile necesare pentru a compila această bibliotecă. Apoi, "
+#~ "``make`` folosește aceste Makefile-uri pentru a compila biblioteca, iar "
+#~ "``make install`` le instalează în locația specificată. Dacă "
+#~ "``CMAKE_INSTALL_PREFIX`` nu este setat, fișierele se vor instala implicit în"
+#~ " ``/usr/local/``, iar ``make install`` va necesita privilegii "
+#~ "administrative."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Essentially, we are switching to the ``libopenshot/build`` folder, then "
+#~ "running ``cmake ..`` on the parent folder. This finds dependencies and "
+#~ "creates all the needed Makefiles used to compile this library. Then ``make``"
+#~ " uses those Makefiles to compile this library. Because we provided the "
+#~ "location of our compiled ``libopenshot-audio`` installation, that version of"
+#~ " the library will be used instead of the system version (if any)."
+#~ msgstr ""
+#~ "Practic, schimbăm directorul în ``libopenshot/build``, apoi rulăm ``cmake "
+#~ "..`` în folderul părinte. Aceasta găsește dependențele și creează toate "
+#~ "Makefile-urile necesare pentru a compila această bibliotecă. Apoi, ``make`` "
+#~ "folosește aceste Makefile-uri pentru a compila biblioteca. Deoarece am "
+#~ "specificat locația instalării compilate a ``libopenshot-audio``, acea "
+#~ "versiune a bibliotecii va fi folosită în locul celei din sistem (dacă "
+#~ "există)."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "We don't install our ``libopenshot`` after building, because we don't need "
+#~ "to. For testing purposes, we can tell OpenShot to use ``libopenshot`` right "
+#~ "from our ``build`` directory."
+#~ msgstr ""
+#~ "Nu instalăm ``libopenshot`` după compilare, deoarece nu este necesar. Pentru"
+#~ " testare, putem spune OpenShot să folosească ``libopenshot`` direct din "
+#~ "directorul nostru ``build``."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "This is our main PyQt Python application. Because it is written in Python, "
+#~ "it does not require any compiling to run. To launch OpenShot from the source"
+#~ " code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
+#~ "libraries, use the following commands:"
+#~ msgstr ""
+#~ "Aceasta este aplicația noastră principală PyQt Python. Deoarece este scrisă "
+#~ "în Python, nu necesită compilare pentru a rula. Pentru a lansa OpenShot din "
+#~ "codul sursă cu bibliotecile noastre recent compilate ``libopenshot-audio`` "
+#~ "și ``libopenshot``, folosiți următoarele comenzi:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If OpenShot launches at this point, congratulations! You now have a working "
+#~ "local version of OpenShot, which is running off your local source code. Try "
+#~ "making some changes to the source code and re-launch OpenShot... you should "
+#~ "now see your changes!"
+#~ msgstr ""
+#~ "Dacă OpenShot se lansează în acest moment, felicitări! Acum aveți o versiune"
+#~ " locală funcțională a OpenShot, care rulează din codul sursă local. "
+#~ "Încercați să faceți câteva modificări în codul sursă și să relansați "
+#~ "OpenShot... acum ar trebui să vedeți modificările!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Once you have fixed a bug or added an amazing new feature, be sure to share "
+#~ "it with the OpenShot team. Ideally, we can merge this into our main source "
+#~ "code branch. The easiest way to share your changes is by creating a fork of "
+#~ "our repo, pushing your changes back to GitHub, and creating a `Pull "
+#~ "Request`_. A Pull Request lets the OpenShot team know you have changes ready"
+#~ " to be merged. Then we can review things, give feedback, and hopefully merge"
+#~ " your changes into the main branch."
+#~ msgstr ""
+#~ "Odată ce ați reparat un bug sau ați adăugat o funcție nouă uimitoare, "
+#~ "asigurați-vă că o împărtășiți echipei OpenShot. Ideal, putem integra aceste "
+#~ "modificări în ramura principală a codului sursă. Cel mai simplu mod de a "
+#~ "partaja modificările este să creați un fork al depozitului nostru, să "
+#~ "împingeți modificările înapoi pe GitHub și să creați un `Pull Request`_. Un "
+#~ "Pull Request informează echipa OpenShot că aveți modificări gata de "
+#~ "integrat. Apoi putem revizui, oferi feedback și, sperăm, integra "
+#~ "modificările în ramura principală."
 
 #~ msgid "Command-Line Options"
 #~ msgstr "Opțiuni din linia de comandă"

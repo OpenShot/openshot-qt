@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:23
+#: ../troubleshoot.rst:23
 msgid "Troubleshooting"
 msgstr "সমস্যা সমাধান"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:25
+#: ../troubleshoot.rst:25
 msgid ""
 "If you are experiencing an issue with OpenShot, such as a freeze, crash, or "
 "error message, there are many different techniques which can be useful for "
@@ -34,11 +34,146 @@ msgstr ""
 "যদি আপনি OpenShot-এ ফ্রিজ, ক্র্যাশ বা ত্রুটি বার্তার মতো কোনো সমস্যা অনুভব "
 "করেন, তাহলে সমস্যাটি সমাধানের জন্য অনেক বিভিন্ন কৌশল ব্যবহার করা যেতে পারে।"
 
-#: ../doc/troubleshoot.rst:31
+#: ../troubleshoot.rst:31
+msgid "GPU Playback Problems"
+msgstr "GPU প্লেব্যাক সমস্যা"
+
+#: ../troubleshoot.rst:33
+msgid ""
+"If playback shows corrupted images or becomes unstable, try :guilabel:`Edit "
+"→ Preferences → Performance → GPU processing → CPU compatibility mode`, then"
+" restart OpenShot. Compare the same clip and effect. You can return to "
+":guilabel:`Automatic (Vulkan)` after updating your graphics driver. On "
+"computers with multiple GPUs, also check :guilabel:`Preferred GPU`. See "
+":ref:`preferences_performance_ref`."
+msgstr ""
+"যদি প্লেব্যাক ক্ষতিগ্রস্ত ছবি দেখায় বা অস্থিতিশীল হয়, তাহলে চেষ্টা করুন "
+":guilabel:`Edit → Preferences → Performance → GPU processing → CPU "
+"compatibility mode`, তারপর OpenShot পুনরায় চালু করুন। একই ক্লিপ এবং ইফেক্ট "
+"তুলনা করুন। আপনার গ্রাফিক্স ড্রাইভার আপডেট করার পর আপনি :guilabel:`Automatic"
+" (Vulkan)` এ ফিরে যেতে পারেন। একাধিক GPU যুক্ত কম্পিউটারে, "
+":guilabel:`Preferred GPU` ও পরীক্ষা করুন। দেখুন "
+":ref:`preferences_performance_ref`।"
+
+#: ../troubleshoot.rst:38
+msgid ""
+"If memory use is high, reduce the preview size or :guilabel:`Cache Limit "
+"(MB)` and close other GPU-heavy applications. Both system RAM and GPU memory"
+" matter; see :ref:`preferences_cache_ref`. When reporting a problem, include"
+" the processing mode, GPU and driver, and the report from :guilabel:`Help → "
+"About OpenShot → Copy Version Info`."
+msgstr ""
+"যদি মেমোরি ব্যবহার বেশি হয়, প্রিভিউ সাইজ বা :guilabel:`Cache Limit (MB)` "
+"কমান এবং অন্যান্য GPU-ভারী অ্যাপ্লিকেশন বন্ধ করুন। সিস্টেম RAM এবং GPU "
+"মেমোরি উভয়ই গুরুত্বপূর্ণ; দেখুন :ref:`preferences_cache_ref`। সমস্যা "
+"রিপোর্ট করার সময়, প্রসেসিং মোড, GPU এবং ড্রাইভার, এবং :guilabel:`Help → "
+"About OpenShot → Copy Version Info` থেকে রিপোর্ট অন্তর্ভুক্ত করুন।"
+
+#: ../troubleshoot.rst:45
+msgid "Intel Graphics on Windows"
+msgstr "উইন্ডোজে Intel গ্রাফিক্স"
+
+#: ../troubleshoot.rst:47
+msgid ""
+"Some videos use CPU decoding for compatibility; GPU effects and other "
+"supported tasks can still work. See :ref:`gpu_intel_compatibility_ref`."
+msgstr ""
+"কিছু ভিডিও সামঞ্জস্যতার জন্য CPU ডিকোডিং ব্যবহার করে; GPU ইফেক্ট এবং "
+"অন্যান্য সমর্থিত কাজ এখনও কাজ করতে পারে। দেখুন "
+":ref:`gpu_intel_compatibility_ref`।"
+
+#: ../troubleshoot.rst:50
+msgid "For green, corrupted, or missing video, or playback crashes:"
+msgstr "সবুজ, ক্ষতিগ্রস্ত, বা অনুপস্থিত ভিডিও, অথবা প্লেব্যাক ক্র্যাশের জন্য:"
+
+#: ../troubleshoot.rst:52
+msgid ""
+"Update your graphics driver through your computer manufacturer or `Intel's "
+"driver installer "
+"<https://www.intel.com/content/www/us/en/support/articles/000005629/graphics.html>`_."
+msgstr ""
+"আপনার গ্রাফিক্স ড্রাইভার আপনার কম্পিউটার নির্মাতার মাধ্যমে অথবা `Intel এর "
+"ড্রাইভার ইনস্টলার "
+"<https://www.intel.com/content/www/us/en/support/articles/000005629/graphics.html>`_"
+" ব্যবহার করে আপডেট করুন।"
+
+#: ../troubleshoot.rst:54
+msgid ""
+"Leave :guilabel:`Preferred GPU` on :guilabel:`Automatic (recommended)` and "
+"restart OpenShot."
+msgstr ""
+":guilabel:`Preferred GPU` :guilabel:`Automatic (recommended)` এ রেখে "
+"OpenShot পুনরায় চালু করুন।"
+
+#: ../troubleshoot.rst:55
+msgid ""
+"If the problem continues, select :guilabel:`CPU compatibility mode`, "
+"restart, and try the same video."
+msgstr ""
+"যদি সমস্যা চলতে থাকে, তাহলে :guilabel:`CPU compatibility mode` নির্বাচন "
+"করুন, পুনরায় চালু করুন, এবং একই ভিডিও চেষ্টা করুন।"
+
+#: ../troubleshoot.rst:56
+msgid ""
+"When asking for help, include :guilabel:`Help → About OpenShot → Copy "
+"Version Info`, your driver version, and whether CPU mode helps. See "
+":ref:`logging_ref`."
+msgstr ""
+"সাহায্যের জন্য অনুরোধ করার সময়, :guilabel:`Help → About OpenShot → Copy "
+"Version Info`, আপনার ড্রাইভার সংস্করণ, এবং CPU মোড সাহায্য করে কিনা তা "
+"অন্তর্ভুক্ত করুন। দেখুন :ref:`logging_ref`।"
+
+#: ../troubleshoot.rst:62
+msgid "Laptops and Multiple GPUs"
+msgstr "ল্যাপটপ এবং একাধিক GPU"
+
+#: ../troubleshoot.rst:64
+msgid ""
+"On some laptops, Windows uses a different GPU to display OpenShot's window "
+"than OpenShot uses to process video. This can make **Display** use the CPU "
+"even while effects use the GPU."
+msgstr ""
+"কিছু ল্যাপটপে, উইন্ডোজ OpenShot এর উইন্ডো প্রদর্শনের জন্য একটি ভিন্ন GPU "
+"ব্যবহার করে যা OpenShot ভিডিও প্রক্রিয়াকরণের জন্য ব্যবহার করে। এর ফলে "
+"**Display** CPU ব্যবহার করতে পারে যদিও ইফেক্টগুলি GPU ব্যবহার করছে।"
+
+#: ../troubleshoot.rst:67
+msgid "To try using the same GPU for both:"
+msgstr "উভয়ের জন্য একই GPU ব্যবহার করার চেষ্টা করতে:"
+
+#: ../troubleshoot.rst:69
+msgid ""
+"Open Windows :menuselection:`Settings --> System --> Display --> Graphics` "
+"and select OpenShot."
+msgstr ""
+"উইন্ডোজ খুলুন :menuselection:`Settings --> System --> Display --> Graphics` "
+"এবং OpenShot নির্বাচন করুন।"
+
+#: ../troubleshoot.rst:70
+msgid ""
+"Choose the GPU you want to use, then select the same device in OpenShot's "
+":guilabel:`Preferred GPU` setting."
+msgstr ""
+"আপনি যে GPU ব্যবহার করতে চান তা নির্বাচন করুন, তারপর OpenShot এর "
+":guilabel:`Preferred GPU` সেটিংসে একই ডিভাইস নির্বাচন করুন।"
+
+#: ../troubleshoot.rst:71
+msgid "Restart OpenShot and check :ref:`gpu_inspector_ref`."
+msgstr "OpenShot পুনরায় চালু করুন এবং :ref:`gpu_inspector_ref` পরীক্ষা করুন।"
+
+#: ../troubleshoot.rst:73
+msgid ""
+"Direct GPU display also depends on driver support, so CPU display may still "
+"be needed."
+msgstr ""
+"ড্রাইভার সমর্থনের উপর সরাসরি GPU প্রদর্শনও নির্ভর করে, তাই CPU প্রদর্শনের "
+"প্রয়োজন হতে পারে।"
+
+#: ../troubleshoot.rst:78
 msgid "Large or Slow Project Files with Audio Waveforms"
 msgstr "অডিও ওয়েভফর্ম সহ বড় বা ধীর প্রকল্প ফাইল"
 
-#: ../doc/troubleshoot.rst:33
+#: ../troubleshoot.rst:80
 msgid ""
 "Older projects with many audio waveforms can have unusually large ``.osp`` "
 "files and take longer to open or save. Older builds stored the waveform "
@@ -50,7 +185,7 @@ msgstr ""
 "সংস্করণগুলি প্রকল্প ফাইলের ভিতরে ওয়েভফর্ম পরিমাপ সংরক্ষণ করত, কখনও কখনও "
 "ক্লিপ এবং আনডু ইতিহাসের জন্য সেগুলি পুনরাবৃত্তি করত।"
 
-#: ../doc/troubleshoot.rst:37
+#: ../troubleshoot.rst:84
 msgid ""
 "The latest build stores these measurements in **separate compressed waveform"
 " files** instead. The project keeps small references to those files, "
@@ -64,11 +199,11 @@ msgstr ""
 "অডিও স্তর বর্ণনা করে, অডিওর কপি নয়; আপনার মিডিয়া এবং রপ্তানি করা শব্দ "
 "অপরিবর্তিত থাকে।"
 
-#: ../doc/troubleshoot.rst:43
+#: ../troubleshoot.rst:90
 msgid "To update an older project:"
 msgstr "একটি পুরানো প্রকল্প আপডেট করতে:"
 
-#: ../doc/troubleshoot.rst:45
+#: ../troubleshoot.rst:92
 msgid ""
 "Open it in the latest build. OpenShot automatically moves embedded waveform "
 "data into its waveform cache, preserving the existing waveform appearance."
@@ -77,7 +212,7 @@ msgstr ""
 "ডেটা তার ওয়েভফর্ম ক্যাশে সরিয়ে দেয়, বিদ্যমান ওয়েভফর্মের চেহারা সংরক্ষণ "
 "করে।"
 
-#: ../doc/troubleshoot.rst:47
+#: ../troubleshoot.rst:94
 msgid ""
 "Choose :guilabel:`File → Save Project As` to keep the original project as a "
 "backup, or save normally to update the existing file."
@@ -85,7 +220,7 @@ msgstr ""
 ":guilabel:`File → Save Project As` নির্বাচন করুন মূল প্রকল্পটি ব্যাকআপ "
 "হিসেবে রাখতে, অথবা বিদ্যমান ফাইল আপডেট করতে সাধারণভাবে সংরক্ষণ করুন।"
 
-#: ../doc/troubleshoot.rst:49
+#: ../troubleshoot.rst:96
 msgid ""
 "Keep the saved project's ``_assets`` folder alongside its ``.osp`` file when"
 " copying or backing up the project."
@@ -93,7 +228,7 @@ msgstr ""
 "প্রকল্প কপি বা ব্যাকআপ করার সময় সংরক্ষিত প্রকল্পের ``_assets`` ফোল্ডারটি "
 "তার ``.osp`` ফাইলের পাশে রাখুন।"
 
-#: ../doc/troubleshoot.rst:52
+#: ../troubleshoot.rst:99
 msgid ""
 "For example, ``MyProject.osp`` stores its compressed ``.wfc`` waveform files"
 " in ``MyProject_assets/waveforms/``. Each file contains compact numeric "
@@ -107,7 +242,7 @@ msgstr ""
 "ক্যাশ ফাইল শেয়ার করতে পারে। OpenShot কাজ করার সময় একটি স্থানীয় ক্যাশও "
 "ব্যবহার করে, প্রথম সংরক্ষণের আগে সহ।"
 
-#: ../doc/troubleshoot.rst:57
+#: ../troubleshoot.rst:104
 msgid ""
 "The first opening still needs to read the old embedded data, so it can take "
 "time. The smaller project file is written when you save. Generating a "
@@ -123,11 +258,11 @@ msgstr ""
 "পুনর্নির্মাণ করতে পারে। ওয়েভফর্ম প্রদর্শন এবং পুনর্জন্ম বিকল্পের জন্য "
 ":ref:`timeline_waveform_display_ref` দেখুন।"
 
-#: ../doc/troubleshoot.rst:66
+#: ../troubleshoot.rst:113
 msgid "Using Logs to Troubleshoot a Problem"
 msgstr "সমস্যা সমাধানের জন্য লগ ব্যবহার করা"
 
-#: ../doc/troubleshoot.rst:68
+#: ../troubleshoot.rst:115
 msgid ""
 "A log is a text file that records what OpenShot is doing, along with "
 "warnings and errors. These files can help the support team understand a "
@@ -137,7 +272,7 @@ msgstr ""
 "ত্রুটিসহ। এই ফাইলগুলি সহায়তা দলকে একটি সমস্যা বুঝতে সাহায্য করতে পারে, "
 "এমনকি যখন আপনি স্ক্রিনে কোনো ত্রুটি বার্তা দেখতে পান না।"
 
-#: ../doc/troubleshoot.rst:72
+#: ../troubleshoot.rst:119
 msgid ""
 "OpenShot keeps two log files in the ``.openshot_qt`` folder inside your home"
 " folder. On Linux and macOS, this location is written as "
@@ -147,23 +282,23 @@ msgstr ""
 "রাখে। Linux এবং macOS-এ, এই অবস্থানটি ``~/.openshot_qt/`` হিসেবে লেখা হয়। "
 "ফোল্ডারটি আপনার ফাইল ম্যানেজারে লুকানো থাকতে পারে।"
 
-#: ../doc/troubleshoot.rst:76
+#: ../troubleshoot.rst:123
 msgid "The two log files"
 msgstr "দুটি লগ ফাইল"
 
-#: ../doc/troubleshoot.rst:80
+#: ../troubleshoot.rst:127
 msgid "File"
 msgstr "ফাইল"
 
-#: ../doc/troubleshoot.rst:81
+#: ../troubleshoot.rst:128
 msgid "What it records"
 msgstr "এটি কী রেকর্ড করে"
 
-#: ../doc/troubleshoot.rst:82 ../doc/troubleshoot.rst:109
+#: ../troubleshoot.rst:129 ../troubleshoot.rst:156
 msgid "``openshot-qt.log``"
 msgstr "``openshot-qt.log``"
 
-#: ../doc/troubleshoot.rst:83
+#: ../troubleshoot.rst:130
 msgid ""
 "Activity in the editor: starting OpenShot, loading projects, changing "
 "settings, and using the interface. This is usually the best place to start "
@@ -173,11 +308,11 @@ msgstr ""
 "এবং ইন্টারফেস ব্যবহার করা। সাধারণত সমস্যা তদন্তের জন্য এটি শুরু করার সেরা "
 "স্থান।"
 
-#: ../doc/troubleshoot.rst:86 ../doc/troubleshoot.rst:112
+#: ../troubleshoot.rst:133 ../troubleshoot.rst:159
 msgid "``libopenshot.log``"
 msgstr "``libopenshot.log``"
 
-#: ../doc/troubleshoot.rst:87
+#: ../troubleshoot.rst:134
 msgid ""
 "Activity in OpenShot's video and audio engine, the part that reads media and"
 " builds the pictures and sound used in previews and exported videos. "
@@ -187,7 +322,7 @@ msgstr ""
 "রপ্তানি করা ভিডিওতে ব্যবহৃত ছবি ও শব্দ তৈরি করে। বিস্তারিত ইঞ্জিন লগিং "
 "প্লেব্যাক এবং রপ্তানি সমস্যাগুলি তদন্তে সাহায্য করতে পারে।"
 
-#: ../doc/troubleshoot.rst:91
+#: ../troubleshoot.rst:138
 msgid ""
 "These files record different parts of the same application. When reporting a"
 " problem, include both files if available. You do not need to understand "
@@ -197,47 +332,47 @@ msgstr ""
 "সময়, উভয় ফাইল অন্তর্ভুক্ত করুন যদি পাওয়া যায়। আপনাকে প্রতিটি লাইন নিজে "
 "বুঝতে হবে না।"
 
-#: ../doc/troubleshoot.rst:96
+#: ../troubleshoot.rst:143
 msgid "Choose which part of OpenShot to log"
 msgstr "OpenShot-এর কোন অংশ লগ করবেন তা নির্বাচন করুন"
 
-#: ../doc/troubleshoot.rst:98
+#: ../troubleshoot.rst:145
 msgid "Open **Edit → Preferences → Advanced** to find these two settings:"
 msgstr "এই দুটি সেটিংস খুঁজে পেতে **সম্পাদনা → পছন্দসমূহ → উন্নত** খুলুন:"
 
-#: ../doc/troubleshoot.rst:100
+#: ../troubleshoot.rst:147
 msgid "Preferences and matching terminal options"
 msgstr "পছন্দসমূহ এবং মিলিত টার্মিনাল বিকল্পসমূহ"
 
-#: ../doc/troubleshoot.rst:104
+#: ../troubleshoot.rst:151
 msgid "Preference"
 msgstr "পছন্দ"
 
-#: ../doc/troubleshoot.rst:105
+#: ../troubleshoot.rst:152
 msgid "Matching argument"
 msgstr "মিলিত আর্গুমেন্ট"
 
-#: ../doc/troubleshoot.rst:106
+#: ../troubleshoot.rst:153
 msgid "Log file"
 msgstr "লগ ফাইল"
 
-#: ../doc/troubleshoot.rst:107
+#: ../troubleshoot.rst:154
 msgid "User Interface Debug Logging"
 msgstr "ইউজার ইন্টারফেস ডিবাগ লগিং"
 
-#: ../doc/troubleshoot.rst:108
+#: ../troubleshoot.rst:155
 msgid "``--debug-ui``"
 msgstr "``--debug-ui``"
 
-#: ../doc/troubleshoot.rst:110
+#: ../troubleshoot.rst:157
 msgid "Video & Audio Engine Debug Logging"
 msgstr "ভিডিও ও অডিও ইঞ্জিন ডিবাগ লগিং"
 
-#: ../doc/troubleshoot.rst:111 ../doc/troubleshoot.rst:179
+#: ../troubleshoot.rst:158 ../troubleshoot.rst:226
 msgid "``--debug-engine``"
 msgstr "``--debug-engine``"
 
-#: ../doc/troubleshoot.rst:114
+#: ../troubleshoot.rst:161
 msgid ""
 "Both preferences are off by default, which keeps the normal summary "
 "messages. Turning one on adds detail to its log file immediately. It does "
@@ -249,7 +384,7 @@ msgstr ""
 "করে না বা টার্মিনালে বার্তা যোগ করে না। পছন্দসমূহ চালু থাকে যতক্ষণ না আপনি "
 "সেগুলো বন্ধ করেন।"
 
-#: ../doc/troubleshoot.rst:119
+#: ../troubleshoot.rst:166
 msgid ""
 "**User Interface Debug Logging** is a good starting point for problems with "
 "startup, project loading, settings, or the interface. **Video & Audio Engine"
@@ -265,7 +400,7 @@ msgstr ""
 "OpenShot ধীর করতে পারে। সমস্যাটি পুনরাবৃত্তি করার ঠিক আগে এই সেটিং চালু "
 "করুন, তারপর পরে বন্ধ করুন।"
 
-#: ../doc/troubleshoot.rst:126
+#: ../troubleshoot.rst:173
 msgid ""
 "The engine preference was previously called **Debug Mode (Verbose)**. Its "
 "saved on/off setting carries over to the new name."
@@ -273,11 +408,11 @@ msgstr ""
 "ইঞ্জিন পছন্দটি পূর্বে **ডিবাগ মোড (বিস্তারিত)** নামে পরিচিত ছিল। এর সংরক্ষিত"
 " চালু/বন্ধ সেটিং নতুন নামেও বহাল থাকে।"
 
-#: ../doc/troubleshoot.rst:130
+#: ../troubleshoot.rst:177
 msgid "Use a terminal for one launch"
 msgstr "একবার চালানোর জন্য টার্মিনাল ব্যবহার করুন"
 
-#: ../doc/troubleshoot.rst:132
+#: ../troubleshoot.rst:179
 msgid ""
 "A terminal is a window where you type commands. The matching arguments "
 "enable the same extra detail as the preferences, and also display it in the "
@@ -287,7 +422,7 @@ msgstr ""
 "পছন্দসমূহের মতো একই অতিরিক্ত বিস্তারিত সক্ষম করে এবং এটি টার্মিনালেও "
 "প্রদর্শন করে:"
 
-#: ../doc/troubleshoot.rst:139
+#: ../troubleshoot.rst:186
 msgid ""
 "This records interface details for one launch. The familiar ``--debug`` and "
 "shorter ``-d`` options mean exactly the same thing as ``--debug-ui``. For "
@@ -297,11 +432,11 @@ msgstr ""
 "এবং সংক্ষিপ্ত ``-d`` অপশনগুলি ``--debug-ui`` এর সমান অর্থ বহন করে। ভিডিও ও "
 "অডিও ইঞ্জিনের বিস্তারিত জন্য ব্যবহার করুন:"
 
-#: ../doc/troubleshoot.rst:147
+#: ../troubleshoot.rst:194
 msgid "To collect both types of detail together:"
 msgstr "উভয় ধরনের বিস্তারিত একসাথে সংগ্রহ করতে:"
 
-#: ../doc/troubleshoot.rst:153
+#: ../troubleshoot.rst:200
 msgid ""
 "Repeat the steps that cause the problem, then close OpenShot and collect the"
 " logs. These arguments do not change your saved preferences. Starting "
@@ -311,7 +446,7 @@ msgstr ""
 "সংগ্রহ করুন। এই আর্গুমেন্টগুলি আপনার সংরক্ষিত পছন্দ পরিবর্তন করে না। "
 "OpenShot সাধারণভাবে শুরু করলে আপনার স্বাভাবিক লগিং সেটিংসে ফিরে যায়।"
 
-#: ../doc/troubleshoot.rst:157
+#: ../troubleshoot.rst:204
 msgid ""
 "``openshot-qt.log`` starts a new file when it reaches about 25 MB and keeps "
 "three older copies. ``libopenshot.log`` keeps growing as messages are added."
@@ -323,11 +458,11 @@ msgstr ""
 "থাকে। প্রয়োজনীয় লগ সংরক্ষণ করার পর, OpenShot বন্ধ থাকা অবস্থায় পুরানো লগ "
 "ফাইলগুলি মুছে ফেলতে পারেন।"
 
-#: ../doc/troubleshoot.rst:163
+#: ../troubleshoot.rst:210
 msgid "Other logging options"
 msgstr "অন্যান্য লগিং বিকল্প"
 
-#: ../doc/troubleshoot.rst:165
+#: ../troubleshoot.rst:212
 msgid ""
 "Most users only need the two controls above. The following options let you "
 "choose how much detail goes into the files or appears in the terminal. Here,"
@@ -342,73 +477,73 @@ msgstr ""
 ":ref:`launch_options_ref`\\ । প্রকল্প সম্পাদনা বা টার্মিনাল থেকে রপ্তানি "
 "স্বয়ংক্রিয় করার জন্য, দেখুন :ref:`cli_ref`\\ ।"
 
-#: ../doc/troubleshoot.rst:171
+#: ../troubleshoot.rst:218
 msgid "Logging options"
 msgstr "লগিং বিকল্পসমূহ"
 
-#: ../doc/troubleshoot.rst:175
+#: ../troubleshoot.rst:222
 msgid "Option"
 msgstr "বিকল্প"
 
-#: ../doc/troubleshoot.rst:176
+#: ../troubleshoot.rst:223
 msgid "What it does"
 msgstr "এটি কী করে"
 
-#: ../doc/troubleshoot.rst:177
+#: ../troubleshoot.rst:224
 msgid "``--debug-ui``, ``--debug``, or ``-d``"
 msgstr "``--debug-ui``, ``--debug``, অথবা ``-d``"
 
-#: ../doc/troubleshoot.rst:178
+#: ../troubleshoot.rst:225
 msgid "Enables User Interface Debug Logging in its file and the terminal."
 msgstr "এর ফাইল এবং টার্মিনালে ইউজার ইন্টারফেস ডিবাগ লগিং সক্ষম করে।"
 
-#: ../doc/troubleshoot.rst:180
+#: ../troubleshoot.rst:227
 msgid ""
 "Enables Video & Audio Engine Debug Logging in its file and the terminal."
 msgstr "এর ফাইল এবং টার্মিনালে ভিডিও ও অডিও ইঞ্জিন ডিবাগ লগিং সক্ষম করে।"
 
-#: ../doc/troubleshoot.rst:181
+#: ../troubleshoot.rst:228
 msgid "``--debug-file``"
 msgstr "``--debug-file``"
 
-#: ../doc/troubleshoot.rst:182
+#: ../troubleshoot.rst:229
 msgid ""
 "Adds editor details to ``openshot-qt.log`` without adding terminal detail."
 msgstr ""
 "টার্মিনাল বিস্তারিত যোগ না করে ``openshot-qt.log`` এ এডিটরের বিস্তারিত যোগ "
 "করে।"
 
-#: ../doc/troubleshoot.rst:183
+#: ../troubleshoot.rst:230
 msgid "``--debug-console``"
 msgstr "``--debug-console``"
 
-#: ../doc/troubleshoot.rst:184
+#: ../troubleshoot.rst:231
 msgid "Adds editor details in the terminal without adding file detail."
 msgstr "ফাইলের বিস্তারিত যোগ না করে টার্মিনালে এডিটরের বিস্তারিত যোগ করে।"
 
-#: ../doc/troubleshoot.rst:185
+#: ../troubleshoot.rst:232
 msgid "``--log-level LEVEL``"
 msgstr "``--log-level LEVEL``"
 
-#: ../doc/troubleshoot.rst:186
+#: ../troubleshoot.rst:233
 msgid "Sets the detail for both logs and their terminal output."
 msgstr "উভয় লগ এবং তাদের টার্মিনাল আউটপুটের জন্য বিস্তারিত নির্ধারণ করে।"
 
-#: ../doc/troubleshoot.rst:187
+#: ../troubleshoot.rst:234
 msgid "``--log-file-level LEVEL``"
 msgstr "``--log-file-level LEVEL``"
 
-#: ../doc/troubleshoot.rst:188
+#: ../troubleshoot.rst:235
 msgid "Sets the detail for both log files, leaving terminal settings alone."
 msgstr ""
 "উভয় লগ ফাইলের জন্য বিস্তারিত নির্ধারণ করে, টার্মিনাল সেটিংস অপরিবর্তিত "
 "রেখে।"
 
-#: ../doc/troubleshoot.rst:189
+#: ../troubleshoot.rst:236
 msgid "``--log-console-level LEVEL``"
 msgstr "``--log-console-level LEVEL``"
 
-#: ../doc/troubleshoot.rst:190
+#: ../troubleshoot.rst:237
 msgid ""
 "Sets the detail in the terminal for both the editor and engine, leaving file"
 " settings alone."
@@ -416,7 +551,7 @@ msgstr ""
 "এডিটর এবং ইঞ্জিন উভয়ের জন্য টার্মিনালে বিস্তারিত নির্ধারণ করে, ফাইল সেটিংস "
 "অপরিবর্তিত রেখে।"
 
-#: ../doc/troubleshoot.rst:193
+#: ../troubleshoot.rst:240
 msgid ""
 "Replace ``LEVEL`` with ``debug`` for detailed messages or ``info`` for the "
 "normal summary. ``warning`` shows warnings and errors; ``error`` shows "
@@ -430,7 +565,7 @@ msgstr ""
 "ব্যর্থতা দেখায়। ``off`` সাধারণ লগ বার্তা বন্ধ করে, তবে বিদ্যমান ক্র্যাশ "
 "ডায়াগনস্টিক এখনও লেখা হতে পারে। বড় হাতের নাম যেমন ``DEBUG`` ও কাজ করে।"
 
-#: ../doc/troubleshoot.rst:199
+#: ../troubleshoot.rst:246
 msgid ""
 "For example, to collect detailed messages in **both files** while keeping "
 "the terminal at its usual level:"
@@ -438,7 +573,7 @@ msgstr ""
 "উদাহরণস্বরূপ, টার্মিনালকে তার স্বাভাবিক স্তরে রেখে **উভয় ফাইলে** বিস্তারিত "
 "বার্তা সংগ্রহ করতে:"
 
-#: ../doc/troubleshoot.rst:206
+#: ../troubleshoot.rst:253
 msgid ""
 "This also enables the large engine log, so use it briefly. The older "
 "``--debug-file`` and ``--debug-console`` options still work even though they"
@@ -448,11 +583,11 @@ msgstr ""
 "পুরানো ``--debug-file`` এবং ``--debug-console`` বিকল্পগুলি এখনও কাজ করে যদিও"
 " সেগুলি ``--help`` এ তালিকাভুক্ত নয়।"
 
-#: ../doc/troubleshoot.rst:211
+#: ../troubleshoot.rst:258
 msgid "Environment variables"
 msgstr "পরিবেশ ভেরিয়েবল"
 
-#: ../doc/troubleshoot.rst:213
+#: ../troubleshoot.rst:260
 msgid ""
 "An environment variable is a named setting passed to a program when it "
 "starts. These are useful when starting OpenShot from a script or when a "
@@ -464,67 +599,67 @@ msgstr ""
 "আপনাকে একটি নির্দিষ্ট সেটিং চেষ্টা করতে বলে তখন উপকারী। সাধারণ ব্যবহারের "
 "জন্য এগুলি সেট করার প্রয়োজন নেই।"
 
-#: ../doc/troubleshoot.rst:217
+#: ../troubleshoot.rst:264
 msgid "Optional environment settings"
 msgstr "ঐচ্ছিক পরিবেশ সেটিংস"
 
-#: ../doc/troubleshoot.rst:221
+#: ../troubleshoot.rst:268
 msgid "Variable"
 msgstr "ভেরিয়েবল"
 
-#: ../doc/troubleshoot.rst:222
+#: ../troubleshoot.rst:269
 msgid "What it controls"
 msgstr "এটি কী নিয়ন্ত্রণ করে"
 
-#: ../doc/troubleshoot.rst:223
+#: ../troubleshoot.rst:270
 msgid "``OPENSHOT_LOG_LEVEL``"
 msgstr "``OPENSHOT_LOG_LEVEL``"
 
-#: ../doc/troubleshoot.rst:224
+#: ../troubleshoot.rst:271
 msgid "Detail in both files and the terminal."
 msgstr "উভয় ফাইল এবং টার্মিনালে বিস্তারিত।"
 
-#: ../doc/troubleshoot.rst:225
+#: ../troubleshoot.rst:272
 msgid "``OPENSHOT_LOG_FILE_LEVEL``"
 msgstr "``OPENSHOT_LOG_FILE_LEVEL``"
 
-#: ../doc/troubleshoot.rst:226
+#: ../troubleshoot.rst:273
 msgid "Detail in both files only."
 msgstr "শুধুমাত্র উভয় ফাইলে বিস্তারিত।"
 
-#: ../doc/troubleshoot.rst:227
+#: ../troubleshoot.rst:274
 msgid "``OPENSHOT_LOG_CONSOLE_LEVEL``"
 msgstr "``OPENSHOT_LOG_CONSOLE_LEVEL``"
 
-#: ../doc/troubleshoot.rst:228
+#: ../troubleshoot.rst:275
 msgid "Detail in the terminal only, for both parts of OpenShot."
 msgstr "শুধুমাত্র টার্মিনালে বিস্তারিত, OpenShot এর উভয় অংশের জন্য।"
 
-#: ../doc/troubleshoot.rst:229
+#: ../troubleshoot.rst:276
 msgid "``LIBOPENSHOT_LOG_LEVEL``"
 msgstr "``LIBOPENSHOT_LOG_LEVEL``"
 
-#: ../doc/troubleshoot.rst:230
+#: ../troubleshoot.rst:277
 msgid "Detail for the video and audio engine, in its file and the terminal."
 msgstr "ভিডিও এবং অডিও ইঞ্জিনের জন্য বিস্তারিত, এর ফাইল এবং টার্মিনালে।"
 
-#: ../doc/troubleshoot.rst:231
+#: ../troubleshoot.rst:278
 msgid "``LIBOPENSHOT_LOG_FILE_LEVEL``"
 msgstr "``LIBOPENSHOT_LOG_FILE_LEVEL``"
 
-#: ../doc/troubleshoot.rst:232
+#: ../troubleshoot.rst:279
 msgid "Detail in ``libopenshot.log`` only."
 msgstr "শুধুমাত্র ``libopenshot.log`` এ বিস্তারিত।"
 
-#: ../doc/troubleshoot.rst:233
+#: ../troubleshoot.rst:280
 msgid "``LIBOPENSHOT_LOG_CONSOLE_LEVEL``"
 msgstr "``LIBOPENSHOT_LOG_CONSOLE_LEVEL``"
 
-#: ../doc/troubleshoot.rst:234
+#: ../troubleshoot.rst:281
 msgid "Engine detail in the terminal only."
 msgstr "শুধুমাত্র টার্মিনালে ইঞ্জিনের বিস্তারিত।"
 
-#: ../doc/troubleshoot.rst:236
+#: ../troubleshoot.rst:283
 msgid ""
 "For example, this Linux/macOS terminal command requests detailed engine "
 "logging in its file for one launch:"
@@ -532,7 +667,7 @@ msgstr ""
 "উদাহরণস্বরূপ, এই Linux/macOS টার্মিনাল কমান্ড একবারের জন্য ইঞ্জিনের "
 "বিস্তারিত লগ ফাইলে চায়:"
 
-#: ../doc/troubleshoot.rst:243
+#: ../troubleshoot.rst:290
 msgid ""
 "If settings overlap, command-line options take priority, followed by "
 "environment variables, then Preferences, then the normal defaults. Each "
@@ -548,7 +683,7 @@ msgstr ""
 " না। যে কোনো চেকবক্সের উপর কার্সর রাখলে দেখা যাবে অন্য কোনো সেটিং সেই লগ "
 "ফাইল নিয়ন্ত্রণ করছে কিনা।"
 
-#: ../doc/troubleshoot.rst:249
+#: ../troubleshoot.rst:296
 msgid ""
 "Within the environment settings, ``LIBOPENSHOT_`` values take priority over "
 "``OPENSHOT_`` values for the engine. Within either group, a file-only or "
@@ -563,7 +698,7 @@ msgstr ""
 "একই ফাইল/কনসোল নিয়ম অনুসরণ করে। একই আউটপুটের জন্য বিরোধপূর্ণ কমান্ড-লাইন "
 "স্তর প্রত্যাখ্যাত হয়; অবৈধ পরিবেশ স্তর রিপোর্ট করা হয় এবং উপেক্ষা করা হয়।"
 
-#: ../doc/troubleshoot.rst:255
+#: ../troubleshoot.rst:302
 msgid ""
 "For older scripts, ``LIBOPENSHOT_DEBUG`` still enables detailed engine "
 "messages in the terminal whenever it is present, even if its value is ``0``."
@@ -579,12 +714,12 @@ msgstr ""
 "লগিং সেটিংস পরিবর্তন করলে আপনার ত্রুটি-রিপোর্টিং পছন্দ পরিবর্তিত হয় না।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:262
+#: ../troubleshoot.rst:309
 msgid "Windows 11 Unresponsive"
 msgstr "Windows 11 প্রতিক্রিয়াহীন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:264
+#: ../troubleshoot.rst:311
 msgid ""
 "If you experience a freeze on Windows 11, this is a known issue with PyQt5 "
 "and Windows 11, related to the accessibility features in Qt. This is "
@@ -601,7 +736,7 @@ msgstr ""
 "OpenShot শেষ পর্যন্ত ক্র্যাশ করে বা ব্যবহারকারী প্রক্রিয়াটি বন্ধ করে)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:269
+#: ../troubleshoot.rst:316
 msgid ""
 "A simple work-around is to avoid :kbd:`Ctrl+C` on Windows 11, and instead "
 "use the right-click Copy/Paste menus. Another work-around is to remap your "
@@ -616,12 +751,12 @@ msgstr ""
 "দেখুন :ref:`preferences_keyboard_ref`।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:274
+#: ../troubleshoot.rst:321
 msgid "Windows Debugging with GDB"
 msgstr "Windows-এ GDB দিয়ে ডিবাগিং"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:276
+#: ../troubleshoot.rst:323
 msgid ""
 "If you are experiencing a crash or freeze with OpenShot in Windows 10/11, "
 "the following step by step instructions will help you determine the cause of"
@@ -637,12 +772,12 @@ msgstr ""
 " সংযুক্ত করার জন্য খুবই উপকারী (দ্রুত সমাধানের জন্য)।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:282
+#: ../troubleshoot.rst:329
 msgid "Install the Latest Daily Build"
 msgstr "সর্বশেষ দৈনিক বিল্ড ইনস্টল করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:284
+#: ../troubleshoot.rst:331
 msgid ""
 "Before attaching a debugger, please download the **latest version** of "
 "OpenShot: https://www.openshot.org/download#daily. Install this version of "
@@ -659,12 +794,12 @@ msgstr ""
 "Debugging-with-GDB>`_ দেখুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:289
+#: ../troubleshoot.rst:336
 msgid "Install MSYS2"
 msgstr "MSYS2 ইনস্টল করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:291
+#: ../troubleshoot.rst:338
 msgid ""
 "The Windows version of OpenShot is compiled using an environment called "
 "MSYS2. In order to attach the GDB debugger to our executable, ``openshot-"
@@ -675,12 +810,12 @@ msgstr ""
 "হলে আপনাকে প্রথমে MSYS2 ইনস্টল করতে হবে। এই ধাপটি শুধুমাত্র একবারই প্রয়োজন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:294
+#: ../troubleshoot.rst:341
 msgid "Download & Install MSYS2: `<http://www.msys2.org/>`_"
 msgstr "ডাউনলোড ও ইনস্টল করুন MSYS2: `<http://www.msys2.org/>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:295 ../doc/troubleshoot.rst:311
+#: ../troubleshoot.rst:342 ../troubleshoot.rst:358
 msgid ""
 "Run ``MSYS2 MinGW x64`` command prompt (for example: "
 "``C:\\msys64\\msys2_shell.cmd -mingw64``)"
@@ -689,45 +824,45 @@ msgstr ""
 "``C:\\msys64\\msys2_shell.cmd -mingw64``)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:296
+#: ../troubleshoot.rst:343
 msgid "Update all packages (*Copy/Paste the following command*):"
 msgstr "সব প্যাকেজ আপডেট করুন (*নিম্নলিখিত কমান্ড কপি/পেস্ট করুন*):"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:302
+#: ../troubleshoot.rst:349
 msgid "Install GDB debugger (*Copy/Paste the following command*):"
 msgstr "GDB ডিবাগার ইনস্টল করুন (*নিম্নলিখিত কমান্ড কপি/পেস্ট করুন*):"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:309
+#: ../troubleshoot.rst:356
 msgid "Launch OpenShot with GDB Debugger"
 msgstr "GDB ডিবাগার দিয়ে OpenShot চালু করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:313
+#: ../troubleshoot.rst:360
 msgid "Update the PATH (*Copy/Paste the following commands*):"
 msgstr "PATH আপডেট করুন (*নিম্নলিখিত কমান্ডগুলো কপি/পেস্ট করুন*):"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:320
+#: ../troubleshoot.rst:367
 msgid ""
 "Load OpenShot into the GDB debugger (*Copy/Paste the following commands*):"
 msgstr ""
 "OpenShot GDB ডিবাগারে লোড করুন (*নিম্নলিখিত কমান্ডগুলো কপি/পেস্ট করুন*):"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:327
+#: ../troubleshoot.rst:374
 msgid "Launch OpenShot from GDB prompt (*Copy/Paste the following command*):"
 msgstr ""
 "GDB প্রম্পট থেকে OpenShot চালু করুন (*নিম্নলিখিত কমান্ড কপি/পেস্ট করুন*):"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:334
+#: ../troubleshoot.rst:381
 msgid "Print Debugging Info"
 msgstr "ডিবাগিং তথ্য প্রিন্ট করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:336
+#: ../troubleshoot.rst:383
 msgid ""
 "Once OpenShot has launched successfully with GDB attached, all you need to "
 "do is trigger a crash or freeze in OpenShot. When a crash occurs, switch "
@@ -742,12 +877,12 @@ msgstr ""
 " আছে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:350
+#: ../troubleshoot.rst:397
 msgid "High DPI / 4K Monitors"
 msgstr "উচ্চ DPI / 4K মনিটর"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:352
+#: ../troubleshoot.rst:399
 msgid ""
 "OpenShot Video Editor provides robust support for High DPI (Dots Per Inch) "
 "monitors, ensuring that the interface looks sharp and is easily readable on "
@@ -760,12 +895,12 @@ msgstr ""
 "অন্যান্য উচ্চ-রেজোলিউশনের ডিসপ্লেগুলিতে সহায়ক।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:358
+#: ../troubleshoot.rst:405
 msgid "Per Monitor DPI Awareness"
 msgstr "প্রতি মনিটর DPI সচেতনতা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:360
+#: ../troubleshoot.rst:407
 msgid ""
 "OpenShot is DPI aware on a per-monitor basis, meaning it can adjust its "
 "scaling dynamically depending on the DPI settings of each connected monitor."
@@ -776,12 +911,12 @@ msgstr ""
 "ডিসপ্লের মধ্যে একটি সঙ্গতিপূর্ণ অভিজ্ঞতা প্রদান করতে সাহায্য করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:365
+#: ../troubleshoot.rst:412
 msgid "DPI Scaling on Windows"
 msgstr "Windows-এ DPI স্কেলিং"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:367
+#: ../troubleshoot.rst:414
 msgid ""
 "On Windows, OpenShot rounds the scaling factor to the nearest whole value to"
 " maintain visual integrity. This helps avoid visual artifacts in the UI and "
@@ -795,22 +930,22 @@ msgstr ""
 " পারে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:372
+#: ../troubleshoot.rst:419
 msgid "**125% scaling** rounds to **100%**"
 msgstr "**১২৫% স্কেলিং** রাউন্ড হয়ে হয় **১০০%**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:373
+#: ../troubleshoot.rst:420
 msgid "**150% scaling** rounds to **200%**"
 msgstr "**১৫০% স্কেলিং** রাউন্ড হয়ে হয় **২০০%**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:376
+#: ../troubleshoot.rst:423
 msgid "Workarounds for Fine-Grained Adjustment"
 msgstr "সূক্ষ্ম সামঞ্জস্যের জন্য বিকল্প পদ্ধতি"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:378
+#: ../troubleshoot.rst:425
 msgid ""
 "While rounding helps maintain a clean interface, there are workarounds for "
 "users who require more precise control over scaling. These methods are **not"
@@ -821,12 +956,12 @@ msgstr ""
 "রয়েছে। সম্ভাব্য ভিজ্যুয়াল ত্রুটির কারণে এই পদ্ধতিগুলো **প্রস্তাবিত নয়**:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:382
+#: ../troubleshoot.rst:429
 msgid "**QT_SCALE_FACTOR_ROUNDING_POLICY=PassThrough**"
 msgstr "**QT_SCALE_FACTOR_ROUNDING_POLICY=PassThrough**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:384
+#: ../troubleshoot.rst:431
 msgid ""
 "Setting this environment variable can disable rounding and allow more "
 "precise scaling."
@@ -835,7 +970,7 @@ msgstr ""
 "সুনির্দিষ্ট স্কেলিং সম্ভব হয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:385
+#: ../troubleshoot.rst:432
 msgid ""
 "**Note:** This may cause visual artifacts, particularly in the timeline, and"
 " is not recommended."
@@ -844,12 +979,12 @@ msgstr ""
 "এবং এটি প্রস্তাবিত নয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:387
+#: ../troubleshoot.rst:434
 msgid "**QT_SCALE_FACTOR=1.25** (or similar value)"
 msgstr "**QT_SCALE_FACTOR=1.25** (অথবা অনুরূপ মান)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:389
+#: ../troubleshoot.rst:436
 msgid ""
 "Manually setting the scale factor can provide finer adjustments to the font "
 "and UI scaling."
@@ -858,7 +993,7 @@ msgstr ""
 " প্রদান করা যায়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:390
+#: ../troubleshoot.rst:437
 msgid ""
 "This can also be set via Preferences (User Interface Scale), but expect "
 "border/line issues on Windows with fractional scales."
@@ -867,7 +1002,7 @@ msgstr ""
 "Windows-এ ভগ্নাংশ স্কেলে বর্ডার/লাইন সমস্যা আশা করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:391
+#: ../troubleshoot.rst:438
 msgid ""
 "**Note:** This method can also lead to visual artifacts and make OpenShot "
 "harder to use."
@@ -876,7 +1011,7 @@ msgstr ""
 "ব্যবহারে অসুবিধা সৃষ্টি করতে পারে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:393
+#: ../troubleshoot.rst:440
 msgid ""
 "For more info on adjusting these environment variables, please visit "
 "https://github.com/OpenShot/openshot-qt/wiki/OpenShot-UI-too-large."

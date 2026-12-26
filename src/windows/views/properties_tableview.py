@@ -1480,10 +1480,56 @@ class PropertiesTableView(QTableView):
         self.clip_properties_model.update_item(selection)
         QTimer.singleShot(125, self._auto_connect_color_grade_wheels_dock)
 
-    def select_frame(self, frame_number):
-        """ Update the values of the selected clip, based on the current frame """
+    def _can_follow_playback(self):
+        if (not self.isVisible() or self.mouse_pressed or self.transaction_id
+                or self.update_in_progress):
+            return False
+        editing = getattr(getattr(QAbstractItemView, "State", QAbstractItemView), "EditingState", None)
+        if self.state() == editing:
+            return False
+        if self.menu is not None and not isdeleted(self.menu) and self.menu.isVisible():
+            return False
+        return True
 
-        # Update item
+    def _queue_group_frame(self, frame_number):
+        """Track edits immediately, but coalesce costly multi-item property reads."""
+        model = self.clip_properties_model
+        if len(getattr(model, "selected", ())) < 16:
+            return False
+        model.playhead_frame = frame_number
+        self._group_frame_timer.start()
+        return True
+
+    @pyqtSlot(int)
+    def playback_frame_changed(self, frame_number):
+        """Follow playback without resetting a control or menu the user is editing."""
+        if not PropertiesTableView._can_follow_playback(self):
+            return
+        if not PropertiesTableView._queue_group_frame(self, frame_number):
+            self.clip_properties_model.update_frame(frame_number)
+
+    def showEvent(self, event):
+        super().showEvent(event)
+        # The latest seek can arrive while this dock is hidden behind a tab.
+        if len(self.clip_properties_model.selected) >= 16:
+            self._group_frame_timer.start()
+
+    def _refresh_group_frame(self):
+        # At the left edge, repeated mouse moves clamp to frame 1 and stop
+        # emitting seeks. Release always sends a final seek, even at frame 1.
+        timeline = getattr(getattr(self, "win", None), "timeline", None)
+        if getattr(timeline, "dragging_playhead", False):
+            return
+        model = self.clip_properties_model
+        if (model.playhead_frame is not None and len(model.selected) >= 16
+                and PropertiesTableView._can_follow_playback(self)):
+            self.select_frame(model.playhead_frame)
+
+    def select_frame(self, frame_number, *, seeking=False):
+        """Update the selected properties, following the latest scrub request."""
+        if seeking and self._queue_group_frame(frame_number):
+            return
+        self._group_frame_timer.stop()
         self.clip_properties_model.update_frame(frame_number)
         self._sync_color_grade_editors_to_current_frame()
 
@@ -2044,6 +2090,10 @@ class PropertiesTableView(QTableView):
 
         # Create properties model
         self.clip_properties_model = PropertiesModel(self)
+        self._group_frame_timer = QTimer(self)
+        self._group_frame_timer.setSingleShot(True)
+        self._group_frame_timer.setInterval(200)
+        self._group_frame_timer.timeout.connect(self._refresh_group_frame)
 
         # Reconnect itemChanged signal to intercept edits
         try:

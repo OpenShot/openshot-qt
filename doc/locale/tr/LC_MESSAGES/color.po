@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: 2026-08-30 16:50-0500\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -17,11 +17,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../doc/color.rst:23
+#: ../color.rst:23
 msgid "Color"
 msgstr "Renk"
 
-#: ../doc/color.rst:25
+#: ../color.rst:25
 msgid ""
 "Have you ever noticed that thriller films look gritty and desaturated while "
 "romantic comedies feel vibrant and warm? That is not an accident — it is "
@@ -37,7 +37,7 @@ msgstr ""
 "sinematik bir görünüm oluştururken kullanmanız için profesyonel düzeyde "
 "araçlar sunar."
 
-#: ../doc/color.rst:32
+#: ../color.rst:32
 msgid ""
 "*The OpenShot Color View: video preview in the center, Color Wheels dock on "
 "the right, and video scopes (Luma Waveform and Histogram) below.*"
@@ -45,7 +45,7 @@ msgstr ""
 "*OpenShot Renk Görünümü: ortada video önizlemesi, sağda Renk Çarkları paneli"
 " ve altında video kapsamları (Luma Dalga Formu ve Histogram).*"
 
-#: ../doc/color.rst:37
+#: ../color.rst:37
 msgid ""
 ":ref:`effects_color_grade` in :doc:`effects` — full property reference and "
 "keyframe details for the Color Grade effect."
@@ -53,11 +53,74 @@ msgstr ""
 ":ref:`effects_color_grade` :doc:`effects` içinde — Renk Derecelendirme "
 "efektinin tam özellik referansı ve anahtar kare detayları."
 
-#: ../doc/color.rst:43
+#: ../color.rst:41
+msgid "Color Profiles and Conversion"
+msgstr "Renk Profilleri ve Dönüşüm"
+
+#: ../color.rst:43
+msgid ""
+"A color profile describes how recorded color values should be interpreted. "
+"OpenShot uses the video's color metadata to interpret its colors and full or"
+" limited brightness range automatically. Missing or incorrect metadata can "
+"make footage look different from what you expect."
+msgstr ""
+"Bir renk profili, kaydedilen renk değerlerinin nasıl yorumlanması "
+"gerektiğini açıklar. OpenShot, renkleri ve tam veya sınırlı parlaklık "
+"aralığını otomatik olarak yorumlamak için videonun renk meta verilerini "
+"kullanır. Eksik veya yanlış meta veriler, görüntünün beklediğinizden farklı "
+"görünmesine neden olabilir."
+
+#: ../color.rst:47
+msgid ""
+"OpenShot edits video in **SDR Rec. 709**, the color space commonly used for "
+"HD video. CPU and Vulkan processing target the same SDR color space. A "
+"project profile such as :guilabel:`HD 720p 30 fps` sets the video format; it"
+" is not a camera color profile or a choice of color-grading workspace."
+msgstr ""
+"OpenShot, HD video için yaygın olarak kullanılan renk alanı olan **SDR Rec. "
+"709**'da video düzenler. CPU ve Vulkan işlemleri aynı SDR renk alanını "
+"hedefler. :guilabel:`HD 720p 30 fps` gibi bir proje profili video formatını "
+"belirler; bu bir kamera renk profili veya renk derecelendirme çalışma alanı "
+"seçimi değildir."
+
+#: ../color.rst:51
+msgid ""
+"Use the Color Grade effect to adjust the converted image. Scopes show these "
+"processed image values, while your display settings and calibration affect "
+"how the preview looks. Check a short export in your intended player before "
+"finishing a large project."
+msgstr ""
+"Dönüştürülmüş görüntüyü ayarlamak için Renk Derecelendirme efektini "
+"kullanın. Ölçüm araçları bu işlenmiş görüntü değerlerini gösterirken, ekran "
+"ayarlarınız ve kalibrasyonunuz önizlemenin nasıl göründüğünü etkiler. Büyük "
+"bir projeyi bitirmeden önce hedef oynatıcınızda kısa bir dışa aktarma "
+"kontrol edin."
+
+#: ../color.rst:56
+msgid "HDR Footage"
+msgstr "HDR Görüntü"
+
+#: ../color.rst:58
+msgid ""
+"OpenShot converts HDR video, such as HDR phone recordings, to standard "
+"dynamic range (SDR) for editing. Bright highlights and wide colors are "
+"adjusted for SDR viewing; this is not an HDR-preserving editing or export "
+"workflow. A higher export resolution does not restore the source's HDR "
+"range. Judge the result in OpenShot and check a short export before "
+"processing a long project."
+msgstr ""
+"OpenShot, HDR telefon kayıtları gibi HDR videoları düzenleme için standart "
+"dinamik aralığa (SDR) dönüştürür. Parlak vurgular ve geniş renkler SDR "
+"görüntülemeye göre ayarlanır; bu, HDR koruyan bir düzenleme veya dışa "
+"aktarma iş akışı değildir. Daha yüksek bir dışa aktarma çözünürlüğü, "
+"kaynağın HDR aralığını geri getirmez. Sonucu OpenShot'ta değerlendirin ve "
+"uzun bir projeye başlamadan önce kısa bir dışa aktarma kontrolü yapın."
+
+#: ../color.rst:66
 msgid "Understanding Color"
 msgstr "Rengi Anlamak"
 
-#: ../doc/color.rst:45
+#: ../color.rst:68
 msgid ""
 "Every pixel in a digital video frame is made of three numbers: **Red**, "
 "**Green**, and **Blue** (each 0–255). White is all three at maximum; black "
@@ -71,11 +134,11 @@ msgstr ""
 "Birincil renklerin birleşimi ikincil renkleri oluşturur (Kırmızı + Yeşil = "
 "Sarı, Kırmızı + Mavi = Macenta, Yeşil + Mavi = Cam Göbeği)."
 
-#: ../doc/color.rst:49
+#: ../color.rst:72
 msgid "Four properties you will adjust constantly:"
 msgstr "Sürekli ayarlayacağınız dört özellik:"
 
-#: ../doc/color.rst:51
+#: ../color.rst:74
 msgid ""
 "**Exposure** — overall brightness. Overexposed footage has many pixels near "
 "255 (blown-out highlights); underexposed footage is crushed near 0."
@@ -84,7 +147,7 @@ msgstr ""
 " yakın (patlamış parlak alanlar); az pozlanmış görüntü ise 0’a yakın "
 "sıkışmıştır."
 
-#: ../doc/color.rst:53
+#: ../color.rst:76
 msgid ""
 "**Contrast** — the spread between brightest and darkest. High contrast is "
 "dramatic; low contrast looks flat or milky."
@@ -92,7 +155,7 @@ msgstr ""
 "**Kontrast** — en parlak ile en karanlık arasındaki fark. Yüksek kontrast "
 "dramatiktir; düşük kontrast ise düz veya sütlü görünür."
 
-#: ../doc/color.rst:55
+#: ../color.rst:78
 msgid ""
 "**Saturation** — how vivid the colors are. Zero saturation = grayscale. "
 "Cameras often record slightly less saturation than reality to give editors "
@@ -102,7 +165,7 @@ msgstr ""
 "tonlama. Kameralar genellikle gerçeklikten biraz daha az doygunluk kaydeder,"
 " böylece editörlere daha fazla alan bırakır."
 
-#: ../doc/color.rst:57
+#: ../color.rst:80
 msgid ""
 "**Hue** — the actual color (red, yellow, green, blue…). Shifting hue rotates"
 " all colors around the color wheel and is mostly used for creative stylistic"
@@ -112,11 +175,11 @@ msgstr ""
 "renkleri renk çarkı etrafında döndürür ve çoğunlukla yaratıcı stilistik "
 "efektler için kullanılır."
 
-#: ../doc/color.rst:61
+#: ../color.rst:84
 msgid "Video Scopes — What They Are and Why They Matter"
 msgstr "Video Kapsamları — Nedirler ve Neden Önemlidirler"
 
-#: ../doc/color.rst:63
+#: ../color.rst:86
 msgid ""
 "Your monitor is not a reliable measuring tool — room lighting, screen "
 "brightness, and uncalibrated displays all affect what you see. **Video "
@@ -128,7 +191,7 @@ msgstr ""
 " görüntünüzdeki gerçek piksel değerlerini kesin grafikler olarak gösterir. "
 "Monitörünüz yalan söylese bile onlar asla yalan söylemez."
 
-#: ../doc/color.rst:67
+#: ../color.rst:90
 msgid ""
 "OpenShot includes three scopes, all accessible from :guilabel:`View → "
 "Scopes` or opened automatically by the clip menu options described in "
@@ -138,7 +201,7 @@ msgstr ""
 "üzerinden erişilebilir veya :ref:`getting_started_ref` içinde açıklanan klip"
 " menüsü seçenekleriyle otomatik açılır:"
 
-#: ../doc/color.rst:70
+#: ../color.rst:93
 msgid ""
 "**Luma Waveform** — shows brightness across the frame, column by column. "
 "Instantly reveals overexposure, underexposure, and contrast problems. See "
@@ -148,7 +211,7 @@ msgstr ""
 "pozlama, az pozlama ve kontrast sorunlarını anında ortaya çıkarır. Bakınız "
 ":ref:`luma_waveform_ref`."
 
-#: ../doc/color.rst:72
+#: ../color.rst:95
 msgid ""
 "**Histogram** — shows how many pixels exist at each brightness level. Great "
 "for exposure and channel balance at a glance. See :ref:`histogram_ref`."
@@ -157,7 +220,7 @@ msgstr ""
 "Pozlama ve kanal dengesi için hızlıca bakmak için mükemmeldir. Bakınız "
 ":ref:`histogram_ref`."
 
-#: ../doc/color.rst:74
+#: ../color.rst:97
 msgid ""
 "**Vectorscope** — a circular chroma plot showing the hue and saturation of "
 "every pixel. Ideal for checking color casts, overall saturation, and — with "
@@ -168,7 +231,7 @@ msgstr ""
 "çizgisiyle — yüzleri değerlendirmek için idealdir. Bakınız "
 ":ref:`vectorscope_ref`."
 
-#: ../doc/color.rst:78
+#: ../color.rst:101
 msgid ""
 "Every scope also has a **Region** button in its toolbar. Click it and drag a"
 " box over any part of the video preview to restrict scope analysis to just "
@@ -180,11 +243,11 @@ msgstr ""
 "kapsam analizini sadece o bölgeyle sınırlandırır — bir yüzü, gökyüzünü veya "
 "karenin herhangi bir özel alanını izole etmek için kullanışlıdır."
 
-#: ../doc/color.rst:83
+#: ../color.rst:106
 msgid "Color Correction — Fixing What Is Wrong"
 msgstr "Renk Düzeltme — Yanlış Olanı Düzeltmek"
 
-#: ../doc/color.rst:85
+#: ../color.rst:108
 msgid ""
 "**Color correction** is the process of fixing technical problems in footage "
 "so it looks the way reality appeared: wrong white balance, bad exposure, "
@@ -197,11 +260,11 @@ msgstr ""
 "ekranda iyi duran temiz, nötr bir görüntüdür. Bakınız "
 ":ref:`color_correction_ref`."
 
-#: ../doc/color.rst:90
+#: ../color.rst:113
 msgid "Color Grading — Building a Look"
 msgstr "Renk Derecelendirme — Bir Görünüm Oluşturmak"
 
-#: ../doc/color.rst:92
+#: ../color.rst:115
 msgid ""
 "**Color grading** is the creative step: using the same tools to give "
 "corrected footage a deliberate visual mood or style. A warm golden "
@@ -215,22 +278,22 @@ msgstr ""
 " derecelendirme, görüntünün \"doğru görünüyor\"dan \"kasitli görünüyor\"a "
 "geçtiği yerdir. Bakınız :ref:`color_grading_ref`."
 
-#: ../doc/color.rst:99
+#: ../color.rst:122
 msgid "Getting Started"
 msgstr "Başlarken"
 
-#: ../doc/color.rst:101
+#: ../color.rst:124
 msgid ""
 "OpenShot offers several ways to open its color tools, depending on what you "
 "need:"
 msgstr ""
 "OpenShot, ihtiyacınıza göre renk araçlarını açmanın birkaç yolunu sunar:"
 
-#: ../doc/color.rst:106
+#: ../color.rst:129
 msgid "**Right-click a clip → Look → Adjust Colors**"
 msgstr "**Bir klibe sağ tıklayın → Görünüm → Renkleri Ayarla**"
 
-#: ../doc/color.rst:104
+#: ../color.rst:127
 msgid ""
 "The quickest all-in-one setup. OpenShot adds the :guilabel:`Color Grade` "
 "effect to the clip, selects it, opens the :guilabel:`Properties` panel, and "
@@ -242,7 +305,7 @@ msgstr ""
 "ve :guilabel:`Renk Çarkları` paneli ile üç video kapsamını gösterir — hemen "
 "derecelendirmeye hazır."
 
-#: ../doc/color.rst:110
+#: ../color.rst:133
 msgid ""
 "**Right-click a clip → Look → Color → [preset]** *(Auto Contrast, Lift "
 "Shadows, Warm Up, Boost Color…)*"
@@ -250,7 +313,7 @@ msgstr ""
 "**Bir klibe sağ tıklayın → Görünüm → Renk → [ön ayar]** *(Otomatik Kontrast,"
 " Gölgeleri Aç, Isıt, Rengi Güçlendir…)*"
 
-#: ../doc/color.rst:109
+#: ../color.rst:132
 msgid ""
 "Adds the Color Grade effect with a useful preset already applied. The Color "
 "Wheels and scopes are not opened automatically — open them any time from "
@@ -260,11 +323,11 @@ msgstr ""
 "Renk Çarkları ve kapsamlar otomatik açılmaz — istediğiniz zaman "
 ":guilabel:`Görünüm → Kapsamlar` üzerinden açabilirsiniz."
 
-#: ../doc/color.rst:115
+#: ../color.rst:138
 msgid "**Right-click a clip → Look → Analyze Colors**"
 msgstr "**Bir klibe sağ tıklayın → Görünüm → Renkleri Analiz Et**"
 
-#: ../doc/color.rst:113
+#: ../color.rst:136
 msgid ""
 "Opens all three scopes (Luma Waveform, Histogram, and Vectorscope, tabbed "
 "together on the right) without adding any Color Grade effect. Use this to "
@@ -276,11 +339,11 @@ msgstr ""
 "Derecelendirme gerekip gerekmediğine karar vermeden önce görüntüyü "
 "değerlendirmek veya oynatma sırasında seviyeleri izlemek için kullanın."
 
-#: ../doc/color.rst:120
+#: ../color.rst:143
 msgid "**View → Color View** *(optional immersive mode)*"
 msgstr "**Görünüm → Renk Görünümü** *(isteğe bağlı sürükleyici mod)*"
 
-#: ../doc/color.rst:118
+#: ../color.rst:141
 msgid ""
 "Switches the entire interface into a dedicated color grading layout: the "
 "video preview is maximized in the center, non-color docks are hidden, the "
@@ -292,21 +355,21 @@ msgstr ""
 "sağda görünür ve kapsamlar aşağıda görünür. İşiniz bittiğinde aynı menüden "
 "normal düzeninize geri dönebilirsiniz."
 
-#: ../doc/color.rst:123
+#: ../color.rst:146
 msgid "**Effects tab → drag Color Grade onto a clip**"
 msgstr "**Efektler sekmesi → Renk Derecelendirmesini bir klibe sürükleyin**"
 
-#: ../doc/color.rst:123
+#: ../color.rst:146
 msgid ""
 "The fully manual approach. Add the effect without opening any docks "
 "automatically."
 msgstr "Tamamen manuel yöntem. Efekti herhangi bir panel açmadan ekleyin."
 
-#: ../doc/color.rst:128
+#: ../color.rst:151
 msgid "Video Scopes"
 msgstr "Video Kapsamları"
 
-#: ../doc/color.rst:130
+#: ../color.rst:153
 msgid ""
 "Each scope updates live as the playhead moves. Use the **Region** button in "
 "any scope's toolbar to analyze just a selected area of the preview rather "
@@ -316,11 +379,11 @@ msgstr ""
 "Önizlemenin tamamı yerine sadece seçili bir alanı analiz etmek için herhangi"
 " bir kapsamın araç çubuğundaki **Bölge** düğmesini kullanın."
 
-#: ../doc/color.rst:136
+#: ../color.rst:159
 msgid "The Luma Waveform"
 msgstr "Luma Dalga Formu"
 
-#: ../doc/color.rst:138
+#: ../color.rst:161
 msgid ""
 "The Luma Waveform maps every pixel by horizontal position (X axis = left-to-"
 "right across the frame) and brightness (Y axis = 0% at bottom to 100% at "
@@ -332,7 +395,7 @@ msgstr ""
 "haritalar. Aynı yatay konumda birçok piksel aynı parlaklığı paylaştığında, "
 "iz daha parlak parlar."
 
-#: ../doc/color.rst:144
+#: ../color.rst:167
 msgid ""
 "*The Luma Waveform in RGB Parade mode, showing red, green, and blue channels"
 " side by side.*"
@@ -340,15 +403,15 @@ msgstr ""
 "*Kırmızı, yeşil ve mavi kanalları yan yana gösteren RGB Geçidi modundaki "
 "Luma Dalga Formu.*"
 
-#: ../doc/color.rst:146 ../doc/color.rst:188 ../doc/color.rst:230
+#: ../color.rst:169 ../color.rst:211 ../color.rst:253
 msgid "**How to read it:**"
 msgstr "**Nasıl okunur:**"
 
-#: ../doc/color.rst:148
+#: ../color.rst:171
 msgid "Waveform clustered near the **bottom** → underexposed. Raise Exposure."
 msgstr "Dalga formu **altta** kümelenmiş → az pozlanmış. Pozlamayı artırın."
 
-#: ../doc/color.rst:149
+#: ../color.rst:172
 msgid ""
 "Waveform packed against the **top** → overexposed. Lower Exposure or "
 "Highlights."
@@ -356,7 +419,7 @@ msgstr ""
 "Dalga formu **üstte** sıkışmış → aşırı pozlanmış. Pozlamayı veya "
 "Parlaklıkları azaltın."
 
-#: ../doc/color.rst:150
+#: ../color.rst:173
 msgid ""
 "A **narrow horizontal band** in the middle → low contrast, image looks "
 "milky. Increase Contrast."
@@ -364,7 +427,7 @@ msgstr ""
 "Ortada **ince yatay bir bant** → düşük kontrast, görüntü sütlü görünüyor. "
 "Kontrastı artırın."
 
-#: ../doc/color.rst:151
+#: ../color.rst:174
 msgid ""
 "A **thick line at the very bottom** → blacks are crushed. Raise Shadows or "
 "lift the bottom-left point of Curve: All to restore shadow detail."
@@ -373,7 +436,7 @@ msgstr ""
 "Eğrisi: Tüm'ün sol alt noktasını yukarı kaldırarak gölge detayını geri "
 "getirin."
 
-#: ../doc/color.rst:154
+#: ../color.rst:177
 msgid ""
 "IRE reference lines appear at 10%, 50%, and 90% as faint dashed lines. A "
 "well-exposed image keeps highlights below 90% and shadows above 5%."
@@ -382,23 +445,23 @@ msgstr ""
 "görünür. İyi pozlanmış bir görüntü, parlaklıkları %90'ın altında ve "
 "gölgeleri %5'in üzerinde tutar."
 
-#: ../doc/color.rst:158
+#: ../color.rst:181
 msgid "Waveform Modes"
 msgstr "Dalga Formu Modları"
 
-#: ../doc/color.rst:164
+#: ../color.rst:187
 msgid "Mode"
 msgstr "Mod"
 
-#: ../doc/color.rst:164
+#: ../color.rst:187
 msgid "What It Shows"
 msgstr "Gösterdiği"
 
-#: ../doc/color.rst:166
+#: ../color.rst:189
 msgid "Luma"
 msgstr "Luma"
 
-#: ../doc/color.rst:166
+#: ../color.rst:189
 msgid ""
 "Brightness only (ignores color). Best for exposure and contrast work. Trace "
 "color can be changed to Green, White, or Orange."
@@ -406,11 +469,11 @@ msgstr ""
 "Sadece parlaklık (renkleri yoksayar). Pozlama ve kontrast çalışmaları için "
 "en iyisi. İz rengi Yeşil, Beyaz veya Turuncu olarak değiştirilebilir."
 
-#: ../doc/color.rst:168
+#: ../color.rst:191
 msgid "RGB Overlay"
 msgstr "RGB Üst Üste Binişi"
 
-#: ../doc/color.rst:168
+#: ../color.rst:191
 msgid ""
 "Red, green, and blue channels drawn on top of each other in their natural "
 "colors. Quick visual check for overall channel balance."
@@ -418,11 +481,11 @@ msgstr ""
 "Kırmızı, yeşil ve mavi kanallar doğal renklerinde üst üste çizilir. Genel "
 "kanal dengesi için hızlı görsel kontrol."
 
-#: ../doc/color.rst:170
+#: ../color.rst:193
 msgid "RGB Parade"
 msgstr "RGB Geçidi"
 
-#: ../doc/color.rst:170
+#: ../color.rst:193
 msgid ""
 "Three side-by-side panels (R, G, B). If one panel sits noticeably higher "
 "than the others in areas that should be neutral, white balance is off. Blue "
@@ -432,19 +495,19 @@ msgstr ""
 "diğerlerinden belirgin şekilde yüksekse, beyaz dengesi bozuk demektir. "
 "Parlaklıklarda kırmızıdan daha yüksek mavi → görüntü çok soğuk."
 
-#: ../doc/color.rst:173
+#: ../color.rst:196
 msgid "Red / Green / Blue"
 msgstr "Kırmızı / Yeşil / Mavi"
 
-#: ../doc/color.rst:173
+#: ../color.rst:196
 msgid "Shows a single channel in isolation."
 msgstr "Tek bir kanalı izole olarak gösterir."
 
-#: ../doc/color.rst:179
+#: ../color.rst:202
 msgid "The Histogram"
 msgstr "Histogram"
 
-#: ../doc/color.rst:181
+#: ../color.rst:204
 msgid ""
 "The Histogram sorts all pixels by brightness (0 = black on the left, 255 = "
 "white on the right) and shows how many pixels exist at each level as a bar "
@@ -454,15 +517,15 @@ msgstr ""
 "sağda beyaz) ve her seviyede kaç piksel olduğunu çubuk grafik olarak "
 "gösterir. Kırmızı, yeşil, mavi ve luma üst üste bindirilir."
 
-#: ../doc/color.rst:186
+#: ../color.rst:209
 msgid "*The Histogram in All Channels / Logarithmic mode.*"
 msgstr "*Tüm Kanallar / Logaritmik modda Histogram.*"
 
-#: ../doc/color.rst:190
+#: ../color.rst:213
 msgid "Bars **clustered left** → underexposed."
 msgstr "Çubuklar **solda kümelenmiş** → az pozlanmış."
 
-#: ../doc/color.rst:191
+#: ../color.rst:214
 msgid ""
 "Bars **pushed against the right edge** → overexposed, possibly clipping. A "
 "sharp wall on the right means highlight detail is gone."
@@ -470,7 +533,7 @@ msgstr ""
 "Çubuklar **sağ kenara itilmiş** → aşırı pozlanmış, muhtemelen kırpma var. "
 "Sağdaki keskin duvar parlaklık detayının kaybolduğu anlamına gelir."
 
-#: ../doc/color.rst:193
+#: ../color.rst:216
 msgid ""
 "A **narrow hill in the middle** → low contrast. Increasing Contrast will "
 "spread the bars out."
@@ -478,11 +541,11 @@ msgstr ""
 "Ortada **ince bir tepe** → düşük kontrast. Kontrastı artırmak çubukları "
 "yayar."
 
-#: ../doc/color.rst:195
+#: ../color.rst:218
 msgid "The Histogram dock has two dropdowns:"
 msgstr "Histogram panelinde iki açılır menü vardır:"
 
-#: ../doc/color.rst:197
+#: ../color.rst:220
 msgid ""
 "**Channel** — *All Channels* shows R, G, B, and luma overlaid; individual "
 "options isolate one. If the Red histogram extends further right than Green "
@@ -492,7 +555,7 @@ msgstr ""
 "seçenekler birini izole eder. Kırmızı histogram Yeşil ve Maviden daha sağa "
 "uzanıyorsa, görüntü sıcaktır."
 
-#: ../doc/color.rst:199
+#: ../color.rst:222
 msgid ""
 "**Scale** — *Logarithmic* (default) keeps rare tonal values visible. "
 "*Linear* shows raw counts, useful for comparing the relative weight of "
@@ -502,11 +565,11 @@ msgstr ""
 "*Lineer* ham sayıları gösterir, farklı tonların göreceli ağırlığını "
 "karşılaştırmak için faydalıdır."
 
-#: ../doc/color.rst:205
+#: ../color.rst:228
 msgid "The Vectorscope"
 msgstr "Vektör Kapsamı"
 
-#: ../doc/color.rst:207
+#: ../color.rst:230
 msgid ""
 "The Vectorscope is a 2D chroma plot. Each pixel is placed on a circular "
 "graph by its **hue** (direction from center) and **saturation** (distance "
@@ -518,14 +581,14 @@ msgstr ""
 "yerleştirilir. Tam merkezdeki piksel renksizdir (gri veya siyah); kenardaki "
 "tamamen doygundur."
 
-#: ../doc/color.rst:213
+#: ../color.rst:236
 msgid ""
 "*The Vectorscope in Colorized mode, with the skin tone cluster visible near "
 "the center.*"
 msgstr ""
 "*Renkli modda Vektör Kapsamı, merkez yakınında cilt tonu kümesi görünür.*"
 
-#: ../doc/color.rst:215
+#: ../color.rst:238
 msgid ""
 "The outer ring shows broadcast hue labels — **R** (red), **Mg** (magenta), "
 "**B** (blue), **Cy** (cyan), **G** (green), **Yi** (yellow) — at their "
@@ -540,11 +603,11 @@ msgstr ""
 "arasındaki sarı-turuncu bölgede yaklaşık olarak bu çizgi üzerinde yer "
 "almalıdır."
 
-#: ../doc/color.rst:220
+#: ../color.rst:243
 msgid "**Display modes:**"
 msgstr "**Görüntüleme modları:**"
 
-#: ../doc/color.rst:222
+#: ../color.rst:245
 msgid ""
 "**Colorized** (default) — each plotted pixel adopts the hue color of its "
 "position on the wheel. Makes it easy to see which colors are present and how"
@@ -554,7 +617,7 @@ msgstr ""
 "rengini alır. Hangi renklerin mevcut olduğunu ve ne kadar doygun olduklarını"
 " görmek kolaydır."
 
-#: ../doc/color.rst:224
+#: ../color.rst:247
 msgid ""
 "**Density** — monochrome brightness. Brighter = more pixels sharing that "
 "hue/saturation. Good for focusing on shape and balance rather than color "
@@ -564,7 +627,7 @@ msgstr ""
 " daha fazla piksel. Renk kimliğinden çok şekil ve dengeye odaklanmak için "
 "iyidir."
 
-#: ../doc/color.rst:226
+#: ../color.rst:249
 msgid ""
 "**Intensity** — heatmap from blue (sparse) to red (dense). Quickly shows "
 "which colors dominate."
@@ -572,7 +635,7 @@ msgstr ""
 "**Yoğunluk** — mavi (seyrek) ile kırmızı (yoğun) arasında ısı haritası. "
 "Hangi renklerin baskın olduğunu hızlıca gösterir."
 
-#: ../doc/color.rst:228
+#: ../color.rst:251
 msgid ""
 "**Zoom:** 100%, 200%, or 400%. Use 200% for skin tone work — it magnifies "
 "subtle shifts near center."
@@ -580,7 +643,7 @@ msgstr ""
 "**Yakınlaştırma:** %100, %200 veya %400. Cilt tonu çalışmaları için %200 "
 "kullanın — merkez yakınındaki ince değişiklikleri büyütür."
 
-#: ../doc/color.rst:232
+#: ../color.rst:255
 msgid ""
 "Plot concentrated near the **center** → image is desaturated. Increase "
 "Saturation or Vibrance."
@@ -588,7 +651,7 @@ msgstr ""
 "**Merkez** yakınında yoğunlaşan grafik → görüntü doygunsuz. Doygunluğu veya "
 "Canlılığı artırın."
 
-#: ../doc/color.rst:233
+#: ../color.rst:256
 msgid ""
 "Plot tilted toward one side → color cast. Use Temperature, Tint, or the "
 "Global color wheel to push the cluster back toward center."
@@ -596,7 +659,7 @@ msgstr ""
 "Grafik bir tarafa eğilmiş → renk tonu kayması. Kümeği merkeze geri itmek "
 "için Sıcaklık, Ton veya Küresel renk tekerleğini kullanın."
 
-#: ../doc/color.rst:235
+#: ../color.rst:258
 msgid ""
 "For **skin tone evaluation**: use the Region selector to draw a box over a "
 "face in the preview. The cluster should fall along the dashed skin tone line"
@@ -606,11 +669,11 @@ msgstr ""
 "için Bölge seçiciyi kullanın. Küme, kesikli ten tonu çizgisi boyunca "
 "olmalıdır (bkz. :ref:`skin_tones_ref`)."
 
-#: ../doc/color.rst:241
+#: ../color.rst:264
 msgid "Color Correction"
 msgstr "Renk Düzeltme"
 
-#: ../doc/color.rst:243
+#: ../color.rst:266
 msgid ""
 "Color correction fixes technical problems — wrong white balance, bad "
 "exposure, flat contrast — so footage looks clean and natural. It is always "
@@ -620,11 +683,11 @@ msgstr ""
 " düz kontrast — böylece görüntü temiz ve doğal görünür. Her zaman yaratıcı "
 "çalışmadan önceki ilk adımdır."
 
-#: ../doc/color.rst:249
+#: ../color.rst:272
 msgid "White Balance — Making Whites Look White"
 msgstr "Beyaz Dengesi — Beyazların Gerçek Beyaz Gözükmesini Sağlama"
 
-#: ../doc/color.rst:251
+#: ../color.rst:274
 msgid ""
 "Different light sources cast different colors: incandescent bulbs are "
 "orange-warm, fluorescent lights are greenish, open shade is cool blue. When "
@@ -636,7 +699,7 @@ msgstr ""
 "dengesi yanlış tahmin ettiğinde, görüntü renk tonu kayması gösterir. Bunu "
 "düzeltmek neredeyse her zaman ilk hareketinizdir."
 
-#: ../doc/color.rst:255
+#: ../color.rst:278
 msgid ""
 "Use **Temperature** and **Tint** in the :guilabel:`Color Grade` effect "
 "properties:"
@@ -644,7 +707,7 @@ msgstr ""
 ":guilabel:`Renk Derecelendirme` efekt özelliklerinde **Sıcaklık** ve **Ton**"
 " kullanın:"
 
-#: ../doc/color.rst:257
+#: ../color.rst:280
 msgid ""
 "**Temperature** — shifts the image warmer (positive) or cooler (negative). "
 "Footage that looks too orange? Slide it negative."
@@ -652,7 +715,7 @@ msgstr ""
 "**Sıcaklık** — görüntüyü daha sıcak (pozitif) veya daha soğuk (negatif) "
 "yapar. Görüntü çok turuncu mu görünüyor? Negatife kaydırın."
 
-#: ../doc/color.rst:259
+#: ../color.rst:282
 msgid ""
 "**Tint** — fine-tunes green/magenta balance. Use this after Temperature to "
 "remove a lingering fluorescent tinge. Positive = magenta, negative = green."
@@ -660,7 +723,7 @@ msgstr ""
 "**Ton** — yeşil/mor dengesini ince ayarlar. Kalıcı floresan tonunu gidermek "
 "için Sıcaklıktan sonra kullanın. Pozitif = mor, negatif = yeşil."
 
-#: ../doc/color.rst:262
+#: ../color.rst:285
 msgid ""
 "A quick check: find something in the shot that should be neutral — a white "
 "wall, a gray shirt, the whites of someone's eyes. The **RGB Parade** "
@@ -672,11 +735,11 @@ msgstr ""
 "formu modu bunu nesnel yapar: tüm üç kanal o nötr alanlarda aynı yükseklikte"
 " olmalıdır."
 
-#: ../doc/color.rst:269
+#: ../color.rst:292
 msgid "Skin Tones"
 msgstr "Ten Tonları"
 
-#: ../doc/color.rst:271
+#: ../color.rst:294
 msgid ""
 "Human faces are the most scrutinized subjects in video. Viewers sense when "
 "skin looks wrong instantly, even if they cannot say why. Good skin tones are"
@@ -686,7 +749,7 @@ msgstr ""
 "söyleyemeseler bile, tenin yanlış göründüğünü hemen hissederler. İyi ten "
 "tonları sıcaktır — turuncuya meyillidir, yeşil veya maviye değil."
 
-#: ../doc/color.rst:274
+#: ../color.rst:297
 msgid ""
 "All human skin tones — regardless of race — fall roughly along the same "
 "diagonal line on a vectorscope: the **skin tone line**. They shift lighter "
@@ -699,7 +762,7 @@ msgstr ""
 "olabilirler, ancak her zaman turuncudan sarıya olan bölgede bulunurlar. "
 "OpenShot'un Vectorscope'u bunu doğrudan doğrulamanızı sağlar:"
 
-#: ../doc/color.rst:278
+#: ../color.rst:301
 msgid ""
 "Right-click the clip → :guilabel:`Color → Analyze Colors` to open the "
 "scopes."
@@ -707,7 +770,7 @@ msgstr ""
 "Klibe sağ tıklayın → :guilabel:`Renk → Renkleri Analiz Et` ile kapsamları "
 "açın."
 
-#: ../doc/color.rst:279
+#: ../color.rst:302
 msgid ""
 "In the Vectorscope toolbar, click the **Region** button and drag a box over "
 "the skin in the preview."
@@ -715,7 +778,7 @@ msgstr ""
 "Vectorscope araç çubuğunda, **Bölge** düğmesine tıklayın ve önizlemede tenin"
 " üzerine bir kutu çizin."
 
-#: ../doc/color.rst:280
+#: ../color.rst:303
 msgid ""
 "The cluster should sit along the dashed skin tone line. If it drifts toward "
 "green or blue, use **Temperature** (warmer) or the **Global** color wheel to"
@@ -725,7 +788,7 @@ msgstr ""
 " geri turuncu-sarıya itmek için **Sıcaklık** (daha sıcak) veya **Küresel** "
 "renk tekerleğini kullanın."
 
-#: ../doc/color.rst:285
+#: ../color.rst:308
 msgid ""
 "*A face region selected in the video preview (left) with the vectorscope "
 "plotting only those pixels (right). The skin tone cluster aligns with the "
@@ -735,7 +798,7 @@ msgstr ""
 " pikselleri gösteriyor (sağda). Ten tonu kümesi, sarı-turuncu bölgede "
 "kesikli ten tonu çizgisiyle hizalanır.*"
 
-#: ../doc/color.rst:288
+#: ../color.rst:311
 msgid ""
 "Avoid pushing Saturation too high — over-saturated skin looks unnatural even"
 " when the hue is correct."
@@ -743,11 +806,11 @@ msgstr ""
 "Doygunluğu çok yüksek ayarlamaktan kaçının — aşırı doygun ten, ton doğru "
 "olsa bile yapay görünür."
 
-#: ../doc/color.rst:291
+#: ../color.rst:314
 msgid "Primary Correction Controls"
 msgstr "Birincil Düzeltme Kontrolleri"
 
-#: ../doc/color.rst:293
+#: ../color.rst:316
 msgid ""
 "These controls appear in the :guilabel:`Properties` panel when the Color "
 "Grade effect is selected:"
@@ -755,51 +818,51 @@ msgstr ""
 "Bu kontroller, Renk Derecelendirme efekti seçildiğinde "
 ":guilabel:`Özellikler` panelinde görünür:"
 
-#: ../doc/color.rst:299
+#: ../color.rst:322
 msgid "Property"
 msgstr "Özellik"
 
-#: ../doc/color.rst:299
+#: ../color.rst:322
 msgid "What It Does"
 msgstr "Ne Yapar"
 
-#: ../doc/color.rst:301
+#: ../color.rst:324
 msgid "Temperature"
 msgstr "Sıcaklık"
 
-#: ../doc/color.rst:301
+#: ../color.rst:324
 msgid "Warms (positive) or cools (negative) the entire image."
 msgstr "Tüm görüntüyü ısıtır (pozitif) veya soğutur (negatif)."
 
-#: ../doc/color.rst:302
+#: ../color.rst:325
 msgid "Tint"
 msgstr "Ton"
 
-#: ../doc/color.rst:302
+#: ../color.rst:325
 msgid "Fine-tunes green/magenta balance after Temperature."
 msgstr "Sıcaklıktan sonra yeşil/mor dengesini ince ayarlar."
 
-#: ../doc/color.rst:303
+#: ../color.rst:326
 msgid "Exposure"
 msgstr "Pozlama"
 
-#: ../doc/color.rst:303
+#: ../color.rst:326
 msgid "Makes the whole image brighter or darker."
 msgstr "Tüm görüntüyü daha parlak veya daha karanlık yapar."
 
-#: ../doc/color.rst:304
+#: ../color.rst:327
 msgid "Contrast"
 msgstr "Kontrast"
 
-#: ../doc/color.rst:304
+#: ../color.rst:327
 msgid "Expands (positive) or compresses (negative) the tonal range."
 msgstr "Ton aralığını genişletir (pozitif) veya sıkıştırır (negatif)."
 
-#: ../doc/color.rst:305 ../doc/color.rst:364
+#: ../color.rst:328 ../color.rst:387
 msgid "Highlights"
 msgstr "Parlak Alanlar"
 
-#: ../doc/color.rst:305
+#: ../color.rst:328
 msgid ""
 "Brightens or darkens only the bright parts. Negative values recover "
 "overexposed highlights."
@@ -807,30 +870,30 @@ msgstr ""
 "Sadece parlak kısımları aydınlatır veya karartır. Negatif değerler aşırı "
 "pozlanmış parlak alanları kurtarır."
 
-#: ../doc/color.rst:307 ../doc/color.rst:362
+#: ../color.rst:330 ../color.rst:385
 msgid "Shadows"
 msgstr "Gölgeler"
 
-#: ../doc/color.rst:307
+#: ../color.rst:330
 msgid ""
 "Lifts or lowers only the dark parts. Positive values open up shadow detail."
 msgstr ""
 "Sadece karanlık kısımları açar veya karartır. Pozitif değerler gölge "
 "detayını açar."
 
-#: ../doc/color.rst:309
+#: ../color.rst:332
 msgid "Saturation"
 msgstr "Doygunluk"
 
-#: ../doc/color.rst:309
+#: ../color.rst:332
 msgid "Overall color intensity. 1.0 = unchanged, 0.0 = grayscale."
 msgstr "Genel renk yoğunluğu. 1.0 = değişmedi, 0.0 = gri tonlama."
 
-#: ../doc/color.rst:310
+#: ../color.rst:333
 msgid "Vibrance"
 msgstr "Canlılık"
 
-#: ../doc/color.rst:310
+#: ../color.rst:333
 msgid ""
 "Like Saturation, but preferentially boosts muted colors without "
 "oversaturating ones that are already vivid."
@@ -838,15 +901,15 @@ msgstr ""
 "Doygunluğa benzer, ancak zaten canlı olan renkleri aşırı doygunlaştırmadan, "
 "daha soluk renkleri öncelikli olarak artırır."
 
-#: ../doc/color.rst:315
+#: ../color.rst:338
 msgid "A Correction Workflow"
 msgstr "Bir Düzeltme İş Akışı"
 
-#: ../doc/color.rst:317
+#: ../color.rst:340
 msgid "Work in this order for the best results:"
 msgstr "En iyi sonuçlar için bu sırayla çalışın:"
 
-#: ../doc/color.rst:319
+#: ../color.rst:342
 msgid ""
 "**Fix white balance first** — Temperature and Tint until neutrals look "
 "neutral."
@@ -854,17 +917,17 @@ msgstr ""
 "**Önce beyaz dengesini düzeltin** — nötr renkler nötr görünene kadar "
 "Sıcaklık ve Ton."
 
-#: ../doc/color.rst:320
+#: ../color.rst:343
 msgid "**Set exposure** — Exposure until brightness feels correct."
 msgstr "**Pozlamayı ayarlayın** — parlaklık doğru hissedene kadar Pozlama."
 
-#: ../doc/color.rst:321
+#: ../color.rst:344
 msgid "**Adjust contrast** — expand or compress the tonal range to add depth."
 msgstr ""
 "**Kontrastı ayarlayın** — derinlik katmak için ton aralığını genişletin veya"
 " sıkıştırın."
 
-#: ../doc/color.rst:322
+#: ../color.rst:345
 msgid ""
 "**Recover clipping** — Highlights and Shadows if bright areas are blown or "
 "shadows are crushed."
@@ -872,11 +935,11 @@ msgstr ""
 "**Kırpılmayı düzeltin** — parlak alanlar aşırı pozlanmışsa veya gölgeler "
 "ezilmişse Parlak Alanlar ve Gölgeler."
 
-#: ../doc/color.rst:323
+#: ../color.rst:346
 msgid "**Adjust saturation** — Saturation or Vibrance to taste."
 msgstr "**Doygunluğu ayarlayın** — Doygunluk veya Canlılık zevkinize göre."
 
-#: ../doc/color.rst:324
+#: ../color.rst:347
 msgid ""
 "**Check skin tones** — open the Vectorscope, use the Region selector on "
 "faces, and confirm the cluster aligns with the skin tone line."
@@ -884,7 +947,7 @@ msgstr ""
 "**Ten tonlarını kontrol edin** — Vectorscope'u açın, yüzlerde Bölge seçiciyi"
 " kullanın ve kümenin ten tonu çizgisiyle hizalandığını doğrulayın."
 
-#: ../doc/color.rst:327
+#: ../color.rst:350
 msgid ""
 "Use the scopes at each step — they show you what is actually in the image, "
 "regardless of monitor calibration."
@@ -892,11 +955,11 @@ msgstr ""
 "Her adımda kapsamları kullanın — monitör kalibrasyonuna bakılmaksızın "
 "görüntüde gerçekte ne olduğunu gösterirler."
 
-#: ../doc/color.rst:333
+#: ../color.rst:356
 msgid "Color Grading"
 msgstr "Renk Derecelendirme"
 
-#: ../doc/color.rst:335
+#: ../color.rst:358
 msgid ""
 "Color grading is the creative step: using the same tools to build a "
 "deliberate visual mood on top of corrected footage. A few classic grades to "
@@ -906,7 +969,7 @@ msgstr ""
 "görüntü üzerinde kasıtlı bir görsel atmosfer oluşturmak. İlham vermesi için "
 "birkaç klasik derecelendirme:"
 
-#: ../doc/color.rst:338
+#: ../color.rst:361
 msgid ""
 "**Warm, golden nostalgic** — push Highlights toward orange-yellow, nudge "
 "Midtones slightly warm."
@@ -914,7 +977,7 @@ msgstr ""
 "**Sıcak, altın sarısı nostaljik** — Vurguları turuncu-sarıya doğru itin, "
 "Orta tonları hafifçe ısıtın."
 
-#: ../doc/color.rst:339
+#: ../color.rst:362
 msgid ""
 "**Cold, clinical** — cool the Shadows, desaturate slightly, keep Highlights "
 "neutral."
@@ -922,7 +985,7 @@ msgstr ""
 "**Soğuk, klinik** — Gölgeleri soğutun, hafifçe doygunluğu azaltın, Vurguları"
 " nötr tutun."
 
-#: ../doc/color.rst:340
+#: ../color.rst:363
 msgid ""
 "**Teal and orange** — the blockbuster look: Shadows toward teal, Highlights "
 "toward orange."
@@ -930,7 +993,7 @@ msgstr ""
 "**Camgöbeği ve turuncu** — gişe rekorları kıran görünüm: Gölgeler "
 "camgöbeğine, Vurgular turuncuya doğru."
 
-#: ../doc/color.rst:341
+#: ../color.rst:364
 msgid ""
 "**Faded film** — lift the black point slightly (Curves) so shadows never "
 "reach full black."
@@ -938,11 +1001,11 @@ msgstr ""
 "**Solmuş film** — siyah noktayı hafifçe yükseltin (Eğriler) böylece gölgeler"
 " tam siyaha ulaşmaz."
 
-#: ../doc/color.rst:346
+#: ../color.rst:369
 msgid "Color Wheels"
 msgstr "Renk Tekerlekleri"
 
-#: ../doc/color.rst:348
+#: ../color.rst:371
 msgid ""
 "Color wheels push color into specific **tonal ranges** without affecting the"
 " others. This is the tool professional colorists reach for most."
@@ -951,7 +1014,7 @@ msgstr ""
 "aralıklarına** iter. Profesyonel renk uzmanlarının en çok kullandığı araç "
 "budur."
 
-#: ../doc/color.rst:353
+#: ../color.rst:376
 msgid ""
 "*The Color Wheels dock, showing Global, Shadows, Midtones, and Highlights "
 "wheels.*"
@@ -959,37 +1022,37 @@ msgstr ""
 "*Global, Gölgeler, Orta Tonlar ve Vurgular tekerleklerini gösteren Renk "
 "Tekerlekleri paneli.*"
 
-#: ../doc/color.rst:359
+#: ../color.rst:382
 msgid "Wheel"
 msgstr "Tekerlek"
 
-#: ../doc/color.rst:359
+#: ../color.rst:382
 msgid "What It Affects"
 msgstr "Etkilediği Alan"
 
-#: ../doc/color.rst:361
+#: ../color.rst:384
 msgid "Global"
 msgstr "Genel"
 
-#: ../doc/color.rst:361
+#: ../color.rst:384
 msgid "A color tint across the **entire image** at all brightness levels."
 msgstr "Tüm parlaklık seviyelerinde **tüm görüntü** üzerinde renk tonu."
 
-#: ../doc/color.rst:362
+#: ../color.rst:385
 msgid "Color only in the **darkest parts**. Great for a cool teal tint."
 msgstr ""
 "Sadece **en karanlık kısımlarda** renk. Soğuk camgöbeği tonu için harika."
 
-#: ../doc/color.rst:363
+#: ../color.rst:386
 msgid "Midtones"
 msgstr "Orta Tonlar"
 
-#: ../doc/color.rst:363
+#: ../color.rst:386
 msgid ""
 "Color in the **middle tones** — where most skin tones live. Handle gently."
 msgstr "Çoğu ten renginin bulunduğu **orta tonlarda** renk. Nazikçe kullanın."
 
-#: ../doc/color.rst:364
+#: ../color.rst:387
 msgid ""
 "Color only in the **brightest parts**. Warming highlights while keeping "
 "shadows cool is the foundation of the teal-and-orange look."
@@ -997,7 +1060,7 @@ msgstr ""
 "Sadece **en parlak kısımlarda** renk. Vurguları ısıtırken gölgeleri soğuk "
 "tutmak, camgöbeği ve turuncu görünümün temelidir."
 
-#: ../doc/color.rst:368
+#: ../color.rst:391
 msgid ""
 "Drag the **central dot** toward the desired color. Further from center = "
 "stronger effect."
@@ -1005,36 +1068,36 @@ msgstr ""
 "İstenen renge doğru **merkez noktayı** sürükleyin. Merkezden ne kadar uzaksa"
 " etki o kadar güçlü olur."
 
-#: ../doc/color.rst:369
+#: ../color.rst:392
 msgid ""
 "The **Amount** slider blends the tinted result back toward the original."
 msgstr ""
 "**Miktar** kaydırıcısı, tonlanmış sonucu orijinaline doğru karıştırır."
 
-#: ../doc/color.rst:370
+#: ../color.rst:393
 msgid "The **Luma** slider adjusts the brightness of that tonal zone."
 msgstr "**Luma** kaydırıcısı, o ton aralığının parlaklığını ayarlar."
 
-#: ../doc/color.rst:371
+#: ../color.rst:394
 msgid ""
 "Right-click any wheel in Properties → **Reset** to return it to neutral."
 msgstr ""
 "Özelliklerde herhangi bir tekerleğe sağ tıklayın → **Sıfırla** ile nötr "
 "konuma döndürün."
 
-#: ../doc/color.rst:373
+#: ../color.rst:396
 msgid "**To build the classic teal-and-orange look:**"
 msgstr "**Klasik camgöbeği ve turuncu görünümü oluşturmak için:**"
 
-#: ../doc/color.rst:375
+#: ../color.rst:398
 msgid "Drag **Shadows** toward teal (blue-green)."
 msgstr "**Gölgeleri** camgöbeğine (mavi-yeşil) doğru sürükleyin."
 
-#: ../doc/color.rst:376
+#: ../color.rst:399
 msgid "Drag **Highlights** toward orange."
 msgstr "**Vurguları** turuncuya doğru sürükleyin."
 
-#: ../doc/color.rst:377
+#: ../color.rst:400
 msgid ""
 "Optionally nudge **Midtones** very slightly toward orange to warm skin "
 "tones."
@@ -1042,18 +1105,18 @@ msgstr ""
 "İsteğe bağlı olarak, ten tonlarını ısıtmak için **Orta Tonları** çok hafifçe"
 " turuncuya doğru itebilirsiniz."
 
-#: ../doc/color.rst:378
+#: ../color.rst:401
 msgid ""
 "Lower the Amount sliders to 0.3–0.5 so the effect does not become overdone."
 msgstr ""
 "Etkisi aşırıya kaçmasın diye Miktar kaydırıcılarını 0.3–0.5 aralığına "
 "düşürün."
 
-#: ../doc/color.rst:383
+#: ../color.rst:406
 msgid "Curves — Precise Tonal and Color Control"
 msgstr "Eğriler — Hassas Ton ve Renk Kontrolü"
 
-#: ../doc/color.rst:385
+#: ../color.rst:408
 msgid ""
 "A curve is a graph where the horizontal axis is the input value and the "
 "vertical axis is the output value. A straight diagonal line means no change."
@@ -1065,7 +1128,7 @@ msgstr ""
 "bükerseniz, o ton aralığı için giriş ve çıkış arasındaki ilişkiyi "
 "değiştirirsiniz."
 
-#: ../doc/color.rst:391
+#: ../color.rst:414
 msgid ""
 "*The OpenShot Curve Editor. Click to add points, drag to reshape, right-"
 "click to change interpolation.*"
@@ -1073,11 +1136,11 @@ msgstr ""
 "*OpenShot Eğri Düzenleyicisi. Nokta eklemek için tıklayın, şekillendirmek "
 "için sürükleyin, enterpolasyonu değiştirmek için sağ tıklayın.*"
 
-#: ../doc/color.rst:393
+#: ../color.rst:416
 msgid "**Common curve shapes:**"
 msgstr "**Yaygın eğri şekilleri:**"
 
-#: ../doc/color.rst:395
+#: ../color.rst:418
 msgid ""
 "**S-curve** — pull the upper-right quarter up, the lower-left quarter down. "
 "Adds contrast and pop without shifting mid-gray. The most common starting "
@@ -1086,7 +1149,7 @@ msgstr ""
 "**S-eğrisi** — sağ üst çeyreği yukarı, sol alt çeyreği aşağı çekin. Orta "
 "griyi kaydırmadan kontrast ve canlılık katar. En yaygın başlangıç hareketi."
 
-#: ../doc/color.rst:397
+#: ../color.rst:420
 msgid ""
 "**Lifted blacks** — drag the bottom-left corner upward. Shadows never go "
 "fully to black — the faded-film look."
@@ -1094,7 +1157,7 @@ msgstr ""
 "**Yükseltilmiş siyahlar** — sol alt köşeyi yukarı sürükleyin. Gölgeler asla "
 "tam siyaha gitmez — solmuş film görünümü."
 
-#: ../doc/color.rst:399
+#: ../color.rst:422
 msgid ""
 "**Lower highlights** — add a point in the upper-right and pull it down. "
 "Recovers bright areas without affecting the rest."
@@ -1102,16 +1165,16 @@ msgstr ""
 "**Vurguları düşürme** — sağ üstte bir nokta ekleyin ve aşağı çekin. Geri "
 "kalanları etkilemeden parlak alanları düzeltir."
 
-#: ../doc/color.rst:402
+#: ../color.rst:425
 msgid "**The four channels:**"
 msgstr "**Dört kanal:**"
 
-#: ../doc/color.rst:404
+#: ../color.rst:427
 msgid ""
 "**Curve: All** — overall brightness across all channels. Used most often."
 msgstr "**Eğri: Tümü** — tüm kanallarda genel parlaklık. En çok kullanılan."
 
-#: ../doc/color.rst:405
+#: ../color.rst:428
 msgid ""
 "**Curve: Red** — up adds red (warms), down adds cyan. Pull shadows down for "
 "a cool shadow tint."
@@ -1119,12 +1182,12 @@ msgstr ""
 "**Eğri: Kırmızı** — yukarı çekmek kırmızı ekler (ısıtır), aşağı çekmek "
 "camgöbeği ekler. Soğuk gölge tonu için gölgeleri aşağı çekin."
 
-#: ../doc/color.rst:406
+#: ../color.rst:429
 msgid "**Curve: Green** — up adds green, down adds magenta."
 msgstr ""
 "**Eğri: Yeşil** — yukarı çekmek yeşil ekler, aşağı çekmek magenta ekler."
 
-#: ../doc/color.rst:407
+#: ../color.rst:430
 msgid ""
 "**Curve: Blue** — up cools, down warms. Classic move: pull Blue Shadows up "
 "(cool teal shadows) and Blue Highlights down (warm orange highlights)."
@@ -1133,7 +1196,7 @@ msgstr ""
 " Mavi Gölgeleri yukarı çekin (soğuk camgöbeği gölgeler) ve Mavi Vurguları "
 "aşağı çekin (sıcak turuncu vurgular)."
 
-#: ../doc/color.rst:410
+#: ../color.rst:433
 msgid ""
 "Curves beat sliders because you can apply *different* adjustments to "
 "*different* tonal ranges in a single operation — for example, warming "
@@ -1143,11 +1206,11 @@ msgstr ""
 "aralıklarına *farklı* ayarlamalar uygulayabilirsiniz — örneğin, vurguları "
 "ısıtırken gölgeleri aynı anda soğutmak gibi."
 
-#: ../doc/color.rst:416
+#: ../color.rst:439
 msgid "LUT Files — One-Click Color Looks"
 msgstr "LUT Dosyaları — Tek Tıkla Renk Görünümleri"
 
-#: ../doc/color.rst:418
+#: ../color.rst:441
 msgid ""
 "A **LUT** (Lookup Table) is a pre-made color transformation: for every input"
 " color, output a specific different color. Professional colorists use LUTs "
@@ -1160,7 +1223,7 @@ msgstr ""
 "yeniden yaratmak için LUT kullanır. OpenShot, endüstri standardı **.cube** "
 "dosyalarını destekler."
 
-#: ../doc/color.rst:422
+#: ../color.rst:445
 msgid ""
 "OpenShot ships with a built-in LUT collection — see the :ref:`effects_ref` "
 "page for a visual gallery. Free **.cube** packs are widely available from "
@@ -1170,19 +1233,19 @@ msgstr ""
 ":ref:`effects_ref` sayfasına bakın. Ücretsiz **.cube** paketleri çevrimiçi "
 "fotoğrafçılık topluluklarından geniş şekilde temin edilebilir."
 
-#: ../doc/color.rst:425
+#: ../color.rst:448
 msgid "**How to apply a LUT:**"
 msgstr "**LUT nasıl uygulanır:**"
 
-#: ../doc/color.rst:427
+#: ../color.rst:450
 msgid "Select the :guilabel:`Color Grade` effect properties."
 msgstr ":guilabel:`Renk Derecelendirme` efekt özelliklerini seçin."
 
-#: ../doc/color.rst:428
+#: ../color.rst:451
 msgid "Click :guilabel:`LUT File` and browse to a **.cube** file."
 msgstr ":guilabel:`LUT Dosyası`\\ na tıklayın ve bir **.cube** dosyası seçin."
 
-#: ../doc/color.rst:429
+#: ../color.rst:452
 msgid ""
 "Use :guilabel:`LUT Intensity` (0.0–1.0) to blend the LUT with your corrected"
 " image. Most professionals land between 0.4–0.7 for a natural feel."
@@ -1191,11 +1254,11 @@ msgstr ""
 "görüntünüzle karıştırın. Çoğu profesyonel doğal bir his için 0.4–0.7 "
 "arasında ayarlar."
 
-#: ../doc/color.rst:432
+#: ../color.rst:455
 msgid "**Tips:**"
 msgstr "**İpuçları:**"
 
-#: ../doc/color.rst:434
+#: ../color.rst:457
 msgid ""
 "Correct first, then grade. LUTs assume properly balanced footage — applied "
 "to a color-cast image, they will look wrong."
@@ -1204,7 +1267,7 @@ msgstr ""
 "varsayar — renk tonu kaymış bir görüntüye uygulandığında yanlış "
 "görünecektir."
 
-#: ../doc/color.rst:436
+#: ../color.rst:459
 msgid ""
 "Most included LUTs target Rec. 709 footage (HD cameras, smartphones). If "
 "your camera records in a LOG profile, apply the appropriate LOG conversion "
@@ -1214,7 +1277,7 @@ msgstr ""
 " telefonlar). Kameranız LOG profilde kayıt yapıyorsa, önce uygun LOG dönüşüm"
 " LUT'unu uygulayın."
 
-#: ../doc/color.rst:438
+#: ../color.rst:461
 msgid ""
 "Stack Color Grade with separate Color Map / Lookup effects to layer multiple"
 " LUTs."
@@ -1222,11 +1285,11 @@ msgstr ""
 "Birden fazla LUT'u katmanlamak için ayrı Renk Haritası / Arama efektleri ile"
 " Renk Derecelendirmeyi üst üste koyun."
 
-#: ../doc/color.rst:443
+#: ../color.rst:466
 msgid "The Mix Control"
 msgstr "Karışım Kontrolü"
 
-#: ../doc/color.rst:445
+#: ../color.rst:468
 msgid ""
 "The **Mix** control (0.0–1.0) at the bottom of the Color Grade effect blends"
 " the graded result with the original image. At 1.0, the full grade applies. "
@@ -1236,7 +1299,7 @@ msgstr ""
 "derecelendirilmiş sonucu orijinal görüntü ile harmanlar. 1.0'da tam "
 "derecelendirme uygulanır. 0.0'da orijinal gösterilir."
 
-#: ../doc/color.rst:448
+#: ../color.rst:471
 msgid ""
 "If your grade is correct but feels slightly heavy, dial Mix back to 0.7–0.9 "
 "to soften everything at once — no need to revisit every individual control."
@@ -1245,7 +1308,7 @@ msgstr ""
 "Karışımı 0.7–0.9 aralığına geri alın — her bir kontrolü tekrar gözden "
 "geçirmenize gerek yok."
 
-#: ../doc/color.rst:451
+#: ../color.rst:474
 msgid ""
 "Mix is keyframable: animate the grade fading in or out over time, for "
 "example opening a scene flat and letting it bloom into full color."
@@ -1254,11 +1317,11 @@ msgstr ""
 "renge dönüşmesini sağlayarak derecelendirmenin solup çıkmasını "
 "canlandırabilirsiniz."
 
-#: ../doc/color.rst:457
+#: ../color.rst:480
 msgid "Putting It All Together — A Complete Workflow"
 msgstr "Hepsini Bir Araya Getirmek — Tam Bir İş Akışı"
 
-#: ../doc/color.rst:459
+#: ../color.rst:482
 msgid ""
 "Select your clip. Right-click → :guilabel:`Color → Adjust Colors` to add the"
 " effect and open the Color Wheels and scopes in one step. Or use "
@@ -1270,7 +1333,7 @@ msgstr ""
 "derecelendirmeye karar vermeden önce görüntüyü değerlendirmek istiyorsanız "
 "önce :guilabel:`Renk → Renkleri Analiz Et` kullanın."
 
-#: ../doc/color.rst:462
+#: ../color.rst:485
 msgid ""
 "**Check the scopes before touching anything** — is the waveform too high or "
 "too low? A cast on the RGB Parade? The histogram clipping against the right "
@@ -1280,12 +1343,12 @@ msgstr ""
 " yüksek ya da çok mu düşük? RGB Geçidi’nde renk tonu kayması mı var? "
 "Histogram sağ kenara mı kırpılıyor?"
 
-#: ../doc/color.rst:464
+#: ../color.rst:487
 msgid "Fix **Temperature** and **Tint** to neutralize white balance."
 msgstr ""
 "Beyaz dengesini nötrlemek için **Sıcaklık** ve **Ton** ayarlarını düzeltin."
 
-#: ../doc/color.rst:465
+#: ../color.rst:488
 msgid ""
 "Fix **Exposure**, then **Contrast**. Use **Highlights** and **Shadows** to "
 "recover clipping."
@@ -1293,11 +1356,11 @@ msgstr ""
 "**Pozlama**\\ yı düzeltin, sonra **Kontrast**\\ ı. Kırpılmaları düzeltmek "
 "için **Parlak Alanlar** ve **Gölgeler**\\ i kullanın."
 
-#: ../doc/color.rst:466
+#: ../color.rst:489
 msgid "Gently adjust **Saturation** or **Vibrance**."
 msgstr "**Doygunluk** veya **Canlılık** ayarlarını nazikçe düzenleyin."
 
-#: ../doc/color.rst:467
+#: ../color.rst:490
 msgid ""
 "Open the **Vectorscope**, click Region, and draw a box over any faces. "
 "Confirm the skin tone cluster aligns with the dashed line. If not, adjust "
@@ -1307,7 +1370,7 @@ msgstr ""
 " kutu çizin. Ten rengi kümesinin kesikli çizgiyle hizalandığını doğrulayın. "
 "Değilse, Sıcaklık veya Genel renk çarkını ayarlayın."
 
-#: ../doc/color.rst:469
+#: ../color.rst:492
 msgid ""
 "Open the **Color Wheels** dock and build your creative grade — push Shadows "
 "one direction, Highlights the opposite, handle Midtones carefully."
@@ -1316,7 +1379,7 @@ msgstr ""
 "Gölgeleri bir yöne, Parlak Alanları karşı yöne itin, Orta tonları dikkatlice"
 " ayarlayın."
 
-#: ../doc/color.rst:471
+#: ../color.rst:494
 msgid ""
 "Fine-tune with **Curves**: a gentle S-curve on Curve: All; Curve: Blue for a"
 " cinematic push (cool shadows up, warm highlights down)."
@@ -1325,20 +1388,20 @@ msgstr ""
 "Eğri: Mavi üzerinde sinematik bir dokunuş için (serin gölgeler yukarı, sıcak"
 " parlak alanlar aşağı)."
 
-#: ../doc/color.rst:473
+#: ../color.rst:496
 msgid ""
 "Optionally browse to a **.cube** LUT and blend it in with **LUT Intensity**."
 msgstr ""
 "İsterseniz bir **.cube** LUT dosyasına göz atın ve **LUT Yoğunluğu** ile "
 "harmanlayın."
 
-#: ../doc/color.rst:474
+#: ../color.rst:497
 msgid "If the overall grade feels heavy, lower **Mix** to 0.7–0.9."
 msgstr ""
 "Genel derecelendirme ağır geliyorsa, **Karışım**\\ ı 0.7–0.9 aralığına "
 "düşürün."
 
-#: ../doc/color.rst:475
+#: ../color.rst:498
 msgid ""
 "To compare before/after, drag **Mix** to 0.0 to see the original, then back "
 "to 1.0."
@@ -1346,7 +1409,7 @@ msgstr ""
 "Önce/sonra karşılaştırmak için, orijinali görmek üzere **Karışım**\\ ı 0.0’a"
 " sürükleyin, sonra tekrar 1.0’a getirin."
 
-#: ../doc/color.rst:476
+#: ../color.rst:499
 msgid ""
 "Happy with the result? Right-click the effect → **Copy**, select other "
 "clips, and **Paste Effects**. Or use the **Parent** property to link "
@@ -1357,7 +1420,7 @@ msgstr ""
 "derecelendirmeye bağlamak için **Üst** özelliğini kullanın (bkz. "
 ":ref:`effect_parent_ref`)."
 
-#: ../doc/color.rst:480
+#: ../color.rst:503
 msgid ""
 "For animating color properties over time, see :ref:`animation_ref`. For a "
 "complete list of all Color Grade properties, see :ref:`effects_ref`."

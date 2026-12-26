@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:23
+#: ../animation.rst:23
 msgid "Animation"
 msgstr "Animație"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:25
+#: ../animation.rst:25
 msgid ""
 "OpenShot has been designed specifically with animation in mind. The powerful"
 " curve-based animation framework can handle most jobs with ease, and is "
@@ -40,61 +40,61 @@ msgstr ""
 "OpenShot face munca grea de a interpola valorile intermediare."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:30
+#: ../animation.rst:30
 msgid "Overview"
 msgstr "Prezentare generală"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:206
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:206
 msgid "Name"
 msgstr "Nume"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:38 ../doc/animation.rst:71 ../doc/animation.rst:187
+#: ../animation.rst:38 ../animation.rst:71 ../animation.rst:206
 msgid "Description"
 msgstr "Descriere"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40 ../doc/animation.rst:41 ../doc/animation.rst:189
+#: ../animation.rst:40 ../animation.rst:41 ../animation.rst:208
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40
+#: ../animation.rst:40
 msgid "Green Property"
 msgstr "Proprietate verde"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:40
+#: ../animation.rst:40
 msgid "When the play-head is on a key frame, the property appears green"
 msgstr "Când capul de redare este pe un cadru cheie, proprietatea apare verde"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:41
+#: ../animation.rst:41
 msgid "Blue Property"
 msgstr "Proprietate albastră"
 
-#: ../doc/animation.rst:41
+#: ../animation.rst:41
 msgid "When the play-head is between key frames, the property appears blue"
 msgstr ""
 "Când capul de redare este între cadrele cheie, proprietatea apare albastră"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:42 ../doc/animation.rst:190
+#: ../animation.rst:42 ../animation.rst:209
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:42
+#: ../animation.rst:42
 msgid "Value Slider"
 msgstr "Glisor de valoare"
 
-#: ../doc/animation.rst:42
+#: ../animation.rst:42
 msgid ""
 "Drag to adjust a property. With Auto Keyframes on, this also records the "
 "value at the playhead."
@@ -103,33 +103,33 @@ msgstr ""
 "aceasta înregistrează și valoarea la capul de redare."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "Play-head"
 msgstr "Cap de redare"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:43
+#: ../animation.rst:43
 msgid "Position the play-head over a clip where you need a key frame"
 msgstr ""
 "Poziționați capul de redare peste un clip unde aveți nevoie de un cadru "
 "cheie"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid "Key frame Markers"
 msgstr "Marcatori cadre cheie"
 
-#: ../doc/animation.rst:44
+#: ../animation.rst:44
 msgid ""
 "Colorful icons line the bottom of the clip for every keyframe "
 "(`circle=Bézier`, `diamond=linear`, `square=constant`). Each icon matches "
@@ -155,11 +155,11 @@ msgstr ""
 "redare se mută la noua poziție a cadrului cheie când terminați de tras."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:48
+#: ../animation.rst:48
 msgid "Key Frames"
 msgstr "Cadre cheie"
 
-#: ../doc/animation.rst:49
+#: ../animation.rst:49
 msgid ""
 "A keyframe remembers a property's value at a particular moment. For example,"
 " to make a clip gradually grow larger, you can set its scale at the "
@@ -171,7 +171,7 @@ msgstr ""
 "început și alege o scală mai mare aproape de sfârșit. OpenShot calculează "
 "schimbarea dintre cele două cadre cheie în timpul redării."
 
-#: ../doc/animation.rst:53
+#: ../animation.rst:53
 msgid ""
 "With :ref:`auto_keyframes_ref` on (the default), move the playhead to the "
 "moment you want to change and adjust a property in the Properties dock. "
@@ -184,7 +184,7 @@ msgstr ""
 "există deja unul. Mutați-vă la un alt moment și ajustați din nou valoarea "
 "pentru a construi animația."
 
-#: ../doc/animation.rst:57
+#: ../animation.rst:57
 msgid ""
 "A property turns green when the playhead is on one of its keyframes. Small "
 "markers along the bottom of the clip show where its keyframes are. Their "
@@ -197,7 +197,7 @@ msgstr ""
 "``circle=Bézier, diamond=linear, square=constant``."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:61
+#: ../animation.rst:61
 msgid ""
 "Use the :guilabel:`Next Marker` and :guilabel:`Previous Marker` toolbar "
 "buttons to step through the selected item's keyframes. They follow whichever"
@@ -211,7 +211,7 @@ msgstr ""
 "clipului părinte."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:65
+#: ../animation.rst:65
 msgid ""
 "To adjust the **interpolation mode**, right click on the small graph icon "
 "next to a property value."
@@ -220,17 +220,17 @@ msgstr ""
 "mică a graficului de lângă o valoare a proprietății."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:71
+#: ../animation.rst:71
 msgid "Key-frame Interpolation"
 msgstr "Interpolarea cadrelor cheie"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:73
+#: ../animation.rst:73
 msgid "Bézier"
 msgstr "Bézier"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:73
+#: ../animation.rst:73
 msgid ""
 "Interpolated values use a quadratic curve, and ease-in and ease-out. Icon: "
 ":guilabel:`Circle`."
@@ -239,12 +239,12 @@ msgstr ""
 "ieșire ușoare. Pictogramă: :guilabel:`Circle`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:74
+#: ../animation.rst:74
 msgid "Linear"
 msgstr "Liniar"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:74
+#: ../animation.rst:74
 msgid ""
 "Interpolated values are calculated linear (each step value is equal). Icon: "
 ":guilabel:`Diamond`."
@@ -253,12 +253,12 @@ msgstr ""
 "valoare). Pictogramă: :guilabel:`Diamond`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:75
+#: ../animation.rst:75
 msgid "Constant"
 msgstr "Constant"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:75
+#: ../animation.rst:75
 msgid ""
 "Interpolated values stay the same until the next key frame, and jump to the "
 "new value. Icon: :guilabel:`Square`."
@@ -267,34 +267,33 @@ msgstr ""
 "noua valoare. Pictogramă: :guilabel:`Square`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:78
-#, fuzzy
+#: ../animation.rst:78
 msgid ""
 "For more info on creating key frames for location, rotation, scale, shear, "
 "and origin, see :ref:`clip_transform_ref`."
 msgstr ""
-"Pentru mai multe informații despre crearea cadrelor cheie pentru poziție, "
-"rotație, scară, înclinare și poziție, consultați :ref:`clip_transform_ref`."
+"Pentru mai multe informații despre crearea cadrelor cheie pentru locație, "
+"rotație, scară, înclinare și origine, vezi :ref:`clip_transform_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:79
+#: ../animation.rst:79
 msgid "For more info on preset animations, see :ref:`clip_presets_ref`."
 msgstr ""
 "Pentru mai multe informații despre animațiile presetate, consultați "
 ":ref:`clip_presets_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:80
+#: ../animation.rst:80
 msgid "For a full list of key frames, see :ref:`clip_properties_ref`."
 msgstr ""
 "Pentru o listă completă a cadrelor cheie, consultați "
 ":ref:`clip_properties_ref`."
 
-#: ../doc/animation.rst:85
+#: ../animation.rst:85
 msgid "Auto Keyframes"
 msgstr "Cadre cheie automate"
 
-#: ../doc/animation.rst:86
+#: ../animation.rst:86
 msgid ""
 "Auto Keyframes helps you animate as you edit. Leave it on to record changes "
 "at the playhead as you move, resize, or adjust a clip. You can turn it on or"
@@ -309,7 +308,7 @@ msgstr ""
 " și editărilor din panoul Proprietăți și mânerelor de transformare din "
 "previzualizare."
 
-#: ../doc/animation.rst:90
+#: ../animation.rst:90
 msgid ""
 "Auto Keyframes starts enabled. If you prefer to place keyframes yourself, "
 "turn off **Auto Keyframes on Startup** in **Preferences → Timeline**. "
@@ -321,7 +320,7 @@ msgstr ""
 "**Preferințe → Linie de timp**. OpenShot va porni dezactivat data viitoare, "
 "dar poți oricând să-l activezi când ai nevoie."
 
-#: ../doc/animation.rst:94
+#: ../animation.rst:94
 msgid ""
 "Turn Auto Keyframes off when you want to adjust existing values without "
 "adding more keyframes. For example, if you have not animated a clip's size, "
@@ -333,7 +332,7 @@ msgstr ""
 "dimensiunea unui clip, poți redimensiona în timp ce vizualizezi orice parte "
 "a clipului și păstra acea dimensiune pe toată durata redării."
 
-#: ../doc/animation.rst:98
+#: ../animation.rst:98
 msgid ""
 "If a property is already animated, your edit changes its keyframe at the "
 "playhead, or the nearest one to the left. Suppose a clip grows from small to"
@@ -350,7 +349,7 @@ msgstr ""
 "redare pe el înainte de editare. Dezactivarea cadrelor cheie automate nu "
 "elimină animația ta."
 
-#: ../doc/animation.rst:103
+#: ../animation.rst:103
 msgid ""
 "Auto Keyframes only records on clips under the playhead. When the playhead "
 "is before or after a clip, editing it changes its nearest keyframe instead, "
@@ -367,7 +366,7 @@ msgstr ""
 "redare primesc cadre cheie la capul de redare, iar celelalte se schimbă fără"
 " animație."
 
-#: ../doc/animation.rst:108
+#: ../animation.rst:108
 msgid ""
 "While editing between keyframes, the preview shows the animation at the "
 "playhead. The Properties dock may show the earlier keyframe you are "
@@ -380,7 +379,7 @@ msgstr ""
 "previzualizare. Plasează cursorul peste o valoare numerică pentru a verifica"
 " ce cadru editezi."
 
-#: ../doc/animation.rst:112
+#: ../animation.rst:112
 msgid ""
 "You can also build an animation by placing keyframes yourself, with Auto "
 "Keyframes off:"
@@ -388,11 +387,11 @@ msgstr ""
 "Poți construi o animație și plasând cadrele cheie manual, cu cadrele cheie "
 "automate dezactivate:"
 
-#: ../doc/animation.rst:114
+#: ../animation.rst:114
 msgid "Move the playhead to where you want the animation to begin."
 msgstr "Mută capul de redare la locul unde vrei să înceapă animația."
 
-#: ../doc/animation.rst:115
+#: ../animation.rst:115
 msgid ""
 "Insert a keyframe using the keyframe panel or the Properties context menu. "
 "This remembers the current value."
@@ -400,15 +399,15 @@ msgstr ""
 "Inserează un cadru cheie folosind panoul de cadre cheie sau meniul "
 "contextual din Proprietăți. Acesta reține valoarea curentă."
 
-#: ../doc/animation.rst:116
+#: ../animation.rst:116
 msgid "Move to another moment and insert another keyframe."
 msgstr "Mută-te la un alt moment și inserează un alt cadru cheie."
 
-#: ../doc/animation.rst:117
+#: ../animation.rst:117
 msgid "Adjust its value. OpenShot animates between the two keyframes."
 msgstr "Ajustează-i valoarea. OpenShot animează între cele două cadre cheie."
 
-#: ../doc/animation.rst:119
+#: ../animation.rst:119
 msgid ""
 "Repeat these steps to add more changes to the animation. See "
 ":ref:`split_clip_ref` for preparing shorter segments with their own starting"
@@ -418,13 +417,60 @@ msgstr ""
 ":ref:`split_clip_ref` pentru pregătirea segmentelor mai scurte cu cadre "
 "cheie de început proprii."
 
+#: ../animation.rst:123
+msgid "Animating in the preview"
+msgstr "Animarea în previzualizare"
+
+#: ../animation.rst:124
+msgid ""
+"With Auto Keyframes on, you can record movements during playback. Select a "
+"clip and use its Transform handles, or select a :ref:`Distort effect "
+"<distort_ref>` and drag its grid points. Start playback, then drag to record"
+" your changes at the moving playhead. Keyframe icons appear on the clip as "
+"you work."
+msgstr ""
+"Cu Auto Keyframes activat, poți înregistra mișcări în timpul redării. "
+"Selectează un clip și folosește mânerele de Transformare, sau selectează un "
+":ref:`efect Distort <distort_ref>` și trage punctele grilei. Pornește "
+"redarea, apoi trage pentru a înregistra modificările la poziția playhead-"
+"ului în mișcare. Iconițele cadrelor cheie apar pe clip pe măsură ce lucrezi."
+
+#: ../animation.rst:129
+msgid ""
+"Stop playback to review the result and adjust its timing. With Distort, you "
+"can select several grid points with a rectangle, or hold :kbd:`Ctrl` or "
+":kbd:`Shift` and click points to change the selection, then animate them "
+"together. To return points to their normal positions, right-click the "
+"preview and choose :guilabel:`Reset Selected Points`, or clear the selection"
+" and choose :guilabel:`Reset All Points`."
+msgstr ""
+"Oprește redarea pentru a revizui rezultatul și a ajusta sincronizarea. Cu "
+"Distort, poți selecta mai multe puncte ale grilei cu un dreptunghi, sau ține"
+" apăsat :kbd:`Ctrl` sau :kbd:`Shift` și fă clic pe puncte pentru a schimba "
+"selecția, apoi animă-le împreună. Pentru a readuce punctele la pozițiile "
+"normale, fă clic dreapta pe previzualizare și alege :guilabel:`Reset "
+"Selected Points`, sau golește selecția și alege :guilabel:`Reset All "
+"Points`."
+
+#: ../animation.rst:136
+msgid ""
+"For a quick starting point, the clip's :guilabel:`Motion` menu includes "
+":guilabel:`Lens Resolve`, :guilabel:`Ribbon`, and :guilabel:`Wave` entrance "
+"and exit animations, plus :guilabel:`Emphasis → Wave Pass` for a brief "
+"ripple at the playhead. See :ref:`clip_presets_ref`."
+msgstr ""
+"Pentru un punct de plecare rapid, meniul :guilabel:`Motion` al clipului "
+"include animații de intrare și ieșire :guilabel:`Lens Resolve`, "
+":guilabel:`Ribbon` și :guilabel:`Wave`, plus :guilabel:`Emphasis → Wave "
+"Pass` pentru o undă scurtă la playhead. Vezi :ref:`clip_presets_ref`."
+
 # Main-window terminology review, 2026-09-26.
-#: ../doc/animation.rst:123
+#: ../animation.rst:142
 msgid "Timing"
 msgstr "Modificarea vitezei"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/animation.rst:124
+#: ../animation.rst:143
 msgid ""
 "Changing how fast a clip plays is done with the :guilabel:`Time` property "
 "and the :guilabel:`Timing` tool."
@@ -432,7 +478,7 @@ msgstr ""
 "Modificarea vitezei de redare a unui clip se face cu proprietatea "
 ":guilabel:`Time` și cu instrumentul :guilabel:`Modificarea vitezei`."
 
-#: ../doc/animation.rst:126
+#: ../animation.rst:145
 msgid ""
 "The :guilabel:`Speed` menu offers presets such as normal, fast, slow, "
 "freeze, reverse, and repeat. See details in :ref:`clip_time_ref`."
@@ -441,7 +487,7 @@ msgstr ""
 "înghețare, invers și repetare. Vezi detalii în :ref:`clip_time_ref`."
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/animation.rst:127
+#: ../animation.rst:146
 msgid ""
 "The :guilabel:`Timing` tool lets you drag a clip’s edges to speed it up or "
 "slow it down. OpenShot adds the needed Time keyframes and **scales your "
@@ -455,11 +501,11 @@ msgstr ""
 "cele mai lungi mai lent. Vezi mai mult: :ref:`clip_time_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:132
+#: ../animation.rst:151
 msgid "Repeating"
 msgstr "Repetare"
 
-#: ../doc/animation.rst:133
+#: ../animation.rst:152
 msgid ""
 "To play a clip multiple times, use :guilabel:`Right-Click → Speed → Repeat`."
 msgstr ""
@@ -467,19 +513,19 @@ msgstr ""
 " Speed → Repeat`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:135
+#: ../animation.rst:154
 msgid ":guilabel:`Loop` repeats in one direction (forward or reverse)."
 msgstr ":guilabel:`Loop` repetă într-o singură direcție (înainte sau înapoi)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:136
+#: ../animation.rst:155
 msgid ""
 ":guilabel:`Ping-Pong` alternates direction (forward then backward, etc.)."
 msgstr ""
 ":guilabel:`Ping-Pong` alternează direcția (înainte apoi înapoi, etc.)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:137
+#: ../animation.rst:156
 msgid ""
 ":guilabel:`Custom` can add a short pause between passes, speed up or slow "
 "down each pass, including keyframes."
@@ -488,7 +534,7 @@ msgstr ""
 "încetini fiecare trecere, inclusiv cadrele cheie."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:139
+#: ../animation.rst:158
 msgid ""
 "OpenShot writes the :guilabel:`Time` curve for you, and you can edit those "
 "keyframes just like any other. See more: :ref:`clip_time_repeat_ref`."
@@ -498,12 +544,12 @@ msgstr ""
 ":ref:`clip_time_repeat_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:143
+#: ../animation.rst:162
 msgid "Bézier Presets"
 msgstr "Presetări Bézier"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:144
+#: ../animation.rst:163
 msgid ""
 "When using a Bézier curve for animation, OpenShot includes more than 20 "
 "curve presets (which affect the shape of the curve). For example, **Ease-"
@@ -520,7 +566,7 @@ msgstr ""
 "(producând un efect de săritură)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:149
+#: ../animation.rst:168
 msgid ""
 "To choose a curve preset, right click on the small graph icon next to a key "
 "frame."
@@ -528,11 +574,11 @@ msgstr ""
 "Pentru a alege un preset de curbă, faceți clic dreapta pe pictograma mică a "
 "graficului de lângă un keyframe."
 
-#: ../doc/animation.rst:156
+#: ../animation.rst:175
 msgid "Ken Burns Effect"
 msgstr "Efectul Ken Burns"
 
-#: ../doc/animation.rst:157
+#: ../animation.rst:176
 msgid ""
 "The **Ken Burns effect** is a pan-and-zoom animation technique — named after"
 " documentary filmmaker Ken Burns — that brings still images or video clips "
@@ -552,12 +598,12 @@ msgstr ""
 "Vezi :ref:`clip_presets_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:166
+#: ../animation.rst:185
 msgid "Image Sequences"
 msgstr "Secvențe de imagini"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:167
+#: ../animation.rst:186
 msgid ""
 "If you have a sequence of similarly named images (such as, cat001.png, "
 "cat002.png, cat003.png, etc...), you can simply drag and drop one of them "
@@ -574,7 +620,7 @@ msgstr ""
 "aceste imagini se bazează pe rata lor de cadre."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:172
+#: ../animation.rst:191
 msgid ""
 "**NOTE:** Be sure your image sequence starts at 0 or 1, or you will likely "
 "receive an error when importing it into OpenShot. For example, if your "
@@ -589,7 +635,7 @@ msgstr ""
 "renumărați imaginile astfel încât să înceapă de la 1."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:178
+#: ../animation.rst:197
 msgid ""
 "To adjust the frame rate of the animation, right click and choose **File "
 "Properties** in the **Project Files** panel, and adjust the frame rate. Once"
@@ -601,12 +647,12 @@ msgstr ""
 "temporală."
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:189
+#: ../animation.rst:208
 msgid "File Properties"
 msgstr "Proprietăți fișier"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:189
+#: ../animation.rst:208
 msgid ""
 "Select an image sequence in the **Project Files** panel, right click and "
 "choose **File Properties**"
@@ -615,12 +661,12 @@ msgstr ""
 "dreapta și alegeți **Proprietăți fișier**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:190
+#: ../animation.rst:209
 msgid "Frame Rate"
 msgstr "Rată de cadre"
 
 # Translated with gpt-4.1-mini
-#: ../doc/animation.rst:190
+#: ../animation.rst:209
 msgid ""
 "Adjust the frame rate of the animation. Typically, hand-drawn animations use"
 " 12 frames per second."

@@ -7,7 +7,7 @@
 
  @section LICENSE
 
- Copyright (c) 2008-2018 OpenShot Studios, LLC
+ Copyright (c) 2008-2026 OpenShot Studios, LLC
  (http://www.openshotstudios.com). This file is part of
  OpenShot Video Editor (http://www.openshot.org), an open-source project
  dedicated to delivering high quality video editing and animation solutions
@@ -37,10 +37,11 @@ from functools import partial
 from operator import itemgetter
 
 import openshot
+from windows.import_progress import BULK_COUNT, run_insert_batch
 from qt_api import pyqtSlot, Qt, QCoreApplication, QTimer, pyqtSignal, QPointF
 from qt_api import modifiers_has
-from qt_api import QCursor, QKeySequence, QIcon
-from qt_api import QDialog
+from qt_api import QCursor, QIcon
+from qt_api import QDialog, QMessageBox
 
 from classes import info, updates
 from classes.app import get_app
@@ -67,7 +68,7 @@ from classes.effect_init import effect_options
 from classes.logger import log
 from classes.query import File, Clip, Transition, Track, Effect
 from classes.clipboard import ClipboardManager
-from classes.direct_text import copied_text_keyframes, copied_text_style
+from classes.direct_text import copied_text_keyframes, copied_text_style, save_text_asset
 from classes.thumbnail import GetThumbPath
 from classes.waveform_cache import sample_count, is_reference
 from classes.waveform import (
@@ -377,7 +378,10 @@ class TimelineView(updates.UpdateInterface, ViewClass):
 
                 left_most_position = min(obj.data.get("position", 0.0) for obj in objects)
                 top_most_layer = max(obj.data.get("layer", 0) for obj in objects)
-                position_diff = target_position - left_most_position
+                # Align the group once. Whole-frame drags preserve any fractional
+                # frame introduced by pasting at the mouse position.
+                fps = get_app().project.get("fps")
+                target_position = round(target_position * fps["num"] / fps["den"]) * fps["den"] / fps["num"]
                 layer_diff = target_layer - top_most_layer if target_layer != -1 else 0
                 layer_map = {}
                 if target_layer != -1:
@@ -397,7 +401,12 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                     obj.data.pop("id", None)
                     obj.id = None
                     self._assign_new_effect_ids(obj.data)
-                    obj.data["position"] = obj.data.get("position", 0.0) + position_diff
+                    if isinstance(obj, Clip) and obj.data.get("direct_text"):
+                        # A pasted text clip owns its words independently of the source.
+                        # Keep its reader and style curves, including animated overrides.
+                        asset = save_text_asset(obj.data["direct_text"])
+                        obj.data["file_id"] = asset.id
+                    obj.data["position"] = target_position + (obj.data.get("position", 0.0) - left_most_position)
                     old_layer = obj.data.get("layer", 0)
                     try:
                         old_layer_key = int(old_layer)
@@ -457,6 +466,15 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                 copied_object = [copied_object]
 
             if isinstance(copied_object, list):
+                # Validate every record before creating layers or inserting anything.
+                from classes.project_recovery import clip_problem
+                for item in copied_object:
+                    problem = (clip_problem(item.data) if isinstance(item, (Clip, Transition))
+                               else "clipboard item is not a clip or transition")
+                    if problem:
+                        QMessageBox.warning(self, get_app()._tr("Cannot Paste Clips"),
+                            get_app()._tr("No clips were pasted. The clipboard contains an incomplete item:") + "\n" + problem)
+                        return
                 adjust_positions_and_layers(copied_object, position, layer_id)
                 inserted_new_items = True
 
@@ -613,6 +631,17 @@ class TimelineView(updates.UpdateInterface, ViewClass):
 
     # This method is invoked by the UpdateManager each time a change happens (i.e UpdateInterface)
     def changed(self, action):
+        # Group movement already previews every position. Keep processing each
+        # model/history edit, then rebuild the widget once in _finishClipDrag.
+        moving = getattr(self, "_moving_transaction", None)
+        if (moving and action and action.transaction == moving and action.type == "update"
+                and action.key and action.key[0] in ("clips", "effects")):
+            return
+        if (ViewClass == TimelineWidget and getattr(self, "_batch_adding", False)
+                and action and action.type in ("insert", "delete")
+                and action.key and action.key[0] in ("clips", "effects")):
+            # The batch refreshes geometry and render caches once after placement.
+            return
         if action is None:
             if ViewClass == TimelineWidget:
                 TimelineWidget.changed(self, None)
@@ -630,20 +659,13 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                 if self._action_contains_item_id(action, item_id):
                     self._apply_pending_trim_refresh()
 
-        try:
-            # Copy the new state without serializing history we immediately discard.
-            action = action.copy(include_old_values=False)
-        except:
-            log.error("Error duplicating UpdateAction", exc_info=1)
-            return
-
         # Bail out if change unrelated to the timeline widget
         if action and len(action.key) >= 1 and action.key[0] not in ["clips", "effects", "duration", "layers", "markers"]:
             log.debug(f"Skipping unneeded timeline update for '{action.key[0]}'")
             return
 
-        redraw_waveforms = self._should_refresh_waveforms(action)
-
+        # QWidget reads the project directly. Only the web view needs a
+        # serialized copy of the action and a separate waveform refresh.
         if ViewClass == TimelineWidget:
             # Propagate to timeline qwidget
             TimelineWidget.changed(self, action)
@@ -651,6 +673,15 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                 initial_scale = float(get_app().project.get("scale") or 15.0)
                 TimelineWidget.setZoomFactor(self, initial_scale, emit=False)
             return
+
+        try:
+            # Copy the new state without serializing history we immediately discard.
+            action = action.copy(include_old_values=False)
+        except:
+            log.error("Error duplicating UpdateAction", exc_info=1)
+            return
+
+        redraw_waveforms = self._should_refresh_waveforms(action)
 
         # Send a JSON version of the UpdateAction to the timeline widget update method.
         if action.type == "load":
@@ -976,12 +1007,10 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             transition_data["start"] = 0.0
             transition_data["end"] = duration
             brightness, contrast = self._build_transition_default_keyframes(duration, 1.0, -1.0, 3.0)
-            mode = "static"
         else:
             transition_data["start"] = start
             transition_data["end"] = end
             brightness, contrast = self._build_transition_default_keyframes(duration, 0.0, 0.0, 0.0)
-            mode = "animated"
 
         transition_data["duration"] = max(
             0.0,
@@ -1615,7 +1644,11 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             (_("From Right"),     MenuAnimate.FOCUS_WIPE_IN_RIGHT),
             (_("From Top"),       MenuAnimate.FOCUS_WIPE_IN_TOP),
         ]))
+        if hasattr(openshot, "Distort"):
+            _motion_act(In_Menu, _("Lens Resolve In"), MenuAnimate.LENS_RESOLVE_IN)
         _motion_act(In_Menu, _("Pop In"),    MenuAnimate.POP_IN)
+        if hasattr(openshot, "Distort"):
+            _motion_act(In_Menu, _("Ribbon In"), MenuAnimate.RIBBON_IN)
         In_Menu.addMenu(_motion_sub(_("Slide In"), [
             (_("From Bottom"), MenuAnimate.SLIDE_IN_BOTTOM),
             (_("From Left"),   MenuAnimate.SLIDE_IN_LEFT),
@@ -1623,6 +1656,8 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             (_("From Top"),    MenuAnimate.SLIDE_IN_TOP),
         ]))
         _motion_act(In_Menu, _("Spiral In"), MenuAnimate.SPIRAL_IN)
+        if hasattr(openshot, "Distort"):
+            _motion_act(In_Menu, _("Wave In"), MenuAnimate.WAVE_IN)
         In_Menu.addMenu(_motion_sub(_("Wipe In"), [
             (_("Circle Expand"),  MenuAnimate.WIPE_IN_CIRCLE_EXPAND),
             (_("Circle Shrink"),  MenuAnimate.WIPE_IN_CIRCLE_SHRINK),
@@ -1657,7 +1692,11 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             (_("To Right"),       MenuAnimate.FOCUS_WIPE_OUT_RIGHT),
             (_("To Top"),         MenuAnimate.FOCUS_WIPE_OUT_TOP),
         ]))
+        if hasattr(openshot, "Distort"):
+            _motion_act(Out_Menu, _("Lens Resolve Out"), MenuAnimate.LENS_RESOLVE_OUT)
         _motion_act(Out_Menu, _("Pop Out"),   MenuAnimate.POP_OUT)
+        if hasattr(openshot, "Distort"):
+            _motion_act(Out_Menu, _("Ribbon Out"), MenuAnimate.RIBBON_OUT)
         Out_Menu.addMenu(_motion_sub(_("Slide Out"), [
             (_("To Bottom"), MenuAnimate.SLIDE_OUT_BOTTOM),
             (_("To Left"),   MenuAnimate.SLIDE_OUT_LEFT),
@@ -1665,6 +1704,8 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             (_("To Top"),    MenuAnimate.SLIDE_OUT_TOP),
         ]))
         _motion_act(Out_Menu, _("Spiral Out"), MenuAnimate.SPIRAL_OUT)
+        if hasattr(openshot, "Distort"):
+            _motion_act(Out_Menu, _("Wave Out"), MenuAnimate.WAVE_OUT)
         Out_Menu.addMenu(_motion_sub(_("Wipe Out"), [
             (_("Circle Expand"),  MenuAnimate.WIPE_OUT_CIRCLE_EXPAND),
             (_("Circle Shrink"),  MenuAnimate.WIPE_OUT_CIRCLE_SHRINK),
@@ -1687,6 +1728,7 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             (_("Shake Y"),     MenuAnimate.SHAKE_Y),
             (_("Swing"),       MenuAnimate.SWING),
             (_("Tada"),        MenuAnimate.TADA),
+            *([(_("Wave Pass"), MenuAnimate.WAVE_PASS)] if hasattr(openshot, "Distort") else []),
             (_("Wobble"),      MenuAnimate.WOBBLE),
         ]))
 
@@ -2011,11 +2053,14 @@ class TimelineView(updates.UpdateInterface, ViewClass):
         Volume_None.triggered.connect(partial(self.Volume_Triggered, MenuVolume.NONE, clip_ids))
         Volume_Menu.addSeparator()
 
-        Vol_Level_Menu = StyledContextMenu(title=_("Level"), parent=self)
-        for level in reversed(range(0, 140, 10)):
-            vol_action = Vol_Level_Menu.addAction(_("Level {level}%").format(level=level))
-            vol_action.triggered.connect(partial(self.Volume_Triggered, MenuVolume.LEVEL, clip_ids, "Entire Clip", level))
-        Volume_Menu.addMenu(Vol_Level_Menu)
+        for position, label in (("Start of Clip", _("Start of Clip")),
+                                ("End of Clip", _("End of Clip")),
+                                ("Entire Clip", _("Entire Clip"))):
+            level_menu = StyledContextMenu(title=label, parent=self)
+            for level in range(130, -1, -10):
+                vol_action = level_menu.addAction(_("Level {level}%").format(level=level))
+                vol_action.triggered.connect(partial(self.Volume_Triggered, MenuVolume.LEVEL, clip_ids, position, level))
+            Volume_Menu.addMenu(level_menu)
 
         Volume_Menu.addSeparator()
 
@@ -2846,6 +2891,9 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                              'location_y': clip.data['location_y'],
                              'time': clip.data['time'],
                              'volume': clip.data['volume'],
+                             **{key: clip.data[key]
+                                for key in ('origin_x', 'origin_y', 'has_audio', 'has_video')
+                                if key in clip.data},
                              **copied_text_keyframes(clip.data)}
             elif action == MenuCopy.KEYFRAMES_ALPHA:
                 clip.data = {'alpha': clip.data['alpha']}
@@ -3575,8 +3623,13 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                     clip.data['volume'] = {"Points": [json.loads(openshot.Point(1, 1.0, openshot.BEZIER).Json())]}
 
                 elif action == MenuVolume.LEVEL:
-                    # Replace entire volume curve with a flat keyframe at the chosen level
-                    clip.data['volume'] = {"Points": [json.loads(openshot.Point(1, float(level) / 100.0, openshot.BEZIER).Json())]}
+                    frame = {"Start of Clip": start_of_clip, "End of Clip": end_of_clip}.get(position, 1)
+                    point = json.loads(openshot.Point(frame, float(level) / 100.0, openshot.BEZIER).Json())
+                    if position == "Entire Clip":
+                        clip.data["volume"] = {"Points": [point]}
+                    else:
+                        self.AddPoint(clip.data["volume"], point)
+                        clip.data["volume"]["Points"].sort(key=lambda p: p["co"]["X"])
 
                 elif action in [MenuVolume.FADE_IN_FAST, MenuVolume.FADE_IN_SLOW]:
                     fade_in_zone_end = min(start_of_clip + (3.0 * fps_float), end_of_clip)
@@ -4366,6 +4419,19 @@ class TimelineView(updates.UpdateInterface, ViewClass):
         # Get access to timeline scope and set scale to zoom slider value (passed in)
         self.run_js(JS_SCOPE_SELECTOR + ".movePlayheadToFrame(%s);" % (str(position_frames)))
 
+    def reset_new_project_view(self):
+        """Return the timeline to the first frame of a new project."""
+        if ViewClass == TimelineWidget:
+            self.end_properties_layout_change()
+            self._track_panel_enabled.clear()
+            self._panel_manual_properties.clear()
+            self._clear_panel_selection(None)
+            self.current_frame = 1
+            self._last_playhead_seek_state = None
+            self.set_scroll_left(0.0)
+            self.window.TimelineScrolled.emit(list(self.scrollbar_position))
+            self.changed(None)
+
     @pyqtSlot()
     def centerOnPlayhead(self):
         """ Center the timeline on the current playhead position """
@@ -4597,6 +4663,15 @@ class TimelineView(updates.UpdateInterface, ViewClass):
         if ViewClass == TimelineWidget:
             TimelineWidget.dragEnterEvent(self, event)
             return
+        mime = event.mimeData()
+        if ((mime.html() == "clip" and len(self._mime_json_list(mime)) >= BULK_COUNT)
+                or (not mime.html() and mime.hasUrls() and len(mime.urls()) >= BULK_COUNT)):
+            self.item_type = "clip"
+            self.new_item = True
+            self.item_ids = []
+            event.accept()
+            return
+
         # Wait cursor
         get_app().setOverrideCursor(QCursor(Qt.WaitCursor))
 
@@ -4621,19 +4696,9 @@ class TimelineView(updates.UpdateInterface, ViewClass):
             self.item_type = "clip"
             urls = event.mimeData().urls()
 
-            # Import list of files
-            get_app().window.files_model.process_urls(urls, import_quietly=True, prevent_image_seq=True)
-
-            # Get File objects and add JSON data
-            for uri in urls:
-                filepath = uri.toLocalFile()
-                if not os.path.exists(filepath) or not os.path.isfile(filepath):
-                    continue  # Skip invalid files
-
-                # Create File object and get its JSON data
-                for file in File.filter(path=filepath):
-                    if file:
-                        data_list.append(file.id)
+            ids = self.window.files_model.process_urls(urls, import_quietly=True, prevent_image_seq=True)
+            if isinstance(ids, list):
+                data_list.extend(ids)
 
         # If no valid item type, return
         if not self.item_type:
@@ -4706,9 +4771,10 @@ class TimelineView(updates.UpdateInterface, ViewClass):
         ignore_refresh=False,
         call_manual_move=True,
         auto_transition=False,
+        source_file=None,
     ):
         # Retrieve File object by file_id
-        file = File.get(id=file_id)
+        file = source_file or File.get(id=file_id)
         if not file:
             log.warning("addClip: file_id not found: %s", file_id)
             return  # Skip if the file is not found
@@ -5108,25 +5174,13 @@ class TimelineView(updates.UpdateInterface, ViewClass):
         # If drag enter didn't build item_ids, fall back to parsing drop mime data.
         if self.item_type in ["clip", "transition"] and not self.item_ids:
             mime = event.mimeData()
-            data_list = []
             data_list = self._mime_json_list(mime)
-            if not data_list and mime.hasUrls():
-                urls = mime.urls()
-                get_app().window.files_model.process_urls(urls, import_quietly=True, prevent_image_seq=True)
-                for uri in urls:
-                    filepath = uri.toLocalFile()
-                    if not os.path.exists(filepath) or not os.path.isfile(filepath):
-                        continue
-                    for file in File.filter(path=filepath):
-                        if file:
-                            data_list.append(file.id)
-            if data_list:
+            urls = mime.urls() if not data_list and mime.hasUrls() else []
+            if data_list or urls:
                 pos = _event_posf(event)
 
                 def handle_js_position(pos, js_position_data):
                     tid = self.get_uuid()
-                    get_app().updates.transaction_id = tid
-
                     fps_float = float(get_app().project.get("fps")["num"]) / float(get_app().project.get("fps")["den"])
                     snap_to_grid = lambda t: round(t * fps_float) / fps_float
                     if not js_position_data:
@@ -5142,18 +5196,35 @@ class TimelineView(updates.UpdateInterface, ViewClass):
                             js_nearest_track = 0
                     pos.setX(js_position)
 
+                    if urls:
+                        ids = self.window.files_model.process_urls(
+                            urls, import_quietly=True, prevent_image_seq=True, transaction_id=tid)
+                        if isinstance(ids, list):
+                            data_list.extend(ids)
                     self.item_ids = []
-                    for index, drag_id in enumerate(data_list):
-                        ignore_refresh = False if index == len(data_list) - 1 else True
-                        if self.item_type == "clip":
-                            self.addClip(drag_id, pos, js_nearest_track, ignore_refresh, call_manual_move=False)
-                        elif self.item_type == "transition":
-                            self.addTransition(drag_id, pos, js_nearest_track, ignore_refresh, call_manual_move=False)
+                    total = len(data_list)
+
+                    def place():
+                        for index, drag_id in enumerate(data_list):
+                            yield index
+                            add = self.addClip if self.item_type == "clip" else self.addTransition
+                            item = add(drag_id, pos, js_nearest_track, index < total - 1, call_manual_move=False)
+                            if item:
+                                pos.setX(pos.x() + item["end"] - item["start"])
+
+                    get_app().updates.transaction_id = tid
+                    try:
+                        if not run_insert_batch(place(), total, get_app()._tr("Adding to Timeline")):
+                            self.item_ids = []
+                    finally:
+                        if self.window.ignore_updates:
+                            self.window.IgnoreUpdates.emit(False, self.show_wait_spinner)
+                        get_app().updates.transaction_id = None
 
                     if self.item_ids:
                         self.run_js(
                             JS_SCOPE_SELECTOR + ".updateRecentItemJSON('{}', '{}', '{}');"
-                            .format(self.item_type, json.dumps(self.item_ids), get_app().updates.transaction_id)
+                            .format(self.item_type, json.dumps(self.item_ids), tid)
                         )
                     cleanup_drop()
 

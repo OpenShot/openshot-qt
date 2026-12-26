@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,70 +18,70 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:21
+#: ../getting_started.rst:21
 msgid "Video Editing Basics"
 msgstr "Những Kiến Thức Cơ Bản Về Chỉnh Sửa Video"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:23
+#: ../getting_started.rst:23
 msgid ""
 "You do not need to be a trained videographer to understand how to create "
 "videos well. Simple editing can keep your viewers engaged longer, and add a "
 "professional feel, even if you are not a professional video editor."
 msgstr ""
-"Bạn không cần phải là một nhà quay phim chuyên nghiệp để hiểu cách tạo video"
-" tốt. Việc chỉnh sửa đơn giản có thể giữ người xem của bạn tập trung lâu hơn"
-" và tạo cảm giác chuyên nghiệp, ngay cả khi bạn không phải là một biên tập "
+"Bạn không cần phải là một nhà quay phim chuyên nghiệp để hiểu cách tạo video "
+"tốt. Việc chỉnh sửa đơn giản có thể giữ người xem của bạn tập trung lâu hơn "
+"và tạo cảm giác chuyên nghiệp, ngay cả khi bạn không phải là một biên tập "
 "viên video chuyên nghiệp."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:27
+#: ../getting_started.rst:27
 msgid ""
 "Basically, video editing is taking footage, cutting it up, removing the "
 "pieces you do not want, and keeping the bits you do. Back in the old days, "
 "editing was slicing reels of film and piecing it together. Thankfully "
 "software makes the whole process much more manageable."
 msgstr ""
-"Về cơ bản, chỉnh sửa video là lấy đoạn phim, cắt nhỏ, loại bỏ những phần bạn"
-" không muốn và giữ lại những phần bạn cần. Ngày xưa, việc chỉnh sửa là cắt "
+"Về cơ bản, chỉnh sửa video là lấy đoạn phim, cắt nhỏ, loại bỏ những phần bạn "
+"không muốn và giữ lại những phần bạn cần. Ngày xưa, việc chỉnh sửa là cắt "
 "các cuộn phim và ghép chúng lại với nhau. May mắn thay, phần mềm làm cho "
 "toàn bộ quá trình trở nên dễ quản lý hơn nhiều."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:32
+#: ../getting_started.rst:32
 msgid "There are three main jobs of video editing:"
 msgstr "Có ba nhiệm vụ chính trong chỉnh sửa video:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:34
+#: ../getting_started.rst:34
 msgid "Remove mistakes or unwanted sections"
 msgstr "Loại bỏ lỗi hoặc các phần không mong muốn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:35
+#: ../getting_started.rst:35
 msgid "Keep the video moving at an engaging pace"
 msgstr "Giữ cho video chuyển động với nhịp độ hấp dẫn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:36
+#: ../getting_started.rst:36
 msgid "Insert supporting footage, audio, or titles"
 msgstr "Chèn đoạn phim hỗ trợ, âm thanh hoặc tiêu đề"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:38
+#: ../getting_started.rst:38
 msgid "Use these three points as a checklist as you edit."
 msgstr "Sử dụng ba điểm này làm danh sách kiểm tra khi bạn chỉnh sửa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:41
+#: ../getting_started.rst:41
 msgid "Computer"
 msgstr "Máy tính"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:42
+#: ../getting_started.rst:42
 msgid ""
-"Video editing does not require an expensive machine, especially if you are a"
-" beginner. However, it would be best if you had a more recent monitor and "
+"Video editing does not require an expensive machine, especially if you are a "
+"beginner. However, it would be best if you had a more recent monitor and "
 "graphics card. If you have an older computer, check your system "
 "specifications against OpenShot's :ref:`min_system_req_ref` to make sure it "
 "works for video editing. Unfortunately, many older computers are not fast "
@@ -90,18 +90,18 @@ msgid ""
 msgstr ""
 "Chỉnh sửa video không yêu cầu một máy tính đắt tiền, đặc biệt nếu bạn là "
 "người mới bắt đầu. Tuy nhiên, bạn nên có một màn hình và card đồ họa mới "
-"hơn. Nếu bạn có một máy tính cũ, hãy kiểm tra thông số kỹ thuật hệ thống của"
-" bạn với :ref:`min_system_req_ref` của OpenShot để đảm bảo nó phù hợp cho "
+"hơn. Nếu bạn có một máy tính cũ, hãy kiểm tra thông số kỹ thuật hệ thống của "
+"bạn với :ref:`min_system_req_ref` của OpenShot để đảm bảo nó phù hợp cho "
 "việc chỉnh sửa video. Thật không may, nhiều máy tính cũ không đủ nhanh để "
 "chỉnh sửa video, và bạn nên nâng cấp toàn bộ hệ thống nếu có thể."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:50
+#: ../getting_started.rst:50
 msgid "Accessories"
 msgstr "Phụ kiện"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:51
+#: ../getting_started.rst:51
 msgid ""
 "Before beginning a video project, ensure there is enough storage space on "
 "your computer to save all the necessary clips. For example, one hour of "
@@ -109,17 +109,17 @@ msgid ""
 "storage. If your computer's internal storage device cannot store all the "
 "clips, the solution is to buy an external drive."
 msgstr ""
-"Trước khi bắt đầu một dự án video, hãy đảm bảo có đủ dung lượng lưu trữ trên"
-" máy tính của bạn để lưu tất cả các đoạn clip cần thiết. Ví dụ, một giờ "
-"video 1080i, như từ máy quay mini-DV, chiếm gần 11 GB dung lượng lưu trữ. "
-"Nếu thiết bị lưu trữ nội bộ của máy tính bạn không thể lưu tất cả các đoạn "
-"clip, giải pháp là mua một ổ đĩa ngoài."
+"Trước khi bắt đầu một dự án video, hãy đảm bảo có đủ dung lượng lưu trữ trên "
+"máy tính của bạn để lưu tất cả các đoạn clip cần thiết. Ví dụ, một giờ video "
+"1080i, như từ máy quay mini-DV, chiếm gần 11 GB dung lượng lưu trữ. Nếu "
+"thiết bị lưu trữ nội bộ của máy tính bạn không thể lưu tất cả các đoạn clip, "
+"giải pháp là mua một ổ đĩa ngoài."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:57
+#: ../getting_started.rst:57
 msgid ""
-"It would help if you had several cables, usually Firewire or USB, to connect"
-" your computer, external hard drive, and a camera. Different computers and "
+"It would help if you had several cables, usually Firewire or USB, to connect "
+"your computer, external hard drive, and a camera. Different computers and "
 "cameras accept other connectors, so check your manuals before buying "
 "anything."
 msgstr ""
@@ -128,30 +128,30 @@ msgstr ""
 "nối khác nhau, vì vậy hãy kiểm tra hướng dẫn sử dụng trước khi mua."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:63
+#: ../getting_started.rst:63
 msgid "Practical Tips"
 msgstr "Mẹo Thực Tiễn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:64
+#: ../getting_started.rst:64
 msgid ""
 "Becoming a great video editor isn’t effortless, but with practice and "
 "patience, you’ll be editing like a professional in no time. Here are a few "
 "of the essential tips and techniques you need to know to become a skilled "
 "video editor."
 msgstr ""
-"Trở thành một biên tập viên video giỏi không phải là điều dễ dàng, nhưng với"
-" sự luyện tập và kiên nhẫn, bạn sẽ chỉnh sửa như một chuyên gia trong thời "
-"gian ngắn. Dưới đây là một vài mẹo và kỹ thuật thiết yếu bạn cần biết để trở"
-" thành một biên tập viên video thành thạo."
+"Trở thành một biên tập viên video giỏi không phải là điều dễ dàng, nhưng với "
+"sự luyện tập và kiên nhẫn, bạn sẽ chỉnh sửa như một chuyên gia trong thời "
+"gian ngắn. Dưới đây là một vài mẹo và kỹ thuật thiết yếu bạn cần biết để trở "
+"thành một biên tập viên video thành thạo."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:69
+#: ../getting_started.rst:69
 msgid "Pick the Right Computer"
 msgstr "Chọn Máy Tính Phù Hợp"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:70
+#: ../getting_started.rst:70
 msgid ""
 "While having a great computer won’t necessarily make you a great video "
 "editor, a faster computer will allow you to focus more of your time on the "
@@ -161,17 +161,17 @@ msgid ""
 msgstr ""
 "Mặc dù có một máy tính tốt không nhất thiết làm bạn trở thành biên tập viên "
 "video giỏi, nhưng một máy tính nhanh hơn sẽ giúp bạn tập trung nhiều thời "
-"gian hơn vào câu chuyện bạn muốn kể thay vì chờ máy tính xử lý. Mỗi người có"
-" quan điểm riêng về máy tính nào tốt nhất cho việc chỉnh sửa, nhưng tất cả "
+"gian hơn vào câu chuyện bạn muốn kể thay vì chờ máy tính xử lý. Mỗi người có "
+"quan điểm riêng về máy tính nào tốt nhất cho việc chỉnh sửa, nhưng tất cả "
 "phụ thuộc vào sở thích cá nhân của bạn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:77
+#: ../getting_started.rst:77
 msgid "Keep Shooting"
 msgstr "Tiếp Tục Quay"
 
 # Main-window terminology review, 2026-09-26.
-#: ../doc/getting_started.rst:78
+#: ../getting_started.rst:78
 msgid ""
 "Record more video and audio than you think you will need for your project. "
 "Include video that enhances the scene, sets a mood, or tells a story. You "
@@ -186,20 +186,20 @@ msgstr ""
 "Ghi nhiều video và âm thanh hơn bạn nghĩ bạn sẽ cần cho dự án của mình. Bao "
 "gồm video làm tăng cường cảnh, tạo không khí hoặc kể một câu chuyện. Bạn có "
 "thể sử dụng video thừa để chuyển cảnh mượt mà trong dự án của mình. Nếu dự "
-"án của bạn yêu cầu lồng tiếng, thuyết minh, quay màn hình hoặc video webcam,"
-" bạn có thể sử dụng :guilabel:`View->Chế độ xem ghi âm và ghi hình` để mở "
+"án của bạn yêu cầu lồng tiếng, thuyết minh, quay màn hình hoặc video webcam, "
+"bạn có thể sử dụng :guilabel:`View->Chế độ xem ghi âm và ghi hình` để mở "
 "công cụ ghi âm của OpenShot. Để biết thêm chi tiết, bao gồm các tùy chọn "
 "micro, âm thanh hệ thống, màn hình và webcam, xem :ref:`recording_ref`. Đối "
-"với các quy trình ghi hình chuyên biệt hơn, bạn vẫn có thể ghi bằng ứng dụng"
-" bên ngoài và nhập phương tiện đã hoàn thành vào OpenShot."
+"với các quy trình ghi hình chuyên biệt hơn, bạn vẫn có thể ghi bằng ứng dụng "
+"bên ngoài và nhập phương tiện đã hoàn thành vào OpenShot."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:88
+#: ../getting_started.rst:88
 msgid "Organize Your Project Files"
 msgstr "Sắp Xếp Các Tệp Dự Án Của Bạn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:89
+#: ../getting_started.rst:89
 msgid ""
 "Composition is the key to success, whether you are running Linux, on a Mac, "
 "or a Windows machine. Be sure to label video files, audio files, and even "
@@ -216,12 +216,12 @@ msgstr ""
 "dự án. Việc tổ chức trước khi bắt đầu chỉnh sửa rất có lợi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:98
+#: ../getting_started.rst:98
 msgid "Watch Everything"
 msgstr "Xem Tất Cả"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:99
+#: ../getting_started.rst:99
 msgid ""
 "Watching everything is the first step in the editing process. Writer and "
 "filmmaker David Andrew Stoler says there is gold in the most unlikely of "
@@ -233,31 +233,30 @@ msgstr ""
 "biểu cảm đẹp nhất bạn sẽ nhận được từ diễn viên là sau khi cắt.\""
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:105
+#: ../getting_started.rst:105
 msgid "Edit for a Story"
 msgstr "Chỉnh Sửa Cho Một Câu Chuyện"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:106
+#: ../getting_started.rst:106
 msgid ""
 "Remember that as you edit, you are telling a story. Editing is so much more "
-"than merely cutting footage and adding effects. It is an opportunity to take"
-" your audience on a journey. Whether you are editing a complex narrative "
-"film or only putting together a personal video, you tell a more in-depth "
-"story."
+"than merely cutting footage and adding effects. It is an opportunity to take "
+"your audience on a journey. Whether you are editing a complex narrative film "
+"or only putting together a personal video, you tell a more in-depth story."
 msgstr ""
 "Hãy nhớ rằng khi bạn chỉnh sửa, bạn đang kể một câu chuyện. Chỉnh sửa không "
 "chỉ là cắt đoạn phim và thêm hiệu ứng. Đó là cơ hội để đưa khán giả của bạn "
-"vào một hành trình. Dù bạn đang chỉnh sửa một bộ phim kể chuyện phức tạp hay"
-" chỉ tạo một video cá nhân, bạn đang kể một câu chuyện sâu sắc hơn."
+"vào một hành trình. Dù bạn đang chỉnh sửa một bộ phim kể chuyện phức tạp hay "
+"chỉ tạo một video cá nhân, bạn đang kể một câu chuyện sâu sắc hơn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:113
+#: ../getting_started.rst:113
 msgid "Keyboard Shortcuts"
 msgstr "Phím Tắt Bàn Phím"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:114
+#: ../getting_started.rst:114
 msgid ""
 "One of the easiest ways to tell the difference between and professional "
 "video editor and a novice is to simply look at how much they use the "
@@ -270,12 +269,12 @@ msgstr ""
 "trong suốt dự án."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:120
+#: ../getting_started.rst:120
 msgid "Learn the Lingo"
 msgstr "Học Thuật Ngữ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:121
+#: ../getting_started.rst:121
 msgid ""
 "Video editing is not just a hobby or a profession; it is an industry. And "
 "just like any industry, there is a ton of jargon to learn. Practically "
@@ -285,23 +284,23 @@ msgid ""
 msgstr ""
 "Chỉnh sửa video không chỉ là một sở thích hay nghề nghiệp; đó là một ngành "
 "công nghiệp. Và giống như bất kỳ ngành công nghiệp nào, có rất nhiều thuật "
-"ngữ cần học. Thực tế, bạn không cần biết tất cả các thuật ngữ trong "
-":ref:`glossary_ref` để trở thành biên tập viên video giỏi hơn, nhưng kiến "
-"thức cơ bản về các thuật ngữ có thể giúp bạn giao tiếp tốt hơn với các biên "
-"tập viên khác hoặc khách hàng."
+"ngữ cần học. Thực tế, bạn không cần biết tất cả các thuật ngữ trong :ref:"
+"`glossary_ref` để trở thành biên tập viên video giỏi hơn, nhưng kiến thức cơ "
+"bản về các thuật ngữ có thể giúp bạn giao tiếp tốt hơn với các biên tập viên "
+"khác hoặc khách hàng."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:129
+#: ../getting_started.rst:129
 msgid "Assemble, Then Make a Rough Cut"
 msgstr "Lắp Ráp, Sau Đó Tạo Một Bản Cắt Thô"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:130
+#: ../getting_started.rst:130
 msgid ""
 "Drag and drop all your video footage into a timeline and make sure your "
-"frame size and frame rates are consistent. Begin a new timeline and drag-"
-"and-drop the best clips into what becomes your assembly cut. Remember to "
-"save your work frequently, and notate the date and time of each version."
+"frame size and frame rates are consistent. Begin a new timeline and drag-and-"
+"drop the best clips into what becomes your assembly cut. Remember to save "
+"your work frequently, and notate the date and time of each version."
 msgstr ""
 "Kéo và thả tất cả cảnh quay video của bạn vào một dòng thời gian và đảm bảo "
 "kích thước khung hình cùng tốc độ khung hình của bạn nhất quán. Bắt đầu một "
@@ -310,38 +309,38 @@ msgstr ""
 "giờ của mỗi phiên bản."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:136
+#: ../getting_started.rst:136
 msgid "Refine Your Video"
 msgstr "Tinh chỉnh video của bạn"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:137
+#: ../getting_started.rst:137
 msgid ""
 "In this phase, your rough cut begins to resemble a cohesive project. Adjust "
-"the sound and color, make sure the dialog is audible, and add music, titles,"
-" or graphics in this phase. Color correction is the process of setting your "
+"the sound and color, make sure the dialog is audible, and add music, titles, "
+"or graphics in this phase. Color correction is the process of setting your "
 "footage to a color baseline. No matter how great your subject looks on set, "
 "you will almost always need to do some basic post-processing for a "
 "consistent video."
 msgstr ""
 "Trong giai đoạn này, bản cắt thô của bạn bắt đầu giống như một dự án thống "
-"nhất. Điều chỉnh âm thanh và màu sắc, đảm bảo đoạn hội thoại có thể nghe rõ,"
-" và thêm nhạc, tiêu đề hoặc đồ họa trong giai đoạn này. Hiệu chỉnh màu là "
-"quá trình thiết lập cảnh quay của bạn theo một chuẩn màu cơ bản. Dù chủ thể "
-"của bạn trông tuyệt vời trên trường quay, bạn hầu như luôn cần thực hiện một"
-" số xử lý hậu kỳ cơ bản để có video nhất quán."
+"nhất. Điều chỉnh âm thanh và màu sắc, đảm bảo đoạn hội thoại có thể nghe rõ, "
+"và thêm nhạc, tiêu đề hoặc đồ họa trong giai đoạn này. Hiệu chỉnh màu là quá "
+"trình thiết lập cảnh quay của bạn theo một chuẩn màu cơ bản. Dù chủ thể của "
+"bạn trông tuyệt vời trên trường quay, bạn hầu như luôn cần thực hiện một số "
+"xử lý hậu kỳ cơ bản để có video nhất quán."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:145
+#: ../getting_started.rst:145
 msgid "Refine Some More"
 msgstr "Tinh chỉnh thêm"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:146
+#: ../getting_started.rst:146
 msgid ""
 "A slow scene can set the mood and add tension or it can bore an audience. A "
-"fast scene can add adrenaline to your audience’s systems or it can give them"
-" headaches. Some editors cut their projects several different ways before "
+"fast scene can add adrenaline to your audience’s systems or it can give them "
+"headaches. Some editors cut their projects several different ways before "
 "they find the right pace. Do not let cutting your project several times "
 "discourage you."
 msgstr ""
@@ -352,12 +351,12 @@ msgstr ""
 "làm bạn nản lòng."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:153
+#: ../getting_started.rst:153
 msgid "Exporting"
 msgstr "Xuất file"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:154
+#: ../getting_started.rst:154
 msgid ""
 "People view most of their projects on phones, tablets, or computers, so it "
 "is essential to know how to export for the web. The goal when exporting a "
@@ -368,32 +367,32 @@ msgstr ""
 "Mọi người xem hầu hết các dự án của họ trên điện thoại, máy tính bảng hoặc "
 "máy tính, vì vậy việc biết cách xuất video cho web là rất quan trọng. Mục "
 "tiêu khi xuất video cho web là tạo ra chất lượng cao nhất có thể với kích "
-"thước tệp nhỏ nhất. Có bốn yếu tố chính quyết định kích thước tệp video hoàn"
-" chỉnh của bạn:"
+"thước tệp nhỏ nhất. Có bốn yếu tố chính quyết định kích thước tệp video hoàn "
+"chỉnh của bạn:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:160
+#: ../getting_started.rst:160
 msgid "Codec"
 msgstr "Codec"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:161
+#: ../getting_started.rst:161
 msgid ""
 "A codec determines the type of file format (MP4, AVI, MOV). The more "
 "compression performed by the codec, the smaller your video’s size. Videos "
 "that are smaller in file size tend to be lower in visual quality."
 msgstr ""
 "Codec xác định loại định dạng tệp (MP4, AVI, MOV). Codec nén nhiều hơn sẽ "
-"làm kích thước video của bạn nhỏ hơn. Video có kích thước tệp nhỏ hơn thường"
-" có chất lượng hình ảnh thấp hơn."
+"làm kích thước video của bạn nhỏ hơn. Video có kích thước tệp nhỏ hơn thường "
+"có chất lượng hình ảnh thấp hơn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:166
+#: ../getting_started.rst:166
 msgid "Resolution"
 msgstr "Độ phân giải"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:167
+#: ../getting_started.rst:167
 msgid ""
 "Resolution refers to the number of horizontal and vertical pixels (dots on "
 "display) your video contains. For example, a 4K UHD (2160P) video has four "
@@ -406,17 +405,17 @@ msgstr ""
 "lưu trữ, do đó kích thước tệp sẽ lớn hơn."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:173
+#: ../getting_started.rst:173
 msgid "Bit Rate"
 msgstr "Tốc độ bit"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:174
+#: ../getting_started.rst:174
 msgid ""
-"The Bit Rate is the measure of the speed of data processing of your video. A"
-" higher bit rate means higher-quality video and larger files. OpenShot "
-"allows you to manually set the Bit Rate / Quality in the Advanced tab of the"
-" Export Video window."
+"The Bit Rate is the measure of the speed of data processing of your video. A "
+"higher bit rate means higher-quality video and larger files. OpenShot allows "
+"you to manually set the Bit Rate / Quality in the Advanced tab of the Export "
+"Video window."
 msgstr ""
 "Tốc độ bit là thước đo tốc độ xử lý dữ liệu của video bạn. Tốc độ bit cao "
 "hơn đồng nghĩa với video chất lượng cao hơn và tệp lớn hơn. OpenShot cho "
@@ -424,33 +423,33 @@ msgstr ""
 "cửa sổ Xuất video."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:180
+#: ../getting_started.rst:180
 msgid "Frame Rate"
 msgstr "Tốc độ khung hình"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:181
+#: ../getting_started.rst:181
 msgid ""
 "The frequency (in Hz) at which consecutive images, called frames, appear on "
 "the display is the Frame Rate. Typically, you export your video in the film "
 "standard (24fps) or the TV broadcast standard of 30fps (or 25fps in PAL). "
-"While there is not much wiggle room here, you should note that if you decide"
-" to export your video in 48fps, 50fps, or 60fps, your file size doubles."
+"While there is not much wiggle room here, you should note that if you decide "
+"to export your video in 48fps, 50fps, or 60fps, your file size doubles."
 msgstr ""
 "Tần số (tính bằng Hz) mà các hình ảnh liên tiếp, gọi là khung hình, xuất "
 "hiện trên màn hình được gọi là Tốc độ khung hình. Thông thường, bạn xuất "
 "video theo tiêu chuẩn phim (24fps) hoặc tiêu chuẩn phát sóng truyền hình "
 "30fps (hoặc 25fps trong PAL). Mặc dù không có nhiều sự linh hoạt ở đây, bạn "
-"nên lưu ý rằng nếu bạn quyết định xuất video ở 48fps, 50fps hoặc 60fps, kích"
-" thước tệp sẽ tăng gấp đôi."
+"nên lưu ý rằng nếu bạn quyết định xuất video ở 48fps, 50fps hoặc 60fps, kích "
+"thước tệp sẽ tăng gấp đôi."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:188
+#: ../getting_started.rst:188
 msgid "Conclusion"
 msgstr "Kết luận"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:189
+#: ../getting_started.rst:189
 msgid ""
 "In conclusion, video editing is an accessible skill that can elevate your "
 "video content even if you're not a professional videographer. With the "
@@ -459,35 +458,35 @@ msgid ""
 "way to becoming a skilled video editor, remember to focus on storytelling, "
 "efficient organization, and refining your project's details. From selecting "
 "the right computer to mastering keyboard shortcuts and understanding "
-"technical aspects like codecs and resolutions, your journey in video editing"
-" can lead to polished and impactful results. As you venture into the world "
-"of video editing, keep in mind that practice, patience, and a commitment to "
+"technical aspects like codecs and resolutions, your journey in video editing "
+"can lead to polished and impactful results. As you venture into the world of "
+"video editing, keep in mind that practice, patience, and a commitment to "
 "learning are key to achieving excellence in this creative endeavor."
 msgstr ""
-"Tóm lại, chỉnh sửa video là một kỹ năng dễ tiếp cận có thể nâng cao nội dung"
-" video của bạn ngay cả khi bạn không phải là một nhà quay phim chuyên "
-"nghiệp. Với khả năng cắt, sắp xếp và cải thiện cảnh quay, bạn có thể tạo ra "
-"những video hấp dẫn thu hút khán giả. Dù bạn là người mới bắt đầu hay đang "
-"trên đường trở thành biên tập viên video thành thạo, hãy nhớ tập trung vào "
-"kể chuyện, tổ chức hiệu quả và hoàn thiện chi tiết dự án. Từ việc chọn máy "
-"tính phù hợp đến thành thạo các phím tắt và hiểu các khía cạnh kỹ thuật như "
-"codec và độ phân giải, hành trình chỉnh sửa video của bạn có thể dẫn đến kết"
-" quả tinh tế và ấn tượng. Khi bạn bước vào thế giới chỉnh sửa video, hãy nhớ"
-" rằng luyện tập, kiên nhẫn và cam kết học hỏi là chìa khóa để đạt được sự "
-"xuất sắc trong lĩnh vực sáng tạo này."
+"Tóm lại, chỉnh sửa video là một kỹ năng dễ tiếp cận có thể nâng cao nội dung "
+"video của bạn ngay cả khi bạn không phải là một nhà quay phim chuyên nghiệp. "
+"Với khả năng cắt, sắp xếp và cải thiện cảnh quay, bạn có thể tạo ra những "
+"video hấp dẫn thu hút khán giả. Dù bạn là người mới bắt đầu hay đang trên "
+"đường trở thành biên tập viên video thành thạo, hãy nhớ tập trung vào kể "
+"chuyện, tổ chức hiệu quả và hoàn thiện chi tiết dự án. Từ việc chọn máy tính "
+"phù hợp đến thành thạo các phím tắt và hiểu các khía cạnh kỹ thuật như codec "
+"và độ phân giải, hành trình chỉnh sửa video của bạn có thể dẫn đến kết quả "
+"tinh tế và ấn tượng. Khi bạn bước vào thế giới chỉnh sửa video, hãy nhớ rằng "
+"luyện tập, kiên nhẫn và cam kết học hỏi là chìa khóa để đạt được sự xuất sắc "
+"trong lĩnh vực sáng tạo này."
 
 # Translated with gpt-4.1-mini
 #~ msgid ""
-#~ "Record more video and audio than you think you will need for your project. "
-#~ "Include video that enhances the scene, sets a mood, or tells a story. You "
-#~ "can use the extra video for smooth transitions in your project. If your "
-#~ "project requires voice overs or narration, we suggest using an external "
-#~ "application to record your microphone (since OpenShot does not include any "
-#~ "recording capabilities yet)."
+#~ "Record more video and audio than you think you will need for your "
+#~ "project. Include video that enhances the scene, sets a mood, or tells a "
+#~ "story. You can use the extra video for smooth transitions in your "
+#~ "project. If your project requires voice overs or narration, we suggest "
+#~ "using an external application to record your microphone (since OpenShot "
+#~ "does not include any recording capabilities yet)."
 #~ msgstr ""
-#~ "Ghi lại nhiều video và âm thanh hơn bạn nghĩ sẽ cần cho dự án của mình. Bao "
-#~ "gồm video làm tăng cường cảnh quay, tạo không khí hoặc kể một câu chuyện. "
-#~ "Bạn có thể sử dụng video thừa để tạo các chuyển cảnh mượt mà trong dự án. "
-#~ "Nếu dự án của bạn cần lồng tiếng hoặc thuyết minh, chúng tôi khuyên bạn nên "
-#~ "sử dụng ứng dụng bên ngoài để ghi âm micro (vì OpenShot chưa có chức năng "
-#~ "ghi âm)."
+#~ "Ghi lại nhiều video và âm thanh hơn bạn nghĩ sẽ cần cho dự án của mình. "
+#~ "Bao gồm video làm tăng cường cảnh quay, tạo không khí hoặc kể một câu "
+#~ "chuyện. Bạn có thể sử dụng video thừa để tạo các chuyển cảnh mượt mà "
+#~ "trong dự án. Nếu dự án của bạn cần lồng tiếng hoặc thuyết minh, chúng tôi "
+#~ "khuyên bạn nên sử dụng ứng dụng bên ngoài để ghi âm micro (vì OpenShot "
+#~ "chưa có chức năng ghi âm)."

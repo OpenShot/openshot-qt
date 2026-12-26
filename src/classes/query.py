@@ -116,7 +116,7 @@ class QueryObject:
             object_cache[child_id] = cached
         return cached
 
-    def filter(OBJECT_TYPE, **kwargs):
+    def filter(OBJECT_TYPE, *, _reuse=None, _ids=None, **kwargs):
         """ Take any arguments given as filters, and find a list of matching objects """
 
         # Get a list of all objects of this type
@@ -131,7 +131,7 @@ class QueryObject:
         for child in parent:
 
             # Protect against non-iterable/subscriptables
-            if not child:
+            if not child or (_ids is not None and child.get("id") not in _ids):
                 continue
 
             # Loop through all kwargs (and look for matches)
@@ -152,6 +152,12 @@ class QueryObject:
 
             # Add matched record
             if match:
+                # A timeline rebuild can retain its detached objects across
+                # project revisions. Check nested edits and unsaved previews too.
+                previous = _reuse.get(child["id"]) if _reuse else None
+                if previous is not None and previous.data == child:
+                    matching_objects.append(previous)
+                    continue
                 object = OBJECT_TYPE()
                 object.id = child["id"]
                 object.key = [OBJECT_TYPE.object_name, {"id": object.id}]
@@ -218,6 +224,11 @@ class Clip(QueryObject):
     def get(**kwargs):
         """ Take any arguments given as filters, and find the first matching object """
         return QueryObject.get(Clip, **kwargs)
+
+    @staticmethod
+    def by_ids(ids):
+        """Resolve a selection in one pass, preserving detached query data."""
+        return {clip.id: clip for clip in Clip.filter(_ids=set(ids))}
 
     def title(self):
         """ Get the translated display title of this item """

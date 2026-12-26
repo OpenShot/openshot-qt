@@ -39,7 +39,7 @@ from qt_api import modifiers_has
 from qt_api import (
     QTransform, QPainter, QIcon, QColor, QPen, QBrush, QCursor, QImage, QRegion
 )
-from qt_api import QSizePolicy, QWidget, QPushButton, QToolTip, QEvent
+from qt_api import QSizePolicy, QWidget, QPushButton, QToolTip, QEvent, QMenu
 from qt_api import QtGui, QtWidgets, QT_API, unwrapinstance
 
 import openshot  # Python module for libopenshot (required video editing module installed separately)
@@ -47,9 +47,29 @@ import openshot  # Python module for libopenshot (required video editing module 
 from classes import updates
 from classes import openshot_rc  # noqa
 from classes.logger import log
-from classes.keyframe_editing import auto_keyframes_enabled, edit_frame
+from classes.keyframe_editing import auto_keyframes_enabled, edit_frame, is_keyframe_patch, apply_keyframe_patch
 from classes.app import get_app
 from classes.query import Clip, Effect
+
+_GPU_DEBUG = any(name in os.environ for name in (
+    "OPENSHOT_GPU_DEBUG", "OPENSHOT_TRACE_PRESENTATION"))
+
+
+def _trace_cpu_preview(widget, stage, image=None):
+    """Save bounded CPU-display checkpoints without accessing GL or pixel data."""
+    counts = getattr(widget, "_gpu_cpu_trace_counts", None)
+    if counts is None:
+        counts = widget._gpu_cpu_trace_counts = {}
+    count = counts.get(stage, 0) + 1
+    counts[stage] = count
+    if count > 20 and count % 100:
+        return
+    details = "none"
+    if image is not None:
+        details = "%sx%s format=%s stride=%s key=%s" % (
+            image.width(), image.height(), image.format(), image.bytesPerLine(), image.cacheKey())
+    log.info("GPU CPU preview widget=%x %s count=%s image=%s", id(widget), stage, count, details)
+
 
 MARGIN_BOX_EFFECTS = {"Bars", "Blur", "Caption", "Crop", "Pixelate"}
 OBJECT_MASK_PREVIEW_COLOR = QColor(83, 160, 237, 120)
@@ -263,6 +283,31 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         )
         return transform.mapRect(QRectF(0.0, 0.0, rect.width(), rect.height()))
 
+    def _group_screen_bounds(self, pairs, viewport, fps):
+        """Keep two recent bounds per clip so seeks can reuse both trim endpoints."""
+        # Most clips in a long selection are before or after the playhead.
+        # Keep only value types here, never borrowed native objects.
+        key = (get_app().updates.data_version, viewport.getRect(), self.pixel_ratio.ToFloat(), fps)
+        if key != getattr(self, "_group_bounds_key", None) or self.mouse_pressed:
+            self._group_bounds_key = key
+            self._group_bounds_cache = {}
+        cache = self._group_bounds_cache
+        bounds = None
+        for clip, obj in pairs:
+            frame = self._get_clip_frame_number(clip, fps)
+            recent = cache.get(clip.id)
+            if recent and recent[0] == frame:
+                rect = recent[1]
+            else:
+                if recent and recent[2] == frame:
+                    rect = recent[3]
+                else:
+                    rect, props = self._clip_rect(clip, obj, viewport, frame)
+                    rect = self._clip_screen_rect(rect, props)
+                cache[clip.id] = (frame, rect, recent[0] if recent else None, recent[1] if recent else None)
+            bounds = rect if bounds is None else bounds.united(rect)
+        return bounds
+
     def _effect_has_margin_box(self, raw_properties=None):
         """Return True when an effect exposes a left/top/right/bottom margin rectangle."""
         if raw_properties is not None:
@@ -385,6 +430,7 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
 
     def clearTransformState(self):
         """Clear all transform-related state to avoid using invalid clip/effect objects"""
+        VideoWidget._finish_source_transform(self)
         self._restore_transform_playback_cache()
         self.mouse_pressed = False
         self.mouse_dragging = False
@@ -392,8 +438,20 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         if QWidget.mouseGrabber() is self:
             self.releaseMouse()
         self.transforming_clip = None
+        self._group_bounds_key = None
+        self._group_bounds_cache = {}
         self.transforming_clips.clear()
         self.transforming_clip_objects.clear()
+        self._distort_handles = []
+        self._distort_selected = set()
+        self._distort_selection_effect_id = None
+        self._distort_marquee_anchor = None
+        self._distort_marquee_rect = None
+        self._distort_group_drag = {}
+        self._distort_drag = None
+        self._live_transform_effects = {}
+        self._live_effect_indexes = {}
+        self._live_distort_preview = None
         self.transforming_effect = None
         self.transforming_clip_object = None
         self.transforming_effect_object = None
@@ -575,6 +633,8 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         elif (self.transforming_effect and self.transforming_effect_object and
                 getattr(self.transforming_effect_object.info, 'class_name', '') == 'Crop'):
             transform_label = _("Crop")
+        elif VideoWidget._is_distort(self):
+            transform_label = _("Distort")
         elif self.transforming_effect and self._effect_has_margin_box():
             transform_label = _("Region")
         elif self.transforming_effect or self.transforming_clips:
@@ -617,6 +677,13 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         """ Custom paint event """
         if event is not None:
             event.accept()
+        # A collapsed/redocking preview can receive queued paints before Qt has
+        # a drawable framebuffer again. The max-size guard on the timeline only
+        # protects frame generation, not this presentation path.
+        if self.width() <= 0 or self.height() <= 0:
+            return
+        if _GPU_PREVIEW and (not self.isValid() or not self.defaultFramebufferObject()):
+            return
         self.mutex.lock()
 
         # Ensure screen-space handle attribute exists and reset each paint
@@ -636,7 +703,11 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
             self.paint_fps_counter += 1
 
         # Paint custom frame image on QWidget
+        if _GPU_DEBUG:
+            _trace_cpu_preview(self, "painter begin")
         painter = QPainter(self)
+        if _GPU_DEBUG:
+            _trace_cpu_preview(self, "painter ready")
         try:
             painter.setRenderHints(
                 QPainter.Antialiasing
@@ -659,14 +730,24 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
                 # collected by Python mid-paint) leaves no context current.
                 if QtGui.QOpenGLContext.currentContext() is not self.context():
                     self.makeCurrent()
+                if _GPU_DEBUG:
+                    _trace_cpu_preview(self, "native painting begin")
                 painter.beginNativePainting()
                 try:
+                    if _GPU_DEBUG:
+                        _trace_cpu_preview(self, "native draw begin")
                     gpu_drawn = self.gpu_presenter.Draw(
                         round(viewport.x() * scale),
                         round((self.height() - viewport.y() - viewport.height()) * scale),
                         round(viewport.width() * scale), round(viewport.height() * scale))
+                    if _GPU_DEBUG:
+                        _trace_cpu_preview(self, "native draw returned")
                 finally:
+                    if _GPU_DEBUG:
+                        _trace_cpu_preview(self, "native painting end begin")
                     painter.endNativePainting()
+                    if _GPU_DEBUG:
+                        _trace_cpu_preview(self, "native painting end complete")
                 diagnostics = getattr(get_app(), "gpu_diagnostics", None)
                 if diagnostics and self._gpu_diagnostic_id is not None:
                     reason = ""
@@ -686,12 +767,18 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
                 self.curr_frame_size = pix_size
 
                 scale = self.devicePixelRatioF()
+                if _GPU_DEBUG:
+                    _trace_cpu_preview(self, "image scale begin", self.current_image)
                 scaled_img = self.current_image.scaled(
                     pix_size * scale,
                     Qt.KeepAspectRatio,
                     Qt.SmoothTransformation
                 )
+                if _GPU_DEBUG:
+                    _trace_cpu_preview(self, "image scale complete; draw begin", scaled_img)
                 painter.drawImage(viewport, scaled_img)
+                if _GPU_DEBUG:
+                    _trace_cpu_preview(self, "image draw complete", scaled_img)
 
             if getattr(self, "source_frame_number_overlay", False):
                 source_frame = getattr(self, "source_frame_number", 1)
@@ -724,26 +811,20 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
                 "origin_y": {"value": 0.5},
             }
 
-            # Collect selected clips and build union rect
-            clip_pairs = []
-            if self.transforming_clips and self.transforming_clip_objects:
-                clip_pairs = list(zip(self.transforming_clips, self.transforming_clip_objects))
-
             union_rect = None
             first_props = None
-            use_group_bounds = len(clip_pairs) > 1
-            for clip, obj in clip_pairs:
-                frame = self._get_clip_frame_number(clip, fps_float)
-                rect, props = self._clip_rect(clip, obj, viewport, frame)
-                if use_group_bounds:
-                    rect = self._clip_screen_rect(rect, props)
-                    props = default_props
-                if union_rect is None:
-                    union_rect = rect
-                    first_props = props
+            if self.transforming_clips and self.transforming_clip_objects:
+                pairs = zip(self.transforming_clips, self.transforming_clip_objects)
+                if len(self.transforming_clips) > 1:
+                    union_rect = self._group_screen_bounds(pairs, viewport, fps_float)
+                    first_props = default_props
                 else:
-                    union_rect = union_rect.united(rect)
+                    clip, obj = next(pairs)
+                    frame = self._get_clip_frame_number(clip, fps_float)
+                    union_rect, first_props = self._clip_rect(clip, obj, viewport, frame)
 
+            self._distort_handles = []
+            distort_mesh = False
             crop_params = None
             crop_norm = None
             margin_box_norm = None
@@ -775,6 +856,11 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
                             effect_rect = QRectF(QPointF(x1_abs, y1_abs), QPointF(x2_abs, y2_abs))
                             union_rect = effect_rect if union_rect is None else union_rect.united(effect_rect)
                             first_props = first_props or default_props
+
+                elif getattr(eff_info, 'class_name', '') == 'Distort':
+                    distort_mesh = True
+                    union_rect = clip_rect
+                    first_props = clip_props
 
                 elif getattr(eff_info, 'class_name', '') == 'Crop':
                     effect_id = None
@@ -857,16 +943,19 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
                     x1, y1, x2, y2 = margin_box_norm
                 else:
                     x1 = y1 = x2 = y2 = None
-                self.drawTransformHandler(
-                    painter, sx, sy, sw, sh, ox, oy,
-                    x1, y1, x2, y2,
-                    skip_origin=(
-                        is_crop
-                        or margin_box_norm is not None
-                        or tracked_object_overlay
-                    ),
-                    muted_handles=(is_crop or margin_box_norm is not None)
-                )
+                if distort_mesh:
+                    self._draw_distort_mesh(painter, sw, sh, frame)
+                else:
+                    self.drawTransformHandler(
+                        painter, sx, sy, sw, sh, ox, oy,
+                        x1, y1, x2, y2,
+                        skip_origin=(
+                            is_crop
+                            or margin_box_norm is not None
+                            or tracked_object_overlay
+                        ),
+                        muted_handles=(is_crop or margin_box_norm is not None)
+                    )
 
                 # Crop origin glyph (screen space; constant size; with opacity)
                 if is_crop:
@@ -1013,7 +1102,11 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
 
         finally:
             if painter.isActive():
+                if _GPU_DEBUG:
+                    _trace_cpu_preview(self, "painter end begin")
                 painter.end()
+                if _GPU_DEBUG:
+                    _trace_cpu_preview(self, "painter end complete")
             self.mutex.unlock()
 
     def centeredViewport(self, width, height):
@@ -1035,9 +1128,13 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
     @pyqtSlot(QImage)
     def present(self, image, *args):
         """ Present the current frame """
+        if _GPU_DEBUG:
+            _trace_cpu_preview(self, "CPU delivery begin", image)
         # CPU seek/hover requests must supersede the last retained GPU frame.
         if self.gpu_presenter:
             self.gpu_presenter.Clear()
+        if _GPU_DEBUG:
+            _trace_cpu_preview(self, "presenter clear complete", image)
 
         self._record_present()
 
@@ -1046,6 +1143,14 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
 
         # Request an async paint to avoid recursive QWidget repaint on Windows.
         self.update()
+        if _GPU_DEBUG:
+            _trace_cpu_preview(self, "CPU delivery complete", image)
+
+    @pyqtSlot(QImage)
+    def gpu_fallback_image(self, image):
+        """Keep the CPU pixels for the paint already in progress."""
+        # Draw() is still on the stack. Avoid clearing it or requesting a repaint.
+        self.current_image = QImage(image)
 
     @pyqtSlot(int)
     def gpu_presented(self, frame_number):
@@ -1068,6 +1173,9 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         renderer.present.connect(self.present)
 
     def mouseDoubleClickEvent(self, event):
+        if VideoWidget._is_distort(self):
+            event.accept()
+            return
         text = getattr(getattr(self, "win", None), "direct_text", None)
         if text and text.draft is not None:
             event.accept()
@@ -1079,6 +1187,206 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
                 event.accept()
                 return
         super().mouseDoubleClickEvent(event)
+
+    def contextMenuEvent(self, event):
+        if not VideoWidget._is_distort(self) or self.region_enabled:
+            return super().contextMenuEvent(event)
+        _ = get_app()._tr
+        menu = QMenu(self)
+        selected = set(getattr(self, "_distort_selected", set()))
+        reset = menu.addAction(_("Reset Selected Points") if selected else _("Reset All Points"))
+        if menu.exec_(event.globalPos()) != reset:
+            return
+        self._reset_distort_points(selected or set(range(16)))
+        event.accept()
+
+    def _reset_distort_points(self, indices):
+        """Return handles to the regular grid, including an active base shape."""
+        fps = get_app().project.get("fps")
+        frame = self._get_clip_frame_number(self.transforming_clip, fps["num"] / fps["den"])
+        effect = openshot.Distort()
+        effect.SetJson(self.transforming_effect_object.Json())
+        data = json.loads(effect.Json())
+        mesh = json.loads(effect.MeshJSON(frame, 3))
+        strength = json.loads(effect.PropertiesJSON(frame))["strength"]["value"]
+        values = {}
+        for index in sorted(indices):
+            for axis, component, resting in (("x", 0, (index % 4) / 3.0),
+                                             ("y", 1, (index // 4) / 3.0)):
+                key = "point_%s_%s" % (index, axis)
+                curve = openshot.Keyframe()
+                curve.SetJson(json.dumps(data[key]))
+                # Offsets cancel the preset as well as custom deformation.
+                value = (curve.GetValue(frame) + (resting - mesh[index][component]) / strength
+                         if abs(strength) > 0.0001 else 0.0)
+                values[key] = 0.0 if abs(value) < 1e-12 else max(-1.0, min(1.0, value))
+        self.transaction_id = None
+        self.updateEffectProperties(self.transforming_effect.id, frame, None, values)
+
+    def _is_distort(self):
+        obj = getattr(self, "transforming_effect_object", None)
+        return bool(getattr(self, "transforming_effect", None) and obj
+                    and getattr(obj.info, "class_name", "") == "Distort")
+
+    def _draw_distort_mesh(self, painter, width, height, frame):
+        """Draw the same interpolated surface used by the CPU renderer."""
+        # Timeline.GetClipEffect returns a SWIG EffectBase proxy, which exposes
+        # virtual base methods but not Distort's MeshJSON. Evaluate a typed
+        # snapshot of the live effect so presets and animated edits stay in sync.
+        # During recording, keep a typed preview copy updated by small point
+        # patches instead of serializing all recorded curves on every paint.
+        distort = (getattr(self, "_live_distort_preview", None)
+                   if getattr(self, "mouse_pressed", False) else None)
+        if distort is None:
+            distort = openshot.Distort()
+            distort.SetJson(self.transforming_effect_object.Json())
+        mesh = json.loads(distort.MeshJSON(frame, 36))
+        props = json.loads(distort.PropertiesJSON(frame))
+        focus = int(props["selected_point"]["value"])
+        effect_id = self.transforming_effect_object.Id()
+        if effect_id != getattr(self, "_distort_selection_effect_id", None):
+            self._distort_selection_effect_id = effect_id
+            self._distort_selected = set()
+            self._distort_focus_point = focus
+            self._distort_pending_focus_point = None
+        elif getattr(self, "_distort_pending_focus_point", None) is not None:
+            if focus == self._distort_pending_focus_point:
+                self._distort_pending_focus_point = None
+                self._distort_focus_point = focus
+        elif focus != getattr(self, "_distort_focus_point", focus):
+            # A different point chosen in the Properties dock becomes selected.
+            self._distort_selected = {focus}
+            self._distort_focus_point = focus
+        selected = getattr(self, "_distort_selected", set())
+        self._distort_size = (width, height)
+        self._distort_frame = frame
+        self._distort_transform = QTransform(self.transform)
+        self._distort_handles = []
+        points = [self.transform.map(QPointF(x * width, y * height)) for x, y in mesh]
+        painter.resetTransform()
+        color = QColor("#53a0ed")
+        color.setAlphaF(self.handle_opacity)
+        pen = QPen(color, 1.25)
+        pen.setCosmetic(True)
+        painter.setPen(pen)
+        for row in (0, 12, 24, 36):
+            for col in range(36):
+                painter.drawLine(points[row * 37 + col], points[row * 37 + col + 1])
+        for col in (0, 12, 24, 36):
+            for row in range(36):
+                painter.drawLine(points[row * 37 + col], points[(row + 1) * 37 + col])
+        for row in range(4):
+            for col in range(4):
+                index = row * 4 + col
+                point = points[row * 12 * 37 + col * 12]
+                self._distort_handles.append(point)
+                painter.setBrush(QColor("#ffffff") if index in selected else color)
+                painter.drawEllipse(point, 5.5 if index in selected else 4.0,
+                                    5.5 if index in selected else 4.0)
+
+        marquee = getattr(self, "_distort_marquee_rect", None)
+        if marquee is not None:
+            painter.setPen(QPen(color, 1.0, Qt.DashLine))
+            fill = QColor(color)
+            fill.setAlpha(35)
+            painter.setBrush(fill)
+            painter.drawRect(marquee)
+
+    def _distort_hover(self, position):
+        hits = [(QPointF(position) - p).manhattanLength()
+                for p in getattr(self, "_distort_handles", [])]
+        index = min(range(len(hits)), key=hits.__getitem__) if hits else None
+        self.hover_transform_mode = ("distort_" + str(index)
+                                     if index is not None and hits[index] <= 12 else None)
+        self.hover_cursor = Qt.OpenHandCursor if self.hover_transform_mode else Qt.ArrowCursor
+        self.setCursor(self.hover_cursor)
+
+    def _begin_distort_drag(self, position):
+        self._distort_drag = None
+        self._distort_group_drag = {}
+        self._distort_marquee_anchor = None
+        self._distort_marquee_rect = None
+        mode = self.transform_mode
+        if not mode or not mode.startswith("distort_"):
+            self._distort_selected = set()
+            self._distort_marquee_anchor = QPointF(position)
+            self._distort_marquee_rect = QRectF(QPointF(position), QPointF(position))
+            self.update()
+            return
+        index = int(mode.split("_")[1])
+        selected = set(getattr(self, "_distort_selected", set()))
+        if index not in selected:
+            selected = {index}
+        self._distort_selected = selected
+        self._distort_focus_point = index
+        frame = self._distort_frame
+        data = json.loads(self.transforming_effect_object.Json())
+        props = json.loads(self.transforming_effect_object.PropertiesJSON(frame))
+        strength = props["strength"]["value"]
+        inverse, invertible = self._distort_transform.inverted()
+        if invertible and abs(strength) > 0.0001:
+            for point_index in sorted(selected):
+                values = []
+                for axis in ("x", "y"):
+                    curve = openshot.Keyframe()
+                    curve.SetJson(json.dumps(data["point_%s_%s" % (point_index, axis)]))
+                    values.append(curve.GetValue(frame))
+                self._distort_group_drag[point_index] = (
+                    point_index, inverse.map(QPointF(position)), values, strength,
+                    inverse, self._distort_size, frame)
+            self._distort_drag = self._distort_group_drag[index]
+        effect = Effect.get(id=self.transforming_effect.id)
+        if effect and data.get("selected_point") != index:
+            self._distort_pending_focus_point = index
+            effect.data = {"selected_point": index}
+            effect.save()
+        self.update()
+
+    @staticmethod
+    def _distort_drag_offsets(drag, position):
+        index, anchor, values, strength, inverse, size, frame = drag
+        delta = inverse.map(QPointF(position)) - anchor
+        return {"point_%s_x" % index: max(-1.0, min(1.0, values[0] + delta.x() / max(size[0], 0.0001) / strength)),
+                "point_%s_y" % index: max(-1.0, min(1.0, values[1] + delta.y() / max(size[1], 0.0001) / strength))}
+
+    @staticmethod
+    def _distort_group_offsets(drags, position):
+        """Move selected points together, limiting the shared delta at bounds."""
+        first = next(iter(drags.values()))
+        _, anchor, _, strength, inverse, size, _ = first
+        delta = inverse.map(QPointF(position)) - anchor
+        dx = delta.x() / max(size[0], 0.0001) / strength
+        dy = delta.y() / max(size[1], 0.0001) / strength
+        values = [drag[2] for drag in drags.values()]
+        dx = max(max(-1.0 - v[0] for v in values), min(dx, min(1.0 - v[0] for v in values)))
+        dy = max(max(-1.0 - v[1] for v in values), min(dy, min(1.0 - v[1] for v in values)))
+        updates = {}
+        for index, drag in drags.items():
+            updates["point_%s_x" % index] = drag[2][0] + dx
+            updates["point_%s_y" % index] = drag[2][1] + dy
+        return updates
+
+    def _move_distort(self, position):
+        anchor = getattr(self, "_distort_marquee_anchor", None)
+        if anchor is not None and self.mouse_pressed:
+            self._distort_marquee_rect = QRectF(anchor, QPointF(position)).normalized()
+            self._distort_selected = {
+                index for index, point in enumerate(getattr(self, "_distort_handles", []))
+                if self._distort_marquee_rect.contains(point)}
+        elif self.mouse_dragging and self.transform_mode and getattr(self, "_distort_drag", None):
+            drag = self._distort_drag
+            self.setCursor(Qt.ClosedHandCursor)
+            group = getattr(self, "_distort_group_drag", {})
+            values = (VideoWidget._distort_group_offsets(group, position) if group
+                      else self._distort_drag_offsets(drag, position))
+            frame = drag[-1]
+            if getattr(self, "transforming_clip", None) is not None:
+                fps = get_app().project.get("fps")
+                frame = self._get_clip_frame_number(self.transforming_clip, fps["num"] / fps["den"])
+            self.updateEffectProperties(self.transforming_effect.id, frame, None, values)
+        elif not self.mouse_pressed:
+            self._distort_hover(position)
+        self.update()
 
     def mousePressEvent(self, event):
         """Capture mouse press event on video preview window"""
@@ -1099,6 +1407,18 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
             if not self._is_playing():
                 openshot.Settings.Instance().ENABLE_PLAYBACK_CACHING = False
             return
+        if VideoWidget._is_distort(self) and not self.region_enabled:
+            if event.button() != Qt.LeftButton:
+                return
+            self._distort_hover(event.pos())
+            mode = self.hover_transform_mode
+            modifiers = event.modifiers()
+            if (mode and (modifiers_has(modifiers, Qt.ControlModifier)
+                          or modifiers_has(modifiers, Qt.ShiftModifier))):
+                index = int(mode.split("_")[1])
+                self._distort_selected = set(getattr(self, "_distort_selected", set())) ^ {index}
+                self.update()
+                return
         self.mouse_pressed = True
         self.mouse_dragging = False
         self.mouse_position = event.pos()
@@ -1184,21 +1504,6 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
                 self.region_rect_drag_current = QPointF(point)
                 self.update()
 
-        # Ignore undo/redo history temporarily (to avoid a huge pile of undo/redo history)
-        get_app().updates.ignore_history = True
-
-        if self.transforming_clips or self.transforming_effect:
-            self.transaction_id = str(uuid.uuid4())
-            self.original_clip_data_map = {c.id: json.loads(json.dumps(c.data)) for c in self.transforming_clips} if self.transforming_clips else {}
-            self.original_effect_data = json.loads(json.dumps(self.transforming_effect.data)) if self.transforming_effect else None
-            get_app().updates.transaction_id = self.transaction_id
-            if self.transform_mode == 'draw_margin_box' and self.transform:
-                self.margin_box_drag_anchor = self.transform.inverted()[0].map(event.pos())
-        else:
-            self.transaction_id = None
-            self.original_clip_data_map = {}
-            self.original_effect_data = None
-
         # Live edits invalidate the frames the background cache worker is filling.
         # Suspend that work during transforms so it does not compete with playback
         # and mouse updates for the native timeline's render lock.
@@ -1211,6 +1516,62 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         elif not self._is_playing():
             openshot.Settings.Instance().ENABLE_PLAYBACK_CACHING = False
         log.debug('mousePressEvent: Stop caching frames on timeline')
+
+        # Ignore undo/redo history temporarily (to avoid a huge pile of undo/redo history)
+        get_app().updates.ignore_history = True
+
+        if self.transforming_clips or self.transforming_effect:
+            self.transaction_id = str(uuid.uuid4())
+            self.original_clip_data_map = {c.id: json.loads(json.dumps(c.data)) for c in self.transforming_clips} if self.transforming_clips else {}
+            # The preview selection can lag behind live edits. Undo must start
+            # from the current project state, not a previous drag's snapshot.
+            effect = self.transforming_effect
+            if VideoWidget._is_distort(self):
+                effect = Effect.get(id=effect.id) or effect
+            self.original_effect_data = json.loads(json.dumps(effect.data)) if effect else None
+            get_app().updates.transaction_id = self.transaction_id
+            self._live_transform_clips = {c.id: c for c in self.transforming_clips}
+            self._live_transform_indexes = {}
+            self._live_transform_effects = {}
+            self._live_effect_indexes = {}
+            self._live_distort_preview = None
+            VideoWidget._begin_source_transform(self)
+            if self.transform_mode == 'draw_margin_box' and self.transform:
+                self.margin_box_drag_anchor = self.transform.inverted()[0].map(event.pos())
+        else:
+            self.transaction_id = None
+            self.original_clip_data_map = {}
+            self.original_effect_data = None
+
+        if VideoWidget._is_distort(self) and not self.region_enabled:
+            self._begin_distort_drag(event.pos())
+
+    def _begin_source_transform(self):
+        window = getattr(get_app(), "window", None)
+        native = getattr(getattr(window, "timeline_sync", None), "timeline", None)
+        begin = getattr(native, "BeginClipTransform", None)
+        if not callable(begin):
+            return
+        self._source_transform_timeline = native
+        self._source_transform_ids = [clip.id for clip in self.transforming_clips]
+        for clip_id in self._source_transform_ids:
+            begin(clip_id)
+
+    def _finish_source_transform(self):
+        native = getattr(self, "_source_transform_timeline", None)
+        clip_ids = getattr(self, "_source_transform_ids", [])
+        self._source_transform_timeline = None
+        self._source_transform_ids = []
+        finish = getattr(native, "EndClipTransform", None)
+        if not callable(finish):
+            return
+        refined = False
+        for clip_id in clip_ids:
+            refined = finish(clip_id) or refined
+        window = getattr(get_app(), "window", None)
+        refresh = getattr(window, "refreshFrameSignal", None)
+        if refined and refresh is not None:
+            refresh.emit()
 
     def _restore_transform_playback_cache(self):
         previous = getattr(self, "_transform_playback_cache_state", None)
@@ -1227,6 +1588,9 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
             self.middle_pan_active = False
             self.setCursor(Qt.OpenHandCursor if self.zoom > 1.0 else Qt.ArrowCursor)
             return
+        self._distort_marquee_anchor = None
+        self._distort_marquee_rect = None
+        self._distort_group_drag = {}
         was_dragging = self.mouse_dragging
         self.mouse_pressed = False
         self.mouse_dragging = False
@@ -1316,18 +1680,42 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         get_app().updates.ignore_history = False
 
         # Record history for all transformed clips
+        live_clips = dict(getattr(self, "_live_transform_clips", {}))
         for clip in self.transforming_clips:
+            clip = live_clips.get(clip.id, clip)
             original = self.original_clip_data_map.get(clip.id)
             if original:
+                # Samples already updated the native clip. Commit only changed
+                # properties so ending a drag doesn't rebuild its source mapper.
+                changed = {name: value for name, value in clip.data.items()
+                           if name not in original or original[name] != value}
+                if not changed:
+                    continue
                 get_app().updates.ignore_history = True
                 get_app().updates.transaction_id = self.transaction_id
-                clip.save()
-                get_app().updates.apply_last_action_to_history(original)
+                get_app().updates.update(clip.key, changed)
+                get_app().updates.apply_last_action_to_history(
+                    {name: original[name] for name in changed if name in original})
                 get_app().updates.ignore_history = False
 
         if self.transforming_effect and self.original_effect_data:
             get_app().updates.transaction_id = self.transaction_id
-            get_app().updates.apply_last_action_to_history(self.original_effect_data)
+            if VideoWidget._is_distort(self):
+                # Include point selection as well as both curves in the final action.
+                # Redo must restore the complete gesture, not just its last sample.
+                effect = (getattr(self, "_live_transform_effects", {}).get(self.transforming_effect.id)
+                          or Effect.get(id=self.transforming_effect.id))
+                changed = {key: value for key, value in effect.data.items()
+                           if self.original_effect_data.get(key) != value} if effect else {}
+                if changed:
+                    get_app().updates.ignore_history = True
+                    effect.data = changed
+                    effect.save()
+                    get_app().updates.apply_last_action_to_history(
+                        {key: self.original_effect_data[key] for key in changed
+                         if key in self.original_effect_data})
+            else:
+                get_app().updates.apply_last_action_to_history(self.original_effect_data)
 
         # Clear transaction and data
         get_app().updates.transaction_id = None
@@ -1335,6 +1723,17 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         self.original_clip_data = None
         self.original_clip_data_map = {}
         self.original_effect_data = None
+        self._distort_drag = None
+        self._live_transform_clips = {}
+        self._live_transform_indexes = {}
+        self._live_transform_effects = {}
+        self._live_effect_indexes = {}
+        self._live_distort_preview = None
+        timeline = getattr(getattr(get_app(), "window", None), "timeline", None)
+        finish = getattr(timeline, "finish_live_transform", None)
+        if callable(finish):
+            finish()
+        VideoWidget._finish_source_transform(self)
         self._restore_transform_playback_cache()
         self.setCursor(Qt.ArrowCursor)
 
@@ -1617,6 +2016,12 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
 
         if self.zoom > 1.0 and not self.mouse_pressed:
             self.setCursor(Qt.OpenHandCursor)
+
+        if VideoWidget._is_distort(self):
+            self._move_distort(event.pos())
+            self.mouse_position = event.pos()
+            self.mutex.unlock()
+            return
 
         if self.transforming_clip and (not self.transforming_effect):
             # Modify clip transform properties (x, y, height, width, rotation, shear)
@@ -2249,11 +2654,36 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
 
     def updateClipProperties(self, clip_id, frame_number, values, refresh=True):
         """Apply one transform sample together, refreshing dependent UI only once."""
-        c = Clip.get(id=clip_id)
+        live = bool(getattr(self, "mouse_pressed", False) and self.transaction_id
+                    and get_app().updates.ignore_history)
+        clips = getattr(self, "_live_transform_clips", {}) if live else {}
+        c = clips.get(clip_id) or Clip.get(id=clip_id)
         if not c:
             return
+        if live:
+            clips[clip_id] = c
+            self._live_transform_clips = clips
         changed = {}
         auto_keyframes = auto_keyframes_enabled(get_app().window)
+        if live:
+            patches = {}
+            for name, value in values.items():
+                if value is None:
+                    continue
+                points = c.data.get(name, {}).get("Points", [])
+                target = edit_frame(points, frame_number, auto_keyframes)
+                patch = {"co": {"X": target, "Y": float(value)}}
+                if auto_keyframes:
+                    patch["interpolation"] = openshot.BEZIER
+                patches[name] = {"Point": patch}
+            if patches:
+                indexes = getattr(self, "_live_transform_indexes", {})
+                apply_keyframe_patch(c.data, patches, indexes)
+                self._live_transform_indexes = indexes
+                get_app().updates.update(c.key, patches)
+                if refresh:
+                    get_app().window.refreshFrameSignal.emit()
+            return
         for property_key, new_value in values.items():
             if property_key not in c.data:
                 c.data[property_key] = {"Points": []}
@@ -2346,9 +2776,52 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
             {property_key: new_value},
             refresh=refresh)
 
+    def _update_live_distort_properties(self, effect_id, frame_number, values, refresh):
+        """Record small, constant-size samples using the clip transform path."""
+        app = get_app()
+        effects = getattr(self, "_live_transform_effects", {})
+        effect = effects.get(effect_id) or Effect.get(id=effect_id)
+        if not effect:
+            return
+        effects[effect_id] = effect
+        self._live_transform_effects = effects
+        preview = getattr(self, "_live_distort_preview", None)
+        if preview is None:
+            preview = openshot.Distort()
+            preview.SetJson(json.dumps(effect.data))
+            self._live_distort_preview = preview
+        auto = auto_keyframes_enabled(app.window)
+        patches = {}
+        for name, value in values.items():
+            if value is None:
+                continue
+            points = effect.data.get(name, {}).get("Points", [])
+            target = edit_frame(points, frame_number, auto)
+            point = {"co": {"X": target, "Y": float(value)}}
+            if auto:
+                point["interpolation"] = openshot.BEZIER
+            patches[name] = {"Point": point}
+        if not patches:
+            return
+        indexes = getattr(self, "_live_effect_indexes", {})
+        apply_keyframe_patch(effect.data, patches, indexes)
+        self._live_effect_indexes = indexes
+        preview.SetJson(json.dumps(patches))
+        app.updates.transaction_id = self.transaction_id
+        app.updates.update(effect.key, patches)
+        if refresh:
+            app.window.refreshFrameSignal.emit()
+
     def updateEffectProperties(self, effect_id, frame_number, obj_id, property_updates, refresh=True):
         """Update one or more effect keyframe properties in a single project update."""
         if not property_updates:
+            return
+
+        if (obj_id is None and getattr(self, "mouse_pressed", False)
+                and getattr(self, "transaction_id", None) and get_app().updates.ignore_history
+                and VideoWidget._is_distort(self) and self.transforming_effect.id == effect_id):
+            VideoWidget._update_live_distort_properties(
+                self, effect_id, max(1, int(round(frame_number))), property_updates, refresh)
             return
 
         c = Effect.get(id=effect_id)
@@ -2758,12 +3231,32 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         if not getattr(self, "watch_project", True):
             return
 
+        self._group_bounds_key = None
+        self._group_bounds_cache = {}
+        action = getattr(get_app().updates, "last_action", None)
+        if ((getattr(self, "_live_transform_clips", None)
+             or getattr(self, "_live_transform_effects", None))
+                and is_keyframe_patch(getattr(action, "values", None))):
+            return
+        self._live_transform_clips = {}
+        self._live_transform_indexes = {}
+        self._live_transform_effects = {}
+        self._live_effect_indexes = {}
+        self._live_distort_preview = None
+
         # SWIG references do not keep timeline-owned objects alive. Undo/redo
         # can delete or replace them, so resolve both sides by their Python IDs.
         timeline = self.win.timeline_sync.timeline
         clips, objects = [], []
+        refreshed = None
+        if refresh_project and len(self.transforming_clips) > 1:
+            refreshed = Clip.by_ids(item.id for item in self.transforming_clips)
         for selected in self.transforming_clips:
-            clip = Clip.get(id=selected.id) if refresh_project else selected
+            clip = selected
+            if refreshed is not None:
+                clip = refreshed.get(selected.id)
+            elif refresh_project:
+                clip = Clip.get(id=selected.id)
             obj = timeline.GetClip(selected.id)
             if clip and obj:
                 clips.append(clip)
@@ -2791,6 +3284,8 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
 
     def transformTriggered(self, clip_ids):
         """Handle the transform signal when it's emitted. Supports multiple clip IDs."""
+        self._group_bounds_key = None
+        self._group_bounds_cache = {}
         win = get_app().window
         need_refresh = False
 
@@ -2809,8 +3304,9 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         else:
             self.transforming_clips = []
             self.transforming_clip_objects = []
+            selected = Clip.by_ids(clip_ids) if len(clip_ids) > 1 else None
             for cid in clip_ids:
-                c = Clip.get(id=cid)
+                c = selected.get(cid) if selected is not None else Clip.get(id=cid)
                 co = win.timeline_sync.timeline.GetClip(cid)
                 if c and co:
                     self.transforming_clips.append(c)
@@ -3220,7 +3716,7 @@ class VideoWidget(_VideoWidgetBase, updates.UpdateInterface):
         self.regionBottomRightHandle = None
         self.curr_frame_size = None # Frame size
         self.preview_pan_enabled = False
-        self.setToolTip(get_app()._tr("Scroll to zoom. Drag with the middle mouse button to pan."))
+        self.setToolTip('\n'.join((_("Scroll to zoom."), _("Middle-drag to pan."))))
         self.zoom = 1.0  # Zoom of widget (does not affect video, only workspace)
         self.pan_x = 0.0
         self.pan_y = 0.0

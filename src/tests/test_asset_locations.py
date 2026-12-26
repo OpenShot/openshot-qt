@@ -1,3 +1,21 @@
+# Copyright (c) 2026 OpenShot Studios, LLC
+# This file is part of OpenShot Video Editor (https://www.openshot.org).
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# OpenShot Video Editor is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# OpenShot Video Editor is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with OpenShot Video Editor. If not, see <https://www.gnu.org/licenses/>.
+
+
 """Regression coverage for unsaved asset locations and external title scratch files."""
 import copy
 import json
@@ -55,6 +73,28 @@ class AssetLocationTests(unittest.TestCase):
             self.assertEqual(list(expected.iterdir()), [])
             with patch.object(info.tempfile, 'TemporaryFile', side_effect=PermissionError):
                 self.assertEqual(info.default_assets_path(), str(self.user))
+
+    def test_cleared_preference_round_trips_to_snap_accessible_default(self):
+        (self.home / 'Videos').mkdir()
+        with patch.object(info, 'PORTABLE', False), patch.object(info.sys, 'platform', 'linux'):
+            settings = SettingStore()
+            settings.load()
+            settings.set('unsaved-assets-path', str(self.home / 'custom'))
+            settings.save()
+            settings.set('unsaved-assets-path', '')
+            settings.save()
+            restored = SettingStore()
+            restored.load()
+            self.assertEqual(restored.get('unsaved-assets-path'), '')
+            expected = self.home / 'Videos' / '.openshot-tmp'
+            self.assertEqual(info.configure_asset_defaults(restored.get('unsaved-assets-path')), str(expected))
+            self.assertTrue((expected / 'title').is_dir())
+
+    def test_portable_automatic_never_selects_host_videos(self):
+        (self.home / 'Videos').mkdir()
+        with patch.object(info, 'PORTABLE', True):
+            self.assertEqual(info.configure_asset_defaults(''), str(self.user))
+        self.assertFalse((self.home / 'Videos' / '.openshot-tmp').exists())
 
     def test_other_platforms_do_not_create_linux_directory(self):
         (self.home / 'Videos').mkdir()
@@ -144,7 +184,7 @@ class AssetLocationTests(unittest.TestCase):
         store._data = data
         self.app.window = types.SimpleNamespace(actionClearWaveformData=DummyAction())
         self.app.updates = types.SimpleNamespace(load=Mock())
-        defaults = {'files': [], 'clips': [], 'effects': [], 'history': {'undo': [], 'redo': []}}
+        defaults = {'files': [], 'clips': [], 'layers': [], 'effects': [], 'history': {'undo': [], 'redo': []}}
         with ExitStack() as stack:
             def new():
                 info.reset_userdirs()
@@ -168,11 +208,14 @@ class AssetLocationTests(unittest.TestCase):
         store = make_store()
         store._data = {
             'files': [{'id': str(i), 'path': str(p)} for i, p in enumerate((title, frame, recording))],
-            'clips': [{'id': 'C'+str(i), 'file_id': str(i), 'reader': {'path': str(p)}, 'effects': []}
+            'clips': [{'id': 'C'+str(i), 'file_id': str(i),
+                       'position': 0, 'start': 0, 'end': 10, 'layer': 1000000,
+                       'reader': {'path': str(p), 'type': 'FFmpegReader' if p.suffix == '.wav' else 'QtImageReader'},
+                       'effects': []}
                       for i, p in enumerate((title, frame, recording))],
-            'effects': [],
-            'history': {'undo': [{'key': ['files'], 'value': {'path': str(title)}}],
-                        'redo': [{'key': ['files'], 'value': {'path': str(frame)}}]},
+            'layers': [], 'effects': [],
+            'history': {'undo': [{'type': 'update', 'key': ['files'], 'value': {'path': str(title)}}],
+                        'redo': [{'type': 'update', 'key': ['files'], 'value': {'path': str(frame)}}]},
         }
         first = self.home / 'first.osp'
         second = self.home / 'second.osp'
@@ -207,7 +250,7 @@ class AssetLocationTests(unittest.TestCase):
                 title = old_root / 'title' / 'recovered.svg'
                 title.write_text('<svg/>')
                 store = make_store()
-                store._data = {'files': [{'id': 'T', 'path': str(title)}], 'clips': [], 'effects': []}
+                store._data = {'files': [{'id': 'T', 'path': str(title)}], 'clips': [], 'layers': [], 'effects': []}
                 store.save(info.BACKUP_FILE, backup_only=True)
                 self.assertTrue(title.exists())
                 self.assertNotIn('runtime_assets_path', store._data)
@@ -234,7 +277,7 @@ class AssetLocationTests(unittest.TestCase):
         recording.parent.mkdir(parents=True)
         recording.write_bytes(b'voice')
         store = make_store()
-        store._data = {'files': [{'id': 'R', 'path': str(recording)}], 'clips': [], 'effects': []}
+        store._data = {'files': [{'id': 'R', 'path': str(recording)}], 'clips': [], 'layers': [], 'effects': []}
         store.save(info.BACKUP_FILE, backup_only=True)
         self._load_project(store, info.BACKUP_FILE, recovery=True)
         store.current_filepath = None

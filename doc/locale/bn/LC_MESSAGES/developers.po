@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:21
+#: ../developers.rst:21
 msgid "Developers"
 msgstr "ডেভেলপাররা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:23
+#: ../developers.rst:23
 msgid ""
 "If you are a programmer (or want to become a programmer), and are interested"
 " in developing new features, fixing bugs, or improving the user interface "
@@ -35,81 +35,81 @@ msgstr ""
 "তাহলে নিম্নলিখিত অংশগুলো আপনাকে শুরু করতে এবং অংশগ্রহণ করতে সাহায্য করবে!"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:28
+#: ../developers.rst:28
 msgid "The Big Picture"
 msgstr "বড় চিত্র"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:29
+#: ../developers.rst:29
 msgid ""
-"OpenShot Video Editor has 3 main components, a Python & PyQt user interface "
+"OpenShot Video Editor has 3 main components, a Python and Qt user interface "
 "(:openshot-github:`openshot-qt`), a C++ audio library (:openshot-"
 "github:`libopenshot-audio`) and a C++ video library (:openshot-"
-"github:`libopenshot`). If you are not familiar with Python, PyQt, or C++, "
+"github:`libopenshot`). If you are not familiar with Python, Qt, or C++, "
 "those would be great topics to research and learn more about at this point."
 msgstr ""
-"OpenShot Video Editor-এর ৩টি প্রধান উপাদান রয়েছে: একটি Python ও PyQt ইউজার "
-"ইন্টারফেস (:openshot-github:`openshot-qt`), একটি C++ অডিও লাইব্রেরি "
-"(:openshot-github:`libopenshot-audio`) এবং একটি C++ ভিডিও লাইব্রেরি "
-"(:openshot-github:`libopenshot`)। আপনি যদি Python, PyQt, বা C++ সম্পর্কে "
-"পরিচিত না হন, তাহলে এই মুহূর্তে এগুলো নিয়ে গবেষণা করে আরও শিখা ভালো হবে।"
+"OpenShot Video Editor এর ৩টি প্রধান উপাদান রয়েছে: একটি Python এবং Qt "
+"ব্যবহারকারী ইন্টারফেস (:openshot-github:`openshot-qt`), একটি C++ অডিও "
+"লাইব্রেরি (:openshot-github:`libopenshot-audio`) এবং একটি C++ ভিডিও "
+"লাইব্রেরি (:openshot-github:`libopenshot`)। আপনি যদি Python, Qt, বা C++ "
+"সম্পর্কে পরিচিত না হন, তবে এই মুহূর্তে এগুলো গবেষণা করে আরও জানাটা ভালো হবে।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:35
+#: ../developers.rst:35
 msgid ""
-"However, many bugs can be fixed and new features added with only Python "
-"knowledge, since the C++ components are not involved in the user interface "
-"at all. Python is an amazing language, and is super fun to learn, and is the"
-" only prerequisite skill needed to become an OpenShot developer!"
+"Many interface changes need only Python. Video processing, effects, text "
+"rendering, and playback also use the C++ libraries, so changes to those "
+"features may require work in more than one repository."
 msgstr ""
-"তবে, অনেক বাগ শুধরানো এবং নতুন ফিচার যোগ করা যায় শুধুমাত্র Python জ্ঞান "
-"দিয়ে, কারণ C++ উপাদানগুলো ইউজার ইন্টারফেসে সম্পৃক্ত নয়। Python একটি "
-"অসাধারণ ভাষা, শেখার জন্য খুব মজার, এবং OpenShot ডেভেলপার হতে একমাত্র "
-"প্রয়োজনীয় দক্ষতা!"
+"অনেক ইন্টারফেস পরিবর্তনের জন্য শুধুমাত্র Python প্রয়োজন। ভিডিও "
+"প্রক্রিয়াকরণ, ইফেক্ট, টেক্সট রেন্ডারিং এবং প্লেব্যাকও C++ লাইব্রেরি ব্যবহার"
+" করে, তাই এই ফিচারগুলোর পরিবর্তনের জন্য একাধিক রিপোজিটরিতে কাজ করতে হতে "
+"পারে।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:42
+#: ../developers.rst:38
 msgid ""
-"The instructions that follow are for Ubuntu Linux, which is the easiest "
-"environment to configure for OpenShot development. If you are using another "
-"OS, I suggest running a virtual machine with Ubuntu LTS before continuing "
-"any further."
+"In ``openshot-qt``, window and dialog code is under ``src/windows``, shared "
+"application logic is under ``src/classes``, and tests are under "
+"``src/tests``. Import Qt classes through ``qt_api`` rather than directly "
+"from PyQt or PySide, so changes work with all supported bindings."
 msgstr ""
-"নিম্নলিখিত নির্দেশনাগুলো Ubuntu Linux-এর জন্য, যা OpenShot ডেভেলপমেন্টের "
-"জন্য সবচেয়ে সহজ পরিবেশ। আপনি যদি অন্য কোনো OS ব্যবহার করেন, তাহলে আমি "
-"পরামর্শ দিবো Ubuntu LTS সহ একটি ভার্চুয়াল মেশিন চালিয়ে তারপর এগিয়ে "
-"যাওয়ার।"
+"``openshot-qt`` এ, উইন্ডো এবং ডায়ালগ কোড ``src/windows`` এর অধীনে থাকে, "
+"শেয়ার করা অ্যাপ্লিকেশন লজিক ``src/classes`` এর অধীনে এবং টেস্টগুলি "
+"``src/tests`` এর অধীনে থাকে। Qt ক্লাসগুলি সরাসরি PyQt বা PySide থেকে নয়, "
+"বরং ``qt_api`` এর মাধ্যমে ইম্পোর্ট করুন, যাতে পরিবর্তনগুলি সব সমর্থিত "
+"বাইন্ডিংসের সাথে কাজ করে।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:47
+#: ../developers.rst:42
 msgid ""
-"If you must use a Windows or Mac system for development, start by referring "
-"to the build notes in the ``libopenshot`` wiki. Building the library with "
-"all of its dependencies is the most challenging part of the process."
+"The examples below use Ubuntu 24.04 LTS with Qt5/PyQt5. For platform-"
+"specific dependencies and build options, see:"
 msgstr ""
-"যদি ডেভেলপমেন্টের জন্য Windows বা Mac সিস্টেম ব্যবহার করতে হয়, তাহলে শুরু "
-"করুন ``libopenshot`` উইকির বিল্ড নোট থেকে। সমস্ত ডিপেন্ডেন্সিসহ লাইব্রেরি "
-"তৈরি করাই প্রক্রিয়ার সবচেয়ে চ্যালেঞ্জিং অংশ।"
+"নিচের উদাহরণগুলো Ubuntu 24.04 LTS এবং Qt5/PyQt5 ব্যবহার করে। "
+"প্ল্যাটফর্ম-নির্দিষ্ট নির্ভরতা এবং বিল্ড অপশনগুলোর জন্য দেখুন:"
+
+#: ../developers.rst:44
+msgid ""
+":libopenshot-wiki:`Linux Build Instructions <Linux-Build-Instructions>`"
+msgstr ""
+":libopenshot-wiki:`Linux Build Instructions <Linux-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:51
+#: ../developers.rst:45
 msgid ""
 ":libopenshot-wiki:`Windows Build Instructions <Windows-Build-Instructions>`"
 msgstr ""
 ":libopenshot-wiki:`Windows Build Instructions <Windows-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:52
+#: ../developers.rst:46
 msgid ":libopenshot-wiki:`Mac Build Instructions <Mac-Build-Instructions>`"
 msgstr ":libopenshot-wiki:`Mac Build Instructions <Mac-Build-Instructions>`"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:55
+#: ../developers.rst:49
 msgid "Getting the Latest Source Code"
 msgstr "সর্বশেষ সোর্স কোড সংগ্রহ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:56
+#: ../developers.rst:50
 msgid ""
 "Before we can fix any bugs or add any features, we need to get the source "
 "code onto your computer."
@@ -117,93 +117,133 @@ msgstr ""
 "কোনো বাগ ঠিক করার বা নতুন ফিচার যোগ করার আগে, আমাদের সোর্স কোড আপনার "
 "কম্পিউটারে আনতে হবে।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:59
-msgid "Use git to clone our 3 repositories:"
-msgstr "আমাদের ৩টি রিপোজিটরি ক্লোন করতে git ব্যবহার করুন:"
+#: ../developers.rst:53
+msgid ""
+"Clone the ``develop`` branch of each repository into the same parent "
+"directory:"
+msgstr ""
+"প্রতিটি রিপোজিটরির ``develop`` শাখাটি একই প্যারেন্ট ডিরেক্টরিতে ক্লোন করুন:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:68
+#: ../developers.rst:62
 msgid "Configuring your Development Environment"
 msgstr "আপনার ডেভেলপমেন্ট পরিবেশ কনফিগার করা"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:69
+#: ../developers.rst:63
 msgid ""
-"In order to actually compile or run OpenShot, we need to install some "
-"dependencies on your system. The easiest way to accomplish this is with our "
-"`Daily PPA <https://www.openshot.org/ppa/>`_. A PPA is an unofficial Ubuntu "
-"repository, which has our software packages available to download and "
-"install."
+"Install the compiler, native-library dependencies, and Python runtime "
+"packages. The following is a Qt5 starting point, including Wayland screen-"
+"capture dependencies. Package requirements for supported Ubuntu releases are"
+" maintained in the `OpenShot packaging repository "
+"<https://git.launchpad.net/openshot-packaging/tree/>`_ under each "
+"component's ``debian/control`` and ``debian/rules``. Automated build "
+"examples are also available in the source repositories' "
+"``.github/workflows`` and ``.gitlab-ci.yml`` files."
 msgstr ""
-"OpenShot কম্পাইল বা চালানোর জন্য আপনার সিস্টেমে কিছু ডিপেন্ডেন্সি ইনস্টল "
-"করতে হবে। এটি করার সবচেয়ে সহজ উপায় হলো আমাদের `Daily PPA "
-"<https://www.openshot.org/ppa/>`_ ব্যবহার করা। PPA হলো একটি আনঅফিশিয়াল "
-"Ubuntu রিপোজিটরি, যেখানে আমাদের সফটওয়্যার প্যাকেজগুলো ডাউনলোড ও ইনস্টল করার"
-" জন্য উপলব্ধ।"
+"কম্পাইলার, নেটিভ লাইব্রেরি নির্ভরতা এবং Python রানটাইম প্যাকেজগুলি ইনস্টল "
+"করুন। নিম্নলিখিতটি Qt5 এর জন্য একটি শুরু পয়েন্ট, যার মধ্যে Wayland "
+"স্ক্রিন-ক্যাপচার নির্ভরতাগুলো অন্তর্ভুক্ত। সমর্থিত Ubuntu রিলিজগুলোর প্যাকেজ"
+" প্রয়োজনীয়তা `OpenShot packaging repository "
+"<https://git.launchpad.net/openshot-packaging/tree/>`_ এ প্রতিটি "
+"কম্পোনেন্টের ``debian/control`` এবং ``debian/rules`` এর অধীনে রক্ষণাবেক্ষণ "
+"করা হয়। স্বয়ংক্রিয় বিল্ড উদাহরণগুলি সোর্স রিপোজিটরির "
+"``.github/workflows`` এবং ``.gitlab-ci.yml`` ফাইলেও পাওয়া যায়।"
 
-#: ../doc/developers.rst:110
+#: ../developers.rst:83
+msgid ""
+"This source-build recipe does not need Debian package-building tools such as"
+" ``debhelper`` or ``dh-python``, or the packaged OpenShot libraries: the "
+"following steps build those libraries from source. Optional FFmpeg encoders "
+"depend on how FFmpeg itself was built; installing an encoder's development "
+"package does not enable it in an already-built FFmpeg library."
+msgstr ""
+"এই সোর্স-বিল্ড রেসিপির জন্য ``debhelper`` বা ``dh-python`` এর মতো Debian "
+"প্যাকেজ-বিল্ডিং টুলস বা প্যাকেজকৃত OpenShot লাইব্রেরিগুলো প্রয়োজন হয় না: "
+"নিম্নলিখিত ধাপগুলো লাইব্রেরিগুলো সোর্স থেকে তৈরি করে। ঐচ্ছিক FFmpeg "
+"এনকোডারগুলো FFmpeg নিজেই কিভাবে তৈরি হয়েছে তার উপর নির্ভর করে; একটি "
+"এনকোডারের ডেভেলপমেন্ট প্যাকেজ ইনস্টল করলেও সেটি ইতিমধ্যে তৈরি FFmpeg "
+"লাইব্রেরিতে সক্রিয় হয় না।"
+
+#: ../developers.rst:88
 msgid ""
 "OpenShot supports PyQt5, PyQt6, and PySide6. libopenshot must be built "
 "against the correct Qt version for the binding you are using (Qt5: PyQt5, "
-"Qt6: PyQt6 or PySide6)."
+"Qt6: PyQt6 or PySide6). Select the Python binding with "
+"``OPENSHOT_QT_API=pyqt5``, ``pyqt6``, or ``pyside6``. Use ``-DUSE_QT6=OFF`` "
+"for Qt5 or ``-DUSE_QT6=ON`` for Qt6 when configuring libopenshot. Use the "
+"same Python interpreter to build the native bindings and launch OpenShot."
 msgstr ""
 "OpenShot PyQt5, PyQt6, এবং PySide6 সমর্থন করে। libopenshot অবশ্যই আপনি যে "
-"binding ব্যবহার করছেন তার জন্য সঠিক Qt সংস্করণের বিরুদ্ধে তৈরি হতে হবে (Qt5:"
-" PyQt5, Qt6: PyQt6 বা PySide6)।"
+"বাইন্ডিং ব্যবহার করছেন তার জন্য সঠিক Qt সংস্করণের বিরুদ্ধে তৈরি হতে হবে "
+"(Qt5: PyQt5, Qt6: PyQt6 বা PySide6)। Python বাইন্ডিং নির্বাচন করুন "
+"``OPENSHOT_QT_API=pyqt5``, ``pyqt6``, অথবা ``pyside6`` দিয়ে। libopenshot "
+"কনফিগার করার সময় Qt5 এর জন্য ``-DUSE_QT6=OFF`` অথবা Qt6 এর জন্য "
+"``-DUSE_QT6=ON`` ব্যবহার করুন। নেটিভ বাইন্ডিং তৈরি এবং OpenShot চালানোর জন্য"
+" একই Python ইন্টারপ্রেটার ব্যবহার করুন।"
 
-#: ../doc/developers.rst:114
-msgid "For PySide6 (Qt6) bindings, install these packages:"
-msgstr "PySide6 (Qt6) binding এর জন্য, এই প্যাকেজগুলি ইনস্টল করুন:"
-
-#: ../doc/developers.rst:127
-msgid "For PyQt6, install these packages:"
-msgstr "PyQt6 এর জন্য, এই প্যাকেজগুলি ইনস্টল করুন:"
-
-#: ../doc/developers.rst:137
+#: ../developers.rst:95
 msgid ""
-"The PyQt6 runtime must provide ``QtCore``, ``QtGui``, ``QtWidgets``, "
-"``QtSvg``, ``QtStateMachine``, and ``uic``. Some distributions split these "
-"modules into separate packages. In particular, Ubuntu 24.04's "
-"``python3-pyqt6`` package does not include ``QtStateMachine``. On that "
-"release, use the PySide6 packages above or install the complete PyQt6 wheel "
-"in a Python virtual environment:"
+"For Qt6 development, use a complete PyQt6 or PySide6 environment and build "
+"libopenshot against its matching Qt6 development libraries. Required Python "
+"modules include ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, and "
+"``QtStateMachine``, plus ``uic`` for PyQt or ``QtUiTools`` for PySide. Avoid"
+" mixing Qt libraries from different installations."
 msgstr ""
-"PyQt6 runtime অবশ্যই ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, "
-"``QtStateMachine``, এবং ``uic`` প্রদান করতে হবে। কিছু ডিস্ট্রিবিউশন এই "
-"মডিউলগুলো আলাদা প্যাকেজে ভাগ করে। বিশেষ করে, Ubuntu 24.04 এর "
-"``python3-pyqt6`` প্যাকেজে ``QtStateMachine`` অন্তর্ভুক্ত নেই। সেই রিলিজে, "
-"উপরের PySide6 প্যাকেজগুলি ব্যবহার করুন অথবা Python ভার্চুয়াল পরিবেশে "
-"সম্পূর্ণ PyQt6 হুইল ইনস্টল করুন:"
+"Qt6 ডেভেলপমেন্টের জন্য, একটি সম্পূর্ণ PyQt6 বা PySide6 পরিবেশ ব্যবহার করুন "
+"এবং libopenshot এর সাথে মিল রেখে Qt6 ডেভেলপমেন্ট লাইব্রেরিগুলোর বিরুদ্ধে "
+"তৈরি করুন। প্রয়োজনীয় Python মডিউলগুলোর মধ্যে রয়েছে ``QtCore``, ``QtGui``,"
+" ``QtWidgets``, ``QtSvg``, এবং ``QtStateMachine``, এছাড়াও PyQt এর জন্য "
+"``uic`` অথবা PySide এর জন্য ``QtUiTools``। বিভিন্ন ইনস্টলেশন থেকে Qt "
+"লাইব্রেরি মিশ্রণ এড়িয়ে চলুন।"
 
-#: ../doc/developers.rst:149
+#: ../developers.rst:100
 msgid ""
-"Verify the selected Qt binding and its required modules before launching "
-"OpenShot:"
+"On **Ubuntu 26.04 or newer**, the following commands can also be used for "
+"Qt6 development. Install the Qt6 development libraries, then choose one "
+"Python binding:"
 msgstr ""
-"OpenShot চালু করার আগে নির্বাচিত Qt binding এবং এর প্রয়োজনীয় মডিউলগুলি "
-"যাচাই করুন:"
+"**Ubuntu 26.04 বা নতুন সংস্করণে**, Qt6 ডেভেলপমেন্টের জন্য নিম্নলিখিত "
+"কমান্ডগুলোও ব্যবহার করা যেতে পারে। Qt6 ডেভেলপমেন্ট লাইব্রেরি ইনস্টল করুন, "
+"তারপর একটি Python বাইন্ডিং নির্বাচন করুন:"
+
+#: ../developers.rst:107
+msgid "For **PyQt6**:"
+msgstr "**PyQt6** এর জন্য:"
+
+#: ../developers.rst:113
+msgid "For **PySide6**:"
+msgstr "**PySide6** এর জন্য:"
+
+#: ../developers.rst:121
+msgid ""
+"When following the build steps below, use a separate Qt6 build directory and"
+" installation prefix, replace ``-DUSE_QT6=OFF`` with ``-DUSE_QT6=ON``, and "
+"select ``OPENSHOT_QT_API=pyqt6`` or ``pyside6`` when launching. The main "
+"examples below continue to use Qt5/PyQt5."
+msgstr ""
+"নিচের বিল্ড ধাপগুলো অনুসরণ করার সময়, একটি আলাদা Qt6 বিল্ড ডিরেক্টরি এবং "
+"ইনস্টলেশন প্রিফিক্স ব্যবহার করুন, ``-DUSE_QT6=OFF`` এর পরিবর্তে "
+"``-DUSE_QT6=ON`` ব্যবহার করুন, এবং চালানোর সময় ``OPENSHOT_QT_API=pyqt6`` "
+"অথবা ``pyside6`` নির্বাচন করুন। নিচের প্রধান উদাহরণগুলো Qt5/PyQt5 ব্যবহার "
+"চালিয়ে যাবে।"
+
+#: ../developers.rst:125
+msgid ""
+"The build commands below run from the parent directory containing all three "
+"checkouts. Install the libraries into a private prefix so development builds"
+" do not replace your system libraries:"
+msgstr ""
+"নিচের বিল্ড কমান্ডগুলো তিনটি চেকআউটসহ প্যারেন্ট ডিরেক্টরি থেকে চালানো হয়। "
+"লাইব্রেরিগুলো একটি প্রাইভেট প্রিফিক্সে ইনস্টল করুন যাতে ডেভেলপমেন্ট "
+"বিল্ডগুলো আপনার সিস্টেম লাইব্রেরি প্রতিস্থাপন না করে:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:157
-msgid ""
-"At this point, you should have all 3 OpenShot components source code cloned "
-"into local folders, the OpenShot daily PPA installed, and all of the "
-"required development and runtime dependencies installed. This is a great "
-"start, and we are now ready to start compiling some code!"
-msgstr ""
-"এই পর্যায়ে, আপনার কাছে OpenShot-এর ৩টি উপাদানের সোর্স কোড লোকাল ফোল্ডারে "
-"ক্লোন করা, OpenShot ডেইলি PPA ইনস্টল করা, এবং সব প্রয়োজনীয় ডেভেলপমেন্ট ও "
-"রানটাইম ডিপেন্ডেন্সি ইনস্টল করা থাকা উচিত। এটি একটি চমৎকার শুরু, এবং এখন "
-"আমরা কোড কম্পাইল করা শুরু করতে প্রস্তুত!"
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:162
+#: ../developers.rst:133
 msgid "libopenshot-audio (Build Instructions)"
 msgstr "libopenshot-audio (বিল্ড নির্দেশনা)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:163
+#: ../developers.rst:134
 msgid ""
 "This library is required for audio playback and audio effects. It is based "
 "on the JUCE audio framework. Here are the commands to build it:"
@@ -212,32 +252,21 @@ msgstr ""
 "ফ্রেমওয়ার্কের উপর ভিত্তি করে। এটি বিল্ড করার জন্য কমান্ডগুলো নিচে দেওয়া "
 "হলো:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:176
+#: ../developers.rst:145
 msgid ""
-"Essentially, we are switching to the ``libopenshot-audio/build`` folder, "
-"then running ``cmake ..`` on the parent folder. This finds dependencies and "
-"creates all the needed Makefiles used to compile this library. Then ``make``"
-" uses those Makefiles to compile this library, and ``make install`` installs"
-" them in the location we specified. If ``CMAKE_INSTALL_PREFIX`` isn't set, "
-"the files will install to ``/usr/local/`` (by default) and ``make install`` "
-"will require administrative privileges to run."
+"The private installation does not require administrator permissions. Adjust "
+"the parallel build count for your computer."
 msgstr ""
-"মূলত, আমরা ``libopenshot-audio/build`` ফোল্ডারে যাচ্ছি, তারপর প্যারেন্ট "
-"ফোল্ডারে ``cmake ..`` চালাচ্ছি। এটি ডিপেন্ডেন্সি খুঁজে বের করে এবং এই "
-"লাইব্রেরি কম্পাইল করার জন্য প্রয়োজনীয় সব Makefile তৈরি করে। এরপর ``make`` "
-"সেই Makefile ব্যবহার করে লাইব্রেরি কম্পাইল করে, এবং ``make install`` "
-"নির্দিষ্ট স্থানে ইনস্টল করে। যদি ``CMAKE_INSTALL_PREFIX`` সেট না থাকে, তাহলে"
-" ফাইলগুলো ডিফল্টভাবে ``/usr/local/``-এ ইনস্টল হবে এবং ``make install`` "
-"চালাতে প্রশাসনিক অনুমতি লাগবে।"
+"প্রাইভেট ইনস্টলেশনের জন্য প্রশাসক অনুমতি প্রয়োজন হয় না। আপনার কম্পিউটারের "
+"জন্য প্যারালাল বিল্ড কাউন্ট সামঞ্জস্য করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:184
+#: ../developers.rst:148
 msgid "libopenshot (Build Instructions)"
 msgstr "libopenshot (বিল্ড নির্দেশনা)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:185
+#: ../developers.rst:149
 msgid ""
 "This library is required for video decoding, encoding, animation, and just "
 "about everything else. It does all the heavy lifting of video editing and "
@@ -247,41 +276,110 @@ msgstr ""
 "প্রয়োজন। এটি ভিডিও এডিটিং এবং ভিডিও প্লেব্যাকের সব ভারী কাজ করে। এটি বিল্ড "
 "করার জন্য কমান্ডগুলো নিচে দেওয়া হলো:"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:197
+#: ../developers.rst:163
 msgid ""
-"Essentially, we are switching to the ``libopenshot/build`` folder, then "
-"running ``cmake ..`` on the parent folder. This finds dependencies and "
-"creates all the needed Makefiles used to compile this library. Then ``make``"
-" uses those Makefiles to compile this library. Because we provided the "
-"location of our compiled ``libopenshot-audio`` installation, that version of"
-" the library will be used instead of the system version (if any)."
+"``CMAKE_PREFIX_PATH`` selects the audio library installed above. Python "
+"bindings are installed under ``$OPENSHOT_DEV_PREFIX/python``. If you use "
+"another Python interpreter, replace ``/usr/bin/python3`` accordingly."
 msgstr ""
-"মূলত, আমরা ``libopenshot/build`` ফোল্ডারে যাচ্ছি, তারপর প্যারেন্ট ফোল্ডারে "
-"``cmake ..`` চালাচ্ছি। এটি ডিপেন্ডেন্সি খুঁজে বের করে এবং এই লাইব্রেরি "
-"কম্পাইল করার জন্য প্রয়োজনীয় সব Makefile তৈরি করে। এরপর ``make`` সেই "
-"Makefile ব্যবহার করে লাইব্রেরি কম্পাইল করে। যেহেতু আমরা আমাদের কম্পাইল করা "
-"``libopenshot-audio`` ইনস্টলেশনের অবস্থান দিয়েছি, তাই সিস্টেম ভার্সনের "
-"পরিবর্তে সেই ভার্সন ব্যবহার হবে (যদি থাকে)।"
+"``CMAKE_PREFIX_PATH`` উপরে ইনস্টল করা অডিও লাইব্রেরি নির্বাচন করে। Python "
+"বাইন্ডিংগুলো ``$OPENSHOT_DEV_PREFIX/python`` এর অধীনে ইনস্টল হয়। আপনি যদি "
+"অন্য Python ইন্টারপ্রেটার ব্যবহার করেন, তবে ``/usr/bin/python3`` যথাযথভাবে "
+"প্রতিস্থাপন করুন।"
+
+#: ../developers.rst:167
+msgid "Vulkan Development"
+msgstr "Vulkan ডেভেলপমেন্ট"
+
+#: ../developers.rst:169
+msgid ""
+"The packaging rules enable GPU frame processing with FFmpeg 6.1 or newer, "
+"Vulkan development files version 1.3.275 or newer, and ``glslangValidator``."
+" Ubuntu 24.04 provides this baseline. Stock Ubuntu 22.04 packages are older;"
+" use the CPU build above or supply a newer compatible dependency stack."
+msgstr ""
+"প্যাকেজিং নিয়মগুলি FFmpeg 6.1 বা নতুন, Vulkan ডেভেলপমেন্ট ফাইল সংস্করণ "
+"1.3.275 বা নতুন, এবং ``glslangValidator`` সহ GPU ফ্রেম প্রক্রিয়াকরণ সক্ষম "
+"করে। Ubuntu 24.04 এই বেসলাইন প্রদান করে। স্টক Ubuntu 22.04 প্যাকেজগুলো "
+"পুরানো; উপরের CPU বিল্ড ব্যবহার করুন অথবা একটি নতুন সামঞ্জস্যপূর্ণ নির্ভরতা "
+"স্ট্যাক সরবরাহ করুন।"
+
+#: ../developers.rst:173
+msgid ""
+"To include GPU frame processing on Ubuntu 24.04, install Vulkan headers and "
+"the shader compiler, then enable it in the same build:"
+msgstr ""
+"Ubuntu 24.04 এ GPU ফ্রেম প্রক্রিয়াকরণ অন্তর্ভুক্ত করতে, Vulkan হেডার এবং "
+"শেডার কম্পাইলার ইনস্টল করুন, তারপর একই বিল্ডে এটি সক্ষম করুন:"
+
+#: ../developers.rst:183
+msgid ""
+"Running this path also requires a compatible GPU and driver. Hardware "
+"decoding and encoding depend on the FFmpeg build as well. Check "
+":ref:`gpu_inspector_ref` for actual activity; compiling Vulkan support alone"
+" does not mean every processing stage uses the GPU."
+msgstr ""
+"এই পথ চালানোর জন্য একটি সামঞ্জস্যপূর্ণ GPU এবং ড্রাইভারও প্রয়োজন। "
+"হার্ডওয়্যার ডিকোডিং এবং এনকোডিং FFmpeg বিল্ডের উপরও নির্ভর করে। প্রকৃত "
+"কার্যকলাপের জন্য :ref:`gpu_inspector_ref` দেখুন; শুধুমাত্র Vulkan সাপোর্ট "
+"কম্পাইল করা মানে প্রতিটি প্রক্রিয়াকরণ ধাপ GPU ব্যবহার করে না।"
+
+#: ../developers.rst:188
+msgid "GPU Compatibility Testing"
+msgstr "GPU সামঞ্জস্য পরীক্ষা"
+
+#: ../developers.rst:190
+msgid ""
+"See :ref:`gpu_automatic_selection_ref` and "
+":ref:`gpu_intel_compatibility_ref` for user-facing behavior."
+msgstr ""
+"ব্যবহারকারী-সামনা আচরণের জন্য :ref:`gpu_automatic_selection_ref` এবং "
+":ref:`gpu_intel_compatibility_ref` দেখুন।"
+
+#: ../developers.rst:192
+msgid ""
+"``ENABLE_INTEL_VULKAN_WORKAROUNDS`` defaults to ``ON`` in libopenshot. For "
+"controlled driver tests, ``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` disables "
+"the safeguards; ``=1`` enables them regardless of the build default. Rules "
+"apply to Intel Vulkan decoding outside macOS, based on codec and stream "
+"parameters rather than driver version. Disabling them can cause incorrect "
+"pictures or crashes; remove the override afterward."
+msgstr ""
+"libopenshot-এ ``ENABLE_INTEL_VULKAN_WORKAROUNDS`` ডিফল্টভাবে ``ON`` থাকে। "
+"নিয়ন্ত্রিত ড্রাইভার পরীক্ষার জন্য, ``OPENSHOT_INTEL_VULKAN_WORKAROUNDS=0`` "
+"সুরক্ষা বন্ধ করে; ``=1`` বিল্ড ডিফল্ট নির্বিশেষে সেগুলো সক্রিয় করে। "
+"নিয়মগুলি macOS এর বাইরে Intel Vulkan ডিকোডিং-এ প্রযোজ্য, ড্রাইভার সংস্করণের"
+" পরিবর্তে কোডেক এবং স্ট্রিম প্যারামিটার ভিত্তিক। এগুলো নিষ্ক্রিয় করলে ভুল "
+"ছবি বা ক্র্যাশ হতে পারে; পরে ওভাররাইডটি সরিয়ে ফেলুন।"
+
+#: ../developers.rst:196
+msgid ""
+"``OPENSHOT_RENDER_BACKEND`` and ``OPENSHOT_VULKAN_DEVICE`` override saved "
+"preferences. Set them before launch and restart between comparisons."
+msgstr ""
+"``OPENSHOT_RENDER_BACKEND`` এবং ``OPENSHOT_VULKAN_DEVICE`` সংরক্ষিত "
+"পছন্দসমূহকে ওভাররাইড করে। এগুলো লঞ্চের আগে সেট করুন এবং তুলনার মাঝে পুনরায় "
+"চালু করুন।"
+
+#: ../developers.rst:198
+msgid ""
+"Collect :guilabel:`Copy Version Info`, driver and FFmpeg versions, a media "
+"sample, and Inspector results. Compare default settings with CPU mode. Run "
+"libopenshot's reader recovery tests, which also work without a physical GPU,"
+" alongside GPU-enabled tests."
+msgstr ""
+":guilabel:`Copy Version Info`, ড্রাইভার এবং FFmpeg সংস্করণ, একটি মিডিয়া "
+"নমুনা, এবং Inspector ফলাফল সংগ্রহ করুন। ডিফল্ট সেটিংস CPU মোডের সাথে তুলনা "
+"করুন। libopenshot-এর রিডার রিকভারি টেস্ট চালান, যা GPU ছাড়াই কাজ করে, GPU "
+"সক্ষম টেস্টের পাশাপাশি।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:204
-msgid ""
-"We don't install our ``libopenshot`` after building, because we don't need "
-"to. For testing purposes, we can tell OpenShot to use ``libopenshot`` right "
-"from our ``build`` directory."
-msgstr ""
-"আমরা বিল্ড করার পর আমাদের ``libopenshot`` ইনস্টল করি না, কারণ প্রয়োজন নেই। "
-"টেস্টিংয়ের জন্য, আমরা OpenShot-কে বলতে পারি যে এটি সরাসরি আমাদের ``build`` "
-"ডিরেক্টরি থেকে ``libopenshot`` ব্যবহার করুক।"
-
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:208
+#: ../developers.rst:203
 msgid "Language Bindings"
 msgstr "ভাষা বাইন্ডিংস"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:209
+#: ../developers.rst:204
 msgid ""
 "The ``libopenshot`` API is available in several languages through SWIG "
 "bindings.  Python is used by the OpenShot user interface, and we also "
@@ -298,25 +396,26 @@ msgstr ""
 "ভিডিও এডিট করতে পারবেন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:215
+#: ../developers.rst:210
 msgid "openshot-qt (Launch Instructions)"
 msgstr "openshot-qt (লঞ্চ নির্দেশনা)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:216
+#: ../developers.rst:211
 msgid ""
-"This is our main PyQt Python application. Because it is written in Python, "
-"it does not require any compiling to run. To launch OpenShot from the source"
-" code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
+"This is our main Python/Qt application. Python and UI-file changes do not "
+"require compiling the application; native-library changes require rebuilding"
+" and reinstalling the affected library. To launch OpenShot from the source "
+"code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
 "libraries, use the following commands:"
 msgstr ""
-"এটি আমাদের প্রধান PyQt Python অ্যাপ্লিকেশন। যেহেতু এটি Python-এ লেখা, তাই "
-"চালানোর জন্য কোনো কম্পাইলেশন প্রয়োজন হয় না। সোর্স কোড থেকে OpenShot চালাতে"
-" আমাদের নতুন কম্পাইল করা ``libopenshot-audio`` এবং ``libopenshot`` লাইব্রেরি"
-" ব্যবহার করে নিচের কমান্ডগুলো ব্যবহার করুন:"
+"এটি আমাদের প্রধান Python/Qt অ্যাপ্লিকেশন। Python এবং UI-ফাইল পরিবর্তনের জন্য"
+" অ্যাপ্লিকেশন কম্পাইল করতে হয় না; নেটিভ লাইব্রেরি পরিবর্তনের জন্য সংশ্লিষ্ট"
+" লাইব্রেরি পুনর্নির্মাণ ও পুনঃইনস্টল করতে হয়। নতুন নির্মিত ``libopenshot-"
+"audio`` এবং ``libopenshot`` লাইব্রেরি দিয়ে সোর্স কোড থেকে OpenShot চালাতে "
+"নিম্নলিখিত কমান্ডগুলি ব্যবহার করুন:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:227
+#: ../developers.rst:225
 msgid ""
 "This should launch the OpenShot user interface. Any changes you have made to"
 " the source code files (``*.py`` Python files, ``*.ui`` PyQt UI files, "
@@ -330,24 +429,87 @@ msgstr ""
 "লাইব্রেরিগুলি প্রয়োজন, এবং উপরের ধাপগুলিতে কিছু ভুল হলে, OpenShot সম্ভবত "
 "চালু হবে না।"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:233
+#: ../developers.rst:231
 msgid ""
-"If OpenShot launches at this point, congratulations! You now have a working "
-"local version of OpenShot, which is running off your local source code. Try "
-"making some changes to the source code and re-launch OpenShot... you should "
-"now see your changes!"
+"If you prefer to run without installing libopenshot, its build-tree Python "
+"bindings are under ``libopenshot/build/bindings/python``. Set ``PYTHONPATH``"
+" to that directory and make the matching native libraries available to the "
+"loader. Check ``openshot.__file__`` to confirm which build Python actually "
+"imported."
 msgstr ""
-"যদি এই মুহূর্তে OpenShot চালু হয়, অভিনন্দন! আপনার কাছে এখন একটি কার্যকরী "
-"লোকাল OpenShot সংস্করণ রয়েছে, যা আপনার লোকাল সোর্স কোড থেকে চলছে। সোর্স "
-"কোডে কিছু পরিবর্তন করে OpenShot পুনরায় চালু করার চেষ্টা করুন... এখন আপনি "
-"আপনার পরিবর্তনগুলি দেখতে পাবেন!"
+"যদি আপনি libopenshot ইনস্টল না করে চালাতে চান, তার বিল্ড-ট্রি Python "
+"বাইন্ডিংস ``libopenshot/build/bindings/python`` এর অধীনে থাকে। "
+"``PYTHONPATH`` সেই ডিরেক্টরিতে সেট করুন এবং মিল থাকা নেটিভ লাইব্রেরিগুলো "
+"লোডারের জন্য উপলব্ধ করুন। Python আসলে কোন বিল্ড ইম্পোর্ট করেছে তা নিশ্চিত "
+"করতে ``openshot.__file__`` পরীক্ষা করুন।"
 
-#: ../doc/developers.rst:241
+#: ../developers.rst:236
+msgid "Testing Changes"
+msgstr "পরিবর্তন পরীক্ষা"
+
+#: ../developers.rst:238
+msgid ""
+"From the ``openshot-qt`` checkout, using the same interpreter and library "
+"environment as the launch command:"
+msgstr ""
+"``openshot-qt`` চেকআউট থেকে, লঞ্চ কমান্ডের মতো একই ইন্টারপ্রেটার এবং "
+"লাইব্রেরি পরিবেশ ব্যবহার করে:"
+
+#: ../developers.rst:244
+msgid ""
+"For a focused change, run the relevant test module instead, for example "
+"``PYTHONPATH=\"src:$PYTHONPATH\" /usr/bin/python3 -m unittest "
+"tests.test_agent_cli.HelpTests``. Some tests need native libraries, optional"
+" dependencies, or a working GPU. Offscreen tests do not replace checking "
+"changed interactions in the editor. For engine changes, also run the "
+"libopenshot tests:"
+msgstr ""
+"একটি নির্দিষ্ট পরিবর্তনের জন্য, সংশ্লিষ্ট টেস্ট মডিউল চালান, যেমন "
+"``PYTHONPATH=\"src:$PYTHONPATH\" /usr/bin/python3 -m unittest "
+"tests.test_agent_cli.HelpTests``। কিছু টেস্টের জন্য নেটিভ লাইব্রেরি, ঐচ্ছিক "
+"নির্ভরতা, বা কাজ করা GPU প্রয়োজন। অফস্ক্রিন টেস্ট সম্পাদক-এ পরিবর্তিত "
+"ইন্টারঅ্যাকশন পরীক্ষা করার বিকল্প নয়। ইঞ্জিন পরিবর্তনের জন্য libopenshot "
+"টেস্টও চালান:"
+
+#: ../developers.rst:253
+msgid ""
+"Catch2 must be available when configuring libopenshot to build its tests. "
+"For GPU changes, compare CPU and Vulkan results and check transfers with GPU"
+" Inspector where applicable."
+msgstr ""
+"libopenshot এর টেস্ট বিল্ড করার সময় Catch2 উপলব্ধ থাকতে হবে। GPU পরিবর্তনের"
+" জন্য CPU এবং Vulkan ফলাফল তুলনা করুন এবং যেখানে প্রযোজ্য GPU Inspector "
+"দিয়ে ট্রান্সফার পরীক্ষা করুন।"
+
+#: ../developers.rst:257
+msgid "Building the User Guide"
+msgstr "ইউজার গাইড তৈরি করা"
+
+#: ../developers.rst:259
+msgid ""
+"Documentation-only changes do not need the video libraries. From ``openshot-"
+"qt``, install Sphinx and the theme dependencies in a Python environment, "
+"then build the English guide:"
+msgstr ""
+"শুধুমাত্র ডকুমেন্টেশন পরিবর্তনের জন্য ভিডিও লাইব্রেরি প্রয়োজন হয় না। "
+"``openshot-qt`` থেকে, একটি Python পরিবেশে Sphinx এবং থিম নির্ভরতা ইনস্টল "
+"করুন, তারপর ইংরেজি গাইড তৈরি করুন:"
+
+#: ../developers.rst:267
+msgid ""
+"Open ``doc/_build/html/index.html`` to review the result. Keep user-facing "
+"instructions clear and concise; translation updates and localized builds are"
+" described in ``doc/README.md``."
+msgstr ""
+"ফলাফল পর্যালোচনার জন্য ``doc/_build/html/index.html`` খুলুন। "
+"ব্যবহারকারী-সামনা নির্দেশনাগুলো স্পষ্ট এবং সংক্ষিপ্ত রাখুন; অনুবাদ আপডেট এবং"
+" স্থানীয়কৃত বিল্ডগুলি ``doc/README.md``-এ বর্ণিত।"
+
+#: ../developers.rst:273
 msgid "Command-Line Launch Options"
 msgstr "কমান্ড-লাইন লঞ্চ অপশনসমূহ"
 
-#: ../doc/developers.rst:243
+#: ../developers.rst:275
 msgid ""
 "For editing, animation, batch changes, and exports from a terminal or "
 "script, see :ref:`cli_ref`. Start with ``openshot-qt --cli intro`` (or "
@@ -359,7 +521,21 @@ msgstr ""
 "দিয়ে (অথবা সোর্স থেকে ``python3 src/launch.py --cli intro``)। প্রথমে "
 "``--cli`` রাখুন, তারপর সম্পাদনার কমান্ড এবং তার অপশনসমূহ।"
 
-#: ../doc/developers.rst:248
+#: ../developers.rst:280
+msgid ""
+"The CLI supports shared GUI/headless sessions, graceful ``session close``, "
+"portable copies with ``project collect``, and runtime-checked export encoder"
+" selection. For review, choose timeline summaries, zoomed waveform views, "
+"contact sheets, exact frame previews, or rendered video as appropriate; the "
+"CLI guide covers timing conventions and examples."
+msgstr ""
+"CLI শেয়ার্ড GUI/হেডলেস সেশন, সুন্দরভাবে ``session close``, ``project "
+"collect`` দিয়ে পোর্টেবল কপি, এবং রানটাইম-পরীক্ষিত এক্সপোর্ট এনকোডার "
+"নির্বাচন সমর্থন করে। পর্যালোচনার জন্য, টাইমলাইন সারাংশ, জুম করা ওয়েভফর্ম "
+"ভিউ, কন্টাক্ট শীট, সঠিক ফ্রেম প্রিভিউ, বা রেন্ডার করা ভিডিও নির্বাচন করুন; "
+"CLI গাইডে সময় নির্ধারণের নিয়ম এবং উদাহরণ রয়েছে।"
+
+#: ../developers.rst:286
 msgid ""
 "The launch options below work with the installed OpenShot application, "
 "including ``openshot-qt-cmd.exe`` on Windows for visible terminal output. "
@@ -375,33 +551,33 @@ msgstr ""
 "পরিবর্তে ``python3 src/launch.py`` ব্যবহার করুন। OpenShot-এ খুলতে চান এমন "
 "ফাইল পাথের আগে অপশনগুলো রাখুন।"
 
-#: ../doc/developers.rst:255
+#: ../developers.rst:293
 msgid "OpenShot command-line options"
 msgstr "OpenShot কমান্ড-লাইন বিকল্পসমূহ"
 
-#: ../doc/developers.rst:259
+#: ../developers.rst:297
 msgid "Option"
 msgstr "বিকল্প"
 
-#: ../doc/developers.rst:260
+#: ../developers.rst:298
 msgid "What it does"
 msgstr "এটি কী করে"
 
-#: ../doc/developers.rst:261
+#: ../developers.rst:299
 msgid "``--cli``"
 msgstr "``--cli``"
 
-#: ../doc/developers.rst:262
+#: ../developers.rst:300
 msgid "Enter the :ref:`cli_ref`. Use ``--cli help`` for editing commands."
 msgstr ""
 ":ref:`cli_ref` প্রবেশ করুন। সম্পাদনার কমান্ডের জন্য ``--cli help`` ব্যবহার "
 "করুন।"
 
-#: ../doc/developers.rst:263
+#: ../developers.rst:301
 msgid "``-h``, ``--help``"
 msgstr "``-h``, ``--help``"
 
-#: ../doc/developers.rst:264
+#: ../developers.rst:302
 msgid ""
 "Show application launch options and exit. Use ``--cli help`` for editing "
 "commands."
@@ -409,19 +585,19 @@ msgstr ""
 "অ্যাপ্লিকেশন লঞ্চ অপশন দেখান এবং প্রস্থান করুন। সম্পাদনার কমান্ডের জন্য "
 "``--cli help`` ব্যবহার করুন।"
 
-#: ../doc/developers.rst:265
+#: ../developers.rst:303
 msgid "``-V``, ``--version``"
 msgstr "``-V``, ``--version``"
 
-#: ../doc/developers.rst:266
+#: ../developers.rst:304
 msgid "Print the OpenShot version and exit."
 msgstr "OpenShot সংস্করণ প্রদর্শন করুন এবং প্রস্থান করুন।"
 
-#: ../doc/developers.rst:267
+#: ../developers.rst:305
 msgid "``-l CODE``, ``--lang CODE``"
 msgstr "``-l CODE``, ``--lang CODE``"
 
-#: ../doc/developers.rst:268
+#: ../developers.rst:306
 msgid ""
 "Use the chosen interface language for this launch. The code must be one of "
 "those shown by ``--list-languages``."
@@ -429,19 +605,19 @@ msgstr ""
 "এই লঞ্চের জন্য নির্বাচিত ইন্টারফেস ভাষা ব্যবহার করুন। কোডটি অবশ্যই ``--list-"
 "languages`` দ্বারা প্রদর্শিত ভাষাগুলির একটি হতে হবে।"
 
-#: ../doc/developers.rst:270
+#: ../developers.rst:308
 msgid "``--list-languages``"
 msgstr "``--list-languages``"
 
-#: ../doc/developers.rst:271
+#: ../developers.rst:309
 msgid "List supported language codes and exit."
 msgstr "সমর্থিত ভাষার কোডগুলি তালিকাভুক্ত করুন এবং প্রস্থান করুন।"
 
-#: ../doc/developers.rst:272
+#: ../developers.rst:310
 msgid "``--path FOLDER``"
 msgstr "``--path FOLDER``"
 
-#: ../doc/developers.rst:273
+#: ../developers.rst:311
 msgid ""
 "Add a folder to the Python module search path. You can repeat this option to"
 " add more than one folder."
@@ -449,11 +625,11 @@ msgstr ""
 "Python মডিউল অনুসন্ধান পথে একটি ফোল্ডার যোগ করুন। একাধিক ফোল্ডার যোগ করতে এই"
 " বিকল্পটি পুনরাবৃত্তি করতে পারেন।"
 
-#: ../doc/developers.rst:275
+#: ../developers.rst:313
 msgid "``--feedback-preview``"
 msgstr "``--feedback-preview``"
 
-#: ../doc/developers.rst:276
+#: ../developers.rst:314
 msgid ""
 "Show the feedback notice on launch without marking the invitation as shown "
 "in saved settings."
@@ -461,78 +637,78 @@ msgstr ""
 "লঞ্চের সময় ফিডব্যাক নোটিশ দেখান, কিন্তু সংরক্ষিত সেটিংসে আমন্ত্রণ প্রদর্শিত"
 " হিসেবে চিহ্নিত করবেন না।"
 
-#: ../doc/developers.rst:278
+#: ../developers.rst:316
 msgid "``--update-preview``"
 msgstr "``--update-preview``"
 
-#: ../doc/developers.rst:279
+#: ../developers.rst:317
 msgid ""
 "Show the update notice on launch. Both preview options can be used together."
 msgstr ""
 "লঞ্চের সময় আপডেট নোটিশ দেখান। উভয় প্রিভিউ বিকল্প একসাথে ব্যবহার করা যেতে "
 "পারে।"
 
-#: ../doc/developers.rst:280
+#: ../developers.rst:318
 msgid "``--test-models``"
 msgstr "``--test-models``"
 
-#: ../doc/developers.rst:281
+#: ../developers.rst:319
 msgid ""
 "Enable Qt's data model tester for development (requires Qt 5.11 or later)."
 msgstr ""
 "উন্নয়নের জন্য Qt এর ডেটা মডেল টেস্টার সক্রিয় করুন (Qt 5.11 বা পরবর্তী "
 "সংস্করণ প্রয়োজন)।"
 
-#: ../doc/developers.rst:282
+#: ../developers.rst:320
 msgid "``-d``, ``--debug``, ``--debug-ui``"
 msgstr "``-d``, ``--debug``, ``--debug-ui``"
 
-#: ../doc/developers.rst:283
+#: ../developers.rst:321
 msgid "Add detailed interface messages to its log file and the terminal."
 msgstr "এর লগ ফাইল এবং টার্মিনালে বিস্তারিত ইন্টারফেস বার্তা যোগ করুন।"
 
-#: ../doc/developers.rst:284
+#: ../developers.rst:322
 msgid "``--debug-engine``"
 msgstr "``--debug-engine``"
 
-#: ../doc/developers.rst:285
+#: ../developers.rst:323
 msgid ""
 "Add detailed video and audio engine messages to its log file and the "
 "terminal."
 msgstr ""
 "এর লগ ফাইল এবং টার্মিনালে বিস্তারিত ভিডিও এবং অডিও ইঞ্জিন বার্তা যোগ করুন।"
 
-#: ../doc/developers.rst:286
+#: ../developers.rst:324
 msgid "``--log-level LEVEL``"
 msgstr "``--log-level LEVEL``"
 
-#: ../doc/developers.rst:287
+#: ../developers.rst:325
 msgid ""
 "Set the logging level for both parts of OpenShot, in files and the terminal."
 msgstr ""
 "ফাইল এবং টার্মিনালে OpenShot এর উভয় অংশের জন্য লগিং স্তর নির্ধারণ করুন।"
 
-#: ../doc/developers.rst:288
+#: ../developers.rst:326
 msgid "``--log-file-level LEVEL``"
 msgstr "``--log-file-level LEVEL``"
 
-#: ../doc/developers.rst:289
+#: ../developers.rst:327
 msgid "Set the logging level in both log files."
 msgstr "উভয় লগ ফাইলে লগিং স্তর নির্ধারণ করুন।"
 
-#: ../doc/developers.rst:290
+#: ../developers.rst:328
 msgid "``--log-console-level LEVEL``"
 msgstr "``--log-console-level LEVEL``"
 
-#: ../doc/developers.rst:291
+#: ../developers.rst:329
 msgid "Set the logging level in the terminal for both parts of OpenShot."
 msgstr "টার্মিনালে OpenShot এর উভয় অংশের জন্য লগিং স্তর নির্ধারণ করুন।"
 
-#: ../doc/developers.rst:292
+#: ../developers.rst:330
 msgid "``--debug-file``"
 msgstr "``--debug-file``"
 
-#: ../doc/developers.rst:293
+#: ../developers.rst:331
 msgid ""
 "Add detailed interface messages to its log file only. This older option is "
 "accepted but is not shown by ``--help``."
@@ -540,11 +716,11 @@ msgstr ""
 "শুধুমাত্র এর লগ ফাইলে বিস্তারিত ইন্টারফেস বার্তা যোগ করুন। এই পুরানো "
 "বিকল্পটি গ্রহণযোগ্য কিন্তু ``--help`` দ্বারা প্রদর্শিত হয় না।"
 
-#: ../doc/developers.rst:295
+#: ../developers.rst:333
 msgid "``--debug-console``"
 msgstr "``--debug-console``"
 
-#: ../doc/developers.rst:296
+#: ../developers.rst:334
 msgid ""
 "Add detailed interface messages to the terminal only. This older option is "
 "accepted but is not shown by ``--help``."
@@ -552,11 +728,11 @@ msgstr ""
 "শুধুমাত্র টার্মিনালে বিস্তারিত ইন্টারফেস বার্তা যোগ করুন। এই পুরানো বিকল্পটি"
 " গ্রহণযোগ্য কিন্তু ``--help`` দ্বারা প্রদর্শিত হয় না।"
 
-#: ../doc/developers.rst:298
+#: ../developers.rst:336
 msgid "``PROJECT.osp`` or media file paths"
 msgstr "``PROJECT.osp`` অথবা মিডিয়া ফাইল পাথ"
 
-#: ../doc/developers.rst:299
+#: ../developers.rst:337
 msgid ""
 "Open a project when the first file path ends in ``.osp``. Otherwise, start a"
 " new project and import the supplied media files."
@@ -564,7 +740,7 @@ msgstr ""
 "যখন প্রথম ফাইল পাথ ``.osp`` দিয়ে শেষ হয় তখন একটি প্রকল্প খুলুন। অন্যথায়, "
 "একটি নতুন প্রকল্প শুরু করুন এবং সরবরাহকৃত মিডিয়া ফাইলগুলি আমদানি করুন।"
 
-#: ../doc/developers.rst:302
+#: ../developers.rst:340
 msgid ""
 "For ``LEVEL``, use ``debug``, ``info``, ``warning``, ``error``, "
 "``critical``, or ``off``. See :ref:`logging_ref` for log file locations, "
@@ -575,12 +751,12 @@ msgstr ""
 "বিকল্প নির্বাচন সম্পর্কে আরও জানতে :ref:`logging_ref` দেখুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:307
+#: ../developers.rst:345
 msgid "GitHub Issues"
 msgstr "GitHub সমস্যা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:308
+#: ../developers.rst:346
 msgid ""
 "Now that you have successfully compiled and launched OpenShot Video Editor "
 "from source code, be sure to check out our list of bug reports on GitHub: "
@@ -595,29 +771,232 @@ msgstr ""
 "উৎসাহিত করা হচ্ছে!"
 
 # Translated with gpt-4.1-mini
-#: ../doc/developers.rst:314
+#: ../developers.rst:352
 msgid "Share your Changes"
 msgstr "আপনার পরিবর্তনগুলি শেয়ার করুন"
 
-# Translated with gpt-4.1-mini
-#: ../doc/developers.rst:315
+#: ../developers.rst:353
 msgid ""
-"Once you have fixed a bug or added an amazing new feature, be sure to share "
-"it with the OpenShot team. Ideally, we can merge this into our main source "
-"code branch. The easiest way to share your changes is by creating a fork of "
-"our repo, pushing your changes back to GitHub, and creating a `Pull "
-"Request`_. A Pull Request lets the OpenShot team know you have changes ready"
-" to be merged. Then we can review things, give feedback, and hopefully merge"
-" your changes into the main branch."
+"Create a descriptive branch from ``develop`` in your fork, make your "
+"changes, and include relevant tests and documentation. See `CONTRIBUTING.md "
+"<https://github.com/OpenShot/openshot-qt/blob/develop/CONTRIBUTING.md>`_ for"
+" the contribution workflow. The easiest way to share your changes is by "
+"creating a fork of our repo, pushing your changes back to GitHub, and "
+"creating a `Pull Request`_. A Pull Request lets the OpenShot team know you "
+"have changes ready to be merged. Target the ``develop`` branch, explain what"
+" changed and why, link related issues, and address any failing checks."
 msgstr ""
-"যখন আপনি একটি বাগ ঠিক করেছেন বা একটি চমৎকার নতুন ফিচার যোগ করেছেন, তখন "
-"অবশ্যই এটি OpenShot টিমের সাথে শেয়ার করুন। আদর্শভাবে, আমরা এটি আমাদের "
-"প্রধান সোর্স কোড শাখায় মার্জ করতে পারি। আপনার পরিবর্তনগুলি শেয়ার করার "
-"সবচেয়ে সহজ উপায় হল আমাদের রিপোর একটি ফর্ক তৈরি করা, আপনার পরিবর্তনগুলি "
-"GitHub-এ পুশ করা, এবং একটি `Pull Request`_ তৈরি করা। একটি Pull Request "
-"OpenShot টিমকে জানায় যে আপনার পরিবর্তনগুলি মার্জ করার জন্য প্রস্তুত। তারপর "
-"আমরা বিষয়গুলি পর্যালোচনা করতে পারি, প্রতিক্রিয়া দিতে পারি, এবং আশা করি "
-"আপনার পরিবর্তনগুলি প্রধান শাখায় মার্জ করতে পারব।"
+"আপনার ফর্কে ``develop`` থেকে একটি বর্ণনামূলক ব্রাঞ্চ তৈরি করুন, আপনার "
+"পরিবর্তন করুন, এবং প্রাসঙ্গিক টেস্ট ও ডকুমেন্টেশন অন্তর্ভুক্ত করুন। অবদান "
+"প্রক্রিয়ার জন্য `CONTRIBUTING.md <https://github.com/OpenShot/openshot-"
+"qt/blob/develop/CONTRIBUTING.md>`_ দেখুন। আপনার পরিবর্তন শেয়ার করার সবচেয়ে"
+" সহজ উপায় হল আমাদের রিপো থেকে একটি ফর্ক তৈরি করা, আপনার পরিবর্তন GitHub-এ "
+"পুশ করা, এবং একটি `Pull Request`_ তৈরি করা। একটি Pull Request OpenShot টিমকে"
+" জানায় যে আপনার পরিবর্তন মার্জ করার জন্য প্রস্তুত। ``develop`` ব্রাঞ্চ "
+"লক্ষ্য করুন, কী পরিবর্তিত হয়েছে এবং কেন তা ব্যাখ্যা করুন, সংশ্লিষ্ট "
+"ইস্যুগুলোর লিঙ্ক দিন, এবং যেকোনো ব্যর্থ চেক সমাধান করুন।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot Video Editor has 3 main components, a Python & PyQt user interface "
+#~ "(:openshot-github:`openshot-qt`), a C++ audio library (:openshot-"
+#~ "github:`libopenshot-audio`) and a C++ video library (:openshot-"
+#~ "github:`libopenshot`). If you are not familiar with Python, PyQt, or C++, "
+#~ "those would be great topics to research and learn more about at this point."
+#~ msgstr ""
+#~ "OpenShot Video Editor-এর ৩টি প্রধান উপাদান রয়েছে: একটি Python ও PyQt ইউজার "
+#~ "ইন্টারফেস (:openshot-github:`openshot-qt`), একটি C++ অডিও লাইব্রেরি "
+#~ "(:openshot-github:`libopenshot-audio`) এবং একটি C++ ভিডিও লাইব্রেরি "
+#~ "(:openshot-github:`libopenshot`)। আপনি যদি Python, PyQt, বা C++ সম্পর্কে "
+#~ "পরিচিত না হন, তাহলে এই মুহূর্তে এগুলো নিয়ে গবেষণা করে আরও শিখা ভালো হবে।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "However, many bugs can be fixed and new features added with only Python "
+#~ "knowledge, since the C++ components are not involved in the user interface "
+#~ "at all. Python is an amazing language, and is super fun to learn, and is the"
+#~ " only prerequisite skill needed to become an OpenShot developer!"
+#~ msgstr ""
+#~ "তবে, অনেক বাগ শুধরানো এবং নতুন ফিচার যোগ করা যায় শুধুমাত্র Python জ্ঞান "
+#~ "দিয়ে, কারণ C++ উপাদানগুলো ইউজার ইন্টারফেসে সম্পৃক্ত নয়। Python একটি "
+#~ "অসাধারণ ভাষা, শেখার জন্য খুব মজার, এবং OpenShot ডেভেলপার হতে একমাত্র "
+#~ "প্রয়োজনীয় দক্ষতা!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The instructions that follow are for Ubuntu Linux, which is the easiest "
+#~ "environment to configure for OpenShot development. If you are using another "
+#~ "OS, I suggest running a virtual machine with Ubuntu LTS before continuing "
+#~ "any further."
+#~ msgstr ""
+#~ "নিম্নলিখিত নির্দেশনাগুলো Ubuntu Linux-এর জন্য, যা OpenShot ডেভেলপমেন্টের "
+#~ "জন্য সবচেয়ে সহজ পরিবেশ। আপনি যদি অন্য কোনো OS ব্যবহার করেন, তাহলে আমি "
+#~ "পরামর্শ দিবো Ubuntu LTS সহ একটি ভার্চুয়াল মেশিন চালিয়ে তারপর এগিয়ে "
+#~ "যাওয়ার।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you must use a Windows or Mac system for development, start by referring "
+#~ "to the build notes in the ``libopenshot`` wiki. Building the library with "
+#~ "all of its dependencies is the most challenging part of the process."
+#~ msgstr ""
+#~ "যদি ডেভেলপমেন্টের জন্য Windows বা Mac সিস্টেম ব্যবহার করতে হয়, তাহলে শুরু "
+#~ "করুন ``libopenshot`` উইকির বিল্ড নোট থেকে। সমস্ত ডিপেন্ডেন্সিসহ লাইব্রেরি "
+#~ "তৈরি করাই প্রক্রিয়ার সবচেয়ে চ্যালেঞ্জিং অংশ।"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Use git to clone our 3 repositories:"
+#~ msgstr "আমাদের ৩টি রিপোজিটরি ক্লোন করতে git ব্যবহার করুন:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "In order to actually compile or run OpenShot, we need to install some "
+#~ "dependencies on your system. The easiest way to accomplish this is with our "
+#~ "`Daily PPA <https://www.openshot.org/ppa/>`_. A PPA is an unofficial Ubuntu "
+#~ "repository, which has our software packages available to download and "
+#~ "install."
+#~ msgstr ""
+#~ "OpenShot কম্পাইল বা চালানোর জন্য আপনার সিস্টেমে কিছু ডিপেন্ডেন্সি ইনস্টল "
+#~ "করতে হবে। এটি করার সবচেয়ে সহজ উপায় হলো আমাদের `Daily PPA "
+#~ "<https://www.openshot.org/ppa/>`_ ব্যবহার করা। PPA হলো একটি আনঅফিশিয়াল "
+#~ "Ubuntu রিপোজিটরি, যেখানে আমাদের সফটওয়্যার প্যাকেজগুলো ডাউনলোড ও ইনস্টল করার"
+#~ " জন্য উপলব্ধ।"
+
+#~ msgid ""
+#~ "OpenShot supports PyQt5, PyQt6, and PySide6. libopenshot must be built "
+#~ "against the correct Qt version for the binding you are using (Qt5: PyQt5, "
+#~ "Qt6: PyQt6 or PySide6)."
+#~ msgstr ""
+#~ "OpenShot PyQt5, PyQt6, এবং PySide6 সমর্থন করে। libopenshot অবশ্যই আপনি যে "
+#~ "binding ব্যবহার করছেন তার জন্য সঠিক Qt সংস্করণের বিরুদ্ধে তৈরি হতে হবে (Qt5:"
+#~ " PyQt5, Qt6: PyQt6 বা PySide6)।"
+
+#~ msgid "For PySide6 (Qt6) bindings, install these packages:"
+#~ msgstr "PySide6 (Qt6) binding এর জন্য, এই প্যাকেজগুলি ইনস্টল করুন:"
+
+#~ msgid "For PyQt6, install these packages:"
+#~ msgstr "PyQt6 এর জন্য, এই প্যাকেজগুলি ইনস্টল করুন:"
+
+#~ msgid ""
+#~ "The PyQt6 runtime must provide ``QtCore``, ``QtGui``, ``QtWidgets``, "
+#~ "``QtSvg``, ``QtStateMachine``, and ``uic``. Some distributions split these "
+#~ "modules into separate packages. In particular, Ubuntu 24.04's "
+#~ "``python3-pyqt6`` package does not include ``QtStateMachine``. On that "
+#~ "release, use the PySide6 packages above or install the complete PyQt6 wheel "
+#~ "in a Python virtual environment:"
+#~ msgstr ""
+#~ "PyQt6 runtime অবশ্যই ``QtCore``, ``QtGui``, ``QtWidgets``, ``QtSvg``, "
+#~ "``QtStateMachine``, এবং ``uic`` প্রদান করতে হবে। কিছু ডিস্ট্রিবিউশন এই "
+#~ "মডিউলগুলো আলাদা প্যাকেজে ভাগ করে। বিশেষ করে, Ubuntu 24.04 এর "
+#~ "``python3-pyqt6`` প্যাকেজে ``QtStateMachine`` অন্তর্ভুক্ত নেই। সেই রিলিজে, "
+#~ "উপরের PySide6 প্যাকেজগুলি ব্যবহার করুন অথবা Python ভার্চুয়াল পরিবেশে "
+#~ "সম্পূর্ণ PyQt6 হুইল ইনস্টল করুন:"
+
+#~ msgid ""
+#~ "Verify the selected Qt binding and its required modules before launching "
+#~ "OpenShot:"
+#~ msgstr ""
+#~ "OpenShot চালু করার আগে নির্বাচিত Qt binding এবং এর প্রয়োজনীয় মডিউলগুলি "
+#~ "যাচাই করুন:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "At this point, you should have all 3 OpenShot components source code cloned "
+#~ "into local folders, the OpenShot daily PPA installed, and all of the "
+#~ "required development and runtime dependencies installed. This is a great "
+#~ "start, and we are now ready to start compiling some code!"
+#~ msgstr ""
+#~ "এই পর্যায়ে, আপনার কাছে OpenShot-এর ৩টি উপাদানের সোর্স কোড লোকাল ফোল্ডারে "
+#~ "ক্লোন করা, OpenShot ডেইলি PPA ইনস্টল করা, এবং সব প্রয়োজনীয় ডেভেলপমেন্ট ও "
+#~ "রানটাইম ডিপেন্ডেন্সি ইনস্টল করা থাকা উচিত। এটি একটি চমৎকার শুরু, এবং এখন "
+#~ "আমরা কোড কম্পাইল করা শুরু করতে প্রস্তুত!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Essentially, we are switching to the ``libopenshot-audio/build`` folder, "
+#~ "then running ``cmake ..`` on the parent folder. This finds dependencies and "
+#~ "creates all the needed Makefiles used to compile this library. Then ``make``"
+#~ " uses those Makefiles to compile this library, and ``make install`` installs"
+#~ " them in the location we specified. If ``CMAKE_INSTALL_PREFIX`` isn't set, "
+#~ "the files will install to ``/usr/local/`` (by default) and ``make install`` "
+#~ "will require administrative privileges to run."
+#~ msgstr ""
+#~ "মূলত, আমরা ``libopenshot-audio/build`` ফোল্ডারে যাচ্ছি, তারপর প্যারেন্ট "
+#~ "ফোল্ডারে ``cmake ..`` চালাচ্ছি। এটি ডিপেন্ডেন্সি খুঁজে বের করে এবং এই "
+#~ "লাইব্রেরি কম্পাইল করার জন্য প্রয়োজনীয় সব Makefile তৈরি করে। এরপর ``make`` "
+#~ "সেই Makefile ব্যবহার করে লাইব্রেরি কম্পাইল করে, এবং ``make install`` "
+#~ "নির্দিষ্ট স্থানে ইনস্টল করে। যদি ``CMAKE_INSTALL_PREFIX`` সেট না থাকে, তাহলে"
+#~ " ফাইলগুলো ডিফল্টভাবে ``/usr/local/``-এ ইনস্টল হবে এবং ``make install`` "
+#~ "চালাতে প্রশাসনিক অনুমতি লাগবে।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Essentially, we are switching to the ``libopenshot/build`` folder, then "
+#~ "running ``cmake ..`` on the parent folder. This finds dependencies and "
+#~ "creates all the needed Makefiles used to compile this library. Then ``make``"
+#~ " uses those Makefiles to compile this library. Because we provided the "
+#~ "location of our compiled ``libopenshot-audio`` installation, that version of"
+#~ " the library will be used instead of the system version (if any)."
+#~ msgstr ""
+#~ "মূলত, আমরা ``libopenshot/build`` ফোল্ডারে যাচ্ছি, তারপর প্যারেন্ট ফোল্ডারে "
+#~ "``cmake ..`` চালাচ্ছি। এটি ডিপেন্ডেন্সি খুঁজে বের করে এবং এই লাইব্রেরি "
+#~ "কম্পাইল করার জন্য প্রয়োজনীয় সব Makefile তৈরি করে। এরপর ``make`` সেই "
+#~ "Makefile ব্যবহার করে লাইব্রেরি কম্পাইল করে। যেহেতু আমরা আমাদের কম্পাইল করা "
+#~ "``libopenshot-audio`` ইনস্টলেশনের অবস্থান দিয়েছি, তাই সিস্টেম ভার্সনের "
+#~ "পরিবর্তে সেই ভার্সন ব্যবহার হবে (যদি থাকে)।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "We don't install our ``libopenshot`` after building, because we don't need "
+#~ "to. For testing purposes, we can tell OpenShot to use ``libopenshot`` right "
+#~ "from our ``build`` directory."
+#~ msgstr ""
+#~ "আমরা বিল্ড করার পর আমাদের ``libopenshot`` ইনস্টল করি না, কারণ প্রয়োজন নেই। "
+#~ "টেস্টিংয়ের জন্য, আমরা OpenShot-কে বলতে পারি যে এটি সরাসরি আমাদের ``build`` "
+#~ "ডিরেক্টরি থেকে ``libopenshot`` ব্যবহার করুক।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "This is our main PyQt Python application. Because it is written in Python, "
+#~ "it does not require any compiling to run. To launch OpenShot from the source"
+#~ " code with our newly-built ``libopenshot-audio`` and ``libopenshot`` "
+#~ "libraries, use the following commands:"
+#~ msgstr ""
+#~ "এটি আমাদের প্রধান PyQt Python অ্যাপ্লিকেশন। যেহেতু এটি Python-এ লেখা, তাই "
+#~ "চালানোর জন্য কোনো কম্পাইলেশন প্রয়োজন হয় না। সোর্স কোড থেকে OpenShot চালাতে"
+#~ " আমাদের নতুন কম্পাইল করা ``libopenshot-audio`` এবং ``libopenshot`` লাইব্রেরি"
+#~ " ব্যবহার করে নিচের কমান্ডগুলো ব্যবহার করুন:"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If OpenShot launches at this point, congratulations! You now have a working "
+#~ "local version of OpenShot, which is running off your local source code. Try "
+#~ "making some changes to the source code and re-launch OpenShot... you should "
+#~ "now see your changes!"
+#~ msgstr ""
+#~ "যদি এই মুহূর্তে OpenShot চালু হয়, অভিনন্দন! আপনার কাছে এখন একটি কার্যকরী "
+#~ "লোকাল OpenShot সংস্করণ রয়েছে, যা আপনার লোকাল সোর্স কোড থেকে চলছে। সোর্স "
+#~ "কোডে কিছু পরিবর্তন করে OpenShot পুনরায় চালু করার চেষ্টা করুন... এখন আপনি "
+#~ "আপনার পরিবর্তনগুলি দেখতে পাবেন!"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Once you have fixed a bug or added an amazing new feature, be sure to share "
+#~ "it with the OpenShot team. Ideally, we can merge this into our main source "
+#~ "code branch. The easiest way to share your changes is by creating a fork of "
+#~ "our repo, pushing your changes back to GitHub, and creating a `Pull "
+#~ "Request`_. A Pull Request lets the OpenShot team know you have changes ready"
+#~ " to be merged. Then we can review things, give feedback, and hopefully merge"
+#~ " your changes into the main branch."
+#~ msgstr ""
+#~ "যখন আপনি একটি বাগ ঠিক করেছেন বা একটি চমৎকার নতুন ফিচার যোগ করেছেন, তখন "
+#~ "অবশ্যই এটি OpenShot টিমের সাথে শেয়ার করুন। আদর্শভাবে, আমরা এটি আমাদের "
+#~ "প্রধান সোর্স কোড শাখায় মার্জ করতে পারি। আপনার পরিবর্তনগুলি শেয়ার করার "
+#~ "সবচেয়ে সহজ উপায় হল আমাদের রিপোর একটি ফর্ক তৈরি করা, আপনার পরিবর্তনগুলি "
+#~ "GitHub-এ পুশ করা, এবং একটি `Pull Request`_ তৈরি করা। একটি Pull Request "
+#~ "OpenShot টিমকে জানায় যে আপনার পরিবর্তনগুলি মার্জ করার জন্য প্রস্তুত। তারপর "
+#~ "আমরা বিষয়গুলি পর্যালোচনা করতে পারি, প্রতিক্রিয়া দিতে পারি, এবং আশা করি "
+#~ "আপনার পরিবর্তনগুলি প্রধান শাখায় মার্জ করতে পারব।"
 
 #~ msgid "Command-Line Options"
 #~ msgstr "কমান্ড-লাইন বিকল্পসমূহ"

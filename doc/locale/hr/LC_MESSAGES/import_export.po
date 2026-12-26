@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,34 +18,88 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:21
+#: ../import_export.rst:21
 msgid "Import & Export"
 msgstr "Uvoz i izvoz"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:23
+#: ../import_export.rst:23
 msgid ""
-"Video editing projects (including tracks, clips, and keyframes) can be "
-"**imported** and **exported** from OpenShot Video Editor in widely supported"
-" formats (**EDL**: Edit Decision Lists, and **XML**: Final Cut Pro format). "
-"For example, if you start editing a video in a different program (Adobe "
-"Premier, Final Cut Pro, etc...), but later need to move all your edits to "
-"OpenShot (or vice versa)."
+"Use **EDL** or **Final Cut Pro XML** to move edits between OpenShot and "
+"another video editor. These files describe clip placement, trims, and "
+"supported keyframes; they do not contain your media or preserve every "
+"editing feature. Keep an :guilabel:`OpenShot Project (*.osp)` copy for "
+"continued editing in OpenShot."
 msgstr ""
-"Projekte video montaže (uključujući staze, isječke i ključne okvire) moguće "
-"je **uvoziti** i **izvoziti** iz OpenShot Video Editora u široko podržanim "
-"formatima (**EDL**: Liste odluka o montaži, i **XML**: Final Cut Pro "
-"format). Na primjer, ako započnete montažu videa u drugom programu (Adobe "
-"Premiere, Final Cut Pro, itd...), ali kasnije trebate premjestiti sve svoje "
-"izmjene u OpenShot (ili obrnuto)."
+"Koristite **EDL** ili **Final Cut Pro XML** za prijenos uređivanja između "
+"OpenShota i drugog video uređivača. Ove datoteke opisuju pozicioniranje "
+"isječaka, rezove i podržane ključne okvire; ne sadrže vaše medijske datoteke"
+" niti čuvaju sve značajke uređivanja. Sačuvajte kopiju :guilabel:`OpenShot "
+"Project (*.osp)` za daljnje uređivanje u OpenShotu."
+
+#: ../import_export.rst:27
+msgid ""
+"For importing video, audio, or images, see :ref:`import_files_ref`. To "
+"render a finished video, audio file, or image sequence, see :doc:`export`."
+msgstr ""
+"Za uvoz videozapisa, zvuka ili slika pogledajte :ref:`import_files_ref`. Za "
+"izvoz gotovog videozapisa, audio datoteke ili sekvence slika pogledajte "
+":doc:`export`."
+
+#: ../import_export.rst:31
+msgid "Transfer a Timeline"
+msgstr "Prenesi vremensku liniju"
+
+#: ../import_export.rst:33
+msgid ""
+"Save your project. Before importing, choose a project profile matching the "
+"source timeline's frame rate and dimensions; import uses the current project"
+" settings to interpret timing and placement."
+msgstr ""
+"Spremite svoj projekt. Prije uvoza odaberite profil projekta koji odgovara "
+"brzini kadrova i dimenzijama izvornog vremenskog okvira; uvoz koristi "
+"trenutne postavke projekta za tumačenje vremena i pozicioniranja."
+
+#: ../import_export.rst:35
+msgid ""
+"Choose :guilabel:`File → Import Project` or :guilabel:`File → Export "
+"Project`, then choose **EDL** or **XML (Final Cut Pro)**. Import adds tracks"
+" to the current project; start a new project if you want a separate "
+"timeline."
+msgstr ""
+"Odaberite :guilabel:`Datoteka → Uvezi projekt` ili :guilabel:`Datoteka → "
+"Izvezi projekt`, zatim odaberite **EDL** ili **XML (Final Cut Pro)**. Uvoz "
+"dodaje zapise u trenutni projekt; započnite novi projekt ako želite zasebnu "
+"vremensku liniju."
+
+#: ../import_export.rst:37
+msgid ""
+"Keep the original media available. The interchange file references media "
+"paths rather than copying files. If prompted for missing media, locate the "
+"original files."
+msgstr ""
+"Ostavite izvornu medijsku datoteku dostupnom. Datoteka za razmjenu "
+"referencira putove do medija umjesto da kopira datoteke. Ako se zatraži "
+"nedostajući medij, pronađite izvorne datoteke."
+
+#: ../import_export.rst:39
+msgid ""
+"Review the imported timeline, especially timing, audio, and animated "
+"properties. Transitions, effects, text, and speed changes may need "
+"rebuilding in the other editor. Render those sections first if you need to "
+"preserve their finished appearance."
+msgstr ""
+"Pregledajte uvezenu vremensku liniju, posebno vrijeme, zvuk i animirana "
+"svojstva. Prijelazi, efekti, tekst i promjene brzine možda će trebati "
+"ponovno izgraditi u drugom uređivaču. Prvo renderirajte te dijelove ako "
+"želite sačuvati njihov gotov izgled."
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:29
+#: ../import_export.rst:44
 msgid "EDL (Edit Decision Lists)"
 msgstr "EDL (Liste odluka o montaži)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:30
+#: ../import_export.rst:45
 msgid ""
 "The following features are supported when importing and exporting an EDL "
 "file with OpenShot."
@@ -54,170 +108,162 @@ msgstr ""
 "OpenShot."
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:36
+#: ../import_export.rst:51
 msgid "EDL Option Name"
 msgstr "Naziv EDL opcije"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:36 ../doc/import_export.rst:122
+#: ../import_export.rst:51 ../import_export.rst:93
 msgid "Description"
 msgstr "Opis"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:38
+#: ../import_export.rst:53
 msgid "EDL Format"
 msgstr "EDL format"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:38
+#: ../import_export.rst:53
 msgid "CMX-3600 (a very widely supported variation)"
 msgstr "CMX-3600 (vrlo široko podržana varijanta)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:39
-msgid "Single Track"
-msgstr "Jedna staza"
+#: ../import_export.rst:54
+msgid "Tracks"
+msgstr "Zapisi"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:39
+#: ../import_export.rst:54
 msgid ""
-"Only a single track can be imported at a time (this is a limitation of the "
-"EDL format)"
+"Export writes one EDL file per nonempty track. Import each file separately "
+"to recreate several tracks."
 msgstr ""
-"Moguće je uvesti samo jednu stazu odjednom (ovo je ograničenje EDL formata)"
+"Izvoz zapisuje jednu EDL datoteku po svakom ne-praznom zapisu. Uvezite svaku"
+" datoteku zasebno za ponovno stvaranje više zapisa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:40
+#: ../import_export.rst:55
 msgid "Tape Name"
 msgstr "Naziv trake"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:40
-msgid "Only **AX** and **BL** tape names are currently supported in OpenShot"
-msgstr "Trenutno su u OpenShot podržani samo nazivi traka **AX** i **BL**"
+#: ../import_export.rst:55
+msgid ""
+"AX identifies media by default; other reel names are accepted. BL represents"
+" a gap."
+msgstr ""
+"AX prema zadanim postavkama identificira medije; prihvaćaju se i druga imena"
+" traka. BL predstavlja prazninu."
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:41
+#: ../import_export.rst:56
 msgid "Edits (V and A)"
 msgstr "Izmjene (V i A)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:41
+#: ../import_export.rst:56
 msgid "Only edits are currently supported (transitions are not yet supported)"
 msgstr "Trenutno su podržane samo izmjene (prijelazi još nisu podržani)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:42 ../doc/import_export.rst:127
+#: ../import_export.rst:57 ../import_export.rst:98
 msgid "Opacity"
 msgstr "Prozirnost"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:42 ../doc/import_export.rst:127
+#: ../import_export.rst:57 ../import_export.rst:98
 msgid "Opacity keyframes are supported"
 msgstr "Ključni okviri prozirnosti su podržani"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:43 ../doc/import_export.rst:128
+#: ../import_export.rst:58 ../import_export.rst:99
 msgid "Audio Levels"
 msgstr "Razine zvuka"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:43 ../doc/import_export.rst:128
+#: ../import_export.rst:58 ../import_export.rst:99
 msgid "Volume keyframes are supported"
 msgstr "Ključni okviri glasnoće su podržani"
 
+#: ../import_export.rst:59 ../import_export.rst:100
+msgid "Transforms"
+msgstr "Transformacije"
+
+#: ../import_export.rst:59
+msgid ""
+"Scale, location, rotation, and shear keyframes use OpenShot-specific "
+"comments. Other editors may ignore them."
+msgstr ""
+"Ključni okviri za skaliranje, položaj, rotaciju i iskrivljenje koriste "
+"komentare specifične za OpenShot. Drugi uređivači ih mogu zanemariti."
+
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:47
+#: ../import_export.rst:63
 msgid "Example EDL Output"
 msgstr "Primjer EDL izlaza"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:49
+#: ../import_export.rst:65
 msgid ""
-"OpenShot follows the CMX 3600 layout for event lines and uses comment lines "
-"(`* ...`) to carry keyframes. CMX 3600 does not define units or "
-"interpolation in comments, so our exporter adds readable values and "
-"interpolation names, and our importer is very forgiving: it accepts units "
-"with or without spaces, mixed case, optional interpolation tokens, and "
-"ignores unknown trailing text/reel tags to maximize compatibility."
+"This example is one track at **24 fps**, with a one-second gap followed by a"
+" two-second video clip with audio. The media file ``clip.mp4`` is beside the"
+" EDL file. OpenShot includes opacity, volume, and transform keyframes as "
+"comment lines; other editors may ignore these extensions."
 msgstr ""
-"OpenShot slijedi CMX 3600 raspored za linije događaja i koristi komentare "
-"(`* ...`) za nošenje ključnih okvira. CMX 3600 ne definira jedinice ili "
-"interpolaciju u komentarima, pa naš izvoznik dodaje čitljive vrijednosti i "
-"nazive interpolacije, a naš uvoznik je vrlo tolerant: prihvaća jedinice s "
-"razmacima ili bez njih, miješano pisanje, opcionalne interpolacijske oznake "
-"i ignorira nepoznate dodatne tekstove/oznake vrpci radi maksimalne "
-"kompatibilnosti."
+"Ovaj primjer prikazuje jedan zapis na **24 fps**, s jednom sekundom praznine"
+" nakon koje slijedi dvosekundni video isječak sa zvukom. Medijska datoteka "
+"``clip.mp4`` nalazi se uz EDL datoteku. OpenShot uključuje ključne okvire za"
+" neprozirnost, glasnoću i transformacije kao komentare; drugi uređivači mogu"
+" zanemariti ove dodatke."
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:109
+#: ../import_export.rst:84
 msgid "XML (Final Cut Pro format)"
 msgstr "XML (Final Cut Pro format)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:110
+#: ../import_export.rst:85
 msgid ""
-"The following features are supported when importing and exporting an XML "
-"file with OpenShot. This XML format is supported in many video editors (not "
-"just Final Cut Pro). In fact, most commercial video editors have some "
-"support for importing and exporting this same XML format."
+"OpenShot imports and exports legacy Final Cut Pro XML (**xmeml**); export "
+"writes version 4. Choose a compatible legacy XML option in the other editor."
+" Modern Final Cut Pro **FCPXML** (``*.fcpxml``) is a different format and is"
+" not supported. These import/export commands also do not support AAF or "
+"OpenTimelineIO files."
 msgstr ""
-"Sljedeće značajke su podržane prilikom uvoza i izvoza XML datoteke u "
-"OpenShot. Ovaj XML format podržan je u mnogim video editorima (ne samo u "
-"Final Cut Pro). Zapravo, većina komercijalnih video editora podržava uvoz i "
-"izvoz ovog istog XML formata."
+"OpenShot uvozi i izvozi naslijeđeni Final Cut Pro XML (**xmeml**); izvoz "
+"zapisuje verziju 4. U drugom uređivaču odaberite kompatibilnu opciju "
+"naslijeđenog XML-a. Moderni Final Cut Pro **FCPXML** (``*.fcpxml``) je "
+"drugačiji format i nije podržan. Ove naredbe za uvoz/izvoz također ne "
+"podržavaju AAF ili OpenTimelineIO datoteke."
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:114
-msgid ""
-"OpenShot uses the legacy Final Cut Pro XML Interchange Format (**xmeml**) "
-"from Final Cut Pro 7. Our exporter writes `<!DOCTYPE xmeml>` projects that "
-"follow the Final Cut Pro XML DTD v1.0, and is compatible with the v4 and v5 "
-"schema versions of that interchange format (the DTDs shipped with Final Cut "
-"Pro 7)."
-msgstr ""
-"OpenShot koristi naslijeđeni Final Cut Pro XML Interchange Format "
-"(**xmeml**) iz Final Cut Pro 7. Naš izvoznik piše `<!DOCTYPE xmeml>` "
-"projekte koji slijede Final Cut Pro XML DTD v1.0 i kompatibilni su s v4 i v5"
-" verzijama sheme tog formata razmjene (DTD-ovi isporučeni s Final Cut Pro "
-"7)."
-
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:122
+#: ../import_export.rst:93
 msgid "XML Option Name"
 msgstr "Naziv XML opcije"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:124
+#: ../import_export.rst:95
 msgid "XML Format"
 msgstr "XML format"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:124
-msgid ""
-"Final Cut Pro format (but most commercial video editors also support this "
-"format)"
+#: ../import_export.rst:95
+msgid "Legacy Final Cut Pro XML (xmeml), also supported by other editors"
 msgstr ""
-"Final Cut Pro format (ali većina komercijalnih video editora također "
-"podržava ovaj format)"
+"Naslijeđeni Final Cut Pro XML (xmeml), također podržan od strane drugih "
+"uređivača"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:125
+#: ../import_export.rst:96
 msgid "All Tracks"
 msgstr "Sve staze"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:125
+#: ../import_export.rst:96
 msgid "All video and audio tracks are supported"
 msgstr "Sve video i audio staze su podržane"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:126
+#: ../import_export.rst:97
 msgid "Edits"
 msgstr "Izmjene"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:126
+#: ../import_export.rst:97
 msgid ""
 "All clips on all tracks are supported (video, image, and audio files). "
 "Transitions are not yet supported."
@@ -225,7 +271,98 @@ msgstr ""
 "Svi isječci na svim stazama su podržani (video, slike i audio datoteke). "
 "Prijelazi još nisu podržani."
 
+#: ../import_export.rst:100
+msgid ""
+"Position, uniform scale, and rotation keyframes are supported. Separate X/Y "
+"scales are combined on export; shear is not transferred."
+msgstr ""
+"Podržani su ključni okviri za položaj, jedinstveno skaliranje i rotaciju. "
+"Odvojena X/Y skaliranja se kombiniraju pri izvozu; iskrivljenje se ne "
+"prenosi."
+
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:132
+#: ../import_export.rst:104
 msgid "Example XML Output (tree view)"
 msgstr "Primjer XML izlaza (prikaz stabla)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Video editing projects (including tracks, clips, and keyframes) can be "
+#~ "**imported** and **exported** from OpenShot Video Editor in widely supported"
+#~ " formats (**EDL**: Edit Decision Lists, and **XML**: Final Cut Pro format). "
+#~ "For example, if you start editing a video in a different program (Adobe "
+#~ "Premier, Final Cut Pro, etc...), but later need to move all your edits to "
+#~ "OpenShot (or vice versa)."
+#~ msgstr ""
+#~ "Projekte video montaže (uključujući staze, isječke i ključne okvire) moguće "
+#~ "je **uvoziti** i **izvoziti** iz OpenShot Video Editora u široko podržanim "
+#~ "formatima (**EDL**: Liste odluka o montaži, i **XML**: Final Cut Pro "
+#~ "format). Na primjer, ako započnete montažu videa u drugom programu (Adobe "
+#~ "Premiere, Final Cut Pro, itd...), ali kasnije trebate premjestiti sve svoje "
+#~ "izmjene u OpenShot (ili obrnuto)."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Single Track"
+#~ msgstr "Jedna staza"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Only a single track can be imported at a time (this is a limitation of the "
+#~ "EDL format)"
+#~ msgstr ""
+#~ "Moguće je uvesti samo jednu stazu odjednom (ovo je ograničenje EDL formata)"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Only **AX** and **BL** tape names are currently supported in OpenShot"
+#~ msgstr "Trenutno su u OpenShot podržani samo nazivi traka **AX** i **BL**"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot follows the CMX 3600 layout for event lines and uses comment lines "
+#~ "(`* ...`) to carry keyframes. CMX 3600 does not define units or "
+#~ "interpolation in comments, so our exporter adds readable values and "
+#~ "interpolation names, and our importer is very forgiving: it accepts units "
+#~ "with or without spaces, mixed case, optional interpolation tokens, and "
+#~ "ignores unknown trailing text/reel tags to maximize compatibility."
+#~ msgstr ""
+#~ "OpenShot slijedi CMX 3600 raspored za linije događaja i koristi komentare "
+#~ "(`* ...`) za nošenje ključnih okvira. CMX 3600 ne definira jedinice ili "
+#~ "interpolaciju u komentarima, pa naš izvoznik dodaje čitljive vrijednosti i "
+#~ "nazive interpolacije, a naš uvoznik je vrlo tolerant: prihvaća jedinice s "
+#~ "razmacima ili bez njih, miješano pisanje, opcionalne interpolacijske oznake "
+#~ "i ignorira nepoznate dodatne tekstove/oznake vrpci radi maksimalne "
+#~ "kompatibilnosti."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The following features are supported when importing and exporting an XML "
+#~ "file with OpenShot. This XML format is supported in many video editors (not "
+#~ "just Final Cut Pro). In fact, most commercial video editors have some "
+#~ "support for importing and exporting this same XML format."
+#~ msgstr ""
+#~ "Sljedeće značajke su podržane prilikom uvoza i izvoza XML datoteke u "
+#~ "OpenShot. Ovaj XML format podržan je u mnogim video editorima (ne samo u "
+#~ "Final Cut Pro). Zapravo, većina komercijalnih video editora podržava uvoz i "
+#~ "izvoz ovog istog XML formata."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot uses the legacy Final Cut Pro XML Interchange Format (**xmeml**) "
+#~ "from Final Cut Pro 7. Our exporter writes `<!DOCTYPE xmeml>` projects that "
+#~ "follow the Final Cut Pro XML DTD v1.0, and is compatible with the v4 and v5 "
+#~ "schema versions of that interchange format (the DTDs shipped with Final Cut "
+#~ "Pro 7)."
+#~ msgstr ""
+#~ "OpenShot koristi naslijeđeni Final Cut Pro XML Interchange Format "
+#~ "(**xmeml**) iz Final Cut Pro 7. Naš izvoznik piše `<!DOCTYPE xmeml>` "
+#~ "projekte koji slijede Final Cut Pro XML DTD v1.0 i kompatibilni su s v4 i v5"
+#~ " verzijama sheme tog formata razmjene (DTD-ovi isporučeni s Final Cut Pro "
+#~ "7)."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Final Cut Pro format (but most commercial video editors also support this "
+#~ "format)"
+#~ msgstr ""
+#~ "Final Cut Pro format (ali većina komercijalnih video editora također "
+#~ "podržava ovaj format)"

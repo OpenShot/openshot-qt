@@ -111,6 +111,92 @@ class TimelineHelperTests(unittest.TestCase):
         cls.humanity_theme_module = importlib.import_module("themes.humanity.styles")
         cls.cosmic_theme_module = importlib.import_module("themes.cosmic.styles")
 
+    def test_track_header_menu_takes_priority_over_scrolled_items(self):
+        base = self.qwidget_base_module.TimelineWidgetBase
+        track = types.SimpleNamespace(id="track", data={"number": 5})
+        clip = types.SimpleNamespace(id="clip")
+        transition = types.SimpleNamespace(id="transition")
+        timeline = types.SimpleNamespace(
+            ShowTrackMenu=MagicMock(), ShowClipMenu=MagicMock(),
+            ShowTransitionMenu=MagicMock(),
+        )
+        for scroll in (0, 500):
+            for item_type in ("clip", "transition"):
+                with self.subTest(scroll=scroll, item_type=item_type):
+                    timeline.ShowTrackMenu.reset_mock()
+                    timeline.ShowClipMenu.reset_mock()
+                    timeline.ShowTransitionMenu.reset_mock()
+                    rect = QRectF(120 - scroll, 40, 1000, 72)
+                    geometry = types.SimpleNamespace(
+                        ensure=lambda: None,
+                        iter_tracks=lambda: [(QRectF(0, 40, 1200, 72), track,
+                                              QRectF(0, 40, 120, 72))],
+                        iter_clips=lambda **kw: [(rect, clip, True)] if item_type == "clip" else [],
+                        iter_transitions=lambda **kw: [(rect, transition, True)] if item_type == "transition" else [],
+                    )
+                    helper = types.SimpleNamespace(
+                        geometry=geometry, win=types.SimpleNamespace(timeline=timeline),
+                        _playhead_hit=lambda pos: False, _marker_at=lambda pos: None,
+                        _is_timeline_content_pos=lambda pos: True,
+                    )
+                    with patch.object(self.qwidget_base_module, "show_menu_with_hover",
+                                      side_effect=lambda widget, callback, *args: callback(*args)):
+                        self.assertTrue(base._showContextMenu(helper, QPointF(60, 60)))
+                        timeline.ShowTrackMenu.assert_called_once_with("track")
+                        timeline.ShowClipMenu.assert_not_called()
+                        timeline.ShowTransitionMenu.assert_not_called()
+                        self.assertTrue(base._showContextMenu(helper, QPointF(200, 60)))
+                        if item_type == "clip":
+                            timeline.ShowClipMenu.assert_called_once_with("clip")
+                        else:
+                            timeline.ShowTransitionMenu.assert_called_once_with("transition")
+
+    def test_playhead_head_opens_playhead_menu_for_shipped_icons(self):
+        import re
+        base = self.qwidget_base_module.TimelineWidgetBase
+        playhead_mixin = importlib.import_module(
+            "windows.views.timeline_backend.qwidget.playhead").PlayheadMixin
+        for theme in ("cosmic", "humanity"):
+            with self.subTest(theme=theme):
+                svg_path = os.path.join(info.PATH, "themes", theme, "images", "playhead.svg")
+                with open(svg_path, encoding="utf-8") as stream:
+                    svg = stream.read()
+                icon_w = float(re.search(r'\swidth="([\d.]+)"', svg).group(1))
+                icon_h = float(re.search(r'\sheight="([\d.]+)"', svg).group(1))
+                timeline = types.SimpleNamespace(ShowPlayheadMenu=MagicMock())
+                helper = types.SimpleNamespace(
+                    # Shipped theme layout: icon drawn 20px below the ruler top.
+                    playhead_painter=types.SimpleNamespace(
+                        icon_pix=object(), icon_offset_x=-6, icon_offset_y=20,
+                        logical_size=lambda pix: (icon_w, icon_h)),
+                    h_scroll_offset=0.0, fps_float=30.0, current_frame=151,
+                    track_name_width=140, pixels_per_second=20.0,
+                    scroll_bar_thickness=10, ruler_height=39, width=lambda: 1000,
+                    geometry=types.SimpleNamespace(ensure=lambda: None),
+                    win=types.SimpleNamespace(timeline=timeline),
+                )
+                for name in ("_playhead_icon_rect", "_playhead_handle_rect", "_playhead_hit"):
+                    setattr(helper, name, types.MethodType(getattr(playhead_mixin, name), helper))
+
+                icon_rect = helper._playhead_icon_rect()
+                handle_rect = helper._playhead_handle_rect()
+                self.assertFalse(handle_rect.isNull())
+                self.assertEqual(handle_rect.left(), icon_rect.left())
+                self.assertEqual(handle_rect.top(), icon_rect.top())
+                self.assertLessEqual(handle_rect.bottom(), helper.ruler_height)
+                self.assertTrue(base._showContextMenu(helper, handle_rect.center()))
+                timeline.ShowPlayheadMenu.assert_called_once_with(5.0)
+
+                # At the timeline start, the half hidden by track headers is not a target.
+                helper.current_frame = 1
+                self.assertEqual(helper._playhead_handle_rect().left(), helper.track_name_width)
+                # No handle without a ruler or an icon.
+                helper.ruler_height = 0
+                self.assertTrue(helper._playhead_handle_rect().isNull())
+                helper.ruler_height = 39
+                helper.playhead_painter.icon_pix = None
+                self.assertTrue(helper._playhead_handle_rect().isNull())
+
     def test_project_resize_uses_pointer_delta_despite_scroll_changes(self):
         mixin = self.qwidget_clip_module.ClipInteractionMixin
         helper = types.SimpleNamespace(
@@ -349,6 +435,28 @@ class TimelineHelperTests(unittest.TestCase):
                         self.assertEqual(image.pixelColor(60 * scale, (viewport_height - 7) * scale), theme.playhead_color)
                         self.assertEqual(image.pixelColor(60 * scale, (viewport_height - 6) * scale).alpha(), 0)
                         self.assertEqual(image.pixelColor(60 * scale, (viewport_height - 1) * scale).alpha(), 0)
+
+    def test_playhead_shaft_has_uniform_device_pixel_width(self):
+        from windows.views.timeline_backend.paint.playhead import PlayheadPainter
+        for theme_class in (self.humanity_theme_module.HumanityDarkTimelineTheme,
+                            self.humanity_theme_module.RetroTimelineTheme,
+                            self.cosmic_theme_module.CosmicDuskTimelineTheme):
+            for scale in (1, 1.25, 1.5, 2):
+                for x in (60, 60.25, 60.5, 61):
+                    with self.subTest(theme=theme_class.__name__, scale=scale, x=x):
+                        widget = types.SimpleNamespace(theme=theme_class())
+                        image = QImage(int(120 * scale), int(320 * scale), QImage.Format_ARGB32)
+                        image.fill(Qt.transparent)
+                        painter = QPainter(image)
+                        painter.scale(scale, scale)
+                        PlayheadPainter(widget).paint_at(painter, x, 40, 120, 310, 39)
+                        painter.end()
+                        rows = [tuple(px for px in range(image.width())
+                                      if image.pixelColor(px, int(y * scale)).alpha())
+                                for y in (45, 100, 207, 209, 290)]
+                        self.assertTrue(rows[0])
+                        self.assertTrue(all(row == rows[0] for row in rows))
+                        self.assertEqual(len(rows[0]), round(2 * scale))
 
     def test_minimal_clip_and_transition_headers_stay_inside_short_rows(self):
         from qt_api import QFont
@@ -656,6 +764,14 @@ class TimelineHelperTests(unittest.TestCase):
                             actions = [a for a in menu.actions() if not a.isSeparator()]
                             labels = {a.text() for a in actions}
                             self.assertTrue({"Copy", "Properties", "Remove " + kind} <= labels)
+                            if kind == "Clip" and hasattr(openshot, "Distort"):
+                                motion = next(a.menu() for a in actions if a.text() == "Motion")
+                                zones = {a.text(): a.menu() for a in motion.actions() if a.menu()}
+                                for zone in ("In", "Out"):
+                                    names = {a.text() for a in zones[zone].actions()}
+                                    self.assertTrue({name + " " + zone for name in
+                                                     ("Lens Resolve", "Ribbon", "Wave")} <= names)
+                                self.assertIn("Wave Pass", {a.text() for a in zones["Emphasis"].actions()})
                             if kind != "Effect":
                                 self.assertTrue({"Cut", "Paste", "Slice"} <= labels)
                             for action in actions:
@@ -1040,6 +1156,7 @@ class TimelineHelperTests(unittest.TestCase):
 
         class Helper(qwidget_clip_module.ClipInteractionMixin):
             def __init__(self):
+                self._drag_scroll_timer = MagicMock()
                 self.dragging_items = []
                 self._drag_moved = True
                 self._collapse_selection_on_release = False
@@ -1104,12 +1221,18 @@ class TimelineHelperTests(unittest.TestCase):
                 end = float(data.get("end", start) or start)
                 return QRectF(position * 24.0, 0.0, max(0.0, end - start) * 24.0, 10.0)
 
-            def update_item_rect(self, item, rect):
-                self.updated_rects[item.id] = QRectF(rect)
+            def update_item_rects(self, rects):
+                self.updated_rects.update(rects)
 
         class Helper(qwidget_clip_module.ClipInteractionMixin):
             def __init__(self):
                 self._drag_commit_in_progress = False
+                self._drag_scroll_timer = MagicMock()
+                self.track_name_width = 0
+                self.scroll_bar_thickness = 0
+                self.width = lambda: 400
+                self.h_scroll_offset = 0
+                self._drag_start_scroll_offset = 0
                 self.dragging_items = []
                 self._drag_threshold_met = True
                 self._drag_press_pos = QPointF()
@@ -2925,6 +3048,25 @@ class TimelineHelperTests(unittest.TestCase):
             clip.data["time"]["Points"],
         )
 
+    def test_volume_levels_on_trimmed_clip_preserve_other_points_until_entire_clip(self):
+        helper = self.make_time_helper()
+        volume = {"Points": [{"co": {"X": x, "Y": 1.0}} for x in (1, 25, 49)]}
+        clip = types.SimpleNamespace(id="C1", data={"id": "C1", "start": 1.0, "end": 3.0, "volume": volume})
+        app = types.SimpleNamespace(project={"fps": {"num": 24, "den": 1}},
+                                    updates=types.SimpleNamespace(transaction_id=None))
+        with ExitStack() as stack:
+            stack.enter_context(patch.object(self.timeline_module.Clip, "get", return_value=clip))
+            stack.enter_context(patch.object(self.timeline_module, "get_app", return_value=app))
+            for position, level, expected in (
+                ("Start of Clip", 50, [(1, 1), (25, 0.5), (49, 1)]),
+                ("End of Clip", 0, [(1, 1), (25, 0.5), (49, 1), (73, 0)]),
+                ("Entire Clip", 120, [(1, 1.2)]),
+            ):
+                self.timeline_module.TimelineView.Volume_Triggered(
+                    helper, self.timeline_module.MenuVolume.LEVEL, [clip.id], position, level)
+                points = clip.data["volume"]["Points"]
+                self.assertEqual([(p["co"]["X"], round(p["co"]["Y"], 6)) for p in points], expected)
+
     def test_volume_triggered_refreshes_waveforms_for_visible_waveform_clips(self):
         helper = self.make_time_helper()
         clip = types.SimpleNamespace(
@@ -3082,6 +3224,34 @@ class TimelineHelperTests(unittest.TestCase):
         self.assertEqual(drag._dragging_keyframe["pending_seconds"], 3.0)
         self.assertEqual(drag._dragging_keyframe["pending_frame"], 121)
 
+    def test_group_drag_reuses_fixed_edges_until_playhead_changes(self):
+        from windows.views.timeline_backend.snap import SnapHelper
+
+        widget = types.SimpleNamespace(
+            drag_bbox=QRectF(100, 0, 60, 50), dragging_items=["C1"],
+            _drag_transaction_id="tx", _snap_ignore_ids={"C1"},
+            track_name_width=100, current_frame=1, pixels_per_second=100,
+        )
+        snap = SnapHelper(widget, types.SimpleNamespace(ensure=lambda: None, _view_context={}))
+        with patch.object(snap, "_project_duration", return_value=10), \
+                patch.object(snap, "_target_edges_px", return_value=[400, 200]) as edges:
+            self.assertAlmostEqual(snap.snap_dx(1.02), 1)
+            self.assertAlmostEqual(snap.snap_dx(2.37), 2.4)
+            self.assertEqual(edges.call_count, 1)
+            widget.current_frame = 2
+            snap.snap_dx(1)
+            self.assertEqual(edges.call_count, 2)
+
+    def test_small_group_commits_as_one_move(self):
+        helper = self.make_qwidget_finish_drag_helper()
+        helper.dragging_items = [types.SimpleNamespace(id=i, data={"id": i}) for i in range(12)]
+        transactions = []
+        helper.update_clip_data = lambda *args, **kwargs: transactions.append(helper._moving_transaction)
+        helper._finishClipDrag()
+        self.assertEqual(transactions, ["drag-tx-1"] * 12)
+        self.assertIsNone(helper._moving_transaction)
+        self.assertEqual(helper.changed_calls, 1)
+
     def test_keyframe_snapping_excludes_playhead_without_losing_coincident_targets(self):
         from windows.views.timeline_backend.snap import SnapHelper
 
@@ -3235,7 +3405,7 @@ class TimelineHelperTests(unittest.TestCase):
             with self.subTest(target=target):
                 pos = QPointF(50, 50)
                 helper = types.SimpleNamespace(
-                    enable_razor=False,
+                    enable_razor=False, track_name_width=0,
                     geometry=types.SimpleNamespace(
                         ensure=lambda: None,
                         timeline_handle_rect=lambda: QRectF(),
@@ -3436,6 +3606,198 @@ class TimelineHelperTests(unittest.TestCase):
         self.assertNotIn("_auto_transition", clip_payload)
         self.assertNotIn("_auto_direction", transition_payload)
 
+    def test_playback_follows_playhead_across_multiple_viewports(self):
+        from windows.views.timeline_backend.qwidget.playhead import PlayheadMixin
+
+        widget = types.SimpleNamespace(
+            dragging_playhead=False, mouse_dragging=False, current_frame=1,
+            fps_float=10, pixels_per_second=10, scrollbar_position=[0, 0.1, 1000, 100],
+            h_scroll_offset=0, _is_playing=lambda: True, update=MagicMock(),
+        )
+        centers = []
+
+        def center():
+            x = (widget.current_frame - 1) / widget.fps_float * widget.pixels_per_second
+            widget.h_scroll_offset = x - widget.scrollbar_position[3] / 2
+            centers.append(widget.current_frame)
+
+        widget.centerOnPlayhead = center
+        for frame in (1, 100, 101, 150, 151, 200, 201):
+            PlayheadMixin.update_playhead_pos(widget, frame)
+        self.assertEqual(centers, [101, 151, 201])
+
+    def test_manual_scroll_gestures_block_all_playback_centering_paths(self):
+        from windows.views.timeline_backend.qwidget.playhead import PlayheadMixin
+
+        for flag in ("_middle_panning", "scroll_bar_dragging", "v_scroll_bar_dragging"):
+            with self.subTest(gesture=flag):
+                widget = types.SimpleNamespace(
+                    win=types.SimpleNamespace(), dragging_playhead=False, mouse_dragging=False,
+                    current_frame=1, fps_float=10, pixels_per_second=10,
+                    scrollbar_position=[.3, .4, 1000, 100], h_scroll_offset=300,
+                    _is_playing=lambda: True, update=MagicMock(),
+                    _center_on_seconds=MagicMock(return_value=False), centerOnPlayhead=MagicMock())
+                setattr(widget, flag, True)
+                PlayheadMixin.centerOnPlayhead(widget)
+                widget._center_on_seconds.assert_not_called()
+                PlayheadMixin.update_playhead_pos(widget, 2)
+                self.assertEqual(widget.current_frame, 2)
+                widget.centerOnPlayhead.assert_not_called()
+                setattr(widget, flag, False)
+                PlayheadMixin.update_playhead_pos(widget, 3)
+                widget.centerOnPlayhead.assert_called_once_with()
+
+    def test_middle_pan_keeps_selected_viewport_after_release(self):
+        from windows.views.timeline_backend.qwidget.playhead import PlayheadMixin
+
+        helper = types.SimpleNamespace(
+            _middle_panning=True, mouse_dragging=True,
+            scrollbar_position=[.3, .4, 1000, 100], _middle_pan_scroll_start=[0, .1, 1000, 100],
+            _is_playing=lambda: True, _release_cursor=MagicMock())
+        helper.hold_playhead_follow_until_visible = lambda: PlayheadMixin.hold_playhead_follow_until_visible(helper)
+        self.qwidget_base_module.TimelineWidgetBase._finishMiddlePan(helper)
+        self.assertFalse(helper._middle_panning)
+        self.assertFalse(helper.mouse_dragging)
+        self.assertTrue(helper._playhead_follow_held)
+        helper.hold_playhead_follow_until_visible = MagicMock()
+        helper._middle_panning = True
+        helper._middle_pan_scroll_start = list(helper.scrollbar_position)
+        self.qwidget_base_module.TimelineWidgetBase._finishMiddlePan(helper)
+        helper.hold_playhead_follow_until_visible.assert_not_called()
+
+    def test_center_signal_does_not_move_view_while_slider_is_held(self):
+        from windows.views.timeline_backend.qwidget.playhead import PlayheadMixin
+
+        slider = types.SimpleNamespace(mouse_pressed=True, mouse_dragging=True)
+        widget = types.SimpleNamespace(
+            win=types.SimpleNamespace(sliderZoomWidget=slider), fps_float=30,
+            current_frame=3001, scrollbar_position=[0.1, 0.2, 1000, 100],
+            _center_on_seconds=MagicMock(return_value=False),
+        )
+        PlayheadMixin.centerOnPlayhead(widget)
+        widget._center_on_seconds.assert_not_called()
+        slider.mouse_pressed = slider.mouse_dragging = False
+        PlayheadMixin.centerOnPlayhead(widget)
+        widget._center_on_seconds.assert_called_once()
+
+    def test_playback_respects_zoom_slider_gesture_and_selected_viewport(self):
+        from windows.views.timeline_backend.qwidget.playhead import PlayheadMixin
+
+        slider = types.SimpleNamespace(mouse_pressed=True)
+        widget = types.SimpleNamespace(
+            win=types.SimpleNamespace(sliderZoomWidget=slider),
+            dragging_playhead=False, mouse_dragging=False, current_frame=1,
+            fps_float=10, pixels_per_second=10, scrollbar_position=[0.3, 0.4, 1000, 100],
+            h_scroll_offset=300, _is_playing=lambda: True, update=MagicMock(),
+            centerOnPlayhead=MagicMock(),
+        )
+
+        PlayheadMixin.update_playhead_pos(widget, 2)
+        self.assertEqual(widget.current_frame, 2)
+        widget.update.assert_called_once_with()
+        widget.centerOnPlayhead.assert_not_called()
+
+        PlayheadMixin.hold_playhead_follow_until_visible(widget)
+        slider.mouse_pressed = False
+        PlayheadMixin.update_playhead_pos(widget, 3)
+        PlayheadMixin.update_playhead_pos(widget, 301)
+        widget.centerOnPlayhead.assert_not_called()
+
+        PlayheadMixin.update_playhead_pos(widget, 401)
+        widget.centerOnPlayhead.assert_called_once_with()
+
+        widget.centerOnPlayhead.reset_mock()
+        PlayheadMixin.hold_playhead_follow_until_visible(widget)
+        PlayheadMixin.handle_play(widget)
+        PlayheadMixin.update_playhead_pos(widget, 402)
+        widget.centerOnPlayhead.assert_called_once_with()
+
+    def test_clip_drag_mouse_signal_converts_event_to_coordinates(self):
+        helper = self.make_qwidget_drag_move_helper()
+        helper._dragMove = MagicMock()
+        position = QPointF(210.5, 68.0)
+        event = types.SimpleNamespace(position=lambda: position, modifiers=lambda: Qt.ShiftModifier)
+
+        helper._drag_mouse_move(event)
+
+        helper._dragMove.assert_called_once_with(position, Qt.ShiftModifier)
+
+    def test_clip_drag_edge_timer_scrolls_without_another_mouse_event(self):
+        helper = self.make_qwidget_drag_move_helper()
+        helper._drag_pointer = (QPointF(399, 0), Qt.NoModifier)
+        helper._drag_scroll_delta = 10
+        helper.scrollbar_position = [0, 0.4, 1000, 400]
+        helper._dragMove = MagicMock()
+        helper.win = types.SimpleNamespace(TimelineScrolled=MagicMock())
+
+        def set_scroll_left(left):
+            helper.scrollbar_position[0] = left
+            helper.h_scroll_offset = left * 1000
+
+        helper.set_scroll_left = set_scroll_left
+        helper._scroll_clip_drag()
+        helper._scroll_clip_drag()
+        self.assertEqual(helper.h_scroll_offset, 20)
+        self.assertEqual(helper._dragMove.call_count, 2)
+
+    def test_group_drag_resorts_each_changed_index_once(self):
+        module = self.geometry_base_module
+        geometry = module.GeometryBase(None)
+
+        def entry(name, left):
+            return module._GeometryEntry(QRectF(left, 0, 10, 5), types.SimpleNamespace(id=name), True)
+
+        geometry.clip_entries = [entry("a", 0), entry("b", 10), entry("c", 20)]
+        geometry.transition_entries = [entry("t1", 0), entry("t2", 20)]
+        rects = {"a": QRectF(40, 0, 10, 5), "b": QRectF(50, 0, 10, 5),
+                 "t1": QRectF(40, 0, 10, 5)}
+        with patch.object(geometry, "_resort_clip_entries", wraps=geometry._resort_clip_entries) as clips, \
+                patch.object(geometry, "_resort_transition_entries", wraps=geometry._resort_transition_entries) as transitions:
+            geometry.update_item_rects(rects)
+            geometry.update_item_rects(rects)  # same snapped position
+            clips.assert_called_once()
+            transitions.assert_called_once()
+        self.assertEqual(geometry._clip_starts, [20, 40, 50])
+        self.assertEqual(geometry._clip_max_rights, [30, 50, 60])
+        self.assertEqual(geometry._transition_starts, [20, 40])
+        self.assertEqual(geometry._transition_max_rights, [30, 50])
+
+    def test_drag_moves_cached_keyframes_and_returns_to_origin(self):
+        helper = self.make_qwidget_drag_move_helper()
+        keys = self.make_qwidget_keyframe_position_helper()
+        keys.keyframe_painter = types.SimpleNamespace(size=8)
+        keys.pixels_per_second = helper.pixels_per_second
+        helper._keyframe_rect = keys._keyframe_rect
+        clip = types.SimpleNamespace(id="a", data={"position": 0, "layer": 1, "start": 0, "end": 5})
+        helper.dragging_items = [clip]
+        helper._drag_initial = {"a": {"position": 0, "index": 0, "position_frames": 0}}
+        marker = {"clip": clip, "seconds": 2.0}
+        helper._keyframe_markers = [marker]
+        helper._keyframes_dirty = False
+        for dx in (48, 0):
+            helper._keyframe_marker_offsets = (0, 0)
+            helper._dragMove(QPointF(dx, 0), Qt.NoModifier)
+            self.assertFalse(helper._keyframes_dirty)
+            self.assertIsNone(helper._keyframe_marker_offsets)
+            self.assertEqual(marker["clip_rect_timeline"].left(), dx)
+            self.assertEqual(marker["rect_timeline"].center().x(), dx + 48)
+
+    def test_group_move_commits_one_transaction_and_one_final_refresh(self):
+        helper = self.make_qwidget_finish_drag_helper()
+        helper.dragging_items = [
+            types.SimpleNamespace(id=str(i), data={"id": str(i), "position": i * 5, "layer": 3})
+            for i in range(100)
+        ]
+        app = types.SimpleNamespace(window=None, _tr=lambda s: s)
+        with patch("windows.import_progress.get_app", return_value=app):
+            helper._finishClipDrag()
+        self.assertEqual(len(helper.clip_updates), 100)
+        self.assertEqual({kw["transaction_id"] for _, kw in helper.clip_updates}, {"drag-tx-1"})
+        self.assertEqual([kw["ignore_refresh"] for _, kw in helper.clip_updates], [True] * 99 + [False])
+        self.assertEqual(helper.changed_calls, 1)
+        self.assertIsNone(helper._moving_transaction)
+        self.assertFalse(helper._drag_commit_in_progress)
+
     def test_qwidget_drag_move_preserves_shared_edge_alignment_for_off_frame_selection(self):
         helper = self.make_qwidget_drag_move_helper()
 
@@ -3617,6 +3979,42 @@ class TimelineHelperTests(unittest.TestCase):
         helper.hover_feedback = HoverFeedback(helper)
         helper._updateCursor = lambda pos: self.qwidget_base_module.TimelineWidgetBase._updateCursor(helper, pos)
         return helper
+
+    def test_visible_clip_and_transition_edges_still_trim_at_header_boundary(self):
+        for kind in ("clip", "transition"):
+            helper = self.make_hover_helper()
+            item = object()
+            rect = QRectF(100, 30, 80, 60)
+            helper.resize_handle_rect = QRectF(97, 20, 6, 220)
+            helper.geometry.items = [(rect, item, False, kind)]
+            helper._resize_targets_for_item = lambda *args: [item]
+            for x in (98, 100, 102):
+                with self.subTest(kind=kind, x=x):
+                    result = self.qwidget_base_module._resize_hit_at(helper, QPointF(x, 50))
+                    self.assertIsNotNone(result)
+                    self.assertIs(result[1], item)
+                    self.assertEqual(result[2], "left")
+
+    def test_scrolled_items_cannot_claim_fixed_track_header_cursor(self):
+        for kind in ("clip", "transition"):
+            helper = self.make_hover_helper()
+            item = object()
+            rect = QRectF(-30, 30, 100, 60)
+            helper.geometry.items = [(rect, item, False, kind)]
+            helper._resize_targets_for_item = lambda *args: [item]
+            helper._effect_icon_at = lambda pos: {"rect": rect}
+            helper._get_keyframe_at = lambda pos: {"rect": rect}
+            setattr(helper, "_%s_text_rects" % kind, [{"rect": rect, "open_menu": True}])
+            for x in (10, 30, 69, 70, 80):
+                with self.subTest(kind=kind, x=x):
+                    helper._updateCursor(QPointF(x, 50))
+                    self.assertIsNone(helper.hover_feedback.target)
+                    self.assertIsNone(self.qwidget_base_module._resize_hit_at(helper, QPointF(x, 50)))
+            menu = QRectF(5, 30, 45, 25)
+            helper.geometry.iter_tracks = lambda: [(menu, object(), menu)]
+            helper._track_menu_rect = lambda *args: menu
+            helper._updateCursor(menu.center())
+            self.assertEqual(helper.hover_feedback.target, ("menu", menu, "track"))
 
     def test_hover_menu_targets_and_repaint_only_on_change(self):
         for kind in ("clip", "transition", "track"):
@@ -3963,13 +4361,23 @@ class TimelineHelperTests(unittest.TestCase):
             for x in (109, 137, 203, 231):
                 self.assertIsNone(helper._item_resize_edge_at(rect, QPointF(x, 60)))
 
+    def test_tiny_clips_have_no_trim_targets_even_in_exterior_margin(self):
+        helper = self.make_hover_helper()
+        for width in (1, 5, 12, 23.9):
+            rect = QRectF(120, 30, width, 60)
+            helper.geometry.items = [(rect, object(), True, "clip")]
+            for x in (110, 120, rect.center().x(), rect.right(), rect.right() + 10):
+                with self.subTest(width=width, x=x):
+                    self.assertIsNone(helper._item_resize_edge_at(rect, QPointF(x, 60)))
+
     def test_resize_hitbox_preserves_narrow_clip_move_target(self):
         helper = self.make_hover_helper()
-        rect = QRectF(120, 30, 12, 60)
+        rect = QRectF(120, 30, 24, 60)
         helper.geometry.items = [(rect, object(), False, "clip")]
-        self.assertIsNone(helper._item_resize_edge_at(rect, rect.center()))
-        self.assertEqual(helper._item_resize_edge_at(rect, QPointF(123, 60)), "left")
-        self.assertEqual(helper._item_resize_edge_at(rect, QPointF(129, 60)), "right")
+        for x in (125, 132, 139):
+            self.assertIsNone(helper._item_resize_edge_at(rect, QPointF(x, 60)))
+        self.assertEqual(helper._item_resize_edge_at(rect, QPointF(124, 60)), "left")
+        self.assertEqual(helper._item_resize_edge_at(rect, QPointF(140, 60)), "right")
         self.assertEqual(helper._item_resize_edge_at(rect, QPointF(110, 60)), "left")
 
     def test_resize_hitbox_prefers_nearest_edge_in_small_gap(self):
@@ -4722,6 +5130,40 @@ class TimelineHelperTests(unittest.TestCase):
         self.assertFalse(helper._zoom_anchor_locked)
         self.assertFalse(helper.mouse_dragging)
         self.assertEqual(helper.viewport_reset_calls, 1)
+
+    def test_qwidget_pointer_snapshot_outlives_the_qt_event(self):
+        import qt_api
+        from qt_api import QEvent, QMouseEvent
+
+        event = QMouseEvent(
+            QEvent.MouseMove, QPointF(12.0, 40.0), Qt.LeftButton, Qt.LeftButton, Qt.ShiftModifier)
+        snapshot = self.qwidget_base_module._PointerSnapshot(event)
+
+        # Qt frees each event after its handler returns. A nested processEvents()
+        # during batch clip updates used to leave _last_event pointing at one.
+        _backend, sip_like = qt_api._load_sip_like()
+        sip_like.delete(event)
+
+        self.assertEqual(snapshot.position(), QPointF(12.0, 40.0))
+        self.assertEqual(snapshot.pos().x(), 12)
+        self.assertEqual(snapshot.button(), Qt.LeftButton)
+        self.assertEqual(snapshot.buttons(), Qt.LeftButton)
+        self.assertEqual(snapshot.modifiers(), Qt.ShiftModifier)
+
+    def test_qwidget_release_stores_a_snapshot_not_the_qt_event(self):
+        from qt_api import QEvent, QMouseEvent
+
+        helper, _event_cls, _wheel_event_cls = self.make_qwidget_ctrl_zoom_helper()
+        helper._ctrl_zooming = True
+        helper._ctrl_zoom_anchor_y = 120.0
+        release = QMouseEvent(
+            QEvent.MouseButtonRelease, QPointF(20.0, 100.0), Qt.MiddleButton, Qt.NoButton, Qt.NoModifier)
+
+        self.qwidget_base_module.TimelineWidgetBase.mouseReleaseEvent(helper, release)
+
+        self.assertIsNot(helper._last_event, release)
+        self.assertEqual(helper._last_event.position(), QPointF(20.0, 100.0))
+        self.assertEqual(helper._last_event.button(), Qt.MiddleButton)
 
     def test_qwidget_ctrl_wheel_zoom_preserves_viewport_anchor(self):
         helper, _event_cls, wheel_event_cls = self.make_qwidget_ctrl_zoom_helper()
@@ -7145,6 +7587,55 @@ class TimelineHelperTests(unittest.TestCase):
                     False,
                 )
 
+    def test_zoomed_out_subpixel_clips_paint_a_continuous_selected_track(self):
+        renderer = self.make_clip_painter()
+        clips = [(QRectF(5 + i * 0.5, 4, 0.5, 40),
+                  types.SimpleNamespace(id=str(i), data={"layer": 1}), i >= 550)
+                 for i in range(1100)]
+        widget = renderer.w
+        widget.track_name_width = widget.ruler_height = widget.scroll_bar_thickness = 0
+        widget.resize(560, 48)
+        widget.geometry = types.SimpleNamespace(iter_clips=lambda **kwargs: iter(clips))
+        widget._is_track_locked = lambda layer: False
+        image = QImage(560, 48, QImage.Format_ARGB32)
+        image.fill(0)
+        painter = QPainter(image)
+        try:
+            with patch.object(renderer, "_paint_strip", wraps=renderer._paint_strip) as draw:
+                renderer.paint(painter)
+                self.assertEqual(draw.call_count, 2)
+                self.assertEqual(clips[0][0].width(), 0.5)
+                self.assertEqual(renderer._thumbnail_visible_state[-1], ())
+        finally:
+            painter.end()
+        for x in range(5, 555):
+            pen = renderer.sel_pen if x >= 280 else renderer.clip_pen
+            self.assertEqual(image.pixelColor(x, 24), pen.color())
+        self.assertEqual(image.pixelColor(555, 24).alpha(), 0)
+
+    def test_overview_groups_split_at_gaps_and_follow_individual_moves(self):
+        renderer = self.make_clip_painter()
+        area = QRectF(0, 0, 100, 100)
+        clips = [(QRectF(x, y, 3, 40), types.SimpleNamespace(id=str(i), data={"layer": y}), False)
+                 for i, (x, y) in enumerate(((1, 0), (1, 50), (4, 0), (4, 50), (9, 0)))]
+        renderer.w.geometry = types.SimpleNamespace(iter_clips=lambda **kwargs: iter(clips))
+        self.assertEqual([r.width() for r, *_ in renderer._paint_items(area)], [6, 6, 3])
+        clips[2][0].moveLeft(5)
+        self.assertEqual([r.width() for r, *_ in renderer._paint_items(area)], [3, 6, 3, 3])
+
+    def test_tiny_selected_clip_context_menu_keeps_selection(self):
+        clip = types.SimpleNamespace(id="second")
+        geometry = MagicMock()
+        geometry.iter_clips.return_value = [(QRectF(3, 0, 3, 40), clip, True)]
+        widget = types.SimpleNamespace(
+            geometry=geometry, win=types.SimpleNamespace(timeline=MagicMock()),
+            _playhead_hit=lambda pos: False, _marker_at=lambda pos: None,
+            _is_timeline_content_pos=lambda pos: True, _select_timeline_item=MagicMock())
+        with patch.object(self.qwidget_base_module, "show_menu_with_hover") as menu:
+            self.assertTrue(self.qwidget_base_module.TimelineWidgetBase._showContextMenu(widget, QPointF(4, 20)))
+            menu.assert_called_once_with(widget, widget.win.timeline.ShowClipMenu, "second")
+        widget._select_timeline_item.assert_not_called()
+
     def test_clip_pixmap_preserves_partial_thumbnail_render_for_trim_freeze(self):
         painter = self.make_clip_painter(
             thumbnail_style="entire",
@@ -7257,6 +7748,131 @@ class TimelineHelperTests(unittest.TestCase):
             self.qwidget_base_module.TimelineWidgetBase.changed(helper, None)
 
         self.assertIn(("C1", 1), helper.clip_painter.thumb_cache)
+
+    def test_stopping_import_closes_pending_iterator(self):
+        from qt_api import QDialog, QTimer
+        from windows import import_progress
+
+        closed = []
+
+        def waiting():
+            try:
+                while True:
+                    yield None
+            finally:
+                closed.append(True)
+
+        class StopOnShow(QDialog):
+            def showEvent(self, event):
+                super().showEvent(event)
+                QTimer.singleShot(0, self.reject)
+
+        app = types.SimpleNamespace(window=None, _tr=lambda s: s)
+        with patch.object(import_progress, "get_app", return_value=app), \
+                patch.object(import_progress, "QDialog", StopOnShow):
+            self.assertFalse(import_progress.run_batch(waiting(), 100, "Import"))
+        self.assertEqual(closed, [True])
+
+    def test_large_url_drag_defers_import_until_drop(self):
+        base = self.qwidget_base_module.TimelineWidgetBase
+        self.assertIsNone(base._preimport_os_drop_urls(None, [object()] * 100))
+
+    def test_large_drop_shares_transaction_and_refreshes_once(self):
+        module = self.qwidget_base_module
+        app = types.SimpleNamespace(window=None, _tr=lambda s: s, updates=types.SimpleNamespace(actionHistory=[], redoHistory=[], transaction_id=None))
+        entries = [{"source_id": str(i), "layer": 3, "position": i * 2} for i in range(100)]
+        helper = MagicMock()
+        helper._drag_preview_items = entries
+        helper._drag_payload = {"transaction_id": "drop"}
+        transactions = []
+
+        def add(*args, **kwargs):
+            transactions.append(app.updates.transaction_id)
+            self.assertTrue(kwargs["ignore_refresh"])
+            return {}
+
+        helper.addClip.side_effect = add
+        with patch.object(module, "get_app", return_value=app), \
+                patch("windows.import_progress.get_app", return_value=app):
+            module.TimelineWidgetBase._finalize_drag_preview(helper)
+        self.assertEqual(transactions, ["drop"] * 100)
+        self.assertIsNone(app.updates.transaction_id)
+        self.assertFalse(helper._batch_adding)
+        helper.changed.assert_called_once_with(None)
+        self.assertEqual(helper.window.IgnoreUpdates.emit.call_count, 2)
+
+    def test_failed_bulk_drop_restores_preview_and_refreshes_partial_result(self):
+        module = self.qwidget_base_module
+        app = types.SimpleNamespace(window=None, _tr=lambda s: s, updates=types.SimpleNamespace(actionHistory=[], redoHistory=[], transaction_id="outer"))
+        helper = MagicMock()
+        helper._drag_preview_items = [{"source_id": str(i), "layer": 3} for i in range(16)]
+        helper._drag_payload = {"transaction_id": "drop"}
+        helper._reset_drag_preview.side_effect = lambda: module.TimelineWidgetBase._reset_drag_preview(helper)
+        helper.addClip.side_effect = [{}, RuntimeError("Invalid media")]
+        with patch.object(module, "get_app", return_value=app), \
+                patch("windows.import_progress.get_app", return_value=app), \
+                patch.object(module, "QMessageBox") as dialog:
+            module.TimelineWidgetBase._finalize_drag_preview(helper)
+        self.assertEqual(app.updates.transaction_id, "outer")
+        self.assertFalse(helper._batch_adding)
+        helper.window.IgnoreUpdates.emit.assert_called_with(False, False)
+        self.assertEqual(helper._drag_preview_items, [])
+        self.assertIsNone(helper._drag_payload)
+        helper._set_drag_preview_thumbnail_suspension.assert_called_once_with(False)
+        helper._update_project_duration.assert_called_once()
+        helper.changed.assert_called_once_with(None)
+        dialog.warning.assert_called_once()
+        self.assertIn("1 of 16", dialog.warning.call_args[0][2])
+
+    def test_quick_bulk_drop_snaps_before_scheduling_commit(self):
+        module = self.qwidget_base_module
+        helper = MagicMock()
+        helper._drag_preview_items = []
+        helper._event_seconds_track.return_value = (12.5, 3, 0)
+        event = MagicMock()
+        mime = event.mimeData.return_value
+        mime.html.return_value = "clip"
+        mime.text.return_value = json.dumps(list(range(16)))
+        with patch.object(module, "QTimer") as timer:
+            module.TimelineWidgetBase.dropEvent(helper, event)
+        helper._update_drag_preview_position.assert_called_once_with(12.5, 3)
+        timer.singleShot.assert_called_once_with(0, helper._finalize_drag_preview)
+
+    def test_drop_updates_stale_preview_from_final_mouse_position(self):
+        order = []
+        helper = types.SimpleNamespace(
+            _drag_preview_items=[{"position": 0.0}],
+            _event_seconds_track=lambda event: (12.5, 3, 0),
+            _update_drag_preview_position=lambda seconds, track: order.append((seconds, track)),
+            _finalize_drag_preview=lambda: order.append("commit"),
+        )
+        event = types.SimpleNamespace(accept=MagicMock())
+        self.qwidget_base_module.TimelineWidgetBase.dropEvent(helper, event)
+        self.assertEqual(order, [(12.5, 3), "commit"])
+
+    def test_drop_without_valid_coordinates_does_not_fall_back_to_time_zero(self):
+        mime = types.SimpleNamespace(html=lambda: "clip", text=lambda: '["emoji"]')
+        helper = types.SimpleNamespace(
+            _drag_preview_items=[], _event_seconds_track=lambda event: None,
+            _reset_drag_preview=MagicMock(), addClip=MagicMock(),
+        )
+        event = types.SimpleNamespace(accept=MagicMock(), ignore=MagicMock(), mimeData=lambda: mime)
+        self.qwidget_base_module.TimelineWidgetBase.dropEvent(helper, event)
+        helper.addClip.assert_not_called()
+        helper._reset_drag_preview.assert_called_once()
+        event.ignore.assert_called_once()
+
+    def test_drop_coordinates_refresh_geometry_before_using_scale(self):
+        helper = types.SimpleNamespace(
+            pixels_per_second=0, ruler_height=20, track_name_width=100,
+            track_list=[types.SimpleNamespace(data={"number": 3})],
+            rect=lambda: QRectF(0, 0, 800, 300), _viewport_offsets=lambda: (200, 0),
+            _track_index_at_viewport_y=lambda *args, **kwargs: 0,
+            _nearest_unlocked_track_index=lambda index: index,
+        )
+        helper.geometry = types.SimpleNamespace(ensure=lambda: setattr(helper, "pixels_per_second", 40))
+        event = types.SimpleNamespace(position=lambda: QPointF(500, 100))
+        self.assertEqual(self.qwidget_base_module.TimelineWidgetBase._event_seconds_track(helper, event), (15.0, 3, 0))
 
     def test_reset_drag_preview_invalidates_preview_clip_cache(self):
         invalidated = []
@@ -7656,6 +8272,26 @@ class TimelineHelperTests(unittest.TestCase):
         self.assertEqual(pasted, [([], [], {"position": 12.5, "track": 4})])
         self.assertIsNone(helper._context_menu_paste_data)
 
+    def test_paste_rejects_mixed_incomplete_batch_before_any_insertion(self):
+        from classes.query import Clip
+        valid, invalid = Clip(), Clip()
+        valid.id, invalid.id = "valid", "invalid"
+        valid.data = {"id": "valid", "position": 0, "start": 0, "end": 5,
+                      "layer": 1000000, "reader": {"type": "QtImageReader"}}
+        invalid.data = {"id": "invalid", "scale_x": {"Points": []}}
+        app = types.SimpleNamespace(clipboard=lambda: types.SimpleNamespace(mimeData=lambda: None),
+            updates=types.SimpleNamespace(transaction_id=None), _tr=lambda text: text)
+        helper = types.SimpleNamespace(get_uuid=lambda: "paste-test")
+        with patch.object(self.timeline_module.ClipboardManager, "from_mime", return_value=[valid, invalid]), \
+                patch.object(self.timeline_module, "get_app", return_value=app), \
+                patch.object(Clip, "save") as save, \
+                patch.object(self.timeline_module.QMessageBox, "warning") as warning:
+            self.timeline_module.TimelineView._handle_paste_callback(helper, [], [], {})
+            save.assert_not_called()
+            warning.assert_called_once()
+        self.assertEqual(valid.data["id"], "valid")
+        self.assertIsNone(app.updates.transaction_id)
+
     def test_handle_paste_callback_extends_project_duration_for_inserted_items(self):
         saved = []
         inserted_clip = None
@@ -7676,13 +8312,14 @@ class TimelineHelperTests(unittest.TestCase):
 
         inserted_clip = FakeClip(
             "C1",
-            {"id": "C1", "position": 5.0, "layer": 2, "start": 0.0, "end": 4.0},
+            {"id": "C1", "position": 5.0, "layer": 2, "start": 0.0, "end": 4.0, "reader": {"type": "QtImageReader"}},
         )
         inserted_clip.save = save_inserted_clip
         copied_objects = [inserted_clip]
         ensured_layers = []
         app = types.SimpleNamespace(
             clipboard=clipboard_stub,
+            project={"fps": {"num": 30, "den": 1}},
             updates=types.SimpleNamespace(transaction_id=None),
             window=types.SimpleNamespace(ensure_tracks_for_layers=lambda layers: ensured_layers.extend(layers)),
         )
@@ -7712,7 +8349,81 @@ class TimelineHelperTests(unittest.TestCase):
                 {"position": 20.0, "track": 4},
             )
 
-        self.assertEqual(saved, [{"id": "C1-copy", "position": 20.0, "layer": 4, "start": 0.0, "end": 4.0}])
+        self.assertEqual(saved, [{"id": "C1-copy", "position": 20.0, "layer": 4, "start": 0.0, "end": 4.0, "reader": {"type": "QtImageReader"}}])
+        self.assertEqual(ensured_layers, [4])
+        self.assertEqual(helper._extend_timeline_to_fit_items_calls, [True])
+        self.assertEqual(helper._select_inserted_paste_items_calls, [[("C1-copy", "clip")]])
+        self.assertIsNone(app.updates.transaction_id)
+
+    def test_handle_paste_callback_detaches_text_asset(self):
+        saved = []
+        inserted_clip = None
+
+        class FakeClip:
+            def __init__(self, clip_id, data):
+                self.id = clip_id
+                self.type = "copy"
+                self.data = data
+
+        def save_inserted_clip():
+            inserted_clip.id = "C1-copy"
+            inserted_clip.data["id"] = "C1-copy"
+            saved.append(copy.deepcopy(inserted_clip.data))
+
+        def clipboard_stub():
+            return types.SimpleNamespace(mimeData=object)
+
+        inserted_clip = FakeClip(
+            "C1",
+            {"id": "C1", "position": 5.0, "layer": 2, "start": 0.0, "end": 4.0,
+             "file_id": "original-text", "direct_text": {"text": "Copied words"},
+             "reader": {"type": "QtTextReader", "text_animation": {"font_size": [12, 24]}},
+             "text_font_size": [12, 24], "text_style_overrides": ["font_size"]},
+        )
+        inserted_clip.save = save_inserted_clip
+        copied_objects = [inserted_clip]
+        ensured_layers = []
+        app = types.SimpleNamespace(
+            clipboard=clipboard_stub,
+            project={"fps": {"num": 30, "den": 1}},
+            updates=types.SimpleNamespace(transaction_id=None),
+            window=types.SimpleNamespace(ensure_tracks_for_layers=lambda layers: ensured_layers.extend(layers)),
+        )
+        helper = types.SimpleNamespace(
+            get_uuid=lambda: "tx-paste-1",
+            _assign_new_effect_ids=lambda data: self.timeline_module.TimelineView._assign_new_effect_ids(helper, data),
+            _extend_timeline_to_fit_items_calls=[],
+            _select_inserted_paste_items_calls=[],
+        )
+        helper._extend_timeline_to_fit_items = lambda: helper._extend_timeline_to_fit_items_calls.append(True)
+        helper._select_inserted_paste_items = lambda items: helper._select_inserted_paste_items_calls.append(list(items))
+
+        with ExitStack() as stack:
+            stack.enter_context(
+                patch.object(
+                    self.timeline_module.ClipboardManager,
+                    "from_mime",
+                    return_value=copied_objects,
+                )
+            )
+            stack.enter_context(patch.object(self.timeline_module, "Clip", FakeClip))
+            stack.enter_context(patch.object(self.timeline_module, "get_app", return_value=app))
+            new_asset = stack.enter_context(patch.object(
+                self.timeline_module, "save_text_asset",
+                return_value=types.SimpleNamespace(id="independent-text")))
+            self.timeline_module.TimelineView._handle_paste_callback(
+                helper,
+                [],
+                [],
+                {"position": 20.0, "track": 4},
+            )
+
+        new_asset.assert_called_once_with({"text": "Copied words"})
+        self.assertEqual(saved[0]["file_id"], "independent-text")
+        self.assertEqual(saved[0]["reader"]["text_animation"], {"font_size": [12, 24]})
+        self.assertEqual(saved[0]["text_font_size"], [12, 24])
+        self.assertEqual(saved[0]["text_style_overrides"], ["font_size"])
+        self.assertEqual(saved[0]["position"], 20.0)
         self.assertEqual(ensured_layers, [4])
         self.assertEqual(helper._extend_timeline_to_fit_items_calls, [True])
         self.assertEqual(helper._select_inserted_paste_items_calls, [[("C1-copy", "clip")]])
@@ -7736,13 +8447,14 @@ class TimelineHelperTests(unittest.TestCase):
             return types.SimpleNamespace(mimeData=object)
 
         copied_objects = [
-            FakeClip("top", {"id": "top", "title": "top", "position": 5.0, "layer": 3000000, "start": 0.0, "end": 4.0}),
-            FakeClip("mid", {"id": "mid", "title": "mid", "position": 5.0, "layer": 2000000, "start": 0.0, "end": 4.0}),
-            FakeClip("bot", {"id": "bot", "title": "bot", "position": 5.0, "layer": 1000000, "start": 0.0, "end": 4.0}),
+            FakeClip("top", {"id": "top", "title": "top", "position": 5.0, "layer": 3000000, "start": 0.0, "end": 4.0, "reader": {"type": "QtImageReader"}}),
+            FakeClip("mid", {"id": "mid", "title": "mid", "position": 5.0, "layer": 2000000, "start": 0.0, "end": 4.0, "reader": {"type": "QtImageReader"}}),
+            FakeClip("bot", {"id": "bot", "title": "bot", "position": 5.0, "layer": 1000000, "start": 0.0, "end": 4.0, "reader": {"type": "QtImageReader"}}),
         ]
         ensured_layers = []
         app = types.SimpleNamespace(
             clipboard=clipboard_stub,
+            project={"fps": {"num": 30, "den": 1}},
             updates=types.SimpleNamespace(transaction_id=None),
             window=types.SimpleNamespace(
                 track_stack_from=lambda layer, count: [1000000, 500000, 250000][:count],

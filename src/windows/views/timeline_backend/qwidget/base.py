@@ -32,10 +32,12 @@ from functools import partial
 from types import SimpleNamespace
 
 import openshot
+from windows.import_progress import BULK_COUNT, run_timeline_add
 from qt_api import Qt, QRectF, QSize, QTimer, QPointF, QByteArray, pyqtSignal, pyqtSlot, QObject, QMetaMethod
 from qt_api import QtCore
 from qt_api import (
     QApplication,
+    QMessageBox,
     QPainter,
     QCursor,
     QIcon,
@@ -64,6 +66,7 @@ from ..snap import SnapHelper
 from ..theme import DEFAULT_THEME, TimelineTheme
 from ..state import TimelineStateMachine
 from windows.views.menu import StyledContextMenu
+from classes.keyframe_editing import is_keyframe_patch
 from classes.app import get_app
 from classes.info import PATH
 from classes.query import Clip, Transition, File
@@ -111,6 +114,46 @@ def _event_posf(event):
     return QPointF(event.pos())
 
 
+class _PointerSnapshot:
+    """Copy of the mouse event fields the timeline reads after its handler returns.
+
+    Qt frees a QMouseEvent once its handler returns, but the Python wrapper
+    survives. A nested processEvents() (batch clip updates) can deliver another
+    event mid-handler, so ``_last_event`` must never hold the Qt object itself.
+    """
+
+    __slots__ = ("_position", "_global_position", "_button", "_buttons", "_modifiers")
+
+    def __init__(self, event):
+        def read(name, default):
+            getter = getattr(event, name, None)
+            return getter() if callable(getter) else default
+
+        self._position = QPointF(_event_posf(event))
+        self._global_position = QPointF(read("globalPosition", QPointF()))
+        self._button = read("button", Qt.NoButton)
+        self._buttons = read("buttons", Qt.NoButton)
+        self._modifiers = read("modifiers", Qt.NoModifier)
+
+    def position(self):
+        return QPointF(self._position)
+
+    def pos(self):
+        return self._position.toPoint()
+
+    def globalPosition(self):
+        return QPointF(self._global_position)
+
+    def button(self):
+        return self._button
+
+    def buttons(self):
+        return self._buttons
+
+    def modifiers(self):
+        return self._modifiers
+
+
 class _ConditionalTransition(QtCore.QSignalTransition):
     def __init__(self, sender, signal_bytes, source_state, target_state, condition):
         """Create a QSignalTransition that evaluates a condition before firing."""
@@ -142,6 +185,12 @@ def _resize_hit_at(widget, pos):
     for rect, item, _selected, kind in widget.geometry.iter_items(reverse=True):
         edge = widget._item_resize_edge_at(rect, pos)
         if edge:
+            header = getattr(widget, "track_name_width", 0)
+            edge_x = rect.left() if edge == "left" else rect.right()
+            if edge_x < header:
+                continue
+            if pos.x() < header and not getattr(widget, "resize_handle_rect", QRectF()).contains(pos):
+                continue
             targets = widget._resize_targets_for_item(item, edge)
             if targets:
                 return rect, item, edge, kind, targets
@@ -211,6 +260,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         self._panel_heights = {}
         self._panel_refresh_signature = None
         self._panel_selected_keyframes = {}
+        self._selected_keyframe_keys = set()
         self._panel_box_track = None
         self._panel_box_bounds = QRectF()
         self._panel_press_info = None
@@ -230,6 +280,10 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         self._vscroll_timer = QTimer(self)
         self._vscroll_timer.setSingleShot(True)
         self._vscroll_timer.timeout.connect(self._flush_pending_vertical_scroll)
+
+        self._drag_scroll_timer = QTimer(self)
+        self._drag_scroll_timer.setInterval(16)
+        self._drag_scroll_timer.timeout.connect(self._scroll_clip_drag)
 
         # Wheel zoom helpers
         self._zoom_emit_timer = QTimer(self)
@@ -552,8 +606,9 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         resize.exited.connect(self._finishResize)
         playhead.entered.connect(self._startPlayhead)
         playhead.exited.connect(self._finishPlayhead)
-        boxsel.entered.connect(self._startBoxSelect)
-        boxsel.exited.connect(self._finishBoxSelect)
+        # BoxSelectState owns these calls in onEntry/onExit. Connecting them
+        # again would finish twice; the second pass sees an empty rectangle
+        # and clears the selected owner (including its keyframe panel).
         keydrag.entered.connect(self._startKeyframeDrag)
         keydrag.exited.connect(self._finishKeyframeDrag)
 
@@ -574,7 +629,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         idle.addTransition(t)
         self._transitions.append(t)
 
-        t = _ConditionalTransition(sender, pressed_signal, idle, boxsel, lambda: self._press_hit in ("background", "panel"))
+        t = _ConditionalTransition(sender, pressed_signal, idle, boxsel, lambda: self._press_hit in ("background", "panel") and self._box_select_allowed())
         idle.addTransition(t)
         self._transitions.append(t)
 
@@ -582,8 +637,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         idle.addTransition(t)
         self._transitions.append(t)
 
-        drag.entered.connect(lambda: self.events.moved.connect(self._dragMove))
-        drag.exited.connect(lambda: self._safe_disconnect(self.events.moved, self._dragMove))
+        drag.entered.connect(lambda: self.events.moved.connect(self._drag_mouse_move))
+        drag.exited.connect(lambda: self._safe_disconnect(self.events.moved, self._drag_mouse_move))
         self._add_simple_transition(drag, self.events, self._event_signal_bytes("released"), idle)
 
         resize.entered.connect(lambda: self.events.moved.connect(self._resizeMove))
@@ -655,24 +710,13 @@ class TimelineWidgetBase(RazorMixin, QWidget):
 
     def _furthest_timeline_edge(self):
         furthest = 0.0
-        for clip in Clip.filter():
-            data = clip.data if isinstance(clip.data, dict) else {}
-            position = float(data.get("position", 0.0) or 0.0)
-            start = float(data.get("start", 0.0) or 0.0)
-            end = float(data.get("end", start) or start)
-            duration = max(0.0, end - start)
-            finish = position + duration
-            if finish > furthest:
-                furthest = finish
-        for tran in Transition.filter():
-            data = tran.data if isinstance(tran.data, dict) else {}
-            position = float(data.get("position", 0.0) or 0.0)
-            start = float(data.get("start", 0.0) or 0.0)
-            end = float(data.get("end", start) or start)
-            duration = max(0.0, end - start)
-            finish = position + duration
-            if finish > furthest:
-                furthest = finish
+        project = get_app().project
+        for collection in ("clips", "effects"):
+            for data in project.get(collection) or []:
+                position = float(data.get("position", 0.0) or 0.0)
+                start = float(data.get("start", 0.0) or 0.0)
+                end = float(data.get("end", start) or start)
+                furthest = max(furthest, position + max(0.0, end - start))
         return furthest
 
     def _is_view_right_aligned(self):
@@ -978,6 +1022,23 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         if action and len(action.key) >= 1 and action.key[0].lower() in ["files", "history", "profile"]:
             return
 
+        if action and action.type == "update" and is_keyframe_patch(action.values):
+            # Preview transforms remain immediate; visual feedback is coalesced.
+            self._live_transform_pending = True
+            timer = getattr(self, "_live_transform_timer", None)
+            if timer is None:
+                timer = self._live_transform_timer = QTimer(self)
+                timer.setSingleShot(True)
+                timer.timeout.connect(lambda: TimelineWidgetBase.refresh_live_transform(self))
+            if not timer.isActive():
+                timer.start(250)
+            return
+
+        self._live_transform_pending = False
+        timer = getattr(self, "_live_transform_timer", None)
+        if timer is not None:
+            timer.stop()
+
         fps_info = get_app().project.get("fps")
         self.fps_float = float(fps_info.get("num", 24)) / float(fps_info.get("den", 1) or 1)
 
@@ -1021,6 +1082,24 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         # Schedule repaint unless updates are currently suspended
         if self._suspend_changed_update <= 0:
             self.update()
+
+    def refresh_live_transform(self):
+        if not getattr(self, "_live_transform_pending", False):
+            return
+        self._live_transform_pending = False
+        # Build only screen-distinguishable glyphs during the gesture. Release
+        # restores the full marker data used for precise keyframe editing.
+        self._live_transform_drawing = True
+        try:
+            self._refresh_keyframe_markers()
+        finally:
+            self._live_transform_drawing = False
+        self.update()
+
+    def finish_live_transform(self):
+        if getattr(self, "_live_transform_pending", False):
+            self._live_transform_pending = False
+            TimelineWidgetBase.changed(self, None)
 
     def paintEvent(self, event, *args):
         """Custom paint routine for the timeline widget."""
@@ -1088,7 +1167,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
 
     def _paint_drag_preview(self, painter):
         """Paint transient drag previews without inserting real timeline items."""
-        if not self._drag_preview_items:
+        if not self._drag_preview_items or getattr(self, "_batch_adding", False):
             return
         area = QRectF(
             self.track_name_width,
@@ -1103,7 +1182,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         painter.setClipRect(area)
         for entry in self._drag_preview_items:
             rect = self._preview_item_rect(entry)
-            if rect.isNull() or rect.width() <= 0.0 or rect.height() <= 0.0:
+            if not rect.intersects(area):
                 continue
             model = self._preview_entry_model(entry)
             if not model:
@@ -1173,7 +1252,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             entry["model"] = model
             return model
 
-        file_obj = File.get(id=source_id)
+        file_obj = entry.get("file") or File.get(id=source_id)
         file_data = file_obj.data if file_obj and isinstance(file_obj.data, dict) else {}
         title = file_data.get("name") if isinstance(file_data, dict) else None
         if not title and isinstance(file_data, dict):
@@ -1350,7 +1429,18 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         event.accept()
 
         if self._drag_preview_items:
-            self._finalize_drag_preview()
+            # A quick drop can arrive before another drag-move after cold work.
+            # Commit the final event coordinates, never the stale preview location.
+            coords = self._event_seconds_track(event)
+            if coords is None:
+                event.ignore()
+                self._reset_drag_preview()
+                return
+            self._update_drag_preview_position(coords[0], coords[1])
+            if len(self._drag_preview_items) >= BULK_COUNT:
+                QTimer.singleShot(0, self._finalize_drag_preview)
+            else:
+                self._finalize_drag_preview()
             return
 
         file_ids = []
@@ -1394,18 +1484,24 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                 mime_html = "clip"
             else:
                 urls = mime.urls()
-                # Wrap file import + clip creation + auto-transitions in a single
-                # transaction so a single Undo reverts everything.
-                os_drop_tid = str(uuid.uuid4())
-                self.win.files_model.process_urls(
-                    urls, import_quietly=True, prevent_image_seq=True,
-                    transaction_id=os_drop_tid,
-                )
-                # process_urls preserves our transaction when given a transaction_id
-                for uri in urls:
-                    for f in File.filter(path=uri.toLocalFile()):
-                        file_ids.append(f.id)
+                coords = self._event_seconds_track(event)
+                self._reset_drag_preview()
+                if coords is None:
+                    event.ignore()
+                    return
+                QTimer.singleShot(0, lambda: self._drop_urls(urls, coords))
+                return
 
+        if mime_html == "clip" and len(file_ids) >= BULK_COUNT:
+            self._drag_payload = {"type": "clip", "ids": file_ids}
+            coords = self._event_seconds_track(event)
+            if coords and self._ensure_drag_preview(coords[0], coords[1]):
+                self._update_drag_preview_position(coords[0], coords[1])
+                QTimer.singleShot(0, self._finalize_drag_preview)
+                return
+
+        if os_drop_tid:
+            get_app().updates.transaction_id = os_drop_tid
         if not file_ids and not effect_names:
             if os_drop_tid:
                 get_app().updates.transaction_id = None
@@ -1414,7 +1510,11 @@ class TimelineWidgetBase(RazorMixin, QWidget):
 
         coords = self._event_seconds_track(event)
         if coords is None:
-            coords = (0.0, self.track_list[0].data.get("number") if self.track_list else 0, 0)
+            if os_drop_tid:
+                get_app().updates.transaction_id = None
+            event.ignore()
+            self._reset_drag_preview()
+            return
         pos_seconds, track_num, _ = coords
         track_num = self._nearest_unlocked_track_number(track_num)
         if track_num is None:
@@ -1519,6 +1619,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         return h_offset, v_offset
 
     def _event_seconds_track(self, event):
+        self.geometry.ensure()
         pos = _event_posf(event)
         if pos.y() < self.ruler_height:
             return None
@@ -1675,14 +1776,14 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         snapped = max(0.0, snapped)
         return self._snap_time(snapped)
 
-    def _preview_clip_duration(self, file_id):
+    def _preview_clip_duration(self, file_id, file_obj=None):
         """Return clip duration (seconds) used for drag preview sizing."""
         fps = float(self.fps_float or 0.0)
         if fps <= 0.0:
             fps = 24.0
         frame_sec = 1.0 / fps
 
-        file_obj = File.get(id=file_id)
+        file_obj = file_obj or File.get(id=file_id)
         if not file_obj:
             return frame_sec
         data = file_obj.data if isinstance(file_obj.data, dict) else {}
@@ -1784,15 +1885,20 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         if preview_type not in {"clip", "transition"}:
             self._set_drag_preview_thumbnail_suspension(False)
             return False
+        files = {}
+        if preview_type == "clip" and len(ids) >= BULK_COUNT:
+            wanted = set(ids)
+            files = {file.id: file for file in File.filter() if file.id in wanted}
         for source_id in ids:
             if preview_type == "transition":
                 duration = self._preview_transition_duration()
             else:
-                duration = self._preview_clip_duration(source_id)
+                duration = self._preview_clip_duration(source_id, files.get(source_id))
             offset = current_start - pos_seconds
             preview_items.append({
                 "type": preview_type,
                 "source_id": source_id,
+                "file": files.get(source_id),
                 "offset": offset,
                 "duration": duration,
                 "position": current_start,
@@ -1834,7 +1940,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         if not self._drag_preview_items:
             return QRectF()
         rects = []
-        for entry in self._drag_preview_items:
+        # A new drag is a contiguous run on one track.
+        for entry in (self._drag_preview_items[0], self._drag_preview_items[-1]):
             rect = self._preview_item_rect(entry)
             if not rect.isNull():
                 rects.append(rect)
@@ -1897,11 +2004,15 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             return
         payload = self._drag_payload or {}
         drag_transaction_id = payload.get("transaction_id")
-        if drag_transaction_id:
-            get_app().updates.transaction_id = drag_transaction_id
-        committed_any = False
-        try:
+        bulk = total >= BULK_COUNT
+        updates = get_app().updates
+        previous = updates.transaction_id
+        added = 0
+
+        def commit():
+            nonlocal added
             for idx, entry in enumerate(self._drag_preview_items):
+                yield idx
                 source_id = entry.get("source_id")
                 if source_id is None:
                     continue
@@ -1909,7 +2020,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                 if track_num is None:
                     continue
                 position = max(0.0, float(entry.get("position", 0.0) or 0.0))
-                ignore_refresh = idx < total - 1
+                ignore_refresh = bulk or idx < total - 1
                 if entry.get("type") == "transition":
                     transition = self.addTransition(
                         source_id,
@@ -1921,7 +2032,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                     if transition is None:
                         log.warning("Deferred transition drop failed for path: %s", source_id)
                         continue
-                    committed_any = True
+                    added += 1
                 else:
                     auto_transition = total == 1
                     clip = self.addClip(
@@ -1931,34 +2042,54 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                         ignore_refresh=ignore_refresh,
                         call_manual_move=False,
                         auto_transition=auto_transition,
+                        source_file=entry.get("file"),
                     )
                     if clip is not None:
-                        committed_any = True
+                        added += 1
+            yield total
+
+        error = None
+        try:
+            result = run_timeline_add(self, commit(), total, drag_transaction_id or previous or str(uuid.uuid4()))
+            if not result:
+                return
+            self._select_added_items(self._drag_preview_items[0].get("type", "clip"))
+        except Exception as exc:
+            log.exception("Timeline drop stopped after adding %s of %s items", added, total)
+            error = str(exc)
         finally:
-            if drag_transaction_id:
-                get_app().updates.transaction_id = None
+            self._reset_drag_preview()
+            # A save can fail after modifying the project, even on the first item.
+            if added or error is not None:
+                self._update_project_duration()
+                self.changed(None)
 
-        # Auto-select newly added clips/transitions
-        preview_type = "clip"
-        if self._drag_preview_items and self._drag_preview_items[0].get("type") == "transition":
-            preview_type = "transition"
-        self._select_added_items(preview_type)
+        if error is not None:
+            _ = get_app()._tr
+            QMessageBox.warning(self, _("Add to Timeline"),
+                                _("Stopped after adding %s of %s items.") % (added, total) + "\n" + error)
 
-        self._update_project_duration()
-        self._invalidate_drag_preview_cache()
-        self._drag_preview_items = []
-        self._drag_payload = None
-        self._set_drag_preview_thumbnail_suspension(False)
-        if hasattr(self, "item_ids"):
-            self.item_ids = []
-        self.new_item = False
-        self.item_type = None
-        if committed_any:
-            self.changed(None)
-        self.update()
+    def _drop_urls(self, urls, coords):
+        """Import after the native drag ends, then place clips in the same undo step."""
+        track = self._nearest_unlocked_track_number(coords[1])
+        if track is None:
+            return
+        transaction = str(uuid.uuid4())
+        ids = self.win.files_model.process_urls(
+            urls, import_quietly=True, prevent_image_seq=True, transaction_id=transaction)
+        if not isinstance(ids, list) or not ids:
+            return
+        self._drag_payload = {"type": "clip", "ids": ids, "transaction_id": transaction}
+        if self._ensure_drag_preview(coords[0], track):
+            self._update_drag_preview_position(coords[0], track)
+            self._finalize_drag_preview()
+        else:
+            self._reset_drag_preview()
 
     def _preimport_os_drop_urls(self, urls):
-        """Pre-import OS-dropped files so timeline drag preview can render clip shapes."""
+        """Keep live previews for small drags, defer large imports until drop."""
+        if len(urls) >= BULK_COUNT:
+            return None
         local_file_urls = []
         for uri in urls or []:
             if not uri.isLocalFile():
@@ -1971,21 +2102,10 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             return None
 
         os_drop_tid = str(uuid.uuid4())
-        self.win.files_model.process_urls(
-            local_file_urls,
-            import_quietly=True,
-            prevent_image_seq=True,
-            transaction_id=os_drop_tid,
-        )
-        # The caller-provided transaction remains active; close it now and
-        # reopen only when committing clip creation on drop.
-        get_app().updates.transaction_id = None
-
-        file_ids = []
-        for uri in local_file_urls:
-            for f in File.filter(path=uri.toLocalFile()):
-                file_ids.append(f.id)
-        if not file_ids:
+        file_ids = self.win.files_model.process_urls(
+            local_file_urls, import_quietly=True, prevent_image_seq=True,
+            transaction_id=os_drop_tid)
+        if not isinstance(file_ids, list) or not file_ids:
             return None
 
         return {
@@ -2719,12 +2839,17 @@ class TimelineWidgetBase(RazorMixin, QWidget):
     def select_all_items(self):
         """Select all clips and transitions currently laid out on the timeline."""
         self.geometry.ensure()
-        self.win.clearSelections()
-        for _rect, item, _selected, item_type in self.geometry.iter_items(viewport=False):
-            item_id = getattr(item, "id", None)
-            if item_id is None:
-                continue
-            self._select_timeline_item(item_id, item_type, False)
+        self.clear_all_selections()
+        self._keyboard_playhead_cycle = None
+        self._keyboard_edge = None
+        self.win.selected_items = [
+            {"id": str(item.id), "type": item_type}
+            for _, item, _, item_type in self.geometry.iter_items(viewport=False)
+            if getattr(item, "id", None) is not None
+        ]
+        if self.win.selected_items:
+            self.win._clear_scope_region_mode()
+            self.win.show_property_timer.start()
 
     def selectRipple(self, item_id, item_type):
         """Select the item and everything to its right on the same layer."""
@@ -2763,6 +2888,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         """Clear all timeline selections and keyframe highlights."""
         self.win.clearSelections()
         self._active_keyframe_marker = None
+        self._selected_keyframe_keys = set()
         if hasattr(self, "_clear_panel_selection"):
             self._clear_panel_selection(None)
         self.clip_painter.clear_render_cache()
@@ -2784,7 +2910,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             timeline.resizeTimeline(desired)
 
     def _clip_menu_rect(self, rect):
-        if not self.clip_painter.menu_pix:
+        if rect.width() <= self.clip_painter.overview_width or not self.clip_painter.menu_pix:
             return QRectF()
         bw = self.clip_painter.clip_pen.widthF()
         width, height = self.clip_painter.logical_size(self.clip_painter.menu_pix)
@@ -2805,6 +2931,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             QToolTip.hideText()
 
     def _clip_text_at(self, pos):
+        if pos.x() < getattr(self, "track_name_width", 0):
+            return None
         for entry in reversed(self._clip_text_rects):
             rect = entry.get("rect") if isinstance(entry, dict) else None
             if isinstance(rect, QRectF) and rect.contains(pos):
@@ -2812,6 +2940,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         return None
 
     def _clip_menu_target_at(self, pos):
+        if pos.x() < getattr(self, "track_name_width", 0):
+            return None
         for entry in reversed(self._clip_text_rects):
             if not isinstance(entry, dict) or not entry.get("open_menu"):
                 continue
@@ -2833,6 +2963,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         self._pending_clip_menu_dragged = False
 
     def _transition_menu_target_at(self, pos):
+        if pos.x() < getattr(self, "track_name_width", 0):
+            return None
         for entry in reversed(getattr(self, "_transition_text_rects", [])):
             if not isinstance(entry, dict) or not entry.get("open_menu"):
                 continue
@@ -2932,6 +3064,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         return False
 
     def _transition_at(self, pos):
+        if pos.x() < getattr(self, "track_name_width", 0):
+            return None
         for rect, tran, _selected in self.geometry.iter_transitions(reverse=True):
             if rect.contains(pos):
                 return tran
@@ -2996,6 +3130,9 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         for entry in getattr(self, "_track_title_rects", []):
             if entry["rect"].contains(pos):
                 return self._track_display_label(entry["track"])
+
+        if pos.x() < getattr(self, "track_name_width", 0):
+            return ""
 
         icon_entry = self._effect_icon_at(pos)
         if isinstance(icon_entry, dict):
@@ -3211,6 +3348,31 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                     self.unsetCursor()
                 return
 
+            # The fixed header covers scrolled clips, including their title,
+            # badge and keyframe hitboxes. Only a visible trim edge at the
+            # divider may compete with the header's own controls.
+            if pos.x() < getattr(self, "track_name_width", 0):
+                resize_hit = _resize_hit_at(self, pos)
+                if resize_hit:
+                    rect, _item, edge, kind, _targets = resize_hit
+                    if hover:
+                        hover.set_target("edge-" + edge, rect, kind)
+                    self.setCursor(self.cursors["resize_x"])
+                    return
+                toolbar_button = self._track_toolbar_button_at(pos)
+                if toolbar_button:
+                    self.setCursor(Qt.PointingHandCursor)
+                    return
+                for _track_rect, track, name_rect in self.geometry.iter_tracks():
+                    mrect = self._track_menu_rect(name_rect, track)
+                    if mrect.contains(pos):
+                        if hover:
+                            hover.set_target("menu", mrect, "track")
+                        self.setCursor(Qt.PointingHandCursor)
+                        return
+                self.unsetCursor()
+                return
+
             if self.enable_razor and self._razor_in_track_area(pos):
                 target = self._razor_target_at(pos)
                 self.setCursor(self.cursors.get("razor", Qt.CrossCursor) if target else Qt.ForbiddenCursor)
@@ -3312,11 +3474,14 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                 super().mouseDoubleClickEvent(event)
                 return
             if self.geometry.timeline_handle_rect().contains(pos):
-                self._last_event = event
+                self._last_event = _PointerSnapshot(event)
                 self._startProjectResize()
                 self._set_project_duration_override(self._project_resize_min_duration)
                 self._finishProjectResize()
                 event.accept()
+                return
+            if pos.x() < self.track_name_width:
+                super().mouseDoubleClickEvent(event)
                 return
             # Keyframe and effect hitboxes can extend beyond the clip body.
             if (self._get_keyframe_at(pos) or self._panel_marker_at(pos)
@@ -3355,7 +3520,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         pos = posf
         content_pos = self._is_timeline_content_pos(pos)
         if event.button() == Qt.RightButton:
-            self._last_event = event
+            self._last_event = _PointerSnapshot(event)
             keyframe_marker = self._get_keyframe_at(posf) if content_pos else None
             if keyframe_marker:
                 self._active_keyframe_marker = keyframe_marker
@@ -3407,7 +3572,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                     return
             toolbar_button = self._track_toolbar_button_at(pos) if content_pos else None
             if toolbar_button:
-                self._last_event = event
+                self._last_event = _PointerSnapshot(event)
                 self._toolbar_pressed_key = (toolbar_button.get("track_id"), toolbar_button.get("key"))
                 self._toolbar_pressed_inside = True
                 self._toolbar_hover_key = self._toolbar_pressed_key
@@ -3441,7 +3606,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             event.accept()
             return
 
-        self._last_event = event
+        self._last_event = _PointerSnapshot(event)
         self.events.pressed.emit(event)
 
     def leaveEvent(self, event):
@@ -3494,6 +3659,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
 
 
     def _trigger_clip_menu_icon(self, pos):
+        if pos.x() < getattr(self, "track_name_width", 0):
+            return False
         for rect, clip, _selected in self.geometry.iter_clips(reverse=True):
             if self._clip_menu_rect(rect).contains(pos) and hasattr(self.win, "timeline"):
                 self._select_timeline_item(clip.id, "clip", True)
@@ -3567,6 +3734,15 @@ class TimelineWidgetBase(RazorMixin, QWidget):
                     owner_selected = owner_id in selected_clip_ids
                 if owner_selected and selected_item_count > 1:
                     clear_existing = False
+            existing_keys = set(getattr(self, "_selected_keyframe_keys", set()))
+            selected_keys = existing_keys if ctrl or marker.get("key") in existing_keys else set()
+            if marker.get("key"):
+                selected_keys.add(marker["key"])
+            self._selected_keyframe_keys = selected_keys
+            if not ctrl:
+                clear_panel = getattr(self, "_clear_panel_selection", None)
+                if callable(clear_panel):
+                    clear_panel(None)
             self._press_keyframe_clear = clear_existing
             self._select_marker_owner(marker, clear_existing=self._press_keyframe_clear)
             return
@@ -3575,6 +3751,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         self._press_keyframe_clear = True
         add_button = self._panel_add_button_at(pos)
         if add_button:
+            if not ctrl:
+                self._selected_keyframe_keys = set()
             self._press_hit = "panel-add"
             add_button = dict(add_button)
             add_button["modifiers"] = modifiers
@@ -3582,6 +3760,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             return
         panel_marker = self._panel_marker_at(pos)
         if panel_marker and panel_marker.get("point"):
+            if not ctrl:
+                self._selected_keyframe_keys = set()
             self._press_hit = "panel-keyframe"
             panel_marker = dict(panel_marker)
             panel_marker["modifiers"] = modifiers
@@ -3590,22 +3770,28 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         self._panel_press_info = None
         panel_lane = self._panel_lane_at(pos)
         if panel_lane:
+            if not ctrl:
+                self._selected_keyframe_keys = set()
             self._press_hit = "panel"
             self._panel_press_info = {"lane": panel_lane}
             return
         panel_track = self._panel_track_at_pos(pos)
         if panel_track is not None:
+            if not ctrl:
+                self._selected_keyframe_keys = set()
             self._press_hit = "panel"
             self._panel_press_info = {"track": panel_track}
             return
         icon_entry = self._effect_icon_at(pos)
         if icon_entry:
+            self._selected_keyframe_keys = set()
             self._press_hit = "effect-icon"
             self._press_effect_icon = icon_entry
             return
         self._press_effect_icon = None
         resize_hit = _resize_hit_at(self, pos)
         if resize_hit:
+            self._selected_keyframe_keys = set()
             _rect, item, edge, _kind, targets = resize_hit
             self._press_hit = "clip-edge"
             self._resizing_item = item
@@ -3616,6 +3802,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         self._resize_items = []
         self._resize_edge = None
         self._press_hit = self._hitTest(pos)
+        if self._press_hit == "clip":
+            self._selected_keyframe_keys = set()
 
     def _item_resize_edge_at(self, rect, pos, edge=16):
         """Return the clip/transition edge under *pos* without requiring interior hits."""
@@ -3627,8 +3815,14 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         left_distance = abs(pos.x() - rect.left())
         right_distance = abs(pos.x() - rect.right())
         nearest = min(left_distance, right_distance)
-        # Leave a useful move target in the centre of narrow clips.
-        tolerance = min(float(edge), rect.width() / 3) if rect.contains(pos) else min(float(edge), 10.0)
+        # Reserve 16 logical pixels for moving. If two 4-pixel trim grips
+        # cannot fit alongside it, disable both interior and exterior hits.
+        move_width = 16.0
+        min_grip = 4.0
+        if rect.width() < move_width + 2 * min_grip:
+            return None
+        limit = (rect.width() - move_width) / 2 if rect.contains(pos) else 10.0
+        tolerance = min(float(edge), limit)
         if nearest > tolerance:
             return None
         # At a shared cut, the side under the pointer owns the trim. Keep the
@@ -3671,7 +3865,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         return False
 
     def mouseMoveEvent(self, event):
-        self._last_event = event
+        self._last_event = _PointerSnapshot(event)
         posf = _event_posf(event)
         self._update_pending_clip_menu_drag(posf)
         self._update_pending_transition_menu_drag(posf)
@@ -3741,7 +3935,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         self.events.moved.emit(event)
 
     def mouseReleaseEvent(self, event):
-        self._last_event = event
+        self._last_event = _PointerSnapshot(event)
         posf = _event_posf(event)
 
         if event.button() == Qt.LeftButton and self._press_hit == "razor":
@@ -3775,6 +3969,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             return
         self._reset_ctrl_mouse_zoom()
         if self.scroll_bar_dragging or self.v_scroll_bar_dragging:
+            if self.scroll_bar_dragging and self.scrollbar_position[:2] != self.scrollbar_position_previous[:2]:
+                self.hold_playhead_follow_until_visible()
             self.scroll_bar_dragging = False
             self.v_scroll_bar_dragging = False
             self.mouse_dragging = False
@@ -4128,6 +4324,8 @@ class TimelineWidgetBase(RazorMixin, QWidget):
     def _finishMiddlePan(self):
         if not self._middle_panning:
             return
+        if self.scrollbar_position[:2] != self._middle_pan_scroll_start[:2]:
+            self.hold_playhead_follow_until_visible()
         self._middle_panning = False
         self.mouse_dragging = False
         self._release_cursor()
@@ -4156,6 +4354,12 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         if not self._is_timeline_content_pos(pos):
             return False
 
+        # Fixed track headers cover scrolled clips and transitions.
+        for _track_rect, track, name_rect in self.geometry.iter_tracks():
+            if name_rect.contains(pos) and hasattr(self.win, "timeline"):
+                show_menu_with_hover(self, self.win.timeline.ShowTrackMenu, track.id)
+                return True
+
         # Transition context menu (prioritized over clips)
         for rect, tran, _selected in self.geometry.iter_transitions(reverse=True):
             if rect.contains(pos) and hasattr(self.win, "timeline"):
@@ -4176,9 +4380,6 @@ class TimelineWidgetBase(RazorMixin, QWidget):
 
         # Track context menu
         for track_rect, track, name_rect in self.geometry.iter_tracks():
-            if name_rect.contains(pos) and hasattr(self.win, "timeline"):
-                show_menu_with_hover(self, self.win.timeline.ShowTrackMenu, track.id)
-                return True
             if track_rect.contains(pos) and hasattr(self.win, "timeline"):
                 seconds = 0.0
                 if hasattr(self.win.timeline, "_seconds_from_x"):

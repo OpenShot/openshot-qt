@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:22
+#: ../installation.rst:22
 msgid "Installation"
 msgstr "安裝"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:24
+#: ../installation.rst:24
 msgid ""
 "The latest official **stable** version of OpenShot Video Editor for Linux, "
 "Mac, Chrome OS, and Windows can be downloaded from the official download "
@@ -39,66 +39,117 @@ msgstr ""
 "版本（即每日構建），這些版本更新頻繁，且通常包含尚未在穩定版本中發布的多項改進。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:32
+#: ../installation.rst:32
 msgid "Clean Install"
 msgstr "全新安裝"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:34
+#: ../installation.rst:34
 msgid ""
-"If you are upgrading from a previous version of OpenShot or are experiencing"
-" a crash or error message after launching OpenShot, please see "
-":ref:`preferences_reset_ref` for instructions on clearing the previous "
-"``openshot.settings`` file (for a clean install with **default "
-"preferences**)."
+"Upgrading normally preserves your preferences. If OpenShot fails to launch "
+"or you want to start with **default preferences**, see "
+":ref:`preferences_reset_ref`. A reset is not required for a normal upgrade."
 msgstr ""
-"如果您是從先前版本升級 OpenShot，或在啟動 OpenShot 後遇到崩潰或錯誤訊息，請參閱 "
-":ref:`preferences_reset_ref` 以獲取清除先前 ``openshot.settings`` 檔案的說明（用於全新安裝並恢復 "
-"**預設偏好設定** ）。"
+"升級通常會保留您的偏好設定。若 OpenShot 無法啟動或您想以 **預設偏好設定** 開始，請參閱 "
+":ref:`preferences_reset_ref`。一般升級不需要重置。"
+
+#: ../installation.rst:38
+msgid "Windows (Microsoft Store)"
+msgstr "Windows（Microsoft Store）"
+
+#: ../installation.rst:40
+msgid ""
+"On Windows 10 or 11, open the official `OpenShot Microsoft Store listing "
+"<https://apps.microsoft.com/detail/9P6R2PMH4C04>`_, complete the purchase, "
+"and install OpenShot. Launch it from the Start menu. The Store handles "
+"updates automatically."
+msgstr ""
+"在 Windows 10 或 11 上，開啟官方的 `OpenShot Microsoft Store 頁面 "
+"<https://apps.microsoft.com/detail/9P6R2PMH4C04>`_，完成購買並安裝 "
+"OpenShot。從開始選單啟動。商店會自動處理更新。"
+
+#: ../installation.rst:44
+msgid ""
+"The Store purchase supports OpenShot development. The free installer below "
+"provides the same editing features."
+msgstr "透過商店購買可支持 OpenShot 的開發。以下免費安裝程式提供相同的編輯功能。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:39
+#: ../installation.rst:47
 msgid "Windows (Installer)"
 msgstr "Windows（安裝程式）"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:41
+#: ../installation.rst:49
 msgid ""
 "Download the Windows installer from the `official download page "
 "<https://www.openshot.org/download/>`_ (the download page contains both "
 "64-bit and 32-bit versions), double click it, and follow the directions on "
 "screen. Once completed, OpenShot will be installed and available in your "
-"Start menu."
+"Start menu. To update, download and run a newer installer."
 msgstr ""
 "從 `官方下載頁面 <https://www.openshot.org/download/>`_ 下載 Windows 安裝程式（下載頁面包含 64 "
-"位元和 32 位元版本），雙擊執行並依照螢幕指示操作。完成後，OpenShot 將會安裝並出現在您的開始選單中。 `official download "
-"page <https://www.openshot.org/download/>`_"
+"位元和 32 位元版本），雙擊執行並依照畫面指示操作。完成後，OpenShot 將安裝並可在開始選單中使用。要更新，請下載並執行新版安裝程式。"
+
+#: ../installation.rst:54
+msgid ""
+"GPU acceleration also requires compatible graphics drivers. Start with the "
+"recommended :ref:`automatic GPU settings <gpu_automatic_selection_ref>`. "
+"Intel users should review :ref:`gpu_intel_compatibility_ref`; multi-GPU "
+"laptops may also need the checks in :ref:`gpu_hybrid_graphics_ref`."
+msgstr ""
+"GPU 加速還需要相容的顯示卡驅動程式。請先使用建議的 :ref:`自動 GPU 設定 "
+"<gpu_automatic_selection_ref>`。Intel 使用者應檢視 "
+":ref:`gpu_intel_compatibility_ref`；多 GPU 筆電可能也需要參考 "
+":ref:`gpu_hybrid_graphics_ref` 的檢查。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:50
+#: ../installation.rst:62
 msgid "Windows (Portable)"
 msgstr "Windows（免安裝版）"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:52
+#: ../installation.rst:64
 msgid ""
 "If you need to install OpenShot on Windows without Administrator "
 "permissions, we also support a portable installation process. Download the "
 "Windows installer from the `official download page "
 "<https://www.openshot.org/download/>`_, open the command prompt, and type "
-"the following commands:"
+"the following commands. Replace ``OpenShot-installer.exe`` with the name of "
+"the downloaded file:"
 msgstr ""
-"如果您需要在 Windows 上無管理員權限安裝 OpenShot，我們也支援免安裝版本。請從 `官方下載頁面 "
-"<https://www.openshot.org/download/>`_ 下載 Windows 安裝程式，打開命令提示字元，並輸入以下指令： "
-"`official download page <https://www.openshot.org/download/>`_"
+"如果您需要在 Windows 上無管理員權限安裝 OpenShot，我們也支援可攜式安裝流程。請從 `官方下載頁面 "
+"<https://www.openshot.org/download/>`_ 下載 Windows 安裝程式，開啟命令提示字元，並輸入以下指令。將 "
+"``OpenShot-installer.exe`` 替換為下載的檔案名稱："
+
+#: ../installation.rst:74
+msgid ""
+"Choose any writable destination folder, including a USB drive. The installer"
+" creates an empty ``portable`` file beside ``openshot-qt.exe``. On Windows, "
+"OpenShot uses this file to keep settings, recovery files, caches, and other "
+"user data in a ``.openshot_qt`` folder within that installation. Each "
+"portable copy has its own user data, and updating it preserves this folder. "
+"You can also create the empty ``portable`` file manually before launching "
+"OpenShot."
+msgstr ""
+"選擇任何可寫入的目標資料夾，包括 USB 隨身碟。安裝程式會在 ``openshot-qt.exe`` 旁建立一個空的 ``portable`` "
+"檔案。在 Windows 上，OpenShot 會使用此檔案將設定、復原檔案、快取及其他使用者資料保存在該安裝資料夾內的 "
+"``.openshot_qt`` 資料夾中。每個可攜式版本都有自己的使用者資料，更新時會保留此資料夾。您也可以在啟動 OpenShot 前手動建立空的 "
+"``portable`` 檔案。"
+
+#: ../installation.rst:81
+msgid ""
+"Existing settings in your home folder are not copied automatically. Project "
+"media and optional external tools still need to be available on the computer"
+" where you run OpenShot. Other platforms retain their normal user-data "
+"locations."
+msgstr ""
+"您家目錄中的現有設定不會自動複製。專案媒體和可選的外部工具仍需在執行 OpenShot 的電腦上可用。其他平台則保留其正常的使用者資料位置。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:67 ../doc/installation.rst:189
+#: ../installation.rst:88 ../installation.rst:231
 msgid "Mac"
 msgstr "Mac"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:69
+#: ../installation.rst:90
 msgid ""
 "Download the DMG file from the `official download page "
 "<https://www.openshot.org/download/>`_, double click it, and then drag the "
@@ -111,37 +162,64 @@ msgstr ""
 " 的 ` 應用程式` 中啟動 OpenShot。 `official download page "
 "<https://www.openshot.org/download/>`_"
 
-#: ../doc/installation.rst:74
+#: ../installation.rst:95
 msgid ""
 "The current Mac download is built for Intel Macs. On an Apple Silicon Mac, "
 "you can run this Intel version using Rosetta. A native Apple Silicon version"
-" is not currently available."
+" is planned for a future release."
 msgstr ""
 "目前的 Mac 下載版本是為 Intel Mac 建置。在 Apple Silicon Mac 上，您可以使用 Rosetta 執行此 Intel "
-"版本。目前尚無原生 Apple Silicon 版本可用。"
+"版本。原生 Apple Silicon 版本計劃於未來版本推出。"
+
+#: ../installation.rst:102
+msgid "Linux (Snap)"
+msgstr "Linux（Snap）"
+
+#: ../installation.rst:104
+msgid ""
+"Install the official ``openshot-qt`` package from the `Snap Store "
+"<https://snapcraft.io/openshot-qt>`_, or run the command below. If your "
+"distribution does not include Snap support, first follow the `snapd setup "
+"instructions <https://snapcraft.io/docs/installing-snapd/>`_."
+msgstr ""
+"從 `Snap Store <https://snapcraft.io/openshot-qt>`_ 安裝官方的 ``openshot-qt`` "
+"套件，或執行以下命令。如果您的發行版不支援 Snap，請先遵循 `snapd 安裝說明 "
+"<https://snapcraft.io/docs/installing-snapd/>`_。"
+
+#: ../installation.rst:112
+msgid ""
+"Launch OpenShot from your applications menu. Snap handles updates "
+"automatically."
+msgstr "從您的應用程式選單啟動 OpenShot。Snap 會自動處理更新。"
+
+#: ../installation.rst:114
+msgid ""
+"If external drives, microphone recording, or webcam capture are unavailable,"
+" enable the corresponding permissions in your software manager. You can also"
+" grant the permissions you need in a terminal:"
+msgstr "如果外接硬碟、麥克風錄音或網路攝影機擷取不可用，請在您的軟體管理員中啟用相應的權限。您也可以在終端機中授予所需的權限："
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:81
+#: ../installation.rst:124
 msgid "Linux (AppImage)"
 msgstr "Linux（AppImage）"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:83
+#: ../installation.rst:126
 msgid ""
 "Most Linux distributions have a version of OpenShot in their software "
 "repositories, which can be installed using your package manager / software "
-"store. However, these packaged versions are often very outdated (be sure to "
-"check the version number: :guilabel:`Help→About OpenShot`). For this reason,"
-" we recommend installing an AppImage from the `official download page "
-"<https://www.openshot.org/download/>`_."
+"store. These versions can differ from the current OpenShot release; check "
+":guilabel:`Help→About OpenShot`. For a portable version you can run without "
+"installing, download an AppImage from the `official download page "
+"<https://www.openshot.org/download/>`_. To update, download a newer "
+"AppImage."
 msgstr ""
-"大多數 Linux 發行版的軟體倉庫中都有 OpenShot 版本，可透過套件管理器或軟體商店安裝。但這些封裝版本通常非常過時（請務必檢查版本號：\\ "
-":guilabel:`說明→關於 OpenShot` ）。因此，我們建議從 ` 官方下載頁面 "
-"<https://www.openshot.org/download/>`_ 安裝 AppImage。 `official download page "
-"<https://www.openshot.org/download/>`_"
+"大多數 Linux 發行版的軟體倉庫中都有 OpenShot 版本，可透過套件管理器或軟體商店安裝。這些版本可能與目前的 OpenShot "
+"發行版不同；請查看 :guilabel:`說明→關於 OpenShot`。若要使用免安裝的攜帶版，請從 `官方下載頁面 "
+"<https://www.openshot.org/download/>`_ 下載 AppImage。更新時，請下載較新的 AppImage。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:89
+#: ../installation.rst:132
 msgid ""
 "Once downloaded, right click on the AppImage, choose Properties, and mark "
 "the file as **Executable**. Finally, double click the AppImage to launch "
@@ -158,81 +236,88 @@ msgstr ""
 "<https://github.com/OpenShot/openshot-qt/wiki/AppImage-Installation>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:98
+#: ../installation.rst:141
 msgid "Unable to Launch AppImage?"
 msgstr "無法啟動 AppImage？"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:99
+#: ../installation.rst:142
 msgid ""
-"Please verify that the ``libfuse2`` library is installed, which is required "
-"to mount and read an AppImage. On newer versions of Ubuntu (i.e. 22.04+), "
-"``libfuse2`` is not installed by default. You can install it with the "
-"following command:"
+"If an AppImage reports a missing FUSE library, install the FUSE 2 "
+"compatibility library. On Ubuntu 24.04 and newer:"
+msgstr "如果 AppImage 報告缺少 FUSE 函式庫，請安裝 FUSE 2 相容函式庫。在 Ubuntu 24.04 及更新版本："
+
+#: ../installation.rst:149
+msgid ""
+"On Ubuntu 22.04, use ``sudo apt install libfuse2``. For other distributions,"
+" see the `AppImage FUSE instructions <https://docs.appimage.org/user-"
+"guide/troubleshooting/fuse.html>`_."
 msgstr ""
-"請確認已安裝 ``libfuse2`` 函式庫，此函式庫是掛載和讀取 AppImage 所必需的。在較新版本的 Ubuntu（例如 22.04 "
-"以上）中，預設未安裝 ``libfuse2`` 。您可以使用以下指令安裝："
+"在 Ubuntu 22.04 上，請使用 ``sudo apt install libfuse2``。其他發行版請參閱 `AppImage FUSE "
+"說明 <https://docs.appimage.org/user-guide/troubleshooting/fuse.html>`_。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:108
+#: ../installation.rst:153
 msgid "Install AppImage Launcher"
 msgstr "安裝 AppImage 啟動器"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:109
+#: ../installation.rst:154
 msgid ""
 "If you plan on using OpenShot often, you will probably want an integrated "
-"launcher for our AppImage. We recommend using AppImageLauncher, which is the"
-" officially supported way to launch (and manage) AppImage files on your "
-"Linux desktop. If you are on a Debian-based distro (Ubuntu, Mint, etc...), "
-"there is an official AppImageLauncher PPA:"
+"launcher for our AppImage. `AppImageLauncher "
+"<https://github.com/TheAssassin/AppImageLauncher>`_ is an optional tool for "
+"adding AppImages to your applications menu. Follow its installation "
+"instructions for your distribution."
 msgstr ""
-"如果您經常使用 OpenShot，可能會想要一個整合的 AppImage 啟動器。我們推薦使用 AppImageLauncher，這是官方支援的在 "
-"Linux 桌面啟動（及管理）AppImage 檔案的方式。如果您使用基於 Debian 的發行版（如 Ubuntu、Mint 等），有官方的 "
-"AppImageLauncher PPA："
+"如果您打算經常使用 OpenShot，可能會想要一個整合的啟動器來管理我們的 AppImage。 `AppImageLauncher "
+"<https://github.com/TheAssassin/AppImageLauncher>`_ 是一個可選工具，可將 AppImage "
+"加入您的應用程式選單。請依照您的發行版安裝說明操作。"
 
-#: ../doc/installation.rst:120
+#: ../installation.rst:158
 msgid ""
 "For command-line editing and automation, see :ref:`cli_ref`. If "
 "AppImageLauncher shows integration dialogs when using ``--cli``, follow the "
 "environment-variable instructions in :ref:`cli_appimage_ref`."
 msgstr ""
-"有關命令列編輯與自動化，請參閱 :ref:`cli_ref`\\ 。如果在使用 ``--cli`` 時 AppImageLauncher "
+"有關命令列編輯與自動化，請參閱 :ref:`cli_ref` \\ 。如果在使用 ``--cli`` 時 AppImageLauncher "
 "顯示整合對話框，請依照 :ref:`cli_appimage_ref` 中的環境變數指示操作。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:125
+#: ../installation.rst:163
 msgid "Linux (PPA)"
 msgstr "Linux（PPA）"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:127
+#: ../installation.rst:165
 msgid ""
-"For Debian-based Linux distributions (Ubuntu, Mint, etc...), we also have a "
-"PPA (Personal Package Archive), which adds our official OpenShot software "
-"repository to your package manager, making it possible to install our latest"
-" version, without relying on our AppImages."
+"For supported Ubuntu versions and compatible derivatives such as Linux Mint,"
+" we also have a PPA (Personal Package Archive), which adds our official "
+"OpenShot software repository to your package manager. Check the `PPA's "
+"available packages "
+"<https://launchpad.net/~openshot.developers/+archive/ubuntu/ppa>`_ for your "
+"Ubuntu version; package versions may differ from the AppImage and Snap "
+"releases."
 msgstr ""
-"對於基於 Debian 的 Linux 發行版（Ubuntu、Mint 等），我們也提供 PPA（個人套件檔案庫），可將我們的官方 OpenShot "
-"軟體倉庫加入您的套件管理器，讓您能安裝最新版本，而不必依賴 AppImage。"
+"對於支援的 Ubuntu 版本及相容衍生版如 Linux Mint，我們也提供 PPA（個人套件檔案庫），可將我們的官方 OpenShot "
+"軟體倉庫加入您的套件管理器。請查看您 Ubuntu 版本的 `PPA 可用套件 "
+"<https://launchpad.net/~openshot.developers/+archive/ubuntu/ppa>`_；套件版本可能與 "
+"AppImage 和 Snap 發行版不同。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:132
+#: ../installation.rst:171
 msgid "Stable PPA (Contains only official releases)"
 msgstr "穩定版 PPA（僅包含官方釋出版本）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:141
+#: ../installation.rst:180
 msgid "Daily PPA (Highly experimental and unstable, for testers)"
 msgstr "每日版 PPA（高度實驗性且不穩定，供測試者使用）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:150
+#: ../installation.rst:189
 msgid "Chrome OS (Chromebook)"
 msgstr "Chrome OS（Chromebook）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:152
+#: ../installation.rst:191
 msgid ""
 "Chrome OS supports Linux apps, but this feature is off by default. You can "
 "turn it on in *Settings*. Once Linux is enabled, you can install and run "
@@ -245,36 +330,26 @@ msgstr ""
 "OpenShot。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:157
+#: ../installation.rst:196
 msgid "Navigate to *chrome://os-settings/crostini* (Copy/Paste)"
 msgstr "前往 *chrome://os-settings/crostini* （複製/貼上）"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:158
-msgid "Under \"Linux (Beta)\" select \"Turn On\". Default values are fine."
-msgstr "在「Linux (Beta)」下選擇「開啟」。預設值即可。"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:160
+#: ../installation.rst:197
 msgid ""
-"When the Terminal appears (i.e. black window), Copy/Paste the following "
-"command:"
-msgstr "當終端機視窗（即黑色視窗）出現時，複製/貼上以下指令："
+"Under :guilabel:`Linux development environment`, select :guilabel:`Set up`."
+msgstr "在 :guilabel:`Linux 開發環境` 下，選擇 :guilabel:`設定`。"
+
+#: ../installation.rst:198
+msgid "When the Terminal appears, run:"
+msgstr "當終端機出現時，執行："
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:160
-msgid ""
-"``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
-msgstr ""
-"``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:163
+#: ../installation.rst:205
 msgid "Previous Versions"
 msgstr "舊版本"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:165
+#: ../installation.rst:207
 msgid ""
 "To download old versions of OpenShot Video Editor, you can visit "
 "https://github.com/OpenShot/openshot-qt/tags. Click on the version number "
@@ -286,88 +361,243 @@ msgstr ""
 "qt/tags。點選所需的版本號，並捲動至底部的發行說明下方。您會找到各作業系統的下載連結。下載適合您電腦的版本，並依照上述安裝說明操作。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:170
+#: ../installation.rst:212
 msgid ""
 "NOTE: Projects (\\*.osp) made with newer versions of OpenShot Video Editor "
 "might not support older versions."
 msgstr "注意：使用較新版 OpenShot Video Editor 製作的專案（\\*.osp）可能無法在舊版本中開啟。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:173
+#: ../installation.rst:215
 msgid "Uninstall"
 msgstr "解除安裝"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:175
+#: ../installation.rst:217
 msgid ""
-"To fully uninstall OpenShot from your system, you must **manually delete** "
-"the ``.openshot_qt`` folder: ``~/.openshot_qt/`` or "
-"``C:\\Users\\USERNAME\\.openshot_qt\\``, which contains all settings and "
-"files used by OpenShot. Be sure to **backup** any recovery files of your "
-"existing projects first (\\*.osp files). Please see "
-":ref:`preferences_reset_ref` for instructions on clearing the previous "
-"``openshot.settings`` file (for a clean install with **default "
-"preferences**)."
+"Remove OpenShot using the method you used to install it. You do not need to "
+"delete your projects or media. Preferences and recovery files may remain "
+"after uninstalling. If you also want to remove those, first back up any "
+"recovery files you need, then see :ref:`preferences_reset_ref` for the "
+"settings folder location."
 msgstr ""
-"要完全從系統中解除安裝 OpenShot，您必須\\ **手動刪除**``.openshot_qt`` 資料夾：\\ "
-"``~/.openshot_qt/`` 或 ``C:\\Users\\USERNAME\\.openshot_qt\\`` ，該資料夾包含 "
-"OpenShot 使用的所有設定和檔案。請務必先\\ ** 備份**\\ 現有專案的任何復原檔案（\\*.osp 檔）。請參閱 "
-":ref:`preferences_reset_ref` 以取得清除先前 ``openshot.settings`` 檔案（以進行\\ "
-"**預設偏好設定** 的全新安裝）的說明。"
+"請使用您安裝時所用的方法移除 "
+"OpenShot。您不需要刪除專案或媒體。偏好設定和復原檔案可能會在卸載後保留。如果您也想移除這些檔案，請先備份所需的復原檔案，然後參閱 "
+":ref:`preferences_reset_ref` 了解設定資料夾位置。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:182
+#: ../installation.rst:222
 msgid "Windows"
 msgstr "Windows"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:184
-msgid "Open **Control Panel** from the Start menu"
-msgstr "從開始選單開啟\\ **控制台**"
+#: ../installation.rst:224
+msgid "Open **Settings** from the Start menu"
+msgstr "從開始選單開啟 **設定**"
+
+#: ../installation.rst:225
+msgid "Go to **Apps** and find OpenShot Video Editor"
+msgstr "前往 **應用程式**，找到 OpenShot Video Editor"
+
+#: ../installation.rst:226
+msgid ""
+"Choose **Uninstall** (works for both the Store version and the regular "
+"installer)"
+msgstr "選擇 **解除安裝** （適用於商店版本和一般安裝程式）"
+
+#: ../installation.rst:228
+msgid ""
+"For a portable installation, delete the folder where you installed OpenShot."
+msgstr "若為攜帶版安裝，請刪除您安裝 OpenShot 的資料夾。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:185
-msgid "Click on **Programs and Features**"
-msgstr "點選\\ **程式和功能**"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:186
-msgid "Select OpenShot Video Editor, then click **Uninstall**"
-msgstr "選擇 OpenShot Video Editor，然後點擊\\ **解除安裝**"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:191
+#: ../installation.rst:233
 msgid "Open **Finder** and go to **Applications**"
 msgstr "開啟\\ **Finder** 並前往\\ **應用程式**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:192
+#: ../installation.rst:234
 msgid "Drag the OpenShot Video Editor icon to the **Trash** in the Dock"
 msgstr "將 OpenShot Video Editor 圖示拖曳到 Dock 中的\\ **垃圾桶**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/installation.rst:193
+#: ../installation.rst:235
 msgid "Right-click **Trash** and choose **Empty Trash**"
 msgstr "右鍵點擊\\ **垃圾桶** 並選擇\\ **清空垃圾桶**"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:196
-msgid "Ubuntu (Linux)"
-msgstr "Ubuntu（Linux）"
+#: ../installation.rst:238
+msgid "Linux"
+msgstr "Linux"
 
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:198
-msgid "Open up **Files**"
-msgstr "開啟\\ **檔案**"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:199
-msgid "Locate the ``*.AppImage`` and delete the file"
-msgstr "找到 ``*.AppImage`` 檔案並刪除"
-
-# Translated with gpt-4.1-mini
-#: ../doc/installation.rst:200
+#: ../installation.rst:240
 msgid ""
-"OR click Activities, Right-click on OpenShot Video Editor icon, and choose "
-"**Remove AppImage from System**"
-msgstr "或點擊活動，右鍵點擊 OpenShot Video Editor 圖示，選擇\\ **從系統移除 AppImage**"
+"**Snap:** remove it in your software manager, or run ``sudo snap remove "
+"openshot-qt``."
+msgstr "**Snap：** 在您的軟體管理員中移除，或執行 ``sudo snap remove openshot-qt``。"
+
+#: ../installation.rst:241
+msgid ""
+"**AppImage:** delete the ``*.AppImage`` file. If you used AppImageLauncher, "
+"choose **Remove AppImage from System**."
+msgstr ""
+"**AppImage：** 刪除 ``*.AppImage`` 檔案。如果您使用 AppImageLauncher，請選擇 **從系統移除 "
+"AppImage**。"
+
+#: ../installation.rst:242
+msgid ""
+"**PPA or distribution package:** remove OpenShot in your package manager, or"
+" run ``sudo apt remove openshot-qt`` on Ubuntu."
+msgstr ""
+"**PPA 或發行版套件：** 在您的套件管理器中移除 OpenShot，或在 Ubuntu 上執行 ``sudo apt remove "
+"openshot-qt``。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you are upgrading from a previous version of OpenShot or are experiencing"
+#~ " a crash or error message after launching OpenShot, please see "
+#~ ":ref:`preferences_reset_ref` for instructions on clearing the previous "
+#~ "``openshot.settings`` file (for a clean install with **default "
+#~ "preferences**)."
+#~ msgstr ""
+#~ "如果您是從先前版本升級 OpenShot，或在啟動 OpenShot 後遇到崩潰或錯誤訊息，請參閱 "
+#~ ":ref:`preferences_reset_ref` 以獲取清除先前 ``openshot.settings`` 檔案的說明（用於全新安裝並恢復 "
+#~ "**預設偏好設定** ）。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Download the Windows installer from the `official download page "
+#~ "<https://www.openshot.org/download/>`_ (the download page contains both "
+#~ "64-bit and 32-bit versions), double click it, and follow the directions on "
+#~ "screen. Once completed, OpenShot will be installed and available in your "
+#~ "Start menu."
+#~ msgstr ""
+#~ "從 `官方下載頁面 <https://www.openshot.org/download/>`_ 下載 Windows 安裝程式（下載頁面包含 64 "
+#~ "位元和 32 位元版本），雙擊執行並依照螢幕指示操作。完成後，OpenShot 將會安裝並出現在您的開始選單中。 `official download "
+#~ "page <https://www.openshot.org/download/>`_"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you need to install OpenShot on Windows without Administrator "
+#~ "permissions, we also support a portable installation process. Download the "
+#~ "Windows installer from the `official download page "
+#~ "<https://www.openshot.org/download/>`_, open the command prompt, and type "
+#~ "the following commands:"
+#~ msgstr ""
+#~ "如果您需要在 Windows 上無管理員權限安裝 OpenShot，我們也支援免安裝版本。請從 `官方下載頁面 "
+#~ "<https://www.openshot.org/download/>`_ 下載 Windows 安裝程式，打開命令提示字元，並輸入以下指令： "
+#~ "`official download page <https://www.openshot.org/download/>`_"
+
+#~ msgid ""
+#~ "The current Mac download is built for Intel Macs. On an Apple Silicon Mac, "
+#~ "you can run this Intel version using Rosetta. A native Apple Silicon version"
+#~ " is not currently available."
+#~ msgstr ""
+#~ "目前的 Mac 下載版本是為 Intel Mac 建置。在 Apple Silicon Mac 上，您可以使用 Rosetta 執行此 Intel "
+#~ "版本。目前尚無原生 Apple Silicon 版本可用。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Most Linux distributions have a version of OpenShot in their software "
+#~ "repositories, which can be installed using your package manager / software "
+#~ "store. However, these packaged versions are often very outdated (be sure to "
+#~ "check the version number: :guilabel:`Help→About OpenShot`). For this reason,"
+#~ " we recommend installing an AppImage from the `official download page "
+#~ "<https://www.openshot.org/download/>`_."
+#~ msgstr ""
+#~ "大多數 Linux 發行版的軟體倉庫中都有 OpenShot 版本，可透過套件管理器或軟體商店安裝。但這些封裝版本通常非常過時（請務必檢查版本號：\\ "
+#~ ":guilabel:`說明→關於 OpenShot` ）。因此，我們建議從 ` 官方下載頁面 "
+#~ "<https://www.openshot.org/download/>`_ 安裝 AppImage。 `official download page "
+#~ "<https://www.openshot.org/download/>`_"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Please verify that the ``libfuse2`` library is installed, which is required "
+#~ "to mount and read an AppImage. On newer versions of Ubuntu (i.e. 22.04+), "
+#~ "``libfuse2`` is not installed by default. You can install it with the "
+#~ "following command:"
+#~ msgstr ""
+#~ "請確認已安裝 ``libfuse2`` 函式庫，此函式庫是掛載和讀取 AppImage 所必需的。在較新版本的 Ubuntu（例如 22.04 "
+#~ "以上）中，預設未安裝 ``libfuse2`` 。您可以使用以下指令安裝："
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "If you plan on using OpenShot often, you will probably want an integrated "
+#~ "launcher for our AppImage. We recommend using AppImageLauncher, which is the"
+#~ " officially supported way to launch (and manage) AppImage files on your "
+#~ "Linux desktop. If you are on a Debian-based distro (Ubuntu, Mint, etc...), "
+#~ "there is an official AppImageLauncher PPA:"
+#~ msgstr ""
+#~ "如果您經常使用 OpenShot，可能會想要一個整合的 AppImage 啟動器。我們推薦使用 AppImageLauncher，這是官方支援的在 "
+#~ "Linux 桌面啟動（及管理）AppImage 檔案的方式。如果您使用基於 Debian 的發行版（如 Ubuntu、Mint 等），有官方的 "
+#~ "AppImageLauncher PPA："
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "For Debian-based Linux distributions (Ubuntu, Mint, etc...), we also have a "
+#~ "PPA (Personal Package Archive), which adds our official OpenShot software "
+#~ "repository to your package manager, making it possible to install our latest"
+#~ " version, without relying on our AppImages."
+#~ msgstr ""
+#~ "對於基於 Debian 的 Linux 發行版（Ubuntu、Mint 等），我們也提供 PPA（個人套件檔案庫），可將我們的官方 OpenShot "
+#~ "軟體倉庫加入您的套件管理器，讓您能安裝最新版本，而不必依賴 AppImage。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Under \"Linux (Beta)\" select \"Turn On\". Default values are fine."
+#~ msgstr "在「Linux (Beta)」下選擇「開啟」。預設值即可。"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "When the Terminal appears (i.e. black window), Copy/Paste the following "
+#~ "command:"
+#~ msgstr "當終端機視窗（即黑色視窗）出現時，複製/貼上以下指令："
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
+#~ msgstr ""
+#~ "``bash <(wget -O - http://openshot.org/files/chromeos/install-stable.sh)``"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "To fully uninstall OpenShot from your system, you must **manually delete** "
+#~ "the ``.openshot_qt`` folder: ``~/.openshot_qt/`` or "
+#~ "``C:\\Users\\USERNAME\\.openshot_qt\\``, which contains all settings and "
+#~ "files used by OpenShot. Be sure to **backup** any recovery files of your "
+#~ "existing projects first (\\*.osp files). Please see "
+#~ ":ref:`preferences_reset_ref` for instructions on clearing the previous "
+#~ "``openshot.settings`` file (for a clean install with **default "
+#~ "preferences**)."
+#~ msgstr ""
+#~ "要完全從系統中解除安裝 OpenShot，您必須\\ **手動刪除**``.openshot_qt`` 資料夾：\\ "
+#~ "``~/.openshot_qt/`` 或 ``C:\\Users\\USERNAME\\.openshot_qt\\`` ，該資料夾包含 "
+#~ "OpenShot 使用的所有設定和檔案。請務必先\\ ** 備份**\\ 現有專案的任何復原檔案（\\*.osp 檔）。請參閱 "
+#~ ":ref:`preferences_reset_ref` 以取得清除先前 ``openshot.settings`` 檔案（以進行\\ "
+#~ "**預設偏好設定** 的全新安裝）的說明。"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Open **Control Panel** from the Start menu"
+#~ msgstr "從開始選單開啟\\ **控制台**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Click on **Programs and Features**"
+#~ msgstr "點選\\ **程式和功能**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Select OpenShot Video Editor, then click **Uninstall**"
+#~ msgstr "選擇 OpenShot Video Editor，然後點擊\\ **解除安裝**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Ubuntu (Linux)"
+#~ msgstr "Ubuntu（Linux）"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Open up **Files**"
+#~ msgstr "開啟\\ **檔案**"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Locate the ``*.AppImage`` and delete the file"
+#~ msgstr "找到 ``*.AppImage`` 檔案並刪除"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OR click Activities, Right-click on OpenShot Video Editor icon, and choose "
+#~ "**Remove AppImage from System**"
+#~ msgstr "或點擊活動，右鍵點擊 OpenShot Video Editor 圖示，選擇\\ **從系統移除 AppImage**"

@@ -79,6 +79,25 @@ def format_export_filename(filename, format_ext, default_filename="Untitled Proj
     return file_name
 
 
+def load_export_presets(translate):
+    """Read presets once per dialog, preserving file order and duplicate titles."""
+    by_type = {}
+    by_title = {}
+    for folder in (info.EXPORT_PRESETS_PATH, info.USER_PRESETS_PATH):
+        for filename in os.listdir(folder):
+            path = os.path.join(folder, filename)
+            try:
+                document = xml.parse(path)
+                project_type = translate(document.getElementsByTagName("type")[0].firstChild.data)
+                title = translate(document.getElementsByTagName("title")[0].firstChild.data)
+            except (ExpatError, OSError, IndexError, AttributeError) as error:
+                log.error("Failed to parse file '%s' as a preset: %s", path, error)
+                continue
+            by_type.setdefault(project_type, []).append(document)
+            by_title.setdefault(title, []).append(document)
+    return by_type, by_title
+
+
 def add_target_item(combo, data, label, codec, backend, reason):
     """Append a target with its CPU/GPU badge. data is the preset title, or None
     for advanced settings that match no preset."""
@@ -221,29 +240,15 @@ class Export(QDialog):
 
         self.load_profiles()
 
-        # ********* Simple Project Type **********
-        # load the simple project type dropdown
-        presets = []
-
-        for preset_folder in [info.EXPORT_PRESETS_PATH, info.USER_PRESETS_PATH]:
-            for file in os.listdir(preset_folder):
-                preset_path = os.path.join(preset_folder, file)
-                try:
-                    xmldoc = xml.parse(preset_path)
-                    type = xmldoc.getElementsByTagName("type")
-                    presets.append(_(type[0].childNodes[0].data))
-
-                except ExpatError as e:
-                    # This indicates an invalid Preset file - display an error and continue
-                    log.error("Failed to parse file '%s' as a preset: %s" % (preset_path, e))
+        # Load before adding the first item, which triggers target selection.
+        self.presets_by_type, self.presets_by_title = load_export_presets(_)
 
         # Add first project type (always add this one first)
         all_formats_text = _("All Formats")
         self.cboSimpleProjectType.addItem(all_formats_text, all_formats_text)
 
         # Add remaining project types (exclude duplicates)
-        presets = list(set(presets))
-        for item in sorted(presets):
+        for item in sorted(self.presets_by_type):
             if item != all_formats_text:
                 self.cboSimpleProjectType.addItem(item, item)
 
@@ -488,50 +493,36 @@ class Export(QDialog):
         _ = get_app()._tr
 
         capabilities = cached_encoder_capabilities(get_app())
-        # parse the xml files and get targets that match the project type
+        # Recheck encoder availability even when the presets have already loaded.
         project_types = []
         codec_support = {}
         target_details = {}
         self.video_targets = {}
-        for preset_folder in [info.EXPORT_PRESETS_PATH, info.USER_PRESETS_PATH]:
-            for file in os.listdir(preset_folder):
-                preset_path = os.path.join(preset_folder, file)
-                try:
-                    xmldoc = xml.parse(preset_path)
-                    type = xmldoc.getElementsByTagName("type")
-
-                    if _(type[0].childNodes[0].data) == selected_project:
-                        titles = xmldoc.getElementsByTagName("title")
-                        videocodecs = xmldoc.getElementsByTagName("videocodec")
-                        for title in titles:
-                            project_types.append(_(title.childNodes[0].data))
-                        container_nodes = xmldoc.getElementsByTagName("videoformat")
-                        container = (container_nodes[0].firstChild.data
-                                     if container_nodes and container_nodes[0].firstChild else "")
-                        codec_name = (videocodecs[0].firstChild.data
-                                      if videocodecs and videocodecs[0].firstChild else "")
-                        self.video_targets.update(
-                            (_(title.childNodes[0].data), (container, codec_name)) for title in titles)
-                        for codec in videocodecs:
-                            codec_text = ""
-                            if codec.childNodes:
-                                codec_text = codec.childNodes[0].data
-                            if codec_text not in codec_support:
-                                codec_support[codec_text] = encoder_support(codec_text, capabilities=capabilities)
-                            backend, supported, reason = codec_support[codec_text]
-                            if supported:
-                                for title in titles:
-                                    target = _(title.childNodes[0].data)
-                                    target_details[target] = (
-                                        export_choice_label(target, container, codec_text, backend),
-                                        codec_text, backend, reason)
-
-                except ExpatError as e:
-                    # This indicates an invalid Preset file - display an error and continue
-                    log.error("Failed to parse file '%s' as a preset: %s" % (preset_path, e))
-
-                # Free up DOM memory
-                xmldoc.unlink()
+        for xmldoc in self.presets_by_type.get(selected_project, ()):
+            titles = xmldoc.getElementsByTagName("title")
+            videocodecs = xmldoc.getElementsByTagName("videocodec")
+            for title in titles:
+                project_types.append(_(title.childNodes[0].data))
+            container_nodes = xmldoc.getElementsByTagName("videoformat")
+            container = (container_nodes[0].firstChild.data
+                         if container_nodes and container_nodes[0].firstChild else "")
+            codec_name = (videocodecs[0].firstChild.data
+                          if videocodecs and videocodecs[0].firstChild else "")
+            self.video_targets.update(
+                (_(title.childNodes[0].data), (container, codec_name)) for title in titles)
+            for codec in videocodecs:
+                codec_text = ""
+                if codec.childNodes:
+                    codec_text = codec.childNodes[0].data
+                if codec_text not in codec_support:
+                    codec_support[codec_text] = encoder_support(codec_text, capabilities=capabilities)
+                backend, supported, reason = codec_support[codec_text]
+                if supported:
+                    for title in titles:
+                        target = _(title.childNodes[0].data)
+                        target_details[target] = (
+                            export_choice_label(target, container, codec_text, backend),
+                            codec_text, backend, reason)
 
         # Saved project export settings are restored after the initial defaults.
         default_codec = preferred_export_codec({
@@ -678,111 +669,92 @@ class Export(QDialog):
             self.cboSimpleVideoProfile.clear()
             self.cboSimpleQuality.clear()
 
-            # parse the xml to return suggested profiles
-            profile_index = 0
-            all_profiles = False
-            for preset_folder in [info.EXPORT_PRESETS_PATH, info.USER_PRESETS_PATH]:
-                for file in os.listdir(preset_folder):
-                    preset_path = os.path.join(preset_folder, file)
-                    try:
-                        xmldoc = xml.parse(preset_path)
-                        title = xmldoc.getElementsByTagName("title")
-                        if _(title[0].childNodes[0].data) == selected_target:
-                            profiles = xmldoc.getElementsByTagName("projectprofile")
+            for xmldoc in self.presets_by_title.get(selected_target, ()):
+                profiles = xmldoc.getElementsByTagName("projectprofile")
 
-                            # get the basic profile
-                            all_profiles = False
-                            if profiles:
-                                # Disable profile filter button
-                                self.btnBrowseProfiles.setEnabled(False)
+                if profiles:
+                    # Disable profile filter button
+                    self.btnBrowseProfiles.setEnabled(False)
 
-                                # if profiles are defined, show them
-                                for profile in profiles:
-                                    profiles_list.append(_(profile.childNodes[0].data))
-                                profiles_list = sorted(profiles_list)
-                            else:
-                                # show all profiles
-                                all_profiles = True
+                    # if profiles are defined, show them
+                    for profile in profiles:
+                        profiles_list.append(_(profile.childNodes[0].data))
+                    profiles_list = sorted(profiles_list)
+                else:
+                    # show all profiles
 
-                                # Enable profile filter button
-                                self.btnBrowseProfiles.setEnabled(True)
-                                for profile_name in self.profile_names:
-                                    profiles_list.append(profile_name)
+                    # Enable profile filter button
+                    self.btnBrowseProfiles.setEnabled(True)
+                    for profile_name in self.profile_names:
+                        profiles_list.append(profile_name)
 
-                            # Allow targets to override the following setting (export to)
-                            # Export to:  "Video & Audio", "Video Only", "Audio Only", "Image Sequence"
-                            # Default to "Video & Audio" if XML export-to element missing
-                            export_to_options = [_("Video & Audio"), _("Video Only"),
-                                                 _("Audio Only"), _("Image Sequence")]
-                            export_to = export_to_options[0]
-                            if xmldoc.getElementsByTagName("export-to"):
-                                export_to = _(xmldoc.getElementsByTagName("export-to")[0].childNodes[0].data)
-                            if export_to in export_to_options:
-                                self.cboExportTo.setCurrentIndex(export_to_options.index(export_to))
+                # Allow targets to override the following setting (export to)
+                # Export to:  "Video & Audio", "Video Only", "Audio Only", "Image Sequence"
+                # Default to "Video & Audio" if XML export-to element missing
+                export_to_options = [_("Video & Audio"), _("Video Only"),
+                                     _("Audio Only"), _("Image Sequence")]
+                export_to = export_to_options[0]
+                if xmldoc.getElementsByTagName("export-to"):
+                    export_to = _(xmldoc.getElementsByTagName("export-to")[0].childNodes[0].data)
+                if export_to in export_to_options:
+                    self.cboExportTo.setCurrentIndex(export_to_options.index(export_to))
 
-                            # get the video bit rate(s)
-                            videobitrate = xmldoc.getElementsByTagName("videobitrate")
-                            for rate in videobitrate:
-                                v_l = rate.attributes["low"].value
-                                v_m = rate.attributes["med"].value
-                                v_h = rate.attributes["high"].value
-                                self.vbr = {_("Low"): v_l, _("Med"): v_m, _("High"): v_h}
+                # get the video bit rate(s)
+                videobitrate = xmldoc.getElementsByTagName("videobitrate")
+                for rate in videobitrate:
+                    v_l = rate.attributes["low"].value
+                    v_m = rate.attributes["med"].value
+                    v_h = rate.attributes["high"].value
+                    self.vbr = {_("Low"): v_l, _("Med"): v_m, _("High"): v_h}
 
-                            # get the audio bit rates
-                            audiobitrate = xmldoc.getElementsByTagName("audiobitrate")
-                            for audiorate in audiobitrate:
-                                a_l = audiorate.attributes["low"].value
-                                a_m = audiorate.attributes["med"].value
-                                a_h = audiorate.attributes["high"].value
-                                self.abr = {_("Low"): a_l, _("Med"): a_m, _("High"): a_h}
+                # get the audio bit rates
+                audiobitrate = xmldoc.getElementsByTagName("audiobitrate")
+                for audiorate in audiobitrate:
+                    a_l = audiorate.attributes["low"].value
+                    a_m = audiorate.attributes["med"].value
+                    a_h = audiorate.attributes["high"].value
+                    self.abr = {_("Low"): a_l, _("Med"): a_m, _("High"): a_h}
 
-                            # get the remaining values
-                            vf = xmldoc.getElementsByTagName("videoformat")
-                            self.txtVideoFormat.setText(vf[0].childNodes[0].data)
-                            vc = xmldoc.getElementsByTagName("videocodec")
-                            if vc[0].childNodes:
-                                self.txtVideoCodec.setText(vc[0].childNodes[0].data)
-                            else:
-                                self.txtVideoCodec.setText("")
-                            sr = xmldoc.getElementsByTagName("samplerate")
-                            self.txtSampleRate.setValue(int(sr[0].childNodes[0].data))
-                            c = xmldoc.getElementsByTagName("audiochannels")
-                            self.txtChannels.setValue(int(c[0].childNodes[0].data))
-                            c = xmldoc.getElementsByTagName("audiochannellayout")
+                # get the remaining values
+                vf = xmldoc.getElementsByTagName("videoformat")
+                self.txtVideoFormat.setText(vf[0].childNodes[0].data)
+                vc = xmldoc.getElementsByTagName("videocodec")
+                if vc[0].childNodes:
+                    self.txtVideoCodec.setText(vc[0].childNodes[0].data)
+                else:
+                    self.txtVideoCodec.setText("")
+                sr = xmldoc.getElementsByTagName("samplerate")
+                self.txtSampleRate.setValue(int(sr[0].childNodes[0].data))
+                c = xmldoc.getElementsByTagName("audiochannels")
+                self.txtChannels.setValue(int(c[0].childNodes[0].data))
+                c = xmldoc.getElementsByTagName("audiochannellayout")
 
-                            # check for compatible audio codec
-                            ac = xmldoc.getElementsByTagName("audiocodec")
-                            if ac[0].childNodes:
-                                audio_codec_name = ac[0].childNodes[0].data
-                                if audio_codec_name == "aac":
-                                    # Determine which version of AAC encoder is available
-                                    if openshot.FFmpegWriter.IsValidCodec("libfaac"):
-                                        self.txtAudioCodec.setText("libfaac")
-                                    elif openshot.FFmpegWriter.IsValidCodec("libvo_aacenc"):
-                                        self.txtAudioCodec.setText("libvo_aacenc")
-                                    elif openshot.FFmpegWriter.IsValidCodec("aac"):
-                                        self.txtAudioCodec.setText("aac")
-                                    else:
-                                        # fallback audio codec
-                                        self.txtAudioCodec.setText("ac3")
-                                else:
-                                    # fallback audio codec
-                                    self.txtAudioCodec.setText(audio_codec_name)
-                            else:
-                                # no valid audio codec
-                                self.txtAudioCodec.setText("")
+                # check for compatible audio codec
+                ac = xmldoc.getElementsByTagName("audiocodec")
+                if ac[0].childNodes:
+                    audio_codec_name = ac[0].childNodes[0].data
+                    if audio_codec_name == "aac":
+                        # Determine which version of AAC encoder is available
+                        if openshot.FFmpegWriter.IsValidCodec("libfaac"):
+                            self.txtAudioCodec.setText("libfaac")
+                        elif openshot.FFmpegWriter.IsValidCodec("libvo_aacenc"):
+                            self.txtAudioCodec.setText("libvo_aacenc")
+                        elif openshot.FFmpegWriter.IsValidCodec("aac"):
+                            self.txtAudioCodec.setText("aac")
+                        else:
+                            # fallback audio codec
+                            self.txtAudioCodec.setText("ac3")
+                    else:
+                        # fallback audio codec
+                        self.txtAudioCodec.setText(audio_codec_name)
+                else:
+                    # no valid audio codec
+                    self.txtAudioCodec.setText("")
 
-                            for layout_index, layout in enumerate(self.channel_layout_choices):
-                                if layout == int(c[0].childNodes[0].data):
-                                    self.cboChannelLayout.setCurrentIndex(layout_index)
-                                    break
-
-                        # Free up DOM memory
-                        xmldoc.unlink()
-
-                    except ExpatError as e:
-                        # This indicates an invalid Preset file - display an error and continue
-                        log.error("Failed to parse file '%s' as a preset: %s" % (preset_path, e))
+                for layout_index, layout in enumerate(self.channel_layout_choices):
+                    if layout == int(c[0].childNodes[0].data):
+                        self.cboChannelLayout.setCurrentIndex(layout_index)
+                        break
 
             # init the profiles combo
             for item in profiles_list:
@@ -812,7 +784,7 @@ class Export(QDialog):
             self.update_all_formats_bitrates()
 
             # Default to the highest quality setting (or previous quality setting)
-            if previous_quality <= self.cboSimpleQuality.count() - 1:
+            if 0 <= previous_quality <= self.cboSimpleQuality.count() - 1:
                 self.cboSimpleQuality.setCurrentIndex(previous_quality)
             else:
                 self.cboSimpleQuality.setCurrentIndex(self.cboSimpleQuality.count() - 1)

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,56 +20,51 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:23
+#: ../titles.rst:23
 msgid "Text & Titles"
 msgstr "Tekst i Naslovi"
 
-#: ../doc/titles.rst:25
+#: ../titles.rst:25
 msgid ""
-"Adding text overlays, lower thirds, and titles is an important aspect of "
-"video editing, and OpenShot comes with an easy-to-use Title Editor. Use the "
-"Title menu (located in the main menu of OpenShot) to launch the Title "
-"Editor. You can also use the keyboard shortcut :kbd:`Ctrl+T`."
+"For most headings, labels, and lower thirds, **edit text directly in the "
+"preview**. This is the recommended way to add text: type your words, adjust "
+"their style, and position them over your video."
 msgstr ""
-"Dodavanje tekstualnih slojeva, donjih trećina i naslova važan je aspekt "
-"video montaže, a OpenShot dolazi s jednostavnim Uređivačem Naslova. "
-"Koristite izbornik Naslov (smješten u glavnom izborniku OpenShota) za "
-"pokretanje Uređivača Naslova. Također možete koristiti prečac na tipkovnici "
-":kbd:`Ctrl+T`."
+"Za većinu naslova, oznaka i donjih trećina, **uređujte tekst izravno u "
+"pregledu**. Ovo je preporučeni način dodavanja teksta: upišite svoje riječi,"
+" prilagodite njihov stil i pozicionirajte ih preko vašeg videa."
 
-# Translated with gpt-4.1-mini
-#: ../doc/titles.rst:29
+#: ../titles.rst:28
 msgid ""
-"Titles are simply vector image files with transparent backgrounds "
-"(``*.svg``). OpenShot comes with many easy-to-use templates, but you can "
-"also create your own or import new templates into OpenShot. These templates "
-"allow you to quickly change the text, font, size, color, and background "
-"color. You can also launch an advanced, external SVG editor for further "
-"customizations (if needed). Once the title is added to your project, drag "
-"and drop the title on a Track above a video clip. The transparent background"
-" will allow the video below to appear behind the text."
+"For timed subtitles or dialogue, use the :ref:`Caption effect "
+"<caption_effect_ref>`, which supports SRT and VTT captions and an editor for"
+" their timing. For more graphical designs, use :ref:`title templates "
+"<title_editor_ref>`: customizable layouts with text, shapes, and artwork. "
+"See :ref:`animated_titles_ref` for Blender-based 3D titles."
 msgstr ""
-"Naslovi su jednostavno vektorske slikovne datoteke s prozirnim pozadinama "
-"(``*.svg``). OpenShot dolazi s mnogim jednostavnim predlošcima, ali možete i"
-" sami stvoriti svoje ili uvesti nove predloške u OpenShot. Ovi predlošci "
-"omogućuju brzo mijenjanje teksta, fonta, veličine, boje i boje pozadine. "
-"Također možete pokrenuti napredni, vanjski SVG uređivač za dodatne "
-"prilagodbe (ako je potrebno). Nakon što je naslov dodan u vaš projekt, "
-"povucite i ispustite naslov na stazu iznad video isječka. Prozirna pozadina "
-"omogućit će da se video ispod prikaže iza teksta."
+"Za vremenski usklađene titlove ili dijaloge koristite :ref:`Caption effect "
+"<caption_effect_ref>`, koji podržava SRT i VTT titlove te uređivač njihovog "
+"vremenskog usklađivanja. Za grafički složenije dizajne koristite :ref:`title"
+" templates <title_editor_ref>`: prilagodljive rasporede s tekstom, oblicima "
+"i ilustracijama. Pogledajte :ref:`animated_titles_ref` za 3D naslove "
+"temeljene na Blenderu."
 
-#: ../doc/titles.rst:38
+#: ../titles.rst:35
 msgid "Edit text directly in the preview"
 msgstr "Uredi tekst izravno u pretpregledu"
 
-#: ../doc/titles.rst:40
+#: ../titles.rst:37
 msgid ""
 "The quickest way to add text is to type it straight onto the video preview."
 msgstr ""
 "Najbrži način za dodavanje teksta je da ga upišete izravno na video "
 "pretpregled."
 
-#: ../doc/titles.rst:42
+#: ../titles.rst:-1
+msgid "Timeline toolbar with the Tt Add Text button"
+msgstr "Alatna traka vremenske linije s gumbom Tt Dodaj tekst"
+
+#: ../titles.rst:42
 msgid ""
 "Click **Tt** in the **Timeline** toolbar, choose **Title → Text**, or press "
 ":kbd:`Shift+T`. A text clip is added at the playhead, above the clips "
@@ -81,11 +76,11 @@ msgstr ""
 "playheada, iznad postojećih isječaka, a njegov privremeni tekst je označen i"
 " spreman za zamjenu pisanjem."
 
-#: ../doc/titles.rst:45
+#: ../titles.rst:45
 msgid "Type your text. Press :kbd:`Shift+Enter` for a new line."
 msgstr "Upišite svoj tekst. Pritisnite :kbd:`Shift+Enter` za novi redak."
 
-#: ../doc/titles.rst:46
+#: ../titles.rst:46
 msgid ""
 "Press :kbd:`Enter`, or click outside the text, to finish. Clicking anywhere "
 "else (the preview, the timeline, another dock), moving the playhead, or "
@@ -104,85 +99,97 @@ msgstr ""
 "tekst (ili, pri uređivanju postojećeg teksta, da odbacite ovu sesiju "
 "uređivanja)."
 
-#: ../doc/titles.rst:53
+#: ../titles.rst:53
 msgid ""
 "To edit an existing text, double-click it in the preview, select its clip "
 "and press :kbd:`Enter`, or right-click the clip and choose **Text → Edit "
-"Text**. All of its text is selected, so typing replaces it. Starting "
-"playback or seeking ends editing without keeping unfinished changes, so "
-"press :kbd:`Enter` first to keep them."
+"Text**. All of its text is selected, so typing replaces it."
 msgstr ""
-"Za uređivanje postojećeg teksta, dvaput kliknite na njega u pretpregledu, "
+"Za uređivanje postojećeg teksta, dvaput kliknite na njega u pregledu, "
 "odaberite njegov isječak i pritisnite :kbd:`Enter`, ili kliknite desnom "
-"tipkom na isječak i odaberite **Text → Edit Text**. Sav tekst je označen, pa"
-" će pisanje zamijeniti postojeći tekst. Pokretanje reprodukcije ili traženje"
-" završava uređivanje bez spremanja nedovršenih promjena, stoga prvo "
-"pritisnite :kbd:`Enter` da ih sačuvate."
+"tipkom na isječak i odaberite **Tekst → Uredi tekst**. Sav tekst je odabran,"
+" pa će tipkanje zamijeniti postojeći."
 
-#: ../doc/titles.rst:61
+#: ../titles.rst:-1
+msgid ""
+"Editing a text clip directly in the Video Preview with the floating style "
+"bar visible"
+msgstr ""
+"Uređivanje tekstualnog isječka izravno u Video pregledu s vidljivom "
+"plutajućom trakom stilova"
+
+#: ../titles.rst:63
 msgid "Text style bar"
 msgstr "Alatna traka za stil teksta"
 
-#: ../doc/titles.rst:63
+#: ../titles.rst:65
 msgid "While you type, a small style bar floats over the video preview:"
 msgstr ""
 "Dok tipkate, mala alatna traka za stil lebdi iznad video pretpregleda:"
 
-#: ../doc/titles.rst:69
+#: ../titles.rst:-1
+msgid ""
+"Text style bar with font, size, bold, italic, color, alignment, and More "
+"controls"
+msgstr ""
+"Traka stilova teksta s fontom, veličinom, podebljanim, kurzivom, bojom, "
+"poravnanjem i dodatnim kontrolama"
+
+#: ../titles.rst:74
 msgid "Control"
 msgstr "Kontrola"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:69 ../doc/titles.rst:165 ../doc/titles.rst:184
-#: ../doc/titles.rst:306 ../doc/titles.rst:325
+#: ../titles.rst:74 ../titles.rst:179 ../titles.rst:198 ../titles.rst:320
+#: ../titles.rst:339
 msgid "Description"
 msgstr "Opis"
 
-#: ../doc/titles.rst:71
+#: ../titles.rst:76
 msgid "Font"
 msgstr "Font"
 
-#: ../doc/titles.rst:71
+#: ../titles.rst:76
 msgid "The font family, from the fonts installed on your computer"
 msgstr "Obitelj fontova, iz fontova instaliranih na vašem računalu"
 
-#: ../doc/titles.rst:72
+#: ../titles.rst:77
 msgid "Size"
 msgstr "Veličina"
 
-#: ../doc/titles.rst:72
+#: ../titles.rst:77
 msgid "The font size, in project pixels"
 msgstr "Veličina fonta, u pikselima projekta"
 
-#: ../doc/titles.rst:73
+#: ../titles.rst:78
 msgid "Bold / Italic"
 msgstr "Podebljano / Kurziv"
 
-#: ../doc/titles.rst:73
+#: ../titles.rst:78
 msgid "Toggle bold and italic for the whole text"
 msgstr "Uključi ili isključi podebljano i kurziv za cijeli tekst"
 
-#: ../doc/titles.rst:74
+#: ../titles.rst:79
 msgid "Color"
 msgstr "Boja"
 
-#: ../doc/titles.rst:74
+#: ../titles.rst:79
 msgid "The text color (choose a transparent color to show only the outline)"
 msgstr "Boja teksta (odaberite prozirnu boju da se prikaže samo obrub)"
 
-#: ../doc/titles.rst:75
+#: ../titles.rst:80
 msgid "Alignment"
 msgstr "Poravnanje"
 
-#: ../doc/titles.rst:75
+#: ../titles.rst:80
 msgid "Align lines left, center or right inside the text box"
 msgstr "Poravnajte retke lijevo, centrirano ili desno unutar okvira za tekst"
 
-#: ../doc/titles.rst:76
+#: ../titles.rst:81
 msgid "More (…)"
 msgstr "Više (…)"
 
-#: ../doc/titles.rst:76
+#: ../titles.rst:81
 msgid ""
 "Open **Edit Style** for background, padding, rounded corners, outline, "
 "border, box width, and letter and line spacing"
@@ -190,7 +197,7 @@ msgstr ""
 "Otvori **Uredi stil** za pozadinu, razmake, zaobljene kutove, obrub, okvir, "
 "širinu okvira te razmak između slova i redaka"
 
-#: ../doc/titles.rst:80
+#: ../titles.rst:85
 msgid ""
 "The style bar sits at the **top** of the video preview. If that would cover "
 "the text you are editing, it jumps to the **bottom** of the preview instead,"
@@ -206,11 +213,11 @@ msgstr ""
 "ne mijenja veličinu pretpregleda. Promjene s alatne trake odmah se prikazuju"
 " na videu."
 
-#: ../doc/titles.rst:89
+#: ../titles.rst:94
 msgid "Edit Style"
 msgstr "Uredi stil"
 
-#: ../doc/titles.rst:91
+#: ../titles.rst:96
 msgid ""
 "**Edit Style** has every text setting in one place. **Text** holds the "
 "words. **Font** has the style bar controls, the text outline (color and "
@@ -235,7 +242,13 @@ msgstr ""
 "odbacuje promjene. **Restore Defaults** vraća sve osim teksta na zadani "
 "stil."
 
-#: ../doc/titles.rst:100
+#: ../titles.rst:-1
+msgid ""
+"Edit Style dialog with text, font, outline, spacing, and background controls"
+msgstr ""
+"Dijalog Uredi stil s kontrolama za tekst, font, obrub, razmak i pozadinu"
+
+#: ../titles.rst:108
 msgid ""
 "**Line spacing** sets the distance between lines as a multiple of the normal"
 " distance: 1.0 is normal, 1.5 adds half a line of space, and values below "
@@ -255,7 +268,7 @@ msgstr ""
 "boje teksta na 0 u odabiru boje: crta se samo obrub, a video se vidi kroz "
 "slova."
 
-#: ../doc/titles.rst:107
+#: ../titles.rst:115
 msgid ""
 "Select several text clips (or several texts in Project Files) and choose "
 "**Edit Style…** to change their style together. The text box is grayed out, "
@@ -267,7 +280,7 @@ msgstr ""
 "Okvir za tekst je zasivljen jer svaki tekst zadržava svoje riječi, a samo "
 "postavke koje promijenite primjenjuju se na sve njih."
 
-#: ../doc/titles.rst:111
+#: ../titles.rst:119
 msgid ""
 "To reset text clips without opening the dialog, right-click them and choose "
 "**Text → Reset Style**. Their font, size, colors and outlines return to the "
@@ -279,7 +292,7 @@ msgstr ""
 "boje i obrubi vraćaju se na zadane vrijednosti, uklanjaju se svi ključni "
 "okviri boje ili obruba na tim isječcima, a riječi se zadržavaju."
 
-#: ../doc/titles.rst:115
+#: ../titles.rst:123
 msgid ""
 "To give other text clips the same look, right-click a text clip and choose "
 "**Copy → Text Style**, then select the other text clips, right-click and "
@@ -298,7 +311,7 @@ msgstr ""
 " na druge vrste isječaka ne mijenja ništa. **Copy → Keyframes → All** "
 "također uključuje vlastite ključne okvire teksta tekstualnog isječka."
 
-#: ../doc/titles.rst:122
+#: ../titles.rst:130
 msgid ""
 "A new text starts with the style you used last (font, size, colors, outline,"
 " border and spacing), so a series of titles stays consistent. Without a "
@@ -309,11 +322,11 @@ msgstr ""
 "nema prethodnog teksta, koristi standardni font instaliran na vašem "
 "računalu."
 
-#: ../doc/titles.rst:127
+#: ../titles.rst:135
 msgid "Project Files and Properties"
 msgstr "Projektne datoteke i svojstva"
 
-#: ../doc/titles.rst:129
+#: ../titles.rst:137
 msgid ""
 "Each text also appears in **Project Files**, with a thumbnail on black. Drag"
 " it onto the timeline like an image to use it again. Right-click it and "
@@ -328,7 +341,7 @@ msgstr ""
 "**Duplicate** otvara kopiju spremnu za unos, a **Apply** dodaje novi, "
 "neovisni tekst."
 
-#: ../doc/titles.rst:134
+#: ../titles.rst:142
 msgid ""
 "The words, font, size, spacing, alignment, box width, padding and default "
 "colors belong to the text in Project Files, so editing them updates every "
@@ -344,7 +357,7 @@ msgstr ""
 " Width** i **Text Background Padding**), a promjene se odmah prikazuju na "
 "videu (uključujući i dok tipkate)."
 
-#: ../doc/titles.rst:140
+#: ../titles.rst:148
 msgid ""
 "Text color, background, outline and border colors, outline and border "
 "widths, and corner radius can be animated on each clip with keyframes in "
@@ -362,7 +375,7 @@ msgstr ""
 " pa imaju jednu vrijednost po tekstu; za animiranje veličine teksta "
 "animirajte skaliranje isječka. Poništi i Ponovi rade za sve promjene teksta."
 
-#: ../doc/titles.rst:146
+#: ../titles.rst:154
 msgid ""
 "Text is saved in the project file and drawn by OpenShot's video library, so "
 "it needs no image files. Fonts come from your computer: to see the same text"
@@ -374,7 +387,7 @@ msgstr ""
 "biste vidjeli isti tekst na drugom računalu, instalirajte iste fontove tamo."
 " Jedan stil primjenjuje se na sve retke teksta."
 
-#: ../doc/titles.rst:150
+#: ../titles.rst:158
 msgid ""
 "Text can also be added and styled from the command line; see "
 ":ref:`cli_text_ref`."
@@ -382,71 +395,87 @@ msgstr ""
 "Tekst se također može dodati i stilizirati putem naredbenog retka; "
 "pogledajte :ref:`cli_text_ref`."
 
-#: ../doc/titles.rst:152
+#: ../titles.rst:163
+msgid "Title Editor"
+msgstr "Uređivač naslova"
+
+#: ../titles.rst:165
 msgid ""
-"The **Title** editor (SVG templates and animated titles) and **Captions** "
-"(timed subtitles) remain available for more elaborate designs."
+"Use :guilabel:`Title → Title` or press :kbd:`Ctrl+T` to open the Title "
+"Editor. Title templates are vector image files with transparent backgrounds "
+"(``*.svg``). Choose a template and change its text, font, size, and colors. "
+"For more customization, open it in an external SVG editor such as Inkscape. "
+"You can also create or import your own templates."
 msgstr ""
-"Uređivač **Title** (SVG predlošci i animirani naslovi) i **Captions** "
-"(sinhronizirani titlovi) ostaju dostupni za složenije dizajne."
+"Koristite :guilabel:`Naslov → Naslov` ili pritisnite :kbd:`Ctrl+T` za "
+"otvaranje Uređivača naslova. Predlošci naslova su vektorske slikovne "
+"datoteke s prozirnim pozadinama (``*.svg``). Odaberite predložak i "
+"promijenite njegov tekst, font, veličinu i boje. Za dodatnu prilagodbu "
+"otvorite ga u vanjskom SVG uređivaču poput Inkscapea. Također možete "
+"stvoriti ili uvesti vlastite predloške."
+
+#: ../titles.rst:170
+msgid ""
+"Once the title is added to your project, drag it onto a track above a video "
+"clip. Its transparent background allows the video below to appear behind the"
+" design."
+msgstr ""
+"Nakon što je naslov dodan u vaš projekt, povucite ga na stazu iznad video "
+"isječka. Njegova prozirna pozadina omogućuje da video ispod bude vidljiv iza"
+" dizajna."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:157
-msgid "Overview"
-msgstr "Pregled"
-
-# Translated with gpt-4.1-mini
-#: ../doc/titles.rst:165 ../doc/titles.rst:306
+#: ../titles.rst:179 ../titles.rst:320
 msgid "#"
 msgstr "#"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:165 ../doc/titles.rst:306
+#: ../titles.rst:179 ../titles.rst:320
 msgid "Name"
 msgstr "Naziv"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167 ../doc/titles.rst:308
+#: ../titles.rst:181 ../titles.rst:322
 msgid "1"
 msgstr "1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167 ../doc/titles.rst:308
+#: ../titles.rst:181 ../titles.rst:322
 msgid "Choose a Template"
 msgstr "Odaberite Predložak"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:167
+#: ../titles.rst:181
 msgid "Choose from any available vector title template"
 msgstr "Odaberite bilo koji dostupan vektorski predložak naslova"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "2"
 msgstr "2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "Preview Title"
 msgstr "Pregled Naslova"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:168 ../doc/titles.rst:309
+#: ../titles.rst:182 ../titles.rst:323
 msgid "Preview your title as you make changes"
 msgstr "Pregledajte svoj naslov dok vršite promjene"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169 ../doc/titles.rst:310
+#: ../titles.rst:183 ../titles.rst:324
 msgid "3"
 msgstr "3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169 ../doc/titles.rst:310
+#: ../titles.rst:183 ../titles.rst:324
 msgid "Title Properties"
 msgstr "Svojstva Naslova"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:169
+#: ../titles.rst:183
 msgid ""
 "Change the text, font, size, colors, or edit in an advanced, external SVG "
 "image editor (such as Inkscape)"
@@ -455,27 +484,27 @@ msgstr ""
 "SVG uređivaču slika (kao što je Inkscape)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170 ../doc/titles.rst:311
+#: ../titles.rst:184 ../titles.rst:325
 msgid "4"
 msgstr "4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170
+#: ../titles.rst:184
 msgid "Save"
 msgstr "Spremi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:170
+#: ../titles.rst:184
 msgid "Save and add the title to your project"
 msgstr "Spremi i dodaj naslov u svoj projekt"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:174
+#: ../titles.rst:188
 msgid "Title Templates"
 msgstr "Predlošci Naslova"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:176
+#: ../titles.rst:190
 msgid ""
 "OpenShot includes a variety of vector title templates that can be used to "
 "enhance your video projects. Below is a table listing the available titles "
@@ -486,118 +515,117 @@ msgstr ""
 " i njihovim opisima:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:183
+#: ../titles.rst:197
 msgid "Title Name"
 msgstr "Naziv Naslova"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:185
+#: ../titles.rst:199
 msgid "Bar 1"
 msgstr "Traka 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:186
+#: ../titles.rst:200
 msgid "A simple bar with text centered."
 msgstr "Jednostavna traka s centriranim tekstom."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:187
+#: ../titles.rst:201
 msgid "Bar 2"
 msgstr "Traka 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:188
+#: ../titles.rst:202
 msgid "A simple bar, centered, with 2 lines of text."
 msgstr "Jednostavna traka, centrirana, s 2 retka teksta."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:189
+#: ../titles.rst:203
 msgid "Bar 3"
 msgstr "Traka 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:190
+#: ../titles.rst:204
 msgid "Another variation of a simple bar with text, for lower 3rds."
 msgstr "Još jedna varijacija jednostavne trake s tekstom, za donje trećine."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:191
+#: ../titles.rst:205
 msgid "Box"
 msgstr "Kutija"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:192
-#, fuzzy
+#: ../titles.rst:206
 msgid "A simple boxed title layout for centered text."
-msgstr "Jednostavna traka s centriranim tekstom."
+msgstr "Jednostavan naslov u okviru za centrirani tekst."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:193
+#: ../titles.rst:207
 msgid "Bubbles 1"
 msgstr "Mjehurići 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:194
+#: ../titles.rst:208
 msgid "A title with bubble graphics for a playful look."
 msgstr "Naslov s grafikom mjehurića za razigrani izgled."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:195
+#: ../titles.rst:209
 msgid "Bubbles 2"
 msgstr "Mjehurići 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:196
+#: ../titles.rst:210
 msgid "A different bubble design for a fun and creative title."
 msgstr "Drugi dizajn mjehurića za zabavan i kreativan naslov."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:197
+#: ../titles.rst:211
 msgid "Camera Border"
 msgstr "Okvir Kamere"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:198
+#: ../titles.rst:212
 msgid "A border that mimics a camera viewfinder with centered text."
 msgstr "Okvir koji oponaša tražilo kamere s centriranim tekstom."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:199
+#: ../titles.rst:213
 msgid "Cloud 1"
 msgstr "Oblak 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:200
+#: ../titles.rst:214
 msgid "A title with a playful cloud graphic and text."
 msgstr "Naslov s razigranom grafikom oblaka i tekstom."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:201
+#: ../titles.rst:215
 msgid "Cloud 2"
 msgstr "Oblak 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:202
+#: ../titles.rst:216
 msgid "Another playful cloud design with 3 clouds and text."
 msgstr "Još jedan razigrani dizajn oblaka s 3 oblaka i tekstom."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:203
+#: ../titles.rst:217
 msgid "Creative Commons 1"
 msgstr "Creative Commons 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:204
+#: ../titles.rst:218
 msgid "Contains text and icons for Creative Commons attribution."
 msgstr "Sadrži tekst i ikone za Creative Commons atribuciju."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:205
+#: ../titles.rst:219
 msgid "Creative Commons 2"
 msgstr "Creative Commons 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:206
+#: ../titles.rst:220
 msgid ""
 "Another Creative Commons design with different styling plus website text."
 msgstr ""
@@ -605,144 +633,142 @@ msgstr ""
 "stranice."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:207
+#: ../titles.rst:221
 msgid "Film Rating 1"
 msgstr "Ocjena Filma 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:208
+#: ../titles.rst:222
 msgid "Displays a film rating for all audiences."
 msgstr "Prikazuje ocjenu filma za sve publike."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:209
+#: ../titles.rst:223
 msgid "Film Rating 2"
 msgstr "Ocjena Filma 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:210
+#: ../titles.rst:224
 msgid "Displays a film rating of \"R\" restricted."
 msgstr "Prikazuje ocjenu filma \"R\" - ograničeno."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:211
+#: ../titles.rst:225
 msgid "Film Rating 3"
 msgstr "Ocjena Filma 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:212
+#: ../titles.rst:226
 msgid "Displays a film rating of \"G\" for general audiences."
 msgstr "Prikazuje ocjenu filma \"G\" za opću publiku."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:213
+#: ../titles.rst:227
 msgid "Film Rating 4"
 msgstr "Ocjena Filma 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:214
+#: ../titles.rst:228
 msgid "Displays a film rating of \"PG-13\", parents strongly cautioned."
 msgstr "Prikazuje ocjenu filma \"PG-13\", roditelji su snažno upozoreni."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:215
-#, fuzzy
+#: ../titles.rst:229
 msgid "Flare"
-msgstr "Odbljesak"
+msgstr "Sjaj"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:216
-#, fuzzy
+#: ../titles.rst:230
 msgid "A title with a bright flare effect for a cinematic look."
-msgstr "Naslov s efektima dima za dramatičan izgled."
+msgstr "Naslov sa svijetlim efektom sjaja za filmski izgled."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:217
+#: ../titles.rst:231
 msgid "Flames"
 msgstr "Plamenovi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:218
+#: ../titles.rst:232
 msgid "A title with flame graphics for a fiery effect."
 msgstr "Naslov s grafikom plamena za vatreni efekt."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:219
+#: ../titles.rst:233
 msgid "Footer 1"
 msgstr "Podnožje 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:220
+#: ../titles.rst:234
 msgid "A footer bar for lower thirds (left aligned)."
 msgstr "Podnožna traka za donje trećine (poravnato lijevo)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:221
+#: ../titles.rst:235
 msgid "Footer 2"
 msgstr "Podnožje 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:222
+#: ../titles.rst:236
 msgid "A footer bar for lower thirds (center aligned)."
 msgstr "Podnožna traka za donje trećine (centrirano)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:223
+#: ../titles.rst:237
 msgid "Footer 3"
 msgstr "Podnožje 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:224
+#: ../titles.rst:238
 msgid "A footer bar for lower thirds (right aligned)."
 msgstr "Podnožna traka za donje trećine (poravnato desno)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:225
+#: ../titles.rst:239
 msgid "Gold 1"
 msgstr "Zlatni 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:226
+#: ../titles.rst:240
 msgid "A title with a gold color scheme, centered with one line of text."
 msgstr "Naslov sa zlatnom shemom boja, centriran s jednim retkom teksta."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:227
+#: ../titles.rst:241
 msgid "Gold 2"
 msgstr "Zlatni 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:228
+#: ../titles.rst:242
 msgid "Another gold-themed title, centered with two lines of text."
 msgstr "Još jedan naslov sa zlatnom temom, centriran s dva retka teksta."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:229
+#: ../titles.rst:243
 msgid "Gold Bottom"
 msgstr "Zlatno Dno"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:230
+#: ../titles.rst:244
 msgid "Gold title positioned at the bottom of the screen."
 msgstr "Zlatni naslov smješten na dnu zaslona."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:231
+#: ../titles.rst:245
 msgid "Gold Top"
 msgstr "Zlatno Vrh"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:232
+#: ../titles.rst:246
 msgid "Gold title positioned at the top of the screen."
 msgstr "Zlatni naslov smješten na vrhu zaslona."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:233
+#: ../titles.rst:247
 msgid "Gray Box 1"
 msgstr "Siva Kutija 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:234
+#: ../titles.rst:248
 msgid ""
 "A simple gray box for highlighting text (one line of text, top-left "
 "aligned)."
@@ -751,12 +777,12 @@ msgstr ""
 "gore lijevo)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:235
+#: ../titles.rst:249
 msgid "Gray Box 2"
 msgstr "Siva Kutija 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:236
+#: ../titles.rst:250
 msgid ""
 "A simple gray box for highlighting text (two lins of text, top-left "
 "aligned)."
@@ -765,12 +791,12 @@ msgstr ""
 "gore lijevo)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:237
+#: ../titles.rst:251
 msgid "Gray Box 3"
 msgstr "Siva Kutija 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:238
+#: ../titles.rst:252
 msgid ""
 "A simple gray box for highlighting text (one line of text, bottom-right "
 "aligned)."
@@ -779,12 +805,12 @@ msgstr ""
 " donjem desnom kutu)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:239
+#: ../titles.rst:253
 msgid "Gray Box 4"
 msgstr "Siva kutija 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:240
+#: ../titles.rst:254
 msgid ""
 "A simple gray box for highlighting text (two lines of text, bottom-right "
 "aligned)."
@@ -793,76 +819,76 @@ msgstr ""
 "donjem desnom kutu)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:241
+#: ../titles.rst:255
 msgid "Header 1"
 msgstr "Zaglavlje 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:242
+#: ../titles.rst:256
 msgid "A header bar for titles or section headers (top-left aligned)."
 msgstr ""
 "Traka zaglavlja za naslove ili zaglavlja odjeljaka (poravnato u gornjem "
 "lijevom kutu)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:243
+#: ../titles.rst:257
 msgid "Header 2"
 msgstr "Zaglavlje 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:244
+#: ../titles.rst:258
 msgid "A header bar for titles or section headers (center aligned)."
 msgstr "Traka zaglavlja za naslove ili zaglavlja odjeljaka (centrirano)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:245
+#: ../titles.rst:259
 msgid "Header 3"
 msgstr "Zaglavlje 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:246
+#: ../titles.rst:260
 msgid "A header bar for titles or section headers (top-right aligned)."
 msgstr ""
 "Traka zaglavlja za naslove ili zaglavlja odjeljaka (poravnato u gornjem "
 "desnom kutu)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:247
+#: ../titles.rst:261
 msgid "OpenShot"
 msgstr "OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:248
+#: ../titles.rst:262
 msgid "A title featuring OpenShot branding."
 msgstr "Naslov s prikazom OpenShot brendiranja."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:249
+#: ../titles.rst:263
 msgid "Oval 1"
 msgstr "Oval 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:250
+#: ../titles.rst:264
 msgid "An oval shape for highlighting or decorative purposes, text centered."
 msgstr "Ovalni oblik za isticanje ili dekorativne svrhe, tekst centriran."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:251
+#: ../titles.rst:265
 msgid "Oval 2"
 msgstr "Oval 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:252
+#: ../titles.rst:266
 msgid "Another oval design with a different style, text centered."
 msgstr "Još jedan ovalni dizajn s drugačijim stilom, tekst centriran."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:253
+#: ../titles.rst:267
 msgid "Oval 3"
 msgstr "Oval 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:254
+#: ../titles.rst:268
 msgid ""
 "Another oval design with two-lines of text, one at the top, one at the "
 "bottom."
@@ -870,112 +896,112 @@ msgstr ""
 "Još jedan ovalni dizajn s dva retka teksta, jedan na vrhu, jedan na dnu."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:255
+#: ../titles.rst:269
 msgid "Oval 4"
 msgstr "Oval 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:256
+#: ../titles.rst:270
 msgid "Yet another oval design, with text centered plus refection."
 msgstr "Još jedan ovalni dizajn, s tekstom centriranim i refleksijom."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:257
+#: ../titles.rst:271
 msgid "Post it"
 msgstr "Post it"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:258
+#: ../titles.rst:272
 msgid "Mimics a sticky note for annotations or reminders."
 msgstr "Oponaša ljepljivu bilješku za bilješke ili podsjetnike."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:259
+#: ../titles.rst:273
 msgid "Ribbon 1"
 msgstr "Traka 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:260
+#: ../titles.rst:274
 msgid "A ribbon graphic with text."
 msgstr "Grafika trake s tekstom."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:261
+#: ../titles.rst:275
 msgid "Ribbon 2"
 msgstr "Traka 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:262
+#: ../titles.rst:276
 msgid "Another ribbon design with text."
 msgstr "Još jedan dizajn trake s tekstom."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:263
+#: ../titles.rst:277
 msgid "Ribbon 3"
 msgstr "Traka 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:264
+#: ../titles.rst:278
 msgid "A third variation of a ribbon design with text."
 msgstr "Treća varijacija dizajna trake s tekstom."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:265
+#: ../titles.rst:279
 msgid "Smoke 1"
 msgstr "Dim 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:266
+#: ../titles.rst:280
 msgid "A title with smoke effects for a dramatic look."
 msgstr "Naslov s efektima dima za dramatičan izgled."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:267
+#: ../titles.rst:281
 msgid "Smoke 2"
 msgstr "Dim 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:268
+#: ../titles.rst:282
 msgid "Another smoke design with a different style."
 msgstr "Još jedan dizajn dima s drugačijim stilom."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:269
+#: ../titles.rst:283
 msgid "Smoke 3"
 msgstr "Dim 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:270
+#: ../titles.rst:284
 msgid "A third variation of smoke effects."
 msgstr "Treća varijacija efekata dima."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:271
+#: ../titles.rst:285
 msgid "Solid Color"
 msgstr "Puna boja"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:272
+#: ../titles.rst:286
 msgid "A full-screen color background for various uses."
 msgstr "Pozadina pune boje preko cijelog zaslona za razne namjene."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:273
+#: ../titles.rst:287
 msgid "Standard 1"
 msgstr "Standard 1"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:274
+#: ../titles.rst:288
 msgid "A standard title design for general purposes (two lines centered)."
 msgstr "Standardni dizajn naslova za opće namjene (dva retka centrirano)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:275
+#: ../titles.rst:289
 msgid "Standard 2"
 msgstr "Standard 2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:276
+#: ../titles.rst:290
 msgid ""
 "Another standard title with a different style (one line of text plus "
 "reflection)."
@@ -984,54 +1010,54 @@ msgstr ""
 "refleksija)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:277
+#: ../titles.rst:291
 msgid "Standard 3"
 msgstr "Standard 3"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:278
+#: ../titles.rst:292
 msgid "A third variation of a standard title (three lines of text)."
 msgstr "Treća varijacija standardnog naslova (tri retka teksta)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:279
+#: ../titles.rst:293
 msgid "Standard 4"
 msgstr "Standard 4"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:280
+#: ../titles.rst:294
 msgid "Yet another standard title design (four lines of text)."
 msgstr "Još jedan standardni dizajn naslova (četiri retka teksta)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:281
+#: ../titles.rst:295
 msgid "Sunset"
 msgstr "Zalazak sunca"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:282
+#: ../titles.rst:296
 msgid "A title with sunset gradient for a warm, end-of-day theme."
 msgstr "Naslov s gradijentom zalaska sunca za toplu, završnu temu dana."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:283
+#: ../titles.rst:297
 msgid "TV Rating"
 msgstr "TV ocjena"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:284
+#: ../titles.rst:298
 msgid ""
 "Displays TV ratings badge such as \"G\" and \"PG\" (for the corner of the "
 "screen)."
 msgstr "Prikazuje oznake TV ocjena poput \"G\" i \"PG\" (za kut zaslona)."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:288
+#: ../titles.rst:302
 msgid "Custom Title Templates"
 msgstr "Prilagođeni predlošci naslova"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:289
+#: ../titles.rst:303
 msgid ""
 "OpenShot can use any vector SVG image file as a custom title template in the"
 " :guilabel:`Title Editor` dialog. Just add an SVG image file to your "
@@ -1048,7 +1074,7 @@ msgstr ""
 "projekta** odabrati **Uredi naslov** ili **Dupliciraj naslov**."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:293
+#: ../titles.rst:307
 msgid ""
 "Note: These SVG templates are only used by the :guilabel:`Title Editor` "
 "dialog, and not :guilabel:`Animated Title` dialog."
@@ -1057,12 +1083,12 @@ msgstr ""
 "naslova`, a ne u dijalogu :guilabel:`Animirani naslov`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:298
+#: ../titles.rst:312
 msgid "3D Animated Titles"
 msgstr "3D animirani naslovi"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:299
+#: ../titles.rst:313
 msgid ""
 "Adding a 3D animated title is just as easy, using our **Animated Title** "
 "dialog. Use the Title menu (located in the main menu of OpenShot) to launch "
@@ -1078,32 +1104,32 @@ msgstr ""
 ":ref:`blender_install_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:308
+#: ../titles.rst:322
 msgid "Choose from any available 3D title templates"
 msgstr "Odaberite bilo koji dostupni 3D predložak naslova"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:310
+#: ../titles.rst:324
 msgid "Change the text, colors, and advanced properties"
 msgstr "Promijenite tekst, boje i napredna svojstva"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:311
+#: ../titles.rst:325
 msgid "Render"
 msgstr "Renderiraj"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:311
+#: ../titles.rst:325
 msgid "Render the 3D animation, and add it to your project"
 msgstr "Renderirajte 3D animaciju i dodajte je u svoj projekt"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:315
+#: ../titles.rst:329
 msgid "3D Animated Templates"
 msgstr "3D animirani predlošci"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:317
+#: ../titles.rst:331
 msgid ""
 "OpenShot includes a variety of 3D animated templates that can be used to add"
 " dynamic and engaging elements to your video projects. Below is a table "
@@ -1114,50 +1140,50 @@ msgstr ""
 "je tablica s dostupnim predlošcima i njihovim opisima:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:324
+#: ../titles.rst:338
 msgid "Template Name"
 msgstr "Naziv predloška"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:326
+#: ../titles.rst:340
 msgid "Blinds (Two Titles)"
 msgstr "Roletne (dva naslova)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:327
+#: ../titles.rst:341
 msgid "An animation featuring a blinds effect."
 msgstr "Animacija s efektom roletni."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:328
+#: ../titles.rst:342
 msgid "Blur"
 msgstr "Zamućenje"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:329
+#: ../titles.rst:343
 msgid ""
 "A template that blurs text in and out, providing a smooth transition effect."
 msgstr ""
 "Predložak koji zamućuje tekst pri ulazu i izlazu, pružajući glatki prijelaz."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:330
+#: ../titles.rst:344
 msgid "Color Tiles"
 msgstr "Obojane pločice"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:331
+#: ../titles.rst:345
 msgid ""
 "An animation with changing colors, suitable for vibrant and dynamic titles."
 msgstr "Animacija s promjenjivim bojama, pogodna za žive i dinamične naslove."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:332
+#: ../titles.rst:346
 msgid "Dissolving Text"
 msgstr "Rastvarajući tekst"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:333
+#: ../titles.rst:347
 msgid ""
 "A dissolve effect that turns any text into particles which get blown away by"
 " the wind."
@@ -1166,107 +1192,107 @@ msgstr ""
 "vjetar."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:334
+#: ../titles.rst:348
 msgid "World Map"
 msgstr "Karta svijeta"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:335
+#: ../titles.rst:349
 msgid "A template featuring a rotating Earth between 2 locations."
 msgstr "Predložak s rotirajućim Zemljinim globusom između 2 lokacije."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:336
+#: ../titles.rst:350
 msgid "Exploding Text"
 msgstr "Eksplodirajući tekst"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:337
+#: ../titles.rst:351
 msgid ""
 "An animation where the title explode into pieces, adding dramatic impact."
 msgstr ""
 "Animacija u kojoj naslov eksplodira u komade, dodajući dramatični učinak."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:338
+#: ../titles.rst:352
 msgid "Fly Towards Camera"
 msgstr "Let prema kameri"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:339
+#: ../titles.rst:353
 msgid "A fly-by animation with a single title zooming past the screen."
 msgstr "Animacija prolaska s jednim naslovom koji zumira preko ekrana."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:340
+#: ../titles.rst:354
 msgid "Fly Towards Camera (Two Titles)"
 msgstr "Let prema kameri (dva naslova)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:341
+#: ../titles.rst:355
 msgid "Similar to Fly By 1, but with two titles flying by."
 msgstr "Slično kao Let 1, ali s dva naslova koja prolaze."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:342
+#: ../titles.rst:356
 msgid "Glare"
 msgstr "Odbljesak"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:343
+#: ../titles.rst:357
 msgid "An animation with a glare effect, adding a bright, reflective look."
 msgstr ""
 "Animacija s efektom odbljeska, dodajući svijetli, reflektirajući izgled."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:344
+#: ../titles.rst:358
 msgid "Glass Slider"
 msgstr "Stakleni klizač"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:345
+#: ../titles.rst:359
 msgid "A sliding glass effect, providing a modern and sleek transition."
 msgstr "Klizni stakleni efekt koji pruža moderan i elegantan prijelaz."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:346
+#: ../titles.rst:360
 msgid "Lens Flare"
 msgstr "Odbljesak leće"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:347
+#: ../titles.rst:361
 msgid "An animation featuring a lens flare, adding a cinematic touch."
 msgstr "Animacija s efektom odbljeska leće, dodajući filmski štih."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:348
+#: ../titles.rst:362
 msgid "Magic Wand"
 msgstr "Čarobni štapić"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:349
+#: ../titles.rst:363
 msgid "A whimsical magic wand effect, ideal for magical or fantasy themes."
 msgstr ""
 "Maštovit efekt čarobnog štapića, idealan za magične ili fantastične teme."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:350
+#: ../titles.rst:364
 msgid "Neon Curves"
 msgstr "Neonske krivulje"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:351
+#: ../titles.rst:365
 msgid "An animation with neon curves, creating a futuristic and vibrant look."
 msgstr ""
 "Animacija s neonskim krivuljama, stvarajući futuristički i živahan izgled."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:352
+#: ../titles.rst:366
 msgid "Picture Frames (4 pictures)"
 msgstr "Okviri za slike (4 slike)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:353
+#: ../titles.rst:367
 msgid ""
 "A template featuring four picture frames, suitable for showcasing images or "
 "video clips."
@@ -1275,33 +1301,33 @@ msgstr ""
 "isječaka."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:354
+#: ../titles.rst:368
 msgid "Rotate 360"
 msgstr "Rotiraj 360"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:355
+#: ../titles.rst:369
 msgid "A 360-degree rotation effect, providing a dynamic title animation."
 msgstr ""
 "Efekt rotacije od 360 stupnjeva, pružajući dinamičnu animaciju naslova."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:356
+#: ../titles.rst:370
 msgid "Slide Left to Right"
 msgstr "Klizni s lijeva na desno"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:357
+#: ../titles.rst:371
 msgid "A sliding effect where titles move from left to right."
 msgstr "Klizni efekt gdje naslovi prelaze s lijeva na desno."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:358
+#: ../titles.rst:372
 msgid "Snow"
 msgstr "Snijeg"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:359
+#: ../titles.rst:373
 msgid ""
 "An animation with falling snow particles, perfect for winter or holiday "
 "themes."
@@ -1310,48 +1336,48 @@ msgstr ""
 "teme."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:360
+#: ../titles.rst:374
 msgid "Space Movie Intro"
 msgstr "Uvod u svemirski film"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:361
+#: ../titles.rst:375
 msgid "A cinematic space-themed intro, ideal for epic or sci-fi projects."
 msgstr ""
 "Filmski uvod sa svemirskom temom, idealan za epske ili znanstvenofantastične"
 " projekte."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:362
+#: ../titles.rst:376
 msgid "Wireframe Text"
 msgstr "Tekst u žičanom okviru"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:363
+#: ../titles.rst:377
 msgid "An animation with wireframe text, adding a technical or digital look."
 msgstr ""
 "Animacija s tekstom u žičanom okviru, dodajući tehnički ili digitalni "
 "izgled."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:364
+#: ../titles.rst:378
 msgid "Zoom to Clapboard"
 msgstr "Zumiraj na klapnu"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:365
+#: ../titles.rst:379
 msgid ""
 "A zoom title with a clapboard, perfect for film or video production themes."
 msgstr ""
 "Zumirani naslov s klapnom, savršen za teme filmske ili video produkcije."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:368
+#: ../titles.rst:382
 msgid "Importing Text"
 msgstr "Uvoz teksta"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:370
+#: ../titles.rst:384
 msgid ""
 "You can generate text & titles in many different programs, such as Blender, "
 "Inkscape, Krita, Gimp, etc... Before you can import text into OpenShot, you "
@@ -1364,7 +1390,7 @@ msgstr ""
 "slike koji sadrži **prozirnu pozadinu** i **alfa** kanal."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:374
+#: ../titles.rst:388
 msgid ""
 "The ``SVG`` format is a great choice for vector graphics (curves, shapes, "
 "text effects and paths), however it is **not** always 100% compatible with "
@@ -1382,7 +1408,7 @@ msgstr ""
 "da tekst ne prekriva videozapise i slike na vremenskoj liniji ispod njih."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:379
+#: ../titles.rst:393
 msgid ""
 "For information on importing animated sequences into OpenShot, please see "
 ":ref:`animation_image_seq_ref`."
@@ -1391,12 +1417,12 @@ msgstr ""
 ":ref:`animation_image_seq_ref`."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:382
+#: ../titles.rst:396
 msgid "Installing Inkscape"
 msgstr "Instalacija Inkscapea"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:384
+#: ../titles.rst:398
 msgid ""
 "The :guilabel:`Advanced Editor` feature in the :guilabel:`Title Editor` "
 "dialog requires the latest version of Inkscape "
@@ -1411,12 +1437,12 @@ msgstr ""
 ":ref:`preferences_general_ref` u Postavkama."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:391
+#: ../titles.rst:405
 msgid "Installing Blender"
 msgstr "Instalacija Blendera"
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:393
+#: ../titles.rst:407
 msgid ""
 "The :guilabel:`Animated Title` feature in OpenShot requires the latest "
 "version of Blender (https://www.blender.org/download/) be installed and the "
@@ -1433,7 +1459,7 @@ msgstr ""
 "kompatibilne s OpenShot Video Editorom."
 
 # Translated with gpt-4.1-mini
-#: ../doc/titles.rst:399
+#: ../titles.rst:413
 msgid ""
 "For a detailed guide on how to install these dependencies, see `Blender & "
 "Inkscape Guide <https://github.com/OpenShot/openshot-qt/wiki/Blender-and-"
@@ -1442,6 +1468,63 @@ msgstr ""
 "Za detaljan vodič o instalaciji ovih ovisnosti, pogledajte `Vodič za Blender"
 " i Inkscape <https://github.com/OpenShot/openshot-qt/wiki/Blender-and-"
 "Inkscape-Guide>`_."
+
+#~ msgid ""
+#~ "Adding text overlays, lower thirds, and titles is an important aspect of "
+#~ "video editing, and OpenShot comes with an easy-to-use Title Editor. Use the "
+#~ "Title menu (located in the main menu of OpenShot) to launch the Title "
+#~ "Editor. You can also use the keyboard shortcut :kbd:`Ctrl+T`."
+#~ msgstr ""
+#~ "Dodavanje tekstualnih slojeva, donjih trećina i naslova važan je aspekt "
+#~ "video montaže, a OpenShot dolazi s jednostavnim Uređivačem Naslova. "
+#~ "Koristite izbornik Naslov (smješten u glavnom izborniku OpenShota) za "
+#~ "pokretanje Uređivača Naslova. Također možete koristiti prečac na tipkovnici "
+#~ ":kbd:`Ctrl+T`."
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Titles are simply vector image files with transparent backgrounds "
+#~ "(``*.svg``). OpenShot comes with many easy-to-use templates, but you can "
+#~ "also create your own or import new templates into OpenShot. These templates "
+#~ "allow you to quickly change the text, font, size, color, and background "
+#~ "color. You can also launch an advanced, external SVG editor for further "
+#~ "customizations (if needed). Once the title is added to your project, drag "
+#~ "and drop the title on a Track above a video clip. The transparent background"
+#~ " will allow the video below to appear behind the text."
+#~ msgstr ""
+#~ "Naslovi su jednostavno vektorske slikovne datoteke s prozirnim pozadinama "
+#~ "(``*.svg``). OpenShot dolazi s mnogim jednostavnim predlošcima, ali možete i"
+#~ " sami stvoriti svoje ili uvesti nove predloške u OpenShot. Ovi predlošci "
+#~ "omogućuju brzo mijenjanje teksta, fonta, veličine, boje i boje pozadine. "
+#~ "Također možete pokrenuti napredni, vanjski SVG uređivač za dodatne "
+#~ "prilagodbe (ako je potrebno). Nakon što je naslov dodan u vaš projekt, "
+#~ "povucite i ispustite naslov na stazu iznad video isječka. Prozirna pozadina "
+#~ "omogućit će da se video ispod prikaže iza teksta."
+
+#~ msgid ""
+#~ "To edit an existing text, double-click it in the preview, select its clip "
+#~ "and press :kbd:`Enter`, or right-click the clip and choose **Text → Edit "
+#~ "Text**. All of its text is selected, so typing replaces it. Starting "
+#~ "playback or seeking ends editing without keeping unfinished changes, so "
+#~ "press :kbd:`Enter` first to keep them."
+#~ msgstr ""
+#~ "Za uređivanje postojećeg teksta, dvaput kliknite na njega u pretpregledu, "
+#~ "odaberite njegov isječak i pritisnite :kbd:`Enter`, ili kliknite desnom "
+#~ "tipkom na isječak i odaberite **Text → Edit Text**. Sav tekst je označen, pa"
+#~ " će pisanje zamijeniti postojeći tekst. Pokretanje reprodukcije ili traženje"
+#~ " završava uređivanje bez spremanja nedovršenih promjena, stoga prvo "
+#~ "pritisnite :kbd:`Enter` da ih sačuvate."
+
+#~ msgid ""
+#~ "The **Title** editor (SVG templates and animated titles) and **Captions** "
+#~ "(timed subtitles) remain available for more elaborate designs."
+#~ msgstr ""
+#~ "Uređivač **Title** (SVG predlošci i animirani naslovi) i **Captions** "
+#~ "(sinhronizirani titlovi) ostaju dostupni za složenije dizajne."
+
+# Translated with gpt-4.1-mini
+#~ msgid "Overview"
+#~ msgstr "Pregled"
 
 # Translated with gpt-4.1-mini
 #~ msgid ""

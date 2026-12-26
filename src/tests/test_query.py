@@ -156,6 +156,17 @@ class QueryTests(unittest.TestCase):
         # Don't keep the full query objects around
         del clips
 
+    def test_reuse_only_unchanged_detached_clips(self):
+        first, second = self.clip_ids[:2]
+        previous = Clip.by_ids([first, second])
+        self.assertEqual(set(previous), {first, second})
+        self.app.updates.data_version += 1
+        previous[first].data["reader"]["path"] = "unsaved-preview.jpg"
+        rebuilt = {clip.id: clip for clip in Clip.filter(_reuse=previous)}
+        self.assertIs(rebuilt[second], previous[second])
+        self.assertIsNot(rebuilt[first], previous[first])
+        self.assertNotEqual(rebuilt[first].data["reader"]["path"], "unsaved-preview.jpg")
+
     def test_add_clip(self):
 
         # Find number of clips in project

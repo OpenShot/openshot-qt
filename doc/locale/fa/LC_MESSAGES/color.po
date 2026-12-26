@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 4.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: 2026-08-30 16:50-0500\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -16,11 +16,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../doc/color.rst:23
+#: ../color.rst:23
 msgid "Color"
 msgstr "رنگ"
 
-#: ../doc/color.rst:25
+#: ../color.rst:25
 msgid ""
 "Have you ever noticed that thriller films look gritty and desaturated while "
 "romantic comedies feel vibrant and warm? That is not an accident — it is "
@@ -36,7 +36,7 @@ msgstr ""
 "می‌دهد، چه در حال اصلاح یک شات مشکل‌دار باشید و چه در حال ساختن یک ظاهر "
 "سینمایی از ابتدا."
 
-#: ../doc/color.rst:32
+#: ../color.rst:32
 msgid ""
 "*The OpenShot Color View: video preview in the center, Color Wheels dock on "
 "the right, and video scopes (Luma Waveform and Histogram) below.*"
@@ -44,7 +44,7 @@ msgstr ""
 "*نمای رنگ OpenShot: پیش‌نمایش ویدیو در مرکز، پنل چرخ‌های رنگ در سمت راست، و "
 "نمودارهای ویدیو (موج‌نمای لوم و هیستوگرام) در پایین.*"
 
-#: ../doc/color.rst:37
+#: ../color.rst:37
 msgid ""
 ":ref:`effects_color_grade` in :doc:`effects` — full property reference and "
 "keyframe details for the Color Grade effect."
@@ -52,11 +52,71 @@ msgstr ""
 ":ref:`effects_color_grade` در :doc:`effects` — مرجع کامل ویژگی‌ها و جزئیات "
 "کلیدفریم برای افکت درجه‌بندی رنگ."
 
-#: ../doc/color.rst:43
+#: ../color.rst:41
+msgid "Color Profiles and Conversion"
+msgstr "پروفایل‌های رنگ و تبدیل"
+
+#: ../color.rst:43
+msgid ""
+"A color profile describes how recorded color values should be interpreted. "
+"OpenShot uses the video's color metadata to interpret its colors and full or"
+" limited brightness range automatically. Missing or incorrect metadata can "
+"make footage look different from what you expect."
+msgstr ""
+"یک پروفایل رنگ توضیح می‌دهد که چگونه باید مقادیر رنگ ضبط شده تفسیر شوند. "
+"OpenShot از متادیتای رنگ ویدیو برای تفسیر رنگ‌ها و دامنه روشنایی کامل یا "
+"محدود به صورت خودکار استفاده می‌کند. متادیتای ناقص یا نادرست می‌تواند باعث "
+"شود فیلم متفاوت از انتظار شما به نظر برسد."
+
+#: ../color.rst:47
+msgid ""
+"OpenShot edits video in **SDR Rec. 709**, the color space commonly used for "
+"HD video. CPU and Vulkan processing target the same SDR color space. A "
+"project profile such as :guilabel:`HD 720p 30 fps` sets the video format; it"
+" is not a camera color profile or a choice of color-grading workspace."
+msgstr ""
+"OpenShot ویدیو را در فضای رنگی **SDR Rec. 709** ویرایش می‌کند، که فضای رنگی "
+"معمول برای ویدیوهای HD است. پردازش CPU و Vulkan هدف فضای رنگی SDR یکسانی "
+"دارند. یک پروفایل پروژه مانند :guilabel:`HD 720p 30 fps` فرمت ویدیو را تنظیم"
+" می‌کند؛ این پروفایل رنگ دوربین یا انتخاب فضای کاری درجه‌بندی رنگ نیست."
+
+#: ../color.rst:51
+msgid ""
+"Use the Color Grade effect to adjust the converted image. Scopes show these "
+"processed image values, while your display settings and calibration affect "
+"how the preview looks. Check a short export in your intended player before "
+"finishing a large project."
+msgstr ""
+"برای تنظیم تصویر تبدیل‌شده از افکت درجه‌بندی رنگ استفاده کنید. محدوده‌ها این"
+" مقادیر پردازش‌شده تصویر را نشان می‌دهند، در حالی که تنظیمات نمایش و "
+"کالیبراسیون شما بر نحوه نمایش پیش‌نمایش تأثیر می‌گذارد. قبل از پایان پروژه "
+"بزرگ، یک خروجی کوتاه را در پخش‌کننده مورد نظر خود بررسی کنید."
+
+#: ../color.rst:56
+msgid "HDR Footage"
+msgstr "فیلم HDR"
+
+#: ../color.rst:58
+msgid ""
+"OpenShot converts HDR video, such as HDR phone recordings, to standard "
+"dynamic range (SDR) for editing. Bright highlights and wide colors are "
+"adjusted for SDR viewing; this is not an HDR-preserving editing or export "
+"workflow. A higher export resolution does not restore the source's HDR "
+"range. Judge the result in OpenShot and check a short export before "
+"processing a long project."
+msgstr ""
+"OpenShot ویدیوهای HDR، مانند ضبط‌های HDR تلفن همراه، را برای ویرایش به دامنه"
+" دینامیکی استاندارد (SDR) تبدیل می‌کند. نقاط برجسته روشن و رنگ‌های گسترده "
+"برای مشاهده در SDR تنظیم می‌شوند؛ این یک روند ویرایش یا خروجی‌گیری حفظ‌کننده"
+" HDR نیست. وضوح بالاتر خروجی دامنه HDR منبع را بازیابی نمی‌کند. نتیجه را در "
+"OpenShot ارزیابی کنید و قبل از پردازش پروژه طولانی، یک خروجی کوتاه بررسی "
+"کنید."
+
+#: ../color.rst:66
 msgid "Understanding Color"
 msgstr "درک رنگ"
 
-#: ../doc/color.rst:45
+#: ../color.rst:68
 msgid ""
 "Every pixel in a digital video frame is made of three numbers: **Red**, "
 "**Green**, and **Blue** (each 0–255). White is all three at maximum; black "
@@ -70,11 +130,11 @@ msgstr ""
 "ثانویه ایجاد می‌کند (قرمز + سبز = زرد، قرمز + آبی = سرخابی، سبز + آبی = "
 "فیروزه‌ای)."
 
-#: ../doc/color.rst:49
+#: ../color.rst:72
 msgid "Four properties you will adjust constantly:"
 msgstr "چهار ویژگی که مرتباً تنظیم خواهید کرد:"
 
-#: ../doc/color.rst:51
+#: ../color.rst:74
 msgid ""
 "**Exposure** — overall brightness. Overexposed footage has many pixels near "
 "255 (blown-out highlights); underexposed footage is crushed near 0."
@@ -82,7 +142,7 @@ msgstr ""
 "**نوردهی** — روشنایی کلی. فیلم‌های بیش‌نوردهی شده پیکسل‌های زیادی نزدیک ۲۵۵ "
 "دارند (هایلایت‌های سوخته)؛ فیلم‌های کم‌نوردهی شده نزدیک صفر فشرده شده‌اند."
 
-#: ../doc/color.rst:53
+#: ../color.rst:76
 msgid ""
 "**Contrast** — the spread between brightest and darkest. High contrast is "
 "dramatic; low contrast looks flat or milky."
@@ -90,7 +150,7 @@ msgstr ""
 "**کنتراست** — فاصله بین روشن‌ترین و تاریک‌ترین نقاط. کنتراست بالا دراماتیک "
 "است؛ کنتراست پایین صاف یا شیری به نظر می‌رسد."
 
-#: ../doc/color.rst:55
+#: ../color.rst:78
 msgid ""
 "**Saturation** — how vivid the colors are. Zero saturation = grayscale. "
 "Cameras often record slightly less saturation than reality to give editors "
@@ -99,7 +159,7 @@ msgstr ""
 "**اشباع** — شدت رنگ‌ها. اشباع صفر = خاکستری. دوربین‌ها معمولاً اشباع کمتری "
 "نسبت به واقعیت ضبط می‌کنند تا به تدوین‌گران فضای بیشتری بدهند."
 
-#: ../doc/color.rst:57
+#: ../color.rst:80
 msgid ""
 "**Hue** — the actual color (red, yellow, green, blue…). Shifting hue rotates"
 " all colors around the color wheel and is mostly used for creative stylistic"
@@ -109,11 +169,11 @@ msgstr ""
 "را در چرخ رنگ می‌چرخاند و عمدتاً برای اثرات خلاقانه و سبک‌شناسی استفاده "
 "می‌شود."
 
-#: ../doc/color.rst:61
+#: ../color.rst:84
 msgid "Video Scopes — What They Are and Why They Matter"
 msgstr "نمودارهای ویدیو — چی هستند و چرا اهمیت دارند"
 
-#: ../doc/color.rst:63
+#: ../color.rst:86
 msgid ""
 "Your monitor is not a reliable measuring tool — room lighting, screen "
 "brightness, and uncalibrated displays all affect what you see. **Video "
@@ -125,7 +185,7 @@ msgstr ""
 "ویدیو** مقادیر واقعی پیکسل‌ها در تصویر شما را به صورت نمودارهای دقیق نمایش "
 "می‌دهند. آنها هرگز دروغ نمی‌گویند، حتی اگر مانیتور شما این کار را بکند."
 
-#: ../doc/color.rst:67
+#: ../color.rst:90
 msgid ""
 "OpenShot includes three scopes, all accessible from :guilabel:`View → "
 "Scopes` or opened automatically by the clip menu options described in "
@@ -135,7 +195,7 @@ msgstr ""
 "دسترسی هستند یا به طور خودکار توسط گزینه‌های منوی کلیپ که در "
 ":ref:`getting_started_ref` توضیح داده شده‌اند، باز می‌شوند:"
 
-#: ../doc/color.rst:70
+#: ../color.rst:93
 msgid ""
 "**Luma Waveform** — shows brightness across the frame, column by column. "
 "Instantly reveals overexposure, underexposure, and contrast problems. See "
@@ -145,7 +205,7 @@ msgstr ""
 " مشکلات نوردهی بیش از حد، کم‌نوردهی و کنتراست را آشکار می‌کند. ببینید "
 ":ref:`luma_waveform_ref`."
 
-#: ../doc/color.rst:72
+#: ../color.rst:95
 msgid ""
 "**Histogram** — shows how many pixels exist at each brightness level. Great "
 "for exposure and channel balance at a glance. See :ref:`histogram_ref`."
@@ -153,7 +213,7 @@ msgstr ""
 "**هیستوگرام** — نشان می‌دهد چند پیکسل در هر سطح روشنایی وجود دارد. برای "
 "بررسی سریع نوردهی و تعادل کانال عالی است. ببینید :ref:`histogram_ref`."
 
-#: ../doc/color.rst:74
+#: ../color.rst:97
 msgid ""
 "**Vectorscope** — a circular chroma plot showing the hue and saturation of "
 "every pixel. Ideal for checking color casts, overall saturation, and — with "
@@ -163,7 +223,7 @@ msgstr ""
 " می‌دهد. ایده‌آل برای بررسی رنگ‌های غالب، اشباع کلی و — با خط رنگ پوست داخلی"
 " — ارزیابی چهره‌ها. ببینید :ref:`vectorscope_ref`."
 
-#: ../doc/color.rst:78
+#: ../color.rst:101
 msgid ""
 "Every scope also has a **Region** button in its toolbar. Click it and drag a"
 " box over any part of the video preview to restrict scope analysis to just "
@@ -174,11 +234,11 @@ msgstr ""
 "و یک کادر روی هر قسمت از پیش‌نمایش ویدیو بکشید تا تحلیل نمودار فقط به آن "
 "منطقه محدود شود — مفید برای جدا کردن چهره، آسمان یا هر ناحیه خاصی از فریم."
 
-#: ../doc/color.rst:83
+#: ../color.rst:106
 msgid "Color Correction — Fixing What Is Wrong"
 msgstr "اصلاح رنگ — رفع مشکلات"
 
-#: ../doc/color.rst:85
+#: ../color.rst:108
 msgid ""
 "**Color correction** is the process of fixing technical problems in footage "
 "so it looks the way reality appeared: wrong white balance, bad exposure, "
@@ -190,11 +250,11 @@ msgstr ""
 "رنگ‌های ناخواسته. هدف تصویری تمیز و خنثی است که طبیعی به نظر برسد و روی هر "
 "صفحه‌ای خوب دیده شود. ببینید :ref:`color_correction_ref`."
 
-#: ../doc/color.rst:90
+#: ../color.rst:113
 msgid "Color Grading — Building a Look"
 msgstr "درجه‌بندی رنگ — ساخت یک ظاهر"
 
-#: ../doc/color.rst:92
+#: ../color.rst:115
 msgid ""
 "**Color grading** is the creative step: using the same tools to give "
 "corrected footage a deliberate visual mood or style. A warm golden "
@@ -208,11 +268,11 @@ msgstr ""
 "«درست به نظر می‌رسد» به «عمدی به نظر می‌رسد» می‌رود. ببینید "
 ":ref:`color_grading_ref`."
 
-#: ../doc/color.rst:99
+#: ../color.rst:122
 msgid "Getting Started"
 msgstr "شروع کار"
 
-#: ../doc/color.rst:101
+#: ../color.rst:124
 msgid ""
 "OpenShot offers several ways to open its color tools, depending on what you "
 "need:"
@@ -220,11 +280,11 @@ msgstr ""
 "OpenShot چندین روش برای باز کردن ابزارهای رنگ خود ارائه می‌دهد، بسته به نیاز"
 " شما:"
 
-#: ../doc/color.rst:106
+#: ../color.rst:129
 msgid "**Right-click a clip → Look → Adjust Colors**"
 msgstr "**کلیک راست روی کلیپ → ظاهر → تنظیم رنگ‌ها**"
 
-#: ../doc/color.rst:104
+#: ../color.rst:127
 msgid ""
 "The quickest all-in-one setup. OpenShot adds the :guilabel:`Color Grade` "
 "effect to the clip, selects it, opens the :guilabel:`Properties` panel, and "
@@ -236,7 +296,7 @@ msgstr ""
 "و پنل :guilabel:`Color Wheels` و هر سه نمودار ویدیو را نمایش می‌دهد — آماده "
 "درجه‌بندی فوری."
 
-#: ../doc/color.rst:110
+#: ../color.rst:133
 msgid ""
 "**Right-click a clip → Look → Color → [preset]** *(Auto Contrast, Lift "
 "Shadows, Warm Up, Boost Color…)*"
@@ -244,7 +304,7 @@ msgstr ""
 "**کلیک راست روی کلیپ → ظاهر → رنگ → [پیش‌تنظیم]** *(کنتراست خودکار، افزایش "
 "سایه‌ها، گرم کردن، تقویت رنگ…)*"
 
-#: ../doc/color.rst:109
+#: ../color.rst:132
 msgid ""
 "Adds the Color Grade effect with a useful preset already applied. The Color "
 "Wheels and scopes are not opened automatically — open them any time from "
@@ -254,11 +314,11 @@ msgstr ""
 "چرخ‌های رنگ و نمودارها به طور خودکار باز نمی‌شوند — هر زمان می‌توانید از "
 ":guilabel:`View → Scopes` آنها را باز کنید."
 
-#: ../doc/color.rst:115
+#: ../color.rst:138
 msgid "**Right-click a clip → Look → Analyze Colors**"
 msgstr "**کلیک راست روی کلیپ → ظاهر → تحلیل رنگ‌ها**"
 
-#: ../doc/color.rst:113
+#: ../color.rst:136
 msgid ""
 "Opens all three scopes (Luma Waveform, Histogram, and Vectorscope, tabbed "
 "together on the right) without adding any Color Grade effect. Use this to "
@@ -270,11 +330,11 @@ msgstr ""
 "ارزیابی فیلم قبل از تصمیم‌گیری درباره نیاز به درجه‌بندی یا صرفاً برای نظارت "
 "بر سطوح در هنگام پخش استفاده کنید."
 
-#: ../doc/color.rst:120
+#: ../color.rst:143
 msgid "**View → Color View** *(optional immersive mode)*"
 msgstr "**نمایش → نمای رنگ** *(حالت غوطه‌وری اختیاری)*"
 
-#: ../doc/color.rst:118
+#: ../color.rst:141
 msgid ""
 "Switches the entire interface into a dedicated color grading layout: the "
 "video preview is maximized in the center, non-color docks are hidden, the "
@@ -286,21 +346,21 @@ msgstr ""
 "رنگ در سمت راست ظاهر می‌شود و اسکوپ‌ها در پایین نمایش داده می‌شوند. پس از "
 "اتمام، از همان منو به چیدمان عادی خود بازگردید."
 
-#: ../doc/color.rst:123
+#: ../color.rst:146
 msgid "**Effects tab → drag Color Grade onto a clip**"
 msgstr "**زبانه Effects → کشیدن Color Grade روی یک کلیپ**"
 
-#: ../doc/color.rst:123
+#: ../color.rst:146
 msgid ""
 "The fully manual approach. Add the effect without opening any docks "
 "automatically."
 msgstr "روش کاملاً دستی. افکت را بدون باز شدن خودکار هیچ داکی اضافه کنید."
 
-#: ../doc/color.rst:128
+#: ../color.rst:151
 msgid "Video Scopes"
 msgstr "اسکوپ‌های ویدیو"
 
-#: ../doc/color.rst:130
+#: ../color.rst:153
 msgid ""
 "Each scope updates live as the playhead moves. Use the **Region** button in "
 "any scope's toolbar to analyze just a selected area of the preview rather "
@@ -310,11 +370,11 @@ msgstr ""
 "در نوار ابزار هر اسکوپ برای تحلیل فقط یک ناحیه انتخاب‌شده از پیش‌نمایش به "
 "جای کل فریم استفاده کنید."
 
-#: ../doc/color.rst:136
+#: ../color.rst:159
 msgid "The Luma Waveform"
 msgstr "موج‌نمای لومای تصویر"
 
-#: ../doc/color.rst:138
+#: ../color.rst:161
 msgid ""
 "The Luma Waveform maps every pixel by horizontal position (X axis = left-to-"
 "right across the frame) and brightness (Y axis = 0% at bottom to 100% at "
@@ -326,7 +386,7 @@ msgstr ""
 "جایی که پیکسل‌های زیادی در همان موقعیت افقی روشنایی یکسانی دارند، رد "
 "نورانی‌تر می‌شود."
 
-#: ../doc/color.rst:144
+#: ../color.rst:167
 msgid ""
 "*The Luma Waveform in RGB Parade mode, showing red, green, and blue channels"
 " side by side.*"
@@ -334,23 +394,23 @@ msgstr ""
 "*موج‌نمای لومای تصویر در حالت RGB Parade، که کانال‌های قرمز، سبز و آبی را "
 "کنار هم نشان می‌دهد.*"
 
-#: ../doc/color.rst:146 ../doc/color.rst:188 ../doc/color.rst:230
+#: ../color.rst:169 ../color.rst:211 ../color.rst:253
 msgid "**How to read it:**"
 msgstr "**چگونه آن را بخوانیم:**"
 
-#: ../doc/color.rst:148
+#: ../color.rst:171
 msgid "Waveform clustered near the **bottom** → underexposed. Raise Exposure."
 msgstr ""
 "موج‌نما نزدیک به **پایین** جمع شده → کم‌نور است. نوردهی را افزایش دهید."
 
-#: ../doc/color.rst:149
+#: ../color.rst:172
 msgid ""
 "Waveform packed against the **top** → overexposed. Lower Exposure or "
 "Highlights."
 msgstr ""
 "موج‌نما به **بالا** چسبیده → بیش‌نور است. نوردهی یا هایلایت‌ها را کاهش دهید."
 
-#: ../doc/color.rst:150
+#: ../color.rst:173
 msgid ""
 "A **narrow horizontal band** in the middle → low contrast, image looks "
 "milky. Increase Contrast."
@@ -358,7 +418,7 @@ msgstr ""
 "یک **نوار افقی باریک** در وسط → کنتراست پایین، تصویر مات به نظر می‌رسد. "
 "کنتراست را افزایش دهید."
 
-#: ../doc/color.rst:151
+#: ../color.rst:174
 msgid ""
 "A **thick line at the very bottom** → blacks are crushed. Raise Shadows or "
 "lift the bottom-left point of Curve: All to restore shadow detail."
@@ -366,7 +426,7 @@ msgstr ""
 "یک **خط ضخیم در پایین‌ترین قسمت** → سیاهی‌ها له شده‌اند. سایه‌ها را افزایش "
 "دهید یا نقطه پایین-چپ منحنی: همه را بالا ببرید تا جزئیات سایه بازیابی شود."
 
-#: ../doc/color.rst:154
+#: ../color.rst:177
 msgid ""
 "IRE reference lines appear at 10%, 50%, and 90% as faint dashed lines. A "
 "well-exposed image keeps highlights below 90% and shadows above 5%."
@@ -375,23 +435,23 @@ msgstr ""
 "یک تصویر با نوردهی مناسب، هایلایت‌ها را زیر ۹۰٪ و سایه‌ها را بالای ۵٪ نگه "
 "می‌دارد."
 
-#: ../doc/color.rst:158
+#: ../color.rst:181
 msgid "Waveform Modes"
 msgstr "حالت‌های موج‌نما"
 
-#: ../doc/color.rst:164
+#: ../color.rst:187
 msgid "Mode"
 msgstr "حالت"
 
-#: ../doc/color.rst:164
+#: ../color.rst:187
 msgid "What It Shows"
 msgstr "آنچه نشان می‌دهد"
 
-#: ../doc/color.rst:166
+#: ../color.rst:189
 msgid "Luma"
 msgstr "لوما"
 
-#: ../doc/color.rst:166
+#: ../color.rst:189
 msgid ""
 "Brightness only (ignores color). Best for exposure and contrast work. Trace "
 "color can be changed to Green, White, or Orange."
@@ -399,11 +459,11 @@ msgstr ""
 "فقط روشنایی (رنگ را نادیده می‌گیرد). بهترین برای کارهای نوردهی و کنتراست. "
 "رنگ رد را می‌توان به سبز، سفید یا نارنجی تغییر داد."
 
-#: ../doc/color.rst:168
+#: ../color.rst:191
 msgid "RGB Overlay"
 msgstr "همپوشانی RGB"
 
-#: ../doc/color.rst:168
+#: ../color.rst:191
 msgid ""
 "Red, green, and blue channels drawn on top of each other in their natural "
 "colors. Quick visual check for overall channel balance."
@@ -411,11 +471,11 @@ msgstr ""
 "کانال‌های قرمز، سبز و آبی به صورت همپوشان در رنگ‌های طبیعی خود رسم شده‌اند. "
 "بررسی سریع بصری برای تعادل کلی کانال‌ها."
 
-#: ../doc/color.rst:170
+#: ../color.rst:193
 msgid "RGB Parade"
 msgstr "رژه RGB"
 
-#: ../doc/color.rst:170
+#: ../color.rst:193
 msgid ""
 "Three side-by-side panels (R, G, B). If one panel sits noticeably higher "
 "than the others in areas that should be neutral, white balance is off. Blue "
@@ -425,19 +485,19 @@ msgstr ""
 "طور قابل توجهی بالاتر از بقیه باشد، تراز سفیدی نادرست است. آبی بالاتر از "
 "قرمز در هایلایت‌ها → تصویر بیش از حد سرد است."
 
-#: ../doc/color.rst:173
+#: ../color.rst:196
 msgid "Red / Green / Blue"
 msgstr "قرمز / سبز / آبی"
 
-#: ../doc/color.rst:173
+#: ../color.rst:196
 msgid "Shows a single channel in isolation."
 msgstr "یک کانال را به صورت جداگانه نشان می‌دهد."
 
-#: ../doc/color.rst:179
+#: ../color.rst:202
 msgid "The Histogram"
 msgstr "هیستوگرام"
 
-#: ../doc/color.rst:181
+#: ../color.rst:204
 msgid ""
 "The Histogram sorts all pixels by brightness (0 = black on the left, 255 = "
 "white on the right) and shows how many pixels exist at each level as a bar "
@@ -447,15 +507,15 @@ msgstr ""
 " سفید در راست) و تعداد پیکسل‌ها در هر سطح را به صورت نمودار میله‌ای نشان "
 "می‌دهد. قرمز، سبز، آبی و لوما روی هم قرار گرفته‌اند."
 
-#: ../doc/color.rst:186
+#: ../color.rst:209
 msgid "*The Histogram in All Channels / Logarithmic mode.*"
 msgstr "*هیستوگرام در حالت همه کانال‌ها / لگاریتمی.*"
 
-#: ../doc/color.rst:190
+#: ../color.rst:213
 msgid "Bars **clustered left** → underexposed."
 msgstr "میله‌ها **در سمت چپ جمع شده‌اند** → کم‌نور است."
 
-#: ../doc/color.rst:191
+#: ../color.rst:214
 msgid ""
 "Bars **pushed against the right edge** → overexposed, possibly clipping. A "
 "sharp wall on the right means highlight detail is gone."
@@ -463,7 +523,7 @@ msgstr ""
 "میله‌ها **به لبه راست چسبیده‌اند** → بیش‌نور، احتمالاً قطع شده. دیوار تیز در"
 " سمت راست به معنای از دست رفتن جزئیات هایلایت است."
 
-#: ../doc/color.rst:193
+#: ../color.rst:216
 msgid ""
 "A **narrow hill in the middle** → low contrast. Increasing Contrast will "
 "spread the bars out."
@@ -471,11 +531,11 @@ msgstr ""
 "یک **تپه باریک در وسط** → کنتراست پایین. افزایش کنتراست میله‌ها را پخش "
 "می‌کند."
 
-#: ../doc/color.rst:195
+#: ../color.rst:218
 msgid "The Histogram dock has two dropdowns:"
 msgstr "داک هیستوگرام دو منوی کشویی دارد:"
 
-#: ../doc/color.rst:197
+#: ../color.rst:220
 msgid ""
 "**Channel** — *All Channels* shows R, G, B, and luma overlaid; individual "
 "options isolate one. If the Red histogram extends further right than Green "
@@ -485,7 +545,7 @@ msgstr ""
 "جداگانه یکی را جدا می‌کنند. اگر هیستوگرام قرمز بیشتر از سبز و آبی به سمت "
 "راست کشیده شده باشد، تصویر گرم است."
 
-#: ../doc/color.rst:199
+#: ../color.rst:222
 msgid ""
 "**Scale** — *Logarithmic* (default) keeps rare tonal values visible. "
 "*Linear* shows raw counts, useful for comparing the relative weight of "
@@ -495,11 +555,11 @@ msgstr ""
 "می‌دارد. *خطی* شمارش خام را نشان می‌دهد، مفید برای مقایسه وزن نسبی تون‌های "
 "مختلف."
 
-#: ../doc/color.rst:205
+#: ../color.rst:228
 msgid "The Vectorscope"
 msgstr "وکتورسکوپ"
 
-#: ../doc/color.rst:207
+#: ../color.rst:230
 msgid ""
 "The Vectorscope is a 2D chroma plot. Each pixel is placed on a circular "
 "graph by its **hue** (direction from center) and **saturation** (distance "
@@ -511,13 +571,13 @@ msgstr ""
 "که دقیقاً در مرکز است بدون رنگ (خاکستری یا سیاه) است؛ پیکسلی که در لبه است "
 "کاملاً اشباع شده است."
 
-#: ../doc/color.rst:213
+#: ../color.rst:236
 msgid ""
 "*The Vectorscope in Colorized mode, with the skin tone cluster visible near "
 "the center.*"
 msgstr "*وکتورسکوپ در حالت رنگی، با خوشه رنگ پوست قابل مشاهده نزدیک مرکز.*"
 
-#: ../doc/color.rst:215
+#: ../color.rst:238
 msgid ""
 "The outer ring shows broadcast hue labels — **R** (red), **Mg** (magenta), "
 "**B** (blue), **Cy** (cyan), **G** (green), **Yi** (yellow) — at their "
@@ -531,11 +591,11 @@ msgstr ""
 "همه رنگ‌های پوست انسان، از روشن‌ترین تا تیره‌ترین، باید تقریباً در امتداد "
 "این خط در ناحیه زرد-نارنجی بین Yi و R قرار بگیرند."
 
-#: ../doc/color.rst:220
+#: ../color.rst:243
 msgid "**Display modes:**"
 msgstr "**حالت‌های نمایش:**"
 
-#: ../doc/color.rst:222
+#: ../color.rst:245
 msgid ""
 "**Colorized** (default) — each plotted pixel adopts the hue color of its "
 "position on the wheel. Makes it easy to see which colors are present and how"
@@ -544,7 +604,7 @@ msgstr ""
 "**رنگی** (پیش‌فرض) — هر پیکسل رسم شده رنگ ته موقعیت خود روی چرخ را می‌گیرد. "
 "دیدن رنگ‌های موجود و میزان اشباع آن‌ها را آسان می‌کند."
 
-#: ../doc/color.rst:224
+#: ../color.rst:247
 msgid ""
 "**Density** — monochrome brightness. Brighter = more pixels sharing that "
 "hue/saturation. Good for focusing on shape and balance rather than color "
@@ -553,7 +613,7 @@ msgstr ""
 "**چگالی** — روشنایی تک‌رنگ. روشن‌تر = پیکسل‌های بیشتری با آن رنگ‌ته/اشباع "
 "مشترک. برای تمرکز روی شکل و تعادل به جای هویت رنگ مناسب است."
 
-#: ../doc/color.rst:226
+#: ../color.rst:249
 msgid ""
 "**Intensity** — heatmap from blue (sparse) to red (dense). Quickly shows "
 "which colors dominate."
@@ -561,7 +621,7 @@ msgstr ""
 "**شدت** — نقشه حرارتی از آبی (کم) تا قرمز (متراکم). به سرعت نشان می‌دهد کدام"
 " رنگ‌ها غالب هستند."
 
-#: ../doc/color.rst:228
+#: ../color.rst:251
 msgid ""
 "**Zoom:** 100%, 200%, or 400%. Use 200% for skin tone work — it magnifies "
 "subtle shifts near center."
@@ -569,7 +629,7 @@ msgstr ""
 "**بزرگ‌نمایی:** ۱۰۰٪، ۲۰۰٪، یا ۴۰۰٪. برای کار روی رنگ پوست از ۲۰۰٪ استفاده "
 "کنید — تغییرات ظریف نزدیک مرکز را بزرگ‌نمایی می‌کند."
 
-#: ../doc/color.rst:232
+#: ../color.rst:255
 msgid ""
 "Plot concentrated near the **center** → image is desaturated. Increase "
 "Saturation or Vibrance."
@@ -577,7 +637,7 @@ msgstr ""
 "نمودار در نزدیکی **مرکز** متمرکز است → تصویر بدون اشباع است. اشباع یا "
 "زنده‌بودن رنگ را افزایش دهید."
 
-#: ../doc/color.rst:233
+#: ../color.rst:256
 msgid ""
 "Plot tilted toward one side → color cast. Use Temperature, Tint, or the "
 "Global color wheel to push the cluster back toward center."
@@ -585,7 +645,7 @@ msgstr ""
 "نمودار به یک طرف متمایل است → رنگ غالب است. از دما، رنگ‌مایه یا چرخ رنگ "
 "جهانی برای بازگرداندن خوشه به مرکز استفاده کنید."
 
-#: ../doc/color.rst:235
+#: ../color.rst:258
 msgid ""
 "For **skin tone evaluation**: use the Region selector to draw a box over a "
 "face in the preview. The cluster should fall along the dashed skin tone line"
@@ -595,11 +655,11 @@ msgstr ""
 "صورت در پیش‌نمایش رسم کنید. خوشه باید در امتداد خط نقطه‌چین رنگ پوست قرار "
 "گیرد (نگاه کنید به :ref:`skin_tones_ref`)."
 
-#: ../doc/color.rst:241
+#: ../color.rst:264
 msgid "Color Correction"
 msgstr "تصحیح رنگ"
 
-#: ../doc/color.rst:243
+#: ../color.rst:266
 msgid ""
 "Color correction fixes technical problems — wrong white balance, bad "
 "exposure, flat contrast — so footage looks clean and natural. It is always "
@@ -609,11 +669,11 @@ msgstr ""
 " صاف — تا فیلم تمیز و طبیعی به نظر برسد. این همیشه اولین مرحله است، قبل از "
 "هر کار خلاقانه."
 
-#: ../doc/color.rst:249
+#: ../color.rst:272
 msgid "White Balance — Making Whites Look White"
 msgstr "تعادل سفید — سفیدها را سفید نشان دادن"
 
-#: ../doc/color.rst:251
+#: ../color.rst:274
 msgid ""
 "Different light sources cast different colors: incandescent bulbs are "
 "orange-warm, fluorescent lights are greenish, open shade is cool blue. When "
@@ -625,7 +685,7 @@ msgstr ""
 "اشتباه حدس می‌زند، فیلم رنگ‌دار به نظر می‌رسد. اصلاح این تقریباً همیشه اولین"
 " اقدام شماست."
 
-#: ../doc/color.rst:255
+#: ../color.rst:278
 msgid ""
 "Use **Temperature** and **Tint** in the :guilabel:`Color Grade` effect "
 "properties:"
@@ -633,7 +693,7 @@ msgstr ""
 "از **دما** و **رنگ‌مایه** در ویژگی‌های افکت :guilabel:`Color Grade` استفاده "
 "کنید:"
 
-#: ../doc/color.rst:257
+#: ../color.rst:280
 msgid ""
 "**Temperature** — shifts the image warmer (positive) or cooler (negative). "
 "Footage that looks too orange? Slide it negative."
@@ -641,7 +701,7 @@ msgstr ""
 "**دما** — تصویر را گرم‌تر (مثبت) یا سردتر (منفی) می‌کند. فیلمی که خیلی "
 "نارنجی به نظر می‌رسد؟ آن را به سمت منفی بکشید."
 
-#: ../doc/color.rst:259
+#: ../color.rst:282
 msgid ""
 "**Tint** — fine-tunes green/magenta balance. Use this after Temperature to "
 "remove a lingering fluorescent tinge. Positive = magenta, negative = green."
@@ -650,7 +710,7 @@ msgstr ""
 "استفاده کنید تا رنگ فلورسنت باقی‌مانده را حذف کنید. مثبت = مجنّا، منفی = "
 "سبز."
 
-#: ../doc/color.rst:262
+#: ../color.rst:285
 msgid ""
 "A quick check: find something in the shot that should be neutral — a white "
 "wall, a gray shirt, the whites of someone's eyes. The **RGB Parade** "
@@ -661,11 +721,11 @@ msgstr ""
 "پیراهن خاکستری، سفیدی چشم کسی. حالت موج‌نمای **RGB Parade** این را عینی "
 "می‌کند: هر سه کانال باید در همان ارتفاع در آن نواحی خنثی قرار داشته باشند."
 
-#: ../doc/color.rst:269
+#: ../color.rst:292
 msgid "Skin Tones"
 msgstr "رنگ‌های پوست"
 
-#: ../doc/color.rst:271
+#: ../color.rst:294
 msgid ""
 "Human faces are the most scrutinized subjects in video. Viewers sense when "
 "skin looks wrong instantly, even if they cannot say why. Good skin tones are"
@@ -675,7 +735,7 @@ msgstr ""
 "می‌کنند وقتی پوست اشتباه به نظر می‌رسد، حتی اگر نتوانند بگویند چرا. رنگ‌های "
 "پوست خوب گرم هستند — به سمت نارنجی متمایل‌اند، نه سبز یا آبی."
 
-#: ../doc/color.rst:274
+#: ../color.rst:297
 msgid ""
 "All human skin tones — regardless of race — fall roughly along the same "
 "diagonal line on a vectorscope: the **skin tone line**. They shift lighter "
@@ -687,7 +747,7 @@ msgstr ""
 " بیشتر یا کمتر تغییر می‌کنند، اما همیشه در ناحیه نارنجی تا زرد قرار "
 "می‌گیرند. وکتورسکوپ OpenShot به شما اجازه می‌دهد این را مستقیماً بررسی کنید:"
 
-#: ../doc/color.rst:278
+#: ../color.rst:301
 msgid ""
 "Right-click the clip → :guilabel:`Color → Analyze Colors` to open the "
 "scopes."
@@ -695,7 +755,7 @@ msgstr ""
 "روی کلیپ راست‌کلیک کنید → :guilabel:`Color → Analyze Colors` برای باز کردن "
 "اسکوپ‌ها."
 
-#: ../doc/color.rst:279
+#: ../color.rst:302
 msgid ""
 "In the Vectorscope toolbar, click the **Region** button and drag a box over "
 "the skin in the preview."
@@ -703,7 +763,7 @@ msgstr ""
 "در نوار ابزار وکتورسکوپ، روی دکمه **Region** کلیک کنید و یک کادر روی پوست در"
 " پیش‌نمایش بکشید."
 
-#: ../doc/color.rst:280
+#: ../color.rst:303
 msgid ""
 "The cluster should sit along the dashed skin tone line. If it drifts toward "
 "green or blue, use **Temperature** (warmer) or the **Global** color wheel to"
@@ -713,7 +773,7 @@ msgstr ""
 "متمایل شد، از **دما** (گرم‌تر) یا چرخ رنگ **Global** برای بازگرداندن آن به "
 "سمت نارنجی-زرد استفاده کنید."
 
-#: ../doc/color.rst:285
+#: ../color.rst:308
 msgid ""
 "*A face region selected in the video preview (left) with the vectorscope "
 "plotting only those pixels (right). The skin tone cluster aligns with the "
@@ -723,7 +783,7 @@ msgstr ""
 "پیکسل‌ها را رسم می‌کند (راست). خوشه رنگ پوست با خط نقطه‌چین رنگ پوست در "
 "ناحیه زرد-نارنجی هم‌راستا است.*"
 
-#: ../doc/color.rst:288
+#: ../color.rst:311
 msgid ""
 "Avoid pushing Saturation too high — over-saturated skin looks unnatural even"
 " when the hue is correct."
@@ -731,11 +791,11 @@ msgstr ""
 "از افزایش بیش از حد اشباع خودداری کنید — پوست با اشباع بیش از حد حتی وقتی "
 "رنگ درست است، غیرطبیعی به نظر می‌رسد."
 
-#: ../doc/color.rst:291
+#: ../color.rst:314
 msgid "Primary Correction Controls"
 msgstr "کنترل‌های اصلی تصحیح"
 
-#: ../doc/color.rst:293
+#: ../color.rst:316
 msgid ""
 "These controls appear in the :guilabel:`Properties` panel when the Color "
 "Grade effect is selected:"
@@ -743,51 +803,51 @@ msgstr ""
 "این کنترل‌ها در پنل :guilabel:`Properties` زمانی که افکت Color Grade انتخاب "
 "شده است ظاهر می‌شوند:"
 
-#: ../doc/color.rst:299
+#: ../color.rst:322
 msgid "Property"
 msgstr "ویژگی"
 
-#: ../doc/color.rst:299
+#: ../color.rst:322
 msgid "What It Does"
 msgstr "کارکرد"
 
-#: ../doc/color.rst:301
+#: ../color.rst:324
 msgid "Temperature"
 msgstr "دما"
 
-#: ../doc/color.rst:301
+#: ../color.rst:324
 msgid "Warms (positive) or cools (negative) the entire image."
 msgstr "تمام تصویر را گرم (مثبت) یا سرد (منفی) می‌کند."
 
-#: ../doc/color.rst:302
+#: ../color.rst:325
 msgid "Tint"
 msgstr "رنگ‌مایه"
 
-#: ../doc/color.rst:302
+#: ../color.rst:325
 msgid "Fine-tunes green/magenta balance after Temperature."
 msgstr "تعادل سبز/مجنّا را پس از دما دقیق تنظیم می‌کند."
 
-#: ../doc/color.rst:303
+#: ../color.rst:326
 msgid "Exposure"
 msgstr "نوردهی"
 
-#: ../doc/color.rst:303
+#: ../color.rst:326
 msgid "Makes the whole image brighter or darker."
 msgstr "تمام تصویر را روشن‌تر یا تاریک‌تر می‌کند."
 
-#: ../doc/color.rst:304
+#: ../color.rst:327
 msgid "Contrast"
 msgstr "کنتراست"
 
-#: ../doc/color.rst:304
+#: ../color.rst:327
 msgid "Expands (positive) or compresses (negative) the tonal range."
 msgstr "دامنه تونال را گسترش (مثبت) یا فشرده (منفی) می‌کند."
 
-#: ../doc/color.rst:305 ../doc/color.rst:364
+#: ../color.rst:328 ../color.rst:387
 msgid "Highlights"
 msgstr "نورهای برجسته"
 
-#: ../doc/color.rst:305
+#: ../color.rst:328
 msgid ""
 "Brightens or darkens only the bright parts. Negative values recover "
 "overexposed highlights."
@@ -795,30 +855,30 @@ msgstr ""
 "فقط بخش‌های روشن را روشن‌تر یا تاریک‌تر می‌کند. مقادیر منفی نورهای برجسته "
 "بیش از حد نوردهی شده را بازیابی می‌کنند."
 
-#: ../doc/color.rst:307 ../doc/color.rst:362
+#: ../color.rst:330 ../color.rst:385
 msgid "Shadows"
 msgstr "سایه‌ها"
 
-#: ../doc/color.rst:307
+#: ../color.rst:330
 msgid ""
 "Lifts or lowers only the dark parts. Positive values open up shadow detail."
 msgstr ""
 "فقط بخش‌های تاریک را بالا یا پایین می‌برد. مقادیر مثبت جزئیات سایه را باز "
 "می‌کند."
 
-#: ../doc/color.rst:309
+#: ../color.rst:332
 msgid "Saturation"
 msgstr "اشباع"
 
-#: ../doc/color.rst:309
+#: ../color.rst:332
 msgid "Overall color intensity. 1.0 = unchanged, 0.0 = grayscale."
 msgstr "شدت کلی رنگ. ۱.۰ = بدون تغییر، ۰.۰ = خاکستری."
 
-#: ../doc/color.rst:310
+#: ../color.rst:333
 msgid "Vibrance"
 msgstr "زنده‌بودن رنگ"
 
-#: ../doc/color.rst:310
+#: ../color.rst:333
 msgid ""
 "Like Saturation, but preferentially boosts muted colors without "
 "oversaturating ones that are already vivid."
@@ -826,15 +886,15 @@ msgstr ""
 "مانند اشباع، اما رنگ‌های کم‌رنگ را ترجیحاً تقویت می‌کند بدون اینکه رنگ‌های "
 "زنده را بیش از حد اشباع کند."
 
-#: ../doc/color.rst:315
+#: ../color.rst:338
 msgid "A Correction Workflow"
 msgstr "روند کاری تصحیح"
 
-#: ../doc/color.rst:317
+#: ../color.rst:340
 msgid "Work in this order for the best results:"
 msgstr "برای بهترین نتیجه به این ترتیب کار کنید:"
 
-#: ../doc/color.rst:319
+#: ../color.rst:342
 msgid ""
 "**Fix white balance first** — Temperature and Tint until neutrals look "
 "neutral."
@@ -842,19 +902,19 @@ msgstr ""
 "**ابتدا تعادل سفید را اصلاح کنید** — دما و رنگ‌مایه را تا زمانی که رنگ‌های "
 "خنثی خنثی به نظر برسند تنظیم کنید."
 
-#: ../doc/color.rst:320
+#: ../color.rst:343
 msgid "**Set exposure** — Exposure until brightness feels correct."
 msgstr ""
 "**نوردهی را تنظیم کنید** — نوردهی را تا زمانی که روشنایی مناسب باشد تنظیم "
 "کنید."
 
-#: ../doc/color.rst:321
+#: ../color.rst:344
 msgid "**Adjust contrast** — expand or compress the tonal range to add depth."
 msgstr ""
 "**کنتراست را تنظیم کنید** — دامنه تونال را برای افزودن عمق گسترش یا فشرده "
 "کنید."
 
-#: ../doc/color.rst:322
+#: ../color.rst:345
 msgid ""
 "**Recover clipping** — Highlights and Shadows if bright areas are blown or "
 "shadows are crushed."
@@ -862,12 +922,12 @@ msgstr ""
 "**بازیابی بریدگی‌ها** — نورهای برجسته و سایه‌ها اگر بخش‌های روشن سوخته یا "
 "سایه‌ها له شده باشند."
 
-#: ../doc/color.rst:323
+#: ../color.rst:346
 msgid "**Adjust saturation** — Saturation or Vibrance to taste."
 msgstr ""
 "**اشباع را تنظیم کنید** — اشباع یا زنده‌بودن رنگ را به دلخواه تنظیم کنید."
 
-#: ../doc/color.rst:324
+#: ../color.rst:347
 msgid ""
 "**Check skin tones** — open the Vectorscope, use the Region selector on "
 "faces, and confirm the cluster aligns with the skin tone line."
@@ -875,7 +935,7 @@ msgstr ""
 "**رنگ پوست را بررسی کنید** — وکتورسکوپ را باز کنید، از انتخابگر ناحیه روی "
 "صورت‌ها استفاده کنید و تأیید کنید که خوشه با خط رنگ پوست هم‌راستا است."
 
-#: ../doc/color.rst:327
+#: ../color.rst:350
 msgid ""
 "Use the scopes at each step — they show you what is actually in the image, "
 "regardless of monitor calibration."
@@ -883,11 +943,11 @@ msgstr ""
 "در هر مرحله از اسکوپ‌ها استفاده کنید — آن‌ها نشان می‌دهند که واقعاً چه چیزی "
 "در تصویر وجود دارد، بدون توجه به کالیبراسیون مانیتور."
 
-#: ../doc/color.rst:333
+#: ../color.rst:356
 msgid "Color Grading"
 msgstr "درجه‌بندی رنگ"
 
-#: ../doc/color.rst:335
+#: ../color.rst:358
 msgid ""
 "Color grading is the creative step: using the same tools to build a "
 "deliberate visual mood on top of corrected footage. A few classic grades to "
@@ -897,7 +957,7 @@ msgstr ""
 " هوای بصری هدفمند بر روی فیلم‌های اصلاح‌شده. چند درجه‌بندی کلاسیک برای "
 "الهام‌بخشی به شما:"
 
-#: ../doc/color.rst:338
+#: ../color.rst:361
 msgid ""
 "**Warm, golden nostalgic** — push Highlights toward orange-yellow, nudge "
 "Midtones slightly warm."
@@ -905,7 +965,7 @@ msgstr ""
 "**گرم، طلایی و نوستالژیک** — هایلایت‌ها را به سمت نارنجی-زرد ببرید، "
 "میدتون‌ها را کمی گرم کنید."
 
-#: ../doc/color.rst:339
+#: ../color.rst:362
 msgid ""
 "**Cold, clinical** — cool the Shadows, desaturate slightly, keep Highlights "
 "neutral."
@@ -913,7 +973,7 @@ msgstr ""
 "**سرد و بالینی** — سایه‌ها را خنک کنید، کمی اشباع را کاهش دهید، هایلایت‌ها "
 "را خنثی نگه دارید."
 
-#: ../doc/color.rst:340
+#: ../color.rst:363
 msgid ""
 "**Teal and orange** — the blockbuster look: Shadows toward teal, Highlights "
 "toward orange."
@@ -921,7 +981,7 @@ msgstr ""
 "**فیروزه‌ای و نارنجی** — ظاهر بلاک‌باستر: سایه‌ها به سمت فیروزه‌ای، "
 "هایلایت‌ها به سمت نارنجی."
 
-#: ../doc/color.rst:341
+#: ../color.rst:364
 msgid ""
 "**Faded film** — lift the black point slightly (Curves) so shadows never "
 "reach full black."
@@ -929,11 +989,11 @@ msgstr ""
 "**فیلم محو شده** — نقطه سیاه را کمی بالا ببرید (با استفاده از منحنی‌ها) تا "
 "سایه‌ها هرگز کاملاً سیاه نشوند."
 
-#: ../doc/color.rst:346
+#: ../color.rst:369
 msgid "Color Wheels"
 msgstr "چرخ‌های رنگ"
 
-#: ../doc/color.rst:348
+#: ../color.rst:371
 msgid ""
 "Color wheels push color into specific **tonal ranges** without affecting the"
 " others. This is the tool professional colorists reach for most."
@@ -942,7 +1002,7 @@ msgstr ""
 "بقیه تأثیر بگذارند. این ابزاری است که رنگ‌آمیزان حرفه‌ای بیشتر به آن مراجعه "
 "می‌کنند."
 
-#: ../doc/color.rst:353
+#: ../color.rst:376
 msgid ""
 "*The Color Wheels dock, showing Global, Shadows, Midtones, and Highlights "
 "wheels.*"
@@ -950,38 +1010,38 @@ msgstr ""
 "*پنل چرخ‌های رنگ که چرخ‌های کلی، سایه‌ها، میدتون‌ها و هایلایت‌ها را نشان "
 "می‌دهد.*"
 
-#: ../doc/color.rst:359
+#: ../color.rst:382
 msgid "Wheel"
 msgstr "چرخ"
 
-#: ../doc/color.rst:359
+#: ../color.rst:382
 msgid "What It Affects"
 msgstr "آنچه تحت تأثیر قرار می‌دهد"
 
-#: ../doc/color.rst:361
+#: ../color.rst:384
 msgid "Global"
 msgstr "کلی"
 
-#: ../doc/color.rst:361
+#: ../color.rst:384
 msgid "A color tint across the **entire image** at all brightness levels."
 msgstr "یک رنگ‌مایه در سراسر **کل تصویر** در تمام سطوح روشنایی."
 
-#: ../doc/color.rst:362
+#: ../color.rst:385
 msgid "Color only in the **darkest parts**. Great for a cool teal tint."
 msgstr "رنگ فقط در **تاریک‌ترین بخش‌ها**. عالی برای رنگ‌مایه فیروزه‌ای خنک."
 
-#: ../doc/color.rst:363
+#: ../color.rst:386
 msgid "Midtones"
 msgstr "میدتون‌ها"
 
-#: ../doc/color.rst:363
+#: ../color.rst:386
 msgid ""
 "Color in the **middle tones** — where most skin tones live. Handle gently."
 msgstr ""
 "رنگ در **تن‌های میانی** — جایی که بیشتر رنگ‌های پوست قرار دارند. با احتیاط "
 "استفاده کنید."
 
-#: ../doc/color.rst:364
+#: ../color.rst:387
 msgid ""
 "Color only in the **brightest parts**. Warming highlights while keeping "
 "shadows cool is the foundation of the teal-and-orange look."
@@ -989,7 +1049,7 @@ msgstr ""
 "رنگ فقط در **روشن‌ترین بخش‌ها**. گرم کردن هایلایت‌ها در حالی که سایه‌ها خنک "
 "می‌مانند، پایه ظاهر فیروزه‌ای و نارنجی است."
 
-#: ../doc/color.rst:368
+#: ../color.rst:391
 msgid ""
 "Drag the **central dot** toward the desired color. Further from center = "
 "stronger effect."
@@ -997,35 +1057,35 @@ msgstr ""
 "نقطه **مرکزی** را به سمت رنگ دلخواه بکشید. هرچه دورتر از مرکز باشد، تأثیر "
 "قوی‌تر است."
 
-#: ../doc/color.rst:369
+#: ../color.rst:392
 msgid ""
 "The **Amount** slider blends the tinted result back toward the original."
 msgstr "لغزنده **مقدار** نتیجه رنگی شده را به سمت تصویر اصلی مخلوط می‌کند."
 
-#: ../doc/color.rst:370
+#: ../color.rst:393
 msgid "The **Luma** slider adjusts the brightness of that tonal zone."
 msgstr "لغزنده **لوما** روشنایی آن محدوده تونالیته را تنظیم می‌کند."
 
-#: ../doc/color.rst:371
+#: ../color.rst:394
 msgid ""
 "Right-click any wheel in Properties → **Reset** to return it to neutral."
 msgstr ""
 "روی هر چرخ در Properties کلیک راست کنید → **بازنشانی** تا به حالت خنثی "
 "بازگردد."
 
-#: ../doc/color.rst:373
+#: ../color.rst:396
 msgid "**To build the classic teal-and-orange look:**"
 msgstr "**برای ساخت ظاهر کلاسیک فیروزه‌ای و نارنجی:**"
 
-#: ../doc/color.rst:375
+#: ../color.rst:398
 msgid "Drag **Shadows** toward teal (blue-green)."
 msgstr "چرخ **سایه‌ها** را به سمت فیروزه‌ای (آبی-سبز) بکشید."
 
-#: ../doc/color.rst:376
+#: ../color.rst:399
 msgid "Drag **Highlights** toward orange."
 msgstr "چرخ **هایلایت‌ها** را به سمت نارنجی بکشید."
 
-#: ../doc/color.rst:377
+#: ../color.rst:400
 msgid ""
 "Optionally nudge **Midtones** very slightly toward orange to warm skin "
 "tones."
@@ -1033,16 +1093,16 @@ msgstr ""
 "اختیاری است که **میدتون‌ها** را کمی به سمت نارنجی حرکت دهید تا رنگ پوست "
 "گرم‌تر شود."
 
-#: ../doc/color.rst:378
+#: ../color.rst:401
 msgid ""
 "Lower the Amount sliders to 0.3–0.5 so the effect does not become overdone."
 msgstr "لغزنده‌های مقدار را به ۰.۳ تا ۰.۵ کاهش دهید تا اثر بیش از حد نشود."
 
-#: ../doc/color.rst:383
+#: ../color.rst:406
 msgid "Curves — Precise Tonal and Color Control"
 msgstr "منحنی‌ها — کنترل دقیق تون و رنگ"
 
-#: ../doc/color.rst:385
+#: ../color.rst:408
 msgid ""
 "A curve is a graph where the horizontal axis is the input value and the "
 "vertical axis is the output value. A straight diagonal line means no change."
@@ -1053,7 +1113,7 @@ msgstr ""
 "می‌دهد. خط مورب مستقیم به معنی عدم تغییر است. منحنی را خم کنید تا رابطه بین "
 "ورودی و خروجی در آن محدوده تونالیته تغییر کند."
 
-#: ../doc/color.rst:391
+#: ../color.rst:414
 msgid ""
 "*The OpenShot Curve Editor. Click to add points, drag to reshape, right-"
 "click to change interpolation.*"
@@ -1061,11 +1121,11 @@ msgstr ""
 "*ویرایشگر منحنی OpenShot. کلیک کنید تا نقاط اضافه کنید، بکشید تا شکل را "
 "تغییر دهید، کلیک راست کنید تا نوع درون‌یابی را تغییر دهید.*"
 
-#: ../doc/color.rst:393
+#: ../color.rst:416
 msgid "**Common curve shapes:**"
 msgstr "**شکل‌های رایج منحنی:**"
 
-#: ../doc/color.rst:395
+#: ../color.rst:418
 msgid ""
 "**S-curve** — pull the upper-right quarter up, the lower-left quarter down. "
 "Adds contrast and pop without shifting mid-gray. The most common starting "
@@ -1075,7 +1135,7 @@ msgstr ""
 "کنتراست و جلوه را بدون تغییر خاکستری میانی افزایش می‌دهد. رایج‌ترین حرکت "
 "شروع."
 
-#: ../doc/color.rst:397
+#: ../color.rst:420
 msgid ""
 "**Lifted blacks** — drag the bottom-left corner upward. Shadows never go "
 "fully to black — the faded-film look."
@@ -1083,7 +1143,7 @@ msgstr ""
 "**سیاه‌های بالا برده شده** — گوشه پایین-چپ را به بالا بکشید. سایه‌ها هرگز "
 "کاملاً سیاه نمی‌شوند — ظاهر فیلم محو شده."
 
-#: ../doc/color.rst:399
+#: ../color.rst:422
 msgid ""
 "**Lower highlights** — add a point in the upper-right and pull it down. "
 "Recovers bright areas without affecting the rest."
@@ -1091,17 +1151,17 @@ msgstr ""
 "**کاهش هایلایت‌ها** — یک نقطه در بالا-راست اضافه کنید و آن را به پایین "
 "بکشید. مناطق روشن را بازیابی می‌کند بدون اینکه بقیه را تحت تأثیر قرار دهد."
 
-#: ../doc/color.rst:402
+#: ../color.rst:425
 msgid "**The four channels:**"
 msgstr "**چهار کانال:**"
 
-#: ../doc/color.rst:404
+#: ../color.rst:427
 msgid ""
 "**Curve: All** — overall brightness across all channels. Used most often."
 msgstr ""
 "**منحنی: همه** — روشنایی کلی در تمام کانال‌ها. بیشترین استفاده را دارد."
 
-#: ../doc/color.rst:405
+#: ../color.rst:428
 msgid ""
 "**Curve: Red** — up adds red (warms), down adds cyan. Pull shadows down for "
 "a cool shadow tint."
@@ -1109,13 +1169,13 @@ msgstr ""
 "**منحنی: قرمز** — بالا بردن قرمز اضافه می‌کند (گرم می‌کند)، پایین آوردن "
 "سایان اضافه می‌کند. سایه‌ها را پایین بکشید برای رنگ‌مایه سایه خنک."
 
-#: ../doc/color.rst:406
+#: ../color.rst:429
 msgid "**Curve: Green** — up adds green, down adds magenta."
 msgstr ""
 "**منحنی: سبز** — بالا بردن سبز اضافه می‌کند، پایین آوردن ماژنتا اضافه "
 "می‌کند."
 
-#: ../doc/color.rst:407
+#: ../color.rst:430
 msgid ""
 "**Curve: Blue** — up cools, down warms. Classic move: pull Blue Shadows up "
 "(cool teal shadows) and Blue Highlights down (warm orange highlights)."
@@ -1124,7 +1184,7 @@ msgstr ""
 "سایه‌های آبی را بالا بکشید (سایه‌های فیروزه‌ای خنک) و هایلایت‌های آبی را "
 "پایین بیاورید (هایلایت‌های نارنجی گرم)."
 
-#: ../doc/color.rst:410
+#: ../color.rst:433
 msgid ""
 "Curves beat sliders because you can apply *different* adjustments to "
 "*different* tonal ranges in a single operation — for example, warming "
@@ -1134,11 +1194,11 @@ msgstr ""
 "*محدوده‌های تونالیته مختلف* در یک عملیات اعمال کنید — مثلاً گرم کردن "
 "هایلایت‌ها در حالی که همزمان سایه‌ها را خنک می‌کنید."
 
-#: ../doc/color.rst:416
+#: ../color.rst:439
 msgid "LUT Files — One-Click Color Looks"
 msgstr "فایل‌های LUT — ظاهر رنگی با یک کلیک"
 
-#: ../doc/color.rst:418
+#: ../color.rst:441
 msgid ""
 "A **LUT** (Lookup Table) is a pre-made color transformation: for every input"
 " color, output a specific different color. Professional colorists use LUTs "
@@ -1150,7 +1210,7 @@ msgstr ""
 "بازسازی فیلم‌ها، ظاهر دوربین یا سبک‌های سینمایی با یک کلیک استفاده می‌کنند. "
 "OpenShot از فایل‌های استاندارد صنعتی **.cube** پشتیبانی می‌کند."
 
-#: ../doc/color.rst:422
+#: ../color.rst:445
 msgid ""
 "OpenShot ships with a built-in LUT collection — see the :ref:`effects_ref` "
 "page for a visual gallery. Free **.cube** packs are widely available from "
@@ -1160,19 +1220,19 @@ msgstr ""
 "به صفحه :ref:`effects_ref` مراجعه کنید. بسته‌های رایگان **.cube** به طور "
 "گسترده‌ای از جوامع عکاسی آنلاین در دسترس هستند."
 
-#: ../doc/color.rst:425
+#: ../color.rst:448
 msgid "**How to apply a LUT:**"
 msgstr "**نحوه اعمال LUT:**"
 
-#: ../doc/color.rst:427
+#: ../color.rst:450
 msgid "Select the :guilabel:`Color Grade` effect properties."
 msgstr "ویژگی‌های افکت :guilabel:`Color Grade` را انتخاب کنید."
 
-#: ../doc/color.rst:428
+#: ../color.rst:451
 msgid "Click :guilabel:`LUT File` and browse to a **.cube** file."
 msgstr "روی :guilabel:`LUT File` کلیک کنید و به یک فایل **.cube** بروید."
 
-#: ../doc/color.rst:429
+#: ../color.rst:452
 msgid ""
 "Use :guilabel:`LUT Intensity` (0.0–1.0) to blend the LUT with your corrected"
 " image. Most professionals land between 0.4–0.7 for a natural feel."
@@ -1180,11 +1240,11 @@ msgstr ""
 "از :guilabel:`LUT Intensity` (۰.۰–۱.۰) برای ترکیب LUT با تصویر اصلاح‌شده خود"
 " استفاده کنید. بیشتر حرفه‌ای‌ها بین ۰.۴ تا ۰.۷ برای حس طبیعی قرار می‌گیرند."
 
-#: ../doc/color.rst:432
+#: ../color.rst:455
 msgid "**Tips:**"
 msgstr "**نکات:**"
 
-#: ../doc/color.rst:434
+#: ../color.rst:457
 msgid ""
 "Correct first, then grade. LUTs assume properly balanced footage — applied "
 "to a color-cast image, they will look wrong."
@@ -1193,7 +1253,7 @@ msgstr ""
 "متعادل شده است — اگر روی تصویری با رنگ‌پاشی اعمال شوند، اشتباه به نظر خواهند"
 " رسید."
 
-#: ../doc/color.rst:436
+#: ../color.rst:459
 msgid ""
 "Most included LUTs target Rec. 709 footage (HD cameras, smartphones). If "
 "your camera records in a LOG profile, apply the appropriate LOG conversion "
@@ -1203,7 +1263,7 @@ msgstr ""
 "طراحی شده‌اند. اگر دوربین شما در پروفایل LOG ضبط می‌کند، ابتدا LUT تبدیل LOG"
 " مناسب را اعمال کنید."
 
-#: ../doc/color.rst:438
+#: ../color.rst:461
 msgid ""
 "Stack Color Grade with separate Color Map / Lookup effects to layer multiple"
 " LUTs."
@@ -1211,11 +1271,11 @@ msgstr ""
 "برای لایه‌بندی چند LUT، درجه‌بندی رنگ را با افکت‌های جداگانه نقشه رنگ / "
 "جستجو ترکیب کنید."
 
-#: ../doc/color.rst:443
+#: ../color.rst:466
 msgid "The Mix Control"
 msgstr "کنترل میکس"
 
-#: ../doc/color.rst:445
+#: ../color.rst:468
 msgid ""
 "The **Mix** control (0.0–1.0) at the bottom of the Color Grade effect blends"
 " the graded result with the original image. At 1.0, the full grade applies. "
@@ -1225,7 +1285,7 @@ msgstr ""
 " با تصویر اصلی ترکیب می‌کند. در ۱.۰، درجه‌بندی کامل اعمال می‌شود. در ۰.۰، "
 "تصویر اصلی نمایش داده می‌شود."
 
-#: ../doc/color.rst:448
+#: ../color.rst:471
 msgid ""
 "If your grade is correct but feels slightly heavy, dial Mix back to 0.7–0.9 "
 "to soften everything at once — no need to revisit every individual control."
@@ -1234,7 +1294,7 @@ msgstr ""
 "کاهش دهید تا همه چیز به‌طور همزمان نرم شود — نیازی به بازبینی هر کنترل "
 "جداگانه نیست."
 
-#: ../doc/color.rst:451
+#: ../color.rst:474
 msgid ""
 "Mix is keyframable: animate the grade fading in or out over time, for "
 "example opening a scene flat and letting it bloom into full color."
@@ -1242,11 +1302,11 @@ msgstr ""
 "میکس قابل کلیدگذاری است: می‌توانید درجه‌بندی را به مرور زمان محو یا ظاهر "
 "کنید، مثلاً صحنه‌ای را صاف باز کنید و اجازه دهید به رنگ کامل شکوفا شود."
 
-#: ../doc/color.rst:457
+#: ../color.rst:480
 msgid "Putting It All Together — A Complete Workflow"
 msgstr "همه چیز را کنار هم قرار دادن — یک جریان کاری کامل"
 
-#: ../doc/color.rst:459
+#: ../color.rst:482
 msgid ""
 "Select your clip. Right-click → :guilabel:`Color → Adjust Colors` to add the"
 " effect and open the Color Wheels and scopes in one step. Or use "
@@ -1258,7 +1318,7 @@ msgstr ""
 ":guilabel:`Color → Analyze Colors` استفاده کنید اگر می‌خواهید قبل از اعمال "
 "درجه‌بندی، فیلم را ارزیابی کنید."
 
-#: ../doc/color.rst:462
+#: ../color.rst:485
 msgid ""
 "**Check the scopes before touching anything** — is the waveform too high or "
 "too low? A cast on the RGB Parade? The histogram clipping against the right "
@@ -1267,13 +1327,13 @@ msgstr ""
 "**قبل از دست زدن به هر چیزی، اسکوپ‌ها را بررسی کنید** — آیا موج‌نما خیلی "
 "بالا یا پایین است؟ رنگ‌پاشی در رژه RGB؟ برش هیستوگرام در لبه راست؟"
 
-#: ../doc/color.rst:464
+#: ../color.rst:487
 msgid "Fix **Temperature** and **Tint** to neutralize white balance."
 msgstr ""
 "دمای رنگ (**Temperature**) و ته‌رنگ (**Tint**) را برای خنثی کردن تعادل سفید "
 "تنظیم کنید."
 
-#: ../doc/color.rst:465
+#: ../color.rst:488
 msgid ""
 "Fix **Exposure**, then **Contrast**. Use **Highlights** and **Shadows** to "
 "recover clipping."
@@ -1281,11 +1341,11 @@ msgstr ""
 "ابتدا **Exposure** را اصلاح کنید، سپس **Contrast**. از **Highlights** و "
 "**Shadows** برای بازیابی برش‌ها استفاده کنید."
 
-#: ../doc/color.rst:466
+#: ../color.rst:489
 msgid "Gently adjust **Saturation** or **Vibrance**."
 msgstr "به آرامی **Saturation** یا **Vibrance** را تنظیم کنید."
 
-#: ../doc/color.rst:467
+#: ../color.rst:490
 msgid ""
 "Open the **Vectorscope**, click Region, and draw a box over any faces. "
 "Confirm the skin tone cluster aligns with the dashed line. If not, adjust "
@@ -1295,7 +1355,7 @@ msgstr ""
 "بکشید. تأیید کنید که خوشه رنگ پوست با خط نقطه‌چین هم‌راستا است. در غیر این "
 "صورت، دما یا چرخ رنگ کلی را تنظیم کنید."
 
-#: ../doc/color.rst:469
+#: ../color.rst:492
 msgid ""
 "Open the **Color Wheels** dock and build your creative grade — push Shadows "
 "one direction, Highlights the opposite, handle Midtones carefully."
@@ -1304,7 +1364,7 @@ msgstr ""
 " را به یک سمت، روشنایی‌ها را به سمت دیگر ببرید، و میانه‌ها را با دقت تنظیم "
 "کنید."
 
-#: ../doc/color.rst:471
+#: ../color.rst:494
 msgid ""
 "Fine-tune with **Curves**: a gentle S-curve on Curve: All; Curve: Blue for a"
 " cinematic push (cool shadows up, warm highlights down)."
@@ -1312,19 +1372,19 @@ msgstr ""
 "با **Curves** تنظیم دقیق انجام دهید: یک منحنی S ملایم روی Curve: All؛ Curve:"
 " Blue برای جلوه سینمایی (سایه‌های سرد بالا، روشنایی‌های گرم پایین)."
 
-#: ../doc/color.rst:473
+#: ../color.rst:496
 msgid ""
 "Optionally browse to a **.cube** LUT and blend it in with **LUT Intensity**."
 msgstr ""
 "اختیاری است که به یک LUT با فرمت **.cube** بروید و آن را با **LUT "
 "Intensity** ترکیب کنید."
 
-#: ../doc/color.rst:474
+#: ../color.rst:497
 msgid "If the overall grade feels heavy, lower **Mix** to 0.7–0.9."
 msgstr ""
 "اگر درجه‌بندی کلی سنگین به نظر می‌رسد، **Mix** را به ۰.۷–۰.۹ کاهش دهید."
 
-#: ../doc/color.rst:475
+#: ../color.rst:498
 msgid ""
 "To compare before/after, drag **Mix** to 0.0 to see the original, then back "
 "to 1.0."
@@ -1332,7 +1392,7 @@ msgstr ""
 "برای مقایسه قبل/بعد، **Mix** را به ۰.۰ بکشید تا تصویر اصلی را ببینید، سپس به"
 " ۱.۰ بازگردانید."
 
-#: ../doc/color.rst:476
+#: ../color.rst:499
 msgid ""
 "Happy with the result? Right-click the effect → **Copy**, select other "
 "clips, and **Paste Effects**. Or use the **Parent** property to link "
@@ -1343,7 +1403,7 @@ msgstr ""
 "چند کلیپ به یک درجه‌بندی اصلی استفاده کنید (نگاه کنید به "
 ":ref:`effect_parent_ref`)."
 
-#: ../doc/color.rst:480
+#: ../color.rst:503
 msgid ""
 "For animating color properties over time, see :ref:`animation_ref`. For a "
 "complete list of all Color Grade properties, see :ref:`effects_ref`."

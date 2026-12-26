@@ -42,6 +42,7 @@ from qt_api import (
     QApplication, QWidget, QTabWidget, QAction)
 from qt_api import uic, load_ui as qt_load_ui
 
+from classes import log_config
 from classes.app import get_app
 from classes.logger import log
 
@@ -285,7 +286,9 @@ def connect_auto_events(window, elem, name):
                 else:
                     if disconnected is False:
                         break  # No more connections to disconnect (PySide)
-            # Connect the signal to the slot
+            # Log before entering the slot, since it may never return.
+            if log_config.recovery and name.isidentifier():
+                elem.triggered.connect(lambda checked=False: log.debug("UI action %s", name))
             elem.triggered.connect(getattr(window, func_name))
 
     # Similar approach for clicked signal

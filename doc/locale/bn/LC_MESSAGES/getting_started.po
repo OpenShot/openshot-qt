@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,90 +18,88 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:21
+#: ../getting_started.rst:21
 msgid "Video Editing Basics"
 msgstr "ভিডিও সম্পাদনার মৌলিক বিষয়সমূহ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:23
+#: ../getting_started.rst:23
 msgid ""
 "You do not need to be a trained videographer to understand how to create "
 "videos well. Simple editing can keep your viewers engaged longer, and add a "
 "professional feel, even if you are not a professional video editor."
 msgstr ""
-"ভালো ভিডিও তৈরি করতে প্রশিক্ষিত ভিডিওগ্রাফার হওয়ার প্রয়োজন নেই। সহজ "
-"সম্পাদনা আপনার দর্শকদের দীর্ঘ সময় ধরে আকৃষ্ট রাখতে পারে এবং পেশাদার অনুভূতি"
-" যোগ করতে পারে, এমনকি আপনি পেশাদার ভিডিও সম্পাদক না হলেও।"
+"ভালো ভিডিও তৈরি করতে প্রশিক্ষিত ভিডিওগ্রাফার হওয়ার প্রয়োজন নেই। সহজ সম্পাদনা "
+"আপনার দর্শকদের দীর্ঘ সময় ধরে আকৃষ্ট রাখতে পারে এবং পেশাদার অনুভূতি যোগ করতে পারে, "
+"এমনকি আপনি পেশাদার ভিডিও সম্পাদক না হলেও।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:27
+#: ../getting_started.rst:27
 msgid ""
 "Basically, video editing is taking footage, cutting it up, removing the "
 "pieces you do not want, and keeping the bits you do. Back in the old days, "
 "editing was slicing reels of film and piecing it together. Thankfully "
 "software makes the whole process much more manageable."
 msgstr ""
-"মূলত, ভিডিও সম্পাদনা হল ফুটেজ নেওয়া, সেটি কাটছাঁট করা, অপ্রয়োজনীয় অংশগুলি"
-" সরিয়ে ফেলা এবং প্রয়োজনীয় অংশগুলি রাখা। পুরনো দিনে, সম্পাদনা মানে ছিল "
-"ফিল্মের রিল কেটে একত্রিত করা। সৌভাগ্যবশত সফটওয়্যার পুরো প্রক্রিয়াটিকে অনেক"
-" সহজ করে দিয়েছে।"
+"মূলত, ভিডিও সম্পাদনা হল ফুটেজ নেওয়া, সেটি কাটছাঁট করা, অপ্রয়োজনীয় অংশগুলি সরিয়ে "
+"ফেলা এবং প্রয়োজনীয় অংশগুলি রাখা। পুরনো দিনে, সম্পাদনা মানে ছিল ফিল্মের রিল কেটে "
+"একত্রিত করা। সৌভাগ্যবশত সফটওয়্যার পুরো প্রক্রিয়াটিকে অনেক সহজ করে দিয়েছে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:32
+#: ../getting_started.rst:32
 msgid "There are three main jobs of video editing:"
 msgstr "ভিডিও সম্পাদনার তিনটি প্রধান কাজ রয়েছে:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:34
+#: ../getting_started.rst:34
 msgid "Remove mistakes or unwanted sections"
 msgstr "ভুল বা অপ্রয়োজনীয় অংশগুলি সরানো"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:35
+#: ../getting_started.rst:35
 msgid "Keep the video moving at an engaging pace"
 msgstr "ভিডিওকে আকর্ষণীয় গতিতে চালিয়ে যাওয়া"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:36
+#: ../getting_started.rst:36
 msgid "Insert supporting footage, audio, or titles"
 msgstr "সহায়ক ফুটেজ, অডিও, বা শিরোনাম যোগ করা"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:38
+#: ../getting_started.rst:38
 msgid "Use these three points as a checklist as you edit."
 msgstr "সম্পাদনার সময় এই তিনটি পয়েন্টকে চেকলিস্ট হিসেবে ব্যবহার করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:41
+#: ../getting_started.rst:41
 msgid "Computer"
 msgstr "কম্পিউটার"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:42
+#: ../getting_started.rst:42
 msgid ""
-"Video editing does not require an expensive machine, especially if you are a"
-" beginner. However, it would be best if you had a more recent monitor and "
+"Video editing does not require an expensive machine, especially if you are a "
+"beginner. However, it would be best if you had a more recent monitor and "
 "graphics card. If you have an older computer, check your system "
 "specifications against OpenShot's :ref:`min_system_req_ref` to make sure it "
 "works for video editing. Unfortunately, many older computers are not fast "
 "enough for video editing, and you should upgrade your whole system, if "
 "possible."
 msgstr ""
-"ভিডিও সম্পাদনার জন্য একটি ব্যয়বহুল মেশিনের প্রয়োজন নেই, বিশেষ করে আপনি যদি"
-" একজন শিক্ষানবিশ হন। তবে, আপনার একটি সাম্প্রতিক মনিটর এবং গ্রাফিক্স কার্ড "
-"থাকা উচিত। যদি আপনার পুরনো কম্পিউটার থাকে, তাহলে OpenShot-এর "
-":ref:`min_system_req_ref` এর সাথে আপনার সিস্টেম স্পেসিফিকেশন পরীক্ষা করুন "
-"যাতে এটি ভিডিও সম্পাদনার জন্য উপযুক্ত কিনা নিশ্চিত হওয়া যায়। দুর্ভাগ্যবশত,"
-" অনেক পুরনো কম্পিউটার ভিডিও সম্পাদনার জন্য যথেষ্ট দ্রুত নয়, এবং সম্ভব হলে "
-"আপনার পুরো সিস্টেম আপগ্রেড করা উচিত।"
+"ভিডিও সম্পাদনার জন্য একটি ব্যয়বহুল মেশিনের প্রয়োজন নেই, বিশেষ করে আপনি যদি একজন "
+"শিক্ষানবিশ হন। তবে, আপনার একটি সাম্প্রতিক মনিটর এবং গ্রাফিক্স কার্ড থাকা উচিত। যদি "
+"আপনার পুরনো কম্পিউটার থাকে, তাহলে OpenShot-এর :ref:`min_system_req_ref` এর "
+"সাথে আপনার সিস্টেম স্পেসিফিকেশন পরীক্ষা করুন যাতে এটি ভিডিও সম্পাদনার জন্য উপযুক্ত "
+"কিনা নিশ্চিত হওয়া যায়। দুর্ভাগ্যবশত, অনেক পুরনো কম্পিউটার ভিডিও সম্পাদনার জন্য যথেষ্ট "
+"দ্রুত নয়, এবং সম্ভব হলে আপনার পুরো সিস্টেম আপগ্রেড করা উচিত।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:50
+#: ../getting_started.rst:50
 msgid "Accessories"
 msgstr "অ্যাকসেসরিজ"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:51
+#: ../getting_started.rst:51
 msgid ""
 "Before beginning a video project, ensure there is enough storage space on "
 "your computer to save all the necessary clips. For example, one hour of "
@@ -109,48 +107,48 @@ msgid ""
 "storage. If your computer's internal storage device cannot store all the "
 "clips, the solution is to buy an external drive."
 msgstr ""
-"একটি ভিডিও প্রকল্প শুরু করার আগে, নিশ্চিত করুন যে আপনার কম্পিউটারে সমস্ত "
-"প্রয়োজনীয় ক্লিপ সংরক্ষণের জন্য পর্যাপ্ত স্টোরেজ স্পেস আছে। উদাহরণস্বরূপ, "
-"একটি mini-DV ক্যামকর্ডারের 1080i ভিডিও এক ঘণ্টা প্রায় ১১ জিবি স্টোরেজ নেয়।"
-" যদি আপনার কম্পিউটারের অভ্যন্তরীণ স্টোরেজ ডিভাইস সমস্ত ক্লিপ সংরক্ষণ করতে না"
-" পারে, তাহলে একটি বাহ্যিক ড্রাইভ কেনা সমাধান।"
+"একটি ভিডিও প্রকল্প শুরু করার আগে, নিশ্চিত করুন যে আপনার কম্পিউটারে সমস্ত প্রয়োজনীয় "
+"ক্লিপ সংরক্ষণের জন্য পর্যাপ্ত স্টোরেজ স্পেস আছে। উদাহরণস্বরূপ, একটি mini-DV "
+"ক্যামকর্ডারের 1080i ভিডিও এক ঘণ্টা প্রায় ১১ জিবি স্টোরেজ নেয়। যদি আপনার "
+"কম্পিউটারের অভ্যন্তরীণ স্টোরেজ ডিভাইস সমস্ত ক্লিপ সংরক্ষণ করতে না পারে, তাহলে একটি "
+"বাহ্যিক ড্রাইভ কেনা সমাধান।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:57
+#: ../getting_started.rst:57
 msgid ""
-"It would help if you had several cables, usually Firewire or USB, to connect"
-" your computer, external hard drive, and a camera. Different computers and "
+"It would help if you had several cables, usually Firewire or USB, to connect "
+"your computer, external hard drive, and a camera. Different computers and "
 "cameras accept other connectors, so check your manuals before buying "
 "anything."
 msgstr ""
 "আপনার কম্পিউটার, বাহ্যিক হার্ড ড্রাইভ এবং ক্যামেরা সংযোগ করার জন্য সাধারণত "
-"Firewire বা USB ক্যাবল প্রয়োজন হবে। বিভিন্ন কম্পিউটার এবং ক্যামেরা বিভিন্ন "
-"ধরনের সংযোগকারী গ্রহণ করে, তাই কিছু কেনার আগে আপনার ম্যানুয়াল পরীক্ষা করুন।"
+"Firewire বা USB ক্যাবল প্রয়োজন হবে। বিভিন্ন কম্পিউটার এবং ক্যামেরা বিভিন্ন ধরনের "
+"সংযোগকারী গ্রহণ করে, তাই কিছু কেনার আগে আপনার ম্যানুয়াল পরীক্ষা করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:63
+#: ../getting_started.rst:63
 msgid "Practical Tips"
 msgstr "প্রায়োগিক টিপস"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:64
+#: ../getting_started.rst:64
 msgid ""
 "Becoming a great video editor isn’t effortless, but with practice and "
 "patience, you’ll be editing like a professional in no time. Here are a few "
 "of the essential tips and techniques you need to know to become a skilled "
 "video editor."
 msgstr ""
-"একজন দক্ষ ভিডিও সম্পাদক হওয়া সহজ নয়, তবে অনুশীলন এবং ধৈর্যের মাধ্যমে আপনি "
-"দ্রুত পেশাদারের মতো সম্পাদনা করতে পারবেন। দক্ষ ভিডিও সম্পাদক হতে যা জানা "
-"প্রয়োজন তার কয়েকটি গুরুত্বপূর্ণ টিপস এবং কৌশল এখানে দেওয়া হল।"
+"একজন দক্ষ ভিডিও সম্পাদক হওয়া সহজ নয়, তবে অনুশীলন এবং ধৈর্যের মাধ্যমে আপনি দ্রুত "
+"পেশাদারের মতো সম্পাদনা করতে পারবেন। দক্ষ ভিডিও সম্পাদক হতে যা জানা প্রয়োজন তার "
+"কয়েকটি গুরুত্বপূর্ণ টিপস এবং কৌশল এখানে দেওয়া হল।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:69
+#: ../getting_started.rst:69
 msgid "Pick the Right Computer"
 msgstr "সঠিক কম্পিউটার নির্বাচন করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:70
+#: ../getting_started.rst:70
 msgid ""
 "While having a great computer won’t necessarily make you a great video "
 "editor, a faster computer will allow you to focus more of your time on the "
@@ -158,18 +156,17 @@ msgid ""
 "has their own opinions about what computer is best for editing, but it all "
 "depends on your own preferences."
 msgstr ""
-"একটি ভালো কম্পিউটার থাকা আপনাকে অবশ্যই একজন ভালো ভিডিও সম্পাদক বানাবে না, "
-"তবে একটি দ্রুত কম্পিউটার আপনাকে কম্পিউটার রেন্ডারিংয়ের পরিবর্তে আপনার গল্প "
-"বলার উপর বেশি সময় দিতে সাহায্য করবে। প্রত্যেকেরই সম্পাদনার জন্য সেরা "
-"কম্পিউটার সম্পর্কে নিজস্ব মতামত থাকে, তবে সবকিছু আপনার ব্যক্তিগত পছন্দের উপর"
-" নির্ভর করে।"
+"একটি ভালো কম্পিউটার থাকা আপনাকে অবশ্যই একজন ভালো ভিডিও সম্পাদক বানাবে না, তবে "
+"একটি দ্রুত কম্পিউটার আপনাকে কম্পিউটার রেন্ডারিংয়ের পরিবর্তে আপনার গল্প বলার উপর "
+"বেশি সময় দিতে সাহায্য করবে। প্রত্যেকেরই সম্পাদনার জন্য সেরা কম্পিউটার সম্পর্কে নিজস্ব "
+"মতামত থাকে, তবে সবকিছু আপনার ব্যক্তিগত পছন্দের উপর নির্ভর করে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:77
+#: ../getting_started.rst:77
 msgid "Keep Shooting"
 msgstr "চলতে থাকুন শুটিং"
 
-#: ../doc/getting_started.rst:78
+#: ../getting_started.rst:78
 msgid ""
 "Record more video and audio than you think you will need for your project. "
 "Include video that enhances the scene, sets a mood, or tells a story. You "
@@ -181,24 +178,23 @@ msgid ""
 "workflows, you can still record with an external application and import the "
 "finished media into OpenShot."
 msgstr ""
-"আপনার প্রকল্পের জন্য আপনি যতটা মনে করেন তার চেয়ে বেশি ভিডিও এবং অডিও রেকর্ড"
-" করুন। এমন ভিডিও অন্তর্ভুক্ত করুন যা দৃশ্যকে উন্নত করে, মেজাজ তৈরি করে, বা "
-"একটি গল্প বলে। আপনি আপনার প্রকল্পে মসৃণ ট্রানজিশনের জন্য অতিরিক্ত ভিডিও "
-"ব্যবহার করতে পারেন। যদি আপনার প্রকল্পে ভয়েস ওভার, বর্ণনা, স্ক্রিন ক্যাপচার,"
-" বা ওয়েবক্যাম ফুটেজ প্রয়োজন হয়, তাহলে OpenShot-এর রেকর্ডিং টুলস খুলতে "
-":guilabel:`View->Recording View` ব্যবহার করতে পারেন। মাইক্রোফোন, সিস্টেম "
-"অডিও, স্ক্রিন, এবং ওয়েবক্যাম বিকল্প সহ আরও বিস্তারিত জানার জন্য, দেখুন "
-":ref:`recording_ref`। আরও বিশেষায়িত ক্যাপচার ওয়ার্কফ্লোর জন্য, আপনি এখনও "
-"একটি বাহ্যিক অ্যাপ্লিকেশন দিয়ে রেকর্ড করতে পারেন এবং সম্পন্ন মিডিয়া "
-"OpenShot-এ আমদানি করতে পারেন।"
+"আপনার প্রকল্পের জন্য আপনি যতটা মনে করেন তার চেয়ে বেশি ভিডিও এবং অডিও রেকর্ড করুন। "
+"এমন ভিডিও অন্তর্ভুক্ত করুন যা দৃশ্যকে উন্নত করে, মেজাজ তৈরি করে, বা একটি গল্প বলে। "
+"আপনি আপনার প্রকল্পে মসৃণ ট্রানজিশনের জন্য অতিরিক্ত ভিডিও ব্যবহার করতে পারেন। যদি "
+"আপনার প্রকল্পে ভয়েস ওভার, বর্ণনা, স্ক্রিন ক্যাপচার, বা ওয়েবক্যাম ফুটেজ প্রয়োজন হয়, "
+"তাহলে OpenShot-এর রেকর্ডিং টুলস খুলতে :guilabel:`View->Recording View` ব্যবহার "
+"করতে পারেন। মাইক্রোফোন, সিস্টেম অডিও, স্ক্রিন, এবং ওয়েবক্যাম বিকল্প সহ আরও "
+"বিস্তারিত জানার জন্য, দেখুন :ref:`recording_ref`। আরও বিশেষায়িত ক্যাপচার "
+"ওয়ার্কফ্লোর জন্য, আপনি এখনও একটি বাহ্যিক অ্যাপ্লিকেশন দিয়ে রেকর্ড করতে পারেন এবং "
+"সম্পন্ন মিডিয়া OpenShot-এ আমদানি করতে পারেন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:88
+#: ../getting_started.rst:88
 msgid "Organize Your Project Files"
 msgstr "আপনার প্রকল্প ফাইলগুলি সংগঠিত করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:89
+#: ../getting_started.rst:89
 msgid ""
 "Composition is the key to success, whether you are running Linux, on a Mac, "
 "or a Windows machine. Be sure to label video files, audio files, and even "
@@ -207,74 +203,72 @@ msgid ""
 "if you move them after your project is saved, you could lose your entire "
 "project. Organizing before you begin editing can be very advantageous."
 msgstr ""
-"কম্পোজিশনই সাফল্যের চাবিকাঠি, আপনি লিনাক্স, ম্যাক, বা উইন্ডোজ যেকোনো সিস্টেম"
-" ব্যবহার করুন না কেন। ভিডিও ফাইল, অডিও ফাইল, এবং স্থির চিত্রগুলো স্পষ্টভাবে "
-"লেবেল করুন এবং আপনার সমস্ত ক্লিপ একই ডিভাইস এবং একই ফোল্ডারে রাখুন যাতে সহজে"
-" অ্যাক্সেস করা যায়। OpenShot আপনার ক্লিপগুলোর সাথে তাল মিলিয়ে চলে, কিন্তু "
-"যদি আপনি প্রকল্প সংরক্ষণের পর ক্লিপগুলো সরান, তাহলে আপনার পুরো প্রকল্প "
-"হারিয়ে যেতে পারে। সম্পাদনা শুরু করার আগে সংগঠিত থাকা খুবই লাভজনক।"
+"কম্পোজিশনই সাফল্যের চাবিকাঠি, আপনি লিনাক্স, ম্যাক, বা উইন্ডোজ যেকোনো সিস্টেম "
+"ব্যবহার করুন না কেন। ভিডিও ফাইল, অডিও ফাইল, এবং স্থির চিত্রগুলো স্পষ্টভাবে লেবেল "
+"করুন এবং আপনার সমস্ত ক্লিপ একই ডিভাইস এবং একই ফোল্ডারে রাখুন যাতে সহজে অ্যাক্সেস "
+"করা যায়। OpenShot আপনার ক্লিপগুলোর সাথে তাল মিলিয়ে চলে, কিন্তু যদি আপনি প্রকল্প "
+"সংরক্ষণের পর ক্লিপগুলো সরান, তাহলে আপনার পুরো প্রকল্প হারিয়ে যেতে পারে। সম্পাদনা শুরু "
+"করার আগে সংগঠিত থাকা খুবই লাভজনক।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:98
+#: ../getting_started.rst:98
 msgid "Watch Everything"
 msgstr "সবকিছু দেখুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:99
+#: ../getting_started.rst:99
 msgid ""
 "Watching everything is the first step in the editing process. Writer and "
 "filmmaker David Andrew Stoler says there is gold in the most unlikely of "
 "places: \"Some of the most beautiful expressions you're going to get from "
 "the actors are after the cut.\""
 msgstr ""
-"সবকিছু দেখা সম্পাদনার প্রথম ধাপ। লেখক ও চলচ্চিত্র নির্মাতা ডেভিড অ্যান্ড্রু "
-"স্টোলার বলেন সবচেয়ে অপ্রত্যাশিত জায়গায় সোনা থাকে: \"অভিনেতাদের সবচেয়ে "
-"সুন্দর অভিব্যক্তিগুলো কাটের পরই পাওয়া যায়।\""
+"সবকিছু দেখা সম্পাদনার প্রথম ধাপ। লেখক ও চলচ্চিত্র নির্মাতা ডেভিড অ্যান্ড্রু স্টোলার "
+"বলেন সবচেয়ে অপ্রত্যাশিত জায়গায় সোনা থাকে: \"অভিনেতাদের সবচেয়ে সুন্দর অভিব্যক্তিগুলো "
+"কাটের পরই পাওয়া যায়।\""
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:105
+#: ../getting_started.rst:105
 msgid "Edit for a Story"
 msgstr "গল্পের জন্য সম্পাদনা করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:106
+#: ../getting_started.rst:106
 msgid ""
 "Remember that as you edit, you are telling a story. Editing is so much more "
-"than merely cutting footage and adding effects. It is an opportunity to take"
-" your audience on a journey. Whether you are editing a complex narrative "
-"film or only putting together a personal video, you tell a more in-depth "
-"story."
+"than merely cutting footage and adding effects. It is an opportunity to take "
+"your audience on a journey. Whether you are editing a complex narrative film "
+"or only putting together a personal video, you tell a more in-depth story."
 msgstr ""
-"মনে রাখবেন, আপনি যখন সম্পাদনা করছেন, তখন আপনি একটি গল্প বলছেন। সম্পাদনা "
-"শুধুমাত্র ফুটেজ কাটছাঁট এবং ইফেক্ট যোগ করার চেয়ে অনেক বেশি। এটি আপনার "
-"দর্শকদের একটি যাত্রায় নিয়ে যাওয়ার সুযোগ। আপনি জটিল ন্যারেটিভ ফিল্ম "
-"সম্পাদনা করছেন বা শুধুমাত্র একটি ব্যক্তিগত ভিডিও তৈরি করছেন, আপনি একটি গভীর "
-"গল্প বলছেন।"
+"মনে রাখবেন, আপনি যখন সম্পাদনা করছেন, তখন আপনি একটি গল্প বলছেন। সম্পাদনা শুধুমাত্র "
+"ফুটেজ কাটছাঁট এবং ইফেক্ট যোগ করার চেয়ে অনেক বেশি। এটি আপনার দর্শকদের একটি যাত্রায় "
+"নিয়ে যাওয়ার সুযোগ। আপনি জটিল ন্যারেটিভ ফিল্ম সম্পাদনা করছেন বা শুধুমাত্র একটি "
+"ব্যক্তিগত ভিডিও তৈরি করছেন, আপনি একটি গভীর গল্প বলছেন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:113
+#: ../getting_started.rst:113
 msgid "Keyboard Shortcuts"
 msgstr "কীবোর্ড শর্টকাট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:114
+#: ../getting_started.rst:114
 msgid ""
 "One of the easiest ways to tell the difference between and professional "
 "video editor and a novice is to simply look at how much they use the "
 "keyboard. Editors that have been in the business for some time know that a "
 "few seconds saved add up over the length of the project."
 msgstr ""
-"একজন পেশাদার ভিডিও সম্পাদক এবং একজন শিক্ষানবিশের মধ্যে পার্থক্য বোঝার সহজ "
-"উপায় হল তারা কতটা কীবোর্ড ব্যবহার করে তা দেখা। যারা কিছুদিন ধরে এই ব্যবসায়"
-" আছেন তারা জানেন কয়েক সেকেন্ড বাঁচানো পুরো প্রকল্পের সময়ে বড় সুবিধা দেয়।"
+"একজন পেশাদার ভিডিও সম্পাদক এবং একজন শিক্ষানবিশের মধ্যে পার্থক্য বোঝার সহজ উপায় হল "
+"তারা কতটা কীবোর্ড ব্যবহার করে তা দেখা। যারা কিছুদিন ধরে এই ব্যবসায় আছেন তারা "
+"জানেন কয়েক সেকেন্ড বাঁচানো পুরো প্রকল্পের সময়ে বড় সুবিধা দেয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:120
+#: ../getting_started.rst:120
 msgid "Learn the Lingo"
 msgstr "পরিভাষা শিখুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:121
+#: ../getting_started.rst:121
 msgid ""
 "Video editing is not just a hobby or a profession; it is an industry. And "
 "just like any industry, there is a ton of jargon to learn. Practically "
@@ -282,79 +276,76 @@ msgid ""
 "to become a better video editor, but a fundamental knowledge of the terms "
 "may help you communicate better with other video editors or clients."
 msgstr ""
-"ভিডিও সম্পাদনা শুধুমাত্র একটি শখ বা পেশা নয়; এটি একটি শিল্প। এবং যেকোনো "
-"শিল্পের মতো, এখানে অনেক পরিভাষা শিখতে হয়। ব্যবহারিক দিক থেকে, ভাল ভিডিও "
-"সম্পাদক হতে :ref:`glossary_ref` এর সব শব্দ জানা প্রয়োজন নেই, তবে মৌলিক "
-"শব্দজ্ঞান অন্য ভিডিও সম্পাদক বা ক্লায়েন্টদের সাথে ভাল যোগাযোগে সাহায্য করতে"
-" পারে।"
+"ভিডিও সম্পাদনা শুধুমাত্র একটি শখ বা পেশা নয়; এটি একটি শিল্প। এবং যেকোনো শিল্পের "
+"মতো, এখানে অনেক পরিভাষা শিখতে হয়। ব্যবহারিক দিক থেকে, ভাল ভিডিও সম্পাদক হতে :"
+"ref:`glossary_ref` এর সব শব্দ জানা প্রয়োজন নেই, তবে মৌলিক শব্দজ্ঞান অন্য ভিডিও "
+"সম্পাদক বা ক্লায়েন্টদের সাথে ভাল যোগাযোগে সাহায্য করতে পারে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:129
+#: ../getting_started.rst:129
 msgid "Assemble, Then Make a Rough Cut"
 msgstr "একত্রিত করুন, তারপর একটি খসড়া কাট তৈরি করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:130
+#: ../getting_started.rst:130
 msgid ""
 "Drag and drop all your video footage into a timeline and make sure your "
-"frame size and frame rates are consistent. Begin a new timeline and drag-"
-"and-drop the best clips into what becomes your assembly cut. Remember to "
-"save your work frequently, and notate the date and time of each version."
+"frame size and frame rates are consistent. Begin a new timeline and drag-and-"
+"drop the best clips into what becomes your assembly cut. Remember to save "
+"your work frequently, and notate the date and time of each version."
 msgstr ""
-"আপনার সমস্ত ভিডিও ফুটেজ একটি টাইমলাইন-এ ড্র্যাগ এবং ড্রপ করুন এবং নিশ্চিত "
-"করুন যে আপনার ফ্রেম সাইজ এবং ফ্রেম রেটগুলি সঙ্গতিপূর্ণ। একটি নতুন টাইমলাইন "
-"শুরু করুন এবং সেরা ক্লিপগুলোকে ড্র্যাগ-এবং-ড্রপ করে আপনার অ্যাসেম্বলি কাট "
-"তৈরি করুন। নিয়মিত আপনার কাজ সংরক্ষণ করুন এবং প্রতিটি সংস্করণের তারিখ ও সময়"
-" নোট করুন।"
+"আপনার সমস্ত ভিডিও ফুটেজ একটি টাইমলাইন-এ ড্র্যাগ এবং ড্রপ করুন এবং নিশ্চিত করুন যে "
+"আপনার ফ্রেম সাইজ এবং ফ্রেম রেটগুলি সঙ্গতিপূর্ণ। একটি নতুন টাইমলাইন শুরু করুন এবং সেরা "
+"ক্লিপগুলোকে ড্র্যাগ-এবং-ড্রপ করে আপনার অ্যাসেম্বলি কাট তৈরি করুন। নিয়মিত আপনার কাজ "
+"সংরক্ষণ করুন এবং প্রতিটি সংস্করণের তারিখ ও সময় নোট করুন।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:136
+#: ../getting_started.rst:136
 msgid "Refine Your Video"
 msgstr "আপনার ভিডিও পরিমার্জন করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:137
+#: ../getting_started.rst:137
 msgid ""
 "In this phase, your rough cut begins to resemble a cohesive project. Adjust "
-"the sound and color, make sure the dialog is audible, and add music, titles,"
-" or graphics in this phase. Color correction is the process of setting your "
+"the sound and color, make sure the dialog is audible, and add music, titles, "
+"or graphics in this phase. Color correction is the process of setting your "
 "footage to a color baseline. No matter how great your subject looks on set, "
 "you will almost always need to do some basic post-processing for a "
 "consistent video."
 msgstr ""
-"এই পর্যায়ে, আপনার রাফ কাট একটি সঙ্গতিপূর্ণ প্রকল্পের মতো দেখতে শুরু করে। "
-"শব্দ এবং রঙ সামঞ্জস্য করুন, নিশ্চিত করুন যে সংলাপ শোনা যাচ্ছে, এবং এই "
-"পর্যায়ে সঙ্গীত, শিরোনাম বা গ্রাফিক্স যোগ করুন। রঙ সংশোধন হল আপনার ফুটেজকে "
-"একটি রঙের ভিত্তিতে সেট করার প্রক্রিয়া। আপনার বিষয় যতই চমৎকার হোক না কেন, "
-"একটি সঙ্গতিপূর্ণ ভিডিওর জন্য প্রায়শই কিছু মৌলিক পোস্ট-প্রসেসিং করতে হবে।"
+"এই পর্যায়ে, আপনার রাফ কাট একটি সঙ্গতিপূর্ণ প্রকল্পের মতো দেখতে শুরু করে। শব্দ এবং রঙ "
+"সামঞ্জস্য করুন, নিশ্চিত করুন যে সংলাপ শোনা যাচ্ছে, এবং এই পর্যায়ে সঙ্গীত, শিরোনাম বা "
+"গ্রাফিক্স যোগ করুন। রঙ সংশোধন হল আপনার ফুটেজকে একটি রঙের ভিত্তিতে সেট করার "
+"প্রক্রিয়া। আপনার বিষয় যতই চমৎকার হোক না কেন, একটি সঙ্গতিপূর্ণ ভিডিওর জন্য প্রায়শই "
+"কিছু মৌলিক পোস্ট-প্রসেসিং করতে হবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:145
+#: ../getting_started.rst:145
 msgid "Refine Some More"
 msgstr "আরও পরিমার্জন করুন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:146
+#: ../getting_started.rst:146
 msgid ""
 "A slow scene can set the mood and add tension or it can bore an audience. A "
-"fast scene can add adrenaline to your audience’s systems or it can give them"
-" headaches. Some editors cut their projects several different ways before "
+"fast scene can add adrenaline to your audience’s systems or it can give them "
+"headaches. Some editors cut their projects several different ways before "
 "they find the right pace. Do not let cutting your project several times "
 "discourage you."
 msgstr ""
-"একটি ধীর দৃশ্য মেজাজ তৈরি করতে পারে এবং উত্তেজনা যোগ করতে পারে অথবা দর্শকদের"
-" বিরক্ত করতে পারে। একটি দ্রুত দৃশ্য আপনার দর্শকদের সিস্টেমে অ্যাড্রেনালিন "
-"যোগ করতে পারে অথবা তাদের মাথাব্যথা দিতে পারে। কিছু সম্পাদক তাদের প্রকল্পগুলি"
-" সঠিক গতি খুঁজে পাওয়ার আগে বিভিন্নভাবে কাটে। আপনার প্রকল্প একাধিকবার কাটার "
-"কারণে হতাশ হবেন না।"
+"একটি ধীর দৃশ্য মেজাজ তৈরি করতে পারে এবং উত্তেজনা যোগ করতে পারে অথবা দর্শকদের "
+"বিরক্ত করতে পারে। একটি দ্রুত দৃশ্য আপনার দর্শকদের সিস্টেমে অ্যাড্রেনালিন যোগ করতে "
+"পারে অথবা তাদের মাথাব্যথা দিতে পারে। কিছু সম্পাদক তাদের প্রকল্পগুলি সঠিক গতি খুঁজে "
+"পাওয়ার আগে বিভিন্নভাবে কাটে। আপনার প্রকল্প একাধিকবার কাটার কারণে হতাশ হবেন না।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:153
+#: ../getting_started.rst:153
 msgid "Exporting"
 msgstr "রপ্তানি"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:154
+#: ../getting_started.rst:154
 msgid ""
 "People view most of their projects on phones, tablets, or computers, so it "
 "is essential to know how to export for the web. The goal when exporting a "
@@ -362,90 +353,89 @@ msgid ""
 "smallest file size. Four main factors determine the file size of your "
 "finished video:"
 msgstr ""
-"মানুষ তাদের বেশিরভাগ প্রকল্প ফোন, ট্যাবলেট বা কম্পিউটারে দেখে, তাই ওয়েবের "
-"জন্য রপ্তানি করার পদ্ধতি জানা জরুরি। ওয়েবের জন্য ভিডিও রপ্তানির লক্ষ্য হল "
-"সর্বোচ্চ মানের ভিডিও তৈরি করা, সর্বনিম্ন ফাইল সাইজে। আপনার সম্পন্ন ভিডিওর "
-"ফাইল সাইজ নির্ধারণ করে চারটি প্রধান কারণ:"
+"মানুষ তাদের বেশিরভাগ প্রকল্প ফোন, ট্যাবলেট বা কম্পিউটারে দেখে, তাই ওয়েবের জন্য "
+"রপ্তানি করার পদ্ধতি জানা জরুরি। ওয়েবের জন্য ভিডিও রপ্তানির লক্ষ্য হল সর্বোচ্চ মানের "
+"ভিডিও তৈরি করা, সর্বনিম্ন ফাইল সাইজে। আপনার সম্পন্ন ভিডিওর ফাইল সাইজ নির্ধারণ করে "
+"চারটি প্রধান কারণ:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:160
+#: ../getting_started.rst:160
 msgid "Codec"
 msgstr "কোডেক"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:161
+#: ../getting_started.rst:161
 msgid ""
 "A codec determines the type of file format (MP4, AVI, MOV). The more "
 "compression performed by the codec, the smaller your video’s size. Videos "
 "that are smaller in file size tend to be lower in visual quality."
 msgstr ""
-"কোডেক নির্ধারণ করে ফাইল ফরম্যাটের ধরন (MP4, AVI, MOV)। কোডেক যত বেশি "
-"কম্প্রেশন করে, আপনার ভিডিওর সাইজ তত ছোট হয়। ছোট ফাইল সাইজের ভিডিও সাধারণত "
-"ভিজ্যুয়াল মানে কম হয়।"
+"কোডেক নির্ধারণ করে ফাইল ফরম্যাটের ধরন (MP4, AVI, MOV)। কোডেক যত বেশি কম্প্রেশন "
+"করে, আপনার ভিডিওর সাইজ তত ছোট হয়। ছোট ফাইল সাইজের ভিডিও সাধারণত ভিজ্যুয়াল মানে "
+"কম হয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:166
+#: ../getting_started.rst:166
 msgid "Resolution"
 msgstr "রেজোলিউশন"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:167
+#: ../getting_started.rst:167
 msgid ""
 "Resolution refers to the number of horizontal and vertical pixels (dots on "
 "display) your video contains. For example, a 4K UHD (2160P) video has four "
 "times the resolution of FHD (1080P) video. A higher resolution means more "
 "information to store so that you will have larger file sizes."
 msgstr ""
-"রেজোলিউশন বলতে বোঝায় আপনার ভিডিওতে অনুভূমিক এবং উল্লম্ব পিক্সেলের (ডিসপ্লের"
-" ডট) সংখ্যা। উদাহরণস্বরূপ, একটি 4K UHD (2160P) ভিডিওর রেজোলিউশন FHD (1080P) "
-"ভিডিওর চেয়ে চার গুণ বেশি। উচ্চ রেজোলিউশন মানে বেশি তথ্য সংরক্ষণ করা, যার "
-"ফলে ফাইল সাইজ বড় হয়।"
+"রেজোলিউশন বলতে বোঝায় আপনার ভিডিওতে অনুভূমিক এবং উল্লম্ব পিক্সেলের (ডিসপ্লের ডট) "
+"সংখ্যা। উদাহরণস্বরূপ, একটি 4K UHD (2160P) ভিডিওর রেজোলিউশন FHD (1080P) ভিডিওর "
+"চেয়ে চার গুণ বেশি। উচ্চ রেজোলিউশন মানে বেশি তথ্য সংরক্ষণ করা, যার ফলে ফাইল সাইজ "
+"বড় হয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:173
+#: ../getting_started.rst:173
 msgid "Bit Rate"
 msgstr "বিট রেট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:174
+#: ../getting_started.rst:174
 msgid ""
-"The Bit Rate is the measure of the speed of data processing of your video. A"
-" higher bit rate means higher-quality video and larger files. OpenShot "
-"allows you to manually set the Bit Rate / Quality in the Advanced tab of the"
-" Export Video window."
+"The Bit Rate is the measure of the speed of data processing of your video. A "
+"higher bit rate means higher-quality video and larger files. OpenShot allows "
+"you to manually set the Bit Rate / Quality in the Advanced tab of the Export "
+"Video window."
 msgstr ""
-"বিট রেট হল আপনার ভিডিওর ডেটা প্রক্রিয়াকরণের গতি পরিমাপ। উচ্চ বিট রেট মানে "
-"উচ্চ মানের ভিডিও এবং বড় ফাইল। OpenShot আপনাকে Export Video উইন্ডোর Advanced"
-" ট্যাবে বিট রেট / কোয়ালিটি ম্যানুয়ালি সেট করার সুযোগ দেয়।"
+"বিট রেট হল আপনার ভিডিওর ডেটা প্রক্রিয়াকরণের গতি পরিমাপ। উচ্চ বিট রেট মানে উচ্চ "
+"মানের ভিডিও এবং বড় ফাইল। OpenShot আপনাকে Export Video উইন্ডোর Advanced ট্যাবে "
+"বিট রেট / কোয়ালিটি ম্যানুয়ালি সেট করার সুযোগ দেয়।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:180
+#: ../getting_started.rst:180
 msgid "Frame Rate"
 msgstr "ফ্রেম রেট"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:181
+#: ../getting_started.rst:181
 msgid ""
 "The frequency (in Hz) at which consecutive images, called frames, appear on "
 "the display is the Frame Rate. Typically, you export your video in the film "
 "standard (24fps) or the TV broadcast standard of 30fps (or 25fps in PAL). "
-"While there is not much wiggle room here, you should note that if you decide"
-" to export your video in 48fps, 50fps, or 60fps, your file size doubles."
+"While there is not much wiggle room here, you should note that if you decide "
+"to export your video in 48fps, 50fps, or 60fps, your file size doubles."
 msgstr ""
-"ফ্রেম রেট হল সেই ফ্রিকোয়েন্সি (Hz-এ) যার মাধ্যমে ধারাবাহিক ছবি, যাদের ফ্রেম"
-" বলা হয়, ডিসপ্লেতে প্রদর্শিত হয়। সাধারণত, আপনি আপনার ভিডিও ফিল্ম "
-"স্ট্যান্ডার্ড (24fps) বা টিভি সম্প্রচার স্ট্যান্ডার্ড 30fps (বা PAL-এ 25fps)"
-" এ রপ্তানি করেন। যদিও এখানে বেশি পরিবর্তনের সুযোগ নেই, তবে মনে রাখবেন যদি "
-"আপনি 48fps, 50fps, বা 60fps এ ভিডিও রপ্তানি করেন, তাহলে আপনার ফাইল সাইজ "
-"দ্বিগুণ হবে।"
+"ফ্রেম রেট হল সেই ফ্রিকোয়েন্সি (Hz-এ) যার মাধ্যমে ধারাবাহিক ছবি, যাদের ফ্রেম বলা "
+"হয়, ডিসপ্লেতে প্রদর্শিত হয়। সাধারণত, আপনি আপনার ভিডিও ফিল্ম স্ট্যান্ডার্ড (24fps) বা "
+"টিভি সম্প্রচার স্ট্যান্ডার্ড 30fps (বা PAL-এ 25fps) এ রপ্তানি করেন। যদিও এখানে বেশি "
+"পরিবর্তনের সুযোগ নেই, তবে মনে রাখবেন যদি আপনি 48fps, 50fps, বা 60fps এ ভিডিও "
+"রপ্তানি করেন, তাহলে আপনার ফাইল সাইজ দ্বিগুণ হবে।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:188
+#: ../getting_started.rst:188
 msgid "Conclusion"
 msgstr "উপসংহার"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:189
+#: ../getting_started.rst:189
 msgid ""
 "In conclusion, video editing is an accessible skill that can elevate your "
 "video content even if you're not a professional videographer. With the "
@@ -454,34 +444,34 @@ msgid ""
 "way to becoming a skilled video editor, remember to focus on storytelling, "
 "efficient organization, and refining your project's details. From selecting "
 "the right computer to mastering keyboard shortcuts and understanding "
-"technical aspects like codecs and resolutions, your journey in video editing"
-" can lead to polished and impactful results. As you venture into the world "
-"of video editing, keep in mind that practice, patience, and a commitment to "
+"technical aspects like codecs and resolutions, your journey in video editing "
+"can lead to polished and impactful results. As you venture into the world of "
+"video editing, keep in mind that practice, patience, and a commitment to "
 "learning are key to achieving excellence in this creative endeavor."
 msgstr ""
-"উপসংহারে, ভিডিও সম্পাদনা একটি সহজলভ্য দক্ষতা যা আপনার ভিডিও বিষয়বস্তু উন্নত"
-" করতে পারে, এমনকি আপনি একজন পেশাদার ভিডিওগ্রাফার না হলেও। ফুটেজ ট্রিম, "
-"সাজানো এবং উন্নত করার ক্ষমতা দিয়ে, আপনি আকর্ষণীয় ভিডিও তৈরি করতে পারেন যা "
-"আপনার দর্শকদের মনোযোগ আকর্ষণ করে। আপনি একজন শুরু করা ব্যবহারকারী হোন বা দক্ষ"
-" ভিডিও সম্পাদক হওয়ার পথে থাকুন, গল্প বলার দক্ষতা, কার্যকর সংগঠন এবং "
-"প্রকল্পের বিস্তারিত পরিমার্জনে মনোযোগ দিন। সঠিক কম্পিউটার নির্বাচন থেকে "
-"কীবোর্ড শর্টকাট আয়ত্ত করা এবং কোডেক ও রেজোলিউশনের মতো প্রযুক্তিগত দিকগুলি "
-"বোঝা পর্যন্ত, আপনার ভিডিও সম্পাদনার যাত্রা পরিশীলিত এবং প্রভাবশালী ফলাফল "
-"আনতে পারে। ভিডিও সম্পাদনার জগতে প্রবেশ করার সময় মনে রাখবেন, অনুশীলন, ধৈর্য "
-"এবং শেখার প্রতি প্রতিশ্রুতি এই সৃজনশীল কাজের উৎকর্ষতা অর্জনের চাবিকাঠি।"
+"উপসংহারে, ভিডিও সম্পাদনা একটি সহজলভ্য দক্ষতা যা আপনার ভিডিও বিষয়বস্তু উন্নত করতে "
+"পারে, এমনকি আপনি একজন পেশাদার ভিডিওগ্রাফার না হলেও। ফুটেজ ট্রিম, সাজানো এবং "
+"উন্নত করার ক্ষমতা দিয়ে, আপনি আকর্ষণীয় ভিডিও তৈরি করতে পারেন যা আপনার দর্শকদের "
+"মনোযোগ আকর্ষণ করে। আপনি একজন শুরু করা ব্যবহারকারী হোন বা দক্ষ ভিডিও সম্পাদক হওয়ার "
+"পথে থাকুন, গল্প বলার দক্ষতা, কার্যকর সংগঠন এবং প্রকল্পের বিস্তারিত পরিমার্জনে মনোযোগ "
+"দিন। সঠিক কম্পিউটার নির্বাচন থেকে কীবোর্ড শর্টকাট আয়ত্ত করা এবং কোডেক ও "
+"রেজোলিউশনের মতো প্রযুক্তিগত দিকগুলি বোঝা পর্যন্ত, আপনার ভিডিও সম্পাদনার যাত্রা "
+"পরিশীলিত এবং প্রভাবশালী ফলাফল আনতে পারে। ভিডিও সম্পাদনার জগতে প্রবেশ করার সময় "
+"মনে রাখবেন, অনুশীলন, ধৈর্য এবং শেখার প্রতি প্রতিশ্রুতি এই সৃজনশীল কাজের উৎকর্ষতা "
+"অর্জনের চাবিকাঠি।"
 
 # Translated with gpt-4.1-mini
 #~ msgid ""
-#~ "Record more video and audio than you think you will need for your project. "
-#~ "Include video that enhances the scene, sets a mood, or tells a story. You "
-#~ "can use the extra video for smooth transitions in your project. If your "
-#~ "project requires voice overs or narration, we suggest using an external "
-#~ "application to record your microphone (since OpenShot does not include any "
-#~ "recording capabilities yet)."
+#~ "Record more video and audio than you think you will need for your "
+#~ "project. Include video that enhances the scene, sets a mood, or tells a "
+#~ "story. You can use the extra video for smooth transitions in your "
+#~ "project. If your project requires voice overs or narration, we suggest "
+#~ "using an external application to record your microphone (since OpenShot "
+#~ "does not include any recording capabilities yet)."
 #~ msgstr ""
-#~ "আপনার প্রকল্পের জন্য আপনি যতটা মনে করেন তার চেয়ে বেশি ভিডিও এবং অডিও রেকর্ড"
-#~ " করুন। এমন ভিডিও অন্তর্ভুক্ত করুন যা দৃশ্যকে উন্নত করে, মেজাজ তৈরি করে, বা "
-#~ "গল্প বলে। আপনার প্রকল্পে মসৃণ ট্রানজিশনের জন্য অতিরিক্ত ভিডিও ব্যবহার করতে "
-#~ "পারেন। যদি আপনার প্রকল্পে ভয়েসওভার বা বর্ণনার প্রয়োজন হয়, আমরা সুপারিশ "
-#~ "করি যে আপনি একটি বাহ্যিক অ্যাপ্লিকেশন ব্যবহার করে আপনার মাইক্রোফোন রেকর্ড "
-#~ "করুন (কারণ OpenShot এখনও কোনো রেকর্ডিং সুবিধা অন্তর্ভুক্ত করে না)।"
+#~ "আপনার প্রকল্পের জন্য আপনি যতটা মনে করেন তার চেয়ে বেশি ভিডিও এবং অডিও রেকর্ড "
+#~ "করুন। এমন ভিডিও অন্তর্ভুক্ত করুন যা দৃশ্যকে উন্নত করে, মেজাজ তৈরি করে, বা গল্প বলে। "
+#~ "আপনার প্রকল্পে মসৃণ ট্রানজিশনের জন্য অতিরিক্ত ভিডিও ব্যবহার করতে পারেন। যদি "
+#~ "আপনার প্রকল্পে ভয়েসওভার বা বর্ণনার প্রয়োজন হয়, আমরা সুপারিশ করি যে আপনি একটি "
+#~ "বাহ্যিক অ্যাপ্লিকেশন ব্যবহার করে আপনার মাইক্রোফোন রেকর্ড করুন (কারণ OpenShot "
+#~ "এখনও কোনো রেকর্ডিং সুবিধা অন্তর্ভুক্ত করে না)।"

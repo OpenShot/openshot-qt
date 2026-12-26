@@ -5,7 +5,7 @@
 
  @section LICENSE
 
- Copyright (c) 2008-2024 OpenShot Studios, LLC
+ Copyright (c) 2008-2026 OpenShot Studios, LLC
  (http://www.openshotstudios.com). This file is part of
  OpenShot Video Editor (http://www.openshot.org), an open-source project
  dedicated to delivering high quality video editing and animation solutions
@@ -199,6 +199,7 @@ QMessageBox QLabel#qt_msgbox_label {
     font-size: 14px;
     padding: 0;
 }
+QDialog#projectRecoveryDialog QPushButton,
 QMessageBox QDialogButtonBox#qt_msgbox_buttonbox QPushButton {
     min-width: 72px;
     padding: 7px 14px;
@@ -371,7 +372,18 @@ QMessageBox QDialogButtonBox#qt_msgbox_buttonbox QPushButton[dialogRole="cancel"
             measurements = getattr(self.app, 'gpu_measurements', None)
             if measurements:
                 from windows.views.gpu_metrics import GpuPreviewSegments
-                toolbar.addWidget(GpuPreviewSegments(measurements, self.app._tr, self.app.window, toolbar))
+                indicator = GpuPreviewSegments(measurements, self.app._tr, self.app.window, toolbar)
+                # Reserve equal space on the left so the playback buttons stay
+                # centered in the preview, rather than in the remaining space.
+                balance = QWidget(toolbar)
+                balance.setFixedSize(indicator.size())
+                balance.setFocusPolicy(Qt.NoFocus)
+                balance_action = toolbar.insertWidget(toolbar.actions()[0], balance)
+                action = toolbar.addWidget(indicator)
+                action.setObjectName('gpuPreviewIndicatorAction')
+                action.changed.connect(lambda: balance_action.setVisible(action.isVisible()))
+                action.setVisible(self.app.get_settings().get('show-gpu-indicator') is not False)
+                balance_action.setVisible(action.isVisible())
 
     def apply_theme(self):
         # Apply the stylesheet to the entire application

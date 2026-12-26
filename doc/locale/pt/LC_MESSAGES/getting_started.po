@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:21
+#: ../getting_started.rst:21
 msgid "Video Editing Basics"
 msgstr "Noções Básicas de Edição de Vídeo"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:23
+#: ../getting_started.rst:23
 msgid ""
 "You do not need to be a trained videographer to understand how to create "
 "videos well. Simple editing can keep your viewers engaged longer, and add a "
@@ -35,7 +35,7 @@ msgstr ""
 "não seja um editor de vídeo profissional."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:27
+#: ../getting_started.rst:27
 msgid ""
 "Basically, video editing is taking footage, cutting it up, removing the "
 "pieces you do not want, and keeping the bits you do. Back in the old days, "
@@ -48,40 +48,40 @@ msgstr ""
 "software torna todo o processo muito mais gerenciável."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:32
+#: ../getting_started.rst:32
 msgid "There are three main jobs of video editing:"
 msgstr "Existem três tarefas principais na edição de vídeo:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:34
+#: ../getting_started.rst:34
 msgid "Remove mistakes or unwanted sections"
 msgstr "Remover erros ou seções indesejadas"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:35
+#: ../getting_started.rst:35
 msgid "Keep the video moving at an engaging pace"
 msgstr "Manter o vídeo fluindo em um ritmo envolvente"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:36
+#: ../getting_started.rst:36
 msgid "Insert supporting footage, audio, or titles"
 msgstr "Inserir filmagens complementares, áudio ou títulos"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:38
+#: ../getting_started.rst:38
 msgid "Use these three points as a checklist as you edit."
 msgstr "Use esses três pontos como uma lista de verificação enquanto edita."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:41
+#: ../getting_started.rst:41
 msgid "Computer"
 msgstr "Computador"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:42
+#: ../getting_started.rst:42
 msgid ""
-"Video editing does not require an expensive machine, especially if you are a"
-" beginner. However, it would be best if you had a more recent monitor and "
+"Video editing does not require an expensive machine, especially if you are a "
+"beginner. However, it would be best if you had a more recent monitor and "
 "graphics card. If you have an older computer, check your system "
 "specifications against OpenShot's :ref:`min_system_req_ref` to make sure it "
 "works for video editing. Unfortunately, many older computers are not fast "
@@ -97,12 +97,12 @@ msgstr ""
 "vídeo, e você deve atualizar todo o sistema, se possível."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:50
+#: ../getting_started.rst:50
 msgid "Accessories"
 msgstr "Acessórios"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:51
+#: ../getting_started.rst:51
 msgid ""
 "Before beginning a video project, ensure there is enough storage space on "
 "your computer to save all the necessary clips. For example, one hour of "
@@ -118,43 +118,43 @@ msgstr ""
 "comprar um disco externo."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:57
+#: ../getting_started.rst:57
 msgid ""
-"It would help if you had several cables, usually Firewire or USB, to connect"
-" your computer, external hard drive, and a camera. Different computers and "
+"It would help if you had several cables, usually Firewire or USB, to connect "
+"your computer, external hard drive, and a camera. Different computers and "
 "cameras accept other connectors, so check your manuals before buying "
 "anything."
 msgstr ""
 "Você precisará de vários cabos, geralmente Firewire ou USB, para conectar "
-"seu computador, disco rígido externo e uma câmera. Diferentes computadores e"
-" câmeras aceitam conectores diferentes, então verifique os manuais antes de "
+"seu computador, disco rígido externo e uma câmera. Diferentes computadores e "
+"câmeras aceitam conectores diferentes, então verifique os manuais antes de "
 "comprar qualquer coisa."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:63
+#: ../getting_started.rst:63
 msgid "Practical Tips"
 msgstr "Dicas Práticas"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:64
+#: ../getting_started.rst:64
 msgid ""
 "Becoming a great video editor isn’t effortless, but with practice and "
 "patience, you’ll be editing like a professional in no time. Here are a few "
 "of the essential tips and techniques you need to know to become a skilled "
 "video editor."
 msgstr ""
-"Tornar-se um ótimo editor de vídeo não é fácil, mas com prática e paciência,"
-" você estará editando como um profissional em pouco tempo. Aqui estão "
-"algumas dicas e técnicas essenciais que você precisa saber para se tornar um"
-" editor de vídeo habilidoso."
+"Tornar-se um ótimo editor de vídeo não é fácil, mas com prática e paciência, "
+"você estará editando como um profissional em pouco tempo. Aqui estão algumas "
+"dicas e técnicas essenciais que você precisa saber para se tornar um editor "
+"de vídeo habilidoso."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:69
+#: ../getting_started.rst:69
 msgid "Pick the Right Computer"
 msgstr "Escolha o Computador Certo"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:70
+#: ../getting_started.rst:70
 msgid ""
 "While having a great computer won’t necessarily make you a great video "
 "editor, a faster computer will allow you to focus more of your time on the "
@@ -162,18 +162,18 @@ msgid ""
 "has their own opinions about what computer is best for editing, but it all "
 "depends on your own preferences."
 msgstr ""
-"Embora ter um ótimo computador não garanta que você será um excelente editor"
-" de vídeo, um computador mais rápido permitirá que você dedique mais tempo à"
-" história que está tentando contar, em vez de esperar pela renderização. "
-"Cada um tem sua opinião sobre qual computador é melhor para edição, mas tudo"
-" depende das suas preferências."
+"Embora ter um ótimo computador não garanta que você será um excelente editor "
+"de vídeo, um computador mais rápido permitirá que você dedique mais tempo à "
+"história que está tentando contar, em vez de esperar pela renderização. Cada "
+"um tem sua opinião sobre qual computador é melhor para edição, mas tudo "
+"depende das suas preferências."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:77
+#: ../getting_started.rst:77
 msgid "Keep Shooting"
 msgstr "Continue Filmando"
 
-#: ../doc/getting_started.rst:78
+#: ../getting_started.rst:78
 msgid ""
 "Record more video and audio than you think you will need for your project. "
 "Include video that enhances the scene, sets a mood, or tells a story. You "
@@ -187,21 +187,21 @@ msgid ""
 msgstr ""
 "Grave mais vídeo e áudio do que você acha que precisará para o seu projeto. "
 "Inclua vídeos que realcem a cena, criem um clima ou contem uma história. "
-"Você pode usar o vídeo extra para transições suaves no seu projeto. Se o seu"
-" projeto requer narrações, voz em off, captura de tela ou filmagens de "
+"Você pode usar o vídeo extra para transições suaves no seu projeto. Se o seu "
+"projeto requer narrações, voz em off, captura de tela ou filmagens de "
 "webcam, você pode usar :guilabel:`View->Recording View` para abrir as "
-"ferramentas de gravação do OpenShot. Para mais detalhes, incluindo opções de"
-" microfone, áudio do sistema, tela e webcam, veja :ref:`recording_ref`. Para"
-" fluxos de trabalho de captura mais especializados, você ainda pode gravar "
+"ferramentas de gravação do OpenShot. Para mais detalhes, incluindo opções de "
+"microfone, áudio do sistema, tela e webcam, veja :ref:`recording_ref`. Para "
+"fluxos de trabalho de captura mais especializados, você ainda pode gravar "
 "com um aplicativo externo e importar a mídia finalizada para o OpenShot."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:88
+#: ../getting_started.rst:88
 msgid "Organize Your Project Files"
 msgstr "Organize Seus Arquivos de Projeto"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:89
+#: ../getting_started.rst:89
 msgid ""
 "Composition is the key to success, whether you are running Linux, on a Mac, "
 "or a Windows machine. Be sure to label video files, audio files, and even "
@@ -213,17 +213,17 @@ msgstr ""
 "A organização é a chave para o sucesso, seja você usuário de Linux, Mac ou "
 "Windows. Certifique-se de rotular claramente os arquivos de vídeo, áudio e "
 "até imagens estáticas, e mantenha todos os seus clipes no mesmo dispositivo "
-"e na mesma pasta para fácil acesso. O OpenShot tenta acompanhar seus clipes,"
-" mas se você os mover após salvar o projeto, pode perder todo o seu "
-"trabalho. Organizar antes de começar a editar pode ser muito vantajoso."
+"e na mesma pasta para fácil acesso. O OpenShot tenta acompanhar seus clipes, "
+"mas se você os mover após salvar o projeto, pode perder todo o seu trabalho. "
+"Organizar antes de começar a editar pode ser muito vantajoso."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:98
+#: ../getting_started.rst:98
 msgid "Watch Everything"
 msgstr "Assista a Tudo"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:99
+#: ../getting_started.rst:99
 msgid ""
 "Watching everything is the first step in the editing process. Writer and "
 "filmmaker David Andrew Stoler says there is gold in the most unlikely of "
@@ -232,22 +232,21 @@ msgid ""
 msgstr ""
 "Assistir a tudo é o primeiro passo no processo de edição. O escritor e "
 "cineasta David Andrew Stoler diz que há ouro nos lugares mais improváveis: "
-"\"Algumas das expressões mais bonitas que você vai obter dos atores são após"
-" o corte.\""
+"\"Algumas das expressões mais bonitas que você vai obter dos atores são após "
+"o corte.\""
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:105
+#: ../getting_started.rst:105
 msgid "Edit for a Story"
 msgstr "Edite para Contar uma História"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:106
+#: ../getting_started.rst:106
 msgid ""
 "Remember that as you edit, you are telling a story. Editing is so much more "
-"than merely cutting footage and adding effects. It is an opportunity to take"
-" your audience on a journey. Whether you are editing a complex narrative "
-"film or only putting together a personal video, you tell a more in-depth "
-"story."
+"than merely cutting footage and adding effects. It is an opportunity to take "
+"your audience on a journey. Whether you are editing a complex narrative film "
+"or only putting together a personal video, you tell a more in-depth story."
 msgstr ""
 "Lembre-se de que, ao editar, você está contando uma história. A edição é "
 "muito mais do que apenas cortar filmagens e adicionar efeitos. É uma "
@@ -256,12 +255,12 @@ msgstr ""
 "história mais profunda."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:113
+#: ../getting_started.rst:113
 msgid "Keyboard Shortcuts"
 msgstr "Atalhos de Teclado"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:114
+#: ../getting_started.rst:114
 msgid ""
 "One of the easiest ways to tell the difference between and professional "
 "video editor and a novice is to simply look at how much they use the "
@@ -273,12 +272,12 @@ msgstr ""
 "sabem que alguns segundos economizados se acumulam ao longo do projeto."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:120
+#: ../getting_started.rst:120
 msgid "Learn the Lingo"
 msgstr "Aprenda o Jargão"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:121
+#: ../getting_started.rst:121
 msgid ""
 "Video editing is not just a hobby or a profession; it is an industry. And "
 "just like any industry, there is a ton of jargon to learn. Practically "
@@ -293,17 +292,17 @@ msgstr ""
 "ajudar na comunicação com outros editores ou clientes."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:129
+#: ../getting_started.rst:129
 msgid "Assemble, Then Make a Rough Cut"
 msgstr "Monte, Depois Faça um Corte Inicial"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:130
+#: ../getting_started.rst:130
 msgid ""
 "Drag and drop all your video footage into a timeline and make sure your "
-"frame size and frame rates are consistent. Begin a new timeline and drag-"
-"and-drop the best clips into what becomes your assembly cut. Remember to "
-"save your work frequently, and notate the date and time of each version."
+"frame size and frame rates are consistent. Begin a new timeline and drag-and-"
+"drop the best clips into what becomes your assembly cut. Remember to save "
+"your work frequently, and notate the date and time of each version."
 msgstr ""
 "Arraste e solte todas as suas filmagens em uma linha do tempo e certifique-"
 "se de que o tamanho do quadro e as taxas de quadros estejam consistentes. "
@@ -312,54 +311,54 @@ msgstr ""
 "frequência e anotar a data e hora de cada versão."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:136
+#: ../getting_started.rst:136
 msgid "Refine Your Video"
 msgstr "Aprimore Seu Vídeo"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:137
+#: ../getting_started.rst:137
 msgid ""
 "In this phase, your rough cut begins to resemble a cohesive project. Adjust "
-"the sound and color, make sure the dialog is audible, and add music, titles,"
-" or graphics in this phase. Color correction is the process of setting your "
+"the sound and color, make sure the dialog is audible, and add music, titles, "
+"or graphics in this phase. Color correction is the process of setting your "
 "footage to a color baseline. No matter how great your subject looks on set, "
 "you will almost always need to do some basic post-processing for a "
 "consistent video."
 msgstr ""
-"Nesta fase, seu corte bruto começa a se parecer com um projeto coeso. Ajuste"
-" o som e a cor, certifique-se de que o diálogo esteja audível e adicione "
+"Nesta fase, seu corte bruto começa a se parecer com um projeto coeso. Ajuste "
+"o som e a cor, certifique-se de que o diálogo esteja audível e adicione "
 "música, títulos ou gráficos. A correção de cor é o processo de ajustar suas "
 "filmagens a uma base de cor. Não importa o quão bom seu assunto pareça no "
 "set, você quase sempre precisará fazer algum pós-processamento básico para "
 "um vídeo consistente."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:145
+#: ../getting_started.rst:145
 msgid "Refine Some More"
 msgstr "Aprimore Ainda Mais"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:146
+#: ../getting_started.rst:146
 msgid ""
 "A slow scene can set the mood and add tension or it can bore an audience. A "
-"fast scene can add adrenaline to your audience’s systems or it can give them"
-" headaches. Some editors cut their projects several different ways before "
+"fast scene can add adrenaline to your audience’s systems or it can give them "
+"headaches. Some editors cut their projects several different ways before "
 "they find the right pace. Do not let cutting your project several times "
 "discourage you."
 msgstr ""
 "Uma cena lenta pode criar o clima e adicionar tensão ou pode entediar o "
-"público. Uma cena rápida pode aumentar a adrenalina do seu público ou causar"
-" dores de cabeça. Alguns editores cortam seus projetos de várias maneiras "
+"público. Uma cena rápida pode aumentar a adrenalina do seu público ou causar "
+"dores de cabeça. Alguns editores cortam seus projetos de várias maneiras "
 "antes de encontrar o ritmo certo. Não deixe que cortar seu projeto várias "
 "vezes o desanime."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:153
+#: ../getting_started.rst:153
 msgid "Exporting"
 msgstr "Exportação"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:154
+#: ../getting_started.rst:154
 msgid ""
 "People view most of their projects on phones, tablets, or computers, so it "
 "is essential to know how to export for the web. The goal when exporting a "
@@ -369,33 +368,33 @@ msgid ""
 msgstr ""
 "As pessoas assistem à maioria de seus projetos em telefones, tablets ou "
 "computadores, por isso é essencial saber como exportar para a web. O "
-"objetivo ao exportar um vídeo para a web é criar a melhor qualidade possível"
-" com o menor tamanho de arquivo. Quatro fatores principais determinam o "
+"objetivo ao exportar um vídeo para a web é criar a melhor qualidade possível "
+"com o menor tamanho de arquivo. Quatro fatores principais determinam o "
 "tamanho do arquivo do seu vídeo finalizado:"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:160
+#: ../getting_started.rst:160
 msgid "Codec"
 msgstr "Codec"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:161
+#: ../getting_started.rst:161
 msgid ""
 "A codec determines the type of file format (MP4, AVI, MOV). The more "
 "compression performed by the codec, the smaller your video’s size. Videos "
 "that are smaller in file size tend to be lower in visual quality."
 msgstr ""
-"Um codec determina o tipo de formato de arquivo (MP4, AVI, MOV). Quanto mais"
-" compressão realizada pelo codec, menor será o tamanho do seu vídeo. Vídeos "
+"Um codec determina o tipo de formato de arquivo (MP4, AVI, MOV). Quanto mais "
+"compressão realizada pelo codec, menor será o tamanho do seu vídeo. Vídeos "
 "com tamanho de arquivo menor tendem a ter qualidade visual inferior."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:166
+#: ../getting_started.rst:166
 msgid "Resolution"
 msgstr "Resolução"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:167
+#: ../getting_started.rst:167
 msgid ""
 "Resolution refers to the number of horizontal and vertical pixels (dots on "
 "display) your video contains. For example, a 4K UHD (2160P) video has four "
@@ -408,17 +407,17 @@ msgstr ""
 "mais informações para armazenar, resultando em arquivos maiores."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:173
+#: ../getting_started.rst:173
 msgid "Bit Rate"
 msgstr "Taxa de Bits"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:174
+#: ../getting_started.rst:174
 msgid ""
-"The Bit Rate is the measure of the speed of data processing of your video. A"
-" higher bit rate means higher-quality video and larger files. OpenShot "
-"allows you to manually set the Bit Rate / Quality in the Advanced tab of the"
-" Export Video window."
+"The Bit Rate is the measure of the speed of data processing of your video. A "
+"higher bit rate means higher-quality video and larger files. OpenShot allows "
+"you to manually set the Bit Rate / Quality in the Advanced tab of the Export "
+"Video window."
 msgstr ""
 "A Taxa de Bits é a medida da velocidade de processamento de dados do seu "
 "vídeo. Uma taxa de bits mais alta significa vídeo de maior qualidade e "
@@ -426,33 +425,33 @@ msgstr ""
 "Bits / Qualidade na aba Avançado da janela de Exportar Vídeo."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:180
+#: ../getting_started.rst:180
 msgid "Frame Rate"
 msgstr "Taxa de Quadros"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:181
+#: ../getting_started.rst:181
 msgid ""
 "The frequency (in Hz) at which consecutive images, called frames, appear on "
 "the display is the Frame Rate. Typically, you export your video in the film "
 "standard (24fps) or the TV broadcast standard of 30fps (or 25fps in PAL). "
-"While there is not much wiggle room here, you should note that if you decide"
-" to export your video in 48fps, 50fps, or 60fps, your file size doubles."
+"While there is not much wiggle room here, you should note that if you decide "
+"to export your video in 48fps, 50fps, or 60fps, your file size doubles."
 msgstr ""
 "A frequência (em Hz) com que imagens consecutivas, chamadas quadros, "
-"aparecem na tela é a Taxa de Quadros. Normalmente, você exporta seu vídeo no"
-" padrão cinematográfico (24fps) ou no padrão de transmissão de TV de 30fps "
-"(ou 25fps no PAL). Embora não haja muita margem aqui, você deve notar que se"
-" decidir exportar seu vídeo em 48fps, 50fps ou 60fps, o tamanho do arquivo "
+"aparecem na tela é a Taxa de Quadros. Normalmente, você exporta seu vídeo no "
+"padrão cinematográfico (24fps) ou no padrão de transmissão de TV de 30fps "
+"(ou 25fps no PAL). Embora não haja muita margem aqui, você deve notar que se "
+"decidir exportar seu vídeo em 48fps, 50fps ou 60fps, o tamanho do arquivo "
 "dobra."
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:188
+#: ../getting_started.rst:188
 msgid "Conclusion"
 msgstr "Conclusão"
 
 # Translated with gpt-4.1-mini
-#: ../doc/getting_started.rst:189
+#: ../getting_started.rst:189
 msgid ""
 "In conclusion, video editing is an accessible skill that can elevate your "
 "video content even if you're not a professional videographer. With the "
@@ -461,36 +460,36 @@ msgid ""
 "way to becoming a skilled video editor, remember to focus on storytelling, "
 "efficient organization, and refining your project's details. From selecting "
 "the right computer to mastering keyboard shortcuts and understanding "
-"technical aspects like codecs and resolutions, your journey in video editing"
-" can lead to polished and impactful results. As you venture into the world "
-"of video editing, keep in mind that practice, patience, and a commitment to "
+"technical aspects like codecs and resolutions, your journey in video editing "
+"can lead to polished and impactful results. As you venture into the world of "
+"video editing, keep in mind that practice, patience, and a commitment to "
 "learning are key to achieving excellence in this creative endeavor."
 msgstr ""
 "Em conclusão, a edição de vídeo é uma habilidade acessível que pode elevar "
 "seu conteúdo mesmo que você não seja um videomaker profissional. Com a "
 "capacidade de cortar, organizar e aprimorar as filmagens, você pode criar "
-"vídeos envolventes que cativam seu público. Seja você um iniciante ou esteja"
-" a caminho de se tornar um editor de vídeo habilidoso, lembre-se de focar na"
-" narrativa, organização eficiente e no refinamento dos detalhes do seu "
+"vídeos envolventes que cativam seu público. Seja você um iniciante ou esteja "
+"a caminho de se tornar um editor de vídeo habilidoso, lembre-se de focar na "
+"narrativa, organização eficiente e no refinamento dos detalhes do seu "
 "projeto. Desde a escolha do computador certo até o domínio dos atalhos de "
 "teclado e a compreensão de aspectos técnicos como codecs e resoluções, sua "
-"jornada na edição de vídeo pode levar a resultados polidos e impactantes. Ao"
-" se aventurar no mundo da edição de vídeo, tenha em mente que prática, "
+"jornada na edição de vídeo pode levar a resultados polidos e impactantes. Ao "
+"se aventurar no mundo da edição de vídeo, tenha em mente que prática, "
 "paciência e compromisso com o aprendizado são essenciais para alcançar a "
 "excelência nesta atividade criativa."
 
 # Translated with gpt-4.1-mini
 #~ msgid ""
-#~ "Record more video and audio than you think you will need for your project. "
-#~ "Include video that enhances the scene, sets a mood, or tells a story. You "
-#~ "can use the extra video for smooth transitions in your project. If your "
-#~ "project requires voice overs or narration, we suggest using an external "
-#~ "application to record your microphone (since OpenShot does not include any "
-#~ "recording capabilities yet)."
+#~ "Record more video and audio than you think you will need for your "
+#~ "project. Include video that enhances the scene, sets a mood, or tells a "
+#~ "story. You can use the extra video for smooth transitions in your "
+#~ "project. If your project requires voice overs or narration, we suggest "
+#~ "using an external application to record your microphone (since OpenShot "
+#~ "does not include any recording capabilities yet)."
 #~ msgstr ""
 #~ "Grave mais vídeo e áudio do que você acha que precisará para seu projeto. "
 #~ "Inclua vídeos que realcem a cena, criem um clima ou contem uma história. "
-#~ "Você pode usar o vídeo extra para transições suaves no seu projeto. Se seu "
-#~ "projeto requer narração ou voice-over, sugerimos usar um aplicativo externo "
-#~ "para gravar seu microfone (pois o OpenShot ainda não possui recursos de "
-#~ "gravação)."
+#~ "Você pode usar o vídeo extra para transições suaves no seu projeto. Se "
+#~ "seu projeto requer narração ou voice-over, sugerimos usar um aplicativo "
+#~ "externo para gravar seu microfone (pois o OpenShot ainda não possui "
+#~ "recursos de gravação)."

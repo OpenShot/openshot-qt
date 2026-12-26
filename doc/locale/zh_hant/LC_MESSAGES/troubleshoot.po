@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,23 +20,137 @@ msgstr ""
 "Generated-By: Babel 2.10.3\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:23
+#: ../troubleshoot.rst:23
 msgid "Troubleshooting"
 msgstr "故障排除"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:25
+#: ../troubleshoot.rst:25
 msgid ""
 "If you are experiencing an issue with OpenShot, such as a freeze, crash, or "
 "error message, there are many different techniques which can be useful for "
 "troubleshooting the issue."
 msgstr "如果您在使用 OpenShot 時遇到凍結、當機或錯誤訊息等問題，有許多不同的方法可以協助您排除故障。"
 
-#: ../doc/troubleshoot.rst:31
+#: ../troubleshoot.rst:31
+msgid "GPU Playback Problems"
+msgstr "GPU 播放問題"
+
+#: ../troubleshoot.rst:33
+msgid ""
+"If playback shows corrupted images or becomes unstable, try :guilabel:`Edit "
+"→ Preferences → Performance → GPU processing → CPU compatibility mode`, then"
+" restart OpenShot. Compare the same clip and effect. You can return to "
+":guilabel:`Automatic (Vulkan)` after updating your graphics driver. On "
+"computers with multiple GPUs, also check :guilabel:`Preferred GPU`. See "
+":ref:`preferences_performance_ref`."
+msgstr ""
+"若播放出現損壞影像或不穩定，請嘗試 :guilabel:`編輯 → 偏好設定 → 效能 → GPU 處理 → CPU 相容模式`，然後重新啟動 "
+"OpenShot。比較相同剪輯與效果。更新顯示驅動程式後，可恢復至 :guilabel:`自動 (Vulkan)`。多 GPU 電腦也請檢查 "
+":guilabel:`偏好 GPU`。詳見 :ref:`preferences_performance_ref`。"
+
+#: ../troubleshoot.rst:38
+msgid ""
+"If memory use is high, reduce the preview size or :guilabel:`Cache Limit "
+"(MB)` and close other GPU-heavy applications. Both system RAM and GPU memory"
+" matter; see :ref:`preferences_cache_ref`. When reporting a problem, include"
+" the processing mode, GPU and driver, and the report from :guilabel:`Help → "
+"About OpenShot → Copy Version Info`."
+msgstr ""
+"若記憶體使用率過高，請降低預覽大小或 :guilabel:`快取限制 (MB)`，並關閉其他佔用大量 GPU 的應用程式。系統 RAM 與 GPU "
+"記憶體皆重要；詳見 :ref:`preferences_cache_ref`。回報問題時，請附上處理模式、GPU 與驅動程式資訊，以及 "
+":guilabel:`說明 → 關於 OpenShot → 複製版本資訊` 的報告。"
+
+#: ../troubleshoot.rst:45
+msgid "Intel Graphics on Windows"
+msgstr "Windows 上的 Intel 顯示卡"
+
+#: ../troubleshoot.rst:47
+msgid ""
+"Some videos use CPU decoding for compatibility; GPU effects and other "
+"supported tasks can still work. See :ref:`gpu_intel_compatibility_ref`."
+msgstr ""
+"部分影片為相容性使用 CPU 解碼；GPU 效果與其他支援功能仍可運作。請參閱 :ref:`gpu_intel_compatibility_ref`。"
+
+#: ../troubleshoot.rst:50
+msgid "For green, corrupted, or missing video, or playback crashes:"
+msgstr "若出現綠色、損壞或缺失的影片，或播放當機："
+
+#: ../troubleshoot.rst:52
+msgid ""
+"Update your graphics driver through your computer manufacturer or `Intel's "
+"driver installer "
+"<https://www.intel.com/content/www/us/en/support/articles/000005629/graphics.html>`_."
+msgstr ""
+"請透過您的電腦製造商或 `Intel 的驅動程式安裝程式 "
+"<https://www.intel.com/content/www/us/en/support/articles/000005629/graphics.html>`_"
+" 更新顯示驅動程式。"
+
+#: ../troubleshoot.rst:54
+msgid ""
+"Leave :guilabel:`Preferred GPU` on :guilabel:`Automatic (recommended)` and "
+"restart OpenShot."
+msgstr "保持 :guilabel:`偏好 GPU` 設為 :guilabel:`自動（建議）`，並重新啟動 OpenShot。"
+
+#: ../troubleshoot.rst:55
+msgid ""
+"If the problem continues, select :guilabel:`CPU compatibility mode`, "
+"restart, and try the same video."
+msgstr "若問題持續，請選擇 :guilabel:`CPU 相容模式`，重新啟動並嘗試相同影片。"
+
+#: ../troubleshoot.rst:56
+msgid ""
+"When asking for help, include :guilabel:`Help → About OpenShot → Copy "
+"Version Info`, your driver version, and whether CPU mode helps. See "
+":ref:`logging_ref`."
+msgstr ""
+"尋求協助時，請附上 :guilabel:`說明 → 關於 OpenShot → 複製版本資訊`、您的驅動程式版本，以及 CPU 模式是否有幫助。詳見 "
+":ref:`logging_ref`。"
+
+#: ../troubleshoot.rst:62
+msgid "Laptops and Multiple GPUs"
+msgstr "筆記型電腦與多重 GPU"
+
+#: ../troubleshoot.rst:64
+msgid ""
+"On some laptops, Windows uses a different GPU to display OpenShot's window "
+"than OpenShot uses to process video. This can make **Display** use the CPU "
+"even while effects use the GPU."
+msgstr ""
+"在某些筆記型電腦上，Windows 用於顯示 OpenShot 視窗的 GPU 與 OpenShot 用於處理影片的 GPU 不同。這可能導致 "
+"**顯示** 使用 CPU，即使效果使用 GPU。"
+
+#: ../troubleshoot.rst:67
+msgid "To try using the same GPU for both:"
+msgstr "嘗試讓兩者使用相同 GPU 的方法："
+
+#: ../troubleshoot.rst:69
+msgid ""
+"Open Windows :menuselection:`Settings --> System --> Display --> Graphics` "
+"and select OpenShot."
+msgstr "開啟 Windows 的 :menuselection:`設定 --> 系統 --> 顯示 --> 圖形`，並選擇 OpenShot。"
+
+#: ../troubleshoot.rst:70
+msgid ""
+"Choose the GPU you want to use, then select the same device in OpenShot's "
+":guilabel:`Preferred GPU` setting."
+msgstr "選擇您想使用的 GPU，然後在 OpenShot 的 :guilabel:`偏好 GPU` 設定中選擇相同的裝置。"
+
+#: ../troubleshoot.rst:71
+msgid "Restart OpenShot and check :ref:`gpu_inspector_ref`."
+msgstr "重新啟動 OpenShot 並檢查 :ref:`gpu_inspector_ref`。"
+
+#: ../troubleshoot.rst:73
+msgid ""
+"Direct GPU display also depends on driver support, so CPU display may still "
+"be needed."
+msgstr "直接使用 GPU 顯示還取決於驅動程式支援，因此仍可能需要使用 CPU 顯示。"
+
+#: ../troubleshoot.rst:78
 msgid "Large or Slow Project Files with Audio Waveforms"
 msgstr "含有音訊波形的大型或緩慢專案檔案"
 
-#: ../doc/troubleshoot.rst:33
+#: ../troubleshoot.rst:80
 msgid ""
 "Older projects with many audio waveforms can have unusually large ``.osp`` "
 "files and take longer to open or save. Older builds stored the waveform "
@@ -46,7 +160,7 @@ msgstr ""
 "舊專案中包含許多音訊波形時，\\ ``.osp`` "
 "檔案可能異常龐大，且開啟或儲存時間較長。舊版本會將波形測量資料儲存在專案檔案內，有時會為剪輯和復原歷史重複儲存這些資料。"
 
-#: ../doc/troubleshoot.rst:37
+#: ../troubleshoot.rst:84
 msgid ""
 "The latest build stores these measurements in **separate compressed waveform"
 " files** instead. The project keeps small references to those files, "
@@ -54,32 +168,32 @@ msgid ""
 "These files describe audio levels for display, not copies of the audio "
 "itself; your media and exported sound are unchanged."
 msgstr ""
-"最新版本改為將這些測量資料儲存在\\ **獨立壓縮的波形檔案**\\ 中。專案只保留對這些檔案的小型參考，減少編輯時複製的資料量及寫入 ``.osp``"
-" 檔案的內容。這些檔案描述的是用於顯示的音訊音量，並非音訊本身的複製；您的媒體和匯出聲音不受影響。"
+"最新版本改為將這些測量資料儲存在\\ **獨立壓縮的波形檔案** \\ 中。專案只保留對這些檔案的小型參考，減少編輯時複製的資料量及寫入 "
+"``.osp`` 檔案的內容。這些檔案描述的是用於顯示的音訊音量，並非音訊本身的複製；您的媒體和匯出聲音不受影響。"
 
-#: ../doc/troubleshoot.rst:43
+#: ../troubleshoot.rst:90
 msgid "To update an older project:"
 msgstr "更新舊專案的方法："
 
-#: ../doc/troubleshoot.rst:45
+#: ../troubleshoot.rst:92
 msgid ""
 "Open it in the latest build. OpenShot automatically moves embedded waveform "
 "data into its waveform cache, preserving the existing waveform appearance."
 msgstr "使用最新版本開啟專案。OpenShot 會自動將內嵌的波形資料移至波形快取，保留現有的波形外觀。"
 
-#: ../doc/troubleshoot.rst:47
+#: ../troubleshoot.rst:94
 msgid ""
 "Choose :guilabel:`File → Save Project As` to keep the original project as a "
 "backup, or save normally to update the existing file."
 msgstr "選擇 :guilabel:`檔案 → 專案另存新檔` 以保留原始專案作為備份，或正常儲存以更新現有檔案。"
 
-#: ../doc/troubleshoot.rst:49
+#: ../troubleshoot.rst:96
 msgid ""
 "Keep the saved project's ``_assets`` folder alongside its ``.osp`` file when"
 " copying or backing up the project."
 msgstr "在複製或備份專案時，請將儲存的專案 ``_assets`` 資料夾與其 ``.osp`` 檔案一同保留。"
 
-#: ../doc/troubleshoot.rst:52
+#: ../troubleshoot.rst:99
 msgid ""
 "For example, ``MyProject.osp`` stores its compressed ``.wfc`` waveform files"
 " in ``MyProject_assets/waveforms/``. Each file contains compact numeric "
@@ -91,7 +205,7 @@ msgstr ""
 "``MyProject_assets/waveforms/`` "
 "中。每個檔案包含為儲存而壓縮的精簡數值測量資料。相同的波形資料可以共用同一個快取檔案。OpenShot 在您工作時也會使用本地快取，包括第一次儲存之前。"
 
-#: ../doc/troubleshoot.rst:57
+#: ../troubleshoot.rst:104
 msgid ""
 "The first opening still needs to read the old embedded data, so it can take "
 "time. The smaller project file is written when you save. Generating a "
@@ -103,108 +217,108 @@ msgstr ""
 "首次開啟仍需讀取舊的內嵌資料，因此可能需要一些時間。較小的專案檔案會在您儲存時寫入。為新的長音訊檔案產生波形仍需分析該音訊。如果波形快取檔案遺失，OpenShot"
 " 可以從原始媒體重建可見波形。請參閱 :ref:`timeline_waveform_display_ref` 了解波形顯示與重建選項。"
 
-#: ../doc/troubleshoot.rst:66
+#: ../troubleshoot.rst:113
 msgid "Using Logs to Troubleshoot a Problem"
 msgstr "使用日誌來排解問題"
 
-#: ../doc/troubleshoot.rst:68
+#: ../troubleshoot.rst:115
 msgid ""
 "A log is a text file that records what OpenShot is doing, along with "
 "warnings and errors. These files can help the support team understand a "
 "problem, even when you do not see an error message on screen."
 msgstr "日誌是一種文字檔，記錄 OpenShot 的操作內容，以及警告和錯誤。這些檔案可以幫助支援團隊了解問題，即使您沒有在螢幕上看到錯誤訊息。"
 
-#: ../doc/troubleshoot.rst:72
+#: ../troubleshoot.rst:119
 msgid ""
 "OpenShot keeps two log files in the ``.openshot_qt`` folder inside your home"
 " folder. On Linux and macOS, this location is written as "
 "``~/.openshot_qt/``. The folder may be hidden in your file manager."
 msgstr ""
 "OpenShot 會在您的主目錄內的 ``.openshot_qt`` 資料夾中保留兩個日誌檔。在 Linux 和 macOS 上，此位置表示為 "
-"``~/.openshot_qt/``\\ 。該資料夾可能在您的檔案管理器中是隱藏的。"
+"``~/.openshot_qt/`` \\ 。該資料夾可能在您的檔案管理器中是隱藏的。"
 
-#: ../doc/troubleshoot.rst:76
+#: ../troubleshoot.rst:123
 msgid "The two log files"
 msgstr "這兩個日誌檔"
 
-#: ../doc/troubleshoot.rst:80
+#: ../troubleshoot.rst:127
 msgid "File"
 msgstr "檔案"
 
-#: ../doc/troubleshoot.rst:81
+#: ../troubleshoot.rst:128
 msgid "What it records"
 msgstr "記錄內容"
 
-#: ../doc/troubleshoot.rst:82 ../doc/troubleshoot.rst:109
+#: ../troubleshoot.rst:129 ../troubleshoot.rst:156
 msgid "``openshot-qt.log``"
 msgstr "``openshot-qt.log``"
 
-#: ../doc/troubleshoot.rst:83
+#: ../troubleshoot.rst:130
 msgid ""
 "Activity in the editor: starting OpenShot, loading projects, changing "
 "settings, and using the interface. This is usually the best place to start "
 "when investigating a problem."
 msgstr "編輯器中的活動：啟動 OpenShot、載入專案、變更設定及使用介面。這通常是調查問題時最好的起點。"
 
-#: ../doc/troubleshoot.rst:86 ../doc/troubleshoot.rst:112
+#: ../troubleshoot.rst:133 ../troubleshoot.rst:159
 msgid "``libopenshot.log``"
 msgstr "``libopenshot.log``"
 
-#: ../doc/troubleshoot.rst:87
+#: ../troubleshoot.rst:134
 msgid ""
 "Activity in OpenShot's video and audio engine, the part that reads media and"
 " builds the pictures and sound used in previews and exported videos. "
 "Detailed engine logging can help investigate playback and export problems."
 msgstr "OpenShot 影片與音訊引擎中的活動，該部分負責讀取媒體並建立用於預覽和匯出影片的影像與聲音。詳細的引擎日誌有助於調查播放和匯出問題。"
 
-#: ../doc/troubleshoot.rst:91
+#: ../troubleshoot.rst:138
 msgid ""
 "These files record different parts of the same application. When reporting a"
 " problem, include both files if available. You do not need to understand "
 "every line yourself."
 msgstr "這些檔案記錄同一應用程式的不同部分。報告問題時，若有可能請一併提供兩個檔案。您不需要自己理解每一行內容。"
 
-#: ../doc/troubleshoot.rst:96
+#: ../troubleshoot.rst:143
 msgid "Choose which part of OpenShot to log"
 msgstr "選擇要記錄 OpenShot 的哪個部分"
 
-#: ../doc/troubleshoot.rst:98
+#: ../troubleshoot.rst:145
 msgid "Open **Edit → Preferences → Advanced** to find these two settings:"
 msgstr "開啟 **編輯 → 偏好設定 → 進階** 以找到這兩個設定："
 
-#: ../doc/troubleshoot.rst:100
+#: ../troubleshoot.rst:147
 msgid "Preferences and matching terminal options"
 msgstr "偏好設定與相對應的終端機選項"
 
-#: ../doc/troubleshoot.rst:104
+#: ../troubleshoot.rst:151
 msgid "Preference"
 msgstr "偏好設定"
 
-#: ../doc/troubleshoot.rst:105
+#: ../troubleshoot.rst:152
 msgid "Matching argument"
 msgstr "相對應參數"
 
-#: ../doc/troubleshoot.rst:106
+#: ../troubleshoot.rst:153
 msgid "Log file"
 msgstr "日誌檔"
 
-#: ../doc/troubleshoot.rst:107
+#: ../troubleshoot.rst:154
 msgid "User Interface Debug Logging"
 msgstr "使用者介面除錯日誌"
 
-#: ../doc/troubleshoot.rst:108
+#: ../troubleshoot.rst:155
 msgid "``--debug-ui``"
 msgstr "``--debug-ui``"
 
-#: ../doc/troubleshoot.rst:110
+#: ../troubleshoot.rst:157
 msgid "Video & Audio Engine Debug Logging"
 msgstr "影片與音訊引擎除錯日誌"
 
-#: ../doc/troubleshoot.rst:111 ../doc/troubleshoot.rst:179
+#: ../troubleshoot.rst:158 ../troubleshoot.rst:226
 msgid "``--debug-engine``"
 msgstr "``--debug-engine``"
 
-#: ../doc/troubleshoot.rst:114
+#: ../troubleshoot.rst:161
 msgid ""
 "Both preferences are off by default, which keeps the normal summary "
 "messages. Turning one on adds detail to its log file immediately. It does "
@@ -213,7 +327,7 @@ msgid ""
 msgstr ""
 "這兩個偏好設定預設皆為關閉，保持一般摘要訊息。啟用其中一項會立即在其日誌檔中加入詳細內容，不會改變另一個日誌或在終端機中新增訊息。偏好設定會在啟動間保持啟用狀態，直到您將其關閉。"
 
-#: ../doc/troubleshoot.rst:119
+#: ../troubleshoot.rst:166
 msgid ""
 "**User Interface Debug Logging** is a good starting point for problems with "
 "startup, project loading, settings, or the interface. **Video & Audio Engine"
@@ -226,24 +340,24 @@ msgstr ""
 "則會加入影片與音訊處理的詳細資訊，有助於調查播放和匯出問題。引擎日誌可能迅速增大並使 OpenShot "
 "變慢。請在重現問題前短暫啟用此設定，之後再將其關閉。"
 
-#: ../doc/troubleshoot.rst:126
+#: ../troubleshoot.rst:173
 msgid ""
 "The engine preference was previously called **Debug Mode (Verbose)**. Its "
 "saved on/off setting carries over to the new name."
-msgstr "引擎偏好設定先前稱為 **除錯模式（詳細）**\\ 。其已儲存的開啟/關閉設定會沿用至新名稱。"
+msgstr "引擎偏好設定先前稱為 **除錯模式（詳細）** \\ 。其已儲存的開啟/關閉設定會沿用至新名稱。"
 
-#: ../doc/troubleshoot.rst:130
+#: ../troubleshoot.rst:177
 msgid "Use a terminal for one launch"
 msgstr "使用終端機執行一次啟動"
 
-#: ../doc/troubleshoot.rst:132
+#: ../troubleshoot.rst:179
 msgid ""
 "A terminal is a window where you type commands. The matching arguments "
 "enable the same extra detail as the preferences, and also display it in the "
 "terminal:"
 msgstr "終端機是您輸入指令的視窗。相對應的參數會啟用與偏好設定相同的詳細資訊，並在終端機中顯示："
 
-#: ../doc/troubleshoot.rst:139
+#: ../troubleshoot.rst:186
 msgid ""
 "This records interface details for one launch. The familiar ``--debug`` and "
 "shorter ``-d`` options mean exactly the same thing as ``--debug-ui``. For "
@@ -252,11 +366,11 @@ msgstr ""
 "這會記錄一次啟動的介面詳細資訊。熟悉的 ``--debug`` 和較短的 ``-d`` 選項與 ``--debug-ui`` "
 "意義相同。若要記錄影片與音訊引擎詳細資訊，請使用："
 
-#: ../doc/troubleshoot.rst:147
+#: ../troubleshoot.rst:194
 msgid "To collect both types of detail together:"
 msgstr "要同時收集兩種詳細資訊："
 
-#: ../doc/troubleshoot.rst:153
+#: ../troubleshoot.rst:200
 msgid ""
 "Repeat the steps that cause the problem, then close OpenShot and collect the"
 " logs. These arguments do not change your saved preferences. Starting "
@@ -264,7 +378,7 @@ msgid ""
 msgstr ""
 "重複導致問題的步驟，然後關閉 OpenShot 並收集日誌。這些參數不會更改您已儲存的偏好設定。正常啟動 OpenShot 會回復您平常的日誌設定。"
 
-#: ../doc/troubleshoot.rst:157
+#: ../troubleshoot.rst:204
 msgid ""
 "``openshot-qt.log`` starts a new file when it reaches about 25 MB and keeps "
 "three older copies. ``libopenshot.log`` keeps growing as messages are added."
@@ -274,11 +388,11 @@ msgstr ""
 "``openshot-qt.log`` 在達到約 25 MB 時會開始新檔，並保留三個舊檔副本。\\ ``libopenshot.log`` "
 "則會隨訊息增加持續成長。儲存所需日誌後，您可以在關閉 OpenShot 時刪除舊的日誌檔。"
 
-#: ../doc/troubleshoot.rst:163
+#: ../troubleshoot.rst:210
 msgid "Other logging options"
 msgstr "其他記錄選項"
 
-#: ../doc/troubleshoot.rst:165
+#: ../troubleshoot.rst:212
 msgid ""
 "Most users only need the two controls above. The following options let you "
 "choose how much detail goes into the files or appears in the terminal. Here,"
@@ -287,78 +401,78 @@ msgid ""
 "exports from the terminal, see :ref:`cli_ref`."
 msgstr ""
 "大多數使用者只需要上述兩個控制項。以下選項讓您選擇寫入檔案或顯示於終端機的詳細程度。此處的 *console* "
-"指終端機輸出。完整的應用程式啟動選項列表，請參閱 :ref:`launch_options_ref`\\ 。若要從終端機編輯專案或自動化匯出，請參閱 "
-":ref:`cli_ref`\\ 。"
+"指終端機輸出。完整的應用程式啟動選項列表，請參閱 :ref:`launch_options_ref` \\ 。若要從終端機編輯專案或自動化匯出，請參閱 "
+":ref:`cli_ref` \\ 。"
 
-#: ../doc/troubleshoot.rst:171
+#: ../troubleshoot.rst:218
 msgid "Logging options"
 msgstr "日誌選項"
 
-#: ../doc/troubleshoot.rst:175
+#: ../troubleshoot.rst:222
 msgid "Option"
 msgstr "選項"
 
-#: ../doc/troubleshoot.rst:176
+#: ../troubleshoot.rst:223
 msgid "What it does"
 msgstr "功能說明"
 
-#: ../doc/troubleshoot.rst:177
+#: ../troubleshoot.rst:224
 msgid "``--debug-ui``, ``--debug``, or ``-d``"
-msgstr "``--debug-ui``\\ 、\\ ``--debug`` 或 ``-d``"
+msgstr "``--debug-ui`` \\ 、\\ ``--debug`` 或 ``-d``"
 
-#: ../doc/troubleshoot.rst:178
+#: ../troubleshoot.rst:225
 msgid "Enables User Interface Debug Logging in its file and the terminal."
 msgstr "啟用使用者介面除錯日誌，並在檔案及終端機中記錄。"
 
-#: ../doc/troubleshoot.rst:180
+#: ../troubleshoot.rst:227
 msgid ""
 "Enables Video & Audio Engine Debug Logging in its file and the terminal."
 msgstr "啟用影片與音訊引擎除錯日誌，並在檔案及終端機中記錄。"
 
-#: ../doc/troubleshoot.rst:181
+#: ../troubleshoot.rst:228
 msgid "``--debug-file``"
 msgstr "``--debug-file``"
 
-#: ../doc/troubleshoot.rst:182
+#: ../troubleshoot.rst:229
 msgid ""
 "Adds editor details to ``openshot-qt.log`` without adding terminal detail."
-msgstr "將編輯器詳細資訊加入 ``openshot-qt.log``\\ ，但不在終端機中顯示。"
+msgstr "將編輯器詳細資訊加入 ``openshot-qt.log`` \\ ，但不在終端機中顯示。"
 
-#: ../doc/troubleshoot.rst:183
+#: ../troubleshoot.rst:230
 msgid "``--debug-console``"
 msgstr "``--debug-console``"
 
-#: ../doc/troubleshoot.rst:184
+#: ../troubleshoot.rst:231
 msgid "Adds editor details in the terminal without adding file detail."
 msgstr "在終端機中加入編輯器詳細資訊，但不寫入檔案。"
 
-#: ../doc/troubleshoot.rst:185
+#: ../troubleshoot.rst:232
 msgid "``--log-level LEVEL``"
 msgstr "``--log-level LEVEL``"
 
-#: ../doc/troubleshoot.rst:186
+#: ../troubleshoot.rst:233
 msgid "Sets the detail for both logs and their terminal output."
 msgstr "設定兩個日誌檔及其終端機輸出的詳細程度。"
 
-#: ../doc/troubleshoot.rst:187
+#: ../troubleshoot.rst:234
 msgid "``--log-file-level LEVEL``"
 msgstr "``--log-file-level LEVEL``"
 
-#: ../doc/troubleshoot.rst:188
+#: ../troubleshoot.rst:235
 msgid "Sets the detail for both log files, leaving terminal settings alone."
 msgstr "設定兩個日誌檔的詳細程度，不影響終端機設定。"
 
-#: ../doc/troubleshoot.rst:189
+#: ../troubleshoot.rst:236
 msgid "``--log-console-level LEVEL``"
 msgstr "``--log-console-level LEVEL``"
 
-#: ../doc/troubleshoot.rst:190
+#: ../troubleshoot.rst:237
 msgid ""
 "Sets the detail in the terminal for both the editor and engine, leaving file"
 " settings alone."
 msgstr "設定終端機中編輯器和引擎的詳細程度，檔案設定保持不變。"
 
-#: ../doc/troubleshoot.rst:193
+#: ../troubleshoot.rst:240
 msgid ""
 "Replace ``LEVEL`` with ``debug`` for detailed messages or ``info`` for the "
 "normal summary. ``warning`` shows warnings and errors; ``error`` shows "
@@ -370,13 +484,13 @@ msgstr ""
 "顯示警告和錯誤；\\ ``error`` 顯示錯誤和嚴重故障；\\ ``critical`` 僅顯示嚴重故障。\\ ``off`` "
 "停止一般日誌訊息，但現有的崩潰診斷仍可能被寫入。大寫名稱如 ``DEBUG`` 也可使用。"
 
-#: ../doc/troubleshoot.rst:199
+#: ../troubleshoot.rst:246
 msgid ""
 "For example, to collect detailed messages in **both files** while keeping "
 "the terminal at its usual level:"
-msgstr "例如，要在保持終端機於正常等級的同時，收集\\ **兩個檔案**\\ 中的詳細訊息："
+msgstr "例如，要在保持終端機於正常等級的同時，收集\\ **兩個檔案** \\ 中的詳細訊息："
 
-#: ../doc/troubleshoot.rst:206
+#: ../troubleshoot.rst:253
 msgid ""
 "This also enables the large engine log, so use it briefly. The older "
 "``--debug-file`` and ``--debug-console`` options still work even though they"
@@ -385,11 +499,11 @@ msgstr ""
 "這也會啟用大型引擎日誌，因此請短暫使用。舊的 ``--debug-file`` 和 ``--debug-console`` 選項仍然有效，儘管它們未列在"
 " ``--help`` 中。"
 
-#: ../doc/troubleshoot.rst:211
+#: ../troubleshoot.rst:258
 msgid "Environment variables"
 msgstr "環境變數"
 
-#: ../doc/troubleshoot.rst:213
+#: ../troubleshoot.rst:260
 msgid ""
 "An environment variable is a named setting passed to a program when it "
 "starts. These are useful when starting OpenShot from a script or when a "
@@ -398,73 +512,73 @@ msgid ""
 msgstr ""
 "環境變數是在程式啟動時傳遞給它的命名設定。當從腳本啟動 OpenShot 或支援人員要求您嘗試特定設定時，這些變數很有用。一般使用時不需要設定它們。"
 
-#: ../doc/troubleshoot.rst:217
+#: ../troubleshoot.rst:264
 msgid "Optional environment settings"
 msgstr "可選的環境設定"
 
-#: ../doc/troubleshoot.rst:221
+#: ../troubleshoot.rst:268
 msgid "Variable"
 msgstr "變數"
 
-#: ../doc/troubleshoot.rst:222
+#: ../troubleshoot.rst:269
 msgid "What it controls"
 msgstr "控制內容"
 
-#: ../doc/troubleshoot.rst:223
+#: ../troubleshoot.rst:270
 msgid "``OPENSHOT_LOG_LEVEL``"
 msgstr "``OPENSHOT_LOG_LEVEL``"
 
-#: ../doc/troubleshoot.rst:224
+#: ../troubleshoot.rst:271
 msgid "Detail in both files and the terminal."
 msgstr "檔案和終端機中的詳細程度。"
 
-#: ../doc/troubleshoot.rst:225
+#: ../troubleshoot.rst:272
 msgid "``OPENSHOT_LOG_FILE_LEVEL``"
 msgstr "``OPENSHOT_LOG_FILE_LEVEL``"
 
-#: ../doc/troubleshoot.rst:226
+#: ../troubleshoot.rst:273
 msgid "Detail in both files only."
 msgstr "僅檔案中的詳細程度。"
 
-#: ../doc/troubleshoot.rst:227
+#: ../troubleshoot.rst:274
 msgid "``OPENSHOT_LOG_CONSOLE_LEVEL``"
 msgstr "``OPENSHOT_LOG_CONSOLE_LEVEL``"
 
-#: ../doc/troubleshoot.rst:228
+#: ../troubleshoot.rst:275
 msgid "Detail in the terminal only, for both parts of OpenShot."
 msgstr "僅終端機中的詳細程度，適用於 OpenShot 兩個部分。"
 
-#: ../doc/troubleshoot.rst:229
+#: ../troubleshoot.rst:276
 msgid "``LIBOPENSHOT_LOG_LEVEL``"
 msgstr "``LIBOPENSHOT_LOG_LEVEL``"
 
-#: ../doc/troubleshoot.rst:230
+#: ../troubleshoot.rst:277
 msgid "Detail for the video and audio engine, in its file and the terminal."
 msgstr "影片和音訊引擎的詳細程度，包含其檔案和終端機。"
 
-#: ../doc/troubleshoot.rst:231
+#: ../troubleshoot.rst:278
 msgid "``LIBOPENSHOT_LOG_FILE_LEVEL``"
 msgstr "``LIBOPENSHOT_LOG_FILE_LEVEL``"
 
-#: ../doc/troubleshoot.rst:232
+#: ../troubleshoot.rst:279
 msgid "Detail in ``libopenshot.log`` only."
 msgstr "僅 ``libopenshot.log`` 中的詳細程度。"
 
-#: ../doc/troubleshoot.rst:233
+#: ../troubleshoot.rst:280
 msgid "``LIBOPENSHOT_LOG_CONSOLE_LEVEL``"
 msgstr "``LIBOPENSHOT_LOG_CONSOLE_LEVEL``"
 
-#: ../doc/troubleshoot.rst:234
+#: ../troubleshoot.rst:281
 msgid "Engine detail in the terminal only."
 msgstr "引擎在終端機中的詳細程度。"
 
-#: ../doc/troubleshoot.rst:236
+#: ../troubleshoot.rst:283
 msgid ""
 "For example, this Linux/macOS terminal command requests detailed engine "
 "logging in its file for one launch:"
 msgstr "例如，這個 Linux/macOS 終端機指令會在檔案中請求一次啟動的詳細引擎日誌："
 
-#: ../doc/troubleshoot.rst:243
+#: ../troubleshoot.rst:290
 msgid ""
 "If settings overlap, command-line options take priority, followed by "
 "environment variables, then Preferences, then the normal defaults. Each "
@@ -476,7 +590,7 @@ msgstr ""
 "若設定重疊，命令列選項優先，其次是環境變數，再來是偏好設定，最後是一般預設。每個控制項只影響其描述的輸出：\\ ``--debug`` "
 "不會覆蓋引擎偏好設定。臨時覆蓋不會改變您已儲存的偏好。將滑鼠懸停在任一核取方塊上可查看是否有其他設定控制該日誌檔。"
 
-#: ../doc/troubleshoot.rst:249
+#: ../troubleshoot.rst:296
 msgid ""
 "Within the environment settings, ``LIBOPENSHOT_`` values take priority over "
 "``OPENSHOT_`` values for the engine. Within either group, a file-only or "
@@ -485,10 +599,10 @@ msgid ""
 "for the same output are rejected; invalid environment levels are reported "
 "and ignored."
 msgstr ""
-"在環境設定中，對於引擎而言，\\ ``LIBOPENSHOT_`` 的值優先於 ``OPENSHOT_``\\ "
+"在環境設定中，對於引擎而言，\\ ``LIBOPENSHOT_`` 的值優先於 ``OPENSHOT_`` \\ "
 "。在任一群組中，僅檔案或僅終端機的等級優先於一般等級。命令列選項遵循相同的檔案/終端機規則。相同輸出衝突的命令列等級會被拒絕；無效的環境等級會被報告並忽略。"
 
-#: ../doc/troubleshoot.rst:255
+#: ../troubleshoot.rst:302
 msgid ""
 "For older scripts, ``LIBOPENSHOT_DEBUG`` still enables detailed engine "
 "messages in the terminal whenever it is present, even if its value is ``0``."
@@ -497,17 +611,17 @@ msgid ""
 " log folder above. Changing logging settings does not change your error-"
 "reporting preference."
 msgstr ""
-"對於舊腳本，無論值是否為 ``0``\\ ，只要存在 ``LIBOPENSHOT_DEBUG``\\ "
+"對於舊腳本，無論值是否為 ``0`` \\ ，只要存在 ``LIBOPENSHOT_DEBUG`` \\ "
 "，仍會在終端機啟用詳細引擎訊息。較新的等級設定優先於它。\\ ``LIBOPENSHOT_LOG_FILE`` "
 "是為分開使用引擎的程式設計；OpenShot 本身使用上述的日誌資料夾。更改日誌設定不會改變您的錯誤回報偏好。 "
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:262
+#: ../troubleshoot.rst:309
 msgid "Windows 11 Unresponsive"
 msgstr "Windows 11 無回應"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:264
+#: ../troubleshoot.rst:311
 msgid ""
 "If you experience a freeze on Windows 11, this is a known issue with PyQt5 "
 "and Windows 11, related to the accessibility features in Qt. This is "
@@ -521,7 +635,7 @@ msgstr ""
 " OpenShot 無回應的時間越長，記憶體洩漏越嚴重，直到 OpenShot 最終當機或使用者終止程序）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:269
+#: ../troubleshoot.rst:316
 msgid ""
 "A simple work-around is to avoid :kbd:`Ctrl+C` on Windows 11, and instead "
 "use the right-click Copy/Paste menus. Another work-around is to remap your "
@@ -534,12 +648,12 @@ msgstr ""
 ":ref:`preferences_keyboard_ref` 。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:274
+#: ../troubleshoot.rst:321
 msgid "Windows Debugging with GDB"
 msgstr "Windows 上使用 GDB 除錯"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:276
+#: ../troubleshoot.rst:323
 msgid ""
 "If you are experiencing a crash or freeze with OpenShot in Windows 10/11, "
 "the following step by step instructions will help you determine the cause of"
@@ -552,12 +666,12 @@ msgstr ""
 "原始碼中當機位置的堆疊追蹤。此資訊對我們的開發團隊非常有用，也適合附加於錯誤回報中（以加快問題解決速度）。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:282
+#: ../troubleshoot.rst:329
 msgid "Install the Latest Daily Build"
 msgstr "安裝最新的每日版本"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:284
+#: ../troubleshoot.rst:331
 msgid ""
 "Before attaching a debugger, please download the **latest version** of "
 "OpenShot: https://www.openshot.org/download#daily. Install this version of "
@@ -574,12 +688,12 @@ msgstr ""
 "Debugging-with-GDB>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:289
+#: ../troubleshoot.rst:336
 msgid "Install MSYS2"
 msgstr "安裝 MSYS2"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:291
+#: ../troubleshoot.rst:338
 msgid ""
 "The Windows version of OpenShot is compiled using an environment called "
 "MSYS2. In order to attach the GDB debugger to our executable, ``openshot-"
@@ -589,12 +703,12 @@ msgstr ""
 "，您必須先安裝 MSYS2。此步驟只需執行一次。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:294
+#: ../troubleshoot.rst:341
 msgid "Download & Install MSYS2: `<http://www.msys2.org/>`_"
-msgstr "下載並安裝 MSYS2：`<http://www.msys2.org/>`_"
+msgstr "下載並安裝 MSYS2： `<http://www.msys2.org/>`_"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:295 ../doc/troubleshoot.rst:311
+#: ../troubleshoot.rst:342 ../troubleshoot.rst:358
 msgid ""
 "Run ``MSYS2 MinGW x64`` command prompt (for example: "
 "``C:\\msys64\\msys2_shell.cmd -mingw64``)"
@@ -603,43 +717,43 @@ msgstr ""
 " ）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:296
+#: ../troubleshoot.rst:343
 msgid "Update all packages (*Copy/Paste the following command*):"
 msgstr "更新所有套件（*複製/貼上以下指令* ）："
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:302
+#: ../troubleshoot.rst:349
 msgid "Install GDB debugger (*Copy/Paste the following command*):"
 msgstr "安裝 GDB 除錯器（*複製/貼上以下指令* ）："
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:309
+#: ../troubleshoot.rst:356
 msgid "Launch OpenShot with GDB Debugger"
 msgstr "使用 GDB 除錯器啟動 OpenShot"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:313
+#: ../troubleshoot.rst:360
 msgid "Update the PATH (*Copy/Paste the following commands*):"
 msgstr "更新 PATH（*複製/貼上以下指令* ）："
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:320
+#: ../troubleshoot.rst:367
 msgid ""
 "Load OpenShot into the GDB debugger (*Copy/Paste the following commands*):"
 msgstr "將 OpenShot 載入 GDB 除錯器（*複製/貼上以下指令* ）："
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:327
+#: ../troubleshoot.rst:374
 msgid "Launch OpenShot from GDB prompt (*Copy/Paste the following command*):"
 msgstr "從 GDB 提示字元啟動 OpenShot（*複製/貼上以下指令* ）："
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:334
+#: ../troubleshoot.rst:381
 msgid "Print Debugging Info"
 msgstr "列印除錯資訊"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:336
+#: ../troubleshoot.rst:383
 msgid ""
 "Once OpenShot has launched successfully with GDB attached, all you need to "
 "do is trigger a crash or freeze in OpenShot. When a crash occurs, switch "
@@ -651,12 +765,12 @@ msgstr ""
 "終端機，執行以下其中一個指令（輸入後按 ENTER）。通常第一個輸入的指令是 ``bt`` ，代表 ``backtrace`` 。更多指令列於下方。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:350
+#: ../troubleshoot.rst:397
 msgid "High DPI / 4K Monitors"
 msgstr "高 DPI / 4K 螢幕"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:352
+#: ../troubleshoot.rst:399
 msgid ""
 "OpenShot Video Editor provides robust support for High DPI (Dots Per Inch) "
 "monitors, ensuring that the interface looks sharp and is easily readable on "
@@ -667,12 +781,12 @@ msgstr ""
 "設定的顯示器上清晰銳利且易於閱讀。此支援對 4K 螢幕及其他高解析度顯示器特別有幫助。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:358
+#: ../troubleshoot.rst:405
 msgid "Per Monitor DPI Awareness"
 msgstr "每螢幕 DPI 感知"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:360
+#: ../troubleshoot.rst:407
 msgid ""
 "OpenShot is DPI aware on a per-monitor basis, meaning it can adjust its "
 "scaling dynamically depending on the DPI settings of each connected monitor."
@@ -681,12 +795,12 @@ msgstr ""
 "OpenShot 具備每螢幕 DPI 感知能力，能根據每個連接螢幕的 DPI 設定動態調整縮放比例，有助於在不同顯示器間提供一致的使用體驗。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:365
+#: ../troubleshoot.rst:412
 msgid "DPI Scaling on Windows"
 msgstr "Windows 上的 DPI 縮放"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:367
+#: ../troubleshoot.rst:414
 msgid ""
 "On Windows, OpenShot rounds the scaling factor to the nearest whole value to"
 " maintain visual integrity. This helps avoid visual artifacts in the UI and "
@@ -697,22 +811,22 @@ msgstr ""
 "會將縮放比例四捨五入至最接近的整數，以維持視覺完整性。這有助於避免介面出現視覺異常，並保持介面元素清晰且排列整齊。由於此四捨五入，某些縮放選項可能導致字型和介面元素比預期更大。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:372
+#: ../troubleshoot.rst:419
 msgid "**125% scaling** rounds to **100%**"
 msgstr "**125% 縮放** 會四捨五入為 **100%**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:373
+#: ../troubleshoot.rst:420
 msgid "**150% scaling** rounds to **200%**"
 msgstr "**150% 縮放** 會四捨五入為 **200%**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:376
+#: ../troubleshoot.rst:423
 msgid "Workarounds for Fine-Grained Adjustment"
 msgstr "細緻調整的解決方法"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:378
+#: ../troubleshoot.rst:425
 msgid ""
 "While rounding helps maintain a clean interface, there are workarounds for "
 "users who require more precise control over scaling. These methods are **not"
@@ -720,52 +834,52 @@ msgid ""
 msgstr "雖然四捨五入有助於維持介面整潔，但對於需要更精確縮放控制的使用者，有一些解決方法。由於可能產生視覺異常，這些方法 **不建議** 使用："
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:382
+#: ../troubleshoot.rst:429
 msgid "**QT_SCALE_FACTOR_ROUNDING_POLICY=PassThrough**"
 msgstr "**QT_SCALE_FACTOR_ROUNDING_POLICY=PassThrough**"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:384
+#: ../troubleshoot.rst:431
 msgid ""
 "Setting this environment variable can disable rounding and allow more "
 "precise scaling."
 msgstr "設定此環境變數可停用四捨五入，允許更精確的縮放。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:385
+#: ../troubleshoot.rst:432
 msgid ""
 "**Note:** This may cause visual artifacts, particularly in the timeline, and"
 " is not recommended."
 msgstr "**注意：** 這可能會導致視覺異常，尤其是在時間軸中，且不建議使用。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:387
+#: ../troubleshoot.rst:434
 msgid "**QT_SCALE_FACTOR=1.25** (or similar value)"
 msgstr "**QT_SCALE_FACTOR=1.25** （或類似數值）"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:389
+#: ../troubleshoot.rst:436
 msgid ""
 "Manually setting the scale factor can provide finer adjustments to the font "
 "and UI scaling."
 msgstr "手動設定縮放比例可提供字型和介面縮放的更細緻調整。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:390
+#: ../troubleshoot.rst:437
 msgid ""
 "This can also be set via Preferences (User Interface Scale), but expect "
 "border/line issues on Windows with fractional scales."
 msgstr "此設定也可透過偏好設定（使用者介面縮放）調整，但在 Windows 上使用小數縮放比例時，可能會出現邊框或線條問題。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:391
+#: ../troubleshoot.rst:438
 msgid ""
 "**Note:** This method can also lead to visual artifacts and make OpenShot "
 "harder to use."
 msgstr "**注意：** 此方法也可能導致視覺異常，並使 OpenShot 更難使用。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/troubleshoot.rst:393
+#: ../troubleshoot.rst:440
 msgid ""
 "For more info on adjusting these environment variables, please visit "
 "https://github.com/OpenShot/openshot-qt/wiki/OpenShot-UI-too-large."

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,34 +18,88 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:21
+#: ../import_export.rst:21
 msgid "Import & Export"
 msgstr "आयात और निर्यात"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:23
+#: ../import_export.rst:23
 msgid ""
-"Video editing projects (including tracks, clips, and keyframes) can be "
-"**imported** and **exported** from OpenShot Video Editor in widely supported"
-" formats (**EDL**: Edit Decision Lists, and **XML**: Final Cut Pro format). "
-"For example, if you start editing a video in a different program (Adobe "
-"Premier, Final Cut Pro, etc...), but later need to move all your edits to "
-"OpenShot (or vice versa)."
+"Use **EDL** or **Final Cut Pro XML** to move edits between OpenShot and "
+"another video editor. These files describe clip placement, trims, and "
+"supported keyframes; they do not contain your media or preserve every "
+"editing feature. Keep an :guilabel:`OpenShot Project (*.osp)` copy for "
+"continued editing in OpenShot."
 msgstr ""
-"वीडियो संपादन परियोजनाओं (जिसमें ट्रैक, क्लिप और कीफ़्रेम शामिल हैं) को "
-"OpenShot Video Editor से व्यापक रूप से समर्थित प्रारूपों में **आयात** और "
-"**निर्यात** किया जा सकता है (**EDL**: एडिट डिसीजन लिस्ट, और **XML**: फाइनल "
-"कट प्रो प्रारूप)। उदाहरण के लिए, यदि आप किसी अन्य प्रोग्राम (Adobe Premier, "
-"Final Cut Pro, आदि) में वीडियो संपादन शुरू करते हैं, लेकिन बाद में अपनी सभी "
-"संपादनों को OpenShot में स्थानांतरित करना चाहते हैं (या इसके विपरीत)।"
+"OpenShot और किसी अन्य वीडियो संपादक के बीच संपादन स्थानांतरित करने के लिए "
+"**EDL** या **Final Cut Pro XML** का उपयोग करें। ये फ़ाइलें क्लिप प्लेसमेंट, "
+"ट्रिम्स, और समर्थित कीफ़्रेम्स का वर्णन करती हैं; इनमें आपका मीडिया नहीं "
+"होता और न ही हर संपादन सुविधा संरक्षित रहती है। OpenShot में निरंतर संपादन "
+"के लिए एक :guilabel:`OpenShot Project (*.osp)` कॉपी रखें।"
+
+#: ../import_export.rst:27
+msgid ""
+"For importing video, audio, or images, see :ref:`import_files_ref`. To "
+"render a finished video, audio file, or image sequence, see :doc:`export`."
+msgstr ""
+"वीडियो, ऑडियो, या छवियाँ आयात करने के लिए, देखें :ref:`import_files_ref`। एक"
+" तैयार वीडियो, ऑडियो फ़ाइल, या छवि अनुक्रम को रेंडर करने के लिए, देखें "
+":doc:`export`।"
+
+#: ../import_export.rst:31
+msgid "Transfer a Timeline"
+msgstr "टाइमलाइन स्थानांतरित करें"
+
+#: ../import_export.rst:33
+msgid ""
+"Save your project. Before importing, choose a project profile matching the "
+"source timeline's frame rate and dimensions; import uses the current project"
+" settings to interpret timing and placement."
+msgstr ""
+"अपनी परियोजना सहेजें। आयात करने से पहले, स्रोत टाइमलाइन के फ्रेम दर और "
+"आयामों से मेल खाने वाला परियोजना प्रोफ़ाइल चुनें; आयात वर्तमान परियोजना "
+"सेटिंग्स का उपयोग समय और स्थान की व्याख्या के लिए करता है।"
+
+#: ../import_export.rst:35
+msgid ""
+"Choose :guilabel:`File → Import Project` or :guilabel:`File → Export "
+"Project`, then choose **EDL** or **XML (Final Cut Pro)**. Import adds tracks"
+" to the current project; start a new project if you want a separate "
+"timeline."
+msgstr ""
+":guilabel:`File → Import Project` या :guilabel:`File → Export Project` "
+"चुनें, फिर **EDL** या **XML (Final Cut Pro)** चुनें। आयात वर्तमान परियोजना "
+"में ट्रैक्स जोड़ता है; यदि आप अलग टाइमलाइन चाहते हैं तो नई परियोजना शुरू "
+"करें।"
+
+#: ../import_export.rst:37
+msgid ""
+"Keep the original media available. The interchange file references media "
+"paths rather than copying files. If prompted for missing media, locate the "
+"original files."
+msgstr ""
+"मूल मीडिया उपलब्ध रखें। इंटरचेंज फ़ाइल फ़ाइलों की प्रतिलिपि बनाने के बजाय "
+"मीडिया पथों का संदर्भ देती है। यदि मीडिया गायब होने का संकेत मिले, तो मूल "
+"फ़ाइलें खोजें।"
+
+#: ../import_export.rst:39
+msgid ""
+"Review the imported timeline, especially timing, audio, and animated "
+"properties. Transitions, effects, text, and speed changes may need "
+"rebuilding in the other editor. Render those sections first if you need to "
+"preserve their finished appearance."
+msgstr ""
+"आयातित टाइमलाइन की समीक्षा करें, विशेष रूप से समय, ऑडियो, और एनिमेटेड गुण। "
+"ट्रांज़िशन, प्रभाव, टेक्स्ट, और गति परिवर्तन को दूसरे संपादक में "
+"पुनर्निर्माण की आवश्यकता हो सकती है। यदि आपको उनका अंतिम स्वरूप संरक्षित "
+"करना है तो पहले उन हिस्सों को रेंडर करें।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:29
+#: ../import_export.rst:44
 msgid "EDL (Edit Decision Lists)"
 msgstr "EDL (एडिट डिसीजन लिस्ट)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:30
+#: ../import_export.rst:45
 msgid ""
 "The following features are supported when importing and exporting an EDL "
 "file with OpenShot."
@@ -54,171 +108,160 @@ msgstr ""
 "समर्थित हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:36
+#: ../import_export.rst:51
 msgid "EDL Option Name"
 msgstr "EDL विकल्प नाम"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:36 ../doc/import_export.rst:122
+#: ../import_export.rst:51 ../import_export.rst:93
 msgid "Description"
 msgstr "विवरण"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:38
+#: ../import_export.rst:53
 msgid "EDL Format"
 msgstr "EDL प्रारूप"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:38
+#: ../import_export.rst:53
 msgid "CMX-3600 (a very widely supported variation)"
 msgstr "CMX-3600 (एक बहुत व्यापक रूप से समर्थित संस्करण)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:39
-msgid "Single Track"
-msgstr "एकल ट्रैक"
+#: ../import_export.rst:54
+msgid "Tracks"
+msgstr "ट्रैक्स"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:39
+#: ../import_export.rst:54
 msgid ""
-"Only a single track can be imported at a time (this is a limitation of the "
-"EDL format)"
+"Export writes one EDL file per nonempty track. Import each file separately "
+"to recreate several tracks."
 msgstr ""
-"एक समय में केवल एकल ट्रैक ही आयात किया जा सकता है (यह EDL प्रारूप की एक सीमा"
-" है)"
+"निर्यात प्रत्येक गैर-खाली ट्रैक के लिए एक EDL फ़ाइल लिखता है। कई ट्रैक्स "
+"पुनः बनाने के लिए प्रत्येक फ़ाइल को अलग से आयात करें।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:40
+#: ../import_export.rst:55
 msgid "Tape Name"
 msgstr "टेप नाम"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:40
-msgid "Only **AX** and **BL** tape names are currently supported in OpenShot"
-msgstr "OpenShot में वर्तमान में केवल **AX** और **BL** टेप नाम समर्थित हैं"
+#: ../import_export.rst:55
+msgid ""
+"AX identifies media by default; other reel names are accepted. BL represents"
+" a gap."
+msgstr ""
+"डिफ़ॉल्ट रूप से AX मीडिया की पहचान करता है; अन्य रील नाम स्वीकार किए जाते "
+"हैं। BL एक अंतराल दर्शाता है।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:41
+#: ../import_export.rst:56
 msgid "Edits (V and A)"
 msgstr "संपादन (वी और ए)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:41
+#: ../import_export.rst:56
 msgid "Only edits are currently supported (transitions are not yet supported)"
 msgstr "वर्तमान में केवल संपादन समर्थित हैं (ट्रांज़िशन अभी समर्थित नहीं हैं)"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:42 ../doc/import_export.rst:127
+#: ../import_export.rst:57 ../import_export.rst:98
 msgid "Opacity"
 msgstr "अपारदर्शिता"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:42 ../doc/import_export.rst:127
+#: ../import_export.rst:57 ../import_export.rst:98
 msgid "Opacity keyframes are supported"
 msgstr "अपारदर्शिता कीफ़्रेम समर्थित हैं"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:43 ../doc/import_export.rst:128
+#: ../import_export.rst:58 ../import_export.rst:99
 msgid "Audio Levels"
 msgstr "ऑडियो स्तर"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:43 ../doc/import_export.rst:128
+#: ../import_export.rst:58 ../import_export.rst:99
 msgid "Volume keyframes are supported"
 msgstr "वॉल्यूम कीफ़्रेम समर्थित हैं"
 
+#: ../import_export.rst:59 ../import_export.rst:100
+msgid "Transforms"
+msgstr "ट्रांसफॉर्म्स"
+
+#: ../import_export.rst:59
+msgid ""
+"Scale, location, rotation, and shear keyframes use OpenShot-specific "
+"comments. Other editors may ignore them."
+msgstr ""
+"स्केल, स्थान, घुमाव, और शीयर कीफ़्रेम OpenShot-विशिष्ट टिप्पणियाँ उपयोग करते"
+" हैं। अन्य संपादक इन्हें अनदेखा कर सकते हैं।"
+
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:47
+#: ../import_export.rst:63
 msgid "Example EDL Output"
 msgstr "EDL आउटपुट का उदाहरण"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:49
+#: ../import_export.rst:65
 msgid ""
-"OpenShot follows the CMX 3600 layout for event lines and uses comment lines "
-"(`* ...`) to carry keyframes. CMX 3600 does not define units or "
-"interpolation in comments, so our exporter adds readable values and "
-"interpolation names, and our importer is very forgiving: it accepts units "
-"with or without spaces, mixed case, optional interpolation tokens, and "
-"ignores unknown trailing text/reel tags to maximize compatibility."
+"This example is one track at **24 fps**, with a one-second gap followed by a"
+" two-second video clip with audio. The media file ``clip.mp4`` is beside the"
+" EDL file. OpenShot includes opacity, volume, and transform keyframes as "
+"comment lines; other editors may ignore these extensions."
 msgstr ""
-"OpenShot इवेंट लाइनों के लिए CMX 3600 लेआउट का पालन करता है और कीफ़्रेम ले "
-"जाने के लिए टिप्पणी लाइनों (`* ...`) का उपयोग करता है। CMX 3600 टिप्पणियों "
-"में इकाइयों या इंटरपोलेशन को परिभाषित नहीं करता, इसलिए हमारा एक्सपोर्टर "
-"पठनीय मान और इंटरपोलेशन नाम जोड़ता है, और हमारा इम्पोर्टर बहुत सहनशील है: यह"
-" स्पेस के साथ या बिना स्पेस के, मिश्रित केस, वैकल्पिक इंटरपोलेशन टोकन "
-"स्वीकार करता है, और अधिकतम संगतता के लिए अज्ञात ट्रेलिंग टेक्स्ट/रील टैग्स "
-"को अनदेखा करता है।"
+"यह उदाहरण एक ट्रैक है जो **24 fps** पर है, जिसमें एक सेकंड का अंतराल है "
+"जिसके बाद दो सेकंड का वीडियो क्लिप ऑडियो के साथ है। मीडिया फ़ाइल "
+"``clip.mp4`` EDL फ़ाइल के बगल में है। OpenShot अस्पष्टता, वॉल्यूम, और "
+"ट्रांसफॉर्म कीफ़्रेम को टिप्पणी पंक्तियों के रूप में शामिल करता है; अन्य "
+"संपादक इन एक्सटेंशनों को अनदेखा कर सकते हैं।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:109
+#: ../import_export.rst:84
 msgid "XML (Final Cut Pro format)"
 msgstr "XML (फाइनल कट प्रो प्रारूप)"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:110
+#: ../import_export.rst:85
 msgid ""
-"The following features are supported when importing and exporting an XML "
-"file with OpenShot. This XML format is supported in many video editors (not "
-"just Final Cut Pro). In fact, most commercial video editors have some "
-"support for importing and exporting this same XML format."
+"OpenShot imports and exports legacy Final Cut Pro XML (**xmeml**); export "
+"writes version 4. Choose a compatible legacy XML option in the other editor."
+" Modern Final Cut Pro **FCPXML** (``*.fcpxml``) is a different format and is"
+" not supported. These import/export commands also do not support AAF or "
+"OpenTimelineIO files."
 msgstr ""
-"OpenShot के साथ XML फ़ाइल आयात और निर्यात करते समय निम्नलिखित विशेषताएं "
-"समर्थित हैं। यह XML प्रारूप कई वीडियो संपादकों में समर्थित है (केवल फाइनल कट"
-" प्रो नहीं)। वास्तव में, अधिकांश व्यावसायिक वीडियो संपादक इस समान XML "
-"प्रारूप के आयात और निर्यात का कुछ समर्थन करते हैं।"
+"OpenShot पुरानी Final Cut Pro XML (**xmeml**) को आयात और निर्यात करता है; "
+"निर्यात संस्करण 4 लिखता है। दूसरे संपादक में संगत पुरानी XML विकल्प चुनें। "
+"आधुनिक Final Cut Pro **FCPXML** (``*.fcpxml``) एक अलग फ़ॉर्मेट है और समर्थित"
+" नहीं है। ये आयात/निर्यात कमांड AAF या OpenTimelineIO फ़ाइलों का भी समर्थन "
+"नहीं करते।"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:114
-msgid ""
-"OpenShot uses the legacy Final Cut Pro XML Interchange Format (**xmeml**) "
-"from Final Cut Pro 7. Our exporter writes `<!DOCTYPE xmeml>` projects that "
-"follow the Final Cut Pro XML DTD v1.0, and is compatible with the v4 and v5 "
-"schema versions of that interchange format (the DTDs shipped with Final Cut "
-"Pro 7)."
-msgstr ""
-"OpenShot फाइनल कट प्रो 7 से लेगसी फाइनल कट प्रो XML इंटरचेंज फॉर्मेट "
-"(**xmeml**) का उपयोग करता है। हमारा एक्सपोर्टर `<!DOCTYPE xmeml>` प्रोजेक्ट "
-"लिखता है जो फाइनल कट प्रो XML DTD v1.0 का पालन करता है, और उस इंटरचेंज "
-"फॉर्मेट के v4 और v5 स्कीमा संस्करणों के साथ संगत है (जो फाइनल कट प्रो 7 के "
-"साथ भेजे गए DTDs हैं)।"
-
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:122
+#: ../import_export.rst:93
 msgid "XML Option Name"
 msgstr "XML विकल्प नाम"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:124
+#: ../import_export.rst:95
 msgid "XML Format"
 msgstr "XML प्रारूप"
 
-# Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:124
-msgid ""
-"Final Cut Pro format (but most commercial video editors also support this "
-"format)"
-msgstr ""
-"फाइनल कट प्रो प्रारूप (लेकिन अधिकांश व्यावसायिक वीडियो संपादक भी इस प्रारूप "
-"का समर्थन करते हैं)"
+#: ../import_export.rst:95
+msgid "Legacy Final Cut Pro XML (xmeml), also supported by other editors"
+msgstr "पुरानी Final Cut Pro XML (xmeml), जिसे अन्य संपादक भी समर्थन करते हैं"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:125
+#: ../import_export.rst:96
 msgid "All Tracks"
 msgstr "सभी ट्रैक"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:125
+#: ../import_export.rst:96
 msgid "All video and audio tracks are supported"
 msgstr "सभी वीडियो और ऑडियो ट्रैक समर्थित हैं"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:126
+#: ../import_export.rst:97
 msgid "Edits"
 msgstr "संपादन"
 
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:126
+#: ../import_export.rst:97
 msgid ""
 "All clips on all tracks are supported (video, image, and audio files). "
 "Transitions are not yet supported."
@@ -226,7 +269,98 @@ msgstr ""
 "सभी ट्रैकों पर सभी क्लिप समर्थित हैं (वीडियो, छवि, और ऑडियो फ़ाइलें)। "
 "ट्रांज़िशन अभी समर्थित नहीं हैं।"
 
+#: ../import_export.rst:100
+msgid ""
+"Position, uniform scale, and rotation keyframes are supported. Separate X/Y "
+"scales are combined on export; shear is not transferred."
+msgstr ""
+"स्थिति, समान स्केल, और घुमाव कीफ़्रेम समर्थित हैं। अलग-अलग X/Y स्केल निर्यात"
+" पर संयोजित होते हैं; शीयर स्थानांतरित नहीं किया जाता।"
+
 # Translated with gpt-4.1-mini
-#: ../doc/import_export.rst:132
+#: ../import_export.rst:104
 msgid "Example XML Output (tree view)"
 msgstr "XML आउटपुट का उदाहरण (ट्री व्यू)"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Video editing projects (including tracks, clips, and keyframes) can be "
+#~ "**imported** and **exported** from OpenShot Video Editor in widely supported"
+#~ " formats (**EDL**: Edit Decision Lists, and **XML**: Final Cut Pro format). "
+#~ "For example, if you start editing a video in a different program (Adobe "
+#~ "Premier, Final Cut Pro, etc...), but later need to move all your edits to "
+#~ "OpenShot (or vice versa)."
+#~ msgstr ""
+#~ "वीडियो संपादन परियोजनाओं (जिसमें ट्रैक, क्लिप और कीफ़्रेम शामिल हैं) को "
+#~ "OpenShot Video Editor से व्यापक रूप से समर्थित प्रारूपों में **आयात** और "
+#~ "**निर्यात** किया जा सकता है (**EDL**: एडिट डिसीजन लिस्ट, और **XML**: फाइनल "
+#~ "कट प्रो प्रारूप)। उदाहरण के लिए, यदि आप किसी अन्य प्रोग्राम (Adobe Premier, "
+#~ "Final Cut Pro, आदि) में वीडियो संपादन शुरू करते हैं, लेकिन बाद में अपनी सभी "
+#~ "संपादनों को OpenShot में स्थानांतरित करना चाहते हैं (या इसके विपरीत)।"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Single Track"
+#~ msgstr "एकल ट्रैक"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Only a single track can be imported at a time (this is a limitation of the "
+#~ "EDL format)"
+#~ msgstr ""
+#~ "एक समय में केवल एकल ट्रैक ही आयात किया जा सकता है (यह EDL प्रारूप की एक सीमा"
+#~ " है)"
+
+# Translated with gpt-4.1-mini
+#~ msgid "Only **AX** and **BL** tape names are currently supported in OpenShot"
+#~ msgstr "OpenShot में वर्तमान में केवल **AX** और **BL** टेप नाम समर्थित हैं"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot follows the CMX 3600 layout for event lines and uses comment lines "
+#~ "(`* ...`) to carry keyframes. CMX 3600 does not define units or "
+#~ "interpolation in comments, so our exporter adds readable values and "
+#~ "interpolation names, and our importer is very forgiving: it accepts units "
+#~ "with or without spaces, mixed case, optional interpolation tokens, and "
+#~ "ignores unknown trailing text/reel tags to maximize compatibility."
+#~ msgstr ""
+#~ "OpenShot इवेंट लाइनों के लिए CMX 3600 लेआउट का पालन करता है और कीफ़्रेम ले "
+#~ "जाने के लिए टिप्पणी लाइनों (`* ...`) का उपयोग करता है। CMX 3600 टिप्पणियों "
+#~ "में इकाइयों या इंटरपोलेशन को परिभाषित नहीं करता, इसलिए हमारा एक्सपोर्टर "
+#~ "पठनीय मान और इंटरपोलेशन नाम जोड़ता है, और हमारा इम्पोर्टर बहुत सहनशील है: यह"
+#~ " स्पेस के साथ या बिना स्पेस के, मिश्रित केस, वैकल्पिक इंटरपोलेशन टोकन "
+#~ "स्वीकार करता है, और अधिकतम संगतता के लिए अज्ञात ट्रेलिंग टेक्स्ट/रील टैग्स "
+#~ "को अनदेखा करता है।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "The following features are supported when importing and exporting an XML "
+#~ "file with OpenShot. This XML format is supported in many video editors (not "
+#~ "just Final Cut Pro). In fact, most commercial video editors have some "
+#~ "support for importing and exporting this same XML format."
+#~ msgstr ""
+#~ "OpenShot के साथ XML फ़ाइल आयात और निर्यात करते समय निम्नलिखित विशेषताएं "
+#~ "समर्थित हैं। यह XML प्रारूप कई वीडियो संपादकों में समर्थित है (केवल फाइनल कट"
+#~ " प्रो नहीं)। वास्तव में, अधिकांश व्यावसायिक वीडियो संपादक इस समान XML "
+#~ "प्रारूप के आयात और निर्यात का कुछ समर्थन करते हैं।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "OpenShot uses the legacy Final Cut Pro XML Interchange Format (**xmeml**) "
+#~ "from Final Cut Pro 7. Our exporter writes `<!DOCTYPE xmeml>` projects that "
+#~ "follow the Final Cut Pro XML DTD v1.0, and is compatible with the v4 and v5 "
+#~ "schema versions of that interchange format (the DTDs shipped with Final Cut "
+#~ "Pro 7)."
+#~ msgstr ""
+#~ "OpenShot फाइनल कट प्रो 7 से लेगसी फाइनल कट प्रो XML इंटरचेंज फॉर्मेट "
+#~ "(**xmeml**) का उपयोग करता है। हमारा एक्सपोर्टर `<!DOCTYPE xmeml>` प्रोजेक्ट "
+#~ "लिखता है जो फाइनल कट प्रो XML DTD v1.0 का पालन करता है, और उस इंटरचेंज "
+#~ "फॉर्मेट के v4 और v5 स्कीमा संस्करणों के साथ संगत है (जो फाइनल कट प्रो 7 के "
+#~ "साथ भेजे गए DTDs हैं)।"
+
+# Translated with gpt-4.1-mini
+#~ msgid ""
+#~ "Final Cut Pro format (but most commercial video editors also support this "
+#~ "format)"
+#~ msgstr ""
+#~ "फाइनल कट प्रो प्रारूप (लेकिन अधिकांश व्यावसायिक वीडियो संपादक भी इस प्रारूप "
+#~ "का समर्थन करते हैं)"

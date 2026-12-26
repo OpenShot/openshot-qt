@@ -39,6 +39,7 @@ from qt_api import QSizePolicy, QWidget
 import openshot  # Python module for libopenshot (required video editing module installed separately)
 
 from classes import updates
+from classes.keyframe_editing import is_keyframe_patch
 
 
 def _event_posf(event):
@@ -46,7 +47,7 @@ def _event_posf(event):
         return event.position()
     return QPointF(event.pos())
 from classes.app import get_app
-from classes.query import Clip, Track, Transition, Marker
+from classes.query import Track, Marker
 from classes.logger import log
 
 
@@ -187,6 +188,8 @@ class ZoomSlider(QWidget, updates.UpdateInterface):
         # Ignore changes that don't affect this
         if (action and len(action.key) >= 1 and action.key[0].lower() in ["files", "history", "profile"]) or self.ignore_updates:
             return
+        if action and action.type == "update" and is_keyframe_patch(action.values):
+            return
         # Effect edits cannot change the clip/transition rectangles or markers.
         if action and action.type == "update" and action.key and (
             action.key[0] == "effects"
@@ -220,37 +223,23 @@ class ZoomSlider(QWidget, updates.UpdateInterface):
             preview_top = 2.0
             vertical_factor = max(0.0, self.height() - 4.0) / max(1, len(layers))
 
-            for clip in Clip.filter():
-                position = float(clip.data.get('position', 0.0))
-                duration = max(0.0, float(clip.data.get('end', 0.0)) - float(clip.data.get('start', 0.0)))
-                self.snap_clip_starts.append(position)
-                self.snap_clip_ends.append(position + duration)
-                # Calculate clip geometry (and cache it)
-                clip_x = track.left() + (clip.data.get('position', 0.0) * pixels_per_second)
-                clip_y = preview_top + layers.get(clip.data.get('layer', 0), 0) * vertical_factor
-                clip_width = ((clip.data.get('end', 0.0) - clip.data.get('start', 0.0))
-                              * pixels_per_second)
-                clip_rect = QRectF(clip_x, clip_y, clip_width, 1.0 * vertical_factor)
-                if clip.id in get_app().window.selected_clips:
-                    # selected clip
-                    self.clip_rects_selected.append(clip_rect)
-                else:
-                    # un-selected clip
-                    self.clip_rects.append(clip_rect)
-
-            for clip in Transition.filter():
-                # Calculate clip geometry (and cache it)
-                clip_x = track.left() + (clip.data.get('position', 0.0) * pixels_per_second)
-                clip_y = preview_top + layers.get(clip.data.get('layer', 0), 0) * vertical_factor
-                clip_width = ((clip.data.get('end', 0.0) - clip.data.get('start', 0.0))
-                              * pixels_per_second)
-                clip_rect = QRectF(clip_x, clip_y, clip_width, 1.0 * vertical_factor)
-                if clip.id in get_app().window.selected_transitions:
-                    # selected clip
-                    self.clip_rects_selected.append(clip_rect)
-                else:
-                    # un-selected clip
-                    self.clip_rects.append(clip_rect)
+            # The overview only reads timing and layer. Avoid copying full
+            # readers, keyframes and effects for every item after a move.
+            app = get_app()
+            for collection, selection in (("clips", app.window.selected_clips),
+                                          ("effects", app.window.selected_transitions)):
+                selected = set(selection)
+                for data in app.project.get(collection) or []:
+                    position = float(data.get("position", 0.0))
+                    duration = max(0.0, float(data.get("end", 0.0)) - float(data.get("start", 0.0)))
+                    if collection == "clips":
+                        self.snap_clip_starts.append(position)
+                        self.snap_clip_ends.append(position + duration)
+                    rect = QRectF(track.left() + position * pixels_per_second,
+                                  preview_top + layers.get(data.get("layer", 0), 0) * vertical_factor,
+                                  duration * pixels_per_second, vertical_factor)
+                    target = self.clip_rects_selected if data.get("id") in selected else self.clip_rects
+                    target.append(rect)
 
             for marker in Marker.filter():
                 # Calculate clip geometry (and cache it)
@@ -396,16 +385,18 @@ class ZoomSlider(QWidget, updates.UpdateInterface):
                 painter.drawRect(playhead_rect)
                 painter.restore()
 
-            # Determine if play-head is inside scroll area
-            if get_app().window.preview_thread.player.Mode() == openshot.PLAYBACK_PLAY and self.is_auto_center:
-                if not self.scroll_bar_rect.contains(playhead_rect):
-                    get_app().window.TimelineCenter.emit()
-
         # End painter
         painter.end()
 
+    def _begin_manual_view_change(self):
+        self.is_auto_center = False
+        follow = getattr(self.win.timeline, "hold_playhead_follow_until_visible", None)
+        if follow:
+            follow()
+
     def zoomToTimeline(self):
         """Toggle between zooming to the entire timeline and the previous zoom"""
+        self._begin_manual_view_change()
         # Are we already zoomed complete out?
         if math.isclose(self.scrollbar_position[0], 0.0, abs_tol=1e-9) and math.isclose(self.scrollbar_position[1], 1.0, abs_tol=1e-9):
             # Restore previous zoom
@@ -422,11 +413,11 @@ class ZoomSlider(QWidget, updates.UpdateInterface):
         if event.button() != Qt.LeftButton:
             event.ignore()
             return
-        self.zoomToTimeline()
         # Qt replaces the second press with this event. Keep the release active
         # so it clears the gesture and resumes incoming scrollbar updates.
         self.mouse_pressed = True
         self.mouse_dragging = True  # Prevent mouseReleaseEvent from moving selection
+        self.zoomToTimeline()
         event.accept()
 
     def mousePressEvent(self, event):
@@ -434,6 +425,10 @@ class ZoomSlider(QWidget, updates.UpdateInterface):
         event.accept()
         if event.button() != Qt.LeftButton:
             return
+        # A deferred dock layout can otherwise restore the previous viewport.
+        end_layout_change = getattr(self.win.timeline, "end_properties_layout_change", None)
+        if end_layout_change:
+            end_layout_change()
         self._snap_target = None
         self.press_target = self._hit_target(_event_posf(event))
         self._set_target_cursor(self.press_target)
@@ -452,6 +447,7 @@ class ZoomSlider(QWidget, updates.UpdateInterface):
 
         # Only a click on the background recenters the selection.
         if not self.mouse_dragging and self.press_target == "create":
+            self._begin_manual_view_change()
             # Center the scroll region at the click position (if outside the selection)
             click_pos = self._position_ratio(posf.x())
             selection_width = self.scrollbar_position[1] - self.scrollbar_position[0]
@@ -520,6 +516,7 @@ class ZoomSlider(QWidget, updates.UpdateInterface):
         if self.mouse_pressed and not self.mouse_dragging:
             if abs(self.mouse_position - mouse_pos) < 5:
                 return
+            self._begin_manual_view_change()
             self.mouse_dragging = True
             self.left_handle_dragging = self.press_target == "left"
             self.right_handle_dragging = self.press_target == "right"
@@ -641,7 +638,7 @@ class ZoomSlider(QWidget, updates.UpdateInterface):
         project_duration = self._timeline_duration()
         normalized_scroll_width = self.scrollbar_position[1] - self.scrollbar_position[0]
         scroll_width_seconds = normalized_scroll_width * project_duration
-        tick_pixels = 100
+        tick_pixels = float(get_app().project.get("tick_pixels") or 100.0)
         if self.scrollbar_position[3] > 0.0:
             # Calculate the new zoom factor, based on pixels per tick
             zoom_factor = scroll_width_seconds / (self.scrollbar_position[3] / tick_pixels)
@@ -741,10 +738,10 @@ class ZoomSlider(QWidget, updates.UpdateInterface):
 
     def update_scrollbars(self, new_positions):
         """Consume the current scroll bar positions from the timeline view."""
-        if self.mouse_dragging:
+        if self.mouse_pressed and not self._syncing_backend:
             return
 
-        self.scrollbar_position = new_positions
+        self.scrollbar_position = list(new_positions)
 
         # Check for empty clips rects
         if not self.clip_rects:
@@ -784,6 +781,15 @@ class ZoomSlider(QWidget, updates.UpdateInterface):
     def update_playhead_pos(self, currentFrame):
         """Callback when position is changed"""
         self.current_frame = currentFrame
+
+        # The QWidget timeline manages its own playback following.
+        if self.is_auto_center and not self.mouse_pressed and not hasattr(self.win.timeline, "_apply_external_zoom"):
+            player = self.win.preview_thread.player
+            duration = self._timeline_duration()
+            if player.Mode() == openshot.PLAYBACK_PLAY and player.Speed() != 0 and duration:
+                position = self._playhead_seconds() / duration
+                if not self.scrollbar_position[0] <= position <= self.scrollbar_position[1]:
+                    self.win.TimelineCenter.emit()
 
         # Schedule repaint (non-blocking)
         self.update()

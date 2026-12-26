@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,11 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/index.rst:21
+#: ../index.rst:21
 msgid "OpenShot User Guide"
 msgstr "OpenShot Gebruikershandleiding"
 
-#: ../doc/index.rst:23
+#: ../index.rst:23
 msgid ""
 "OpenShot Video Editor is a free, award-winning, open-source video editor, "
 "available on Linux, Mac, Chrome OS, and Windows. OpenShot can create "
@@ -35,7 +35,7 @@ msgstr ""
 "een rijke set functies."
 
 # Translated with gpt-4.1-mini
-#: ../doc/index.rst:30
+#: ../index.rst:30
 msgid "Table of Contents:"
 msgstr "Inhoudsopgave:"
 
@@ -47,6 +47,6 @@ msgstr "Inhoudsopgave:"
 #~ "rich set of features."
 #~ msgstr ""
 #~ "OpenShot Video Editor is een bekroonde, open-source video-editor, "
-#~ "beschikbaar voor Linux, Mac, Chrome OS en Windows. OpenShot kan verbluffende"
-#~ " video's, films en animaties maken met een gebruiksvriendelijke interface en"
-#~ " een rijke set functies."
+#~ "beschikbaar voor Linux, Mac, Chrome OS en Windows. OpenShot kan "
+#~ "verbluffende video's, films en animaties maken met een "
+#~ "gebruiksvriendelijke interface en een rijke set functies."

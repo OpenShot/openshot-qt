@@ -74,6 +74,8 @@ class EditingService:
     def __init__(self, app, session_id, mode):
         self.app, self.session_id, self.mode = app, session_id, mode
         self.jobs = {}
+        self.optimizations = {}
+        self.optimize_service = None
         self.operations = OrderedDict()
 
     def status(self):
@@ -87,7 +89,7 @@ class EditingService:
     def execute(self, method, params, operation_id=None):
         from .batch import method_name
         method = method_name(method)
-        tracked = isinstance(method, str) and (method in MUTATIONS or method in ('edit.apply', 'edit.bulk', 'project.save', 'project.collect', 'project.open', 'session.close', 'history.undo', 'history.redo', 'export.start', 'export.cancel'))
+        tracked = isinstance(method, str) and (method in MUTATIONS or method in ('edit.apply', 'edit.bulk', 'project.save', 'project.collect', 'project.open', 'session.close', 'history.undo', 'history.redo', 'export.start', 'export.cancel', 'file.optimize', 'file.optimize.cancel'))
         if not tracked:
             return self._execute(method, params)
         operation_id = operation_id or uuid.uuid4().hex
@@ -312,6 +314,8 @@ class EditingService:
         if method == 'session.status':
             return self.status()
         if method == 'session.show':
+            if not self.app.window and self.optimize_service and self.optimize_service._jobs:
+                raise CommandError('busy', 'Cancel or finish active optimization before opening the editor.')
             from .host import show_session
             return show_session(self.app)
         if method == 'session.close':
@@ -344,6 +348,8 @@ class EditingService:
                                 'transitions': len(data.get('effects') or []),
                                 'effects': sum(len(c.get('effects', [])) for c in data.get('clips') or [])})
         if method == 'project.open':
+            if self.optimize_service and self.optimize_service._jobs:
+                raise CommandError('busy', 'Cancel or finish active optimization before opening another project.')
             self.require_clean(p)
             path = existing(p['path'])
             if self.app.window:
@@ -380,6 +386,9 @@ class EditingService:
         if method == 'effect.describe':
             from .catalog import describe_effect
             return describe_effect(p['type'], p.get('property'))
+        if method == 'file.optimize' or method.startswith('file.optimize.'):
+            from .optimizing import command
+            return command(self, method, p)
         if method.startswith('export.'):
             from .render import export_command
             return export_command(self, method.split('.', 1)[1], p)

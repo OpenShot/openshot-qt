@@ -7,7 +7,7 @@
 
  @section LICENSE
 
- Copyright (c) 2008-2018 OpenShot Studios, LLC
+ Copyright (c) 2008-2026 OpenShot Studios, LLC
  (http://www.openshotstudios.com). This file is part of
  OpenShot Video Editor (http://www.openshot.org), an open-source project
  dedicated to delivering high quality video editing and animation solutions
@@ -190,6 +190,10 @@ class UpdateManager:
 
     def save_history(self, project, history_length):
         """Save history to project"""
+        self.update_untracked(["history"], self.export_history(history_length))
+
+    def export_history(self, history_length):
+        """Return detached history without changing the project or revision."""
         redo_list = []
         undo_list = []
 
@@ -197,8 +201,8 @@ class UpdateManager:
         # Ignore any load actions or history update actions
         history_length_int = int(history_length)
         if history_length_int <= 0:
-            self.update_untracked(["history"], {"redo": [], "undo": []})
-            return
+            return {"redo": [], "undo": []}
+
         def complete_transactions(history):
             eligible = [action for action in history
                         if action.type != "load" and action.key and action.key[0] != "history"]
@@ -211,8 +215,7 @@ class UpdateManager:
         redo_list = complete_transactions(self.redoHistory)
         undo_list = complete_transactions(self.actionHistory)
 
-        # Set history data in project
-        self.update_untracked(["history"], {"redo": redo_list, "undo": undo_list})
+        return {"redo": redo_list, "undo": undo_list}
 
     def reset(self):
         """ Reset the UpdateManager, and clear all UpdateActions and History.
@@ -293,6 +296,85 @@ class UpdateManager:
 
         return reverse
 
+    def _replay_clip_moves(self, indexes, actions, *, undo):
+        """Batch only flat timing updates. Structural edits need per-action refreshes."""
+        if len(actions) < 2:
+            return False
+        timeline = getattr(get_app().window, "timeline", None)
+        replay = getattr(timeline, "replay_clip_moves", None)
+        if not callable(replay):
+            return False
+        fields = {"id", "layer", "position", "start", "end", "duration"}
+        for action in actions:
+            if (action.type != "update" or len(action.key) != 2 or action.key[0] != "clips"
+                    or not isinstance(action.key[1], dict) or not action.key[1].get("id")
+                    or not isinstance(action.values, dict) or not isinstance(action.old_values, dict)
+                    or action.values.get("id", action.key[1]["id"]) != action.key[1]["id"]
+                    or action.old_values.get("id", action.key[1]["id"]) != action.key[1]["id"]
+                    or not action.values.keys() <= fields
+                    or not action.values.keys() <= action.old_values.keys()
+                    or not ("position" in action.values or "layer" in action.values)):
+                return False
+
+        source, target = (self.actionHistory, self.redoHistory) if undo else (self.redoHistory, self.actionHistory)
+
+        def steps():
+            for index, history_index in enumerate(reversed(indexes)):
+                yield index
+                original = source.pop(history_index)
+                target.append(original)
+                self.pending_action = None
+                # Undo snapshots contain the whole clip. Replay just the fields
+                # written by this edit, keeping the original history immutable.
+                values = original.old_values if undo else original.values
+                patch = {key: values[key] for key in original.values}
+                key = ["clips", dict(original.key[1])]
+                self.dispatch_action(UpdateAction("update", key, patch, transaction=original.transaction))
+
+        replay(actions[0].transaction, steps(), len(actions))
+        return True
+
+    def _replay_structural_edits(self, indexes, actions, *, undo):
+        """Replay top-level additions/deletions without rebuilding views per item."""
+        if len(actions) < 2:
+            return False
+        app = get_app()
+        run = getattr(app.window, "run_structural_edits", None)
+        if not callable(run):
+            return False
+        collections = set()
+        removed = set()
+        for action in actions:
+            if not action.key or action.key[0] not in ("files", "clips", "effects"):
+                return False
+            collections.add(action.key[0])
+            if action.type == "insert" and len(action.key) == 1:
+                if not isinstance(action.values, dict) or not action.values.get("id"):
+                    return False
+                if undo:
+                    removed.add(action.values["id"])
+            elif action.type == "delete" and len(action.key) == 2 and isinstance(action.key[1], dict):
+                if not action.key[1].get("id"):
+                    return False
+                if not undo:
+                    removed.add(action.key[1]["id"])
+            else:
+                return False
+
+        source, target = (self.actionHistory, self.redoHistory) if undo else (self.redoHistory, self.actionHistory)
+
+        def steps():
+            for index, history_index in enumerate(reversed(indexes)):
+                yield index
+                action = source.pop(history_index)
+                target.append(action)
+                self.pending_action = None
+                # get_reverse_action appends an ID to insert keys. Keep the stored key intact.
+                self.dispatch_action(self.get_reverse_action(action.copy()) if undo else action)
+
+        run(steps(), len(actions), removed, collections, app._tr("Undo") if undo else app._tr("Redo"))
+        return True
+
     def undo(self):
         """ Undo the last UpdateAction (and notify all listeners and watchers).
             Continue until all identical transaction ids have been found. """
@@ -313,6 +395,11 @@ class UpdateManager:
                 if action.transaction == last_transaction
             ]
             last_transactions = [self.actionHistory[i] for i in reversed(transaction_indexes)]
+            if self._replay_structural_edits(transaction_indexes, last_transactions, undo=True):
+                return
+            if self._replay_clip_moves(transaction_indexes, last_transactions, undo=True):
+                return
+
             remove_selection = any(a.type == "insert" for a in last_transactions)
 
             if remove_selection and get_app().window:
@@ -377,6 +464,11 @@ class UpdateManager:
                 if action.transaction == last_transaction
             ]
             last_transactions = [self.redoHistory[i] for i in reversed(transaction_indexes)]
+            if self._replay_structural_edits(transaction_indexes, last_transactions, undo=False):
+                return
+            if self._replay_clip_moves(transaction_indexes, last_transactions, undo=False):
+                return
+
 
             # Iterate through each action in this transaction
             for index, history_index in enumerate(reversed(transaction_indexes)):

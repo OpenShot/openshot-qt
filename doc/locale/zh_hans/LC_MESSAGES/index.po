@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenShot Video Editor 3.4\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-31 15:58-0500\n"
+"POT-Creation-Date: 2026-12-04 22:59-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,22 +18,23 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 # Translated with gpt-4.1-mini
-#: ../doc/index.rst:21
+#: ../index.rst:21
 msgid "OpenShot User Guide"
 msgstr "OpenShot 用户指南"
 
-#: ../doc/index.rst:23
+#: ../index.rst:23
 msgid ""
 "OpenShot Video Editor is a free, award-winning, open-source video editor, "
 "available on Linux, Mac, Chrome OS, and Windows. OpenShot can create "
 "stunning videos, films, and animations with an easy-to-use interface and "
 "rich set of features."
 msgstr ""
-"OpenShot 视频编辑器是一款免费、屡获殊荣的开源视频编辑器，支持 Linux、Mac、Chrome OS 和 Windows。OpenShot "
-"通过易用的界面和丰富的功能集，能够创建令人惊叹的视频、电影和动画。"
+"OpenShot 视频编辑器是一款免费、屡获殊荣的开源视频编辑器，支持 Linux、Mac、"
+"Chrome OS 和 Windows。OpenShot 通过易用的界面和丰富的功能集，能够创建令人惊叹"
+"的视频、电影和动画。"
 
 # Translated with gpt-4.1-mini
-#: ../doc/index.rst:30
+#: ../index.rst:30
 msgid "Table of Contents:"
 msgstr "目录："
 
@@ -44,5 +45,6 @@ msgstr "目录："
 #~ "stunning videos, films, and animations with an easy-to-use interface and "
 #~ "rich set of features."
 #~ msgstr ""
-#~ "OpenShot 视频编辑器是一款屡获殊荣的开源视频编辑软件，支持 Linux、Mac、Chrome OS 和 Windows。OpenShot "
-#~ "通过易用的界面和丰富的功能集，能够创建令人惊叹的视频、电影和动画。"
+#~ "OpenShot 视频编辑器是一款屡获殊荣的开源视频编辑软件，支持 Linux、Mac、"
+#~ "Chrome OS 和 Windows。OpenShot 通过易用的界面和丰富的功能集，能够创建令人"
+#~ "惊叹的视频、电影和动画。"

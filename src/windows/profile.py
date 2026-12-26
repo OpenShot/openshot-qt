@@ -99,7 +99,8 @@ class Profile(QDialog):
                         profile.user_created = True
                     else:
                         profile.user_created = False
-                    if profile.info.description == initial_profile_desc or profile.Key() == initial_profile_desc:
+                    if self.project_profile is None and (
+                            profile.info.description == initial_profile_desc or profile.Key() == initial_profile_desc):
                         self.project_profile = profile
                         self.project_index = len(self.profile_list)
                         self.setWindowTitle(f'{_("Choose Profile")} [{profile.info.description}]')
@@ -121,7 +122,6 @@ class Profile(QDialog):
             self.profileListView.select_profile(model_index)
 
         # Connect signals
-        self.txtProfileFilter.textChanged.connect(self.profileListView.refresh_view)
         self.txtProfileFilter.textChanged.connect(self.profileListView.refresh_view)
         self.profileListView.FilterCountChanged.connect(self.profileCountChanged)
         self.profileListView.doubleClicked.connect(self.profileDoubleClick)

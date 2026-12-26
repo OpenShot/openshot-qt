@@ -25,6 +25,53 @@ Troubleshooting
 If you are experiencing an issue with OpenShot, such as a freeze, crash, or error message, there are many different
 techniques which can be useful for troubleshooting the issue.
 
+.. _gpu_playback_problems_ref:
+
+GPU Playback Problems
+---------------------
+
+If playback shows corrupted images or becomes unstable, try :guilabel:`Edit → Preferences → Performance →
+GPU processing → CPU compatibility mode`, then restart OpenShot. Compare the same clip and effect. You can
+return to :guilabel:`Automatic (Vulkan)` after updating your graphics driver. On computers with multiple GPUs,
+also check :guilabel:`Preferred GPU`. See :ref:`preferences_performance_ref`.
+
+If memory use is high, reduce the preview size or :guilabel:`Cache Limit (MB)` and close other GPU-heavy
+applications. Both system RAM and GPU memory matter; see :ref:`preferences_cache_ref`. When reporting a problem,
+include the processing mode, GPU and driver, and the report from :guilabel:`Help → About OpenShot → Copy Version Info`.
+
+.. _gpu_intel_windows_ref:
+
+Intel Graphics on Windows
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Some videos use CPU decoding for compatibility; GPU effects and other supported tasks can still work.
+See :ref:`gpu_intel_compatibility_ref`.
+
+For green, corrupted, or missing video, or playback crashes:
+
+1. Update your graphics driver through your computer manufacturer or
+   `Intel's driver installer <https://www.intel.com/content/www/us/en/support/articles/000005629/graphics.html>`_.
+2. Leave :guilabel:`Preferred GPU` on :guilabel:`Automatic (recommended)` and restart OpenShot.
+3. If the problem continues, select :guilabel:`CPU compatibility mode`, restart, and try the same video.
+4. When asking for help, include :guilabel:`Help → About OpenShot → Copy Version Info`, your driver version,
+   and whether CPU mode helps. See :ref:`logging_ref`.
+
+.. _gpu_hybrid_graphics_ref:
+
+Laptops and Multiple GPUs
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+On some laptops, Windows uses a different GPU to display OpenShot's window than OpenShot uses to process
+video. This can make **Display** use the CPU even while effects use the GPU.
+
+To try using the same GPU for both:
+
+1. Open Windows :menuselection:`Settings --> System --> Display --> Graphics` and select OpenShot.
+2. Choose the GPU you want to use, then select the same device in OpenShot's :guilabel:`Preferred GPU` setting.
+3. Restart OpenShot and check :ref:`gpu_inspector_ref`.
+
+Direct GPU display also depends on driver support, so CPU display may still be needed.
+
 .. _large_waveform_projects_ref:
 
 Large or Slow Project Files with Audio Waveforms
@@ -69,11 +116,11 @@ A log is a text file that records what OpenShot is doing, along with warnings
 and errors. These files can help the support team understand a problem, even
 when you do not see an error message on screen.
 
-OpenShot keeps two log files in the ``.openshot_qt`` folder inside your home
+OpenShot keeps two main log files in the ``.openshot_qt`` folder inside your home
 folder. On Linux and macOS, this location is written as ``~/.openshot_qt/``.
 The folder may be hidden in your file manager.
 
-.. list-table:: The two log files
+.. list-table:: Main log files
    :header-rows: 1
    :widths: 25 75
 
@@ -88,9 +135,84 @@ The folder may be hidden in your file manager.
        and builds the pictures and sound used in previews and exported videos.
        Detailed engine logging can help investigate playback and export problems.
 
-These files record different parts of the same application. When reporting a
-problem, include both files if available. You do not need to understand every
-line yourself.
+Which logs belong together?
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Each time you open OpenShot, it starts a fresh pair of logs. The two files
+with the same ending belong to the same session.
+
+.. list-table::
+   :header-rows: 1
+
+   * - Session
+     - Editor
+     - Video and audio engine
+   * - Current or most recently closed
+     - ``openshot-qt.log``
+     - ``libopenshot.log``
+   * - One session earlier
+     - ``openshot-qt.log.1``
+     - ``libopenshot.log.1``
+   * - Two sessions earlier
+     - ``openshot-qt.log.2``
+     - ``libopenshot.log.2``
+
+Each launch moves the older pairs up one number. OpenShot keeps up to nine
+previous sessions, replacing the oldest pair (``.9``) on the next launch.
+Debug logs can grow large during a long session. You can delete old logs
+while OpenShot is closed.
+
+.. _crash_reporting_ref:
+
+After a crash
+^^^^^^^^^^^^^
+
+**Reopen OpenShot once.** The logs from the crash are now
+``openshot-qt.log.1`` and ``libopenshot.log.1``. Copy both files to another
+folder before opening OpenShot again so you can find them easily.
+
+OpenShot automatically switches both new logs from the usual **Info** level
+to **Debug**. This adds details about your actions in the editor, video
+playback, and your graphics card.
+
+If OpenShot crashes again, detailed logging continues the next time you
+open it. After you close OpenShot normally, the next launch uses your
+usual settings. You do not need to change any preferences.
+
+If you contact support, describe what you were doing just before the crash.
+Include the saved pair and, if you tried to reproduce the problem, the two
+new logs as well. Review the files for private details, such as file names
+and folder paths, before sharing them.
+
+What are the fault logs?
+^^^^^^^^^^^^^^^^^^^^^^^^
+
+You may also see two temporary files in the log folder. If the usual logs
+stop recording during a crash, OpenShot can still save a **stack trace**
+in these files. A stack trace lists the steps the software was taking when
+it stopped.
+
+* ``python-fault.log`` records details from the editor.
+* ``native-fault.log`` records details from the video engine and other libraries.
+
+When you reopen OpenShot, it copies the contents of each fault log into the matching
+``.log.1`` files and resets the temporary files. It's normal for them to be
+empty. You can usually leave these temporary files alone.
+
+What gets shared?
+^^^^^^^^^^^^^^^^^
+
+You can turn **Send Anonymous Metrics and Errors** on or off in
+**Edit → Preferences → Advanced**. When sharing is on:
+
+* **Sentry** may receive a report the next time you open OpenShot. It can
+  include your OpenShot version, operating system, graphics card and driver,
+  recent actions, and where OpenShot stopped working.
+* **Google Analytics** receives a short error category, whether the error
+  was fatal, and basic version and system information.
+
+Your log files, projects, and media stay on your computer. You can still
+use the logs to troubleshoot a problem with sharing turned off.
 
 Choose which part of OpenShot to log
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -151,13 +273,8 @@ To collect both types of detail together:
    openshot-qt --debug-ui --debug-engine
 
 Repeat the steps that cause the problem, then close OpenShot and collect the
-logs. These arguments do not change your saved preferences. Starting OpenShot
-normally returns to your usual logging settings.
-
-``openshot-qt.log`` starts a new file when it reaches about 25 MB and keeps
-three older copies. ``libopenshot.log`` keeps growing as messages are added.
-After saving any logs you need, you can remove old log files while OpenShot
-is closed.
+logs. These arguments do not change your saved preferences. After a normal exit,
+OpenShot returns to your usual logging settings on the next launch.
 
 Other logging options
 ^^^^^^^^^^^^^^^^^^^^^
@@ -241,8 +358,9 @@ in its file for one launch:
    LIBOPENSHOT_LOG_FILE_LEVEL=debug openshot-qt
 
 If settings overlap, command-line options take priority, followed by environment
-variables, then Preferences, then the normal defaults. Each control only affects
-the output it describes: ``--debug`` does not override the engine preference.
+variables, temporary logging after a crash, Preferences, and the normal
+defaults. Each control only affects the output it describes. For example,
+``--debug`` does not override the engine preference.
 Temporary overrides do not change your saved preferences. Hover over either
 checkbox to see whether another setting is controlling that log file.
 

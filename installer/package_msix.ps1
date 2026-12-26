@@ -262,9 +262,13 @@ if (-not (Test-Administrator)) {
     throw "MSIX packaging requires an elevated/admin Windows runner."
 }
 
-$installerMatches = @(Get-ChildItem -Path "build" -Filter "OpenShot-*-x86_64.exe" -File)
-Assert-SingleArtifact -Artifacts $installerMatches -Description "build\OpenShot-*-x86_64.exe installer"
+$installerRoot = 'build\unsigned'
+$installerMatches = @(Get-ChildItem -Path $installerRoot -Filter "OpenShot-*-x86_64.exe" -File)
+Assert-SingleArtifact -Artifacts $installerMatches -Description "unsigned x64 installer"
 $installerPath = $installerMatches[0].FullName
+if ((Get-AuthenticodeSignature -LiteralPath $installerPath).Status -ne 'NotSigned') {
+    throw "MSIX requires an unsigned installer"
+}
 Write-Information "Using Inno installer: $installerPath"
 
 $toolPackage = Get-AppxPackage Microsoft.MSIXPackagingTool
