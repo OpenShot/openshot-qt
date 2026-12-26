@@ -7,7 +7,6 @@ import unittest
 from unittest.mock import Mock, patch
 from xml.etree import ElementTree
 
-from fontTools.ttLib import TTCollection, TTFont
 from qt_api import QApplication, QFont, QRawFont
 from tests.qt_test_app import get_or_create_app
 from windows import blender_font
@@ -51,27 +50,30 @@ class BlenderFontTests(unittest.TestCase):
             self.assertEqual(picker.font_path(self.folder), path)
             resolve.assert_not_called()
 
-    def test_collection_selects_second_face_and_preserves_unicode_paths(self):
+    def test_round_trip_selected_face_with_unicode_path(self):
         raw = QRawFont(str(FONT), 16)
-        self.assertTrue(raw.isValid())
-        collection = TTCollection()
-        collection.fonts = [TTFont(FONT), TTFont(FONT)]
-        self.addCleanup(collection.close)
-        collection.fonts[0]["name"].setName("Other face", 1, 3, 1, 0x409)
-        path = self.folder / "多言語.TTC"
-        collection.save(str(path))
-        with patch.object(blender_font, "font_files", return_value=[path]):
-            result = blender_font.resolve_font(raw, self.folder)
+        result = blender_font.resolve_font(raw, self.folder)
         self.assertEqual(Path(result).parent, self.folder)
-        with TTFont(result) as selected:
-            self.assertEqual(selected.getTableData("name"), bytes(raw.fontTable("name")))
+        self.assertEqual(blender_font._checksum(Path(result).read_bytes()), 0xb1b0afba)
+        selected = QRawFont(result, 16)
+        self.assertTrue(selected.isValid())
+        for tag in ("name", "cmap", "glyf", "hmtx"):
+            self.assertEqual(selected.fontTable(tag), raw.fontTable(tag))
 
-    def test_skip_unreadable_fonts_and_use_original_single_font(self):
+    def test_collection_faces_remain_distinct(self):
+        picker = blender_font.BlenderFontPicker(str)
+        families = ("Noto Sans CJK JP", "Noto Sans CJK SC")
+        if any(picker.family.findText(f) < 0 for f in families):
+            self.skipTest("Noto CJK collection unavailable")
+        for family in families:
+            picker.family.setCurrentFont(QFont(family))
+            selected = QRawFont(picker.font_path(self.folder), 16)
+            self.assertEqual(selected.familyName(), family)
+
+    def test_invalid_face_and_missing_directory(self):
+        self.assertIsNone(blender_font.resolve_font(QRawFont(), self.folder))
         raw = QRawFont(str(FONT), 16)
-        invalid = self.folder / "bad.otf"
-        invalid.write_bytes(b"invalid")
-        with patch.object(blender_font, "font_files", return_value=[invalid, FONT]):
-            self.assertEqual(blender_font.resolve_font(raw, self.folder), str(FONT))
+        self.assertIsNone(blender_font.resolve_font(raw, self.folder / "missing"))
 
     def test_loader_and_all_text_slots(self):
         bpy = Mock()

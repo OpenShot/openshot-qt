@@ -1,83 +1,79 @@
-"""Resolve the actual face selected by Qt for Blender's file-based font API."""
-import logging
+"""Give Blender the same font face Qt selected, including collection members."""
+from array import array
 import os
 from pathlib import Path
 import struct
-import subprocess
 import sys
 
-from fontTools.ttLib import TTCollection, TTFont, TTLibError
-from qt_api import (QT_VERSION_STR, QComboBox, QFontComboBox, QFontDatabase, QFontInfo, QHBoxLayout,
-                    QPushButton, QRawFont, QStandardPaths, QTemporaryDir, QWidget)
-
-log = logging.getLogger(__name__)
+from qt_api import (QT_VERSION_STR, QComboBox, QFontComboBox, QFontDatabase, QFontInfo,
+                    QHBoxLayout, QPushButton, QRawFont, QTemporaryDir, QWidget)
 
 
-def font_files(raw):
-    """Include fontconfig's custom directories and platform/user font locations."""
-    yield Path(__file__).resolve().parents[1] / "images/fonts/Ubuntu-R.ttf"
-    if sys.platform.startswith("linux"):
-        try:
-            # Check fontconfig's best match first, then verify against Qt below.
-            pattern = "%s:style=%s" % (raw.familyName(), raw.styleName())
-            match = subprocess.check_output(
-                ["fc-match", "--format=%{file}", "--", pattern], timeout=3)
-            if match:
-                yield Path(os.fsdecode(match))
-            output = subprocess.check_output(
-                ["fc-list", "--format=%{file}\\n"], timeout=3)
-            yield from map(Path, os.fsdecode(output).splitlines())
-        except (OSError, subprocess.SubprocessError):
-            pass
-
-    locations = getattr(QStandardPaths, "StandardLocation", QStandardPaths)
-    roots = list(map(Path, QStandardPaths.standardLocations(locations.FontsLocation)))
-    if sys.platform == "win32":
-        roots.append(Path(os.environ.get("WINDIR", r"C:\Windows")) / "Fonts")
-        if os.environ.get("LOCALAPPDATA"):
-            roots.append(Path(os.environ["LOCALAPPDATA"]) / "Microsoft/Windows/Fonts")
-    elif sys.platform == "darwin":
-        roots.extend([Path("/System/Library/Fonts"), Path("/Library/Fonts"),
-                      Path.home() / "Library/Fonts"])
-    else:
-        roots.extend([Path("/usr/share/fonts"), Path("/usr/local/share/fonts"),
-                      Path.home() / ".fonts"])
-    for root in dict.fromkeys(roots):
-        for folder, _, files in os.walk(root):
-            for filename in files:
-                yield Path(folder) / filename
+def _checksum(data):
+    """OpenType sums padded tables as unsigned big-endian words."""
+    words = array("I", data)
+    if sys.byteorder == "little":
+        words.byteswap()
+    return sum(words) & 0xffffffff
 
 
 def resolve_font(raw, folder):
-    """Match OpenType tables directly, independent of translated names and filenames."""
+    """Write Qt's selected outline face as a standalone OpenType file for Blender.
+
+    QRawFont exposes individual tables, not the file or collection index.
+    Rebuild only the directory and checksums, keeping Qt's table data intact.
+    """
     if not raw.isValid():
         return None
-    name = bytes(raw.fontTable("name"))
-    if not name:
+    tags = ("head hhea maxp OS/2 hmtx cmap loca glyf name post cvt fpgm prep gasp "
+            "CFF CFF2 VORG BASE GDEF GPOS GSUB JSTF MATH kern vhea vmtx VVAR "
+            "avar cvar fvar gvar HVAR MVAR STAT").split()
+    tables = {}
+    for tag in tags:
+        tag = tag.ljust(4)  # OpenType tags are four bytes, space-padded.
+        data = bytes(raw.fontTable(tag))
+        if data:
+            tables[tag] = data
+    if not {"head", "hhea", "maxp", "hmtx", "cmap", "name", "post"} <= tables.keys():
         return None
-    seen = set()
-    for path in font_files(raw):
-        suffix = path.suffix.lower()
-        if suffix not in (".ttf", ".otf", ".ttc", ".otc") or path in seen:
-            continue
-        seen.add(path)
-        collection = suffix in (".ttc", ".otc")
-        try:
-            reader = TTCollection if collection else TTFont
-            with path.open("rb") as stream, reader(stream, lazy=True) as source:
-                for face in source.fonts if collection else [source]:
-                    if face.getTableData("name") != name:
-                        continue
-                    if not collection:
-                        return str(path)
-                    # Blender has no face index parameter. Save only the chosen
-                    # face in the title's private render folder.
-                    target = Path(folder) / ("face.otf" if face.sfntVersion == "OTTO" else "face.ttf")
-                    face.save(str(target))
-                    return str(target)
-        except (OSError, TTLibError, KeyError, ValueError, struct.error, AssertionError) as error:
-            log.debug("Skipping font %s: %s", path, error)
-    return None
+    cff = "CFF " in tables or "CFF2" in tables
+    if not cff and not {"glyf", "loca"} <= tables.keys():
+        return None
+
+    # The head checksum is calculated with checkSumAdjustment set to zero.
+    head = tables["head"]
+    if len(head) < 54:
+        return None
+    tables["head"] = head[:8] + bytes(4) + head[12:]
+    count = len(tables)
+    exponent = count.bit_length() - 1
+    span = 16 << exponent
+    header = struct.pack(">4s4H", b"OTTO" if cff else b"\x00\x01\x00\x00",
+                         count, span, exponent, count * 16 - span)
+    directory = bytearray(header)
+    offset = len(header) + count * 16
+    payload = bytearray()
+    total = 0
+    for tag, data in sorted(tables.items()):
+        if tag == "head":
+            adjustment = len(payload) + 8
+        padded = data + bytes(-len(data) % 4)
+        checksum = _checksum(padded)
+        total += checksum
+        directory.extend(struct.pack(">4sIII", tag.encode("ascii"), checksum, offset, len(data)))
+        payload.extend(padded)
+        offset += len(padded)
+    # The OpenType specification requires this checksum for the whole file.
+    correction = (0xB1B0AFBA - total - _checksum(directory)) & 0xffffffff
+    struct.pack_into(">I", payload, adjustment, correction)
+    target = Path(folder) / ("face.otf" if cff else "face.ttf")
+    try:
+        with target.open("wb") as output:
+            output.write(directory)
+            output.write(payload)
+    except OSError:
+        return None
+    return str(target)
 
 
 class BlenderFontPicker(QWidget):

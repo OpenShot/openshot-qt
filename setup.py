@@ -106,7 +106,7 @@ package_data["openshot_qt"] = src_files
 # -------------------------------------
 dist = setup(
     packages=[('openshot_qt')],
-    install_requires=["defusedxml", "fonttools"],
+    install_requires=["defusedxml"],
     package_data=package_data,
     data_files=os_files,
     include_package_data=True,
