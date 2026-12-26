@@ -302,6 +302,10 @@ font = None
 if params["fontname"] != "Bfont":
     # Add font so it's available to Blender
     font = load_font(params["fontname"])
+    if font is None:
+        # Font file could not be loaded; fall back to Blender's default
+        # instead of clearing the text object's font.
+        font = bpy.data.fonts.get("Bfont")
 else:
     # Get default font
     font = bpy.data.fonts["Bfont"]
@@ -320,7 +324,7 @@ for ob in [bpy.data.curves["Text"], bpy.data.curves["Text.001"]]:
     ob.bevel_depth = params["bevel_depth"]
     ob.size = params["text_size"]
     ob.space_character = params["width"]
-    ob.font = font
+    apply_text_font(ob, font)
 
 # Modify the Materials for Text, Lines, and Pins
 color_kfs = [(params["start_frame"], params["diffuse_color"])]

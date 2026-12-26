@@ -108,11 +108,15 @@ font = None
 if params["fontname"] != "Bfont":
     # Add font so it's available to Blender
     font = load_font(params["fontname"])
+    if font is None:
+        # Font file could not be loaded; fall back to Blender's default
+        # instead of clearing the text object's font.
+        font = bpy.data.fonts.get("Bfont")
 else:
     # Get default font
     font = bpy.data.fonts["Bfont"]
 
-text_object.font = font
+apply_text_font(text_object, font)
 
 # Change the material settings (color, alpha, etc...)
 set_material_color("Material.title", params["diffuse_color"], emission_strength=params["strength"])
@@ -129,7 +133,22 @@ def _apply_glare_type(node):
         node.glare_type = params["glare_type"]
         return True
     if hasattr(node, "inputs") and len(node.inputs) > 1 and hasattr(node.inputs[1], "default_value"):
-        node.inputs[1].default_value = params["glare_type"]
+        # Blender 5's compositor glare node takes title-case enum values
+        # ("Ghosts") where older Blender used uppercase ("GHOSTS"),
+        # which is what the template XML still supplies. Without this
+        # mapping the script dies with a TypeError on Blender 5 and no
+        # frame is rendered.
+        glare_types = {
+            "BLOOM": "Bloom",
+            "GHOSTS": "Ghosts",
+            "STREAKS": "Streaks",
+            "FOG_GLOW": "Fog Glow",
+            "SIMPLE_STAR": "Simple Star",
+            "SUN_BEAMS": "Sun Beams",
+            "KERNEL": "Kernel",
+        }
+        node.inputs[1].default_value = glare_types.get(
+            params["glare_type"], params["glare_type"])
         return True
     return False
 

@@ -104,11 +104,15 @@ font = None
 if params["fontname"] != "Bfont":
     # Add font so it's available to Blender
     font = load_font(params["fontname"])
+    if font is None:
+        # Font file could not be loaded; fall back to Blender's default
+        # instead of clearing the text object's font.
+        font = bpy.data.fonts.get("Bfont")
 else:
     # Get default font
     font = bpy.data.fonts["Bfont"]
 
-text_object.font = font
+apply_text_font(text_object, font)
 
 text_object = bpy.data.curves["Text.001"]
 text_object.extrude = params["extrude"]
@@ -118,7 +122,7 @@ text_object.align_x = params["spacemode"]
 text_object.size = params["text_size"]
 text_object.space_character = params["width"]
 
-text_object.font = font
+apply_text_font(text_object, font)
 
 # Change the material settings (color, alpha, etc...)
 material_object = bpy.data.materials["Material.001"]
