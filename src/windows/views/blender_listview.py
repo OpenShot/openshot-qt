@@ -46,7 +46,7 @@ from qt_api import (
     Qt, QObject, pyqtSlot, pyqtSignal, QThread, QTimer, QSize,
 )
 from qt_api import (
-    QApplication, QListView,
+    QApplication, QListView, QMessageBox,
     QComboBox, QDoubleSpinBox, QLabel, QPushButton, QLineEdit, QPlainTextEdit,
 )
 from qt_api import QColor, QImage, QPixmap, QIcon
@@ -58,86 +58,7 @@ from classes.app import get_app
 
 from windows.models.blender_model import BlenderModel
 from windows.color_picker import ColorPicker
-
-
-_system_fonts_cache = None
-
-
-def find_system_fonts():
-    """Return {display_name: font_file_path} for fonts installed on this system.
-
-    Blender's animated-title scripts load the selected font by file path
-    (bpy.ops.font.open(filepath=...)), so the Font Name dropdown must offer
-    paths, not bare font names. A bare name such as "WenQuanYiMicroHei"
-    cannot be opened by Blender, which left non-Latin (e.g. Japanese)
-    titles with no way to select a usable font. The scan is cached, since
-    walking the system font folders on every dialog open is wasteful.
-    """
-    global _system_fonts_cache
-    if _system_fonts_cache is not None:
-        return dict(_system_fonts_cache)
-
-    if sys.platform.startswith("win"):
-        # System fonts, plus per-user fonts (where Windows installs fonts
-        # for the current user by default since Windows 10 1809). Most
-        # Japanese system fonts are .ttc files (Yu Gothic, Meiryo,
-        # MS Gothic, BIZ UD Gothic), so .ttc must be included below --
-        # Blender's own file browser hides .ttc behind its filter, but
-        # bpy.ops.font.open() loads them fine when given the path.
-        font_dirs = [os.path.join(os.environ.get("WINDIR", r"C:\Windows"), "Fonts")]
-        local_app_data = os.environ.get("LOCALAPPDATA")
-        if local_app_data:
-            font_dirs.append(os.path.join(local_app_data, "Microsoft", "Windows", "Fonts"))
-    elif sys.platform == "darwin":
-        # /System/Library/Fonts/Supplemental is covered by the recursive
-        # walk. Japanese system fonts (Hiragino, Yu Gothic/Mincho) are
-        # largely .ttc/.otf here as well.
-        font_dirs = ["/System/Library/Fonts", "/Library/Fonts",
-                     "/Network/Library/Fonts",
-                     os.path.expanduser("~/Library/Fonts")]
-    else:
-        # fontconfig's standard locations on Linux. Noto CJK and other
-        # Japanese fonts are commonly .ttc here too.
-        xdg_data = os.environ.get("XDG_DATA_HOME")
-        if not xdg_data or not os.path.isabs(xdg_data):
-            xdg_data = os.path.expanduser("~/.local/share")
-        font_dirs = ["/usr/share/fonts", "/usr/local/share/fonts",
-                     os.path.join(xdg_data, "fonts"),
-                     os.path.expanduser("~/.fonts")]
-
-    fonts = {}
-    visited_dirs = set()
-    for font_dir in font_dirs:
-        if not os.path.isdir(font_dir):
-            continue
-        for root, dirs, files in os.walk(font_dir, followlinks=True):
-            # Guard against symlink loops and folders reachable twice
-            # (e.g. a font dir that is also a symlink into another one).
-            real_root = os.path.realpath(root)
-            if real_root in visited_dirs:
-                dirs[:] = []
-                continue
-            visited_dirs.add(real_root)
-            dirs.sort()
-            for filename in sorted(files):
-                if filename.startswith("."):
-                    continue
-                if os.path.splitext(filename)[1].lower() not in (".ttf", ".otf", ".ttc", ".otc"):
-                    continue
-                path = os.path.join(root, filename)
-                label = filename
-                if label in fonts and fonts[label] != path:
-                    # Disambiguate identical file names from different folders
-                    label = "%s (%s)" % (filename, os.path.basename(root))
-                unique_label = label
-                suffix = 2
-                while unique_label in fonts and fonts[unique_label] != path:
-                    unique_label = "%s (%d)" % (label, suffix)
-                    suffix += 1
-                fonts.setdefault(unique_label, path)
-
-    _system_fonts_cache = fonts
-    return dict(fonts)
+from windows.blender_font import BlenderFontPicker
 
 
 class BlenderListView(QListView):
@@ -170,6 +91,7 @@ class BlenderListView(QListView):
             return
 
         self._last_selected_index = selected
+        self.font_picker = None
         self.win.clear_effect_controls()
 
         # Assign a new unique id for each template selected
@@ -222,6 +144,10 @@ class BlenderListView(QListView):
                 widget.setPlainText(_(param["default"]).replace("\\n", "\n"))
                 widget.textChanged.connect(functools.partial(self.text_value_changed, widget, param))
 
+            elif param["type"] == "font":
+                self.params["fontname"] = "Bfont"
+                self.font_picker = widget = BlenderFontPicker(_)
+
             elif param["type"] == "dropdown":
                 # add value to dictionary
                 self.params[param["name"]] = param["default"]
@@ -231,14 +157,7 @@ class BlenderListView(QListView):
                 widget.currentIndexChanged.connect(functools.partial(self.dropdown_index_changed, widget, param))
 
                 # Add values to dropdown
-                if param["name"] == "fontname":
-                    # Blender loads fonts by file path, so offer the fonts
-                    # installed on this system (plus Blender's default).
-                    # This is what makes non-Latin titles (e.g. Japanese)
-                    # possible: Bfont has no CJK glyphs.
-                    param["values"] = {"Bfont (Blender Default)": "Bfont"}
-                    param["values"].update(find_system_fonts())
-                elif "project_files" in param["name"]:
+                if "project_files" in param["name"]:
                     # override files dropdown
                     param["values"] = {}
                     for file in File.filter():
@@ -261,18 +180,13 @@ class BlenderListView(QListView):
                         )
 
                 # Add normal values
-                default_index = 0
                 for i, (k, v) in enumerate(sorted(param["values"].items())):
                     # add dropdown item
                     widget.addItem(_(k), v)
 
                     # select dropdown (if default)
                     if v == param["default"]:
-                        default_index = i
-                if param["values"]:
-                    # Selecting the default fires dropdown_index_changed,
-                    # which stores the value (converting it if needed).
-                    widget.setCurrentIndex(default_index)
+                        widget.setCurrentIndex(i)
 
                 if not param["values"]:
                     widget.addItem(_("No Files Found"), "")
@@ -731,6 +645,13 @@ class BlenderListView(QListView):
         if self.win.blender_unavailable:
             return
         self.Cancel()
+        if self.font_picker is not None:
+            path = self.font_picker.font_path(info.USER_PATH)
+            if not path:
+                QMessageBox.warning(self.win, self.app._tr("Font Name"), self.app._tr(
+                    "Unable to locate this font for Blender. Choose another font or reset to Blender Default."))
+                return
+            self.params["fontname"] = path
         self.processing_mode(restore_focus=frame is None)
 
         # Init blender paths
@@ -819,6 +740,7 @@ class BlenderListView(QListView):
         self.project_fps_diff = round(fps_float / 25.0)
 
         # Init dictionary which holds the values to the template parameters
+        self.font_picker = None
         self.params = {}
 
         # Assign a new unique id for each template selected

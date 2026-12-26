@@ -36,7 +36,7 @@ linux:
   script:
     # Keep job dependencies out of the runner's shared Python user directory.
     - export OPENSHOT_CI_PYTHON_DIR="$(mktemp -d "$CI_PROJECT_DIR/.ci-python.XXXXXX")"
-    - python3 -m pip install --target "$OPENSHOT_CI_PYTHON_DIR" dbus-next==0.2.3 defusedxml
+    - python3 -m pip install --target "$OPENSHOT_CI_PYTHON_DIR" dbus-next==0.2.3 defusedxml fonttools
     - export PYTHONPATH="$OPENSHOT_CI_PYTHON_DIR${PYTHONPATH:+:$PYTHONPATH}"
     - "curl -O -J -L --header PRIVATE-TOKEN:$ACCESS_TOKEN http://gitlab.openshot.org/OpenShot/libopenshot/-/jobs/artifacts/$CI_COMMIT_REF_NAME/download?job=linux-builder"
     - if [ ! -f artifacts.zip ]; then
@@ -88,7 +88,7 @@ mac:
     - build/freeze-mac.log
     - build/mac-hardware-package.json
   script:
-    - python3 -m pip install --user defusedxml
+    - python3 -m pip install --user defusedxml fonttools
     - "curl -O -J -L --header PRIVATE-TOKEN:$ACCESS_TOKEN http://gitlab.openshot.org/OpenShot/libopenshot/-/jobs/artifacts/$CI_COMMIT_REF_NAME/download?job=mac-builder"
     - if [ ! -f artifacts.zip ]; then
     -    "curl -O -J -L --header PRIVATE-TOKEN:$ACCESS_TOKEN http://gitlab.openshot.org/OpenShot/libopenshot/-/jobs/artifacts/develop/download?job=mac-builder"
@@ -160,7 +160,7 @@ win-x64:
     - $NewPath = $NewPath + "C:\msys64\mingw64\lib\python" + $PY_ABI + "\;C:\msys64\mingw64\lib\python" + $PY_ABI + "\site-packages\;C:\msys64\mingw64\lib\python" + $PY_ABI + "\site-packages\PyQt5;";
     - $env:Path = $NewPath + $originalPath
     - $env:PYTHONPATH = "$CI_PROJECT_DIR\build\install-x64\python;C:\msys64\mingw64\lib\python" + $PY_ABI + "\site-packages\PyQt5;"
-    - python3 -m pip install --user defusedxml
+    - python3 -m pip install --user defusedxml fonttools
     - $env:OPENSHOT_REQUIRE_INNO_TESTS = "1"
     - python3 -m unittest discover -s src/tests -p 'test_portable*.py' -v; if ($LASTEXITCODE -ne 0) { throw "Portable installer tests failed" }
     - $VERSION=(python3 src/launch.py -V)
@@ -215,7 +215,7 @@ win-x86:
     - $NewPath = $NewPath + "C:\msys64\mingw32\lib\python" + $PY_ABI + "\;C:\msys64\mingw32\lib\python" + $PY_ABI + "\site-packages\;C:\msys64\mingw32\lib\python" + $PY_ABI+ "\site-packages\PyQt5;";
     - $env:Path = $NewPath + $originalPath
     - $env:PYTHONPATH = "$CI_PROJECT_DIR\build\install-x86\python;C:\msys64\mingw32\lib\python" + $PY_ABI + "\site-packages\PyQt5;"
-    - python3 -m pip install --user defusedxml
+    - python3 -m pip install --user defusedxml fonttools
     - $env:OPENSHOT_REQUIRE_INNO_TESTS = "1"
     - python3 -m unittest discover -s src/tests -p 'test_portable*.py' -v; if ($LASTEXITCODE -ne 0) { throw "Portable installer tests failed" }
     - $VERSION=(python3 src/launch.py -V)
@@ -253,7 +253,7 @@ windows:msix:package:
     - powershell.exe -NoProfile -ExecutionPolicy Bypass -File installer\package_msix.ps1
     - $msixPackages = @(Get-ChildItem -Path "build\msix\*.msix" -File -ErrorAction SilentlyContinue)
     - if ($msixPackages.Count -ne 1) { throw "Expected exactly one x64 MSIX package, found $($msixPackages.Count)" }
-    - py -3 -m pip install defusedxml pillow
+    - py -3 -m pip install defusedxml fonttools pillow
     - py -3 -u installer/build_server.py --prepare-msix
   when: on_success
   except:
