@@ -698,6 +698,28 @@ def read_json(value):
     return parse_json(value)
 
 
+def _resolve_batch_paths(commands):
+    # Only literal paths belong to the caller. The session resolves references
+    # and validates malformed entries during preflight.
+    if not isinstance(commands, list):
+        return
+    for entry in commands:
+        if not isinstance(entry, dict) or not isinstance(entry.get('params'), dict):
+            continue
+        if entry.get('method') == 'file.import':
+            key = 'path'
+        elif entry.get('method') == 'transition.add':
+            key = 'mask'
+        else:
+            continue
+        value = entry['params'].get(key)
+        if isinstance(value, str) and value and not Path(value).is_absolute():
+            try:
+                entry['params'][key] = str(Path(value).expanduser().resolve())
+            except RuntimeError as exc:
+                raise CommandError('client_error', str(exc)) from exc
+
+
 def _option_takes_value(parser, option):
     action = parser._option_string_actions.get(option)
     if action is not None:
@@ -819,6 +841,8 @@ def main(argv=None):
                 for key in ('values', 'commands', 'config', 'selection', 'points', 'handles'):
                     if key in params:
                         params[key] = read_json(params[key])
+                if args.method == 'edit.apply':
+                    _resolve_batch_paths(params['commands'])
                 for key in ('path', 'mask', 'output'):
                     if key in params:
                         params[key] = str(Path(params[key]).expanduser().resolve())
