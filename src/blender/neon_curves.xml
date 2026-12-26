@@ -27,16 +27,7 @@
 		<default>0.02</default>
 	</param>
 	
-	<param name="fontname" type="dropdown" title="Font Name" description="">
-		<values>
-			<value name="Bfont" num="Bfont"/>
-			<value name="FreeMono" num="FreeMono"/>
-			<value name="FreeMonoBold" num="FreeMonoBold"/>
-			<value name="FreeSans" num="FreeSans"/>
-			<value name="FreeSansBold" num="FreeSansBold"/>
-			<value name="FreeSansBoldOblique" num="FreeSansBoldOblique"/>
-			<value name="WenQuanYiMicroHei (Unicode)" num="WenQuanYiMicroHei"/>
-		</values>
+	<param name="fontname" type="font" title="Font Name" description="">
 		<default>Bfont</default>
 	</param>
 	

@@ -24,22 +24,6 @@ import bpy
 import json
 
 
-def load_font(font_path):
-    """ Load a new TTF font into Blender, and return the font object """
-    # get the original list of fonts (before we add a new one)
-    original_fonts = bpy.data.fonts.keys()
-
-    # load new font
-    bpy.ops.font.open(filepath=font_path)
-
-    # get the new list of fonts (after we added a new one)
-    for font_name in bpy.data.fonts.keys():
-        if font_name not in original_fonts:
-            return bpy.data.fonts[font_name]
-
-    # no new font was added
-    return None
-
 # Debug Info:
 # ./blender -b test.blend -P demo.py
 # -b = background mode
@@ -98,18 +82,7 @@ text_object.align_x = params["spacemode"]
 text_object.size = params["text_size"]
 text_object.space_character = params["width"]
 
-# Get font object
-font = None
-if params["fontname"] != "Bfont":
-    # Add font so it's available to Blender
-    font = load_font(params["fontname"])
-    if font is None:
-        # Font file could not be loaded; fall back to Blender's default
-        # instead of clearing the text object's font.
-        font = bpy.data.fonts.get("Bfont")
-else:
-    # Get default font
-    font = bpy.data.fonts["Bfont"]
+font = load_font(params["fontname"])
 
 apply_text_font(text_object, font)
 

@@ -11,14 +11,18 @@ def ensure_rgba(color):
     return [color[0], color[1], color[2], 1.0]
 
 
-def apply_text_font(text_data, font):
-    """Set all four font slots (Regular/Bold/Italic/Bold-Italic).
+def load_font(path):
+    """Use Blender's data API so existing fonts work in background renders too."""
+    if path and path != "Bfont":
+        try:
+            return bpy.data.fonts.load(path, check_existing=True)
+        except (RuntimeError, OSError, ValueError) as error:
+            print("Unable to load title font %r: %s" % (path, error))
+    return bpy.data.fonts.get("Bfont")
 
-    Blender draws bold- or italic-flagged characters with the matching
-    slot's font, so setting only the Regular slot would let such
-    characters fall back to Bfont's shape (no CJK glyphs) even when the
-    user selected a Japanese font.
-    """
+
+def apply_text_font(text_data, font):
+    """Use the selected face even for styled characters in the template."""
     if font is None:
         return
     text_data.font = font
