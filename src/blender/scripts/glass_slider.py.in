@@ -139,10 +139,9 @@ bg_mat = keyframe_principled(
 if bg_mat:
     bg_mat.specular_intensity = params["specular_intensity_bg"]
     set_material_color("Background.Material", params["diffuse_color_bg"])
-if bpy.data.materials.get("Background.Material") and bpy.data.materials["Background.Material"].node_tree:
-    bg_nodes = bpy.data.materials["Background.Material"].node_tree.nodes
-    if len(bg_nodes) > 1 and hasattr(bg_nodes[1].inputs[18], "default_value"):
-        bg_nodes[1].inputs[18].default_value = params["alpha_bg"]
+    alpha = _input_socket(_get_principled_node(bg_mat), "Alpha")
+    if alpha is not None:
+        alpha.default_value = params["alpha_bg"]
 
 # ADJUST STARTING POSITION (Keyframes)
 text_action = bpy.data.actions.get("TextAction")

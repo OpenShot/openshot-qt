@@ -59,7 +59,7 @@ def createExplodeTxt(title, particle_number, extrude, bevel_depth, spacemode,
 
     # create text
     bpy.ops.object.text_add(
-        radius=1.0, enter_editmode=False, align='WORLD',
+        enter_editmode=False, align='WORLD',
         location=(0.0, 0.0, 0.0), rotation=(pi / 2, 0.0, 0.0)
     )
     Text = acquireAndName('Text')
