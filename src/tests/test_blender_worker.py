@@ -1,4 +1,5 @@
 """Exercise Blender worker failures and cancellation with real child processes."""
+from functools import partial
 import os
 from pathlib import Path
 import subprocess  # nosec B404 - Controlled child-process fixtures and timeout assertions.
@@ -9,10 +10,39 @@ import types
 import unittest
 from unittest.mock import Mock, patch
 
-from qt_api import QThread, QTimer, Qt
+from qt_api import QLineEdit, QPlainTextEdit, QThread, QTimer, Qt
 from windows.views.blender_listview import Worker, BlenderListView
 from tests.qt_test_app import get_or_create_app
 from tests.test_project_data import DummyApp, ensure_app_state
+
+
+class BlenderTitleTextTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.app, _ = get_or_create_app(DummyApp)
+
+    def test_clear_and_replace_title_text(self):
+        for editor, name in ((QLineEdit, "sub_title"), (QPlainTextEdit, "title")):
+            with self.subTest(editor=editor.__name__):
+                widget = editor("Default title")
+                view = types.SimpleNamespace(params={name: "Default title"})
+                widget.textChanged.connect(partial(
+                    BlenderListView.text_value_changed, view, widget, {"name": name}))
+
+                widget.clear()
+                self.assertEqual(view.params[name], "")
+                for text in ("日本語", "New title"):
+                    widget.selectAll()
+                    if self.app.platformName() == "offscreen":
+                        self.app.clipboard().setText(text)
+                        widget.paste()
+                    elif editor is QLineEdit:
+                        widget.insert(text)
+                    else:
+                        widget.insertPlainText(text)
+                    self.assertEqual(view.params[name], text)
+                widget.clear()
+                self.assertEqual(view.params[name], "")
 
 
 @unittest.skipIf(os.name == 'nt', 'Executable subprocess fixture uses a POSIX shebang')

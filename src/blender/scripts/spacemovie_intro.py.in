@@ -24,22 +24,6 @@ import bpy
 import json
 
 
-def load_font(font_path):
-    """ Load a new TTF font into Blender, and return the font object """
-    # get the original list of fonts (before we add a new one)
-    original_fonts = bpy.data.fonts.keys()
-
-    # load new font
-    bpy.ops.font.open(filepath=font_path)
-
-    # get the new list of fonts (after we added a new one)
-    for font_name in bpy.data.fonts.keys():
-        if font_name not in original_fonts:
-            return bpy.data.fonts[font_name]
-
-    # no new font was added
-    return None
-
 # Debug Info:
 # ./blender -b test.blend -P demo.py
 # -b = background mode
@@ -96,12 +80,12 @@ except NameError:
     pass
 
 # Modify Text / Curve settings
-#print (bpy.data.curves.keys())
-bpy.data.objects['Alongtimeago'].data.body = params['Alongtimeago']
-bpy.data.objects['Episode'].data.body = params['Episode']
-bpy.data.objects['EpisodeTitle'].data.body = params['EpisodeTitle']
-bpy.data.objects['TitleSpaceMovie'].data.body = params['TitleSpaceMovie']
-bpy.data.objects['MainText'].data.body = params['MainText']
+# Preserve each object's original typeface until the user selects a font.
+font = load_font(params["fontname"]) if params["fontname"] != "Bfont" else None
+for name in ("Alongtimeago", "Episode", "EpisodeTitle", "TitleSpaceMovie", "MainText"):
+    text = bpy.data.objects[name].data
+    text.body = params[name]
+    apply_text_font(text, font)
 
 # Set the render options.  It is important that these are set
 # to the same values as the current OpenShot project.  These

@@ -25,22 +25,6 @@ import json
 from math import pi
 
 
-def load_font(font_path):
-    """ Load a new TTF font into Blender, and return the font object """
-    # get the original list of fonts (before we add a new one)
-    original_fonts = bpy.data.fonts.keys()
-
-    # load new font
-    bpy.ops.font.open(filepath=font_path)
-
-    # get the new list of fonts (after we added a new one)
-    for font_name in bpy.data.fonts.keys():
-        if font_name not in original_fonts:
-            return bpy.data.fonts[font_name]
-
-    # no new font was added
-    return None
-
 def deselect():
     bpy.ops.object.select_all(action='DESELECT')
 
@@ -59,7 +43,7 @@ def createExplodeTxt(title, particle_number, extrude, bevel_depth, spacemode,
 
     # create text
     bpy.ops.object.text_add(
-        radius=1.0, enter_editmode=False, align='WORLD',
+        enter_editmode=False, align='WORLD',
         location=(0.0, 0.0, 0.0), rotation=(pi / 2, 0.0, 0.0)
     )
     Text = acquireAndName('Text')
@@ -69,7 +53,7 @@ def createExplodeTxt(title, particle_number, extrude, bevel_depth, spacemode,
     # text size
     Text.data.size = textsize
     Text.data.space_character = width
-    Text.data.font = font
+    apply_text_font(Text.data, font)
     # centering text
     Text.data.align_x = spacemode
     # extrude text
@@ -197,14 +181,7 @@ try:
 except NameError:
     pass
 
-# Get font object
-font = None
-if params["fontname"] != "Bfont":
-    # Add font so it's available to Blender
-    font = load_font(params["fontname"])
-else:
-    # Get default font
-    font = bpy.data.fonts["Bfont"]
+font = load_font(params["fontname"])
 
 createExplodeTxt(
     params["title"], int(params["particle_number"]), params["extrude"],
