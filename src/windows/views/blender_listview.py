@@ -220,16 +220,10 @@ class BlenderListView(QListView):
         log.info('Animation param %s set to %s' % (param["name"], value))
 
     def text_value_changed(self, widget, param, value=None):
-        try:
-            # Attempt to load value from QPlainTextEdit (i.e. multi-line)
-            if not value:
-                value = widget.toPlainText()
-        except Exception:
-            log.debug('Failed to read plain text value from widget')
-            return
+        # QPlainTextEdit emits no argument. QLineEdit sends "" when cleared.
+        if value is None:
+            value = widget.toPlainText()
         self.params[param["name"]] = value
-        # XXX: This will log every individual KEYPRESS in the text field.
-        # log.info('Animation param %s set to %s' % (param["name"], value))
 
     def dropdown_index_changed(self, widget, param, index):
         value = widget.itemData(index)
