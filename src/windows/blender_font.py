@@ -5,7 +5,7 @@ import struct
 
 from classes.blender_font_fallback import standalone_face
 from qt_api import (QT_VERSION_STR, QComboBox, QFont, QFontComboBox, QFontDatabase, QFontInfo,
-                    QHBoxLayout, QPushButton, QRawFont, QTemporaryDir, QWidget)
+                    QGridLayout, QPushButton, QRawFont, QSizePolicy, QTemporaryDir, QWidget)
 
 
 def _original_font(raw):
@@ -70,21 +70,22 @@ class BlenderFontPicker(QWidget):
 
     def __init__(self, _, parent=None):
         super().__init__(parent)
-        layout = QHBoxLayout(self)
+        layout = QGridLayout(self)
         layout.setContentsMargins(0, 0, 0, 0)
         self.family = QFontComboBox()
-        self.family.setMinimumContentsLength(12)
-        policies = getattr(QComboBox, "SizeAdjustPolicy", QComboBox)
-        self.family.setSizeAdjustPolicy(policies.AdjustToMinimumContentsLengthWithIcon)
         self.style_box = QComboBox()
+        # Long family and style names must not widen the entire settings form.
+        for combo in (self.family, self.style_box):
+            combo.setSizePolicy(QSizePolicy.Ignored, QSizePolicy.Fixed)
         self.variable_labels = (_("Default"), _("Default Italic"))
         self.reset_button = QPushButton(_("Reset"))
         self.reset_button.setAutoDefault(False)
         self.family.lineEdit().setPlaceholderText(_("Blender Default"))
         self.style_box.setAccessibleName(_("Font Style"))
-        layout.addWidget(self.family, 1)
-        layout.addWidget(self.style_box)
-        layout.addWidget(self.reset_button)
+        layout.setColumnStretch(0, 1)
+        layout.addWidget(self.family, 0, 0, 1, 2)
+        layout.addWidget(self.style_box, 1, 0)
+        layout.addWidget(self.reset_button, 1, 1)
         self.db = QFontDatabase() if QT_VERSION_STR.startswith("5.") else QFontDatabase
         self._temp = None
         self.family.currentFontChanged.connect(self.update_styles)
@@ -118,7 +119,8 @@ class BlenderFontPicker(QWidget):
     def update_styles(self, *args):
         self.style_box.clear()
         family = self.family.currentText().strip()
-        self.reset_button.setEnabled(bool(family))
+        self.reset_button.setVisible(bool(family))
+        self.style_box.setVisible(bool(family))
         if family:
             styles, preferred = self._styles(family)
             for label, style in styles.items():

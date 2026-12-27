@@ -9,7 +9,7 @@ from unittest.mock import Mock, patch
 from xml.etree import ElementTree
 
 from classes.blender_font_fallback import _checksum
-from qt_api import QApplication, QFont, QRawFont
+from qt_api import QApplication, QFont, QFormLayout, QRawFont, QScrollArea, QWidget
 from tests.qt_test_app import get_or_create_app
 from windows import blender_font
 
@@ -33,9 +33,34 @@ class BlenderFontTests(unittest.TestCase):
         self.assertEqual(picker.font_path(self.folder), "Bfont")
         self.assertGreater(picker.family.count(), 0)
         picker.family.setCurrentIndex(0)
-        self.assertTrue(picker.reset_button.isEnabled())
+        self.assertFalse(picker.reset_button.isHidden())
         picker.reset_button.click()
         self.assertEqual(picker.font_path(self.folder), "Bfont")
+
+    def test_narrow_settings_form_keeps_font_controls_in_view(self):
+        area = QScrollArea()
+        self.addCleanup(area.close)
+        area.setWidgetResizable(True)
+        form = QWidget()
+        area.setWidget(form)
+        layout = QFormLayout(form)
+        picker = blender_font.BlenderFontPicker(str)
+        layout.addRow("Font Name", picker)
+        area.resize(320, 180)
+        area.show()
+        self.app.processEvents()
+        self.assertTrue(picker.style_box.isHidden())
+        self.assertTrue(picker.reset_button.isHidden())
+        picker.family.setCurrentIndex(0)
+        picker.style_box.addItem("Extra Condensed Semi Bold Italic")
+        for _ in range(3):
+            self.app.processEvents()
+        self.assertEqual(area.horizontalScrollBar().maximum(), 0)
+        self.assertGreater(picker.style_box.y(), picker.family.geometry().bottom())
+        self.assertLess(picker.reset_button.geometry().right(), picker.width())
+        picker.reset_button.click()
+        self.assertTrue(picker.style_box.isHidden())
+        self.assertTrue(picker.reset_button.isHidden())
 
     def test_installed_family_resolves_and_is_cached(self):
         picker = blender_font.BlenderFontPicker(str)
