@@ -1,76 +1,65 @@
 """Give Blender the same font face Qt selected, including collection members."""
-from array import array
 import os
 from pathlib import Path
 import struct
-import sys
 
-from qt_api import (QT_VERSION_STR, QComboBox, QFontComboBox, QFontDatabase, QFontInfo,
+from classes.blender_font_fallback import standalone_face
+from qt_api import (QT_VERSION_STR, QComboBox, QFont, QFontComboBox, QFontDatabase, QFontInfo,
                     QHBoxLayout, QPushButton, QRawFont, QTemporaryDir, QWidget)
 
 
-def _checksum(data):
-    """OpenType sums padded tables as unsigned big-endian words."""
-    words = array("I", data)
-    if sys.byteorder == "little":
-        words.byteswap()
-    return sum(words) & 0xffffffff
+def _original_font(raw):
+    """Some Qt backends return the whole file for a zero tag."""
+    tag = QFont.Tag() if hasattr(QFont, "Tag") else "\0" * 4
+    try:
+        data = bytes(raw.fontTable(tag))
+    except (TypeError, ValueError):
+        return None
+    if len(data) < 12:
+        return None
+    if data[:4] in (b"OTTO", b"\x00\x01\x00\x00", b"true"):
+        return data
+    if data[:4] != b"ttcf":
+        return None
+
+    # Blender reads the first face. Swap only the two directory offsets,
+    # leaving every table (including shared glyph data) in its original place.
+    name = bytes(raw.fontTable("name"))
+    if not name:
+        return None
+    try:
+        count, first = struct.unpack_from(">II", data, 8)
+        if 12 + count * 4 > len(data):
+            return None
+        for index in range(count):
+            slot = 12 + index * 4
+            offset, = struct.unpack_from(">I", data, slot)
+            size, = struct.unpack_from(">H", data, offset + 4)
+            for pos in range(offset + 12, offset + 12 + size * 16, 16):
+                tag, _, start, length = struct.unpack_from(">4sIII", data, pos)
+                if tag == b"name" and length == len(name) and data.startswith(name, start):
+                    if index == 0:
+                        return data
+                    result = bytearray(data)
+                    struct.pack_into(">I", result, 12, offset)
+                    struct.pack_into(">I", result, slot, first)
+                    return result
+    except struct.error:
+        return None
+    return None
 
 
 def resolve_font(raw, folder):
-    """Write Qt's selected outline face as a standalone OpenType file for Blender.
-
-    QRawFont exposes individual tables, not the file or collection index.
-    Rebuild only the directory and checksums, keeping Qt's table data intact.
-    """
+    """Give Blender a local file for the physical face selected in Qt."""
     if not raw.isValid():
         return None
-    tags = ("head hhea maxp OS/2 hmtx cmap loca glyf name post cvt fpgm prep gasp "
-            "CFF CFF2 VORG BASE GDEF GPOS GSUB JSTF MATH kern vhea vmtx VVAR "
-            "avar cvar fvar gvar HVAR MVAR STAT").split()
-    tables = {}
-    for tag in tags:
-        tag = tag.ljust(4)  # OpenType tags are four bytes, space-padded.
-        data = bytes(raw.fontTable(tag))
-        if data:
-            tables[tag] = data
-    if not {"head", "hhea", "maxp", "hmtx", "cmap", "name", "post"} <= tables.keys():
+    data = _original_font(raw) or standalone_face(raw)
+    if not data:
         return None
-    cff = "CFF " in tables or "CFF2" in tables
-    if not cff and not {"glyf", "loca"} <= tables.keys():
-        return None
-
-    # The head checksum is calculated with checkSumAdjustment set to zero.
-    head = tables["head"]
-    if len(head) < 54:
-        return None
-    tables["head"] = head[:8] + bytes(4) + head[12:]
-    count = len(tables)
-    exponent = count.bit_length() - 1
-    span = 16 << exponent
-    header = struct.pack(">4s4H", b"OTTO" if cff else b"\x00\x01\x00\x00",
-                         count, span, exponent, count * 16 - span)
-    directory = bytearray(header)
-    offset = len(header) + count * 16
-    payload = bytearray()
-    total = 0
-    for tag, data in sorted(tables.items()):
-        if tag == "head":
-            adjustment = len(payload) + 8
-        padded = data + bytes(-len(data) % 4)
-        checksum = _checksum(padded)
-        total += checksum
-        directory.extend(struct.pack(">4sIII", tag.encode("ascii"), checksum, offset, len(data)))
-        payload.extend(padded)
-        offset += len(padded)
-    # The OpenType specification requires this checksum for the whole file.
-    correction = (0xB1B0AFBA - total - _checksum(directory)) & 0xffffffff
-    struct.pack_into(">I", payload, adjustment, correction)
-    target = Path(folder) / ("face.otf" if cff else "face.ttf")
+    suffix = {b"ttcf": ".ttc", b"OTTO": ".otf"}.get(bytes(data[:4]), ".ttf")
+    target = Path(folder) / ("face" + suffix)
     try:
-        with target.open("wb") as output:
-            output.write(directory)
-            output.write(payload)
+        target.write_bytes(data)
     except OSError:
         return None
     return str(target)
@@ -88,6 +77,7 @@ class BlenderFontPicker(QWidget):
         policies = getattr(QComboBox, "SizeAdjustPolicy", QComboBox)
         self.family.setSizeAdjustPolicy(policies.AdjustToMinimumContentsLengthWithIcon)
         self.style_box = QComboBox()
+        self.variable_labels = (_("Default"), _("Default Italic"))
         self.reset_button = QPushButton(_("Reset"))
         self.reset_button.setAutoDefault(False)
         self.family.lineEdit().setPlaceholderText(_("Blender Default"))
@@ -106,14 +96,39 @@ class BlenderFontPicker(QWidget):
         self.family.clearEditText()
         self.update_styles()
 
+    def _styles(self, family):
+        """Map each renderable label to the corresponding Qt style."""
+        styles = {}
+        preferred = QFontInfo(self.family.currentFont()).styleName()
+        for style in self.db.styles(family):
+            raw = QRawFont.fromFont(self.db.font(family, style, 12))
+            if not raw.isValid():
+                continue
+            label = style
+            if not raw.fontTable("fvar").isEmpty():
+                # Blender only renders default variation coordinates. Use the
+                # physical font's macStyle italic bit, not Qt's requested axes.
+                head = bytes(raw.fontTable("head"))
+                italic = len(head) >= 46 and bool(head[45] & 2)
+                label = self.variable_labels[italic]
+            if label not in styles or style == preferred:
+                styles[label] = style
+        return styles, preferred
+
     def update_styles(self, *args):
         self.style_box.clear()
         family = self.family.currentText().strip()
-        self.style_box.setEnabled(bool(family))
         self.reset_button.setEnabled(bool(family))
         if family:
-            self.style_box.addItems(self.db.styles(family))
-            self.style_box.setCurrentText(QFontInfo(self.family.currentFont()).styleName())
+            styles, preferred = self._styles(family)
+            for label, style in styles.items():
+                self.style_box.addItem(label, style)
+            index = self.style_box.findData(preferred)
+            if index < 0:
+                index = self.style_box.findText(self.variable_labels[0])
+            if index >= 0:
+                self.style_box.setCurrentIndex(index)
+        self.style_box.setEnabled(self.style_box.count() > 1)
         self._selected = None
 
     def font_path(self, cache_dir):
@@ -122,7 +137,7 @@ class BlenderFontPicker(QWidget):
             return "Bfont"
         if self.family.findText(family) < 0:
             return None
-        style = self.style_box.currentText()
+        style = self.style_box.currentData() or ""
         key = (family, style)
         if self._selected == key and os.path.isfile(self._path):
             return self._path
