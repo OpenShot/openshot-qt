@@ -189,6 +189,10 @@ CRASH_TEST = False
 LOG_LEVEL_FILE = 'INFO'
 LOG_LEVEL_CONSOLE = 'INFO'
 
+# Largest width or height of a project or export. Matches libopenshot's image
+# size limit and still allows the 16K profiles.
+MAX_FRAME_DIMENSION = 16000
+
 # Sentry.io error & transaction reporting rate (0.0 TO 1.0)
 # 0.0 = no error reporting to Sentry
 # 0.5 = 1/2 of errors reported to Sentry

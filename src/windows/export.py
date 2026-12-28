@@ -209,6 +209,9 @@ class Export(QDialog):
 
         self.txtFrameRateNum.setMaximum(MAX_FPS_SPINBOX_VALUE)
         self.txtFrameRateDen.setMaximum(MAX_FPS_SPINBOX_VALUE)
+        # libopenshot does not build images larger than this
+        self.txtWidth.setMaximum(info.MAX_FRAME_DIMENSION)
+        self.txtHeight.setMaximum(info.MAX_FRAME_DIMENSION)
 
         # Connect signals
         self.btnBrowse.clicked.connect(functools.partial(self.btnBrowse_clicked))

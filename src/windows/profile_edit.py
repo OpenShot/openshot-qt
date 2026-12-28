@@ -88,6 +88,9 @@ class EditProfileDialog(QDialog):
         self.cboSpherical.addItem(_('No'))
 
         self.txtProfileName.setText(self.profile.info.description)
+        # libopenshot does not build images larger than this
+        self.txtWidth.setMaximum(info.MAX_FRAME_DIMENSION)
+        self.txtHeight.setMaximum(info.MAX_FRAME_DIMENSION)
         self.txtWidth.setValue(self.profile.info.width)
         self.txtHeight.setValue(self.profile.info.height)
         self.txtAspectRatioNum.setValue(self.profile.info.display_ratio.num)
