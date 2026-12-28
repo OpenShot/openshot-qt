@@ -45,6 +45,26 @@ The examples below use Ubuntu 24.04 LTS with Qt5/PyQt5. For platform-specific de
 * :libopenshot-wiki:`Windows Build Instructions <Windows-Build-Instructions>`
 * :libopenshot-wiki:`Mac Build Instructions <Mac-Build-Instructions>`
 
+Comparing macOS disk image compression
+--------------------------------------
+
+To evaluate a smaller installer, compare copies of the same built DMG without changing the release pipeline:
+
+.. code-block:: sh
+
+   hdiutil convert OpenShot-v4.3.0-x86_64.dmg -format ULMO -o OpenShot-native.dmg
+   dmg-optimizer OpenShot-v4.3.0-x86_64.dmg OpenShot-quick.dmg --quick --jobs 4
+   hdiutil verify OpenShot-quick.dmg
+
+On the official OpenShot v4.3.0 Intel image, the original was 315.53 MB, native ULMO produced 256.52 MB in
+23.47 seconds, and `DMGOptimizer <https://github.com/RightFS/DMGOptimizer>`_ v0.1.1 produced 240.12 MB in
+165.38 seconds. The last result was 23.90% smaller than the official DMG and decoded byte-for-byte to the
+original disk contents on the test Mac.
+
+ULMO requires macOS 10.15 or newer. Before using a recompressed image for a release, verify that it mounts on
+the oldest supported macOS version and sign, notarize, and staple the final image. This comparison does not
+change the default packaging process or add a dependency.
+
 Getting the Latest Source Code
 ------------------------------
 Before we can fix any bugs or add any features, we need to get the source code onto your
