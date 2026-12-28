@@ -1,0 +1,2 @@
+# Preserve the original pickle bytes in legacy project fixtures.
+src/tests/fixtures/legacy/*.osp -text
