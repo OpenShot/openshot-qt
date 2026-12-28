@@ -508,6 +508,15 @@ class ProjectDataStore(JsonDataStore, UpdateInterface):
         """Apply a specific profile to the current project data"""
         log.info("Setting profile to %s" % profile.info.description)
 
+        # A saved or hand-edited profile can be larger than the frame size
+        # limit. Shrink it (keeping its shape) before the project uses it.
+        width, height = info.bounded_frame_size(profile.info.width, profile.info.height)
+        if (width, height) != (profile.info.width, profile.info.height):
+            log.warning("Profile size %sx%s is over the %s pixel limit, using %sx%s",
+                        profile.info.width, profile.info.height, info.MAX_FRAME_DIMENSION, width, height)
+            profile.info.width = width
+            profile.info.height = height
+
         # Update default profile
         self._data["profile_settings"] = json.loads(profile.Json())
         self._data["profile"] = profile.info.description

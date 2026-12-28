@@ -581,9 +581,11 @@ class Export(QDialog):
         # Load profile
         profile = openshot.Profile(selected_profile_path)
 
-        # Load profile settings into advanced editor
-        self.txtWidth.setValue(profile.info.width)
-        self.txtHeight.setValue(profile.info.height)
+        # Load profile settings into advanced editor. An oversized profile is
+        # shrunk on both sides together, so the export keeps its aspect ratio.
+        width, height = info.bounded_frame_size(profile.info.width, profile.info.height)
+        self.txtWidth.setValue(width)
+        self.txtHeight.setValue(height)
         self.txtFrameRateDen.setValue(profile.info.fps.den)
         self.txtFrameRateNum.setValue(profile.info.fps.num)
         self.txtAspectRatioNum.setValue(profile.info.display_ratio.num)

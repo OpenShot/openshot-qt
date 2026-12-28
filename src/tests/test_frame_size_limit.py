@@ -24,6 +24,32 @@ class FrameSizeLimitTests(unittest.TestCase):
                         checked += 1
         self.assertGreater(checked, 0)
 
+    def test_oversized_sizes_shrink_and_keep_their_shape(self):
+        self.assertEqual(info.bounded_frame_size(20000, 10000), (16000, 8000))
+        self.assertEqual(info.bounded_frame_size(10000, 40000), (4000, 16000))
+        # Sizes within the limit, including the 16K profiles, are unchanged
+        self.assertEqual(info.bounded_frame_size(15360, 8640), (15360, 8640))
+        self.assertEqual(info.bounded_frame_size(1920, 1080), (1920, 1080))
+
+    def test_applying_an_oversized_profile_bounds_the_project(self):
+        from classes.project_data import ProjectDataStore
+        profile = openshot.Profile()
+        profile.info.description = "Oversized test profile"
+        profile.info.width = 20000
+        profile.info.height = 10000
+        profile.info.fps = openshot.Fraction(30, 1)
+        profile.info.display_ratio = openshot.Fraction(2, 1)
+        profile.info.pixel_ratio = openshot.Fraction(1, 1)
+
+        store = ProjectDataStore.__new__(ProjectDataStore)
+        store._data = {"clips": [], "effects": [], "markers": []}
+        store.apply_profile(profile)
+
+        self.assertEqual((store._data["width"], store._data["height"]), (16000, 8000))
+        self.assertEqual((store._data["profile_settings"]["width"],
+                          store._data["profile_settings"]["height"]), (16000, 8000))
+        self.assertEqual(store._data["display_ratio"], {"num": 2, "den": 1})
+
     @unittest.skipUnless(hasattr(openshot.Settings.Instance(), "MAX_IMAGE_DIMENSION"),
                          "libopenshot has no image size limit")
     def test_limit_matches_libopenshot(self):
