@@ -247,7 +247,7 @@ Below is a table listing the available titles and their descriptions:
    * - Gray Box 1
      - A simple gray box for highlighting text (one line of text, top-left aligned).
    * - Gray Box 2
-     - A simple gray box for highlighting text (two lins of text, top-left aligned).
+     - A simple gray box for highlighting text (two lines of text, top-left aligned).
    * - Gray Box 3
      - A simple gray box for highlighting text (one line of text, bottom-right aligned).
    * - Gray Box 4
@@ -267,7 +267,7 @@ Below is a table listing the available titles and their descriptions:
    * - Oval 3
      - Another oval design with two-lines of text, one at the top, one at the bottom.
    * - Oval 4
-     - Yet another oval design, with text centered plus refection.
+     - Yet another oval design, with text centered plus reflection.
    * - Post it
      - Mimics a sticky note for annotations or reminders.
    * - Ribbon 1
