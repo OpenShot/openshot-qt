@@ -798,6 +798,8 @@ Applying a batch of edits
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Save the following array as ``edits.json``, replacing the media path and layer number for your project.
+Relative paths in ``file.import`` and ``transition.add`` are resolved from the CLI caller's working
+directory, even when the JSON file or the running session is in a different directory.
 A batch accepts up to 256 ordered mutation commands, using dotted command names such as ``clip.set`` and
 ``effects.add`` (the older ``effect.add`` spelling also works)::
 

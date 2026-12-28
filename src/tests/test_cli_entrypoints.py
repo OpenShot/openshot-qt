@@ -39,6 +39,35 @@ from classes.agent.protocol import CommandError, cli_command
 
 
 class CommonEntryTests(unittest.TestCase):
+    def test_edit_apply_resolves_literal_media_paths_in_the_client(self):
+        from classes.agent import client
+        from cli import main
+
+        absolute = str(Path.cwd() / 'shots' / '..' / 'clip.mp4')
+        commands = [
+            {'method': 'file.import', 'as': 'media', 'params': {'path': 'shots/take 1.mp4'}},
+            {'method': 'transition.add', 'params': {'mask': 'masks/fade.svg', 'layer': 1}},
+            {'method': 'file.import', 'params': {'path': {'$ref': 'media.path'}}},
+            {'method': 'file.import', 'params': {'path': absolute}},
+            {'method': 'clip.set', 'params': {'id': 'shot', 'values': {'title': 'take.mp4'}}},
+        ]
+        with contextlib.redirect_stdout(io.StringIO()), patch.object(client, 'select'), \
+                patch.object(client, 'request', return_value={}) as request:
+            self.assertEqual(main(['edit', 'apply', '--json', json.dumps(commands)]), 0)
+        commands[0]['params']['path'] = str(Path('shots/take 1.mp4').resolve())
+        commands[1]['params']['mask'] = str(Path('masks/fade.svg').resolve())
+        self.assertEqual(request.call_args[0][2]['commands'], commands)
+
+    def test_edit_apply_leaves_invalid_paths_for_session_validation(self):
+        from classes.agent import client
+        from cli import main
+
+        commands = [{'method': 'file.import', 'params': {'path': value}} for value in ('', None, 42)]
+        with contextlib.redirect_stdout(io.StringIO()), patch.object(client, 'select'), \
+                patch.object(client, 'request', return_value={}) as request:
+            self.assertEqual(main(['edit', 'apply', '--json', json.dumps(commands)]), 0)
+        self.assertEqual(request.call_args[0][2]['commands'], commands)
+
     def test_project_destinations_are_resolved_in_the_client(self):
         from classes.agent import client
         from cli import main
