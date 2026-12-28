@@ -344,8 +344,12 @@ def _find_parameter_node(effect_node, parameter_id):
     return None
 
 
-def createEffect(xmldoc, name, node, points, scale, max_frames=None, param_name=None):
-    """Create the XML filter with keyframes"""
+def createEffect(xmldoc, name, node, points, scale, param_name=None):
+    """Create the XML filter with keyframes.
+
+    Both OpenShot and Final Cut Pro XML count keyframes from the start of the source
+    media, not from the trimmed "in" point, so the frame numbers are kept as they are.
+    """
     effectNode = _find_effect_node(node, name)
     if not effectNode:
         return
@@ -363,8 +367,6 @@ def createEffect(xmldoc, name, node, points, scale, max_frames=None, param_name=
         keyframeTime = point.get('co', {}).get('X', 1)
         keyframeValue = point.get('co', {}).get('Y', 1) * scale
         interpolation = point.get('interpolation', openshot.LINEAR)
-        if max_frames is not None:
-            keyframeTime = max(0, min(keyframeTime, max_frames))
         keyframes[keyframeTime] = (keyframeValue, interpolation)
 
     # Loop through Points
@@ -400,7 +402,6 @@ def createCenterEffect(
     gravity,
     scale_x_points,
     scale_y_points,
-    max_frames=None,
 ):
     """Create the Basic Motion center keyframes using project/frame units."""
     effectNode = _find_effect_node(node, "Basic Motion")
@@ -417,8 +418,6 @@ def createCenterEffect(
         for point in points:
             keyframeTime = point.get("co", {}).get("X", 1)
             interpolation = point.get("interpolation", openshot.LINEAR)
-            if max_frames is not None:
-                keyframeTime = max(0, min(keyframeTime, max_frames))
             entry = keyframes.setdefault(keyframeTime, {})
             entry[axis_key] = point.get("co", {}).get("Y", 0.0)
             entry["interp_%s" % axis_key] = interpolation
@@ -433,8 +432,6 @@ def createCenterEffect(
         last_val = sorted_points[0].get("co", {}).get("Y", fallback)
         for p in sorted_points:
             pt_time = p.get("co", {}).get("X", 0)
-            if max_frames is not None:
-                pt_time = max(0, min(pt_time, max_frames))
             if pt_time <= t:
                 last_val = p.get("co", {}).get("Y", fallback)
             else:
@@ -764,7 +761,6 @@ def export_xml():
                         clipNode,
                         clip.data.get("alpha", {}).get("Points", []),
                         100.0,
-                        clip_duration_frames,
                         "opacity",
                     )
                     createCenterEffect(
@@ -780,7 +776,6 @@ def export_xml():
                         gravity,
                         clip.data.get("scale_x", {}).get("Points", []),
                         clip.data.get("scale_y", {}).get("Points", []),
-                        clip_duration_frames,
                     )
                     scale_points = _merge_uniform_scale(
                         clip.data.get("scale_x", {}).get("Points", []),
@@ -792,7 +787,6 @@ def export_xml():
                         clipNode,
                         scale_points,
                         100.0,
-                        clip_duration_frames,
                         "scale",
                     )
                     createEffect(
@@ -801,7 +795,6 @@ def export_xml():
                         clipNode,
                         clip.data.get("rotation", {}).get("Points", []),
                         1.0,
-                        clip_duration_frames,
                         "rotation",
                     )
                 logging_nodes = clipNode.getElementsByTagName("good")
@@ -877,7 +870,7 @@ def export_xml():
                 if track_index_nodes and audioTrackNumber is not None:
                     _set_text(track_index_nodes[0], audioTrackNumber)
 
-                createEffect(xmldoc, "Audio Levels", clipAudioNode, clip.data.get('volume', {}).get('Points', []), 1.0, clip_duration_frames)
+                createEffect(xmldoc, "Audio Levels", clipAudioNode, clip.data.get('volume', {}).get('Points', []), 1.0)
                 logging_nodes = clipAudioNode.getElementsByTagName("good")
                 if logging_nodes:
                     _set_text(logging_nodes[0], "FALSE")

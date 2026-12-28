@@ -527,6 +527,90 @@ class InterchangeImportExportTests(unittest.TestCase):
         self.assertIn("<value>125.0</value>", xml_text)
         self.assertIn("<value>15.0</value>", xml_text)
 
+    def test_fcp_export_keeps_keyframe_positions_of_trimmed_clips(self):
+        linear = self.fcp_exporter.openshot.LINEAR
+
+        def points(values, scale=1.0):
+            return {"Points": [{"co": {"X": x, "Y": y * scale}, "interpolation": linear} for x, y in values]}
+
+        # A 4 second clip with a fade in and a fade out, split in the middle
+        fade = [(1, 0.0), (25, 1.0), (73, 1.0), (97, 0.0)]
+        animated = {
+            "alpha": points(fade),
+            "volume": points(fade),
+            "location_x": points(fade, 0.5),
+            "location_y": points(fade, 0.25),
+            "scale_x": points(fade),
+            "scale_y": points(fade),
+            "rotation": points(fade, 90.0),
+        }
+        with tempfile.TemporaryDirectory() as tmpdir:
+            media_path = os.path.join(tmpdir, "media.mp4")
+            out_path = os.path.join(tmpdir, "out.xml")
+            _FileQuery.reset([_FileRecord("file-1", media_path, media_type="video", duration=4.0)])
+            app = _App(_Project(
+                fps={"num": 24, "den": 1},
+                layers=[{"number": 1, "label": "Main", "lock": False}],
+                width=1280,
+                height=720,
+            ))
+            clips = [
+                _ClipRecord({
+                    "id": clip_id,
+                    "file_id": "file-1",
+                    "title": clip_id,
+                    "position": start,
+                    "start": start,
+                    "end": start + 2.0,
+                    "scale": self.fcp_exporter.openshot.SCALE_FIT,
+                    "gravity": self.fcp_exporter.openshot.GRAVITY_CENTER,
+                    "reader": {"path": media_path, "has_video": True, "has_audio": True},
+                    **animated,
+                })
+                for clip_id, start in (("left", 0.0), ("right", 2.0))
+            ]
+
+            with patch.object(self.fcp_exporter, "get_app", return_value=app), \
+                 patch.object(self.fcp_exporter.QFileDialog, "getSaveFileName", return_value=(out_path, "")), \
+                 patch.object(self.fcp_exporter, "File", _FileQuery), \
+                 patch.object(self.fcp_exporter.Track, "get", return_value=_TrackRecord(number=1)), \
+                 patch.object(self.fcp_exporter.Clip, "filter", side_effect=lambda layer=None: clips), \
+                 patch.object(self.fcp_exporter, "_validate_export"):
+                self.fcp_exporter.export_xml()
+
+            doc = minidom.parse(out_path)
+
+        def text(node, tag):
+            return node.getElementsByTagName(tag)[0].firstChild.nodeValue
+
+        exported = {}
+        for clipitem in doc.getElementsByTagName("clipitem"):
+            for parameter in clipitem.getElementsByTagName("parameter"):
+                keyframes = parameter.getElementsByTagName("keyframe")
+                if keyframes:
+                    exported[clipitem.getAttribute("id"), text(parameter, "parameterid")] = [
+                        (int(text(keyframe, "when")),
+                         float(text(keyframe, "horiz" if keyframe.getElementsByTagName("horiz") else "value")))
+                        for keyframe in keyframes
+                    ]
+        doc.unlink()
+
+        opacity = [(1, 0.0), (25, 100.0), (73, 100.0), (97, 0.0)]
+        center = [(1, 640.0), (25, 1280.0), (73, 1280.0), (97, 640.0)]
+        rotation = [(1, 0.0), (25, 90.0), (73, 90.0), (97, 0.0)]
+        self.assertEqual(exported, {
+            ("left", "opacity"): opacity,
+            ("left", "scale"): opacity,
+            ("left", "center"): center,
+            ("left", "rotation"): rotation,
+            ("left-audio", "level"): fade,
+            ("right", "opacity"): opacity,
+            ("right", "scale"): opacity,
+            ("right", "center"): center,
+            ("right", "rotation"): rotation,
+            ("right-audio", "level"): fade,
+        })
+
 
 if __name__ == "__main__":
     unittest.main()
