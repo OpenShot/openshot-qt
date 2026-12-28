@@ -86,6 +86,8 @@ class SentryMiscTests(unittest.TestCase):
         combo = QComboBox()
         helper = MagicMock()
         profile = Mock()
+        profile.info.width = 1920
+        profile.info.height = 1080
         with patch.object(self.export.openshot, "Profile", return_value=profile) as constructor, \
                 patch.object(self.export, "get_app", return_value=types.SimpleNamespace(_tr=lambda s: s)):
             combo.currentIndexChanged.connect(
