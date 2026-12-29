@@ -26,6 +26,7 @@
  """
 
 import os
+import re
 from operator import itemgetter
 
 from qt_api import QFileDialog
@@ -130,6 +131,19 @@ def _db_to_volume(db_value):
     return max(0.0, min(1.0, linear))
 
 
+def _track_file_name(track_name, used_names):
+    """Return a valid file name part for a track, unique within this export."""
+    safe_name = re.sub(r'[<>:"/\\|?*\x00-\x1f]', "_", track_name)
+    name = safe_name
+    suffix = 2
+    # Compare without case: Windows and macOS file systems usually ignore it
+    while name.lower() in used_names:
+        name = "%s-%s" % (safe_name, suffix)
+        suffix += 1
+    used_names.add(name.lower())
+    return name
+
+
 def export_edl():
     """Export EDL File"""
     app = get_app()
@@ -166,6 +180,7 @@ def export_edl():
 
     all_tracks = get_app().project.get("layers")
     track_count = len(all_tracks)
+    used_names = set()
     for track in reversed(sorted(all_tracks, key=itemgetter('number'))):
         existing_track = Track.get(number=track.get("number"))
         if not existing_track:
@@ -181,7 +196,8 @@ def export_edl():
 
         # Generate EDL File (1 per track - limitation of EDL format)
         # TODO: Improve and move this into its own class
-        with open("%s-%s.edl" % (file_path.replace(".edl", ""), track_name), 'w', encoding="utf8") as f:
+        track_file_name = _track_file_name(track_name, used_names)
+        with open("%s-%s.edl" % (file_path.replace(".edl", ""), track_file_name), 'w', encoding="utf8") as f:
             # Add Header
             f.write("TITLE: %s - %s\n" % (file_name, track_name))
             f.write("FCM: %s\n\n" % ("DROP FRAME" if _is_drop_frame(fps_num, fps_den) else "NON-DROP FRAME"))

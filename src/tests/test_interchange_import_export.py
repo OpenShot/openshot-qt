@@ -370,6 +370,52 @@ class InterchangeImportExportTests(unittest.TestCase):
         self.assertIn("* AUDIO LEVEL AT 00:00:00:00 IS -6.02 DB HOLD", exported)
         self.assertIn("* SCALE X AT 00:00:00:00 IS 125% LINEAR", exported)
 
+    def _export_edl_tracks(self, directory, labels):
+        """Export one clip per track, and return the text of each exported file."""
+        layers = [{"number": number, "label": label} for number, label in enumerate(labels, 1)]
+        app = _App(_Project(layers=layers))
+
+        def clips_on_layer(layer=None):
+            return [_ClipRecord({
+                "title": "Clip %s" % layer,
+                "position": 0.0,
+                "start": 0.0,
+                "end": 1.0,
+                "reader": {"path": "", "has_video": True},
+            })]
+
+        with patch.object(self.edl_exporter, "get_app", return_value=app), \
+             patch.object(self.edl_exporter.QFileDialog, "getSaveFileName",
+                          return_value=(os.path.join(directory, "out.edl"), "")), \
+             patch.object(self.edl_exporter, "File", _FileQuery), \
+             patch.object(self.edl_exporter.Track, "get", return_value=_TrackRecord(number=1)), \
+             patch.object(self.edl_exporter.Clip, "filter", side_effect=clips_on_layer):
+            self.edl_exporter.export_edl()
+
+        exported = {}
+        for name in os.listdir(directory):
+            with open(os.path.join(directory, name), "r", encoding="utf-8") as handle:
+                exported[name] = handle.read()
+        return exported
+
+    def test_edl_export_keeps_tracks_with_the_same_label(self):
+        # import_edl() labels every imported track "EDL Import"
+        with tempfile.TemporaryDirectory() as tmpdir:
+            exported = self._export_edl_tracks(tmpdir, ["EDL Import", "edl import", "EDL Import"])
+
+        self.assertEqual(
+            sorted(exported), ["out-EDL Import-3.edl", "out-EDL Import.edl", "out-edl import-2.edl"])
+        self.assertIn("FROM CLIP NAME: Clip 3", exported["out-EDL Import.edl"])
+        self.assertIn("FROM CLIP NAME: Clip 2", exported["out-edl import-2.edl"])
+        self.assertIn("FROM CLIP NAME: Clip 1", exported["out-EDL Import-3.edl"])
+
+    def test_edl_export_accepts_track_labels_with_path_characters(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            exported = self._export_edl_tracks(tmpdir, ["Music/SFX: 1"])
+
+        self.assertEqual(list(exported), ["out-Music_SFX_ 1.edl"])
+        self.assertIn("TITLE: out - Music/SFX: 1", exported["out-Music_SFX_ 1.edl"])
+
     def test_fcp_import_audio_only_clip_uses_svg_thumbnail_and_imports_volume(self):
         with tempfile.TemporaryDirectory() as tmpdir:
             audio_path = os.path.join(tmpdir, "audio.wav")
