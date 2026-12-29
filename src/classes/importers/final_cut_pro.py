@@ -282,7 +282,9 @@ def import_xml():
     file_lookup = {}
     for file_element in xmldoc.getElementsByTagName("file"):
         file_id = file_element.getAttribute("id")
-        if file_id:
+        # Do not overwrite the definition with a later <file id="..."/> reference.
+        path_nodes = file_element.getElementsByTagName("pathurl")
+        if file_id and path_nodes and _node_text_content(path_nodes[0]):
             file_lookup[file_id] = file_element
 
     # Get video tracks
