@@ -458,6 +458,35 @@ class InterchangeImportExportTests(unittest.TestCase):
         self.assertEqual(clip_data["rotation"]["Points"][0]["co"], {"X": 12, "Y": 15.0})
         self.assertEqual(clip_data["rotation"]["Points"][0]["interpolation"], self.fcp_importer.openshot.CONSTANT)
 
+    def test_fcp_import_resolves_shared_file_before_and_after_its_definition(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            video_path = os.path.join(tmpdir, "My Clip.mov")
+            xml_path = os.path.join(tmpdir, "shared.xml")
+            with open(xml_path, "w", encoding="utf-8") as handle:
+                handle.write("""<xmeml version="4"><sequence><media><video><track>
+<clipitem id="v1"><name>First</name><start>0</start><end>24</end><in>0</in><out>24</out>
+<file id="f1"/></clipitem>
+<clipitem id="v2"><name>Second</name><start>24</start><end>48</end><in>48</in><out>72</out>
+<file id="f1"><pathurl>My%20Clip.mov</pathurl></file></clipitem>
+<clipitem id="v3"><name>Third</name><start>48</start><end>72</end><in>24</in><out>48</out>
+<file id="f1"/></clipitem>
+</track></video></media></sequence></xmeml>""")
+
+            _FileQuery.reset([_FileRecord("video-file", video_path)])
+            with patch.object(self.fcp_importer, "get_app", return_value=_App()), \
+                 patch.object(self.fcp_importer.QFileDialog, "getOpenFileName", return_value=(xml_path, "")), \
+                 patch.object(self.fcp_importer, "find_missing_file", side_effect=lambda path: (path, False, False)), \
+                 patch.object(self.fcp_importer, "File", _FileQuery), \
+                 patch.object(self.fcp_importer, "Track", _TrackRecord), \
+                 patch.object(self.fcp_importer, "Clip", _ClipRecord), \
+                 patch.object(self.fcp_importer.openshot, "Clip", _OpenShotClip):
+                self.fcp_importer.import_xml()
+
+        clips = [clip.data for clip in _ClipRecord.saved]
+        self.assertEqual([c["file_id"] for c in clips], ["video-file"] * 3)
+        self.assertEqual([c["position"] for c in clips], [0.0, 1.0, 2.0])
+        self.assertEqual([c["start"] for c in clips], [0.0, 2.0, 1.0])
+
     def test_fcp_pathurl_to_path_decodes_file_urls_relative_paths_and_internal_paths(self):
         with tempfile.TemporaryDirectory() as tmpdir:
             self.assertEqual(
