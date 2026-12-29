@@ -1998,7 +1998,10 @@ class TimelineWidgetBase(RazorMixin, QWidget):
         self.update()
 
     def _finalize_drag_preview(self):
-        total = len(self._drag_preview_items)
+        # Another drag event can clear the pending list while the items are
+        # being added, so work from a copy taken now.
+        items = list(self._drag_preview_items)
+        total = len(items)
         if not total:
             self._reset_drag_preview()
             return
@@ -2011,7 +2014,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
 
         def commit():
             nonlocal added
-            for idx, entry in enumerate(self._drag_preview_items):
+            for idx, entry in enumerate(items):
                 yield idx
                 source_id = entry.get("source_id")
                 if source_id is None:
@@ -2053,7 +2056,7 @@ class TimelineWidgetBase(RazorMixin, QWidget):
             result = run_timeline_add(self, commit(), total, drag_transaction_id or previous or str(uuid.uuid4()))
             if not result:
                 return
-            self._select_added_items(self._drag_preview_items[0].get("type", "clip"))
+            self._select_added_items(items[0].get("type", "clip"))
         except Exception as exc:
             log.exception("Timeline drop stopped after adding %s of %s items", added, total)
             error = str(exc)

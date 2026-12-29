@@ -7801,6 +7801,27 @@ class TimelineHelperTests(unittest.TestCase):
         helper.changed.assert_called_once_with(None)
         self.assertEqual(helper.window.IgnoreUpdates.emit.call_count, 2)
 
+    def test_drop_finishes_when_the_pending_list_is_cleared_while_adding(self):
+        module = self.qwidget_base_module
+        app = types.SimpleNamespace(window=None, _tr=lambda s: s, updates=types.SimpleNamespace(actionHistory=[], redoHistory=[], transaction_id=None))
+        helper = MagicMock()
+        helper._drag_preview_items = [{"source_id": str(i), "layer": 3, "type": "clip"} for i in range(3)]
+        helper._drag_payload = {"transaction_id": "drop"}
+
+        def add(*args, **kwargs):
+            # A drag-leave event arriving mid-add resets the preview
+            helper._drag_preview_items = []
+            return {}
+
+        helper.addClip.side_effect = add
+        with patch.object(module, "get_app", return_value=app), \
+                patch("windows.import_progress.get_app", return_value=app), \
+                patch.object(module, "QMessageBox") as dialog:
+            module.TimelineWidgetBase._finalize_drag_preview(helper)
+        self.assertEqual(helper.addClip.call_count, 3)
+        helper._select_added_items.assert_called_once_with("clip")
+        dialog.warning.assert_not_called()
+
     def test_failed_bulk_drop_restores_preview_and_refreshes_partial_result(self):
         module = self.qwidget_base_module
         app = types.SimpleNamespace(window=None, _tr=lambda s: s, updates=types.SimpleNamespace(actionHistory=[], redoHistory=[], transaction_id="outer"))
