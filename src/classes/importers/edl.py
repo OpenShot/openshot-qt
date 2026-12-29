@@ -46,7 +46,9 @@ from windows.views.find_file import find_missing_file
 
 # REGEX expressions to parse lines from EDL file
 title_regex = re.compile(r"TITLE:[ ]+(.*)")
-clips_regex = re.compile(r"(\d{3})[ ]+(.+?)[ ]+(.+?)[ ]+(.+?)[ ]+(.*)[ ]+(.*)[ ]+(.*)[ ]+(.*)")
+# An edit number starts the row. Titles and source paths can also contain
+# numbers followed by enough words to look like an edit.
+clips_regex = re.compile(r"^\s*(\d{3,})[ ]+(.+?)[ ]+(.+?)[ ]+(.+?)[ ]+(.*)[ ]+(.*)[ ]+(.*)[ ]+(.*)")
 clip_name_regex = re.compile(r"[*][ ]+FROM CLIP NAME:[ ]+(.*)")
 source_regex = re.compile(r"[*][ ]+SOURCE FILE:[ ]+(.*)")
 _PERMISSIVE = r"[ ]*;?[ ]*(?:interp[:=])?[ ]*([A-Za-z0-9]+)?(?:.*)?$"

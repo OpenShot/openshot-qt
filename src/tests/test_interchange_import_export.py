@@ -223,6 +223,35 @@ class InterchangeImportExportTests(unittest.TestCase):
         self.assertAlmostEqual(ctx["volume"][0]["value"], self.edl_importer._db_to_volume(-6.0), places=4)
         self.assertAlmostEqual(ctx["scale_x"][0]["value"], 1.25)
 
+    def test_edl_import_keeps_numbered_clip_names_out_of_edit_rows(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            path = os.path.join(tmpdir, "input.edl")
+            name = "2026 A walk in the park with friends.mov"
+            with open(path, "w", encoding="utf-8") as handle:
+                handle.write(
+                    "TITLE: Summer 2026 A walk in the park with friends\n"
+                    "001  AX  V  C  00:00:00:00 00:00:02:00 00:00:00:00 00:00:02:00\n"
+                    "001  AX  A  C  00:00:00:00 00:00:02:00 00:00:00:00 00:00:02:00\n"
+                    f"* FROM CLIP NAME: {name}\n"
+                    f"* SOURCE FILE: {name}\n"
+                    "  1001  AX  V  C  00:00:00:00 00:00:01:00 00:00:02:00 00:00:03:00\n"
+                    "* SOURCE FILE: next.mov\n"
+                )
+
+            with patch.object(self.edl_importer, "get_app", return_value=_App()), \
+                 patch.object(self.edl_importer.QFileDialog, "getOpenFileName", return_value=(path, "")), \
+                 patch.object(self.edl_importer, "Track", _TrackRecord), \
+                 patch.object(self.edl_importer, "create_clip") as create_clip:
+                self.edl_importer.import_edl()
+
+        contexts = [call.args[0] for call in create_clip.call_args_list]
+        self.assertEqual([c["edit_index"] for c in contexts], ["001", "1001"])
+        self.assertEqual(contexts[0]["clip_path"], os.path.join(tmpdir, name))
+        self.assertEqual(contexts[0]["clip_title"], name)
+        self.assertEqual(len(contexts[0]["audio_ctx"]), 1)
+        self.assertEqual(contexts[0]["video_ctx"]["reel"], "AX")
+        self.assertEqual(contexts[1]["clip_path"], os.path.join(tmpdir, "next.mov"))
+
     def test_edl_import_reads_non_ascii_clip_names_as_utf8(self):
         # export_edl() writes UTF-8, so import_edl() must read UTF-8 even when
         # the locale encoding is something else (e.g. cp1252 or cp949 on Windows).
