@@ -129,6 +129,9 @@ def configure_writer(writer, video, audio, mode='video_audio', quality_mode=None
         if video['vcodec'].lower() in ('libx264', 'libx265', 'libvpx-vp9'):
             for name, value in [('g', '48'), ('allow_b_frames', '1'), ('max_b_frames', '3')]:
                 writer.SetOption(openshot.VIDEO_STREAM, name, value)
+        elif video['vcodec'].lower() == 'h264_nvenc':
+            for name, value in [('allow_b_frames', '1'), ('max_b_frames', '2')]:
+                writer.SetOption(openshot.VIDEO_STREAM, name, value)
     for stream, values in [(openshot.VIDEO_STREAM, video_options), (openshot.AUDIO_STREAM, audio_options)]:
         for key, value in (values or {}).items():
             writer.SetOption(stream, key, str(value))
