@@ -513,6 +513,11 @@ class ExportValidator:
                                 _("Use a bit rate (like 8 Mb/s) or a quality (like 23 crf)."), fix, fix))
             return
         number, unit = parsed
+        if unit in ("qp", "cqp") and (settings.get("vcodec") or "").strip() == "h264_nvenc":
+            if not re.fullmatch(r"[0-9]+\s+(?:qp|cqp)", text.strip().lower()) or not 0 <= number <= 51:
+                issues.append(Issue("video_bitrate", ERROR,
+                                    _("NVIDIA H.264 QP must be an integer between 0 and 51.")))
+            return
         if unit in QUALITY_LIMITS:
             if number < 0 or number > QUALITY_LIMITS[unit]:
                 fix = "%d %s" % (min(max(number, 0), QUALITY_LIMITS[unit]), unit)
