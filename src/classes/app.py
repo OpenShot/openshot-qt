@@ -322,6 +322,11 @@ class OpenShotApp(QApplication):
 
         # Connect our exit signals
         self.aboutToQuit.connect(self.cleanup)
+        # Logoff, restart and power-off can end the process before the window
+        # finishes closing. Record it so recovery does not report a crash.
+        session_ending = getattr(self, "commitDataRequest", None)
+        if session_ending is not None:
+            session_ending.connect(lambda *_: log.info("OS session ending"))
 
         # Show the main window using the state restored from saveGeometry().
         self._show_main_window(self.window)

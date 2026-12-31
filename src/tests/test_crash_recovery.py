@@ -162,6 +162,27 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(trace["upload_failures"], 100)
         self.assertEqual(trace["stack"], ["libopenshot.so Timeline::GetFrame + 0x15"])
 
+    def test_shutdown_and_os_session_end_are_separate_from_editing_sessions(self):
+        closing = "INFO main_window: ---------------- Shutting down -----------------\n"
+        cases = (("INFO app: ready\n", None, "no fault recorded"),
+                 (closing, "shutdown", "no fault recorded during shutdown"),
+                 ("INFO app: OS session ending\n" + closing, "os-session-end",
+                  "no fault recorded after OS session end"))
+        for ui, phase, summary in cases:
+            trace = exceptions.evidence("", ui)
+            self.assertEqual(trace.get("phase"), phase)
+            sentry._pending = {"trace": trace}
+            sentry.report_previous_session()
+            event = sentry.sdk.capture_event.call_args[0][0]
+            self.assertEqual(event["message"], "Unexpected shutdown — " + summary)
+            self.assertEqual(event["tags"].get("phase"), phase)
+        # A recorded fault keeps its own title; the phase is only a tag.
+        sentry._pending = {"trace": dict(exceptions.evidence("", closing), exception_code="0xC0000005")}
+        sentry.report_previous_session()
+        event = sentry.sdk.capture_event.call_args[0][0]
+        self.assertEqual(event["message"], "Unexpected shutdown — native fault 0xC0000005")
+        self.assertEqual(event["tags"]["phase"], "shutdown")
+
     def test_opt_out_never_queues_recovery(self):
         exceptions.previous_session = {"trace": {"vk_error": "VK_ERROR_DEVICE_LOST"}}
         sentry.configure_system({"send_metrics": False}, Mock(OPENSHOT_VERSION_FULL="1.3.0"))
