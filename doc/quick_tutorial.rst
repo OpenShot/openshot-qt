@@ -89,6 +89,12 @@ your mouse. For example, if you want a photo to last longer than 10 seconds (the
 simply grab the right edge of the photo (on the timeline), and drag it to the right (to increase
 the clip's duration on the timeline).
 
+For more precise photo timing, right-click the photo on the timeline and choose :guilabel:`Properties`.
+:guilabel:`Duration` is read-only; it is calculated as :guilabel:`End` minus :guilabel:`Start`.
+For example, if :guilabel:`Start` is 0 seconds, set :guilabel:`End` to 5 seconds for a five-second
+photo. If :guilabel:`Start` is not zero, add your desired duration to it to calculate :guilabel:`End`.
+Timing values are snapped to project frames. See :ref:`clip_properties_ref` for details.
+
 .. image:: images/quick-start-timeline-drop.jpg
 
 Step 3 – Add Music to Timeline
