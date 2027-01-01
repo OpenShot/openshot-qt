@@ -252,6 +252,24 @@ class ProjectDataTests(unittest.TestCase):
                     self.assertEqual(stream.read(), content)
             self.assertFalse(os.path.exists(title))
 
+    def test_locked_asset_copy_failure_preserves_source_and_blocks_save(self):
+        store = make_store()
+        with tempfile.TemporaryDirectory() as directory:
+            source = os.path.join(directory, "source.mp4")
+            target = os.path.join(directory, "saved", "proxy.mp4")
+            with open(source, "wb") as stream:
+                stream.write(b"proxy")
+            locked = PermissionError("preview reader holds the source")
+            locked.winerror = 32
+            with patch("classes.project_data.os.rename", side_effect=locked), \
+                    patch("classes.project_data.shutil.copy2", side_effect=OSError("disk full")):
+                with self.assertRaisesRegex(OSError, "disk full"):
+                    store._sync_asset_entry(source, target, move=True)
+            with open(source, "rb") as stream:
+                self.assertEqual(stream.read(), b"proxy")
+            self.assertFalse(os.path.exists(target))
+            self.assertEqual(os.listdir(os.path.dirname(target)), [])
+
     def test_mutable_asset_copy_failure_preserves_checkpoint_and_source(self):
         store = make_store()
         with tempfile.TemporaryDirectory() as directory:
@@ -896,7 +914,10 @@ class ProjectDataTests(unittest.TestCase):
     def test_load_completes_when_thumbnail_directory_is_unreadable(self):
         self._check_thumbnail_migration_on_load(unreadable=True)
 
-    def _check_thumbnail_migration_on_load(self, unreadable):
+    def test_load_preserves_thumbnail_directory_with_locked_files(self):
+        self._check_thumbnail_migration_on_load(unreadable=False, locked=True)
+
+    def _check_thumbnail_migration_on_load(self, unreadable, locked=False):
         store = make_store()
         project_data = {
             "clips": [],
@@ -943,6 +964,8 @@ class ProjectDataTests(unittest.TestCase):
                 stack.enter_context(patch.object(store, "apply_default_audio_settings", lambda: None))
                 stack.enter_context(patch("classes.project_data.get_assets_path", return_value=assets_path))
                 stack.enter_context(patch("classes.project_data.info.get_default_path", return_value=default_thumb_root))
+                if locked:
+                    stack.enter_context(patch("classes.project_data.shutil.rmtree", return_value=None))
                 if unreadable:
                     original_listdir = os.listdir
 
@@ -1049,6 +1072,76 @@ class ProjectDataTests(unittest.TestCase):
             self.assertEqual(
                 store._data["files"][0]["proxy_reader"]["path"],
                 os.path.join(target_proxy_path, "F1.mp4"),
+            )
+
+    def test_save_copies_locked_nested_proxy_and_preserves_reader_path(self):
+        store = make_store()
+        with tempfile.TemporaryDirectory() as tmpdir:
+            proxy_root = os.path.join(tmpdir, "runtime-optimized")
+            os.mkdir(proxy_root)
+            proxy_folder = os.path.join(proxy_root, "F1")
+            os.mkdir(proxy_folder)
+            proxy_file = os.path.join(proxy_folder, "proxy.mp4")
+            with open(proxy_file, "wb") as handle:
+                handle.write(b"proxy")
+
+            project_path = os.path.join(tmpdir, "example.osp")
+            asset_path = os.path.join(tmpdir, "example_assets")
+            target_proxy_path = os.path.join(asset_path, "optimized")
+
+            store._data = {
+                "files": [
+                    {
+                        "id": "F1",
+                        "path": os.path.join(tmpdir, "source.mp4"),
+                        "proxy_reader": {
+                            "id": "F1",
+                            "path": proxy_file,
+                        },
+                    }
+                ],
+                "clips": [],
+            }
+
+            with ExitStack() as stack:
+                stack.enter_context(patch("classes.project_data.get_assets_path", lambda path, create_paths=True: asset_path))
+                stack.enter_context(patch("classes.project_data.info.PROXY_PATH", proxy_root))
+                stack.enter_context(patch("classes.project_data.info.THUMBNAIL_PATH", os.path.join(tmpdir, "thumbs")))
+                stack.enter_context(patch("classes.project_data.info.TITLE_PATH", os.path.join(tmpdir, "titles")))
+                stack.enter_context(patch("classes.project_data.info.BLENDER_PATH", os.path.join(tmpdir, "blender")))
+                stack.enter_context(patch("classes.project_data.info.PROTOBUF_DATA_PATH", os.path.join(tmpdir, "protobuf")))
+                stack.enter_context(patch("classes.project_data.info.CLIPBOARD_PATH", os.path.join(tmpdir, "clipboard")))
+                stack.enter_context(patch("classes.project_data.info.COMFYUI_OUTPUT_PATH", os.path.join(tmpdir, "comfy")))
+                for folder in ("thumbs", "titles", "blender", "protobuf", "clipboard", "comfy"):
+                    os.mkdir(os.path.join(tmpdir, folder))
+                stack.enter_context(patch.object(store, "_should_move_runtime_assets", return_value=True))
+                locked = PermissionError("proxy is open in the preview reader")
+                locked.winerror = 32
+                rename = os.rename
+                remove = os.remove
+
+                def locked_rename(source, target):
+                    if source in (proxy_file, proxy_folder):
+                        raise locked
+                    return rename(source, target)
+
+                def locked_remove(path):
+                    if path == proxy_file:
+                        raise locked
+                    return remove(path)
+
+                stack.enter_context(patch("classes.project_data.os.rename", side_effect=locked_rename))
+                stack.enter_context(patch("classes.project_data.os.remove", side_effect=locked_remove))
+                ProjectDataStore.move_temp_paths_to_project_folder(store, project_path)
+
+            with open(proxy_file, "rb") as stream:
+                self.assertEqual(stream.read(), b"proxy")
+            with open(os.path.join(target_proxy_path, "F1", "proxy.mp4"), "rb") as stream:
+                self.assertEqual(stream.read(), b"proxy")
+            self.assertTrue(os.path.exists(os.path.join(target_proxy_path, "F1", "proxy.mp4")))
+            self.assertEqual(
+                store._data["files"][0]["proxy_reader"]["path"],
+                os.path.join(target_proxy_path, "F1", "proxy.mp4"),
             )
 
     def test_load_migrates_legacy_proxy_folder_to_optimized(self):

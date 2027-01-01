@@ -662,7 +662,7 @@ class ProjectDataStore(JsonDataStore, UpdateInterface):
             if os.path.exists(openshot_thumbnails) and clear_thumbnails:
                 # Clear thumbnails
                 shutil.rmtree(openshot_thumbnails, True)
-                os.mkdir(openshot_thumbnails)
+                os.makedirs(openshot_thumbnails, exist_ok=True)
 
             # Add to recent files setting
             self.add_to_recent_files(file_path)
@@ -1301,11 +1301,17 @@ class ProjectDataStore(JsonDataStore, UpdateInterface):
                 parent_path = os.path.dirname(target_path)
                 if parent_path:
                     os.makedirs(parent_path, exist_ok=True)
-                if move:
-                    shutil.move(source_path, target_path)
-                else:
+                if not move:
                     shutil.copytree(source_path, target_path)
-                return
+                    return
+                try:
+                    os.rename(source_path, target_path)
+                    return
+                except OSError as error:
+                    # Across volumes or with open Windows readers, relocate each file.
+                    if error.errno != errno.EXDEV and getattr(error, "winerror", None) not in (5, 17, 32):
+                        raise
+                    os.makedirs(target_path, exist_ok=True)
 
             for child_name in os.listdir(source_path):
                 self._sync_asset_entry(
@@ -1324,19 +1330,29 @@ class ProjectDataStore(JsonDataStore, UpdateInterface):
             if overwrite_files or replace_existing:
                 # Keep the last published title/effect until its new bytes exist.
                 self._copy_recording_asset(source_path, target_path, overwrite=True)
-                if move:
-                    os.remove(source_path)
-            elif move:
-                os.remove(source_path)
-            return
-
-        parent_path = os.path.dirname(target_path)
-        if parent_path:
-            os.makedirs(parent_path, exist_ok=True)
-        if move:
-            shutil.move(source_path, target_path)
         else:
-            shutil.copy2(source_path, target_path)
+            parent_path = os.path.dirname(target_path)
+            if parent_path:
+                os.makedirs(parent_path, exist_ok=True)
+            if not move:
+                shutil.copy2(source_path, target_path)
+                return
+            try:
+                os.rename(source_path, target_path)
+                return
+            except OSError as error:
+                if error.errno != errno.EXDEV and getattr(error, "winerror", None) not in (17, 32):
+                    raise
+                self._copy_recording_asset(source_path, target_path, overwrite=True)
+
+        if move:
+            try:
+                os.remove(source_path)
+            except PermissionError as error:
+                if getattr(error, "winerror", None) != 32:
+                    raise
+                # The destination is ready. A Windows preview reader still owns the source.
+                log.info("Leaving open runtime asset in place: %s", source_path)
 
     def _sync_asset_root(self, source_root, target_root, move=False, replace_existing=False, overwrite_files=False):
         """Copy or move all entries from a source asset root into a target root."""
@@ -1475,7 +1491,6 @@ class ProjectDataStore(JsonDataStore, UpdateInterface):
                 "title": set(),
                 "clipboard": set(),
                 "comfyui_output": set(),
-                "proxy": set(),
             }
             reader_paths = {}
             recording_roots = [
@@ -1554,6 +1569,7 @@ class ProjectDataStore(JsonDataStore, UpdateInterface):
                 paths.PROXY_PATH,
                 target_proxy_path,
                 move=should_move(paths.PROXY_PATH, "PROXY_PATH"),
+                overwrite_files=True,
             )
 
             # Copy any necessary assets for File records
@@ -1657,21 +1673,10 @@ class ProjectDataStore(JsonDataStore, UpdateInterface):
 
                 proxy_reader = file.get("proxy_reader")
                 proxy_path = proxy_reader.get("path") if isinstance(proxy_reader, dict) else ""
-                if proxy_path and paths.PROXY_PATH in proxy_path:
-                    proxy_dir, proxy_name = os.path.split(proxy_path)
-                    if proxy_name not in copied_assets["proxy"]:
-                        if os.path.abspath(proxy_dir) != os.path.abspath(target_proxy_path):
-                            copied_assets["proxy"].add(proxy_name)
-                            source_proxy = os.path.join(proxy_dir, proxy_name)
-                            target_proxy = os.path.join(target_proxy_path, proxy_name)
-                            if os.path.isdir(source_proxy):
-                                if os.path.exists(target_proxy):
-                                    shutil.rmtree(target_proxy, True)
-                                shutil.copytree(source_proxy, target_proxy)
-                            elif os.path.exists(source_proxy):
-                                shutil.copy2(source_proxy, target_proxy)
-                            log.info("Copied proxy %s to %s", proxy_name, target_proxy_path)
-                    proxy_reader["path"] = os.path.join(target_proxy_path, proxy_name)
+                relative_proxy = self._path_relative_to_root(proxy_path, paths.PROXY_PATH)
+                if relative_proxy is not None:
+                    # The proxy tree has already been published, including nested readers.
+                    proxy_reader["path"] = os.path.join(target_proxy_path, relative_proxy)
 
             # Copy top-level effect protobuf assets and update paths.
             for effect in self._data.get("effects", []):

@@ -301,11 +301,13 @@ def report_previous_session():
     elif trace.get("last_engine_method"):
         kind = "last engine call"
         signature = trace["last_engine_method"]
+    if kind == "no fault recorded" and trace.get("phase"):
+        kind += {"shutdown": " during shutdown", "os-session-end": " after OS session end"}[trace["phase"]]
     operation = trace.get("operation", "")
     engine = trace.get("stack") or trace.get("signal") or trace.get("exception_code") or trace.get("vk_error")
     tags = {"component": "libopenshot" if engine else "openshot-qt", "recovered": "true"}
     for key in ("signal", "exception_code", "access", "gl_vendor", "gl_renderer", "gl_version", "gl_external_memory",
-                "gl_external_semaphore", "gpu_match", "vulkan_device", "vk_error", "operation"):
+                "gl_external_semaphore", "gpu_match", "vulkan_device", "vk_error", "operation", "phase"):
         if key in trace:
             tags[key] = trace[key]
     parts = [part for part in (kind, signature, operation) if part]

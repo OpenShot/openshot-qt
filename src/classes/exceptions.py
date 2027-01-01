@@ -115,6 +115,12 @@ def evidence(native, ui):
     actions = re.findall(r" UI action (action\w+)\s*$", ui, re.MULTILINE)
     if actions:
         details["ui_actions"] = actions[-12:]
+    # A stale marker also follows an OS logoff or a stalled exit. Tell those
+    # apart from a session that ended while the user was still editing.
+    if re.search(r" OS session ending\s*$", ui, re.MULTILINE):
+        details["phase"] = "os-session-end"
+    elif re.search(r"-{4,} Shutting down -{4,}\s*$", ui, re.MULTILINE):
+        details["phase"] = "shutdown"
     stages = re.findall(r"GPU CPU preview widget=[a-f0-9]+ ([a-z ]+) count=", ui)
     if stages:
         details["preview_steps"] = stages[-12:]
