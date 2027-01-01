@@ -324,6 +324,8 @@ class UiTraceRecorder(QObject):
         self._dialog_connections[key] = slots
 
     def _emit_dialog(self, phase, dialog, result=None):
+        if self._closed:
+            return
         if self.recovery:
             log.debug("UI dialog %s %s", dialog.__class__.__name__, phase)
         payload = self._event_base("dialog_lifecycle")
@@ -459,12 +461,9 @@ class UiTraceRecorder(QObject):
                 pass
         self._dock_connections = []
 
-        for slots in self._dialog_connections.values():
-            for signal, slot in slots:
-                try:
-                    signal.disconnect(slot)
-                except Exception:
-                    pass
+        # Dialogs Qt created itself (such as message boxes) may already be
+        # destroyed, and disconnecting from a destroyed dialog crashes. Their
+        # slots do nothing once the recorder is closed, so just forget them.
         self._dialog_connections.clear()
 
         for handle in (self._updates_handle, self._selections_handle, self._events_handle):
