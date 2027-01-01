@@ -83,6 +83,30 @@ class ExternalTitleTests(unittest.TestCase):
             chooser.assert_not_called()
             self.assertFalse(self.watcher.timer.isActive())
 
+    def test_translate_only_new_title_placeholders(self):
+        from classes import info
+        from qt_api import QWidget
+        self.path.write_text('<svg xmlns="http://www.w3.org/2000/svg"><text><tspan>Title</tspan></text></svg>')
+        with patch.object(self.app, 'project', Mock(), create=True), \
+                patch.object(info, 'TITLE_PATH', self.tmp.name), \
+                patch('windows.title_editor.TitlesListView', side_effect=lambda **kwargs: QWidget(kwargs['parent'])), \
+                patch('windows.title_editor.ui_util.init_ui'), \
+                patch('windows.title_editor.track_metric_screen'), \
+                patch('windows.title_editor.get_svg_title_translations', return_value={'Title': 'Titre'}), \
+                patch.object(self.editor_class, 'display_svg'):
+            for mode in ('new', 'edit', 'duplicate'):
+                with self.subTest(mode=mode):
+                    path = None if mode == 'new' else str(self.path)
+                    dialog = self.editor_class(edit_file_path=path, duplicate=mode == 'duplicate')
+                    self.addCleanup(dialog.deleteLater)
+                    if mode == 'new':
+                        dialog.create_temp_title(str(self.path))
+                        dialog.load_svg_template()
+                    expected = 'Titre' if mode == 'new' else 'Title'
+                    text = dialog.tspan_nodes[0].firstChild.data
+                    dialog.reject()
+                    self.assertEqual(text, expected)
+
     def test_real_title_controls_reload_without_rewriting_external_svg(self):
         from qt_api import QWidget
         from classes import info

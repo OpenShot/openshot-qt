@@ -477,8 +477,8 @@ class TitleEditor(QDialog):
         self.txtFileName.setFixedHeight(28)
         layout.addRow(label, self.txtFileName)
 
-        # Get SVG title translations for placeholder text
-        svg_translations = get_svg_title_translations()
+        # Existing titles and external edits contain user text, even when it matches a placeholder.
+        svg_translations = get_svg_title_translations() if document is None and not self.edit_file_path else {}
 
         # Get text values
         title_text = []
@@ -487,7 +487,7 @@ class TitleEditor(QDialog):
                 continue
             text = node.childNodes[0].data
             # Translate SVG placeholder text (if translation exists)
-            translated_text = svg_translations.get(text, text) if document is None else text
+            translated_text = svg_translations.get(text, text)
             title_text.append(translated_text)
             # Update the SVG node with translated text
             if translated_text != text:
