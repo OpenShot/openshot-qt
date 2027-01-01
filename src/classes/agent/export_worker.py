@@ -109,6 +109,11 @@ def main(directory):
             writer.Close()
         if timeline is not None:
             timeline.Close()
+        # Finish and free this thread's GPU work now. Left until the process
+        # exits, the NVIDIA driver crashes while Windows is unloading it.
+        release = getattr(openshot, 'ReleaseVulkanMemory', None)
+        if release:
+            release()
         if status['state'] != 'completed':
             from classes.agent.render import remove_export_output
             remove_export_output(output)

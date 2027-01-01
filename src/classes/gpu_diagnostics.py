@@ -169,7 +169,9 @@ class GpuDiagnostics:
                                         previews=list(self.previews.values()),
                                         backend=self.environ.get("OPENSHOT_RENDER_BACKEND", "vulkan")))
         for key, probe in (("readbacks", "VulkanFrameReadbackCount"),
-                           ("upload_failures", "VulkanUploadFailureCount")):
+                           ("upload_failures", "VulkanUploadFailureCount"),
+                           ("gpu_memory_mb", "VulkanMemoryUsedMiB"),
+                           ("gpu_memory_budget_mb", "VulkanMemoryBudgetMiB")):
             try:
                 result[key] = getattr(self.native, probe)()
             except (AttributeError, RuntimeError):
